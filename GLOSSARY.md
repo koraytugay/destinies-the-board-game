@@ -9,10 +9,16 @@ Read this before translating. Add new recurring terms to the right section. Scen
 
 ## Style
 - **Make "whose" and "who" explicit (user decision).** Turkish often drops pronouns, and possessive suffixes can be ambiguous: "gözlerinde" can mean "in your eyes" or "in its eyes". When a sentence has two people or creatures, add the pronoun ("senin gözlerinde", "onun eli") or name them, so it is always clear who does what to whom and whose thing it is. Also watch active vs passive pairs that flip the role: bağışlamak (to forgive) vs bağışlanmak (to be forgiven).
+  The goal is a text the player never has to reread: the clearer it is, the more pleasant the game. Patterns found in review:
+  - "onu/ona" right after another noun gets read as that noun: "canavarı yendiklerinde onu kurtarmak" (the monster or the Witch?) → "Cadı'yı kurtarmak".
+  - A possessive next to someone else's name: "Kâşif'in sırtına yığdığı" (his back or yours?) → "Kâşif'in senin sırtına yığdığı".
+  - A participle clause must sit right before the noun it describes: "mucize eseri geri dönen Belediye Başkanı'nın karısı" (who returned?) → "Belediye Başkanı'nın mucize eseri geri dönen karısı".
+  - A new sentence with a new subject should name it, especially after a "sen" sentence: "…üstüne gidiyorsun. Adam olayların dizginlerini eline alıyor."
+  - Passive vs active meaning: "the sacrifice you were expected to make" = "senden beklenen kurban", not "beklediğin".
 - Address the player as "sen" (singular), in menus, narration and NPC lines alike, even where the source is formal. Yes/no system questions may be impersonal ("Ana menüye dönülsün mü?").
 - Story text: literary present tense. Endings (`ending.*`): past tense (-di).
 - Choices and buttons: short imperatives ("Ona yaklaş.", "Koş.", "Hancı'yı seç.").
-- Quotes: « » for spoken lines. Seed lines are used verbatim, even when they use "…".
+- Quotes: always « … » with a space inside, never straight "…" (`tool.py check` rejects straight quotes; only a quoted placeholder like "{0}" in menus is allowed).
 - Leave debug or internal labels ("n recruit", "w ritual", ".SOLO MANAGER") as they are, or translate them plainly. They don't show on screen.
 - Errata notes ("FRENCH ERRATA TEXT…"): translate faithfully.
 

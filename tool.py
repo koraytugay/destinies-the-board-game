@@ -145,6 +145,8 @@ def check(t, name, quiet=False):
         got = sorted(PH.findall(s))
         if got not in (sorted(PH.findall(e['en'])), sorted(PH.findall(e['fr']))):  # source is en; fr for French-only entries
             errs.append(f"idx {e['idx']} ({e['key']}): placeholders {sorted(PH.findall(e['en']))} -> {got}")
+        if '"' in re.sub(r'"\{\d+\}"', '', s):  # spoken lines use « … » (GLOSSARY.md → Style)
+            errs.append(f"idx {e['idx']} ({e['key']}): straight quotes \"…\"; use « … »")
     extra = set(out) - {str(e['idx']) for e in inp}
     if extra: errs.append(f'unexpected idx: {sorted(extra)[:10]}')
     if not quiet: print('\n'.join(errs) or f'{t}/{name}: OK ({len(inp)} entries)')

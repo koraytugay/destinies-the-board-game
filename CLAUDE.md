@@ -42,6 +42,7 @@ Credits, legal or marketing text and similar details don't matter; leave them as
 - Translating via the French imported its errors: about 25 of the 34 fidelity errors came from it. So translate from the English.
 - An ad-hoc encoder once broke the conditional entries. Only tool.py touches game files.
 - Typical leftover errors: the player's own action written in third person ("-yor, … -yorsun" chains); pronouns pointing to the wrong person; added or dropped modifiers.
+- Ambiguous who/whose survives proofreading and fidelity checks; only reading the story through catches it (review pass 4). Two read-throughs by different models each found slips the other missed, so run pass 4 twice.
 
 ## Start here
 1. Run `python3 -I tool.py status`. It shows each target (menus, items, each scenario), its batches done/total, and the next batch. It also rewrites the status block in PROGRESS.md.

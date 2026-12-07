@@ -70,7 +70,10 @@ label like "FRENCH ERRATA TEXT…": there the French is the real source.
    a. Role reversals: who does what to whom. Killer and victim, speaker and listener, giver and
       receiver, forgiver and forgiven swapped. Example of the kind of error that matters most:
       English "as I was killing you" translated as "as I was dying".
-   b. Ambiguous "who/whose". Turkish drops pronouns, and some possessives can be read two ways
+   b. Ambiguous "who/whose" (see GLOSSARY.md → Style for the patterns). Turkish drops pronouns,
+      "onu" right after another noun gets read as that noun, participle clauses can attach to the
+      wrong noun ("mucize eseri geri dönen Belediye Başkanı'nın karısı": who returned?), and some
+      possessives can be read two ways
       ("gözlerinde" = in your eyes, or in its eyes?). When a sentence has two people or
       creatures, it must be explicit ("senin gözlerinde"). Also active/passive pairs that flip
       the role (bağışlama = forgiving, bağışlanma = being forgiven).
@@ -107,4 +110,4 @@ label like "FRENCH ERRATA TEXT…": there the French is the real source.
 Remember: read-only. Change nothing; just report.
 ```
 
-Show the user Part 1 first. Show Part 2 line by line (English and current Turkish) only when they ask. Apply only the fixes they approve: edit `out/`, run `tool.py check`, then `apply`.
+Run this pass with two different models (e.g. Claude and Gemini), one after the other: for Nature of the Beast each found who/whose slips the other missed. Show the user Part 1 first. Show Part 2 line by line (English and current Turkish) only when they ask. Apply only the fixes they approve: edit `out/`, run `tool.py check`, then `apply`.
