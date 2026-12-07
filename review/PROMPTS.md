@@ -91,7 +91,8 @@ label like "FRENCH ERRATA TEXT…": there the French is the real source.
        named, bare `adam` is fine. Report these as suggestions; the user judges them case by case.
    c. Wrong person: the player is always "sen". Flag the player's own action written in third
       person (e.g. "-yor … -yorsun" chains) and pronouns pointing to the wrong person.
-   d. Sequence and logic: a line that contradicts what came just before or after it (something
+   d. Sequence and logic (read each text together with the text that follows it on the same screen;
+      figurative English verbs like *the Beast breaks* translated literally are a common cause): a line that contradicts what came just before or after it (something
       collapses, then runs away), tense slips that change the order of events, a character
       knowing something too early.
    e. Consistency: characters, places, items and terms named the same way everywhere, matching
