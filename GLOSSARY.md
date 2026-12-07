@@ -44,7 +44,7 @@ One line per variant that must not appear, as `` - `avoid` → `use` `` (matched
   - Adversity card = Felaket kartı
   - Trade stack = Ticaret destesi
   - purple destiny = mor kader
-  - ritual item = ritüel eşyası (errata: RİTÜEL eşyası)
+  - ritual item = ritüel eşyası
 - Modes: Normal, Kâşif (Explorer), Meydan Okuyan (Challenger), Kadere Bağlı (Bound by Fate). Difficulty: Kolay / Normal / Zor.
 - Expansions: Kum Denizi (Sea of Sand), Mitler ve Efsaneler (Myth and Folklore), Cadıorman (Witchwood), Parıldayan Her Şey (All That Glitters).
 - Items: Balta (Hatchet), Maymuncuk (Lockpick), Cin Feneri (Will-o'-Wisp), Gizli İlimler Kitabı / short: Kitap (Occult Folio), Azrail'in Tırpanı (Reaper's Blade), Zincirli Gürz (Flail). Tarot: Deli, Başrahibe, Yargı, Ay, Ölüm, Dünya.
