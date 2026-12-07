@@ -1,8 +1,8 @@
 
-�,
--Box.CoreBox.Scenario.AllShallBurn.Description�+
-�
-fr�Ölüm yeryüzünde dolasiyor. Aç bosluk, geriye kalan son isik kirintilarini da yutuyor. Önceden bildirildigi gibi Kiyamet Günü geldi çatti. Dünyayi artik hiçbir seyin kurtaramayacagi apaçik. Yine de kaderin damgasini vurdugu bir avuç insan direnmekten vazgeçmiyor. Kadim güçler izliyor: Hükümleri hâlâ degistirilebilir mi?
+�,
+-Box.CoreBox.Scenario.AllShallBurn.Description�,
+�
+fr�Ölüm yeryüzünde dolaşıyor. Aç boşluk, geriye kalan son ışık kırıntılarını da yutuyor. Önceden bildirildiği gibi Kıyamet Günü geldi çattı. Dünyayı artık hiçbir şeyin kurtaramayacağı apaçık. Yine de kaderin damgasını vurduğu bir avuç insan direnmekten vazgeçmiyor. Kadim güçler izliyor: Hükümleri hâlâ değiştirilebilir mi?
 �
 ja�死が地上を闊歩する。飢えた虚無が、残されたわずかな光を貪り食う。予言されたとおり、“世界の終わり”が来たのだ。確かに、この世界は救いようがない。それでも、運命に導かれた一握りの者たちは、まだ屈してはいない。古代の力は見守っている；果たしてその審判がまだ揺らぐことはあるのだろうか？
 �
@@ -31,10 +31,10 @@
 es�La muerte camina por la tierra. El vacío hambriento consume la poca luz que queda. Como se predijo, ha llegado el fin de los días. No hay duda de que ya nada puede salvar al mundo. Sin embargo, un puñado de personas marcados por el destino, persevera. Los antiguos poderes están observando; ¿se podrá aún alterar su juicio?
 �
 ru�Смерть ходит по земле. Ненасытная пустота поглощает даже те немногие всполохи света, которые пробиваются сквозь небеса. Конец света наступил, как и было предсказано. Мир уже не спасти. И всё же горстка избранных осмеливается бросить вызов смерти. За их деяниями пристально следят древние силы — но сменят ли они гнев на милость?..
-�
-AskAboutSharingEnjoyment.Prompt�
-,
-fr&Destinies'i oynamaktan keyif aldin mi?
+�
+AskAboutSharingEnjoyment.Prompt�
+.
+fr(Destinies'i oynamaktan keyif aldın mı?
 <
 ja6『デスティニーズ』はいかがでしたか？
 F
@@ -214,10 +214,10 @@ J
 esDhttps://links.luckyduckgames.com/dl/destinies-app-get-the-board-game
 J
 ruDhttps://links.luckyduckgames.com/dl/destinies-app-get-the-board-game
-�
-,Box.SoS.Scenario.TheFateOfSahara.Description�
-�
-fr�Kudretli Ifrit, Sahra çölündeki kadim kralligina geri döndü. Yikici öfkesi bu topraklari nasil degistirecek? Bu diyarin ve halkinin yazgisini biçimlendirmek senin Kaderin mi olacak?
+�
+,Box.SoS.Scenario.TheFateOfSahara.Description�
+�
+fr�Kudretli İfrit, Sahra çölündeki kadim krallığına geri döndü. Yıkıcı öfkesi bu toprakları nasıl değiştirecek? Bu diyarın ve halkının yazgısını biçimlendirmek senin Kaderin mi olacak?
 �
 ja�The powerful Ifrit has returned to its ancient kingdom in the Saharan desert. What changes will be brought to this land by its destructive rage? Will it be your Destiny to shape the fate of this land and its people?
 �
@@ -277,10 +277,10 @@ Folytatás
 es	Continuar
 
 ruПродолжить
-�
--CharacterSelection.TopMenu.Button.Back.Prompt�
-
-frGirise dönülsün mü?
+�
+-CharacterSelection.TopMenu.Button.Back.Prompt�
+
+frGirişe dönülsün mü?
 6
 ja0イントロダクションに戻りますか？
 /
@@ -309,10 +309,10 @@ Folytatás
 es¿Volver a la introducción?
 1
 ru+Вернуться к вступлению?
-�
-MapSetup.Label.ReplaceMapTile�
-6
-fr0[[mt:{0}]] karosunu gösterildigi gibi degistir.
+�
+MapSetup.Label.ReplaceMapTile�
+9
+fr3[[mt:{0}]] karosunu gösterildiği gibi değiştir.
 B
 ja<タイル [[mt:{0}]] を表示のとおり再配置する。
 /
@@ -341,10 +341,10 @@ A
 es.Reemplaza la loseta [[mt:{0}]] como se indica.
 g
 ruaЗамените фрагмент [[mt:{0}]] на другой, как показано выше.
-�
-+Box.WW.Scenario.SomethingWicked.Description�
-�
-fr�Korkunç bir güce sahip kadim bir varlik uykusunda kipirdaniyor. Karanlik yayiliyor, bir zamanlar güvenli olan patikalarda artik canavarlar kol geziyor.
+�
++Box.WW.Scenario.SomethingWicked.Description�
+�
+fr�Korkunç bir güce sahip kadim bir varlık uykusunda kıpırdanıyor. Karanlık yayılıyor, bir zamanlar güvenli olan patikalarda artık canavarlar kol geziyor.
 �
 it|Un potere antico si agita nel suo sonno. Le ombre diventano più scure. I mostri si aggirano per i sentieri un tempo sicuri.
 �
@@ -365,12 +365,12 @@ m
 esyUn antiguo poder se agita en su sueño. Las sombras se oscurecen. Los monstruos merodean por los caminos antaño seguros.
 �
 ru�Теперь, когда тьма разрослась, в перешёптываниях лесных обитателей слышится снова и снова одно имя. Удастся ли им — вам! — вернуть к жизни хозяйку леса?
-�
+�
 
-&Label.AppRequiresBoardGameSoSExpansion�
+&Label.AppRequiresBoardGameSoSExpansion�
 
-J
-frDBu senaryolari oynamak için Kum Denizi genislemesine ihtiyacin var.
+M
+frGBu senaryoları oynamak için Kum Denizi genişlemesine ihtiyacın var.
 _
 jaYこのシナリオをプレイするためには拡張“Sea of Sand”が必要です。
 z
@@ -464,10 +464,10 @@ Ai pierdut
 esPierdes
 
 ruВы проиграли
-�
-Button.NotNow�
-
-frSimdi degil
+�
+Button.NotNow�
+
+frŞimdi değil
 
 ja今ではない
 
@@ -561,11 +561,11 @@ C
 es+¿Volver a la selección de modos de juego?
 ?
 ru9Вернуться к выбору режима игры?
-�
-Button.SummonTeammate�
-*
-fr$Çagir
-[small]Takim Arkadasi[/small]
+�
+Button.SummonTeammate�
+/
+fr)Çağır
+[small]Takım Arkadaşı[/small]
 .
 ja(召喚
 [small]チームメイト[/small]
@@ -641,8 +641,8 @@ $
 esError
 
 ruОшибка
-�
-$MapSetup.Label.PlaceMapTile.FaceDown�
+�
+$MapSetup.Label.PlaceMapTile.FaceDown�
 E
 it?Posiziona la tessera [[mt:{0}]] a faccia in giù come indicato.
 ?
@@ -657,8 +657,8 @@ O
 es3Pon la loseta [[mt:{0}]] boca abajo como se indica.
 �
 ru|Разместите фрагмент [[mt:{0}]] лицевой стороной вниз, как показано выше.
-E
-fr?[[mt:{0}]] karosunu gösterildigi gibi yüzü kapali yerlestir.
+H
+frB[[mt:{0}]] karosunu gösterildiği gibi yüzü kapalı yerleştir.
 N
 jaHタイル [[mt:{0}]] を表示のとおり、裏向きで配置する。
 B
@@ -673,10 +673,10 @@ I
 pl5Umieść kafel [[mt:{0}]] zakrytą stroną ku górze.
 >
 hu8Helyezd el a [[mt:{0}]] térképlapkát képpel lefelé.
-�
-MapSetup.Label.RemovePoI�
-
-fr[[i:poi]] {0} kaldir.
+�
+MapSetup.Label.RemovePoI�
+
+fr[[i:poi]] {0} kaldır.
 %
 ja[[i:poi]] {0}を取り除く。
 %
@@ -705,8 +705,8 @@ $
 esRetirar [[i:poi]] {0}.
 6
 ru0Уберите локацию [[i:poi]] «{0}».
-�
-"AppLoading.Label.MissingFilesError�
+�
+"AppLoading.Label.MissingFilesError�
 R
 itLMancano dei file necessari. Abilita la connessione e riavvia l'applicazione.
 T
@@ -721,8 +721,8 @@ R
 esLFaltan archivos esenciales. Conéctate a Internet y reinicia la aplicación.
 �
 ru�Отсутствуют основные файлы. Подключитесь к сети и перезагрузите приложение.
-Q
-frKGerekli bazi dosyalar eksik. Internete baglan ve uygulamayi yeniden baslat.
+V
+frPGerekli bazı dosyalar eksik. İnternete bağlan ve uygulamayı yeniden başlat.
 �
 ja~重要なファイルが見つかりません。インターネットに接続してアプリを再起動してください。
 �
@@ -769,8 +769,8 @@ k
 pl	Destinies
 
 hu	Végzetek
-�
-&Label.AppRequiresBoardGameMaFExpansion�
+�
+&Label.AppRequiresBoardGameMaFExpansion�
 O
 itIHai bisogno dell'espansione Myth and Folklore per giocare questi scenari.
 Q
@@ -785,8 +785,8 @@ K
 esENecesitas la expansión Mitos y Folklore para jugar estos escenarios.
 �
 ru~Вам нужно дополнение «Мифы и фольклор», чтобы сыграть в эти сценарии.
-M
-frGBu senaryolari oynamak için Mitler ve Efsaneler genislemesi gerekiyor.
+O
+frIBu senaryoları oynamak için Mitler ve Efsaneler genişlemesi gerekiyor.
 e
 ja_このシナリオをプレイするためには拡張“Myth and Folklore”が必要です。
 �
@@ -801,8 +801,8 @@ R
 plLDo rozegrania tych scenariuszy potrzebujesz dodatku „Myth and Folklore”.
 d
 hu^Ezekhez a történetekhez szükséged van a Myth and Folklore (angol nyelvű) kiegészítőre.
-�
-(Box.CoreBox.Scenario.FeastOfFamine.Title�
+�
+(Box.CoreBox.Scenario.FeastOfFamine.Title�
 !
 itIl Banchetto della Carestia
 
@@ -817,8 +817,8 @@ d
 esEl Banquete del Hambre
 %
 ruПиршество голода
-
-frKitlik Ziyafeti
+
+frKıtlık Ziyafeti
 
 ja飢えたる者の宴
 
@@ -833,8 +833,8 @@ d
 plUczta głodu
 
 huAz éhínség lakomája
-�
-,Box.CoreBox.Scenario.SuchIsHerConquest.Title�
+�
+,Box.CoreBox.Scenario.SuchIsHerConquest.Title�
 
 itTale è la Sua Conquista
 
@@ -849,8 +849,8 @@ d
 esTal fue Su Conquista
 *
 ru$Её победная поступь
-
-frIste Onun Fethi
+
+frİşte Onun Fethi
 $
 jaこれぞ彼女の征服なり
 #
@@ -927,8 +927,8 @@ Czy chcesz kontynuować?
 hu/[[s:Box.CS.Description]]
 
 Szeretnéd folytatni?
-�
-Box.CS.Title�
+�
+Box.CS.Title�
 
 itScenari della Community
 
@@ -941,8 +941,8 @@ Szeretnéd folytatni?
 roScenariile comunității
  
 esEscenarios de la Comunidad
-
-frTopluluk Senaryolari
+
+frTopluluk Senaryoları
 $
 jaコミュニティシナリオ
 )
@@ -989,8 +989,8 @@ $
 plWybierz swoje postaci
 &
 hu Válasszátok ki a karaktereket!
-�
-Settings.Label.VoiceOther�
+�
+Settings.Label.VoiceOther�
  
 itIntroduzione Voce Narrante
 
@@ -1005,8 +1005,8 @@ $
 esIntro voz en off
 1
 ru+Озвучивание вступления
-
-frGiris seslendirmesi
+
+frGiriş seslendirmesi
 '
 ja!音声イントロダクション
 %
@@ -1021,10 +1021,10 @@ $
 plLektor wprowadzenia
 
 huBevezető felolvasása
-�
-Box.AtG.Scenario.AtG.Title�
-
-frParildayan Her Sey
+�
+Box.AtG.Scenario.AtG.Title�
+
+frParıldayan Her Şey
 
 itTutto ciò che Luccica
 
@@ -1140,8 +1140,8 @@ $
 plKoniec twojej tury.
 
 huA köröd véget ér.
-�
-AskAboutSharingToBGG.Prompt�
+�
+AskAboutSharingToBGG.Prompt�
 �
 it}Ti preghiamo di valutare Destinies su BoardGameGeek.
 Le valutazioni ci aiutano enormemente e vogliamo sempre il tuo feedback!
@@ -1163,9 +1163,9 @@ Ratingul și feedbackul vostru ne ajută foarte mult!
 �
 ru�Пожалуйста, оцените игру на BoardGameGeek.
 Нам помогают ваши оценки и обратная связь!
-p
-frjDestinies'i BoardGameGeek'te puanlamayi unutma.
-Puanlarin ve görüslerin bize çok büyük destek oluyor!
+s
+frmDestinies'i BoardGameGeek'te puanlamayı unutma.
+Puanların ve görüşlerin bize çok büyük destek oluyor!
 �
 ja�ぜひ“BoardGameGeek”で『デスティニーズ』の評価を投稿してください。
 いただいた評価は当社の参考となりますので、ご意見はお気軽に投稿してください。
@@ -1277,10 +1277,10 @@ J
 pl"Wybierz przynajmniej dwie postaci.
 (
 hu"Válassz legalább két karaktert!
-�
-Box.AtG.Description�
-�
-fr�Madenciler, tünellerde hayaletimsi bir fenerle dolasan bir yaratik oldugunu söylüyor. Kimine göre bu, madenlerin koruyucu ruhu Hazinedar'dir; ama çogu, çok daha ugursuz bir seyin onun kiligina girip insan açgözlülügünden beslendiginden korkuyor.
+�
+Box.AtG.Description�
+�
+fr�Madenciler, tünellerde hayaletimsi bir fenerle dolaşan bir yaratık olduğunu söylüyor. Kimine göre bu, madenlerin koruyucu ruhu Hazinedar'dır; ama çoğu, çok daha uğursuz bir şeyin onun kılığına girip insan açgözlülüğünden beslendiğinden korkuyor.
 �
 it�Dicono che qualcosa si nasconde nella miniera, portando con sé una lanterna spettrale. Alcuni dicono che sia il Tesoriere, uno spirito protettore delle miniere, ma molti temono che qualcosa di più sinistro abbia preso le sue sembianze per predare l'avidità umana.
 �
@@ -1299,10 +1299,10 @@ J
 es�Dicen que algo acecha en la mina, portando una linterna fantasmal. Algunos dicen que es el Tesorero, un espíritu protector de las minas, pero muchos temen que algo más siniestro haya tomado su apariencia para aprovecharse de la codicia humana.
 �
 ru�Говорят, в шахтах блуждает нечто потустороннее. Может, это всего лишь Старатель, дух-покровитель шахт, но… Отблески призрачного фонаря вырывают из тьмы его глаз что-то иное, полное злобы и готовое нажиться на человеческой жадности.
-�
-%Box.WW.Scenario.SomethingWicked.Title�
-
-frKötülügün Uyanisi
+�
+%Box.WW.Scenario.SomethingWicked.Title�
+
+frKötülüğün Uyanışı
 
 itQualcosa di Losco
 
@@ -1323,8 +1323,8 @@ J
 esAlgo Malvado
 
 ruКорень зла
-�
-MapSetup.Label.PlacePoI�
+�
+MapSetup.Label.PlacePoI�
 ,
 it&Posiziona [[i:poi]] {0} come indicato.
 5
@@ -1339,8 +1339,8 @@ H
 es!Pon [[i:poi]] {0} como se indica.
 \
 ruVПоместите локацию [[i:poi]] «{0}», как показано выше.
-1
-fr+[[i:poi]] {0} gösterildigi gibi yerlestir.
+3
+fr-[[i:poi]] {0} gösterildiği gibi yerleştir.
 8
 ja2[[i:poi]] {0} を表示のとおり配置する。
 )
@@ -1355,8 +1355,8 @@ H
 plUmieść [[i:poi]]: {0}.
  
 huHelyezd le: [[i:poi]] {0}.
-�
-+Box.MaF.Scenario.TheEnemyWithin.Description�
+�
++Box.MaF.Scenario.TheEnemyWithin.Description�
 �
 it�L'isola di Mont-Saint-Michel è sempre stata un luogo straordinario, ma la quantità di eventi miracolosi accaduti qui negli ultimi giorni ha superato qualsiasi cosa nella storia della cristianità. Quale forza si nasconde veramente dietro questi eventi?
 �
@@ -1371,8 +1371,8 @@ H
 es�La isla del Mont-Saint-Michel siempre ha sido un lugar extraordinario, pero el número de acontecimientos milagrosos ocurridos aquí en los últimos días supera cualquier cosa en la historia de la cristiandad. ¿Qué fuerza se esconde realmente detrás de estos acontecimientos?
 �
 ru�Живописный остров Мон-Сен-Мишель считался священным местом с тех пор, как на него ступила нога человека. На протяжение многих веков здесь происходил необъяснимые чудеса, внушая жителям острова особый религиозный трепет. Однако в последнее время подобные события стали случаться всё чаще... Что за сила стоит за так называемыми чудесами?
-�
-fr�Mont-Saint-Michel adasi her zaman olaganüstü bir yer olmustur; ama son günlerde burada yasanan olaganüstü olaylarin sayisi, Hristiyan âleminin tarihinde görülmüs her seyi asiyor. Bu süpheli mucizelerin ardinda gerçekte hangi güç yatiyor?
+�
+fr�Mont-Saint-Michel adası her zaman olağanüstü bir yer olmuştur; ama son günlerde burada yaşanan olağanüstü olayların sayısı, Hristiyan âleminin tarihinde görülmüş her şeyi aşıyor. Bu şüpheli mucizelerin ardında gerçekte hangi güç yatıyor?
 �
 ja�The island of Mont-Saint-Michel has always been an extraordinary place, but the number of miraculous events occurring here in recent days exceeds anything in the history of Christendom. What force really lies behind these events?
 �
@@ -1506,8 +1506,8 @@ $Box.WW.Scenario.MidsummerRites.Title�
 
 hu
 Ügyesség
-�
-Credits.Text.LDG̗
+�
+Credits.Text.LDGٗ
 �	
 it�	[header]Design del gioco[/header]
 Michał Gołębiowski
@@ -1975,8 +1975,8 @@ Marcin Musiał
 
 [header]Тестирование[/header]
 Войцех Гижиньски
-�	
-fr�	[header]Oyun Tasarimi[/header]
+�	
+fr�	[header]Oyun Tasarımı[/header]
 Michał Gołębiowski
 Filip Miłuński
 
@@ -1986,10 +1986,10 @@ Rafał Wojda-Wołkowycki
 Rafał Sadowski
 Michał Gołębiowski
 
-[header]Sanat Yönetmenligi[/header]
+[header]Sanat Yönetmenliği[/header]
 Mateusz Komada
 
-[header]Illüstrasyonlar[/header]
+[header]İllüstrasyonlar[/header]
 Magdalena Leszczyńska
 Karolina Higa Nakazato
 Joanna Kozioł
@@ -2000,20 +2000,20 @@ Katarzyna Kosobucka
 Da Yu
 Mythic Games ekibi
 
-[header]Grafik Tasarim[/header]
+[header]Grafik Tasarım[/header]
 Katarzyna Kosobucka
 Mateusz Komada
 
-[header]Oyun Gelistirme[/header]
+[header]Oyun Geliştirme[/header]
 Michał Gołębiowski
 
-[header]Oyun Yönetmenligi[/header]
+[header]Oyun Yönetmenliği[/header]
 Michał Gołębiowski
 
-[header]Yaratici Yönetmenlik[/header]
+[header]Yaratıcı Yönetmenlik[/header]
 Filip Miłuński
 
-[header]Bas Programci[/header]
+[header]Baş Programcı[/header]
 Marcin Musiał
 
 [header]Ek Programlama[/header]
@@ -2027,7 +2027,7 @@ Mythic Games ekibi
 [header]Teknik 3B Sanat[/header]
 Marcin Musiał
 
-[header]Yapimci[/header]
+[header]Yapımcı[/header]
 Vincent Vergonjeanne
 
 [header]Proje Yönetimi[/header]
@@ -2519,8 +2519,8 @@ Wojciech Giżyński
 
 [header]Hangeffektek[/header]
 Barry Doublet & The Balance Of Power
-�
-'Box.MaF.Scenario.TheLostCathedral.Title�
+�
+'Box.MaF.Scenario.TheLostCathedral.Title�
 
 itLa Cattedrale Perduta
 
@@ -2535,8 +2535,8 @@ Barry Doublet & The Balance Of Power
 esLa Catedral Perdida
 #
 ruУтерянный собор
-
-frKayip Katedral
+
+frKayıp Katedral
 
 jaThe Lost Cathedral
 
@@ -2549,8 +2549,8 @@ Barry Doublet & The Balance Of Power
 plZaginiona Katedra
 
 huAz elveszett katedrális
-�
-ExploreMapTile.Prompt�
+�
+ExploreMapTile.Prompt�
 $
 itEsplora la tessera [[mt:{0}]]?
 #
@@ -2565,8 +2565,8 @@ $
 esExplorar Loseta [[mt:{0}]]?
 9
 ru3Исследовать фрагмент [[mt:{0}]]?
-'
-fr![[mt:{0}]] karosu kesfedilsin mi?
+(
+fr"[[mt:{0}]] karosu keşfedilsin mi?
 2
 ja,タイル [[mt:{0}]]を探検しますか？
 1
@@ -2642,8 +2642,8 @@ K
 plGraj
 
 huJáték
-�
-Box.CoreBox.Description�
+�
+Box.CoreBox.Description�
 �
 it�Prendi parte alle storie dei pochi fortunati, scelti per plasmare gli eventi che portano al Giudizio Finale. Abbraccia il tuo destino e, forse, troverai la salvezza.
 �
@@ -2658,8 +2658,8 @@ K
 es�Participa en las historias de los pocos predestinados, elegidos para dar forma a los eventos que condujeron al Juicio Final. Abraza tu destino y tal vez, encuentres la salvación.
 �
 ru�Возьмите на себя роли нескольких избранных, в чьих руках окажутся судьбы мира. Последствия ваших решений определят исход божественного Судилища. Исполните своё предназначение и, если удастся, обретите спасение!
-�
-fr�Son Yargi'ya giden olaylarin gidisatini belirlemek üzere kaderin seçtigi bir avuç insanin hikâyesine ortak ol. Kaderini kucakla; belki de kurtulusu bulursun.
+�
+fr�Son Yargı'ya giden olayların gidişatını belirlemek üzere kaderin seçtiği bir avuç insanın hikâyesine ortak ol. Kaderini kucakla; belki de kurtuluşu bulursun.
 �
 ja�最後の審判へとつながる道を定めるために選ばれし、宿命を負った者たちの物語に参加しよう。あなたの運命を受け入れ、そして願わくば、救済を見出すのだ。
 �
@@ -2674,8 +2674,8 @@ K
 pl�Weź udział w historii kilkorga wybranych, którzy otrzymali moc kształtowania Sądu Bożego i sprowadzania na innych zarówno potępienia, jak i zbawienia.
 �
 hu�Vegyél részt a kiválasztott kevesek történetében, és formáld a Végső Ítélethez vezető eseményeket! Teljesítsd be a végzeted, és talán megváltást nyerhetsz!
-�
-Label.ReportReason.Abuse�
+�
+Label.ReportReason.Abuse�
 
 itAbuso
 
@@ -2690,8 +2690,8 @@ Zneužití
 roAbuz
 
 esAbuso
-
-frKötüye kullanim
+
+frKötüye kullanım
 
 ja不適切な言葉
 
@@ -2708,8 +2708,8 @@ Missbrauch
 Nadużycie
 
 hu	Zaklatás
-�
-'Box.CoreBox.Scenario.AllShallBurn.Title�
+�
+'Box.CoreBox.Scenario.AllShallBurn.Title�
 
 itTutto Dovrà Bruciare
  
@@ -2724,8 +2724,8 @@ Nadużycie
 esTodos Arderán
  
 ruДа будет пламя
-
-frHer Sey Yanacak
+
+frHer Şey Yanacak
 $
 ja全ては焼き尽くされる
 +
@@ -2740,8 +2740,8 @@ $
 plWszystek spłonie
 
 huMinden égni fog
-�
-Label.Scenario.Rating�
+�
+Label.Scenario.Rating�
 
 itVotazioni: {0}
 
@@ -2754,8 +2754,8 @@ $
 esValoraciones: {0}
 
 ruОценка: {0}
-
-frDegerlendirmeler: {0}
+
+frDeğerlendirmeler: {0}
 
 ja評価: {0}
 
@@ -2770,10 +2770,10 @@ Notas: {0}
 
 pl
 Oceny: {0}
-�
-/Box.MaF.Scenario.ThePassionOfThorns.Description�
-�
-fr�Melusine ve Acirüzgâr: iki masal yaratigi, güzel Oksitanya'nin dengesini ellerinde tutuyor. Insanlarin Kaderleri bu kadim ve büyülü düzeni nasil etkileyecek?
+�
+/Box.MaF.Scenario.ThePassionOfThorns.Description�
+�
+fr�Melusine ve Acırüzgâr: iki masal yaratığı, güzel Oksitanya'nın dengesini ellerinde tutuyor. İnsanların Kaderleri bu kadim ve büyülü düzeni nasıl etkileyecek?
 �
 ja�Melusine and Bittergale - two creatures of myth hold their sway over the beautiful land of Occitania. How will the humans' Destinies entwine with the ancient magical order?
 �
@@ -2800,8 +2800,8 @@ Oceny: {0}
 es�Melusine y Bittergale - dos criaturas míticas que dominan la hermosa tierra de Occitania. ¿Cómo se entrelazarán los destinos de los humanos con el antiguo orden mágico?
 �
 ru�В старинных преданиях говорится о двух духах, которые живут в лесу: прекрасной отшельнице Мелюзине, правительнице пресных вод, и Биттергейле, хитреце и повелителе болот. Хрупкое равновесие между этими могущественными феей и эльфом — залог благосостояния Эг-Морта. Но на этот раз в магическую ткань бытия вплетутся предназначения простых смертных...
-�
-&Box.SoS.Scenario.TheFateOfSahara.Title�
+�
+&Box.SoS.Scenario.TheFateOfSahara.Title�
 
 itIl Destino del Sahara
 
@@ -2816,8 +2816,8 @@ Oceny: {0}
 esEl Destino del Sahara
 
 ruСудьба Сахары
-
-frSahra'nin Yazgisi
+
+frSahra'nın Yazgısı
 
 jaThe Fate of the Sahara
 
@@ -2863,10 +2863,10 @@ Los Sahary
 esInteligencia
 
 ruИнтеллект
-�
-Box.AtG.Title�
-
-frParildayan Her Sey
+�
+Box.AtG.Title�
+
+frParıldayan Her Şey
 
 itTutto ciò che Luccica
 
@@ -2917,10 +2917,10 @@ Los Sahary
 esEliminar perfil actual
 2
 ru,Удалить текущий профиль
-�
-Button.Credits�
-
-frEmegi Geçenler
+�
+Button.Credits�
+
+frEmeği Geçenler
 
 jaクレジット
 
@@ -2949,11 +2949,11 @@ Los Sahary
 es	Créditos
 !
 ruСоздатели игры
-�
-SummonTeammate.Prompt�
-K
-frETakim arkadasin çagrilsin mi?
-Normal hareket mesafen içinde olmali.
+�
+SummonTeammate.Prompt�
+S
+frMTakım arkadaşın çağrılsın mı?
+Normal hareket mesafen içinde olmalı.
 v
 japチームメイトを召還しますか？
 相手があなたの所まで移動できる必要があります。
@@ -2996,10 +2996,10 @@ Debéis estar a distancia de viaje el uno del otro.
 �
 ru�Вы уверены, что хотите призвать союзника?
 Он должен находиться в пределах дальности перемещения.
-�
-*Box.WW.Scenario.MidsummerRites.Description�
-s
-frmSenlik atesleri gökyüzüne yükseliyor. Egrelti çiçegi açti. Kaderin seni ormanin karanliginda bekliyor.
+�
+*Box.WW.Scenario.MidsummerRites.Description�
+|
+frvŞenlik ateşleri gökyüzüne yükseliyor. Eğrelti çiçeği açtı. Kaderin seni ormanın karanlığında bekliyor.
 u
 itoI fuochi ardono luminosi. Il Fiore di Felce è sbocciato. Nell'oscurità della foresta, il tuo destino attende.
 Y
@@ -3020,11 +3020,10 @@ s
 esmEl fuego arde con fuerza. La Flor del Helecho ha florecido. En la oscuridad del Bosque te aguarda tu destino.
 �
 ru�В самые короткие ночи года небеса ярко озаряют костры, принося с собой праздник, песни и радость. В это же время к деревням всё ближе подбираются обитатели леса, таясь у самой кромки света, и ваша судьба именно там, где горят их глаза. Вы знаете: папоротник вновь зацвёл. Рискнёте ли вы пойти за ним в самую чащу?
-�
-CharacterSetup.Label.Team�
-
-fr
-Takim: {0}
+�
+CharacterSetup.Label.Team�
+
+frTakım: {0}
 
 jaチーム： {0}
 
@@ -3100,10 +3099,10 @@ Takim: {0}
 6
 ru0Обычный
 [small]2–3 игрока[/small]
-�
-%Label.AppRequiresBoardGameWWExpansion�
-C
-fr=Bu senaryolari oynamak için Cadiorman genislemesi gerekiyor.
+�
+%Label.AppRequiresBoardGameWWExpansion�
+F
+fr@Bu senaryoları oynamak için Cadıorman genişlemesi gerekiyor.
 G
 itAHai bisogno dell'espansione Witchwood per giocare questi scenari.
 H
@@ -3190,10 +3189,10 @@ Giorno {0}
 es(Introduce la descripción del informe…
 9
 ru3Введите описание проблемы…
-�
-Profiles.Create.NamePlaceholder�
-
-frProfil adini gir
+�
+Profiles.Create.NamePlaceholder�
+
+frProfil adını gir
 0
 ja*プロフィールの名前を入力する
 -
@@ -3222,11 +3221,11 @@ $
 esIntroduce el nombre del perfil
 
 ruИмя профиля
-�
-SaveGame.GeneralInfo�
-�
-fr�Ilerlemen, her oyun gününün (hikâyedeki günün) basinda otomatik olarak kaydedilir.
-Kayitli bir oyunu yüklemek için daha önce basladigin bir senaryoyu seç ve « [[s:SelectGameMode.Button.ResumeLastGame]] » seçenegine dokun.
+�
+SaveGame.GeneralInfo�
+�
+fr�İlerlemen, her oyun gününün (hikâyedeki günün) başında otomatik olarak kaydedilir.
+Kayıtlı bir oyunu yüklemek için daha önce başladığın bir senaryoyu seç ve « [[s:SelectGameMode.Button.ResumeLastGame]] » seçeneğine dokun.
 �
 ja�ゲームの状況は、ゲーム内での毎日のスタート時に自動的にセーブされます。
 ゲームのセーブデータは、過去にプレイしたシナリオを選択し、 “[[s:SelectGameMode.Button.ResumeLastGame]]”をクリックしてロードできます。
@@ -3269,10 +3268,10 @@ Las partidas guardadas pueden cargarse eligiendo un escenario que se haya jugado
 �
 ru�Ваш прогресс автоматически сохраняется в начале каждого игрового дня.
 Сохранённые игры можно загрузить. Выберите сценарий, который вы уже проходили, и нажмите «[[s:SelectGameMode.Button.ResumeLastGame]]».
-�
-SelectGameMode.Button.2v2�
-(
-fr"Kadere Bagli
+�
+SelectGameMode.Button.2v2�
+*
+fr$Kadere Bağlı
 [small]2'ye 2[/small]
 (
 ja"運命の絆
@@ -3317,10 +3316,10 @@ J
 3
 ru-Нити судьбы
 [small]2 на 2[/small]
-�
-"Profiles.Error.DeletingLastProfile�
-
-frEn az bir profil kalmali.
+�
+"Profiles.Error.DeletingLastProfile�
+ 
+frEn az bir profil kalmalı.
 9
 ja3プロフィールは最低ひとつ必要です。
 @
@@ -3349,10 +3348,10 @@ J
 esDebe quedar al menos un perfil.
 J
 ruDДолжен остаться хотя бы один профиль.
-�
-'Box.SoS.Scenario.TheSiegeOfMahdia.Title�
-
-frMehdiye Kusatmasi
+�
+'Box.SoS.Scenario.TheSiegeOfMahdia.Title�
+
+frMehdiye Kuşatması
 
 jaThe Siege of Mahdia
 
@@ -3411,10 +3410,10 @@ J
 esElige el modo de juego
 *
 ru$Выберите режим игры
-�
-#MapSetup.Label.FlipMapTile.FaceDown�
-B
-fr<[[mt:{0}]] karosunu gösterildigi gibi yüzü kapali çevir.
+�
+#MapSetup.Label.FlipMapTile.FaceDown�
+D
+fr>[[mt:{0}]] karosunu gösterildiği gibi yüzü kapalı çevir.
 N
 jaHタイル [[mt:{0}]] をめくり、表示のとおり裏面にする。
 F
@@ -3490,10 +3489,10 @@ vége
 (
 ru"Конец
 [small]хода[/small]
-�
-AppLoading.Label.Initializing�
-
-frBaslatiliyor…
+�
+AppLoading.Label.Initializing�
+
+frBaşlatılıyor…
 
 ja初期化中…
 
@@ -3522,10 +3521,10 @@ vége
 esIniciando…
 
 ruЗапускается…
-�'
-.Box.CoreBox.Scenario.FeastOfFamine.Description�'
-�
-fr�Fareler sürüler hâlinde geldi ve önlerine çikan her seyi silip süpürüyor. Durdurulamazlarsa kitlik kaçinilmaz olacak; sürünün bitmek bilmeyen saldirilari son erzaki da tehdit ediyor. Bu hasarati topraklara hangi karanlik güç getirdi? Hangi ölümlü böyle bir düsmana karsi durabilir?
+�'
+.Box.CoreBox.Scenario.FeastOfFamine.Description�'
+�
+fr�Fareler sürüler hâlinde geldi ve önlerine çıkan her şeyi silip süpürüyor. Durdurulamazlarsa kıtlık kaçınılmaz olacak; sürünün bitmek bilmeyen saldırıları son erzakı da tehdit ediyor. Bu haşaratı topraklara hangi karanlık güç getirdi? Hangi ölümlü böyle bir düşmana karşı durabilir?
 �
 ja�おびただしい数のネズミが現れ、全てを喰らい尽くして進む。やつらを止めない限り、群れの容赦ない攻撃で食料の蓄えが減っていき、待っているのは飢餓だ。この地に害獣をもたらした闇の勢力とは？このような敵に立ち向かえる定命の者とは？
 �
@@ -3554,10 +3553,10 @@ vége
 es�Las ratas han llegado en gran número devorando todo a su paso. A menos que puedan ser detenidas, el hambre se avecina a medida que las tiendas de alimentos desaparecen bajo el implacable asalto del enjambre. ¿Qué oscura fuerza trajo estas alimañas a la región? ¿Qué mortal puede enfrentarse a un enemigo así?
 �
 ru�Землю заполонили крысы, пожирающие всё на своём пути. Если не остановить безжалостную стаю, в мире воцарятся голод и смерть. Какая тёмная сила привела мерзких тварей в эти земли? Смогут ли смертные противостоять такому врагу?
-�#
-2Box.CoreBox.Scenario.SuchIsHerConquest.Description�#
-�
-fr�Bir zamanlar güvenligin teminati olan surlar, sehir vebayla bogusurken birer kafese dönüstü. Onun ölümcül dokunusundan kimse kurtulamayacak; felaket peygamberleri ilahi cezadan söz ediyor. Ya haklilarsa? Yoksa hâlâ bir umut var mi?
+�#
+2Box.CoreBox.Scenario.SuchIsHerConquest.Description�#
+�
+fr�Bir zamanlar güvenliğin teminatı olan surlar, şehir vebayla boğuşurken birer kafese dönüştü. Onun ölümcül dokunuşundan kimse kurtulamayacak; felaket peygamberleri ilahi cezadan söz ediyor. Ya haklılarsa? Yoksa hâlâ bir umut var mı?
 �
 ja�かつて安全を約束していた城壁は、都市が疫病に襲われた時に檻と化した。誰も彼女の手から免れることはできず、そして、運命の預言者たちは神罰の言葉を広める。彼らが正しいのだろうか？それとも、まだ希望はあるのだろうか？
 �
@@ -3654,10 +3653,10 @@ Portocaliu
 esNaranja
 
 ruОранжевая
-�
-Box.SoS.Description�
-�
-fr�Yil 1390; Berberi Haçli Seferi baslamak üzere. Akdeniz'i asip haçli ordusuna katil. Gizemli Sarazen kiyilari seni bekliyor... Bu macera seni nerelere sürükleyecek, kim bilir?
+�
+Box.SoS.Description�
+�
+fr�Yıl 1390; Berberi Haçlı Seferi başlamak üzere. Akdeniz'i aşıp haçlı ordusuna katıl. Gizemli Sarazen kıyıları seni bekliyor... Bu macera seni nerelere sürükleyecek, kim bilir?
 �
 ja�The year is 1390, and the Barbary Crusade is about to start. Join it and sail across the Mediterranean Sea together with the crusader forces. The unknown Saracens' coast awaits you, and who knows how much further this adventure will take you?
 �
@@ -3684,10 +3683,10 @@ Portocaliu
 es�Es el año 1390 y la Cruzada de Berbería está a punto de comenzar. Únete a ella y navega por el mar Mediterráneo junto con las fuerzas cruzadas. La desconocida costa de los Sarracenos te espera y quién sabe hasta dónde te llevará esta aventura.
 �
 ru�Год 1390 от Рождества Христова, европейские королевства начинают Берберский крестовый поход. Присоединитесь к нему и переплывите Средиземное море вместе с крестоносцами, чтобы достигнуть неизведанного сарацинского побережья. Отважитесь ли вы узнать, какие трудности оно таит?
-�
-'Box.SoS.Scenario.TheCityOfSecrets.Title�
-
-frSirlar Sehri
+�
+'Box.SoS.Scenario.TheCityOfSecrets.Title�
+
+frSırlar Şehri
 
 jaThe City of Secrets
 
@@ -3774,10 +3773,10 @@ Button.Yes�
 
 
 ruДа
-�
-Box.WW.Description�
-�
-fr�Büyüyle yikanmis, kadim bir ahdin korudugu bu topraklarda orman yaratiklari attigin her adimi izliyor, patikalarin güvenliginden ayrilacagin ani kolluyor. Agaçlarin altindaki karanliga dal ve Cadiorman'in kalbinde neyin saklandigini kesfet.
+�
+Box.WW.Description�
+�
+fr�Büyüyle yıkanmış, kadim bir ahdin koruduğu bu topraklarda orman yaratıkları attığın her adımı izliyor, patikaların güvenliğinden ayrılacağın anı kolluyor. Ağaçların altındaki karanlığa dal ve Cadıorman'ın kalbinde neyin saklandığını keşfet.
 �
 it�La terra dell'antica magia e degli antichi patti, dove le creature della foresta osservano ogni tuo passo, aspettando che ti allontani dal sentiero. Avventurati nell'oscurità sotto gli alberi e scopri cosa si nasconde nel cuore di Witchwood.
 �
@@ -3798,10 +3797,10 @@ Button.Yes�
 es�La tierra de la magia antigua y los pactos ancestrales, donde las criaturas del bosque vigilan cada paso que das, esperando a que te desvíes del camino. Aventúrate en la oscuridad bajo los árboles y descubre lo que acecha en el corazón de Bosquebrujo.
 �
 ru�Это история о земле, где царит древняя магия и действуют старинные договоры, где чудища следят за каждым шагом людей, поджидая неосторожных глупцов в тени таинственных елей. Готовы ли вы отправиться в путь по неизведанным тропам и узнать, что скрывает сердце Ведьминого леса?
-�
-Button.Cancel�
-
-frIptal
+�
+Button.Cancel�
+
+frİptal
 
 jaキャンセル
 
@@ -3830,12 +3829,12 @@ Button.Yes�
 esCancelar
 
 ruОтмена
-�!
-Camera.Permission.Rationale� 
-�
-fr�Uygulamanin kameraya erismesine izin vermedin. QR kodlarini taramak için uygulamanin kameraya erismesi gerekiyor. Bu izni vermezsen oynayamazsin!
+�!
+Camera.Permission.Rationale�!
+�
+fr�Uygulamanın kameraya erişmesine izin vermedin. QR kodlarını taramak için uygulamanın kameraya erişmesi gerekiyor. Bu izni vermezsen oynayamazsın!
 
-Lütfen uygulamanin kameraya erismesine izin verdiginden emin ol.
+Lütfen uygulamanın kameraya erişmesine izin verdiğinden emin ol.
 �
 ja�カメラへのアクセス権限が許可されていません。このアプリは二次元バーコードを読み取るためにカメラへのアクセスを必要とします。アプリにカメラへのアクセスを許可していないと、プレイできません！ 
  
@@ -3890,8 +3889,8 @@ Asegúrate de permitir que la aplicación acceda a tu cámara.
 ru�Вы запретили доступ к камере. Приложению требуется камера, чтобы сканировать QR-коды. Если вы не предоставите приложению доступ к камере, то не сможете сыграть!
 
 Пожалуйста, предоставьте приложению доступ к вашей камере.
-� 
--Box.SoS.Scenario.TheCityOfSecrets.Description� 
+� 
+-Box.SoS.Scenario.TheCityOfSecrets.Description� 
 �
 it�Sei intrappolato nella città assediata di Mahdia. I difensori sono esausti, e la fortezza potrebbe cadere da un momento all'altro, per essere lasciata alla mercé dell'esercito dei crociati! Riuscirai a scoprire i numerosi segreti della città e a compiere il tuo Destino prima che sia troppo tardi?
 �
@@ -3906,8 +3905,8 @@ Asegúrate de permitir que la aplicación acceda a tu cámara.
 es�Estás atrapado en la ciudad sitiada de Mahdia. Los defensores están exhaustos y la fortaleza podría caer en cualquier momento, ¡para quedar a merced del ejército cruzado! ¿Descubrirás los numerosos secretos de la ciudad y cumplirás tu Destino antes de que sea demasiado tarde?
 �
 ru�Вы оказались в ловушке в захваченном городе Махдия. Защитники города истощены. Крепость падёт в любую минуту, оставив город на милость армии крестоносцев! Сумеете ли вы раскрыть многочисленные секреты города и выполнить своё предназначение, пока не стало слишком поздно?
-�
-fr�Kusatma altindaki Mehdiye sehrinde mahsur kaldin. Savunucular tükenmis durumda; kale her an düsüp haçli ordusunun insafina kalabilir! Sehrin sayisiz sirrini açiga çikarip kaderini yerine getirebilecek misin... is isten geçmeden?
+�
+fr�Kuşatma altındaki Mehdiye şehrinde mahsur kaldın. Savunucular tükenmiş durumda; kale her an düşüp haçlı ordusunun insafına kalabilir! Şehrin sayısız sırrını açığa çıkarıp kaderini yerine getirebilecek misin... iş işten geçmeden?
 �
 ja�You're trapped within the besieged city of Mahdia. The defenders are exhausted, and the fortress might fall at any moment, to be left at the mercy of the crusader army! Will you uncover the city's numerous secrets and fulfill your Destiny before it is too late?
 �
@@ -3920,8 +3919,8 @@ Asegúrate de permitir que la aplicación acceda a tu cámara.
 pl�Tkwisz w oblężonym mieście Mahdia. Obrońcy są wycieńczeni, a forteca może w każdej chwili upaść i będzie zdana na łaskę armii krzyżowców! Czy odkryjesz niezliczone tajemnice miasta i wypełnisz swoje przeznaczenie, zanim będzie za późno?
 �
 hu�Mahdia ostromlott városában ragadtál. A védők kimerültek, az erőd bármelyik pillanatban eleshet, hogy aztán sorsa a keresztes hadsereg kegyelmén múljon. Felderíted a város megannyi rejtélyét, és beteljesíted a végzeted, mielőtt túl késő lenne?
-�
-"CharacterSetup.Label.TeamName.Cyan�
+�
+"CharacterSetup.Label.TeamName.Cyan�
 
 itCiano
 
@@ -3940,9 +3939,8 @@ Tyrkysový
 
 ru
 Синяя
-
-fr
-Camgöbegi
+
+frCamgöbeği
 
 ja	シアン
 
@@ -3988,8 +3986,8 @@ Camgöbegi
 plMity i folklor
 
 huMítoszok és legendák
-�
-Profiles.DefaultName�
+�
+Profiles.DefaultName�
 
 itPredefinito
 
@@ -4005,9 +4003,8 @@ Základní
 esPor defecto
 
 ruПо умолчанию
-
-fr
-Varsayilan
+
+frVarsayılan
 
 ja初期設定
 %
@@ -4054,10 +4051,10 @@ Varsayilan
 plKoniec scenariusza
 
 huTörténet vége
-�
-+Box.WW.Scenario.ToCatchTheFlame.Description�
-d
-fr^Senlikler sona erdi. Ates Kusu geri döndü; pesinden de onun gücüne kapilmis yeni gelenler.
+�
++Box.WW.Scenario.ToCatchTheFlame.Description�
+k
+freŞenlikler sona erdi. Ateş Kuşu geri döndü; peşinden de onun gücüne kapılmış yeni gelenler.
 �
 it�I festeggiamenti sono finiti. L'Uccello di Fuoco è tornato. Seguendo le sue tracce arrivano degli estranei, attratti dal suo potere.
 s
@@ -4078,8 +4075,8 @@ n
 es�Las celebraciones han terminado. El Pájaro de Fuego ha regresado. Siguiendo su rastro, llegan extraños, atraídos por su poder.
 �
 ru�Костры Ивана Купалы превратились в горки пепла, а лес стал мрачнее и опаснее. На закате в Ведьмин лес явилась Жар-птица с крылами, пылающими золотом и багрянцем. И она ведь пришла не одна, не так ли? Что привело вас сюда, чужеземцы? Какие тайны вы храните и что заставило вас последовать за пламенем?
-�
-"MapSetup.Label.PlaceMapTile.FaceUp�
+�
+"MapSetup.Label.PlaceMapTile.FaceUp�
 C
 it=Posiziona la tessera [[mt:{0}]] a faccia in su come indicato.
 @
@@ -4094,8 +4091,8 @@ O
 es4Pon la loseta [[mt:{0}]] boca arriba como se indica.
 �
 ru~Разместите фрагмент [[mt:{0}]] лицевой стороной вверх, как показано выше.
-D
-fr>[[mt:{0}]] karosunu gösterildigi gibi yüzü açik yerlestir.
+G
+frA[[mt:{0}]] karosunu gösterildiği gibi yüzü açık yerleştir.
 N
 jaHタイル [[mt:{0}]] を表示のとおり、表向きで配置する。
 B
@@ -4142,10 +4139,10 @@ H
 pl	Wszystkie
 
 huMinden
-�
-'CommunityScenarioErrorCode.CodeTooShort�
-
-frKod çok kisa
+�
+'CommunityScenarioErrorCode.CodeTooShort�
+
+frKod çok kısa
 
 itCodice troppo corto
  
@@ -4164,8 +4161,8 @@ H
 plKod jest za krótki
 
 esCódigo demasiado corto
-�
-Cellular.Download.Warning�
+�
+Cellular.Download.Warning�
 I
 itCStai per scaricare {0}MB di dati sulla tua rete mobile. Sei sicuro?
 L
@@ -4180,8 +4177,8 @@ Y
 esSEstás a punto de descargar {0}MB de datos a través de tu red móvil. ¿Continuar?
 �
 ru�Вы собираетесь скачать {0}МБ данных по вашей мобильной сети. Вы уверены?
-D
-fr>Mobil ag üzerinden {0}MB veri indirmek üzeresin. Emin misin?
+E
+fr?Mobil ağ üzerinden {0}MB veri indirmek üzeresin. Emin misin?
 �
 ja�あなたはモバイルネットワークを使用して {0}MB のデータをダウンロードしようとしています。よろしいですか？
 �
@@ -4196,8 +4193,8 @@ Y
 plSZamierzasz pobrać {0}MB danych poprzez sieć komórkową. Czy chcesz kontynuować?
 N
 huHMobilkapcsolattal készülsz {0}MB adatot letölteni. Biztos vagy benne?
-�X
-Box.CS.Description�W
+�X
+Box.CS.Description�X
 �
 it�Stai accedendo all'area degli scenari progettati dai membri della community. Rendere disponibile liberamente l'Editor di Scenari di Destinies ci consente di espandere i contenuti per tutti gli utenti, ma gli standard creativi dei membri della community sono variabili e inoltre le nostre linee guida e policy potrebbero non essere rispettate in pieno nel processo di creazione di questi contenuti. C'è dunque il rischio di essere esposto a contenuti che ritieni discutibili. Accedendo a questi materiali, gli utenti accettano tale rischio, ma sono comunque incoraggiati a segnalare ai moderatori qualsiasi materiale che ritengano offensivo o discutibile utilizzando la funzione "Segnala un Problema", disponibile in qualsiasi momento durante lo scenario, cliccando sull'icona della bandiera nell'angolo in alto a destra dello schermo.
 �
@@ -4210,8 +4207,8 @@ N
 ro�Acum accesați un scenariu creat de un colaborator al comunității. Punerea la dispoziția publicului a mijloacelor Destinies Community Editor ne permite să extindem conținutul pentru toți utilizatorii, dar întrucât standardele comunității variază, iar persoanele pot uneori să nu respecte politicile și regulile noastre, în procesul de utilizare a conținutului creat de comunitate există riscul expunerii la un conținut pe care îl considerați nepotrivit. Prin accesarea acestor conținuturi utilizatorii acceptă acest risc; cu toate acestea, utilizatorii sunt încurajați să aducă în atenția moderatorilor de conținut orice material pe care îl consideră ofensator sau inadmisibil, utilizând opțiunea „Raportați o problemă”, disponibilă în orice moment în timpul scenariului, apăsând pe pictograma cu steag din colțul din dreapta sus al ecranului.
 �
 es�Estás accediendo a un escenario diseñado por un colaborador de la comunidad. Poner a disposición del público las herramientas del Editor de la Comunidad de Destinos nos permite ampliar el contenido para todos los usuarios. Dado que las normas de la comunidad varían y que a veces los creadores pueden no cumplir con nuestras políticas y directrices en el proceso de utilización de los contenidos creados por la comunidad, existe el riesgo de exponerse a contenidos que considere cuestionables. Al acceder a estos materiales, los usuarios aceptan ese riesgo; no obstante, se anima a los usuarios a poner en conocimiento de los moderadores de contenidos cualquier material que consideren ofensivo o censurable utilizando la función "Informar de un problema", disponible en todo momento durante el escenario haciendo clic en el icono de la bandera situado en la esquina superior derecha de la pantalla.
-�
-fr�Toplulugun tasarladigi senaryolara hos geldin! Senaryo düzenleyicisini herkese açmaktaki amacimiz, oyunun herkes için zenginlesmeye devam etmesini saglamak. Ancak bu içerige eristiginde, kurallarimiza uymamis ve dolayisiyla seni rahatsiz edebilecek kisilerce hazirlanmis olabilecegi riskini kabul etmis olursun. Bu yüzden seni rahatsiz eden her seyi, senaryo boyunca her an ekranin sag üst kösesindeki bayrak simgesine dokunarak ulasabilecegin « Sorun bildir » özelligiyle bize bildirmeni önemle rica ediyoruz.
+�
+fr�Topluluğun tasarladığı senaryolara hoş geldin! Senaryo düzenleyicisini herkese açmaktaki amacımız, oyunun herkes için zenginleşmeye devam etmesini sağlamak. Ancak bu içeriğe eriştiğinde, kurallarımıza uymamış ve dolayısıyla seni rahatsız edebilecek kişilerce hazırlanmış olabileceği riskini kabul etmiş olursun. Bu yüzden seni rahatsız eden her şeyi, senaryo boyunca her an ekranın sağ üst köşesindeki bayrak simgesine dokunarak ulaşabileceğin « Sorun bildir » özelliğiyle bize bildirmeni önemle rica ediyoruz.
 �
 ja�You are now accessing a scenario designed by a community contributor. Making the Destinies Community Editor tools publicly available allows for us to expand content for all users, but, because community standards vary and individuals sometimes may not comply with our policies and guidelines, in the process of using community created content, there is a risk of being exposed to content that you find objectionable. In accessing these materials, users accept that risk, however, users are encouraged to bring any material they deem offensive or objectionable to the attention of content moderators by using the ‘Report an Issue’ feature, available at all times during the scenario by clicking the flag icon in the top right corner of the screen.
 �
@@ -4226,8 +4223,8 @@ N
 pl�Rozpoczynasz scenariusz zaprojektowany przez współtwórcę społeczności. Udostępnienie edytora scenariuszy pozwala nam rozszerzać zawartość dostępną dla wszystkich użytkowników, ale ponieważ standardy społeczności są różne, a poszczególne osoby mogą czasami nie przestrzegać naszych zasad i wytycznych, w procesie korzystania z treści tworzonych przez społeczność istnieje ryzyko narażania się na treści, które możesz uważać za kontrowersyjne. Uzyskując dostęp do tych materiałów, użytkownicy akceptują to ryzyko, jednak zachęca się ich do zgłaszania moderatorom wszelkich materiałów, które uznają za obraźliwe lub budzące zastrzeżenia. Funkcja „Zgłoś problem”, dostępna jest przez cały czas trwania scenariusza po kliknięciu ikony flagi w prawym górnym rogu ekranu.
 �
 hu�Ezt a történetet a közösség egy tagja készítette. Azzal, hogy nyilvánossá tettük a Végzetek Közösségi Szerkesztőt (Destinies Community Editor), a felhasználók könnyen új tartalmakhoz juthatnak, ám mivel a közösség tagjainak elvárásai nem homogének, és egyes szerzők nem ragaszkodnak az irányelveinkhez, azzal, hogy közösségi tartalmat használsz, előfordulhat, hogy számodra aggályos tartalomba botlasz. A felhasználók azzal, hogy megnyitják ezeket a tartalmakat, elfogadják ezt a kockázatot, viszont bátorítjuk a játékosokat arra, hogy jelentség az általuk offenzívnek vagy megkérdőjelezhetőnek ítélt tartalmakat a moderátoroknak az erre szolgáló, a képernyő jobb felső sarkában található zászló ikon segítségével elérhető funkció segítségével.
-�
-'Settings.Label.EnableCommunityScenarios�
+�
+'Settings.Label.EnableCommunityScenarios�
 %
 itAbilita Scenari della Community
 %
@@ -4240,8 +4237,8 @@ N
 roActivare scenarii comunitate
 )
 es#Permitir Escenarios de la Comunidad
-$
-frTopluluk Senaryolarini Göster
+&
+fr Topluluk Senaryolarını Göster
 6
 ja0コミュニティシナリオを有効にする
 <
@@ -4256,8 +4253,8 @@ $
 plWłącz scenariusze fanowskie
 /
 hu)Közösségi történetek engedélyezése
-�
-CharacterSetup.Button.OK.Prompt�
+�
+CharacterSetup.Button.OK.Prompt�
 S
 itMOgni giocatore ha preso gli oggetti iniziali e impostato le proprie abilità?
 [
@@ -4272,8 +4269,8 @@ X
 esW¿Cogieron todos los jugadores los elementos iniciales y establecieron sus habilidades?
 �
 ru�Все ли игроки получили стартовые предметы и расставили значения навыков?
-M
-frGBütün oyuncular baslangiç esyalarini alip becerilerini belirledi mi?
+S
+frMBütün oyuncular başlangıç eşyalarını alıp becerilerini belirledi mi?
 u
 jaoプレイヤー全員がスタート時のアイテムを取り、自分の技能をセットしましたか？
 �
@@ -4346,8 +4343,8 @@ Avversità
 Adversidad
 
 ruПрепятствия
-�
-&Label.ShowOnlyCurrentLanguageScenarios�
+�
+&Label.ShowOnlyCurrentLanguageScenarios�
 0
 it*Mostra solo scenari per la lingua corrente
 7
@@ -4362,8 +4359,8 @@ Adversidad
 es2Mostrar solamente escenarios para el idioma actual
 }
 ruwПоказать только те сценарии, которые доступны на выбранном языке
-2
-fr,Yalnizca seçili dildeki senaryolari göster
+4
+fr.Yalnızca seçili dildeki senaryoları göster
 6
 ja0現在の言語のシナリオのみ表示する
 b
@@ -4378,8 +4375,8 @@ b
 pl7Pokaż tylko scenariusze pasujące do wybranego języka
 @
 hu:Csak a jelenlegi nyelven elérhető történetek mutatása
-�
-Label.FilterByComponent�
+�
+Label.FilterByComponent�
 
 itFiltra sui componenti:
 
@@ -4392,8 +4389,8 @@ b
 roFiltrare după componente:
 
 esFiltrar por componentes:
-!
-frBilesenlere göre filtrele:
+"
+frBileşenlere göre filtrele:
 -
 ja'コンポーネントで選択する：
 7
@@ -4408,8 +4405,8 @@ b
 plPokaż wg komponentów:
 &
 hu Szűrj az alkatrészek alapján:
-�
-Label.RequiredComponent�
+�
+Label.RequiredComponent�
 
 itComponenti richiesti:
 
@@ -4424,8 +4421,8 @@ b
 esComponentes requeridos:
 $
 ruВам понадобятся:
-
-frGereken bilesenler:
+
+frGereken bileşenler:
 '
 ja!必要なコンポーネント：
 .
@@ -4440,8 +4437,8 @@ $
 plWymagane komponenty:
 
 huSzükséges tartozékok:
-�
-1Box.CoreBox.Scenario.NatureOfTheBeast.Description�
+� 
+1Box.CoreBox.Scenario.NatureOfTheBeast.Description�
 �
 it�In pieno inverno, un mostro prende di mira la città. Quando si sussurra di una maledizione o di una magia nera, alcuni si rifiutano di scappare e di nascondersi, e si dirigono durante la notte ad affrontare la Bestia. Quale destino li attende?
 �
@@ -4456,8 +4453,8 @@ $
 es�En pleno invierno, un monstruo se alimenta de la ciudad. Entre susurros de maldiciones y magia oscura, hay unos pocos que no se acobardarán ni se esconderán, sino que se adentrarán en la noche para enfrentarse a la Bestia. ¿Qué destino les aguarda?
 �
 ru�В разгар зимы в город пришла беда: на его жителей начал охоту безжалостный монстр. Пока остальные перешёптываются о стоящей за ним тёмной силе, несколько смельчаков бросят Зверю вызов. Какова же будет их судьба?
-�
-fr�Kisin en koyu gününde bir canavar, kasabadaki herkesi avi belledi. Çogu kisi bir lanetten ya da kara büyüden fisiltiyla söz ederken, bazilari kaçip sinmeyi reddediyor ve Canavar'la yüzlesmek için geceye atiliyor. Onlari nasil bir kader bekliyor?
+�
+fr�Kışın en koyu gününde bir canavar, kasabadaki herkesi avı belledi. Çoğu kişi bir lanetten ya da kara büyüden fısıltıyla söz ederken, bazıları kaçıp sinmeyi reddediyor ve Canavar'la yüzleşmek için geceye atılıyor. Onları nasıl bir kader bekliyor?
 �
 ja�真冬の町で、怪物が獲物を狩る。呪いと黒魔術のささやきの中、怯えも隠れもせず、“ビースト”と対峙すべく夜の闇に飛び込む者たちがいた。果たして彼らを待ち受ける運命とは？
 �
@@ -4504,10 +4501,10 @@ $
 plWybierz swoją postać.
 
 huVálassz karaktert!
-�
-SkillTest.Label.EnterSuccesses�
-
-frBasari sayisini gir:
+�
+SkillTest.Label.EnterSuccesses�
+
+frBaşarı sayısını gir:
 *
 ja$成功の合計数を入力する：
 7
@@ -4536,10 +4533,10 @@ $
 es Introduce el número de éxitos:
 8
 ru2Введите количество успехов
-�
-&Label.AppRequiresBoardGameAtGExpansion�
-X
-frROynamak için Cadiorman ve Parildayan Her Sey genislemelerinin ikisi de gerekiyor.
+�
+&Label.AppRequiresBoardGameAtGExpansion�
+\
+frVOynamak için Cadıorman ve Parıldayan Her Şey genişlemelerinin ikisi de gerekiyor.
 J
 itDHai bisogno di entrambe le espansioni Witchwood e All That Glitters.
 Q
@@ -4590,10 +4587,10 @@ $
 esBuscando actualización…
 .
 ru(Проверка обновлений…
-�
-+CharacterSelection.2v2.Error.CharacterCount�
-
-frIki takim seç.
+�
++CharacterSelection.2v2.Error.CharacterCount�
+
+frİki takım seç.
 (
 ja"2つのチームを選択する。
 -
@@ -4678,10 +4675,10 @@ $
 es¿Salir al menú principal?
 6
 ru0Вернуться к главному меню?
-�
-%Box.MaF.Scenario.TheEnemyWithin.Title�
-
-frIçimizdeki Düsman
+�
+%Box.MaF.Scenario.TheEnemyWithin.Title�
+
+frİçimizdeki Düşman
 
 jaThe Enemy Within
 
@@ -4708,10 +4705,10 @@ $
 esEl Enemigo Interior
 '
 ru!Враг в наших рядах
-�
-Button.Create�
-
-frOlustur
+�
+Button.Create�
+
+frOluştur
 
 ja作成
 
@@ -4741,11 +4738,11 @@ $
 esCrear
 
 ruСоздать
-�
-ConfirmSuccesses.Prompt�
-+
-fr%Girilen basari sayisi: {0}.
-Dogru mu?
+�
+ConfirmSuccesses.Prompt�
+0
+fr*Girilen başarı sayısı: {0}.
+Doğru mu?
 K
 jaE入力された成功の数： {0}.
 これでよろしいですか？
@@ -4788,10 +4785,10 @@ E corect?
 U
 ruOВсего успехов: {0}.
 Введённое значение верно?
-�
-!MapSetup.Label.FlipMapTile.FaceUp�
-A
-fr;[[mt:{0}]] karosunu gösterildigi gibi yüzü açik çevir.
+�
+!MapSetup.Label.FlipMapTile.FaceUp�
+C
+fr=[[mt:{0}]] karosunu gösterildiği gibi yüzü açık çevir.
 N
 jaHタイル [[mt:{0}]] をめくり、表示のとおり表面にする。
 F
@@ -4884,10 +4881,10 @@ O
 esSelecciona un perfil
 %
 ruВыберите профиль
-�
-Button.Open.CreatorsDashboard�
-
-frYapimci Paneli
+�
+Button.Open.CreatorsDashboard�
+
+frYapımcı Paneli
 
 jaCreator's Dashboard
 8
@@ -4977,10 +4974,10 @@ $SelectGameMode.Button.ResumeLastGame�
 plWznów ostatnią grę
 $
 huLegutóbbi játék folytatása
-�
-Label.RateThisScenario�
-
-frBu senaryoyu degerlendir!
+�
+Label.RateThisScenario�
+ 
+frBu senaryoyu değerlendir!
 6
 ja0このシナリオを評価してください！
 -
@@ -5009,10 +5006,10 @@ $
 es¡Valora este escenario!
 Q
 ruKПожалуйста, оцените пройденный сценарий.
-�
-1Box.MaF.Scenario.TheLostCathedral.Descriptionitle�
-�
-fr�Efsanevi Kayip Katedral etrafindaki kadim çatisma, senin Tanri'nin unuttugu bu Brötanya kösesine gelisinle yeniden alevlendi. Bu efsanevi savasta kimin safinda yer alacaksin? Yoksa kendi Kaderini mi örmeyi seçeceksin?
+�
+1Box.MaF.Scenario.TheLostCathedral.Descriptionitle�
+�
+fr�Efsanevi Kayıp Katedral etrafındaki kadim çatışma, senin Tanrı'nın unuttuğu bu Brötanya köşesine gelişinle yeniden alevlendi. Bu efsanevi savaşta kimin safında yer alacaksın? Yoksa kendi Kaderini mi örmeyi seçeceksin?
 �
 ja�The ancient conflict around the legendary Lost Cathedral was rekindled with your arrival in this God-forsaken part of Brittany. Which side will you take in this mythical struggle? Or perhaps you will shape your own Destiny?
 �
@@ -5272,8 +5269,8 @@ S
 pl2https://www.luckyduckgames.com/pl/gry/18-destinies
 N
 huHhttps://links.luckyduckgames.com/dl/destinies-app-get-the-board-game-sos
-�
-Button.Buy.Destinies�
+�
+Button.Buy.Destinies�
 
 itPrendi il Gioco da Tavolo
 
@@ -5289,8 +5286,8 @@ Koupit hru
 esObtén el Juego de Mesa
 0
 ru*Купить настольную игру
-
-frKutu oyununu satin al!
+
+frKutu oyununu satın al!
 '
 ja!ボードゲームを購入する
 ,
@@ -5305,8 +5302,8 @@ $
 plKup grę planszową
 
 huVedd meg a játékot
-�
-Button.Scenario.Download�
+�
+Button.Scenario.Download�
 
 itScarica
 
@@ -5321,8 +5318,8 @@ $
 es	Descargar
 
 ruСкачать
-
-frIndir
+
+frİndir
 
 jaダウンロード
 
@@ -5362,8 +5359,8 @@ Letöltés
 esCabaña-Que-Camina
 3
 ru-Избушка на курьих ножках
-�
-Button.Buy.Expansion�
+�
+Button.Buy.Expansion�
 
 itPrendi l'espansione
 
@@ -5378,8 +5375,8 @@ Letöltés
 esConsigue la expansión
 '
 ru!Купить дополнение
-
-frGenislemeyi satin al
+
+frGenişlemeyi satın al
 
 ja拡張を購入する
 '
@@ -5428,8 +5425,8 @@ Confirmare
 Potwierdź
 
 huMegerősítés
-�
-SelectGameMode.Button.Explore�
+�
+SelectGameMode.Button.Explore�
 7
 it1Esploratore
 [small]Modalità in Solitaria[/small]
@@ -5451,8 +5448,8 @@ Potwierdź
 8
 ru2Исследователь
 [small]Соло[/small]
- 
-frKâsif
+!
+frKâşif
 [small]Solo[/small]
 %
 ja探検家
@@ -5475,8 +5472,8 @@ Potwierdź
 -
 hu'Felfedező
 [small]Egyszemélyes[/small]
-�
-.GameBoxNotTranslatedForCurrentLanguage.Message�
+�
+.GameBoxNotTranslatedForCurrentLanguage.Message�
 v
 itpQuesta espansione non è ancora disponibile in lingua Italiana. Gli scenari verranno caricati in lingua Inglese.
 _
@@ -5491,8 +5488,8 @@ h
 esbEsta expansión no está aún disponible en castellano. Los escenarios serán cargados en Inglés.
 �
 ru�Это дополнение недоступно на выбранном языке. Сценарии будут загружены на английском.
-d
-fr^Bu genisleme henüz seçili dilde mevcut degil. Senaryolar bunun yerine Ingilizce yüklenecek.
+g
+fraBu genişleme henüz seçili dilde mevcut değil. Senaryolar bunun yerine İngilizce yüklenecek.
 �
 ja�この拡張は選択した言語ではご利用いただけません。代わりに英語版シナリオがロードできます。
 �
@@ -5507,8 +5504,8 @@ Z
 plTTen dodatek jest niedostępny po polsku. Scenariusze zostaną wczytane po angielsku.
 f
 hu`Ez a kiegészítő nem érhető el a választott nyelven. A történetek angolul töltődnek be.
-�
-MapSetup.Label.ReplacePoI�
+�
+MapSetup.Label.ReplacePoI�
 .
 it(Sostituisci [[i:poi]] {0} come indicato.
 0
@@ -5523,8 +5520,8 @@ I
 es'Reemplaza [[i:poi]] {0} como se indica.
 _
 ruYЗамените локацию на [[i:poi]] «{0}», как показано выше.
-0
-fr*[[i:poi]] {0} gösterildigi gibi degistir.
+3
+fr-[[i:poi]] {0} gösterildiği gibi değiştir.
 ;
 ja5[[i:poi]] {0} を表示のとおり再配置する。
 %
@@ -5605,8 +5602,8 @@ I
 plOK
 
 huOK
-�#
-Box.MaF.Description�#
+�#
+Box.MaF.Description�#
 �
 it�La Francia è una terra antica e i suoi miti e il suo folklore hanno origini molto più antiche del regno cristiano dei Franchi. Partecipa alle avventure dei pochi eletti, i cui destini sono intrecciati con quelli delle potenze primordiali che governano questi regni dall'alba della creazione.
 �
@@ -5621,8 +5618,8 @@ I
 es�Francia es una tierra antigua y sus mitos y folclore tienen orígenes mucho más antiguos que el reino cristiano de los francos. Participa en las aventuras de unos pocos elegidos, cuyos Destinos se han entretejido con los de las fuerzas primigenias que gobiernan estos dominios desde los albores de la creación.
 �
 ru�Добро пожаловать в мир сказаний и легенд! Во время путешествий по средневековой Европе вы окажетесь посреди тысячелетней войны между проклятыми ангелами и Старыми богами Карнака, обнаружите потоки силы, пронзающие земли острова Мон-Сен-Мишель, и дадите отпор правителям волшебного народца, обитающего в Эг-Морте. Готовы ли вы показать, на что способны?
-�
-fr�Fransa kadim bir ülke; mitleri ve efsaneleri, Franklarin Hristiyan kralligindan bile çok daha eskiye uzanir. Kaderleri, yaratilisin safagindan beri bu topraklari yöneten ilksel güçlerin kaderleriyle iç içe geçmis bir avuç seçilmisin maceralarina ortak ol...
+�
+fr�Fransa kadim bir ülke; mitleri ve efsaneleri, Frankların Hristiyan krallığından bile çok daha eskiye uzanır. Kaderleri, yaratılışın şafağından beri bu toprakları yöneten ilksel güçlerin kaderleriyle iç içe geçmiş bir avuç seçilmişin maceralarına ortak ol...
 �
 ja�France is an ancient land and its myths and folklore have far older origins than the Christian kingdom of the Franks. Take part in adventures of the chosen few, whose Destinies have been woven with the Destinies of the primal powers ruling these domains since the dawn of creation.
 �
@@ -5635,8 +5632,8 @@ I
 pl�Francja to starożytna kraina, a jej mity i folklor sięgają o wiele dalej niż chrześcijańskie królestwo Franków. Weź udział w przygodach wybrańców, których przeznaczenie splatało się z losem pierwotnych potęg rządzących tą domeną u zarania dziejów.
 �
 hu�Franciahon ősi vidék, mítoszai és legendái sokkal öregebbek, mint a frankok keresztény királysága. Vegyél részt a kiválasztott kevesek kalandjaiban, akiknek végzete összefonódik a világ ezen szegletét a teremtés hajnala óta formáló ősi hatalmak végzetével.
-�
-$AppLoading.Label.DownloadingProgress�
+�
+$AppLoading.Label.DownloadingProgress�
 /
 it)In download: {0}{1}. Rimangono @ {2}{3}/s
 -
@@ -5651,8 +5648,8 @@ $AppLoading.Label.DownloadingProgress�
 es(Descargando: {0}{1}. Restante @ {2}{3}/s
 =
 ru7Загружено: {0}{1}. Осталось @ {2}{3}/s
-,
-fr&Indiriliyor: {0}{1}. Kalan @ {2}{3}/sn
+-
+fr'İndiriliyor: {0}{1}. Kalan @ {2}{3}/sn
 8
 ja2ダウンロード中: {0}{1}. あと @ {2}{3}/秒
 E
@@ -5667,8 +5664,8 @@ E
 pl)Pobieranie: {0}{1}. Pozostało @ {2}{3}/s
 7
 hu1Letöltés: {0}{1}. Hátralévő idő @ {2}{3}/mp
-�
-MapSetup.Label.RemoveMapTile�
+�
+MapSetup.Label.RemoveMapTile�
 $
 itRimuovi la tessera [[mt:{0}]].
 !
@@ -5683,8 +5680,8 @@ $
 esRetirar Loseta [[mt:{0}]].
 1
 ru+Уберите фрагмент [[mt:{0}]].
-!
-fr[[mt:{0}]] karosunu kaldir.
+"
+fr[[mt:{0}]] karosunu kaldır.
 ,
 ja&タイル [[mt:{0}]]を取り除く。
 /
@@ -5785,8 +5782,8 @@ n
 plPasja cierni
 
 huA tövisek szenvedélye
-�"
-8Box.CoreBox.Scenario.TheBridesOfBloodAndIron.Description�"
+�"
+8Box.CoreBox.Scenario.TheBridesOfBloodAndIron.Description�"
 �
 it�Le profezie della fine del mondo riecheggiano mentre le fiamme della guerra bruciano la terra. Gli eserciti si scontrano sui campi insanguinati e, in mezzo allo spargimento di sangue, a pochi eletti vengono concessi poteri miracolosi. Quale sarà il loro ruolo?
 �
@@ -5801,8 +5798,8 @@ n
 es�Las profecías del fin del mundo resuenan cuando las llamas de la guerra queman la tierra. Los ejércitos se enfrentan en los campos ensangrentados y, en medio del derramamiento de sangre, unos pocos elegidos son bendecidos con poderes milagrosos. ¿Qué papel tienen que jugar?
 �
 ru�Отовсюду звучат пророчества о конце света, а земля утопает в пламени сражений. Армии схлестнулись на окровавленных полях боя. Но среди этой бойни несколько избранных открыли в себе чудесные силы. Какая роль уготована им?
-�
-fr�Savasin alevleri topraklari kavururken dünyanin sonunu haber veren kehanetler yankilaniyor. Ordular kana bulanmis meydanlarda çarpisiyor; bu kan gölünün ortasinda ise bir avuç seçilmis, mucizevi güçlerle kutsaniyor. Onlara düsen rol ne olacak?
+�
+fr�Savaşın alevleri toprakları kavururken dünyanın sonunu haber veren kehanetler yankılanıyor. Ordular kana bulanmış meydanlarda çarpışıyor; bu kan gölünün ortasında ise bir avuç seçilmiş, mucizevi güçlerle kutsanıyor. Onlara düşen rol ne olacak?
 �
 ja�戦争の炎が大地を焦がし、世界の終わりを告げる予言が溢れる。血塗られた戦場で軍と軍が激突し、流血の中、わずかに選ばれし者たちが奇跡の力を授かる。その者たちに課せられた役割とはいかなるものか？
 �
@@ -5817,10 +5814,10 @@ n
 pl�Proroctwa końca świata rozbrzmiewają, gdy płomienie wojny palą ziemię. Armie ścierają się na zakrwawionych polach, a pośród rozlewu krwi garstka wybrańców zostaje pobłogosławiona cudownymi mocami. Jaką rolę mają do odegrania?
 �
 hu�A világvégéről szóló próféciák csendülnek fel, amikor a háború lángjai elérik a vidéket. A véráztatta csatamezőkön seregek csapnak össze, de néhány kiválasztott a vérontás közepette csodás hatalomra tesz szert. Vajon milyen szerepet töltenek majd be?
-�
- Box.AtG.Scenario.AtG.Description�
-�
-fr�Madenciler, tünellerde hayaletimsi bir fenerle dolasan bir yaratik oldugunu söylüyor. Kimine göre bu, madenlerin koruyucu ruhu Hazinedar'dir; ama çogu, çok daha ugursuz bir seyin onun kiligina girip insan açgözlülügünden beslendiginden korkuyor.
+�
+ Box.AtG.Scenario.AtG.Description�
+�
+fr�Madenciler, tünellerde hayaletimsi bir fenerle dolaşan bir yaratık olduğunu söylüyor. Kimine göre bu, madenlerin koruyucu ruhu Hazinedar'dır; ama çoğu, çok daha uğursuz bir şeyin onun kılığına girip insan açgözlülüğünden beslendiğinden korkuyor.
 �
 it�Dicono che qualcosa si nasconde nella miniera, portando con sé una lanterna spettrale. Alcuni dicono che sia il Tesoriere, uno spirito protettore delle miniere, ma molti temono che qualcosa di più sinistro abbia preso le sue sembianze per predare l'avidità umana.
 �
@@ -5901,8 +5898,8 @@ S
 pl2https://www.luckyduckgames.com/pl/gry/18-destinies
 N
 huHhttps://links.luckyduckgames.com/dl/destinies-app-get-the-board-game-maf
-�	
-Label.AppRequiresBoardGame�
+�	
+Label.AppRequiresBoardGame�
 ;
 it5Hai bisogno del gioco da tavolo per usare questa app.
 <
@@ -5917,8 +5914,8 @@ N
 es6Necesitas el juego de mesa para usar esta aplicación.
 x
 rurВам нужна настольная игра, чтобы воспользоваться приложением.
-G
-frABu uygulamayi kullanmak için kutu oyununa sahip olman gerekiyor.
+H
+frBBu uygulamayı kullanmak için kutu oyununa sahip olman gerekiyor.
 ]
 jaWこのアプリを使用するためには、ボードゲーム本体が必要です。
 y
@@ -5933,10 +5930,11 @@ A
 pl;Do korzystania z tej aplikacji potrzebujesz gry planszowej.
 D
 hu>Ehhez az alkalmazáshoz szükséged van a társasjátékra is.
-�
-Box.WW.Title�
-
-fr	Cadiorman
+�
+Box.WW.Title�
+
+fr
+Cadıorman
 
 it	Witchwood
 
@@ -6021,8 +6019,8 @@ $
 plhttps://csd.luckyduckgames.com
 $
 huhttps://csd.luckyduckgames.com
-�
-+Box.CoreBox.Scenario.NatureOfTheBeast.Title�
+�
++Box.CoreBox.Scenario.NatureOfTheBeast.Title�
 
 itLa Natura della Bestia
 
@@ -6037,8 +6035,8 @@ $
 esLa Naturaleza de la Bestia
 
 ruПрирода зверя
-
-frCanavarin Dogasi
+
+frCanavarın Doğası
 
 ja野獣の本性
 !
@@ -6053,8 +6051,8 @@ $
 plNatura Bestii
 
 huA fenevad természete
-�
-$Settings.Label.ConfirmEverySkillTest�
+�
+$Settings.Label.ConfirmEverySkillTest�
  
 itConferma prova di abilità
 !
@@ -6069,8 +6067,8 @@ $
 es'Confirmación de la prueba de habilidad
 @
 ru:Подтвердить результат проверки
-
-frBeceri testi onayi
+
+frBeceri testi onayı
 $
 ja技能テストを確定する
 @
@@ -6093,8 +6091,8 @@ S
 
 
 [[s:Credits.Text.Localization]]
-�
-Button.DestinyCardsPDF�
+�
+Button.DestinyCardsPDF�
 
 itPDF Carte Destino
 
@@ -6107,8 +6105,8 @@ S
 roCărți Destin în format PDF
 
 esCartas de Destiny en PDF
-
-frKader Kartlari (PDF)
+
+frKader Kartları (PDF)
 
 jaDestiny Cards' PDF
 ?
@@ -6123,8 +6121,8 @@ S
 plPDF z kartami przeznaczenia
 
 huVégzetkártyák PDF
-�
-"Camera.Scanning.TouchAndHoldToScan�
+�
+"Camera.Scanning.TouchAndHoldToScan�
 -
 it'Tocca e tieni premuto per scannerizzare
 
@@ -6139,8 +6137,8 @@ S
 es'Toca y mantén presionado para escanear
 U
 ruOКоснитесь и удерживайте, чтобы сканировать
-'
-fr!Taramak için dokun ve basili tut
+)
+fr#Taramak için dokun ve basılı tut
 9
 ja3タッチして押さえたままスキャンする
 L
@@ -6179,8 +6177,8 @@ L
 esRasgos de Personaje
 
 ruСпособности
-�
-!Placeholder.CommunityScenarioCode�
+�
+!Placeholder.CommunityScenarioCode�
 
 itInserisci la Chiave
 
@@ -6191,8 +6189,8 @@ L
 en	Enter Key
 
 esIntroducir clave
-
-frAnahtari gir
+
+frAnahtarı gir
 '
 ja!キーを入力してください
 
@@ -6205,8 +6203,8 @@ L
 plWprowadź klucz
 
 zh_Hant輸入代碼
-�
-	Button.No�
+�
+	Button.No�
 
 itNo
 
@@ -6221,8 +6219,8 @@ L
 esNo
 
 ruНет
-
-frHayir
+
+frHayır
 
 ja	いいえ
 
@@ -6239,10 +6237,10 @@ L
 plNie
 	
 huNem
-�
-+Label.EnterCommunityScenarioCodeDescription�
-/
-fr)Özel senaryonun paylasim anahtarini gir.
+�
++Label.EnterCommunityScenarioCodeDescription�
+3
+fr-Özel senaryonun paylaşım anahtarını gir.
 K
 jaEプライベートシナリオのキーを入力してください。
 B
@@ -6265,10 +6263,10 @@ B
 en#Enter private scenario Sharing Key.
 :
 es4Introducir clave compartida de un escenario privado.
-�
-StartTurn.Label.YourTurn�
-
-frSira sende,
+�
+StartTurn.Label.YourTurn�
+
+frSıra sende,
 $
 jaあなたのターンです、
 *
@@ -6298,11 +6296,10 @@ Na tahu je
 esEs tu turno,
 
 ruВаш ход,
-�	
-!Scenario.Error.OnlineAvailability�	
-
-fr
-Ag hatasi.
+�	
+!Scenario.Error.OnlineAvailability�	
+
+frAğ hatası.
 �
 ja�ネットワークエラーが発生しました。シナリオ・ダウンロード・マニフェストの読み込みに失敗しました。
 ^
@@ -6331,12 +6328,12 @@ Q
 esKError de red. No se pudo obtener la información de descarga del escenario.
 [
 ruUОшибка сети. Не получилось загрузить сценарий.
-�+
-(Camera.Permission.OpenSettings.Rationale�*
-�
-fr�Görünüse göre kameraya erisim iznini reddettin. Bu yüzden kamera çalismiyor... ve oynayamiyorsun!
+�+
+(Camera.Permission.OpenSettings.Rationale�+
+�
+fr�Görünüşe göre kameraya erişim iznini reddettin. Bu yüzden kamera çalışmıyor... ve oynayamıyorsun!
  
-Sorunu çözmek için cihazinin ayarlarina git, Destinies uygulamasini bul ve izinlerini degistir. Ya da izin isteginin yeniden karsina çikmasi için uygulamayi yeniden yükle.
+Sorunu çözmek için cihazının ayarlarına git, Destinies uygulamasını bul ve izinlerini değiştir. Ya da izin isteğinin yeniden karşına çıkması için uygulamayı yeniden yükle.
 �
 ja�アプリのカメラへのアクセス権限が許可されていません。そのため、ゲームが正常に動作せず、プレイできません！ 
  
@@ -6393,10 +6390,10 @@ Para solucionarlo, ve a la configuración de su dispositivo, busca la aplicació
 ru�Похоже, что вы запретили приложению доступ к вашей камере. Без камеры игра не может корректно работать, а вы не можете сыграть!
  
 Чтобы это исправить, зайдите в настройки устройства, найдите приложение и разрешите доступ или переустановите приложение, чтобы оно повторно запросило доступ.
-�
-EndScenario.Label.YouWin�
-
-frKazandin
+�
+EndScenario.Label.YouWin�
+
+fr	Kazandın
 $
 jaあなたは勝利しました
 
@@ -6425,10 +6422,10 @@ $
 esGanas
 
 ruВы победили
-�
--Box.SoS.Scenario.TheSiegeOfMahdia.Description�
-�
-fr�Haçlilarin devasa ordusu ve genis donanmasi, erisilmez bir yarimadanin üzerinde yükselen korsan kalesi Mehdiye'yi kusatiyor. Senin eylemlerin sehrin düsüsüne mi yol açacak... yoksa Kaderin adimlarini baska yerlere mi yöneltecek?
+�
+-Box.SoS.Scenario.TheSiegeOfMahdia.Description�
+�
+fr�Haçlıların devasa ordusu ve geniş donanması, erişilmez bir yarımadanın üzerinde yükselen korsan kalesi Mehdiye'yi kuşatıyor. Senin eylemlerin şehrin düşüşüne mi yol açacak... yoksa Kaderin adımlarını başka yerlere mi yöneltecek?
 �
 ja�The vast crusader army and fleet lays siege to the pirate fortress of Mahdia, which stands on an inaccessible sea peninsula. Will your actions lead the city to fall, or does your Destiny lead elsewhere?
 �
@@ -6536,10 +6533,10 @@ Profil nou
 esNuevo perfil
 
 ruНовый профиль
-�
-StartTurn.Label.RefreshDie�
--
-fr'Bir Efor zarini yenile [[i:effort_die]]
+�
+StartTurn.Label.RefreshDie�
+/
+fr)Bir Efor zarını yenile [[i:effort_die]]
 <
 ja6集中ダイス [[i:effort_die]]1個を復帰させる
 G
@@ -6600,10 +6597,10 @@ I
 esSelecciona tu personaje.
 )
 ru#Выберите персонажа
-�
-$Summon.Teammate.RetrieveActionMarker�
- 
-frEylem isaretçini geri al.
+�
+$Summon.Teammate.RetrieveActionMarker�
+!
+frEylem işaretçini geri al.
 '
 it!Recupera il tuo segnalino Azione.
 *

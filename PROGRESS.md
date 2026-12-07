@@ -58,3 +58,5 @@ Status is rewritten by `python3 -I tool.py status`; the log is appended by the t
 - nature-of-the-beast/batch-026.json done (70 entries) 2026-12-06 22:47
 - apply: menu, items, nature-of-the-beast written into game (2026-12-06 22:47)
 - apply with real Turkish letters (KEEP_TR=1) for font test (2026-12-06 22:51)
+- review/nature-of-the-beast.json: 106 proofreading fixes applied (Hanımın form chosen) (2026-12-06 23:13)
+- apply: menu, items, nature-of-the-beast written into game (2026-12-06 23:13)

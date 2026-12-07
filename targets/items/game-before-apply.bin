@@ -65,10 +65,10 @@
 esEscudo
 
 ruЩит
-�
-DB.Item.InGameName_61�
-
-frAygir
+�
+DB.Item.InGameName_61�
+
+frAygır
 
 ja駿馬
 
@@ -97,10 +97,10 @@
 esSemental
 
 ruЖеребец
-�
-DB.Item.InGameName_56�
-
-frMühür Yüzügü
+�
+DB.Item.InGameName_56�
+
+frMühür Yüzüğü
 
 ja印章付き指輪
 *
@@ -130,10 +130,10 @@ Siegelring
 esAnillo con Sello
 (
 ru"Перстень с печатью
-�
-DB.Item.InGameName_57�
-
-frGümüs Hançer
+�
+DB.Item.InGameName_57�
+
+frGümüş Hançer
 
 ja銀のダガー
 #
@@ -162,10 +162,10 @@ Siegelring
 esDaga de Plata
 '
 ru!Серебряный кинжал
-�
-DB.Item.InGameName_62�
-
-frTas Put
+�
+DB.Item.InGameName_62�
+
+frTaş Put
 
 ja石の偶像
  
@@ -196,10 +196,10 @@ Stone Idol
 esÍdolo de Piedra
 
 ruКаменный идол
-�
-DB.Item.InGameName_58�
-
-frGümüs Mizrak
+�
+DB.Item.InGameName_58�
+
+frGümüş Mızrak
 
 ja	銀の槍
 
@@ -229,10 +229,10 @@ Stone Idol
 esLanza de Plata
 %
 ruСеребряное копьё
-�
-DB.Item.InGameName_63�
-
-frKiliç
+�
+DB.Item.InGameName_63�
+
+frKılıç
 	
 ja剣
 
@@ -263,10 +263,10 @@ Stone Idol
 esEspada
 
 ruМеч
-�
-DB.Item.InGameName_59�
-
-frAziz Kafatasi
+�
+DB.Item.InGameName_59�
+
+frAziz Kafatası
 
 ja聖者の頭蓋骨
 
@@ -295,10 +295,10 @@ Stone Idol
 esCráneo de Santo
 
 ruЧереп святого
-�
-DB.Item.InGameName_64�
-
-frTilsim
+�
+DB.Item.InGameName_64�
+
+frTılsım
 
 jaタリスマン
 
@@ -327,10 +327,10 @@ Stone Idol
 es	Talismán
 
 ruТалисман
-�
-DB.Item.InGameName_70�
-
-frTarot Karti: Dünya
+�
+DB.Item.InGameName_70�
+
+frTarot Kartı: Dünya
 %
 jaタロットカード： 世界
 #
@@ -359,10 +359,10 @@ Stone Idol
 esEl Mundo
 !
 ruКарта Таро: Мир
-�
-DB.Item.InGameName_65�
-
-frTarot Karti: Ölüm
+�
+DB.Item.InGameName_65�
+
+frTarot Kartı: Ölüm
 %
 jaタロットカード： 死神
 '
@@ -391,10 +391,10 @@ Stone Idol
 es	La Muerte
 '
 ru!Карта Таро: Смерть
-�
-DB.Item.InGameName_71�
-
-frAlet Çantasi
+�
+DB.Item.InGameName_71�
+
+frAlet Çantası
 
 ja	工具箱
 
@@ -424,10 +424,10 @@ Narzędzia
 es	Utillajes
 ,
 ru&Ящик с инструментами
-�
-DB.Item.InGameName_66�
-
-frTarot Karti: Deli
+�
+DB.Item.InGameName_66�
+
+frTarot Kartı: Deli
 %
 jaタロットカード： 愚者
 '
@@ -456,10 +456,10 @@ Narzędzia
 esEl Loco
 !
 ruКарта Таро: Шут
-�
-DB.Item.InGameName_72�
-
-frMesale
+�
+DB.Item.InGameName_72�
+
+frMeşale
 
 ja	トーチ
 
@@ -489,10 +489,10 @@ Narzędzia
 
 ru
 Факел
-�
-DB.Item.InGameName_67�
-
-frTarot Karti: Yargi
+�
+DB.Item.InGameName_67�
+
+frTarot Kartı: Yargı
 %
 jaタロットカード： 審判
 2
@@ -555,10 +555,10 @@ Narzędzia
 esTrampa
 
 ruКапкан
-�
-DB.Item.InGameName_68�
-
-frTarot Karti: Ay
+�
+DB.Item.InGameName_68�
+
+frTarot Kartı: Ay
 "
 jaタロットカード： 月
 '
@@ -619,10 +619,10 @@ Narzędzia
 esVela Votiva
 #
 ruЦерковная свеча
-�
-DB.Item.InGameName_69�
-
-frTarot Karti: Basrahibe
+�
+DB.Item.InGameName_69�
+
+frTarot Kartı: Başrahibe
 (
 ja"タロットカード： 女教皇
 6
@@ -684,10 +684,10 @@ $
 esFuego Fatuo
 '
 ru!Блуждающий огонёк
-�
-DB.Item.InGameName_76�
-
-frKurt Ini Ganimeti
+�
+DB.Item.InGameName_76�
+
+frKurt İni Ganimeti
 !
 ja狼の塒のトロフィー
 
@@ -817,10 +817,10 @@ Handglocke
 esCampana
 
 ruКолокольчик
-�
-DB.Item.InGameName_4�
-
-frKutsanmis Ruh
+�
+DB.Item.InGameName_4�
+
+frKutsanmış Ruh
 
 ja聖魂
 )
@@ -849,10 +849,10 @@ Handglocke
 esAlma Bendita
 +
 ru%Благословенная душа
-�
-DB.Item.InGameName_5�
-
-frKanli Ganimet
+�
+DB.Item.InGameName_5�
+
+frKanlı Ganimet
 
 ja血腥いトロフィー
 #
@@ -950,10 +950,10 @@ Füstölő
 Incensario
 
 ruКадило
-�
-DB.Item.InGameName_8�
-
-frZincir Zirh
+�
+DB.Item.InGameName_8�
+
+frZincir Zırh
 
 jaチェインメイル
 
@@ -1015,11 +1015,10 @@ Kettenhemd
 esCáliz
 
 ruЧаша
-�
-DB.Item.InGameName_10�
-
-fr
-Bakir Orak
+�
+DB.Item.InGameName_10�
+
+frBakır Orak
 
 ja	銅の鎌
 
@@ -1050,10 +1049,10 @@ Rézsarló
 esHoz de Cobre
 
 ruМедный серп
-�
-DB.Item.InGameName_11�
-
-frBozulmus Pençe
+�
+DB.Item.InGameName_11�
+
+frBozulmuş Pençe
 
 ja穢れた獣足
 
@@ -1082,10 +1081,10 @@ Rézsarló
 esPezuña Corrupta
 )
 ru#Изуродованная лапа
-�
-DB.Item.InGameName_12�
-
-frPiskopos Asasi
+�
+DB.Item.InGameName_12�
+
+frPiskopos Asası
 
 ja	司教杖
 
@@ -1313,10 +1312,10 @@ Crocifisso
 esPerro
 
 ruСобака
-�
-DB.Item.InGameName_17�
-
-frSeytan Boynuzu
+�
+DB.Item.InGameName_17�
+
+frŞeytan Boynuzu
 
 ja悪魔の角
 
@@ -1445,10 +1444,10 @@ Crocifisso
 esFlauta
 
 ruФлейта
-�
-DB.Item.InGameName_19�
-
-frIlahi Kiliç
+�
+DB.Item.InGameName_19�
+
+frİlahi Kılıç
 
 ja神剣
 %
@@ -1545,11 +1544,10 @@ Serce roju
 esCorazón de la Plaga
 
 ruСердце стаи
-�
-DB.Item.InGameName_25�
-
-fr
-Bogma Teli
+�
+DB.Item.InGameName_25�
+
+frBoğma Teli
 
 ja	絞殺紐
 
@@ -1578,10 +1576,10 @@ Bogma Teli
 esGarrote Vil
 
 ruГаррота
-�
-DB.Item.InGameName_31�
-
-frSifali Otlar
+�
+DB.Item.InGameName_31�
+
+frŞifalı Otlar
 
 ja薬草
 
@@ -1613,10 +1611,11 @@ Bogma Teli
 
 ru
 Травы
-�
-DB.Item.InGameName_26�
-
-fr	El Aynasi
+�
+DB.Item.InGameName_26�
+
+fr
+El Aynası
 
 ja手鏡
 
@@ -1884,10 +1883,10 @@ Aziz Kalbi
 esLira
 
 ruЛира
-�
-DB.Item.InGameName_35�
-
-frMasumlarin Kani
+�
+DB.Item.InGameName_35�
+
+frMasumların Kanı
 
 ja無垢なる血
 
@@ -1981,10 +1980,10 @@ Aziz Kalbi
 esEscalera
 
 ruЛестница
-�
-DB.Item.InGameName_42�
-
-frIlaç
+�
+DB.Item.InGameName_42�
+
+frİlaç
 
 ja薬品
 
@@ -2048,10 +2047,10 @@ Medicinale
 esFarol
 
 ruФонарь
-�
-DB.Item.InGameName_43�
-
-frAg
+�
+DB.Item.InGameName_43�
+	
+frAğ
 
 ja	ネット
 
@@ -2114,10 +2113,10 @@ Medicinale
 esDocumento Legal
 
 ruГрамота
-�
-DB.Item.InGameName_44�
-
-frObsidyen Biçak
+�
+DB.Item.InGameName_44�
+
+frObsidyen Bıçak
 
 ja黒曜石のナイフ
 %
@@ -2178,10 +2177,10 @@ Medicinale
 esGanzúas
 
 ruОтмычки
-�
-DB.Item.InGameName_45�
-
-frGizli Ilimler Kitabi
+�
+DB.Item.InGameName_45�
+
+frGizli İlimler Kitabı
 
 ja秘学の書
 '
@@ -2210,10 +2209,10 @@ Medicinale
 esLibro Secreto
 )
 ru#Оккультный фолиант
-�
-DB.Item.InGameName_50�
-
-frIp
+�
+DB.Item.InGameName_50�
+	
+frİp
 
 ja	ロープ
 
@@ -2346,10 +2345,10 @@ Różaniec
 esPendón Sagrado
 #
 ruСвященное знамя
-�
-DB.Item.InGameName_47�
-
-frParsömenler
+�
+DB.Item.InGameName_47�
+
+frParşömenler
 
 ja	羊皮紙
 
@@ -2491,10 +2490,10 @@ Pergaminos
 esOveja
 
 ruОвца
-�
-DB.Item.InGameName_49�
-
-frAzrail'in Tirpani
+�
+DB.Item.InGameName_49�
+
+frAzrail'in Tırpanı
 
 ja収穫者の大鎌
 
