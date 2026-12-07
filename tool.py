@@ -107,6 +107,10 @@ def set_fr(v, text):
 def worth_translating(fr):
     return bool(re.search(r'[A-Za-zÀ-ÿ]', PH.sub('', fr)))
 
+# The scenario logic's "language is French" condition. We play in French mode, so French-only screens (errata
+# popups) would appear, empty or not. Pointing it at a language nobody has makes the game behave as in English.
+IF_FR, IF_NONE = b'\xc2\x01\x04\n\x02fr', b'\xc2\x01\x04\n\x02xx'
+
 def batch_names(t):
     return sorted(os.path.basename(p) for p in glob.glob(f'{tdir(t)}/in/batch-*.json'))
 
@@ -203,6 +207,10 @@ def build(t):
         assert Lb['fr'] == tr[i].translate(FOLD)
     if layout == 'f11':
         assert [r for f, w, v, r in raw(orig) if f != 11] == [r for f, w, v, r in raw(new) if f != 11], 'non-text sections changed'
+        n = sum(r.count(IF_FR) for f, w, v, r in raw(new) if f != 11)
+        if n:  # same length, so no protobuf sizes change
+            new = b''.join(r if f == 11 else r.replace(IF_FR, IF_NONE) for f, w, v, r in raw(new))
+            print(f'{t}: {n} French-only logic conditions switched off')
     print(f'{t}: {len(tr)} entries translated, verified')
     return new
 

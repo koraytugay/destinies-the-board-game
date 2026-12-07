@@ -25,3 +25,4 @@ Status is rewritten by `python3 -I tool.py status`; the log is appended by the t
 ## Log
 - Done and applied (App Store + Steam): menus, core item names, Nature of the Beast (translated, then 5 review passes) (2026-12-06)
 - Trimmed the repo: removed review fix lists, apply backups, seed.json and the per-batch log; history is in git (2026-12-07)
+- apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-07 14:49)
