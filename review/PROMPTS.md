@@ -19,7 +19,7 @@ Show the user the counts and the main findings. Once they approve, write each `n
 > 3. Inconsistencies across the whole text: names, places, items and terms, plus accidental tense or register shifts.
 > 4. Game issues: buttons that are too long, confusing rule text.
 >
-> Only propose changes a good editor would really make. Severity: error | improve | consistency. Report the counts, the top 10 findings, recurring patterns and a verdict.
+> Only propose changes a good editor would really make. Severity: error | improve | consistency. Apply the checklist in TRANSLATOR.md → "Who and whose" and "Add nothing, explain nothing" to every line. Report the counts, the top 10 findings, recurring patterns and a verdict.
 
 ## 2. Fidelity: Turkish vs English (`<target>-fidelity.json`)
 > You are a professional translation reviewer. Check the FIDELITY of the Turkish translation (targets/<target>/out) against the English source (targets/<target>/in, field `en`). The English is authoritative. The French is not a source, but `fr` is the source for French-only notes. Style has already been proofread, so report only real meaning problems:
@@ -80,6 +80,8 @@ label like "FRENCH ERRATA TEXT…": there the French is the real source.
    b2. Any sentence starting with a bare third-person verb (e.g. `Birkaç adım geriliyor…`, `Dişlerini gösteriyor…`) or bare possessive (`Gözlerinde…`, `Elini omzuna…`) in a scene with the player (`sen`) or multiple characters: name the subject or owner explicitly (GLOSSARY.md → User decisions).
    b3. First appearance: a person the reader hasn't met yet, introduced as bare `Adam` / `Kadın`
        (= someone already known). It must be `Bir adam…` / `Bir kadın…` (GLOSSARY.md → User decisions).
+   b5. Go through the six-point checklist in TRANSLATOR.md → "Who and whose" and "Add nothing,
+       explain nothing" for every text; those are the user's own verdicts from Nature of the Beast.
    b4. Known character called bare `Adam` / `Kadın` where it's unclear: two people in play, or a text
        opening on someone not just named (`Adam meşgul` → `Demirci meşgul`). Right after the person was
        named, bare `adam` is fine. Report these as suggestions; the user judges them case by case.
