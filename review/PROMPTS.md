@@ -2,7 +2,7 @@
 
 Run each one as an Opus subagent after a scenario is fully translated, one after another. Replace `<target>` with the target, for example `all-shall-burn`.
 
-**Dump the Turkish first.** Write it to a scratch file, one line per entry: `[<target> <idx>] (<key>) <turkish>`. Use the order of `targets/<target>/in/batch-*.json`, with the text taken from `out/`.
+**Dump the text first:** `python3 -I tool.py screens <target> <scratch file>`. It shows every text as the player sees it, with inserted pieces filled in. (For the Turkish-only proofread, ignore the EN lines.)
 
 Each reviewer writes only `review/<target>-<pass>.json`, a list of `{target, idx, severity, old, new, why}`.
 - `old` must equal the current `out/` text exactly.
@@ -50,18 +50,13 @@ label like "FRENCH ERRATA TEXT…": there the French is the real source.
 1. Read GLOSSARY.md (names, terms, style and the user's decisions) and CLAUDE.md for context.
 
 2. Build a side-by-side dump of the whole scenario, sorted by key so that each place,
-   conversation and finale step reads in sequence:
+   conversation and finale step reads in sequence, with the pieces the game joins at runtime
+   filled in (⟦…⟧ = a text inserted with [[s:key]], ⟦if: …⟧ = inserted only under a condition):
 
-   python3 -I -c "
-   import json,glob
-   T='targets/<target>'; rows=[]
-   for p in sorted(glob.glob(T+'/in/*.json')):
-       out=json.load(open(p.replace('/in/','/out/')))
-       for e in json.load(open(p)): rows.append((e['key'] or '',e['idx'],e['en'],out[str(e['idx'])]))
-   rows.sort()
-   f=open('/tmp/<target>-dump.txt','w')
-   for k,i,en,tr in rows: f.write(f'#{i} {k}\nEN: {en}\nTR: {tr}\n')
-   "
+   python3 -I tool.py screens <target> /tmp/<target>-dump.txt
+
+   Judge every sentence as it reads on the full screen, not as an isolated piece: a piece that
+   starts with a bare verb is fine only if the text around it on the screen names the subject.
 
 3. Read the ENTIRE dump, every line, in parts if needed. Don't sample. Read it as a Turkish
    reader would, following the story: places, dialogue, each character's path, each finale

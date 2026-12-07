@@ -82,7 +82,7 @@ The user wants the repo lean: the translations (`out/`), what is needed to rebui
 - Keep this file to the current state and lessons learned, not counts of past fixes.
 
 ## Layout
-- `tool.py`: all binary work (status / setup / check / apply).
+- `tool.py`: all binary work (status / setup / check / apply), plus `screens <target> [file]`: every text with its runtime-inserted pieces filled in, for translators and reviewers.
 - `targets.json`: translatable game files: name, title, hash, layout.
 - `targets/<name>/`: `original.bin`, `in/`, `out/`, optional `seed.json`; `game-before-apply.<copy>.bin` (made by apply, not committed).
 - `TRANSLATOR.md`: instructions for the translation agents.

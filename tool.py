@@ -6,6 +6,7 @@
   python3 -I tool.py setup <target>         # start a target listed in targets.json: save original, build batches
   python3 -I tool.py check <target> <batch> # validate one out/ batch against its input
   python3 -I tool.py apply [--dry-run] [target ...]   # rebuild game files from originals + out/, verify, write
+  python3 -I tool.py screens <target> [file]  # every text as the player sees it: [[s:key]] pieces filled in (EN + TR)
 
 Per target (targets/<target>/):  original.bin  untouched French game file (never edit)
                                  in/batch-NNN.json   [{idx,key,en[,fr]}]  input (never edit); fr only for French-only entries
@@ -200,6 +201,36 @@ def build(t):
     print(f'{t}: {len(tr)} entries translated, verified')
     return new
 
+def load(t):
+    """[(idx, key, en, tr)] for a started target, in input order; tr is None where not translated yet."""
+    rows = []
+    for n in batch_names(t):
+        p = f'{tdir(t)}/out/{n}'; out = json.load(open(p)) if os.path.exists(p) else {}
+        rows += [(e['idx'], e['key'] or '', e['en'] or e.get('fr', ''), out.get(str(e['idx']))) for e in json.load(open(f'{tdir(t)}/in/{n}'))]
+    return rows
+
+REF = re.compile(r'\[\[(c?s):([^\]]+)\]\]')
+
+def screens(t, dest=None):
+    """The game joins texts at runtime: [[s:key]] inserts another text, [[cs:key]] inserts it only under a
+    condition. Print each text with those pieces filled in, so a sentence is judged as the player reads it."""
+    rows = load(t); bykey = {}
+    for i, k, en, tr in rows: bykey.setdefault(k, (en, tr))
+    def expand(s, lang, depth=0):
+        if s is None: return '(not translated)'
+        def one(m):
+            kind, key = m.groups()
+            if key not in bykey or depth > 5: return m.group(0)
+            inner = expand(bykey[key][lang], lang, depth + 1)
+            return f'⟦{inner}⟧' if kind == 's' else f'⟦if: {inner}⟧'
+        return REF.sub(one, s)
+    lines = []
+    for i, k, en, tr in sorted(rows, key=lambda r: r[1]):
+        lines += [f'#{i} {k}', 'EN: ' + expand(en, 0), 'TR: ' + expand(tr, 1), '']
+    txt = '\n'.join(lines)
+    if dest: open(dest, 'w').write(txt); print(f'{t}: {len(rows)} texts written to {dest} (⟦…⟧ = inserted piece, ⟦if: …⟧ = conditional)')
+    else: print(txt)
+
 def discover():
     """Add game text files not yet in targets.json (scenarios and item tables of newly downloaded boxes)."""
     known = {c['hash'] for c in TARGETS.values()}; added = []
@@ -250,4 +281,5 @@ if __name__ == '__main__':
     elif cmd == 'discover': discover()
     elif cmd == 'check': check(args[0], args[1])
     elif cmd == 'apply': apply(args)
+    elif cmd == 'screens': screens(args[0], args[1] if len(args) > 1 else None)
     else: sys.exit(__doc__)

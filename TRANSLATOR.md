@@ -11,6 +11,7 @@ You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.
 - `targets/<target>/in/batch-NNN.json`: input, a list of `{idx, key, en}`. Translate `en`. The French is deliberately left out; it appears as `fr` only in the rare case below.
 - `targets/<target>/out/batch-NNN.json`: your output, `{"<idx>": "<turkish>"}` covering every idx in the input.
 - `targets/<target>/seed.json` (if present): earlier translations the user approved. If an idx in your batch is there, use it verbatim.
+- `python3 -I tool.py screens <target> /tmp/<target>-screens.txt`: every text with the pieces the game joins at runtime filled in (`[[s:key]]` → ⟦…⟧). Many short texts are pieces of a larger screen; look them up here so you know who the subject is on the screen, and whether the text around a piece already names it.
 - `reference/Nature-of-the-Beast-TR.md`: the style the user likes. Read it once to calibrate tone, and skim the latest finished `out/` batch too.
 
 ## Per batch
