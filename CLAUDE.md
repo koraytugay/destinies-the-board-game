@@ -2,6 +2,16 @@
 
 The user is translating the Destinies board game app into Turkish. There are two copies on this Mac: the App Store version (`/Applications/Destinies.app`) and the Steam version. Both store identical text files under different folders (`GAMES` in tool.py). `apply` writes to every copy that has the file and backs up each one as `game-before-apply.<copy>.bin`. `discover` and `setup` read from either copy. **Source = English, target = the French slot.** The game has no Turkish, so the Turkish is written into each text's French value, and the game is played with its language set to French. French is never the translation source. The goal is eventually **all scenarios**, done gradually.
 
+## What matters to the user
+This is for personal use only: the user wants to play in their native language, immersed in the story. Priorities, in order:
+1. **Correct meaning**: faithful to the English.
+2. **Consistency**: characters, places, items and terms named the same way everywhere (GLOSSARY.md).
+3. **As few mistakes as possible**: natural, error-free Turkish.
+
+Credits, legal or marketing text and similar details don't matter; leave them as they are.
+
+**Quality process per scenario:** translate (Opus) → proofread the Turkish only (Opus) → fidelity check against the English (Opus) → user approves → apply. The review prompts are in `review/PROMPTS.md`; the outputs for Nature of the Beast are in `review/`.
+
 ## Start here
 1. Run `python3 -I tool.py status`. It shows each target (menus, items, each scenario), its batches done/total, and the next batch. It also rewrites the status block in PROGRESS.md.
 2. Read the end of `PROGRESS.md` to see what happened last.

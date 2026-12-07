@@ -1,5 +1,5 @@
 {
- "571": "« Bana gümüş lazım, maden olanından! Bu civarda mutlaka bulursun! »",
+ "571": "« Bana gümüş lazım! Bu civarda mutlaka bulursun! »",
  "572": "Sandıklar sağlam ve sıkıca kapatılmış. Ne yapsan açamıyorsun.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]",
  "573": "Dua etmeye çalışıyorsun, ama azizlerin heykellerinin soğuk bakışları altında korku boğazını sıkıyor; sanki yargılanmış ve layık görülmemişsin gibi. [[s:finale.N.Silver.1.fear]]",
  "574": "Kuzey: Konak'a. Batı: kasabaya. Biri tabelaya rengârenk bir atkı bağlamış; güneyi gösteriyor. Tuhaf.",
@@ -30,7 +30,7 @@
  "611": "Kral kendini eğlenceye kaptırmış. Ona yaklaşıp dileklerini anlatmayı başaramıyorsun.",
  "613": "[[s:finale.N.Silver.3.bait]]\n[[s:finale.N.Silver.3.known]]\nSana sonsuzluk gibi gelen uzun bir süre geçiyor, ama hiçbir şey olmuyor. Fısıltılar alaycı kahkahalara dönüşüyor. Utancını yutup Canavar'a yeniden sesleniyorsun.\n[[s:finale.N.Silver.3.sighting]]",
  "614": "Can yoldaşın, şan şeref uğruna kurban edilmiş, ölü yatıyor. [[s:finale.N.Silver.3.blood]]\n[[s:finale.N.Silver.3.sighting]]\n\n[[s:lose.last-scanned]]",
- "615": "[[cs:poi.king.quest]] « Ama önce kendini kanıtlaman gerekecek! » diyor, yine gülümseyerek. « Dediğin gibiyse, Canavar'ın karşısına çıkacak hem güce hem yürekliliğe sahip olmalısın. Gözlerinin içine bak. Ve orada ne gördüğünü bana anlat. O zaman sana yardım ederim. »",
+ "615": "[[cs:poi.king.quest]] « Ama önce kendini kanıtlaman gerekecek! » diyor, yine gülümseyerek. « Dediğin gibiyse, Canavar'ın karşısına çıkacak hem güce hem yürekliliğe sahip olmalısın. Onu bul. Gözlerinin içine bak. Ve orada ne gördüğünü bana anlat. O zaman sana yardım ederim. »",
  "618": "Başka kan kaynağın olmadığı için kendi kanını kullanmak zorundasın. Gerginlikten kesiği fazla derin açıyorsun; acı zihnini bulandırıyor, bedenini zayıf düşürüyor. Bu senin sonun mu olacak?\n[[s:finale.N.Silver.3.blood]]\n[[s:finale.N.Silver.3.sighting]]\n\n[[s:lose.power.2]]",
  "619": "« Bak ne diyeceğim, » diyor sonunda, « bence bu yaşlı adamın bir av daha çıkaracak gücü var. Sana yardım edeceğim. »\n\n[[s:progress.Recruit]]\n[[s:lose.last-scanned]]",
  "620": "Efsaneler doğruymuş! Sıradan silahın Canavar'ın postunu güç bela deliyor; akıtmak istediğin kanın bedelini kendi kanınla ödüyorsun.\n[[s:finale.N.Silver.4.leap]]\n\n[[s:lose.power.3]]\n[[s:lose.dexterity.1]]",

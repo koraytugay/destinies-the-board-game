@@ -1,0 +1,308 @@
+[
+ {
+  "target": "menu",
+  "idx": 11,
+  "severity": "minor",
+  "en": "An ancient power stirs in its sleep. Shadows grow darker. Monsters prowl the once safe paths.",
+  "old": "Korkunç bir güce sahip kadim bir varlık uykusunda kıpırdanıyor. Karanlık yayılıyor, bir zamanlar güvenli olan patikalarda artık canavarlar kol geziyor.",
+  "new": "Kadim bir güç uykusunda kıpırdanıyor. Gölgeler koyulaşıyor; bir zamanlar güvenli olan patikalarda artık canavarlar kol geziyor.",
+  "why": "Followed the French: adds 'a being of terrible power'; EN is 'an ancient power stirs. Shadows grow darker.'"
+ },
+ {
+  "target": "menu",
+  "idx": 35,
+  "severity": "minor",
+  "en": "Please consider rating Destinies on BoardGameGeek.\nRatings help us massively and we always want your feedback!",
+  "old": "Destinies'i BoardGameGeek'te puanlamayı unutma.\nPuanların ve görüşlerin bize çok büyük destek oluyor!",
+  "new": "Lütfen Destinies'i BoardGameGeek'te puanlamayı düşün.\nPuanlar bize çok büyük destek oluyor; görüşlerini de her zaman duymak isteriz!",
+  "why": "'Please consider' became 'don't forget' (pushier), and 'we always want your feedback' was dropped."
+ },
+ {
+  "target": "menu",
+  "idx": 42,
+  "severity": "minor",
+  "en": "The island of Mont-Saint-Michel has always been an extraordinary place, but the number of miraculous events occurring here in recent days exceeds anything in the history of Christendom. What force really lies behind these events?",
+  "old": "Mont-Saint-Michel adası her zaman olağanüstü bir yer olmuştur; ama son günlerde burada yaşanan olağanüstü olayların sayısı, Hristiyan âleminin tarihinde görülmüş her şeyi aşıyor. Bu şüpheli mucizelerin ardında gerçekte hangi güç yatıyor?",
+  "new": "Mont-Saint-Michel adası her zaman olağanüstü bir yer olmuştur; ama son günlerde burada yaşanan mucizevi olayların sayısı, Hristiyan âleminin tarihinde görülmüş her şeyi aşıyor. Bu olayların ardında gerçekte hangi güç yatıyor?",
+  "why": "'Miraculous events' weakened to 'extraordinary', and 'suspicious miracles' adds a judgement that is not in the EN."
+ },
+ {
+  "target": "menu",
+  "idx": 82,
+  "severity": "minor",
+  "en": "The year is 1390, and the Barbary Crusade is about to start. Join it and sail across the Mediterranean Sea together with the crusader forces. The unknown Saracens' coast awaits you, and who knows how much further this adventure will take you?",
+  "old": "Yıl 1390; Berberi Haçlı Seferi başlamak üzere. Akdeniz'i aşıp haçlı ordusuna katıl. Gizemli Sarazen kıyıları seni bekliyor... Bu macera seni nerelere sürükleyecek, kim bilir?",
+  "new": "Yıl 1390; Berberi Haçlı Seferi başlamak üzere. Sen de sefere katıl ve haçlı ordusuyla birlikte Akdeniz'i aş. Gizemli Sarazen kıyıları seni bekliyor... Bu macera seni nerelere sürükleyecek, kim bilir?",
+  "why": "Followed the French: EN says to join the crusade and sail WITH the crusader forces, not to cross the sea and then join them."
+ },
+ {
+  "target": "menu",
+  "idx": 127,
+  "severity": "major",
+  "en": "[header]ENGLISH VERSION[/header]\n\n[header]Editing[/header]\nRuss Williams\nBree Goldman\n\n[header]Voice-overs[/header]\nTim Wells",
+  "old": "[header]FRANSIZCA SÜRÜM[/header]\nPhilippe Pinon\nSélène Meynier\nSiegfried Würtz\nSéranne Piazzi\n\n[header]Seslendirme[/header]\nWilliam Le Moing",
+  "new": "[header]İNGİLİZCE SÜRÜM[/header]\n\n[header]Düzenleme[/header]\nRuss Williams\nBree Goldman\n\n[header]Seslendirme[/header]\nTim Wells",
+  "why": "Copied the French localisation credits (other names). EN credits the English editors and voice actor. (Turkish translator credits could go here instead, but that needs a separate decision.)"
+ },
+ {
+  "target": "menu",
+  "idx": 163,
+  "severity": "minor",
+  "en": "Network error. Failed getting scenario download manifest.",
+  "old": "Ağ hatası.",
+  "new": "Ağ hatası. Senaryo indirme bilgileri alınamadı.",
+  "why": "Followed the French: the second sentence ('Failed getting scenario download manifest') is missing."
+ },
+ {
+  "target": "menu",
+  "idx": 164,
+  "severity": "minor",
+  "en": "It looks like you denied the app permission to access your camera. Therefore, the game cannot work properly, and you can't play! \n \nTo fix it, please go to your device settings, find the \"Destinies\" app, and change its permission. Or reinstall the app to be prompted with the permission message again.",
+  "old": "Görünüşe göre kameraya erişim iznini reddettin. Bu yüzden kamera çalışmıyor... ve oynayamıyorsun!\n \nSorunu çözmek için cihazının ayarlarına git, Destinies uygulamasını bul ve izinlerini değiştir. Ya da izin isteğinin yeniden karşına çıkması için uygulamayı yeniden yükle.",
+  "new": "Görünüşe göre kameraya erişim iznini reddettin. Bu yüzden oyun düzgün çalışamıyor... ve oynayamıyorsun!\n \nSorunu çözmek için cihazının ayarlarına git, Destinies uygulamasını bul ve izinlerini değiştir. Ya da izin isteğinin yeniden karşına çıkması için uygulamayı yeniden yükle.",
+  "why": "Followed the French: EN says the game cannot work properly, not the camera."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 101,
+  "severity": "minor",
+  "en": "You close your eyes and take a deep breath. Everything you've done has led you to this place. With power flowing through your veins, your purpose is clear. You are ready to commune with the old gods.",
+  "old": "Gözlerini kapayıp derin bir nefes alıyorsun. Yaptığın her şey seni buraya getirdi. Damarlarında akan bu güçle amacın apaçık. Eski tanrılarla bir olmaya hazırsın.",
+  "new": "Gözlerini kapayıp derin bir nefes alıyorsun. Yaptığın her şey seni buraya getirdi. Damarlarında akan bu güçle amacın apaçık. Eski tanrılarla ruhen buluşmaya hazırsın.",
+  "why": "'Commune with' means to be in spiritual contact with. 'Bir olmak' means to merge into one."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 117,
+  "severity": "minor",
+  "en": "You speak of heroic deeds with such fervor that many wonder how anyone could have thought you a coward. Men cheer, ready to face what comes.",
+  "old": "Kahramanlıklardan öyle bir coşkuyla söz ediyorsun ki birilerinin seni bir zamanlar nasıl korkak sanabildiğine sen bile şaşıyorsun. Adamlar heyecanla bağırıyor, ne gelirse göğüslemeye hazır.",
+  "new": "Kahramanlıklardan öyle bir coşkuyla söz ediyorsun ki birilerinin seni bir zamanlar nasıl korkak sanabildiğine pek çok kişi şaşıyor. Adamlar heyecanla bağırıyor, ne gelirse göğüslemeye hazır.",
+  "why": "Wrong subject (followed the French): in EN, MANY people wonder, not the player."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 149,
+  "severity": "major",
+  "en": "The earth claims another ritual object. Now you must cast the spell in the Dark Woods!",
+  "old": "Toprak bir ritüel eşyası daha istiyor. Şimdi büyüyü Karanlık Orman'da yapmalısın!",
+  "new": "Toprak bir ritüel eşyasını daha aldı. Şimdi büyüyü Karanlık Orman'da yapmalısın!",
+  "why": "'Claims' means took (the item was just buried). 'İstiyor' (wants another) contradicts 'now cast the spell' and progress.H.Ritual.3, so players may think they need a third item. The French is wrong here too."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 218,
+  "severity": "minor",
+  "en": "\"No one has seen the Mayor since the Beast showed up. He's a rich man; maybe check his house? It's across from the Smith.\"",
+  "old": "« Canavar ortaya çıktığından beri Belediye Başkanı'nı gören olmadı. Belki evine bir bakmak gerekir? Demirci'nin tam karşısında. »",
+  "new": "« Canavar ortaya çıktığından beri Belediye Başkanı'nı gören olmadı. Varlıklı bir adamdır; belki evine bir bakmak gerekir? Demirci'nin tam karşısında. »",
+  "why": "Followed the French: drops the 'He's a rich man' hint."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 341,
+  "severity": "minor",
+  "en": "Again, you put the greatest care into your spell. There is much you don't know about sorceries such as these, but you've been warned that mistakes may be deadly. The darkness is like pitch seeping from the dead trees.",
+  "old": "Büyüne yine bütün özenini veriyorsun. Bu tür büyücülüğe dair bilmediğin öyle çok şey var ki... Ama her hatanın ölümcül, hatta daha beter olabileceğini biliyorsun. Karanlık, kurumuş ağaçlardan zift gibi sızıyor.",
+  "new": "Büyüne yine bütün özenini veriyorsun. Bu tür büyücülüğe dair bilmediğin öyle çok şey var ki... Ama hataların ölümcül olabileceği konusunda uyarıldın. Karanlık, kurumuş ağaçlardan zift gibi sızıyor.",
+  "why": "Followed the French: 'or even worse' is added. EN: 'you've been warned that mistakes may be deadly'."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 382,
+  "severity": "minor",
+  "en": "Its fur is matted with blood.",
+  "old": "Kürkü öyle kana bulanmış ki üstüne koyu kızıl ikinci bir post geçirilmiş sanki.",
+  "new": "Kürkü kana bulanmış.",
+  "why": "Followed the French: an image of a second dark-red pelt is added. EN is only 'Its fur is matted with blood.'"
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 464,
+  "severity": "minor",
+  "en": "One voice leads the prayer, but everyone joins in. Some pray to God in Heaven, some to the powers ruling this place. Others still you can't hear, but it doesn't matter.",
+  "old": "Duaya bir ses önderlik ediyor, ama herkes ona katılıyor. Kimileri gökteki Tanrı'ya, kimileri bu yere hükmeden güçlere dua ediyor. Kimilerinin sesi çıkmıyor, ama bunun bir önemi yok.",
+  "new": "Duaya bir ses önderlik ediyor, ama herkes ona katılıyor. Kimileri gökteki Tanrı'ya, kimileri bu yere hükmeden güçlere dua ediyor. Kimilerinin kime dua ettiğini duyamıyorsun, ama bunun bir önemi yok.",
+  "why": "Followed the French ('others stay silent'). EN: you can't hear what the others pray to."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 503,
+  "severity": "minor",
+  "en": "You set up a simple trap, and after about an hour of waiting, you hear a fox wailing. You run to the trap and quickly dispatch the animal. The Poor Farmer rejoices.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
+  "old": "Basit bir tuzak kuruyorsun; yarım saat kadar sonra bir tilkinin acı acı ciyakladığını duyuyorsun. Tuzağa koşup hayvanın işini çabucak bitiriyorsun. Yoksul Çiftçi memnun.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
+  "new": "Basit bir tuzak kuruyorsun; bir saat kadar beklemenin ardından bir tilkinin acı acı ciyakladığını duyuyorsun. Tuzağa koşup hayvanın işini çabucak bitiriyorsun. Yoksul Çiftçi memnun.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
+  "why": "Number changed (followed the French): EN says about an hour, not half an hour."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 547,
+  "severity": "minor",
+  "en": "He is so short that the snow almost reaches his waist, and his bulk makes it difficult for him to move through the thick snow. You attempt to clear a path for him, but progress is very slow. Soon you must both rest.",
+  "old": "O kadar kısa boylu ki kar neredeyse göğsüne geliyor; tombulluğu da derin karda attığı her adımı zorlaştırıyor. Ona bir yol açmaya çalışıyorsun, ama iş uzun ve meşakkatli. Çok geçmeden ikiniz de soluklanmak zorunda kalıyorsunuz.",
+  "new": "O kadar kısa boylu ki kar neredeyse beline geliyor; tombulluğu da derin karda attığı her adımı zorlaştırıyor. Ona bir yol açmaya çalışıyorsun, ama iş uzun ve meşakkatli. Çok geçmeden ikiniz de soluklanmak zorunda kalıyorsunuz.",
+  "why": "Followed the French: EN says waist, not chest."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 565,
+  "severity": "minor",
+  "en": "The snow is bloodied and trampled. You have no idea what you're looking at, but it's certain that something gruesome happened here. Was it the Beast?",
+  "old": "Kar çiğnenmiş, kana bulanmış. Ne aradığın hakkında en ufak bir fikrin yok, ama burada korkunç bir şey yaşandığı apaçık. Bu... Canavar mıydı?",
+  "new": "Kar çiğnenmiş, kana bulanmış. Neye baktığın hakkında en ufak bir fikrin yok, ama burada korkunç bir şey yaşandığı apaçık. Bu... Canavar mıydı?",
+  "why": "EN says 'what you're looking at' (the scene), not 'what you're looking for'."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 571,
+  "severity": "minor",
+  "en": "\"I need silver! You can certainly find some around!\"",
+  "old": "« Bana gümüş lazım, maden olanından! Bu civarda mutlaka bulursun! »",
+  "new": "« Bana gümüş lazım! Bu civarda mutlaka bulursun! »",
+  "why": "Followed the French: 'the metal kind' only makes sense because French 'argent' means both money and silver. It is not in EN and is odd in Turkish."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 615,
+  "severity": "minor",
+  "en": "[[cs:poi.king.quest]] \"But first you must prove yourself.\" He smiles again. \"If it is as you say, you must have both strength and courage to face the Beast. Find it. Look it in the eye. Tell me what you saw. Then you will have my help.\"",
+  "old": "[[cs:poi.king.quest]] « Ama önce kendini kanıtlaman gerekecek! » diyor, yine gülümseyerek. « Dediğin gibiyse, Canavar'ın karşısına çıkacak hem güce hem yürekliliğe sahip olmalısın. Gözlerinin içine bak. Ve orada ne gördüğünü bana anlat. O zaman sana yardım ederim. »",
+  "new": "[[cs:poi.king.quest]] « Ama önce kendini kanıtlaman gerekecek! » diyor, yine gülümseyerek. « Dediğin gibiyse, Canavar'ın karşısına çıkacak hem güce hem yürekliliğe sahip olmalısın. Onu bul. Gözlerinin içine bak. Ve orada ne gördüğünü bana anlat. O zaman sana yardım ederim. »",
+  "why": "Followed the French: 'Find it.' is missing from the King's quest instructions."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 953,
+  "severity": "minor",
+  "en": "You close your eyes, touching the icy rock, feeling the traces of ages on it. There's a darkness in this place, brought here by a vile ritual, disrupting your meditation. Glimpses of visions cross your mind. Rats feast, scythe and sword rise. Flames consume all. You understand nothing but the terror.\nYou leave in a hurry, with a lingering feeling there's more to be seen here.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]\n[[s:lose.dice.all]]",
+  "old": "Gözlerini kapayıp buz gibi kayaya dokunuyorsun; parmaklarının altında çağların izlerini hissediyorsun. Uğursuz bir ayinin getirdiği karanlık bir güç bu yere musallat olmuş, tefekkürünü bölüyor. Zihninden kırık dökük görüntüler geçiyor. Fareler ziyafet çekiyor, tırpan ve kılıç havaya kalkıyor. Alevler her şeyi yutuyor. Dehşetten başka hiçbir şey anlamıyorsun; her yerde, durmadan dehşet...\nBurada görülecek başka şeyler de olduğu hissinden kurtulamadan aceleyle oradan ayrılıyorsun.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]\n[[s:lose.dice.all]]",
+  "new": "Gözlerini kapayıp buz gibi kayaya dokunuyorsun; parmaklarının altında çağların izlerini hissediyorsun. Uğursuz bir ayinin getirdiği karanlık bir güç bu yere musallat olmuş, tefekkürünü bölüyor. Zihninden kırık dökük görüntüler geçiyor. Fareler ziyafet çekiyor, tırpan ve kılıç havaya kalkıyor. Alevler her şeyi yutuyor. Dehşetten başka hiçbir şey anlamıyorsun.\nBurada görülecek başka şeyler de olduğu hissinden kurtulamadan aceleyle oradan ayrılıyorsun.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]\n[[s:lose.dice.all]]",
+  "why": "Followed the French: '...everywhere, unceasingly' is not in EN."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 981,
+  "severity": "minor",
+  "en": "\"Husband of a witch, son of a witch, nothing good could have come from this,\" some say about the missing Mayor. Others claim the Sorceress summoned the Beast to kill him as she hid in the Dark Woods.",
+  "old": "« Cadının kocası, cadının oğlu; bundan hayır çıkmazdı zaten, » diyorlar Belediye Başkanı'nın kayboluşu hakkında. Başka söylentilere göre ise Büyücü Kadın, Karanlık Orman'da saklanırken Canavar'ı çağırmış.",
+  "new": "« Cadının kocası, cadının oğlu; bundan hayır çıkmazdı zaten, » diyorlar Belediye Başkanı'nın kayboluşu hakkında. Başka söylentilere göre ise Büyücü Kadın, Karanlık Orman'da saklanırken onu öldürsün diye Canavar'ı çağırmış.",
+  "why": "Followed the French: drops the motive 'to kill him' (the Mayor)."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 982,
+  "severity": "minor",
+  "en": "Drawn by rumors of the monster, the Bishop himself arrives in town. He takes up residence in the Church, and it's said that he offers a reward to anyone who slays the wolves threatening the faithful. He believes them to be in league with the Beast.",
+  "old": "Canavar söylentilerinin peşinden Piskopos bizzat kasabaya geliyor. Kilise'ye yerleşiyor; dediklerine göre müminleri tehdit eden kurtları öldürene ödül verecekmiş. Kurtların Canavar'la aynı soydan olduğuna inanıyor.",
+  "new": "Canavar söylentilerinin peşinden Piskopos bizzat kasabaya geliyor. Kilise'ye yerleşiyor; dediklerine göre müminleri tehdit eden kurtları öldürene ödül verecekmiş. Kurtların Canavar'la iş birliği içinde olduğuna inanıyor.",
+  "why": "Followed the French ('same breed'). EN says the wolves are 'in league with' (allied with) the Beast."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1019,
+  "severity": "minor",
+  "en": "\"Blood still covers it. Maybe you'll be in need of blood.\"",
+  "old": "« Hâlâ kana bulanmış. Belki işine yarar. »",
+  "new": "« Hâlâ kana bulanmış. Belki kana ihtiyacın olur. »",
+  "why": "The hint 'you may need blood' (the item is a blood source) became a vague 'maybe it'll be useful'."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1036,
+  "severity": "minor",
+  "en": "\"Blood still covers it. Maybe you'll be in need of blood.\"",
+  "old": "« Üstü hâlâ kan içinde. Belki işine yarar. »",
+  "new": "« Üstü hâlâ kan içinde. Belki kana ihtiyacın olur. »",
+  "why": "Same as idx 1019: the hint that you may need blood is lost."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1136,
+  "severity": "minor",
+  "en": "All gasp in fear and disbelief; some try to run; some reach for weapons. Your words go unheard, at first, as the monster roars in panic, struggling to control its nature…\nYou take a step forward and reach out to it, repeating your words in a soothing voice. It bares its fangs…",
+  "old": "Herkes korku ve inanmazlıkla soluğunu tutuyor; kimileri kaçmaya çalışıyor, kimileri silahına uzanıyor. Canavar kendi doğasına hâkim olmaya çabalarken panik içinde kükrüyor; ilk başta kimse senin sözlerini duymuyor…\nBir adım öne çıkıp ona elini uzatıyorsun, sözlerini yatıştırıcı bir sesle tekrarlıyorsun. Pençelerini çıkarıyor…",
+  "new": "Herkes korku ve inanmazlıkla soluğunu tutuyor; kimileri kaçmaya çalışıyor, kimileri silahına uzanıyor. Canavar kendi doğasına hâkim olmaya çabalarken panik içinde kükrüyor; ilk başta kimse senin sözlerini duymuyor…\nBir adım öne çıkıp ona elini uzatıyorsun, sözlerini yatıştırıcı bir sesle tekrarlıyorsun. Dişlerini gösteriyor…",
+  "why": "Followed the French: EN says it bares its fangs, not its claws."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1137,
+  "severity": "minor",
+  "en": "In return, he tells you his story. He and his companion were transporting some valuable loot their noble masters sent back here from the war with the intention of donating it to the Church.\nThey were assailed by the monster just before reaching the Manor gates…",
+  "old": "Karşılığında sana hikâyesini anlatıyor. O ve yoldaşları, soylu efendilerinin savaşta topladığı değerli eşyaları Kilise'ye bağışlanmak üzere taşıyorlarmış.\nAma Konak'ın kapılarına varmadan hemen önce canavarın saldırısına uğramışlar…",
+  "new": "Karşılığında sana hikâyesini anlatıyor. O ve yoldaşı, soylu efendilerinin savaşta topladığı değerli eşyaları Kilise'ye bağışlanmak üzere taşıyorlarmış.\nAma Konak'ın kapılarına varmadan hemen önce canavarın saldırısına uğramışlar…",
+  "why": "Followed the French plural: EN has one companion, and the next line, 'my friend', tracks him."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1178,
+  "severity": "minor",
+  "en": "A quieter part of the camp. The Fortuneteller's wagon is treated with reverence. By the entrance, a few older women are performing a ceremony of some sort, blowing smoke over a talisman you don't recognize. One gives you a toothless smile as you enter the wagon. \"I feel I can help you,\" says the Fortuneteller, \"but you must tell me what you need.\"",
+  "old": "Kampın daha sakin bir köşesi. Falcı'nın arabasına büyük bir saygı gösteriliyor. Girişte yaşlı bir kadın bir tür tören yapıyor; tanımadığın bir tılsımın üstüne duman üflüyor. Sen arabaya girerken sana dişsiz bir gülümsemeyle bakıyor. « Sana yardım edebileceğimi hissediyorum, » diye söze başlıyor Falcı, « ama neye ihtiyacın olduğunu bana söylemelisin. »",
+  "new": "Kampın daha sakin bir köşesi. Falcı'nın arabasına büyük bir saygı gösteriliyor. Girişte birkaç yaşlı kadın bir tür tören yapıyor; tanımadığın bir tılsımın üstüne duman üflüyorlar. Sen arabaya girerken içlerinden biri sana dişsiz bir gülümsemeyle bakıyor. « Sana yardım edebileceğimi hissediyorum, » diye söze başlıyor Falcı, « ama neye ihtiyacın olduğunu bana söylemelisin. »",
+  "why": "Followed the French: EN has a few older women, one of whom smiles. TR has a single woman."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1236,
+  "severity": "minor",
+  "en": "It is done! By all gods and demons, it's finally done!\nLong have you watched your friend and mentor suffer by the side of this man, who no one else saw for the brute he was. The punishment is just. He got what he deserved.",
+  "old": "Bitti! Bütün tanrılar ve iblisler adına, sonunda bitti!\nDostunun ve akıl hocanın, gerçekte ne kadar vahşi biri olduğunu kimsenin fark etmediği –ya da görmek istemediği– bu adamın yanında acı çekişini uzun zamandır izliyordun. Ceza adil. Hak ettiğini buldu.",
+  "new": "Bitti! Bütün tanrılar ve iblisler adına, sonunda bitti!\nDostunun ve akıl hocanın, gerçekte ne kadar vahşi biri olduğunu kimsenin fark etmediği bu adamın yanında acı çekişini uzun zamandır izliyordun. Ceza adil. Hak ettiğini buldu.",
+  "why": " 'or did not want to see' was added from the French. It is not in EN."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1256,
+  "severity": "minor",
+  "en": "The mood in the Church is solemn. You all know that probably not all of you will survive the night. Still, they await your orders.",
+  "old": "Kilise'de ağır bir hava var. Hepinizin bu geceden sağ çıkamayacağını gayet iyi biliyorsunuz. Yine de herkes senin emirlerini bekliyor.",
+  "new": "Kilise'de ağır bir hava var. Muhtemelen bazılarınızın bu geceden sağ çıkamayacağını hepiniz biliyorsunuz. Yine de herkes senin emirlerini bekliyor.",
+  "why": "Followed the French: 'probably' is dropped, and the TR reads as 'none of you will survive'. EN: probably not all of you will survive."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1278,
+  "severity": "minor",
+  "en": "The ritual has reached its finale. The power is harnessed under your control. You are ready. Time to remind the cursed man who he really is.\nWill you be subtle, risking that he won't hear, or reckless, risking losing control over the magic you possess?",
+  "old": "Ritüel doruğuna ulaştı. Güç dizginlerini senin eline teslim etmiş. Her şey hazır. Lanetli adama gerçekte kim olduğunu hatırlatma vakti.\nİncelikle mi davranacaksın, duymaması pahasına; yoksa dolambaçsız mı, elindeki büyünün kontrolünü yitirme pahasına?",
+  "new": "Ritüel doruğuna ulaştı. Güç dizginlerini senin eline teslim etmiş. Her şey hazır. Lanetli adama gerçekte kim olduğunu hatırlatma vakti.\nİncelikle mi davranacaksın, duymaması pahasına; yoksa pervasızca mı, elindeki büyünün kontrolünü yitirme pahasına?",
+  "why": "EN 'reckless'; 'dolambaçsız' (straightforward, from the French 'sans ambages') loses the sense of risk."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1330,
+  "severity": "minor",
+  "en": "The Plowman shrieks, a piercing inhuman sound, and runs, moving in strange inhuman leaps, quickly disappearing from sight. Where he was, a few rats remain, but they, too, scatter. The grisly trophy he was holding lies in the snow. You shudder as you touch it.",
+  "old": "Sabancı tiz, insanlıkla hiç ilgisi olmayan bir çığlık atıyor, sonra yine hiçbir insani yanı olmayan tuhaf sıçrayışlarla koşmaya başlıyor ve kısa sürede gözden kayboluyor. Durduğu yerde yalnızca birkaç sıçan kalıyor; onlar da dört bir yana dağılıyor. Elinde tuttuğu o tüyler ürpertici ganimet karın üstüne düşmüş. Ona yaklaşırken ürperiyorsun.",
+  "new": "Sabancı tiz, insanlıkla hiç ilgisi olmayan bir çığlık atıyor, sonra yine hiçbir insani yanı olmayan tuhaf sıçrayışlarla koşmaya başlıyor ve kısa sürede gözden kayboluyor. Durduğu yerde yalnızca birkaç sıçan kalıyor; onlar da dört bir yana dağılıyor. Elinde tuttuğu o tüyler ürpertici ganimet karın üstüne düşmüş. Ona dokunurken ürperiyorsun.",
+  "why": "Followed the French: EN says you shudder as you TOUCH it."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1358,
+  "severity": "minor",
+  "en": "Again, the Stones whisper the words that must be said, as if the dead gods themselves are present at your gathering. The air grows warmer despite the winter's chill, and the moon bathes the scene in silver light.",
+  "old": "Taşlar, söylenmesi gereken sözleri bir kez daha fısıldıyor; sanki kadim tanrıların kendileri de toplantınızda hazır bulunuyor. Kışın soğuğuna rağmen hava ılıyor ve ay, sahneyi gümüşi bir ışıkla yıkıyor.",
+  "new": "Taşlar, söylenmesi gereken sözleri bir kez daha fısıldıyor; sanki ölü tanrıların kendileri de toplantınızda hazır bulunuyor. Kışın soğuğuna rağmen hava ılıyor ve ay, sahneyi gümüşi bir ışıkla yıkıyor.",
+  "why": "Followed the French: EN says 'dead gods', the scenario's motif (TR uses 'ölü tanrılar' elsewhere)."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1419,
+  "severity": "minor",
+  "en": "The Beast is gone. Where is it hiding?",
+  "old": "Canavar gitti mi? Nerede saklanıyor?",
+  "new": "Canavar gitti. Nerede saklanıyor?",
+  "why": "Followed the French: EN states that the Beast is gone. TR turns this into a question."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1422,
+  "severity": "minor",
+  "en": "Maybe the Sorceress didn't leave anything here that you could use?",
+  "old": "Büyücü Kadın burada işine yarayacak bir şey bırakmış olamaz mı?",
+  "new": "Belki de Büyücü Kadın burada işine yarayacak hiçbir şey bırakmamıştır?",
+  "why": "Sense reversed: EN suggests she may have left nothing useful. TR implies she surely left something."
+ }
+]
