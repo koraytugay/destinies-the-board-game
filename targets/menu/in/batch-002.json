@@ -237,8 +237,7 @@
  {
   "idx": 127,
   "key": "Credits.Text.Localization",
-  "en": "[header]ENGLISH VERSION[/header]\n\n[header]Editing[/header]\nRuss Williams\nBree Goldman\n\n[header]Voice-overs[/header]\nTim Wells",
-  "fr": "[header]VERSION FRANÇAISE[/header]\nPhilippe Pinon\nSélène Meynier\nSiegfried Würtz\nSéranne Piazzi\n\n[header]Doublage[/header]\nWilliam Le Moing"
+  "en": "[header]ENGLISH VERSION[/header]\n\n[header]Editing[/header]\nRuss Williams\nBree Goldman\n\n[header]Voice-overs[/header]\nTim Wells"
  },
  {
   "idx": 128,

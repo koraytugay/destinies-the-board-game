@@ -15,7 +15,7 @@ The user's rules for meaning, who/whose and natural Turkish live in **TRANSLATOR
 - Choices and buttons: short imperatives ("Ona yaklaş.", "Koş.", "Hancı'yı seç.").
 - Quotes: always « … » with a space inside, never straight "…" (`tool.py check` rejects straight quotes; only a quoted placeholder like "{0}" in menus is allowed).
 - Leave debug or internal labels ("n recruit", "w ritual", ".SOLO MANAGER") as they are, or translate them plainly. They don't show on screen.
-- Errata notes ("FRENCH ERRATA TEXT…"): translate faithfully.
+- Screens only the French edition shows ("FRENCH ERRATA TEXT…"): `[[empty]]` (the English game never shows them).
 
 ## Avoid (checked by `tool.py lint`)
 One line per variant that must not appear, as `` - `avoid` → `use` `` (matched case-insensitively, anywhere in the Turkish). Add one whenever the user settles between two wordings.

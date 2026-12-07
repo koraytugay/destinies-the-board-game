@@ -12,7 +12,7 @@ French is never a source. All binary work lives here; translators only write JSO
   python3 -I tool.py changes <target> [rev]   # texts changed since git rev (default HEAD): EN, old, new on its full screen
 
 Per target (targets/<target>/):  original.bin  untouched French game file (never edit)
-                                 in/batch-NNN.json   [{idx,key,en[,fr]}]  input (never edit); fr only for French-only entries
+                                 in/batch-NNN.json   [{idx,key,en}]  input (never edit)
                                  out/batch-NNN.json  {idx: turkish}     translator output
                                  seed.json           optional {idx: turkish} preferred earlier translations
                                  game-before-apply.bin  game file as it was before the last apply
@@ -107,10 +107,6 @@ def set_fr(v, text):
 def worth_translating(fr):
     return bool(re.search(r'[A-Za-zÀ-ÿ]', PH.sub('', fr)))
 
-def french_only(en):
-    # the real text exists only in French: empty/label English, or a note about the French edition
-    return not worth_translating(en) or 'ERRATA' in en.upper() or 'FRENCH' in en.upper()
-
 def batch_names(t):
     return sorted(os.path.basename(p) for p in glob.glob(f'{tdir(t)}/in/batch-*.json'))
 
@@ -125,14 +121,13 @@ def setup(t):
     todo = []
     for i, (f, w, v) in enumerate(ents):
         L = langs(v) if w == 2 else None
-        # select by the English (the source); 'fr' must exist only because that is the field we overwrite
-        if L and 'fr' in L[1] and (worth_translating(L[1].get('en', '')) or worth_translating(L[1]['fr'])):
+        # select by the English only (the game we reproduce); 'fr' must exist only because that is the field we overwrite
+        if L and 'fr' in L[1] and worth_translating(L[1].get('en', '')):
             todo.append({'idx': i, 'key': L[0], 'en': L[1].get('en', ''), 'fr': L[1]['fr']})
     if any(re.search('[ıİşŞğĞ]', e['fr']) for e in todo):
         sys.exit(f'{t}: game file already contains Turkish, not an untouched original')
-    # translators see only the English: the French drifts from it and pulled earlier translations off
-    for e in todo:
-        if not french_only(e['en']): del e['fr']
+    # translators see only the English. French is never a source: it is only the field we overwrite.
+    for e in todo: del e['fr']
     os.makedirs(f'{tdir(t)}/in'); os.makedirs(f'{tdir(t)}/out')
     open(f'{tdir(t)}/original.bin', 'wb').write(blob)
     # batch by key (natural number order), so a scene's texts reach the translator together, not in file order
@@ -140,7 +135,7 @@ def setup(t):
     todo.sort(key=lambda e: (nat(e['key']), e['idx']))
     batches, cur, size = [], [], 0
     for e in todo:
-        n = len(e.get('fr') or e['en'])
+        n = len(e['en'])
         if cur and (size + n > MAX_CHARS or len(cur) >= MAX_ENTRIES):
             batches.append(cur); cur, size = [], 0
         cur.append(e); size += n
@@ -159,11 +154,11 @@ def check(t, name, quiet=False):
         s = out.get(str(e['idx']))
         if s is None: errs.append(f"idx {e['idx']} ({e['key']}): not translated"); continue
         got = sorted(PH.findall(s))
-        if got not in (sorted(PH.findall(e['en'])), sorted(PH.findall(e.get('fr', '')))):  # source is en; fr only for French-only entries
+        if got != sorted(PH.findall(e['en'])) and s != '[[empty]]':  # [[empty]] = the game's blank text (French-only screens)
             errs.append(f"idx {e['idx']} ({e['key']}): placeholders {sorted(PH.findall(e['en']))} -> {got}")
         if '"' in re.sub(r'"\{\d+\}"', '', s):  # spoken lines use « … » (GLOSSARY.md → Style)
             errs.append(f"idx {e['idx']} ({e['key']}): straight quotes \"…\"; use « … »")
-        src = e['en'] or e.get('fr', '')
+        src = e['en']
         if re.search(r'\n[ \t]', s) and not re.search(r'\n[ \t]', src):
             errs.append(f"idx {e['idx']} ({e['key']}): line starts with a space (the source has none)")
     extra = set(out) - {str(e['idx']) for e in inp}
@@ -216,7 +211,7 @@ def load(t):
     rows = []
     for n in batch_names(t):
         p = f'{tdir(t)}/out/{n}'; out = json.load(open(p)) if os.path.exists(p) else {}
-        rows += [(e['idx'], e['key'] or '', e['en'] or e.get('fr', ''), out.get(str(e['idx']))) for e in json.load(open(f'{tdir(t)}/in/{n}'))]
+        rows += [(e['idx'], e['key'] or '', e['en'], out.get(str(e['idx']))) for e in json.load(open(f'{tdir(t)}/in/{n}'))]
     return rows
 
 REF = re.compile(r'\[\[(c?s):([^\]]+)\]\]')

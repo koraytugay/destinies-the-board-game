@@ -8,7 +8,7 @@ You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.
 
 ## Files (paths are relative to the repository root, where this file is)
 - `GLOSSARY.md`: read it fully first: names, terms, the Avoid list and the user's term decisions. Add new recurring terms under the right heading as you go.
-- `targets/<target>/in/batch-NNN.json`: input, a list of `{idx, key, en}`. Translate `en`. The French is deliberately left out; it appears as `fr` only in the rare case below.
+- `targets/<target>/in/batch-NNN.json`: input, a list of `{idx, key, en}`. Translate `en`. There is no French: it is only the slot the tool writes into.
 - `targets/<target>/out/batch-NNN.json`: your output, `{"<idx>": "<turkish>"}` covering every idx in the input.
 - `targets/<target>/seed.json` (if present): earlier translations the user approved. If an idx in your batch is there, use it verbatim.
 - `python3 -I tool.py screens <target> /tmp/<target>-screens.txt`: every text with the pieces the game joins at runtime filled in (`[[s:key]]` → ⟦…⟧). Many short texts are pieces of a larger screen; look them up here so you know who the subject is on the screen, and whether the text around a piece already names it.
@@ -57,7 +57,7 @@ These are the only rule list; GLOSSARY.md holds terms and names, review/PROMPTS.
 
 ### D. Form
 - Spoken lines always use « … », never straight "…" (`check` rejects them). Address the player as `sen`. Story text in literary present tense; endings (`ending.*`) in past tense.
-- Translate the **English**. The only exception is an entry whose `en` is empty, a debug label, or a note about the French edition ("FRENCH ERRATA TEXT FOR…"): it carries `fr`; translate that.
+- Translate the **English**, always. The game must behave as the English version does. If `en` is a label for a screen that only another language shows (e.g. "FRENCH ERRATA TEXT FOR…", a correction for the French printed cards; the English game never shows it), write exactly `[[empty]]`, the game's own blank text. Report any such entry.
 - Write correct Turkish with all its letters (ı İ ş ğ ç ö ü). The game renders them.
 - Keep every placeholder and markup tag exactly as written: `[[...]]` (including what's inside), `<...>`, `{0}`, `[small]…[/small]`, `[tech]`, `[header]`. You may move them within the sentence. Keep line breaks (`\n`) where the English has them, with no leading spaces.
 - A `[[...]]` tag can stand for a word the game inserts. Phrase the sentence so it needs no case suffix on the tag ("Kazan: [[i:pip_gain]]", "[[last-scanned:item]] eşyasını at").
