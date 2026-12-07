@@ -10,13 +10,13 @@ This is for personal use only: the user wants to play in their native language, 
 
 Credits, legal or marketing text and similar details don't matter; leave them as they are.
 
-**Quality process per scenario:** translate (Opus) → proofread the Turkish only (Opus) → fidelity check against the English (Opus) → user approves → apply. The review prompts are in `review/PROMPTS.md`.
+**Quality process per scenario:** translate (Opus) → proofread the Turkish only (Opus) → fidelity check against the English (Opus) → story read-through, read-only (Opus, prompt 4) → user approves → apply. The review prompts are in `review/PROMPTS.md`.
 
 ## Where we left off (2026-12-06)
 **Done and in both games (App Store + Steam):** menus, core item names and **Nature of the Beast**. The user plays it and is happy with it.
 - Translated by Opus (from the French, before the English-source decision), then 5 review passes (proofread, second proofread, fidelity vs English, long-text fidelity, spot check). The last passes found only small slips, so it has reached diminishing returns. Fix anything the user reports from play directly in `out/`, then apply.
 
-**Next, when the user returns:** translate the next scenario, from the English, using the full process (translate → proofread → fidelity → long-text fidelity → user approves → apply). Suggested order: smallest first.
+**Next, when the user returns:** translate the next scenario, from the English, using the full process (translate → proofread → fidelity → long-text fidelity → story read-through → user approves → apply). Suggested order: smallest first.
 
 | Scenario | English words | Est. usage* | Est. time |
 |---|---|---|---|

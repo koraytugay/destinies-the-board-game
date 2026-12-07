@@ -32,3 +32,79 @@ Show the user the counts and the main findings. Once they approve, write each `n
 
 ## Optional 3. Second proofread
 Run prompt 1 again on the fixed text, telling the reviewer that the earlier review files exist and those fixes must not be reverted. For Nature of the Beast: first proofread 106 fixes, second proofread 50, fidelity check 34 (credits left as they are), then a second fidelity check of the long texts (English 200+ chars, sentence by sentence) 17, plus 2 from a manual spot check of 20 random lines. The long-text check is worth repeating for every scenario, since endings and place texts matter most for immersion.
+
+## 4. Story read-through (read-only, last pass before the user approves)
+Checks that the whole story makes sense as a Turkish reader follows it, above all who does what to whom. The agent changes nothing and only reports; the user decides which findings to fix. Replace `<target>` and `<title>`, and start the agent in the repository root.
+
+```text
+You are reviewing the Turkish translation of one scenario of the board game app Destinies
+(scenario: <title>, target: <target>). This is a READ-ONLY review. Do not edit, create or
+delete any file in this repository, do not run `tool.py setup` or `tool.py apply`, and do not
+commit. You may write scratch files only under /tmp (or your scratch directory).
+
+Background: the source text is English. The Turkish was translated from it and is stored in
+the game's French slot. Ignore the French text, except for entries whose English is empty or a
+label like "FRENCH ERRATA TEXT…": there the French is the real source.
+
+1. Read GLOSSARY.md (names, terms, style and the user's decisions) and CLAUDE.md for context.
+
+2. Build a side-by-side dump of the whole scenario, sorted by key so that each place,
+   conversation and finale step reads in sequence:
+
+   python3 -I -c "
+   import json,glob
+   T='targets/<target>'; rows=[]
+   for p in sorted(glob.glob(T+'/in/*.json')):
+       out=json.load(open(p.replace('/in/','/out/')))
+       for e in json.load(open(p)): rows.append((e['key'] or '',e['idx'],e['en'],out[str(e['idx'])]))
+   rows.sort()
+   f=open('/tmp/<target>-dump.txt','w')
+   for k,i,en,tr in rows: f.write(f'#{i} {k}\nEN: {en}\nTR: {tr}\n')
+   "
+
+3. Read the ENTIRE dump, every line, in parts if needed. Don't sample. Read it as a Turkish
+   reader would, following the story: places, dialogue, each character's path, each finale
+   from step 1 to the last step, and every ending. Use the English to settle any doubt.
+
+4. Look for, in this order of importance:
+   a. Role reversals: who does what to whom. Killer and victim, speaker and listener, giver and
+      receiver, forgiver and forgiven swapped. Example of the kind of error that matters most:
+      English "as I was killing you" translated as "as I was dying".
+   b. Ambiguous "who/whose". Turkish drops pronouns, and some possessives can be read two ways
+      ("gözlerinde" = in your eyes, or in its eyes?). When a sentence has two people or
+      creatures, it must be explicit ("senin gözlerinde"). Also active/passive pairs that flip
+      the role (bağışlama = forgiving, bağışlanma = being forgiven).
+   c. Wrong person: the player is always "sen". Flag the player's own action written in third
+      person (e.g. "-yor … -yorsun" chains) and pronouns pointing to the wrong person.
+   d. Sequence and logic: a line that contradicts what came just before or after it (something
+      collapses, then runs away), tense slips that change the order of events, a character
+      knowing something too early.
+   e. Consistency: characters, places, items and terms named the same way everywhere, matching
+      GLOSSARY.md, and relationships between characters staying the same across all paths and
+      endings.
+   f. Meaning changes against the English: added or dropped facts, negation flipped, wrong
+      numbers or conditions in [tech] rule text.
+   Don't report style preferences, glossary choices or credits/legal text. Report only what a
+   good editor would really change.
+
+5. Report back in two parts:
+
+   PART 1: SPOILER-FREE SUMMARY (the user has not finished the scenario):
+   - Does the story make sense to you as a whole? Are characters, places and relationships
+     consistent? One short paragraph, with no plot details.
+   - Counts: important / small / consistency findings.
+   - Each important finding in one line: idx, the type of slip (e.g. "forgiver vs forgiven",
+     "whose eyes"), and where it sits, only as vaguely as "a finale" or "a late scene".
+
+   PART 2: DETAILS (marked "SPOILERS BELOW"): for every finding, give
+   - idx and key
+   - the full English text
+   - the full current Turkish text
+   - what's wrong, in one or two sentences
+   - a suggested Turkish fix (keep every placeholder and tag such as [[...]], [tech], {0} exactly)
+   Order: important, then small, then consistency.
+
+Remember: read-only. Change nothing; just report.
+```
+
+Show the user Part 1 first. Show Part 2 line by line (English and current Turkish) only when they ask. Apply only the fixes they approve: edit `out/`, run `tool.py check`, then `apply`.
