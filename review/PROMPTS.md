@@ -8,7 +8,7 @@ The rules live in **TRANSLATOR.md → Translation rules** (one list, meaning fir
 - **Report everything:** every difference in meaning, however small, goes in the report. Claude filters afterwards against GLOSSARY.md, TRANSLATOR.md and the user's earlier decisions, and shows the user only what survives. Reviewers don't hold back.
 - **Suggestions must follow the rules themselves** (TRANSLATOR.md, GLOSSARY.md → Avoid). Earlier passes proposed fixes that broke a rule, and the next pass had to undo them. Don't re-raise a user decision recorded in either file.
 - **Output:** each agent writes only `review/<target>-<pass>-<first batch>.json`, a list of `{idx, severity, category, en, old, new, why}`. `old` must equal the current `out/` text exactly; `new` keeps every placeholder and tag. The agent checks both with a short script before finishing.
-- **Applying:** show the user the counts and the main findings, one by one where judgment is needed. Once approved, write each `new` into `out/` with an exact replacement. Don't apply a suggestion blindly: reviewers' fixes (and your own) can add errors. Then follow CLAUDE.md → **Every change, before committing** (check, lint, `tool.py changes <target>` and reread each changed text on its screen against the English, dry-run, commit and push). Delete the review files once applied.
+- **Applying:** judge each finding yourself, then write each `new` into `out/` with an exact replacement. Don't apply a suggestion blindly: reviewers' fixes (and your own) can add errors. Then follow CLAUDE.md → **Every change, before committing** (check, lint, `tool.py changes <target>` and reread each changed text on its screen against the English, dry-run, commit and push). Delete the review files once applied.
 - **When to stop:** when a meaning pass (1) and a back-translation (2) both find almost nothing. A pass that finds mostly polish is not a stop signal: on Nature of the Beast, a meaning-only pass after a "mostly polish" pass still found 16 real problems.
 
 ## 1. Meaning, sentence by sentence (`<target>-meaning-<batch>.json`)
@@ -24,7 +24,7 @@ The rules live in **TRANSLATOR.md → Translation rules** (one list, meaning fir
 ## 3. Proofread and flow, Turkish only (`<target>-proofread-<batch>.json`)
 > You are a senior Turkish literary editor. READ-ONLY except your review file. Proofread the Turkish of batches <first>–<last> of <target> as a native reader, without the English: read only the TR lines of the screens file. Read TRANSLATOR.md → Translation rules (parts B and C) and GLOSSARY.md first. Report: spelling, suffixes, case, agreement; the player's action in third person ("-yor, … -yorsun"); unclear who/whose; echoes; stiff or translated-sounding sentences; missing or misplaced commas, unnatural word order, old or bookish words (rules 21–23); inconsistent names and terms; tense slips; buttons that are too long. Report everything you would change; Claude filters.
 
-## 4. Story read-through (whole scenario, read-only, before the user approves)
+## 4. Story read-through (whole scenario, read-only, before applying)
 Checks that the story makes sense as a Turkish reader follows it, above all who does what to whom. Run it with two different models, one after the other: on Nature of the Beast each found slips the other missed. This is the one pass that reads the whole scenario at once, because it follows the plot.
 
 ```text
@@ -54,4 +54,4 @@ go under /tmp.
    Turkish, what's wrong, a suggested fix (keep every tag exactly). Important first.
 ```
 
-Show the user Part 1 first, Part 2 one finding at a time when they ask.
+Fix what holds up. Don't show the user the findings; if they ask, Part 1 only (no spoilers).
