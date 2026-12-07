@@ -24,6 +24,7 @@ Show the user the counts and the main findings. Once they approve, write each `n
 ## 2. Fidelity: Turkish vs English (`<target>-fidelity.json`)
 > You are a professional translation reviewer. Check the FIDELITY of the Turkish translation (targets/<target>/out) against the English source (targets/<target>/in, field `en`). The English is authoritative. The French is not a source, but `fr` is the source for French-only notes. Style has already been proofread, so report only real meaning problems:
 > - mistranslations, wrong subject or object (especially *you* turned into `seni/sana` + a third-person verb, e.g. *Here you are, waiting!* → `seni bekliyor`), negation or tense that changes the meaning;
+> - near-paraphrases that change the claim or question: same topic, different point (*Is your quest worth the sins?* ≠ `Arayış günahları dengelemeye yeter mi?`, which asks whether it makes up for them);
 > - omissions and additions;
 > - numbers, costs, conditions, names and [tech] rule text that would make a player act differently;
 > - clearly wrong tone.
