@@ -39,6 +39,8 @@ Read this before translating. Add new recurring terms to the right section. Scen
 ## Avoid (checked by `tool.py lint`)
 One line per variant that must not appear, as `` - `avoid` → `use` `` (matched case-insensitively, anywhere in the Turkish). Add one whenever the user settles between two wordings.
 - `sadaka kutu` → `bağış kutusu`
+- `eski tanrı` → `kadim tanrılar` (*the old gods*)
+- `pişkin savaşçı` → `savaşta pişmiş savaşçı` (*hardened warriors*; `pişkin` reads as brazen)
 
 ## Rule text ([tech]…[/tech])
 - Gagnez X → "Kazan: X" ("[tech]Kazan: [[i:pip_gain]] [[i:pip_pow]].[/tech]", "[tech]Kazan: 1 [[i:exp]].[/tech]")
@@ -50,6 +52,8 @@ One line per variant that must not appear, as `` - `avoid` → `use` `` (matched
 - Trade stack: "X'in Ticaret destesini şunlarla hazırla:", "…Ticaret destesinden istediğin bir eşyayı al.", "Kâşif'in Ticaret destesini kullan."
 
 ## Shared game terms (menus, rules, all scenarios)
+- *sigil* = `mühür` (never `işaret` or `simge`, which are *sign/symbol*).
+- *the old gods* = `kadim tanrılar`.
 - Game terms:
   - effort die = Efor zarı
   - tile (tuile) = karo
