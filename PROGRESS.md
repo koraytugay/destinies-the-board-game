@@ -29,3 +29,4 @@ Status is rewritten by `python3 -I tool.py status`; the log is appended by the t
 - apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-07 14:57)
 - apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-07 15:03)
 - apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-07 15:05)
+- apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-07 15:22)
