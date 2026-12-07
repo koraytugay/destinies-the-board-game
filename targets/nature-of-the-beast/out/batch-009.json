@@ -1,7 +1,7 @@
 {
  "535": "Bacağı fena hâlde yaralı şişman Değirmenci, bütün kesesini aşırdığını fark etmiyor bile! Zaten yaşayacağa pek benzemiyor; artık paraya ihtiyacı olmaz... değil mi? Yine de vicdanın sana ağır geliyor.\n\n[[s:gain.coin.1]]",
  "536": "« Ha! Zamanında epey iyi bir nişancıydım! » diyor, teklifine bakıp gülerek, « ama artık gözlerim eskisi gibi görmüyor… » İç çekiyor.",
- "537": "« Ormanda bir parça odun bulmak ne kadar zor olabilir ki? » diye düşünüyorsun; saatler gibi gelen bir süreyi boşa harcıyorsun… nafile.",
+ "537": "« Ormanda bir parça odun bulmak ne kadar zor olabilir ki? » diye düşünüyorsun; saatler gibi gelen bir süre boyunca uğraşıyorsun… boşuna.",
  "538": "« Söylediğin şey tehlikeli, » diyor, « ama ben kandan korkmam; sen de başkalarına yardım etmek için zahmetten kaçınmadın. Seninleyim. »\n\n[[s:progress.Recruit]]",
  "539": "Kan, irin, bağırsaklar ve çığlıklar… Ah, o çığlıklar... Bu kadarı sana fazla. Dehşet içinde Belediye Binası'ndan koşarak çıkıyorsun.\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]",
  "540": "« Atı da köpeği de olmayan bu yaşlı adam ne işe yarar ki? » Yaşlı Kâşif iç çekiyor, bakışları uzaklarda kaybolmuş.",
@@ -11,7 +11,7 @@
  "544": "« Sana yardım edebilirim. Davan soylu görünüyor, » diyor Doktor, « ama burayı yeterince ilaçla donatmadan bırakıp gidemem. »",
  "545": "Hancı bir süre sandığını karıştırıyor. « Yalnız bir yolda yürüyorsun, sana pek bir yardımım dokunmaz; ama hiç değilse bunu yanına al. »\n\n[[s:gain.bow]]\n[[s:gain.exp.2]]",
  "546": "Keşiş ardında tek bir iz bırakmadan ortadan kaybolmuş. Ne tuhaf adam…",
- "547": "Keşiş o kadar kısa boylu ki kar neredeyse beline geliyor; tombulluğu da derin karda attığı her adımı zorlaştırıyor. Ona bir yol açmaya çalışıyorsun, ama iş uzun ve meşakkatli. Çok geçmeden ikiniz de soluklanmak zorunda kalıyorsunuz.",
+ "547": "Keşiş o kadar kısa boylu ki kar neredeyse beline geliyor; tombulluğu da derin karda attığı her adımı zorlaştırıyor. Ona bir yol açmaya çalışıyorsun, ama iş uzun ve yorucu. Çok geçmeden ikiniz de soluklanmak zorunda kalıyorsunuz.",
  "548": "« Şimdi düşünüyorum da, cesur bir adama benziyorsun, beyim. » Hancı duvarı süsleyen geyik boynuzlarını gösteriyor. « Bir zamanlar çok iyi bir avcıydım. Sana yardım edeceğim. »\n\n[[s:progress.Recruit]]",
  "549": "Bu kuşta tuhaf bir şey var. Belli ki insanlara alışık; birkaç iştah açıcı lokmayla gönlünü çelince seninle gelmeye çabucak karar veriyor.\n\n[[s:lose.last-scanned]]\n[[s:gain.crow]]",
  "550": "Kar derin, Keşiş ise kısa boylu. Bir süre ağır ağır ilerledikten sonra, hiç değilse düzgün bir patikaya varana dek ona yol açmaya karar veriyorsun. Daha elverişli bir araziye vardığınızda ikiniz de soğuktan donmuş, bitap düşmüşsünüz... ama başardın!",
