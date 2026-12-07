@@ -36,6 +36,10 @@ Read this before translating. Add new recurring terms to the right section. Scen
 - Leave debug or internal labels ("n recruit", "w ritual", ".SOLO MANAGER") as they are, or translate them plainly. They don't show on screen.
 - Errata notes ("FRENCH ERRATA TEXT…"): translate faithfully.
 
+## Avoid (checked by `tool.py lint`)
+One line per variant that must not appear, as `` - `avoid` → `use` `` (matched case-insensitively, anywhere in the Turkish). Add one whenever the user settles between two wordings.
+- `sadaka kutu` → `bağış kutusu`
+
 ## Rule text ([tech]…[/tech])
 - Gagnez X → "Kazan: X" ("[tech]Kazan: [[i:pip_gain]] [[i:pip_pow]].[/tech]", "[tech]Kazan: 1 [[i:exp]].[/tech]")
 - Perdez X → "Kaybet: X" ("[tech]Kaybet: [[i:pip_int]] [[i:pip_lose]].[/tech]")

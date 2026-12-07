@@ -6,6 +6,7 @@
   python3 -I tool.py setup <target>         # start a target listed in targets.json: save original, build batches
   python3 -I tool.py check <target> <batch> # validate one out/ batch against its input
   python3 -I tool.py apply [--dry-run] [target ...]   # rebuild game files from originals + out/, verify, write
+  python3 -I tool.py lint <target>          # whole-target warnings: same English worded differently, words GLOSSARY.md says to avoid
   python3 -I tool.py screens <target> [file]  # every text as the player sees it: [[s:key]] pieces filled in (EN + TR)
 
 Per target (targets/<target>/):  original.bin  untouched French game file (never edit)
@@ -156,6 +157,9 @@ def check(t, name, quiet=False):
             errs.append(f"idx {e['idx']} ({e['key']}): placeholders {sorted(PH.findall(e['en']))} -> {got}")
         if '"' in re.sub(r'"\{\d+\}"', '', s):  # spoken lines use « … » (GLOSSARY.md → Style)
             errs.append(f"idx {e['idx']} ({e['key']}): straight quotes \"…\"; use « … »")
+        src = e['en'] or e.get('fr', '')
+        if re.search(r'\n[ \t]', s) and not re.search(r'\n[ \t]', src):
+            errs.append(f"idx {e['idx']} ({e['key']}): line starts with a space (the source has none)")
     extra = set(out) - {str(e['idx']) for e in inp}
     if extra: errs.append(f'unexpected idx: {sorted(extra)[:10]}')
     if not quiet: print('\n'.join(errs) or f'{t}/{name}: OK ({len(inp)} entries)')
@@ -231,6 +235,25 @@ def screens(t, dest=None):
     if dest: open(dest, 'w').write(txt); print(f'{t}: {len(rows)} texts written to {dest} (⟦…⟧ = inserted piece, ⟦if: …⟧ = conditional)')
     else: print(txt)
 
+def lint(t):
+    """Warnings only (nothing blocks apply): consistency problems a reader would notice."""
+    rows = [r for r in load(t) if r[3] is not None]; warn = []
+    # 1. the same English text translated in different ways (e.g. one finale line used in several branches)
+    by_en = {}
+    for i, k, en, tr in rows:
+        if len(PH.sub('', en).strip()) > 25: by_en.setdefault(en.strip(), []).append((i, tr))
+    for en, xs in by_en.items():
+        if len({tr for i, tr in xs}) > 1:
+            warn.append(f'same English, different Turkish: {", ".join("#%d" % i for i, tr in xs)}: {en[:70]}…')
+    # 2. words GLOSSARY.md says to avoid: lines "- `avoid` → `use`" under "## Avoid"
+    g = open(f'{HERE}/GLOSSARY.md').read()
+    sec = re.search(r'^## Avoid.*?(?=^## |\Z)', g, re.S | re.M)
+    for bad, good in re.findall(r'^- `([^`]+)` → `([^`]+)`', sec.group(0) if sec else '', re.M):
+        for i, k, en, tr in rows:
+            if bad.lower() in tr.lower(): warn.append(f'#{i}: "{bad}" → use "{good}"')
+    print('\n'.join(warn) or f'{t}: no warnings')
+    return warn
+
 def discover():
     """Add game text files not yet in targets.json (scenarios and item tables of newly downloaded boxes)."""
     known = {c['hash'] for c in TARGETS.values()}; added = []
@@ -281,5 +304,6 @@ if __name__ == '__main__':
     elif cmd == 'discover': discover()
     elif cmd == 'check': check(args[0], args[1])
     elif cmd == 'apply': apply(args)
+    elif cmd == 'lint': lint(args[0])
     elif cmd == 'screens': screens(args[0], args[1] if len(args) > 1 else None)
     else: sys.exit(__doc__)
