@@ -22,6 +22,7 @@ One line per variant that must not appear, as `` - `avoid` → `use` `` (matched
 - `sadaka kutu` → `bağış kutusu`
 - `eski tanrı` → `kadim tanrılar` (*the old gods*)
 - `pişkin savaşçı` → `savaşta pişmiş savaşçı` (*hardened warriors*; `pişkin` reads as brazen)
+- `tefekkür` → `derin düşünce` (*meditate*: `derin düşüncelere dal`)
 - `abanmış` → `tepende yükseliyor` / `tepesine dikilmiş` (*towering over*; `abanmak` = pressing down on)
 
 ## Rule text ([tech]…[/tech])
