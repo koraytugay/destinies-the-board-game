@@ -1,0 +1,551 @@
+[
+ {
+  "idx": 391,
+  "severity": "major",
+  "category": "number",
+  "en": "The Stallion trots around the frozen field, keeping a safe distance. It's safe for now, but the wolves may yet return.",
+  "old": "Aygır, güvenli bir mesafeyi koruyarak donmuş tarlada tırıs gidiyor. Şimdilik güvende, ama kurt yine dönebilir.",
+  "new": "Aygır, güvenli bir mesafeyi koruyarak donmuş tarlada tırıs gidiyor. Şimdilik güvende, ama kurtlar yine dönebilir.",
+  "why": "English says the wolves (the pack) may return; the Turkish has a single wolf."
+ },
+ {
+  "idx": 1239,
+  "severity": "major",
+  "category": "grammar",
+  "en": "The Beast was no more. The townsfolk never learned its final fate, for the Huntsman was discreet and never spoke a word about those strange events. Some suspected his role in ridding the town of the monster, for how else would he deserve the praise he received from the Mayor's wife, miraculously returned?\nThe Mayor himself was never seen again, but he was soon forgotten. One more victim of the Beast. His widow governed in his stead and proved herself effective and just. Under the Huntsman's watchful eye, men's distrust for her faded, despite the rumors of the sorceries she practiced.",
+  "old": "Canavar artık yoktu. Kasabalılar onun akıbetini hiçbir zaman öğrenemedi; çünkü Avcı ağzı sıkı bir adamdı ve o tuhaf olaylar hakkında tek kelime etmedi. Bazıları canavardan kurtulmalarında onun da parmağı olduğuna inanıyordu; yoksa Belediye Başkanı'nın mucize eseri geri dönen karısı onu neden böyle göklere çıkarsındı?\nBelediye Başkanı'na gelince, bir daha hiç görülmedi ve çok geçmeden unutuldu. Canavar'ın kurbanlarından biri daha. Onun yerine kasabayı dul karısı yönetti ve hem becerikli hem adil olduğunu kanıtladı. Avcı'nın tetikte bakışları altında, kadının büyücülükle uğraştığına dair söylentilere rağmen insanların ona duyduğu güvensizlik yavaş yavaş silindi.",
+  "new": "Canavar artık yoktu. Kasabalılar onun akıbetini hiçbir zaman öğrenemedi; çünkü Avcı ağzı sıkı bir adamdı ve o tuhaf olaylar hakkında tek kelime etmedi. Bazıları canavardan kurtulmalarında onun da parmağı olduğuna inanıyordu; yoksa Belediye Başkanı'nın mucize eseri geri dönen karısı onu neden böyle göklere çıkarırdı?\nBelediye Başkanı'na gelince, bir daha hiç görülmedi ve çok geçmeden unutuldu. Canavar'ın kurbanlarından biri daha. Onun yerine kasabayı dul karısı yönetti ve hem becerikli hem adil olduğunu kanıtladı. Avcı'nın tetikte bakışları altında, kadının büyücülükle uğraştığına dair söylentilere rağmen insanların ona duyduğu güvensizlik yavaş yavaş silindi.",
+  "why": "\"çıkarsındı\" is not a valid verb form; the rhetorical question needs the aorist past \"çıkarırdı\"."
+ },
+ {
+  "idx": 1250,
+  "severity": "major",
+  "category": "meaning",
+  "en": "They're not the hardened warriors you'd like to have by your side in a moment like this. Yes, they volunteered to follow, but now some are hesitating. Some whisper of the death that awaits you all. You must do something to encourage them!",
+  "old": "Böyle bir anda yanında olmasını isteyeceğin pişkin savaşçılar değil bunlar. Seni izlemeye razı oldular, evet, ama şimdi bazıları tereddüt ediyor. Hatta hepinizi ölümün beklediğini fısıldayanlar bile var. Onları yüreklendirmek için bir şeyler yapmalısın!",
+  "new": "Böyle bir anda yanında olmasını isteyeceğin savaşta pişmiş savaşçılar değil bunlar. Seni izlemeye razı oldular, evet, ama şimdi bazıları tereddüt ediyor. Hatta hepinizi ölümün beklediğini fısıldayanlar bile var. Onları yüreklendirmek için bir şeyler yapmalısın!",
+  "why": "\"hardened warriors\" became \"pişkin\" (brazen, shameless); the sense is battle-seasoned."
+ },
+ {
+  "idx": 675,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "The cut is clean, and you spill just enough blood to power her spell. [[s:finale.H.Silver.2.sigils]] \"It's headed for the town!\" Her eyes snap open, and you both run where the spell has guided you.",
+  "old": "Kesik temiz; büyüsünü yapmasına yetecek kadar kan akıtıyorsun, fazlasını değil. [[s:finale.H.Silver.2.sigils]] « Kasabaya gitmiş! » Kadının gözleri birden açılıyor ve ikiniz birlikte büyünün gösterdiği yöne koşuyorsunuz.",
+  "new": "Kesik temiz; büyüsünü yapmasına yetecek kadar kan akıtıyorsun, fazlasını değil. [[s:finale.H.Silver.2.sigils]] « Kasabaya doğru gidiyor! » Kadının gözleri birden açılıyor ve ikiniz birlikte büyünün gösterdiği yöne koşuyorsunuz.",
+  "why": "English \"It's headed for the town!\" is present and in progress; \"gitmiş\" says it has already gone (and differs from the same line in the herb variant)."
+ },
+ {
+  "idx": 679,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "Your cut is too deep, and you cringe in pain as your lifeblood flows. [[s:finale.H.Silver.2.sigils]] \"It's headed for the town!\" Her eyes snap open, and you both run where the spell has guided you.",
+  "old": "Kesiği fazla derin açıyorsun; can kanın akarken acıyla yüzünü buruşturuyorsun. [[s:finale.H.Silver.2.sigils]] « Kasabaya gitmiş! » Kadının gözleri birden açılıyor ve ikiniz birlikte büyünün gösterdiği yöne koşuyorsunuz.",
+  "new": "Kesiği fazla derin açıyorsun; can kanın akarken acıyla yüzünü buruşturuyorsun. [[s:finale.H.Silver.2.sigils]] « Kasabaya doğru gidiyor! » Kadının gözleri birden açılıyor ve ikiniz birlikte büyünün gösterdiği yöne koşuyorsunuz.",
+  "why": "Same line as in the herb variant: \"It's headed for the town!\", not \"has gone\"."
+ },
+ {
+  "idx": 691,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "[[s:finale.H.Silver.5.claws]] Your final stab digs deep, and the Beast staggers backward. In pain, it attempts to crawl away and hide within the village!",
+  "old": "[[s:finale.H.Silver.5.claws]] Son darbe derine saplanıyor ve Canavar sendeleyerek geriliyor. Acıdan gözü dönmüş hâlde sürünerek uzaklaşmaya, kasabada bir yere saklanmaya çalışıyor!",
+  "new": "[[s:finale.H.Silver.5.claws]] Son darbe derine saplanıyor ve Canavar sendeleyerek geriliyor. Acı içinde sürünerek uzaklaşmaya, kasabada bir yere saklanmaya çalışıyor!",
+  "why": "\"In pain\" became \"gözü dönmüş\" (blind with rage), which adds an emotion the English does not have."
+ },
+ {
+  "idx": 705,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "[[s:finale.H.Silver.5.claws]] Your final stab digs deep, and the Beast staggers backward. In pain, it attempts to crawl away and hide within the village!",
+  "old": "[[s:finale.H.Silver.5.claws]] Son darbe derine saplanıyor ve Canavar sendeleyerek geriliyor. Acıdan gözü dönmüş hâlde sürünerek uzaklaşmaya, kasabada bir yere saklanmaya çalışıyor!",
+  "new": "[[s:finale.H.Silver.5.claws]] Son darbe derine saplanıyor ve Canavar sendeleyerek geriliyor. Acı içinde sürünerek uzaklaşmaya, kasabada bir yere saklanmaya çalışıyor!",
+  "why": "\"In pain\" became \"gözü dönmüş\" (blind with rage), an added emotion."
+ },
+ {
+  "idx": 708,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "In the last moment, it turns toward you! [[s:finale.H.Silver.5.claws]] Your final stab digs deep, and the Beast staggers backward. In pain, it attempts to crawl away and hide within the village!",
+  "old": "Canavar son anda sana doğru dönüyor! [[s:finale.H.Silver.5.claws]] Son darbe derine saplanıyor ve Canavar sendeleyerek geriliyor. Acıdan gözü dönmüş hâlde sürünerek uzaklaşmaya, kasabada bir yere saklanmaya çalışıyor!",
+  "new": "Canavar son anda sana doğru dönüyor! [[s:finale.H.Silver.5.claws]] Son darbe derine saplanıyor ve Canavar sendeleyerek geriliyor. Acı içinde sürünerek uzaklaşmaya, kasabada bir yere saklanmaya çalışıyor!",
+  "why": "\"In pain\" became \"gözü dönmüş\" (blind with rage), an added emotion."
+ },
+ {
+  "idx": 710,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "[[s:finale.H.Silver.5.claws]] Your final stab digs deep, and the Beast staggers backward. In pain, it attempts to crawl away and hide within the village!",
+  "old": "[[s:finale.H.Silver.5.claws]] Son darbe derine saplanıyor ve Canavar sendeleyerek geriliyor. Acıdan gözü dönmüş hâlde sürünerek uzaklaşmaya, kasabada bir yere saklanmaya çalışıyor!",
+  "new": "[[s:finale.H.Silver.5.claws]] Son darbe derine saplanıyor ve Canavar sendeleyerek geriliyor. Acı içinde sürünerek uzaklaşmaya, kasabada bir yere saklanmaya çalışıyor!",
+  "why": "\"In pain\" became \"gözü dönmüş\" (blind with rage), an added emotion."
+ },
+ {
+  "idx": 482,
+  "severity": "minor",
+  "category": "who",
+  "en": "It's large and hungry, but it's no match against steel. Soon, the wolf lies dead.\n\n[[s:gain.bloodytrophy]]",
+  "old": "Kurt iri ve aç, ama çeliğe karşı hiç şansı yok. Çok geçmeden ölü yatıyor.\n\n[[s:gain.bloodytrophy]]",
+  "new": "Kurt iri ve aç, ama çeliğe karşı hiç şansı yok. Çok geçmeden kurt ölü yatıyor.\n\n[[s:gain.bloodytrophy]]",
+  "why": "The subject of the last sentence is dropped after a sentence about the wolf; the third-person actor should be named."
+ },
+ {
+  "idx": 511,
+  "severity": "minor",
+  "category": "who",
+  "en": "A little surprised, he welcomes your help. The hides are heavy, and the work is hard, but sometimes, it seems, it's good to take a break from your task: you are rewarded with a trophy from his recent hunt.\n\n[[s:gain.bloodytrophy]]",
+  "old": "Biraz şaşırıyor, ama yardımını memnuniyetle kabul ediyor. Postlar ağır, iş yorucu; ama anlaşılan arada bir kendi işinden uzaklaşmak iyi geliyor: Karşılığında sana son avından bir ganimet veriyor.\n\n[[s:gain.bloodytrophy]]",
+  "new": "Kâşif biraz şaşırıyor, ama yardımını memnuniyetle kabul ediyor. Postlar ağır, iş yorucu; ama anlaşılan arada bir kendi işinden uzaklaşmak iyi geliyor: Karşılığında sana son avından bir ganimet veriyor.\n\n[[s:gain.bloodytrophy]]",
+  "why": "Text opens with a bare third-person verb; on this screen nobody is named, so the Pathfinder must be named."
+ },
+ {
+  "idx": 1293,
+  "severity": "minor",
+  "category": "added",
+  "en": "You will have to convince him to accept this lesser horse.",
+  "old": "Onu bu daha cılız atı kabul etmeye ikna etmen gerekecek.",
+  "new": "Onu bu daha değersiz atı kabul etmeye ikna etmen gerekecek.",
+  "why": "\"lesser horse\" means lower in worth; \"cılız\" (puny, scrawny) adds a physical detail."
+ },
+ {
+  "idx": 1296,
+  "severity": "minor",
+  "category": "added",
+  "en": "You've prepared well. The silver shines brightly. Strike!",
+  "old": "Hazırlığın kusursuz. Gümüş pırıl pırıl parlıyor. Vur!",
+  "new": "İyi hazırlandın. Gümüş pırıl pırıl parlıyor. Vur!",
+  "why": "\"You've prepared well\" became \"your preparation is flawless\" (stronger claim)."
+ },
+ {
+  "idx": 509,
+  "severity": "minor",
+  "category": "added",
+  "en": "\"I could help you,\" he replies with hesitation, \"but I'm afraid I have to go search for the lost Stallion instead. The horses ran when the monster attacked, and my masters will have my head if I don't bring it back.\"",
+  "old": "« Sana yardım ederdim, gerçekten, » diye karşılık veriyor duraksayarak, « ama korkarım onun yerine kayıp aygırı aramaya gitmem gerek. Canavar saldırdığında atlar kaçıştı; onu geri getirmezsem efendilerim kellemi alır. »",
+  "new": "« Sana yardım ederdim, » diye karşılık veriyor duraksayarak, « ama korkarım onun yerine kayıp aygırı aramaya gitmem gerek. Canavar saldırdığında atlar kaçıştı; onu geri getirmezsem efendilerim kellemi alır. »",
+  "why": "\"gerçekten\" (truly) is not in the English."
+ },
+ {
+  "idx": 517,
+  "severity": "minor",
+  "category": "added",
+  "en": "He looks back at the Stable one more time.\n\"I can't accompany you on your path, but I know you will do what you must. If you are to succeed, you'll need strength. I can teach you a thing or two.\"\n\n[[s:gain.power.2]]\n[[s:gain.exp.1]]",
+  "old": "Seyis ahıra bir kez daha bakıyor.\n« Seçtiğin yolda sana eşlik edemem, ama yapılması gerekeni yapacağını biliyorum. Başarmak için bütün gücüne ihtiyacın olacak. Sana bir iki şey öğretebilirim. »\n\n[[s:gain.power.2]]\n[[s:gain.exp.1]]",
+  "new": "Seyis ahıra bir kez daha bakıyor.\n« Seçtiğin yolda sana eşlik edemem, ama yapılması gerekeni yapacağını biliyorum. Başarmak için güce ihtiyacın olacak. Sana bir iki şey öğretebilirim. »\n\n[[s:gain.power.2]]\n[[s:gain.exp.1]]",
+  "why": "\"you'll need strength\" became \"all your strength\"; \"bütün\" is added."
+ },
+ {
+  "idx": 516,
+  "severity": "minor",
+  "category": "added",
+  "en": "You offer to help with the hides, but it seems you've overestimated your ability. You stumble and fall under the weight of the furs the Pathfinder piles on you.",
+  "old": "Postları taşımasına yardım etmeyi teklif ediyorsun, ama görünüşe bakılırsa gücünü gözünde büyütmüşsün. Kâşif'in senin sırtına yığdığı kürklerin ağırlığı altında tökezleyip yere yığılıyorsun.",
+  "new": "Postlar konusunda ona yardım etmeyi teklif ediyorsun, ama görünüşe bakılırsa gücünü gözünde büyütmüşsün. Kâşif'in senin sırtına yığdığı kürklerin ağırlığı altında tökezleyip yere yığılıyorsun.",
+  "why": "\"help with the hides\" became \"help carry the hides\"; the carrying is added."
+ },
+ {
+  "idx": 521,
+  "severity": "minor",
+  "category": "dropped",
+  "en": "\"If only I still had my hound or my horse, I'd be of use to you…\"",
+  "old": "« Ah, bir köpeğim ya da atım olsaydı, sana bir faydam dokunabilirdi… »",
+  "new": "« Keşke hâlâ köpeğim ya da atım olsaydı, sana bir faydam dokunurdu… »",
+  "why": "\"If only I still had my hound or my horse\": \"still\" and the definite \"my hound/my horse\" were lost (\"bir köpeğim ya da atım\" = a dog or a horse); \"Ah\" is added."
+ },
+ {
+  "idx": 535,
+  "severity": "minor",
+  "category": "dropped",
+  "en": "The fat Miller with a badly wounded leg doesn't notice when you take his entire purse! He probably won't survive anyway, so he doesn't need the coins anymore, does he…? Still, your conscience weighs heavy.\n\n[[s:gain.coin.1]]",
+  "old": "Bacağı fena hâlde yaralı şişman Değirmenci, kesesini aşırdığını fark etmiyor bile! Zaten yaşayacağa pek benzemiyor; artık paraya ihtiyacı olmaz... değil mi? Ne olursa olsun, vicdanın pek rahat değil.\n\n[[s:gain.coin.1]]",
+  "new": "Bacağı fena hâlde yaralı şişman Değirmenci, bütün kesesini aşırdığını fark etmiyor bile! Zaten yaşayacağa pek benzemiyor; artık paraya ihtiyacı olmaz... değil mi? Ne olursa olsun, vicdanın pek rahat değil.\n\n[[s:gain.coin.1]]",
+  "why": "\"his entire purse\": \"entire\" is dropped."
+ },
+ {
+  "idx": 539,
+  "severity": "minor",
+  "category": "added",
+  "en": "The blood, the pus, the viscera and screams… Oh, those screams. It's too much for you. You run out of the Town Hall in horror.\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]",
+  "old": "Kan, irin, bağırsaklar ve çığlıklar… Ah, o çığlıklar... Bu kadarı sana fazla. Tiksinti ve dehşet içinde Belediye Binası'ndan koşarak çıkıyorsun.\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]",
+  "new": "Kan, irin, bağırsaklar ve çığlıklar… Ah, o çığlıklar... Bu kadarı sana fazla. Dehşet içinde Belediye Binası'ndan koşarak çıkıyorsun.\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]",
+  "why": "English only has horror (\"in horror\"); \"tiksinti\" (disgust) is added."
+ },
+ {
+  "idx": 554,
+  "severity": "minor",
+  "category": "grammar",
+  "en": "\"You have a good heart, and maybe that's what we need now,\" he smiles. \"I will help in this witchcraft of yours.\"\n\n[[s:progress.Recruit]]",
+  "old": "« Yüreğin iyilikle dolu; belki de şu sıralar ihtiyacımız olan budur, » diyor gülümseyerek. « Sana da şu büyü işine de yardım edeceğim. »\n\n[[s:progress.Recruit]]",
+  "new": "« Yüreğin iyilikle dolu; belki de şu sıralar ihtiyacımız olan budur, » diyor gülümseyerek. « Şu büyü işinde de sana yardım edeceğim. »\n\n[[s:progress.Recruit]]",
+  "why": "\"Sana da şu büyü işine de yardım edeceğim\" is ungrammatical (double \"da\", wrong case); English is \"I will help in this witchcraft of yours.\""
+ },
+ {
+  "idx": 644,
+  "severity": "minor",
+  "category": "added",
+  "en": "The spear flies true, hitting the Beast directly in the center of its furry back. It collapses to the ground, its blood drenching the street. You slowly approach it, followed by the growing crowd. Some cheering begins.\n\n[tech]Discard [[itm:SilverSpear]].[/tech]",
+  "old": "Mızrak dosdoğru hedefine uçuyor ve Canavar'ı kıllı sırtının tam ortasından vuruyor. Canavar yere yığılıyor, kanı sokağı sel gibi basıyor. Ardında giderek kalabalıklaşan bir toplulukla ağır ağır ona yaklaşıyorsun. Alkışlar, tezahüratlar yükselmeye başlıyor.\n\n[tech][[itm:SilverSpear]] eşyasını at.[/tech]",
+  "new": "Mızrak dosdoğru hedefine uçuyor ve Canavar'ı kıllı sırtının tam ortasından vuruyor. Canavar yere yığılıyor, kanı sokağı sel gibi basıyor. Ardında giderek kalabalıklaşan bir toplulukla ağır ağır ona yaklaşıyorsun. Bazıları tezahürat etmeye başlıyor.\n\n[tech][[itm:SilverSpear]] eşyasını at.[/tech]",
+  "why": "\"Some cheering begins\" became applause and cheers rising; \"some\" and the added applause are changed."
+ },
+ {
+  "idx": 630,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "A twig snaps underfoot, and the bloodshot eyes turn in your direction. The Beast sniffs the air, tracking the source of the disturbance. You turn and run, hoping to outrun it. In the desperate chase that follows, you swear you feel its warm breath on your back, before the monster finally lets you go. You collapse in a shivering heap as soon as you lose sight of it.\n\n[[s:lose.dice.all]]",
+  "old": "Ayağının altında bir dal çıtırdıyor ve kanlı gözler sana doğru dönüyor. Canavar, bu kıpırtının kaynağını arayarak havayı kokluyor. Arkanı dönüp aranıza olabildiğince mesafe koymak umuduyla koşmaya başlıyorsun. Ardından gelen umutsuz kovalamacada sıcak nefesini ensende hissettiğine yemin edebilirsin... ta ki canavar sonunda peşini bırakana dek. Onu gözden kaybeder kaybetmez titreyerek yere yığılıyorsun.\n\n[[s:lose.dice.all]]",
+  "new": "Ayağının altında bir dal çıtırdıyor ve kan çanağına dönmüş gözler sana doğru dönüyor. Canavar, bu kıpırtının kaynağını arayarak havayı kokluyor. Arkanı dönüp aranıza olabildiğince mesafe koymak umuduyla koşmaya başlıyorsun. Ardından gelen umutsuz kovalamacada sıcak nefesini ensende hissettiğine yemin edebilirsin... ta ki canavar sonunda peşini bırakana dek. Onu gözden kaybeder kaybetmez titreyerek yere yığılıyorsun.\n\n[[s:lose.dice.all]]",
+  "why": "\"bloodshot eyes\" is not \"bloody eyes\"."
+ },
+ {
+  "idx": 648,
+  "severity": "minor",
+  "category": "number",
+  "en": "Your convictions and your conscience are clear. The prayer fills you with new determination.\n\n[[s:gain.dice.all]]",
+  "old": "İnançların da vicdanın da berrak. Dualar kararlılığını pekiştiriyor.\n\n[[s:gain.dice.all]]",
+  "new": "İnançların da vicdanın da berrak. Dua sana yeni bir kararlılık veriyor.\n\n[[s:gain.dice.all]]",
+  "why": "English: \"The prayer fills you with new determination\" (one prayer, new determination); Turkish has plural prayers and mere reinforcement."
+ },
+ {
+  "idx": 658,
+  "severity": "minor",
+  "category": "added",
+  "en": "\"With no proof you've struck a blow against the wolves,\" the Bishop admonishes you, \"you can't possibly expect a reward.\"",
+  "old": "« Kurt istilasına darbe indirdiğine dair hiçbir kanıt getirmediğine göre, » diye azarlıyor seni Piskopos, « bir ödül beklemeye hakkın yok. »",
+  "new": "« Kurtlara darbe indirdiğine dair hiçbir kanıt getirmediğine göre, » diye azarlıyor seni Piskopos, « bir ödül beklemeye hakkın yok. »",
+  "why": "\"a blow against the wolves\" became \"a blow against the wolf infestation\"; \"istila\" is added."
+ },
+ {
+  "idx": 1451,
+  "severity": "minor",
+  "category": "grammar",
+  "en": "Under your command, the militia works quickly and efficiently.",
+  "old": "Senin komutan altında milisler hızlı ve iyi çalışıyor.",
+  "new": "Senin yönetiminde milisler hızlı ve verimli çalışıyor.",
+  "why": "\"komutan altında\" lacks the genitive and reads as \"under the commander\"; \"efficiently\" was weakened to \"iyi\"."
+ },
+ {
+  "idx": 1142,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "Draw two Adversity Cards,\nas detailed in the Adversity Mode rules.",
+  "old": "Felaket modülünün kurallarında anlatıldığı gibi\niki Felaket kartı çek.",
+  "new": "Felaket Modu kurallarında anlatıldığı gibi\niki Felaket kartı çek.",
+  "why": "English is \"Adversity Mode rules\", not a module."
+ },
+ {
+  "idx": 122,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "The briars and rocks are covered in snow. Not much else to be seen here.",
+  "old": "Böğürtlenler ve kayalar karla kaplı. Burada görülecek pek bir şey yok.",
+  "new": "Dikenli çalılar ve kayalar karla kaplı. Burada görülecek pek bir şey yok.",
+  "why": "\"briars\" are thorny bushes; \"böğürtlen\" means blackberries (elsewhere the same word is \"dikenli çalılar\")."
+ },
+ {
+  "idx": 322,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "Something dark stirs in the Woods. It's pitch black beneath the trees.",
+  "old": "Ormanda karanlık bir şey kıpırdanıyor. Ağaçların ardı zifiri karanlık.",
+  "new": "Ormanda karanlık bir şey kıpırdanıyor. Ağaçların altı zifiri karanlık.",
+  "why": "\"beneath the trees\" became \"behind the trees\"."
+ },
+ {
+  "idx": 313,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "The Manor towers over the land, its walls safe from the monster's ravages.",
+  "old": "Konak, çevredeki topraklara tepeden bakıyor; duvarları onu canavarın yıkımından koruyor.",
+  "new": "Konak, çevredeki topraklara tepeden bakıyor; duvarları canavarın yıkımından korunmuş.",
+  "why": "\"its walls safe from the monster's ravages\" (the walls are unharmed); Turkish says the walls protect it, and \"onu\" is open to misreading."
+ },
+ {
+  "idx": 1518,
+  "severity": "minor",
+  "category": "grammar",
+  "en": "Not much is left of the Abbey… Just a crumbling ruin lost on a snowy hill. By some miracle, some cracked stained glass in a remaining window is partially preserved. The rare winter sun gives life to its vibrant colors. Masterfully crafted, it must have been magnificent in the Abbey's glory days.",
+  "old": "Manastır'dan geriye pek bir şey kalmamış… Karlı bir tepede unutulmuş, yıkılmaya yüz tutmuş bir harabe yalnızca. Bir mucize eseri, ayakta kalan bir penceredeki çatlak vitray kısmen sağlam kalmış. Kışın nadir güneşi, canlı renklerine can veriyor. Usta işi olduğu belli; Manastır'ın görkemli günlerinde muhteşem olmalıydı.",
+  "new": "Manastır'dan geriye pek bir şey kalmamış… Karlı bir tepede unutulmuş, yıkılmaya yüz tutmuş bir harabe yalnızca. Bir mucize eseri, ayakta kalan bir penceredeki çatlak vitray kısmen sağlam kalmış. Kışın nadir güneşi, canlı renklerine can veriyor. Usta işi olduğu belli; Manastır'ın görkemli günlerinde muhteşem olmuş olmalı.",
+  "why": "\"olmalıydı\" means \"should have been\" (obligation); English is a deduction, \"it must have been\"."
+ },
+ {
+  "idx": 1520,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "You approach the hut where the Old Pathfinder lives. He sits in front of the house, examining a large pile of wolf hides awaiting preparation. \"You want my help with the Beast?\" he guesses. \"Alas, it got to me first. Ambushed me in the woods, took my horse, chased away my hound. I'd be of little help to you without either of them.\"",
+  "old": "Yaşlı Kâşif'in yaşadığı kulübeye yaklaşıyorsun. Kâşif evinin önünde oturmuş, işlenmeyi bekleyen kocaman bir kurt postu yığınını inceliyor. « Canavar için yardımımı mı istiyorsun? » diye tahmin ediyor. « Ne yazık ki o benden önce davrandı. Ormanda pusu kurdu, atımı aldı, köpeğimi kaçırdı. İkisi de yanımda olmadan sana pek yardımım dokunmaz. »",
+  "new": "Yaşlı Kâşif'in yaşadığı kulübeye yaklaşıyorsun. Kâşif evinin önünde oturmuş, işlenmeyi bekleyen kocaman bir kurt postu yığınını inceliyor. « Canavar için yardımımı mı istiyorsun? » diye tahmin ediyor. « Ne yazık ki o benden önce davrandı. Ormanda pusu kurdu, atımı aldı, köpeğimi kovaladı. İkisi de yanımda olmadan sana pek yardımım dokunmaz. »",
+  "why": "\"chased away my hound\": \"kaçırdı\" reads as kidnapped/abducted."
+ },
+ {
+  "idx": 1519,
+  "severity": "minor",
+  "category": "who",
+  "en": "The Smith is extremely busy. Apart from his regular work, the appearance of the Beast has caused many frightened townsfolk to seek out protective amulets and charms. Fortunately for you, he is well-versed in working with silver.",
+  "old": "Demirci'nin başını kaşıyacak vakti yok. Her zamanki işinin yanı sıra, Canavar ortaya çıktığından beri korkuya kapılan pek çok kasabalı ondan koruyucu muskalar, tılsımlar istiyor. Neyse ki gümüş işlemekte ustadır.",
+  "new": "Demirci'nin başını kaşıyacak vakti yok. Her zamanki işinin yanı sıra, Canavar ortaya çıktığından beri korkuya kapılan pek çok kasabalı ondan koruyucu muskalar, tılsımlar istiyor. Neyse ki Demirci gümüş işlemekte ustadır.",
+  "why": "After \"kasabalı ondan…\" the bare subject could be the townsfolk; the Smith should be named."
+ },
+ {
+  "idx": 1189,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "Its form is half bestial, to be further shaped into what it was meant to be. The Sorceress has taught you well. You speak the dark words of the spell without hesitation.",
+  "old": "Sureti yarı hayvan; olması gereken biçime kavuşması için daha da yoğrulacak. Büyücü Kadın sana ihtiyacın olan her şeyi öğretti. Büyünün karanlık sözlerini hiç duraksamadan söylüyorsun.",
+  "new": "Sureti yarı hayvan; olması gereken biçime kavuşması için daha da yoğrulacak. Büyücü Kadın sana iyi öğretti. Büyünün karanlık sözlerini hiç duraksamadan söylüyorsun.",
+  "why": "\"has taught you well\" became \"taught you everything you need\", a different claim."
+ },
+ {
+  "idx": 345,
+  "severity": "minor",
+  "category": "number",
+  "en": "This is it, you think, ready to end this once and for all. As the dark power gathers all around you, you feel you've done everything exactly as you should. Soon, the curse will take its final hold.",
+  "old": "İşte an geldi, diye düşünüyorsun; bu işi bir kez ve sonsuza dek bitirmeye hazırsın. Karanlık güçler çevrende toplanırken her şeyi tam da yapman gerektiği gibi yaptığını hissediyorsun. Çok geçmeden lanet son pençesini geçirecek.",
+  "new": "İşte an geldi, diye düşünüyorsun; bu işi bir kez ve sonsuza dek bitirmeye hazırsın. Karanlık güç çevrende toplanırken her şeyi tam da yapman gerektiği gibi yaptığını hissediyorsun. Çok geçmeden lanet son pençesini geçirecek.",
+  "why": "English has \"the dark power\" (singular), used as such throughout this finale."
+ },
+ {
+  "idx": 1,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "As long as the soul persists, the body may heal. Your work is not yet done.",
+  "old": "Ruh direndikçe beden iyileşebilir. İşin henüz bitmedi.",
+  "new": "Ruh varlığını sürdürdükçe beden iyileşebilir. İşin henüz bitmedi.",
+  "why": "\"As long as the soul persists\" means survives/endures, not \"resists\"."
+ },
+ {
+  "idx": 452,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "You lie on the rapidly reddening snow, unable to stand up, with the monstrous shape of the Beast towering over you… and the monster howls in pain, struck from the side by a spear! And again, from behind, an axe falls!",
+  "old": "Hızla kızıla boyanan karın üstünde yatıyorsun, ayağa kalkamıyorsun; Canavar'ın korkunç gölgesi üstüne abanmış… derken canavar acıyla uluyor, böğrüne bir mızrak saplanmış! Ardından bir kez daha, bu kez sırtına bir balta iniyor!",
+  "new": "Hızla kızıla boyanan karın üstünde yatıyorsun, ayağa kalkamıyorsun; Canavar'ın o korkunç biçimi üstüne abanmış… derken canavar acıyla uluyor, böğrüne bir mızrak saplanmış! Ardından bir kez daha, bu kez sırtına bir balta iniyor!",
+  "why": "\"the monstrous shape of the Beast towering over you\" became a shadow; there is no shadow in the English."
+ },
+ {
+  "idx": 1313,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "For the final time, forgiveness is granted.",
+  "old": "Bağışlama sözleri son kez söyleniyor.",
+  "new": "Son kez, bağışlama bahşediliyor.",
+  "why": "English: \"forgiveness is granted\"; Turkish says the words are spoken (the words/the deed are different)."
+ },
+ {
+  "idx": 1106,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "Instead, you feel the Circle's spirits feeding upon your very essence, hungry for gifts.\nIt comes with pain, for when there's nothing else to be given, pain is often the price.",
+  "old": "Bunun yerine Çember'in ruhlarının, sunu açlığıyla doğrudan senin özünden beslendiğini hissediyorsun.\nAcıyla geliyor bu; çünkü verilecek başka bir şey kalmadığında eksiğin yerini çoğu zaman acı tutar.",
+  "new": "Bunun yerine Çember'in ruhlarının, sunu açlığıyla doğrudan senin özünden beslendiğini hissediyorsun.\nAcıyla geliyor bu; çünkü verilecek başka bir şey kalmadığında bedel çoğu zaman acıdır.",
+  "why": "\"pain is often the price\" was turned into \"pain often takes the place of what is missing\"."
+ },
+ {
+  "idx": 11,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "The way to the Standing Stones, steep and treacherous even in the best weather, is difficult to navigate for the uninitiated.",
+  "old": "Dikili Taşlar'a giden yol, en güzel havada bile dik ve tehlikelidir; bir yabancının bu yolu bulması daha da zordur.",
+  "new": "Dikili Taşlar'a giden yol, en güzel havada bile dik ve tehlikelidir; yola aşina olmayanlar için bu yolu bulmak daha da zordur.",
+  "why": "\"the uninitiated\" (those who do not know the path) became \"a stranger\"."
+ },
+ {
+  "idx": 1496,
+  "severity": "minor",
+  "category": "grammar",
+  "en": "There's no choice now. You follow the tracks, a winding path all through the town, to the outskirts… It leads back to the woods. Do you glimpse a movement among the trees?",
+  "old": "Artık başka seçeneğin yok. Kasabanın içinden dolanarak kıyısına uzanan izleri takip ediyorsun… İzler yeniden ormana çıkıyor. Ağaçların arasında bir kıpırtı mı gördün?",
+  "new": "Artık başka seçeneğin yok. Kasabanın içinden dolanarak kıyısına uzanan izleri takip ediyorsun… İzler yeniden ormana çıkıyor. Ağaçların arasında bir kıpırtı mı görüyorsun?",
+  "why": "English is present tense (\"Do you glimpse…?\") in a present-tense scene; the Turkish switches to past."
+ },
+ {
+  "idx": 1109,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "It's an old animal, calm and easy to handle.",
+  "old": "Yaşlı bir hayvan; sakin ve kolayca yaklaşılabilir.",
+  "new": "Yaşlı bir hayvan; sakin ve kolay idare edilir.",
+  "why": "\"easy to handle\" is not \"easy to approach\" (approaching is a separate step in the scene)."
+ },
+ {
+  "idx": 1116,
+  "severity": "minor",
+  "category": "added",
+  "en": "The moment you take the Folio, the ground starts to shake. You escape in panic! As you clamber up the stairs, an avalanche of stones tumbles down, nearly crushing you. As soon as you are out and stop to take a calming breath, the Mausoleum collapses.",
+  "old": "Kitabı aldığın anda yer sarsılmaya başlıyor. Paniğe kapılıp kaçıyorsun! Basamakları dörder dörder tırmanırken üstüne bir taş çığı boşalıyor, az kalsın altında ezileceksin. Dışarı çıkıp tam soluklanmaya başlamışken Türbe çöküyor.",
+  "new": "Kitabı aldığın anda yer sarsılmaya başlıyor. Paniğe kapılıp kaçıyorsun! Basamakları tırmanırken üstüne bir taş çığı boşalıyor, az kalsın altında ezileceksin. Dışarı çıkıp tam soluklanmaya başlamışken Türbe çöküyor.",
+  "why": "\"dörder dörder\" (four steps at a time) is not in the English."
+ },
+ {
+  "idx": 1209,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "Bonfires illuminate the meadow. Music and laughter is heard in the cold wind. Sitting on a heavy chair, surrounded by dancers and musicians, you notice a handsome man with long dark hair. He claps and laughs as you come closer. It must be the Romani King!",
+  "old": "Şenlik ateşleri açıklığı aydınlatıyor. Buz gibi rüzgâr müzik ve kahkaha sesleri taşıyor. Dansçılar ve çalgıcılarla çevrili, ağır bir sandalyede oturan, uzun kara saçlı, yakışıklı bir adam gözüne çarpıyor. Sen yaklaşınca adam el çırpıp gülmeye başlıyor. Bu kesinlikle Roman Kralı!",
+  "new": "Şenlik ateşleri açıklığı aydınlatıyor. Buz gibi rüzgâr müzik ve kahkaha sesleri taşıyor. Dansçılar ve çalgıcılarla çevrili, ağır bir sandalyede oturan, uzun kara saçlı, yakışıklı bir adam gözüne çarpıyor. Sen yaklaşınca adam el çırpıp gülmeye başlıyor. Bu Roman Kralı olmalı!",
+  "why": "\"It must be the Romani King!\" is a deduction, not a certainty."
+ },
+ {
+  "idx": 113,
+  "severity": "minor",
+  "category": "added",
+  "en": "You fear for your Mistress's safety. If you don't hurry, the Beast will claim her.",
+  "old": "Hanımının güvenliğinden endişe ediyorsun. Acele etmezsen Canavar onu da alacak.",
+  "new": "Hanımının güvenliğinden endişe ediyorsun. Acele etmezsen Canavar onu alacak.",
+  "why": "\"onu da\" (her too) adds \"also\"; English is \"the Beast will claim her\"."
+ },
+ {
+  "idx": 289,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "The Priest arrives soon after, stopping you as you leave.",
+  "old": "Tam ayrılırken Rahip arkandan gelip seni durduruyor.",
+  "new": "Rahip kısa süre sonra gelip ayrılırken seni durduruyor.",
+  "why": "\"arrives soon after\" was lost; \"arkandan\" (from behind) is added."
+ },
+ {
+  "idx": 1248,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "You're on the outskirts of town now.\n[[cs:finale.H.Silver.3.desc.mob]]\n\"You must lure the Beast out of town!\" whispers the Sorceress. A dog barks somewhere nearby.",
+  "old": "Artık kasabanın kıyısındasın.\n[[cs:finale.H.Silver.3.desc.mob]]\n« Canavar'ı kasabanın dışına çekmelisin! » diye fısıldıyor Büyücü Kadın. Birkaç adım ötede bir köpek havlıyor.",
+  "new": "Artık kasabanın kıyısındasın.\n[[cs:finale.H.Silver.3.desc.mob]]\n« Canavar'ı kasabanın dışına çekmelisin! » diye fısıldıyor Büyücü Kadın. Yakınlarda bir yerde bir köpek havlıyor.",
+  "why": "\"somewhere nearby\" became \"a few steps away\", a specific distance."
+ },
+ {
+  "idx": 1017,
+  "severity": "minor",
+  "category": "grammar",
+  "en": "A bloodcurdling howl rings in the air. It may be unwise to approach the Beast without a good reason.",
+  "old": "Kan donduran bir uluma havada çınlıyor. İyi bir sebebin olmadan Canavar'a yaklaşmak akıllıca olmayabilir.",
+  "new": "Kan donduran bir uluma havada çınlıyor. İyi bir sebep olmadan Canavar'a yaklaşmak akıllıca olmayabilir.",
+  "why": "\"sebebin olmadan\" is ungrammatical; it should be \"sebep olmadan\"."
+ },
+ {
+  "idx": 1049,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "With a good rope and some precision, you manage to catch the horse. [[s:poi.manor.horse]]\n\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]",
+  "old": "Sağlam bir ip ve bütün becerinle atı yakalamayı başarıyorsun. [[s:poi.manor.horse]]\n\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]",
+  "new": "Sağlam bir ip ve biraz isabetle atı yakalamayı başarıyorsun. [[s:poi.manor.horse]]\n\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]",
+  "why": "\"some precision\" became \"all your skill\"."
+ },
+ {
+  "idx": 1059,
+  "severity": "minor",
+  "category": "number",
+  "en": "The Beast has been seen in the woods again. Its bloodcurdling howl echoes in the wilderness.",
+  "old": "Canavar yine ormanda görülmüş. Kanı donduran ulumaları ıssız kırlarda yankılanıyor.",
+  "new": "Canavar yine ormanda görülmüş. Kanı donduran uluması ıssız kırlarda yankılanıyor.",
+  "why": "English has one bloodcurdling howl; the Turkish has plural howls."
+ },
+ {
+  "idx": 1068,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "\"Clever!\" laughs the Plowman. \"Very clever! There might be an interesting future before you! But that is not what I meant!\"\n\n[[s:gain.exp.1]]",
+  "old": "« Akıllıca! » diye alay ediyor Sabancı. « Çok akıllıca! Önünde ilginç bir gelecek olabilir! Ama benim demek istediğim bu değildi! »\n\n[[s:gain.exp.1]]",
+  "new": "« Akıllıca! » diye gülüyor Sabancı. « Çok akıllıca! Önünde ilginç bir gelecek olabilir! Ama benim demek istediğim bu değildi! »\n\n[[s:gain.exp.1]]",
+  "why": "\"laughs\" became \"mocks\" (\"alay ediyor\"), a different attitude."
+ },
+ {
+  "idx": 1091,
+  "severity": "minor",
+  "category": "added",
+  "en": "Under the pale moonlight, you reach the Stones. Alone. Maybe it's for the best. If you fail, the consequences will be yours only.",
+  "old": "Taşlar'a solgun bir ay ışığı altında varıyorsun. Yapayalnız. Belki de böylesi daha iyi. Başaramazsan sonuçlarından yalnızca sen sorumlu olacaksın, onlara katlanacak olan da yalnızca sen.",
+  "new": "Taşlar'a solgun bir ay ışığı altında varıyorsun. Yapayalnız. Belki de böylesi daha iyi. Başaramazsan sonuçlar yalnızca senin olacak.",
+  "why": "\"the consequences will be yours only\" became responsibility and bearing them, doubled; added claim."
+ },
+ {
+  "idx": 1069,
+  "severity": "minor",
+  "category": "added",
+  "en": "Climbing using a hatchet, innovative as it may be, turns out to be harder than expected. The Girl laughs at your misguided idea.",
+  "old": "Baltayla tırmanmak, fikir olarak ne kadar yenilikçi görünse de tuhaf biçimde sanıldığından çok daha zor çıkıyor. Kız bu saçma fikrine gülüyor.",
+  "new": "Baltayla tırmanmak, fikir olarak ne kadar yenilikçi görünse de sanıldığından çok daha zor çıkıyor. Kız bu saçma fikrine gülüyor.",
+  "why": "\"tuhaf biçimde\" (strangely) is not in the English."
+ },
+ {
+  "idx": 283,
+  "severity": "minor",
+  "category": "added",
+  "en": "It doesn't feel right, stealing from the dead. This is a desperate time, you tell yourself, in a vain attempt to feel better.\n\n[[s:gain.coin.2]]",
+  "old": "Ölüleri soymakta derinden rahatsız edici bir şey var. Zor zamanlardan geçildiğini kendine ne kadar tekrarlasan da içini rahatlatmıyor.\n\n[[s:gain.coin.2]]",
+  "new": "Ölüleri soymakta rahatsız edici bir şey var. Zor zamanlardan geçildiğini kendine ne kadar tekrarlasan da içini rahatlatmıyor.\n\n[[s:gain.coin.2]]",
+  "why": "\"deeply\" is added; English is \"It doesn't feel right\"."
+ },
+ {
+  "idx": 567,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "There is nothing to be found here, you reckon, after a moment of digging through bones.\n\n[[s:gain.exp.1]]",
+  "old": "Bir süre kemiklerin arasını eşeledikten sonra, burada işe yarar hiçbir şey olmadığını kabul etmek zorunda kalıyorsun.\n\n[[s:gain.exp.1]]",
+  "new": "Bir süre kemiklerin arasını eşeledikten sonra, burada bulunacak hiçbir şey olmadığına karar veriyorsun.\n\n[[s:gain.exp.1]]",
+  "why": "\"you reckon\" became \"you are forced to admit\", and \"nothing to be found\" became \"nothing useful\"."
+ },
+ {
+  "idx": 969,
+  "severity": "minor",
+  "category": "added",
+  "en": "The Beast attacks! The grounds around the noble Manor to the northeast become a scene of slaughter. Men and animals alike lie dead. The Manor's gates are shut.",
+  "old": "Canavar saldırıyor! Kuzeydoğudaki soylu Konak'ın çevresi bir mezbahaya dönüyor. İnsanlar da hayvanlar da ayrım gözetmeksizin öldürülüyor. Konak'ın kapıları kapalı.",
+  "new": "Canavar saldırıyor! Kuzeydoğudaki soylu Konak'ın çevresi bir mezbahaya dönüyor. İnsanlar da hayvanlar da ölü yatıyor. Konak'ın kapıları kapalı.",
+  "why": "English: \"Men and animals alike lie dead\" (a state); Turkish narrates indiscriminate killing, added."
+ },
+ {
+  "idx": 959,
+  "severity": "minor",
+  "category": "who",
+  "en": "A life, both innocent and sinful, to be sacrificed. An error. A spell, half-cast. The sacrifice escapes, carrying the horned visage. Something comes from beyond, tearing through the tapestry of fate; the first seal is broken. She runs. A howl pierces the night, snapping you back to consciousness. Was it just another vision, or did you really hear it? You leave in a hurry.\n\n[[s:gain.exp.1]]",
+  "old": "Hem masum hem günahkâr bir can, kurban edilmek üzere. Bir hata. Yarım kalmış bir büyü. Kurban kaçıyor, boynuzlu çehreyi taşıyarak. Öteden bir şey geliyor, kaderin dokumasını yırtarak. İlk mühür kırıldı. Bir kadın koşuyor. Bir uluma geceyi delip seni sertçe kendine getiriyor. Bu da başka bir görü müydü, yoksa gerçekten duydun mu? Aceleyle oradan ayrılıyorsun.\n\n[[s:gain.exp.1]]",
+  "new": "Hem masum hem günahkâr bir can, kurban edilmek üzere. Bir hata. Yarım kalmış bir büyü. Kurban kaçıyor, boynuzlu çehreyi taşıyarak. Öteden bir şey geliyor, kaderin dokumasını yırtarak. İlk mühür kırıldı. O koşuyor. Bir uluma geceyi delip seni sertçe kendine getiriyor. Bu da başka bir görü müydü, yoksa gerçekten duydun mu? Aceleyle oradan ayrılıyorsun.\n\n[[s:gain.exp.1]]",
+  "why": "English \"She runs\" is deliberately open (the sacrifice? someone else?); \"Bir kadın\" introduces a new woman, which closes the ambiguity."
+ },
+ {
+  "idx": 994,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "Perhaps foolishly, you shout out, demanding that whoever can hear you show themselves. Only wolves respond. The Woods feel even more hostile than before.\nYou gather all your determination.\n\n[[s:gain.dice.1]]\n[[s:gain.power.1]]",
+  "old": "Belki de biraz saflıkla, seni duyan kim varsa ortaya çıkmasını haykırıyorsun. Sana yalnızca kurtlar karşılık veriyor. Orman eskisinden de düşmanca görünüyor.\nBütün kararlılığını topluyorsun.\n\n[[s:gain.dice.1]]\n[[s:gain.power.1]]",
+  "new": "Belki de akılsızca, seni duyan kim varsa ortaya çıkmasını haykırıyorsun. Sana yalnızca kurtlar karşılık veriyor. Orman eskisinden de düşmanca görünüyor.\nBütün kararlılığını topluyorsun.\n\n[[s:gain.dice.1]]\n[[s:gain.power.1]]",
+  "why": "\"foolishly\" is not \"naively\" (saflıkla)."
+ },
+ {
+  "idx": 972,
+  "severity": "minor",
+  "category": "added",
+  "en": "\"As it was foretold,\" says the Fortuneteller. \"Will you allow us to purify this cursed thing?\"",
+  "old": "« Kehanette söylendiği gibi, » diyor Falcı ağırbaşlılıkla. « Bu lanetli şeyi arındırmamıza izin verir misin? »",
+  "new": "« Kehanette söylendiği gibi, » diyor Falcı. « Bu lanetli şeyi arındırmamıza izin verir misin? »",
+  "why": "\"ağırbaşlılıkla\" (gravely) is not in the English."
+ },
+ {
+  "idx": 1167,
+  "severity": "minor",
+  "category": "dropped",
+  "en": "People rejoiced as their hero, bloodied but triumphant, stood over the fallen Beast. Finally, he gained the admiration he craved! As the bravest of the villagers marveled at the monster's carcass, gasps of disbelief resounded! The Beast's form, no longer held by the curse that shaped it, shifted and transformed, revealing the maimed but recognizable face of the Mayor himself! No one knew what curse befell him, but they were sure of two things: his wife, the Sorceress, was to blame, and surely, the Noble was a hero, worthy of presiding over the land.\nShe was soon found, hiding in the Dark Woods, and exiled in shame. He reigned for long years, a just and brave man, beloved by his subjects.",
+  "old": "Kahramanları kan revan içinde ama muzaffer bir hâlde devrilmiş Canavar'ın başında dururken halk coşkuyla bayram etti. Nihayet o çok özlediği hayranlığı kazanmıştı! Kasabalılar canavarın leşini hayretle seyrederken bir anda şaşkın çığlıklar yükseldi! Onu biçimlendiren lanetten kurtulan Canavar'ın sureti kıpırdayıp dönüştü ve parçalanmış ama yine de tanınabilir bir yüz ortaya çıktı: Belediye Başkanı'nın ta kendisi! Lanetin aslını kimse tam olarak bilmiyordu, ama iki şeyden emindiler: suçlu, karısı Büyücü Kadın'dı; ve Asil, kuşkusuz bu toprakları yönetmeye layık bir kahramandı.\nKadın çok geçmeden Karanlık Orman'da saklanırken bulundu ve rezil edilerek sürgüne gönderildi. Asil ise uzun yıllar boyunca, adaletine ve yiğitliğine hayran tebaasının sevgisi içinde hüküm sürdü.",
+  "new": "Kahramanları kan revan içinde ama muzaffer bir hâlde devrilmiş Canavar'ın başında dururken halk coşkuyla bayram etti. Nihayet o çok özlediği hayranlığı kazanmıştı! Kasabalıların en yiğitleri canavarın leşine hayretle bakarken bir anda şaşkın çığlıklar yükseldi! Onu biçimlendiren lanetten kurtulan Canavar'ın sureti kıpırdayıp dönüştü ve parçalanmış ama yine de tanınabilir bir yüz ortaya çıktı: Belediye Başkanı'nın ta kendisi! Lanetin aslını kimse tam olarak bilmiyordu, ama iki şeyden emindiler: suçlu, karısı Büyücü Kadın'dı; ve Asil, kuşkusuz bu toprakları yönetmeye layık bir kahramandı.\nKadın çok geçmeden Karanlık Orman'da saklanırken bulundu ve rezil edilerek sürgüne gönderildi. Asil ise uzun yıllar boyunca, adaletine ve yiğitliğine hayran tebaasının sevgisi içinde hüküm sürdü.",
+  "why": "\"the bravest of the villagers\" is dropped."
+ },
+ {
+  "idx": 496,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "You tell them of the dead boy you've found. You lead them to the place, and their fears are confirmed. Their grief is deep, but so is their gratitude. Somehow, the morbid discovery was better than the horror of not knowing.",
+  "old": "Onlara bulduğun ölü oğlandan söz ediyorsun. Onları oraya götürüyorsun ve korkuları doğrulanıyor. Kederleri derin, minnetleri de öyle. Bir bakıma, bu acı kesinlik, bilmemenin dehşetinden iyidir.",
+  "new": "Onlara bulduğun ölü oğlandan söz ediyorsun. Onları oraya götürüyorsun ve korkuları doğrulanıyor. Kederleri derin, minnetleri de öyle. Bir bakıma, bu ürkütücü keşif bilmemenin dehşetinden iyiydi.",
+  "why": "\"the morbid discovery was better\" is a past-tense claim about the discovery, not a general truth about certainty."
+ },
+ {
+  "idx": 70,
+  "severity": "minor",
+  "category": "meaning",
+  "en": "You are prepared.",
+  "old": "Her şey hazır.",
+  "new": "Hazırlıklısın.",
+  "why": "\"You are prepared\" (you) became \"everything is ready\"; the sibling buttons say \"Hazırlıklısın\"."
+ }
+]
