@@ -4,7 +4,7 @@ Read this before translating. Add new recurring terms to the right section. Scen
 
 ## User decisions (override everything below)
 The user's rules for meaning, who/whose and natural Turkish live in **TRANSLATOR.md → Translation rules** (one list, with the user's examples). This file holds names, terms and style basics. When the user settles a new rule, add it there; when they settle a word, add it here (and to Avoid if a variant must not appear).
-- Plowman / laboureur = **Sabancı** (capitalised; suffixes with an apostrophe: Sabancı'nın, Sabancı'ya). The Farmer / fermier stays **Çiftçi**, a different character.
+- Plowman = **Sabancı** (capitalised; suffixes with an apostrophe: Sabancı'nın, Sabancı'ya). The Farmer stays **Çiftçi**, a different character.
 - Use natural Turkish words, not literal calques: Çiftçi, not "çift süren adam".
 - *Your conscience weighs heavy* = `Vicdanın sana ağır geliyor` (judged fine; don't re-raise).
 - *occult symbols / sigils* = `gizemli simgeler / mühürler` (judged fine; the item *Occult Folio* stays `Gizli İlimler Kitabı`).
@@ -25,11 +25,11 @@ One line per variant that must not appear, as `` - `avoid` → `use` `` (matched
 - `abanmış` → `tepende yükseliyor` / `tepesine dikilmiş` (*towering over*; `abanmak` = pressing down on)
 
 ## Rule text ([tech]…[/tech])
-- Gagnez X → "Kazan: X" ("[tech]Kazan: [[i:pip_gain]] [[i:pip_pow]].[/tech]", "[tech]Kazan: 1 [[i:exp]].[/tech]")
-- Perdez X → "Kaybet: X" ("[tech]Kaybet: [[i:pip_int]] [[i:pip_lose]].[/tech]")
-- Régénérez → yenile ("[tech]1 [[i:effort_die]] yenile.[/tech]", "Bütün [[i:effort_die]] zarlarını yenile.")
-- Épuisez → tüket ("[tech]1 [[i:effort_die]] tüket.[/tech]")
-- Piochez → Çek; Défaussez → At ("[[itm:X]] eşyasını at.", "[[last-scanned:item]] eşyasını at."); Prenez / Obtenez → Al / Kazan
+- Gain X → "Kazan: X" ("[tech]Kazan: [[i:pip_gain]] [[i:pip_pow]].[/tech]", "[tech]Kazan: 1 [[i:exp]].[/tech]")
+- Lose X → "Kaybet: X" ("[tech]Kaybet: [[i:pip_int]] [[i:pip_lose]].[/tech]")
+- Refresh → yenile ("[tech]1 [[i:effort_die]] yenile.[/tech]", "Bütün [[i:effort_die]] zarlarını yenile.")
+- Exhaust → tüket ("[tech]1 [[i:effort_die]] tüket.[/tech]")
+- Draw → Çek; Discard → At ("[[itm:X]] eşyasını at.", "[[last-scanned:item]] eşyasını at."); Take → Al; Gain → Kazan
 - Starting item: "[tech]Başlangıç eşyası olarak bir [[itm:X]] al.[/tech]"
 - Trade stack: "X'in Ticaret destesini şunlarla hazırla:", "…Ticaret destesinden istediğin bir eşyayı al.", "Kâşif'in Ticaret destesini kullan."
 
@@ -38,11 +38,11 @@ One line per variant that must not appear, as `` - `avoid` → `use` `` (matched
 - *the old gods* = `kadim tanrılar`.
 - Game terms:
   - effort die = Efor zarı
-  - tile (tuile) = karo
+  - tile = karo
   - Action Marker = Eylem işaretçisi
   - Trait card = Özellik kartı
   - Adversity card = Felaket kartı
-  - Trade stack (pile Commerce) = Ticaret destesi
+  - Trade stack = Ticaret destesi
   - purple destiny = mor kader
   - ritual item = ritüel eşyası (errata: RİTÜEL eşyası)
 - Modes: Normal, Kâşif (Explorer), Meydan Okuyan (Challenger), Kadere Bağlı (Bound by Fate). Difficulty: Kolay / Normal / Zor.

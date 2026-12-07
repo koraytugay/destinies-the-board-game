@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Destinies FR->TR translation tool. All binary work lives here; translators only write JSON.
+"""Destinies EN->TR translation tool. The Turkish is written into the French slot (the game has no Turkish);
+French is never a source. All binary work lives here; translators only write JSON.
 
   python3 -I tool.py status                 # every target: batches done/total, next batch (refreshes PROGRESS.md)
   python3 -I tool.py discover               # add newly downloaded scenarios/item tables to targets.json
@@ -124,7 +125,8 @@ def setup(t):
     todo = []
     for i, (f, w, v) in enumerate(ents):
         L = langs(v) if w == 2 else None
-        if L and worth_translating(L[1].get('fr', '')):
+        # select by the English (the source); 'fr' must exist only because that is the field we overwrite
+        if L and 'fr' in L[1] and (worth_translating(L[1].get('en', '')) or worth_translating(L[1]['fr'])):
             todo.append({'idx': i, 'key': L[0], 'en': L[1].get('en', ''), 'fr': L[1]['fr']})
     if any(re.search('[ıİşŞğĞ]', e['fr']) for e in todo):
         sys.exit(f'{t}: game file already contains Turkish, not an untouched original')
