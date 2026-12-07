@@ -8,10 +8,10 @@ Read this before translating. Add new recurring terms to the right section. Scen
 - Use natural Turkish words, not literal calques: Çiftçi, not "çift süren adam".
 
 ## Style
-- Address the player as "sen" (singular), in menus, narration and NPC lines alike, even where the French has "vous". Yes/no system questions may be impersonal ("Ana menüye dönülsün mü?").
-- Story text: literary present tense. Endings (`ending.*`): past tense (-di), as in the French passé simple.
+- Address the player as "sen" (singular), in menus, narration and NPC lines alike, even where the source is formal. Yes/no system questions may be impersonal ("Ana menüye dönülsün mü?").
+- Story text: literary present tense. Endings (`ending.*`): past tense (-di).
 - Choices and buttons: short imperatives ("Ona yaklaş.", "Koş.", "Hancı'yı seç.").
-- Keep « » and the other quotes as the French has them. Seed lines are used verbatim, even when they use "…".
+- Quotes: « » for spoken lines. Seed lines are used verbatim, even when they use "…".
 - Leave debug or internal labels ("n recruit", "w ritual", ".SOLO MANAGER") as they are, or translate them plainly. They don't show on screen.
 - Errata notes ("FRENCH ERRATA TEXT…"): translate faithfully.
 

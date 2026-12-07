@@ -142,8 +142,9 @@ def check(t, name, quiet=False):
     for e in inp:
         s = out.get(str(e['idx']))
         if s is None: errs.append(f"idx {e['idx']} ({e['key']}): not translated"); continue
-        if sorted(PH.findall(s)) != sorted(PH.findall(e['fr'])):
-            errs.append(f"idx {e['idx']} ({e['key']}): placeholders {sorted(PH.findall(e['fr']))} -> {sorted(PH.findall(s))}")
+        got = sorted(PH.findall(s))
+        if got not in (sorted(PH.findall(e['en'])), sorted(PH.findall(e['fr']))):  # source is en; fr for French-only entries
+            errs.append(f"idx {e['idx']} ({e['key']}): placeholders {sorted(PH.findall(e['en']))} -> {got}")
     extra = set(out) - {str(e['idx']) for e in inp}
     if extra: errs.append(f'unexpected idx: {sorted(extra)[:10]}')
     if not quiet: print('\n'.join(errs) or f'{t}/{name}: OK ({len(inp)} entries)')

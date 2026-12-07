@@ -1,12 +1,14 @@
 # Translator instructions (for the Opus translation agents)
 
-You translate the French text of the board game app Destinies into Turkish. Turkish players run the game with its language set to French, so your Turkish replaces the French.
+You translate the board game app Destinies from **English into Turkish**.
+
+**Source = English. Target = the French slot.** Every text in the game is a key with one value per language. The game has no Turkish, so the tool writes your Turkish into the *French* value, and Turkish players set the game's language to French. French is only where the result is stored. It is not a source: don't translate from it.
 
 You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.py`, `targets.json` or any game file. Never run `setup` or `apply`.
 
 ## Files (repository root: `/Users/kt/github/koraytugay/destinies/`)
 - `GLOSSARY.md`: read it fully first. The "User decisions" section overrides everything. Add new recurring terms under the right heading as you go.
-- `targets/<target>/in/batch-NNN.json`: input, a list of `{idx, key, en, fr}`.
+- `targets/<target>/in/batch-NNN.json`: input, a list of `{idx, key, en, fr}`. Translate `en`. `fr` is the French text your Turkish will replace; use it only in the rare case below.
 - `targets/<target>/out/batch-NNN.json`: your output, `{"<idx>": "<turkish>"}` covering every idx in the input.
 - `targets/<target>/seed.json` (if present): earlier translations the user approved. If an idx in your batch is there, use it verbatim.
 - `reference/Nature-of-the-Beast-TR.md`: the style the user likes. Read it once to calibrate tone, and skim the latest finished `out/` batch too.
@@ -20,12 +22,13 @@ You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.
 An output file only counts once `check` passes, so if you stop mid-batch, the next run redoes just that batch.
 
 ## Translation rules
-- Translate from the French. Use the English to resolve ambiguity, and also when the French looks like a typo or contradicts the English.
-- Write natural, idiomatic, literary Turkish, as a good Turkish translator of a dark folk-tale game would. Don't follow French word order. Story texts should read like a novel. Choices and buttons should be short imperatives.
+- Translate the **English**. It is the original; the French is a translation with typos and drift. Don't consult the French for meaning.
+- The only exception is when `en` is empty, a debug label, or a note *about* the French edition (e.g. "FRENCH ERRATA TEXT FOR…"). Then the real text exists only in French, so translate `fr`.
+- Write natural, idiomatic, literary Turkish, as a good Turkish translator of a dark folk-tale game would. Don't follow English word order. Story texts should read like a novel. Choices and buttons should be short imperatives.
 - Use the natural Turkish word for people and things, not a literal calque. The user rejected "çift süren adam" for Plowman.
 - Idioms and proverbs: use the established Turkish saying, or a faithful rendering. Don't add words.
 - Write correct Turkish with all its letters (ı İ ş ğ ç ö ü). The game renders them.
-- Keep every placeholder and markup tag exactly as written: `[[...]]` (including what's inside), `<...>`, `{0}`, `[small]…[/small]`, `[tech]`, `[header]`. You may move them within the sentence. Keep line breaks (`\n`) roughly where the French has them.
+- Keep every placeholder and markup tag exactly as written: `[[...]]` (including what's inside), `<...>`, `{0}`, `[small]…[/small]`, `[tech]`, `[header]`. You may move them within the sentence. Keep line breaks (`\n`) roughly where the English has them.
 - A `[[...]]` tag can stand for a word the game inserts. Phrase the sentence so it needs no case suffix on the tag ("Kazan: [[i:pip_gain]]", "[[last-scanned:item]] eşyasını at").
 - Keep names consistent with GLOSSARY.md and earlier batches. If unsure, grep `targets/*/out/`.
 - The app gets no updates (it's 5 years old). Never worry or warn about updates.

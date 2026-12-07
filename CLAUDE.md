@@ -1,6 +1,6 @@
-# Destinies: French → Turkish translation
+# Destinies: English → Turkish translation (stored in the French slot)
 
-The user is translating the Destinies board game app into Turkish. There are two copies on this Mac: the App Store version (`/Applications/Destinies.app`) and the Steam version. Both store identical text files under different folders (`GAMES` in tool.py). `apply` writes to every copy that has the file and backs up each one as `game-before-apply.<copy>.bin`. `discover` and `setup` read from either copy. The Turkish text replaces the French, so the game is played with its language set to **French**. The goal is eventually **all scenarios**, done gradually.
+The user is translating the Destinies board game app into Turkish. There are two copies on this Mac: the App Store version (`/Applications/Destinies.app`) and the Steam version. Both store identical text files under different folders (`GAMES` in tool.py). `apply` writes to every copy that has the file and backs up each one as `game-before-apply.<copy>.bin`. `discover` and `setup` read from either copy. **Source = English, target = the French slot.** The game has no Turkish, so the Turkish is written into each text's French value, and the game is played with its language set to French. French is never the translation source. The goal is eventually **all scenarios**, done gradually.
 
 ## Start here
 1. Run `python3 -I tool.py status`. It shows each target (menus, items, each scenario), its batches done/total, and the next batch. It also rewrites the status block in PROGRESS.md.
@@ -26,6 +26,7 @@ Only downloaded content can be translated. Downloaded as of 2026-12-06: the core
 
 ## Facts and rules
 - The game data is protobuf without a schema. **Never patch the game files by hand or with new scripts; always use tool.py.** An earlier ad-hoc encoder broke the "conditional" entries (field 3), which caused errors like `CONDITIONAL STRING_NOT_FOUND`. Entries are addressed by position (idx), because keys are not unique.
+- Translate from the English (the original), never from the French. This was decided by the user on 2026-12-06. Nature of the Beast, the menus and the items were translated from the French before that; their fidelity check against the English is in `review/`.
 - Real Turkish letters (ı İ ş ğ) render fine in the game; this was tested. `FOLD_TR=1` exists only as a fallback.
 - The app is about 5 years old and gets no updates. Don't worry or warn about updates overwriting files.
 - Don't modify the app bundles. Only the downloaded data files are edited: App Store: `~/Library/Containers/4D9171DC-…/Data/Documents/cas/cache/data/`; Steam: `~/Library/Application Support/com.luckyduckgames.destinies.steam/cas/cache/data/`. The Steam copy only has the scenarios downloaded in it, so if a scenario is missing there, ask the user to download it in the Steam version too and then re-run apply.

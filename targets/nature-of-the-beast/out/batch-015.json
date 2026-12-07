@@ -13,7 +13,7 @@
  "1037": "Ne kadar uğraşsan da ağzından tek bir cevap alamıyorsun. Adam tarifsiz bir dehşet içinde.",
  "1038": "Eyerin üstüne çıkıp ayağa kalkıyorsun, ama dengeni koruyamıyorsun. Neyse ki aşağıdaki kar düşüşünü yumuşatıyor. Kız kahkahayı basıyor.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]",
  "1039": "Öteki paralı askerin izlerini yakındaki çalılığa kadar sürüyorsun ve korkunç bir manzarayla karşılaşıyorsun. Canavar onu bulmuş ve geriye pek bir şey bırakmamış… Kana bulanmış karın ortasında küçük, ezilmiş bir sandık duruyor. İçinden altın ve gümüş pırıltıları sızıyor.\n\n[[s:gain.handmirror]]\n[[s:gain.coin.2]]",
- "1040": "Dengeni korumaya çalışarak atın sırtında ayağa kalkıyorsun. İlmik tam tepende; hiç zorlanmadan uzanıp yakalıyorsun. Kızın küçümseyen bakışları altında akrobasi hünerlerini sergilemek hiç de kolay olmasa da güç bela kendini yukarı çekiyor ve sonunda yuvaya ulaşıyorsun.",
+ "1040": "Dengeni korumaya çalışarak atın sırtında ayağa kalkıyorsun. İlmik tam tepende; hiç zorlanmadan uzanıp yakalıyorsun. Kız'ın küçümseyen bakışları altında akrobasi hünerlerini sergilemek hiç de kolay olmasa da güç bela kendini yukarı çekip sonunda yuvaya ulaşıyorsun.",
  "1041": "Demirci'nin çırağı, korktuğu her hâlinden belli, sana yaklaşıyor. Elinde senin silahın olduğu anlaşılan bir şey taşıyor.\n\n[[s:gain.dice.1]]",
  "1042": "Eyerin üstünde ayağa kalkarsan ilmiğe uzanabilirsin belki…",
  "1043": "Bedava bir yemek teklifi onu çabucak kendine getiriyor.\n\n[[s:poi.manor.story.1]]",
@@ -33,7 +33,7 @@
  "1062": "« Bir canavarı durdurmaya yetmeyebilir... ama kurtlara karşı epey işine yarar! »",
  "1064": "Asırlık ağaca vuruyorsun, ama tek başardığın baltanı gövdeye derin derin saplamak oluyor… Belki tırmanmak için ona basamak gibi basabilirsin…",
  "1065": "Demirci'nin çırağı sana bir armağan bırakmış. Kumaş örtüsünü açtığında gümüş ucu mum ışığında parıl parıl parlıyor. İşte gerçek bir canavar avcısının silahı.\n\n[[s:gain.silverspear]]",
- "1066": "Köpeğin cesaretlendirilmeye ihtiyacı yok: Avının üstüne atılıp işini çabucak bitiriyor, geriye kanlı birkaç parçadan başka bir şey bırakmıyor. Sonra seslenişlerine aldırmadan, yeni avların hevesiyle karanlığa dalıp kayboluyor... Ama tilki artık yok, zavallı çiftçi de sevinçten havalara uçuyor.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
+ "1066": "Köpeğin cesaretlendirilmeye ihtiyacı yok: Avının üstüne atılıp işini çabucak bitiriyor, geriye kanlı birkaç parçadan başka bir şey bırakmıyor. Sonra seslenişlerine aldırmadan, yeni avların hevesiyle karanlığa dalıp kayboluyor... Ama tilki artık yok, zavallı Çiftçi de sevinçten havalara uçuyor.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
  "1067": "Tuhaf sözler, tuhaf işaretler. Hiçbir şey anlamıyorsun, ama korku yine de içine işliyor. Evden aceleyle çıkıyorsun.\n\n[[s:lose.intelligence.1]]\n[[s:lose.dice.1]]",
  "1068": "« Akıllıca! » diye alay ediyor Sabancı. « Çok akıllıca! Önünde ilginç bir gelecek olabilir! Ama benim demek istediğim bu değildi! »\n\n[[s:gain.exp.1]]",
  "1069": "Baltayla tırmanmak, fikir olarak ne kadar yenilikçi görünse de tuhaf biçimde sanıldığından çok daha zor çıkıyor. Kız bu saçma fikrine gülüyor."

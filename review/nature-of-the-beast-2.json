@@ -1,0 +1,402 @@
+[
+ {
+  "target": "menu",
+  "idx": 125,
+  "severity": "improve",
+  "old": "Efsanevi Kayıp Katedral etrafındaki kadim çatışma, senin Tanrı'nın unuttuğu bu Bretanya köşesine gelişinle yeniden alevlendi. Bu efsanevi savaşta kimin safında yer alacaksın? Yoksa kendi Kaderini mi örmeyi seçeceksin?",
+  "new": "Efsanevi Kayıp Katedral etrafındaki kadim çatışma, Tanrı'nın unuttuğu bu Bretanya köşesine senin gelişinle yeniden alevlendi. Bu efsanevi savaşta kimin safında yer alacaksın? Yoksa kendi Kaderini mi örmeyi seçeceksin?",
+  "why": "'senin Tanrı'nın' first reads as 'your God's'; move 'senin' next to 'gelişinle'."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 7,
+  "severity": "improve",
+  "old": "Ölümcül bıçağı yiyen Canavar son nefesini veriyor. Sevinç çığlıkları yükseliyor.",
+  "new": "Ölümcül darbeyi alan Canavar son nefesini veriyor. Sevinç çığlıkları yükseliyor.",
+  "why": "'bıçağı yemek' is slangy (street-fight register) in a solemn finale."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 20,
+  "severity": "improve",
+  "old": "Sen onu öldürürken Canavar, pençeli elini son ve boş bir savunma çabasıyla kaldırıyor. Kanlar içinde, ölesiye yorgun, o canavarca cesedin başında dikiliyorsun.",
+  "new": "Sen onu öldürürken Canavar, pençeli elini son, beyhude bir savunma çabasıyla kaldırıyor. Kanlar içinde, ölesiye yorgun, o canavarca cesedin başında dikiliyorsun.",
+  "why": "'boş' is a calque of 'vain'; 'beyhude' is the natural literary word."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 114,
+  "severity": "improve",
+  "old": "Canavar her geçen an biraz daha yaklaşıyor. Çok geçmeden onu durdurmak için artık çok geç olacak.",
+  "new": "Canavar her geçen an biraz daha yaklaşıyor. Yakında onu durdurmak için artık çok geç olacak.",
+  "why": "'Çok geçmeden … çok geç' clumsy echo in one sentence."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 135,
+  "severity": "error",
+  "old": "Yaşına göre şaşırtıcı bir çeviklikle kayalık patikadan iniyor ve aşağıda toplanmış küçük kalabalığı karşılıyorsun. Onları dolambaçlı uzun yoldan götürüp sonunda Çember'e ulaştırıyorsun.",
+  "new": "Yaşına göre şaşırtıcı bir çeviklikle kayalık patikadan iniyorsun ve aşağıda toplanmış küçük kalabalığı karşılıyorsun. Onları dolambaçlı uzun yoldan götürüp sonunda Çember'e ulaştırıyorsun.",
+  "why": "Person mismatch: 'iniyor' (3sg) for your action."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 137,
+  "severity": "improve",
+  "old": "Yaratığın gözlerinin içine son bir kez bakıyorsun ve bıçağın kalbini deliyor.",
+  "new": "Yaratığın gözlerinin içine son bir kez bakıyorsun ve bıçağını kalbine saplıyorsun.",
+  "why": "'bıçağın kalbini' reads as genitive ('the blade's heart')."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 157,
+  "severity": "error",
+  "old": "Canavar'ın o korkunç bakışlarını, gözlerinde gördüğün acıyı hatırlıyor ve Kral'a anlatıyorsun. Dinliyor. Başını sallıyor. « Yardımıma ihtiyacın olduğunda, » diyor, artık ciddi bir sesle,",
+  "new": "Canavar'ın o korkunç bakışlarını, gözlerinde gördüğün acıyı hatırlayıp Kral'a anlatıyorsun. Dinliyor. Başını sallıyor. « Yardımıma ihtiyacın olduğunda, » diyor, artık ciddi bir sesle,",
+  "why": "Person mismatch: 'hatırlıyor' (3sg) reads as the King remembering."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 197,
+  "severity": "consistency",
+  "old": "« Konağın ahırında eskiden bir sürü at olurdu. Canavar bazılarını öldürdü, kalanlar da dört bir yana dağıldı. »",
+  "new": "« Konak'ın ahırında eskiden bir sürü at olurdu. Canavar bazılarını öldürdü, kalanlar da dört bir yana dağıldı. »",
+  "why": "Konak is a place name (Konak'a, Konak'ın elsewhere)."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 236,
+  "severity": "error",
+  "old": "« İğrenç bir şey. Bunu sana seve seve satın alacak biri varsa o da Romanlardır. »",
+  "new": "« İğrenç bir şey. Bunu senden seve seve satın alacak biri varsa o da Romanlardır. »",
+  "why": "Buying FROM you needs ablative 'senden'; 'sana satın almak' = buy for you."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 273,
+  "severity": "error",
+  "old": "Gümüş kadehi alıyorsun; tabernakülün içine birkaç para bırakıp kapağını yeniden kapatıyor, gizlemek için üstüne moloz yığıyorsun.\nVicdanın rahat.\n\n[[s:gain.chalice]]\n[[s:lose.coin.2]]",
+  "new": "Gümüş kadehi alıyorsun; tabernakülün içine birkaç para bırakıp kapağını yeniden kapatıyorsun; gizlemek için de üstüne moloz yığıyorsun.\nVicdanın rahat.\n\n[[s:gain.chalice]]\n[[s:lose.coin.2]]",
+  "why": "Person mismatch: 'kapatıyor' (3sg) for your action."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 293,
+  "severity": "consistency",
+  "old": "Burada olduğunu herkese duyuruyorsun. Canavar yeniden mi saldırmak istiyor? Gelsin bakalım, seni bekliyor!\nArkanda meraklı köylüler toplanıyor; fısıltılarında hem cesaretten hem delilikten söz ediliyor.",
+  "new": "Burada olduğunu herkese duyuruyorsun. Canavar yeniden mi saldırmak istiyor? Gelsin bakalım, seni bekliyor!\nArkanda meraklı kasabalılar toplanıyor; fısıltılarında hem cesaretten hem delilikten söz ediliyor.",
+  "why": "Setting is a town; elsewhere 'kasabalılar' (cf. idx 1322 'Meraklı kasabalıların')."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 296,
+  "severity": "consistency",
+  "old": "Hayvani kükremeler de çığlıklar da yerini sessizliğe bıraktığında, evlerinden çıkmaya cesaret edenler bir katliam manzarasıyla karşılaştı; leş yiyiciler ölülerle karınlarını doyuruyordu. Hepsinden tuhafı, kayıp Belediye Başkanı'nın karısının, kimilerinin Büyücü Kadın dediği kadının cesedi Kilise'nin sunağında bulundu. İnsanlar fısıltıyla bir lanetten söz etti. Canavar'ın bıraktığı bir uyarıdan. Bu kaderi hak etmek için hangi günahları işlediğini kimse bilemedi, ama köylüler ne olur ne olmaz diye onu Hristiyan usulüyle gömmekten kaçındı. Ne Belediye Başkanı ne de Canavar bir daha görüldü.",
+  "new": "Hayvani kükremeler de çığlıklar da yerini sessizliğe bıraktığında, evlerinden çıkmaya cesaret edenler bir katliam manzarasıyla karşılaştı; leş yiyiciler ölülerle karınlarını doyuruyordu. Hepsinden tuhafı, kayıp Belediye Başkanı'nın karısının, kimilerinin Büyücü Kadın dediği kadının cesedi Kilise'nin sunağında bulundu. İnsanlar fısıltıyla bir lanetten söz etti. Canavar'ın bıraktığı bir uyarıdan. Bu kaderi hak etmek için hangi günahları işlediğini kimse bilemedi, ama kasabalılar ne olur ne olmaz diye onu Hristiyan usulüyle gömmekten kaçındı. Ne Belediye Başkanı ne de Canavar bir daha görüldü.",
+  "why": "Town is 'kasaba'; townsfolk are 'kasabalılar' elsewhere."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 297,
+  "severity": "consistency",
+  "old": "Canavar yeniden saldırdığında Asil silahsız ve hazırlıksız yakalandı. Yine de köylülerin alaylarıyla kışkırtılıp şansını denedi. Canavar'ın melun gücüne karşı dikildi ve kanlar içinde lime lime edildi. Sonuç vermemiş olsa da bu fedakârlık ona hiç değilse bir parça saygı kazandırdı; sonraki yıllarda, Kral'ın avcıları canavarı nihayet alt ettikten çok sonra bile, bazıları hâlâ kadeh kaldırıp zavallı Asil'in şerefine içti.",
+  "new": "Canavar yeniden saldırdığında Asil silahsız ve hazırlıksız yakalandı. Yine de kasabalıların alaylarıyla kışkırtılıp şansını denedi. Canavar'ın melun gücüne karşı dikildi ve kanlar içinde lime lime edildi. Sonuç vermemiş olsa da bu fedakârlık ona hiç değilse bir parça saygı kazandırdı; sonraki yıllarda, Kral'ın avcıları canavarı nihayet alt ettikten çok sonra bile, bazıları hâlâ kadeh kaldırıp zavallı Asil'in şerefine içti.",
+  "why": "Town is 'kasaba'; townsfolk are 'kasabalılar' elsewhere."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 300,
+  "severity": "consistency",
+  "old": "Lanet sonunda kurbanını yiyip bitirdiğinde ay gökte parlıyordu. Onu dizginleyecek bir zerre insanlık bile kalmayan Canavar kasabanın üstüne çullandı ve sokakları kana buladı. Lanetli oğlunu durdurmak için son bir çaresiz çabayla Cadı canavarın karşısına dikildi, ama onun hayvani öfkesi karşısında güçsüz kaldı. Köylüler silahlanmış ve kararlı bir hâlde gelip pek çok can pahasına canavarı yendiklerinde onu kurtarmak için artık çok geçti.",
+  "new": "Lanet sonunda kurbanını yiyip bitirdiğinde ay gökte parlıyordu. Onu dizginleyecek bir zerre insanlık bile kalmayan Canavar kasabanın üstüne çullandı ve sokakları kana buladı. Lanetli oğlunu durdurmak için son bir çaresiz çabayla Cadı canavarın karşısına dikildi, ama onun hayvani öfkesi karşısında güçsüz kaldı. Kasabalılar silahlanmış ve kararlı bir hâlde gelip pek çok can pahasına canavarı yendiklerinde onu kurtarmak için artık çok geçti.",
+  "why": "Town is 'kasaba'; townsfolk are 'kasabalılar' elsewhere."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 312,
+  "severity": "consistency",
+  "old": "Konağın yanındaki ahır, Canavar'ın saldırısında ağır hasar görmüş.",
+  "new": "Konak'ın yanındaki ahır, Canavar'ın saldırısında ağır hasar görmüş.",
+  "why": "Konak is a place name (Konak'a, Konak'ın elsewhere)."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 369,
+  "severity": "error",
+  "old": "Büyü boğazından ateş gibi fışkırıyor. Ne yıllarca süren gizli ilim çalışmaları ne de son günlerin çileleri seni bu son büyüyü yapmanın acısına hazırlamıştı. Ama görüşün kararırken bile bu fedakârlığı kucaklıyor, lanetli ruh duysun diye o adı haykırıyorsun. Hatırlasın diye.",
+  "new": "Büyü boğazından ateş gibi fışkırıyor. Ne yıllarca süren gizli ilim çalışmaları ne de son günlerin çileleri seni bu son büyüyü yapmanın acısına hazırlamıştı. Ama görüşün kararırken bile bu fedakârlığı kucaklayıp lanetli ruh duysun diye o adı haykırıyorsun. Hatırlasın diye.",
+  "why": "Person mismatch: 'kucaklıyor' (3sg) for your action."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 371,
+  "severity": "improve",
+  "old": "Kar kana bulanmış; uzaklardan, ahırdan kaçmış olması gereken bir atın panik içindeki kişnemesi geliyor.",
+  "new": "Kar kana bulanmış; uzaklardan, belli ki ahırdan kaçmış bir atın panik içindeki kişnemesi geliyor.",
+  "why": "'kaçmış olması gereken' is a calque of 'must have escaped' and reads as 'ought to have'."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 373,
+  "severity": "consistency",
+  "old": "Şan şöhret kazanma fırsatını yitiren Asil, köylülerin alayları arasında utanç içinde çekip gitti. Söylenene göre çok geçmeden yine akılsızca giriştiği başka bir kahramanlık sevdasında can verdi.",
+  "new": "Şan şeref kazanma fırsatını yitiren Asil, kasabalıların alayları arasında utanç içinde çekip gitti. Söylenene göre çok geçmeden yine akılsızca giriştiği başka bir kahramanlık sevdasında can verdi.",
+  "why": "Glossary: glory = 'şan şeref'; townsfolk = 'kasabalılar'."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 409,
+  "severity": "error",
+  "old": "Bir yerlerde, belli belirsiz, meydan okuyan bir uluma yükseliyor. Canavar direniyor, biçimine sımsıkı tutunuyor. İradeni zorluyor, gücünü harcıyor, direnişini eziyorsun. Yine de başarıp başaramadığından emin değilsin.",
+  "new": "Bir yerlerde, belli belirsiz, meydan okuyan bir uluma yükseliyor. Canavar direniyor, biçimine sımsıkı tutunuyor. İradeni zorluyorsun, gücünü harcıyorsun, direnişini eziyorsun. Yine de başarıp başaramadığından emin değilsin.",
+  "why": "Person mismatch: first two verbs in 3sg; after 'Canavar direniyor' they read as the Beast's actions."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 411,
+  "severity": "consistency",
+  "old": "Meraklı köylüler arkanda toplanmış seyrediyor. Bir gösteri mi bekliyorlar?",
+  "new": "Meraklı kasabalılar arkanda toplanmış seyrediyor. Bir gösteri mi bekliyorlar?",
+  "why": "Town is 'kasaba'; cf. idx 1322 'Meraklı kasabalıların'."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 451,
+  "severity": "error",
+  "old": "Rüzgâr ve yağmur onu yüzyıllar boyunca aşındırmış. Belki eski güç simgeleri daha iyi durumda olsaydı Çember bu kirlenmeyi kendiliğinden kovabilirdi?\nŞekiller tanıdık; yıllar boyunca onları defalarca gördün. Taşlar'ı titizlikle kazıyarak kat kat likenleri temizliyor, işaretleri derinleştiriyorsun… Ay ışığı giderek parlıyor.",
+  "new": "Rüzgâr ve yağmur onu yüzyıllar boyunca aşındırmış. Belki eski güç simgeleri daha iyi durumda olsaydı Çember bu kirlenmeyi kendiliğinden kovabilirdi?\nŞekiller tanıdık; yıllar boyunca onları defalarca gördün. Taşlar'ı titizlikle kazıyarak kat kat likenleri temizleyip işaretleri derinleştiriyorsun… Ay ışığı giderek parlıyor.",
+  "why": "Person mismatch: 'temizliyor' (3sg) for your action."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 477,
+  "severity": "error",
+  "old": "Arana mesafe koyarak kurdun dikkatini çekiyorsun. Seni belki daha kolay bir av sayarak temkinle peşine takılıyor. Kurnazlık ve sabırla onu atlatıyor, sonra tarlaya geri dönüyorsun. At şimdilik güvende.",
+  "new": "Arana mesafe koyarak kurdun dikkatini çekiyorsun. Seni belki daha kolay bir av sayarak temkinle peşine takılıyor. Kurnazlık ve sabırla onu atlatıp tarlaya geri dönüyorsun. At şimdilik güvende.",
+  "why": "Person mismatch: 'atlatıyor' (3sg) reads as the wolf outwitting you."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 513,
+  "severity": "improve",
+  "old": "Canavar'a dönüşen adamı yargılamayacaksın. Ama o ne buyurursa onu yapacaksın. Canını hiçbir zafer duygusu taşımadan alıyorsun; sana yol gösteren tek şey, hizmet ettiğin kadına karşı görevin. Yapılması gereken bu.",
+  "new": "Canavar'a dönüşen adamı yargılamayacaksın. Ama Hanımın ne buyurursa onu yapacaksın. Canını hiçbir zafer duygusu taşımadan alıyorsun; sana yol gösteren tek şey, hizmet ettiğin kadına karşı görevin. Yapılması gereken bu.",
+  "why": "After 'adamı', 'o' reads as the man; it is the Mistress who commands."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 530,
+  "severity": "improve",
+  "old": "Elin cebindeyken yaşlı bir adam birden uyanıyor. « Y-yapma! » diye inliyor. « Hırsız! Bırak beni! » Kimse fark etmeden Belediye Binası'ndan aceleyle çıkıyorsun.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
+  "new": "Elin onun cebindeyken yaşlı bir adam birden uyanıyor. « Y-yapma! » diye inliyor. « Hırsız! Bırak beni! » Kimse fark etmeden Belediye Binası'ndan aceleyle çıkıyorsun.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
+  "why": "'Elin cebindeyken' reads as your hand in your own pocket."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 551,
+  "severity": "error",
+  "old": "Kuş başını kaldırdığında olduğun yerde donup kalarak yavaş ve dikkatli ilerliyorsun. Çok geçmeden uzanıp yakalayabileceğin kadar yaklaşıyor ve onu çevik bir hareketle kapıyorsun. Hiç çırpınmıyor.\n\n[[s:gain.crow]]",
+  "new": "Kuş başını kaldırdığında olduğun yerde donup kalarak yavaş ve dikkatli ilerliyorsun. Çok geçmeden uzanıp yakalayabileceğin kadar yaklaşıyorsun ve onu çevik bir hareketle kapıyorsun. Hiç çırpınmıyor.\n\n[[s:gain.crow]]",
+  "why": "Person mismatch: 'yaklaşıyor' (3sg) reads as the crow approaching."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 600,
+  "severity": "consistency",
+  "old": "İp dalın üstünden uçup sıkıca tutunuyor! Kızın tepeden bakan bakışları işini daha da zorlaştırsa da güç bela önce ilmiğe, sonra yuvaya ulaşıyorsun.\n\n[tech][[itm:Rope]] eşyasını at.[/tech]",
+  "new": "İp dalın üstünden uçup sıkıca tutunuyor! Kız'ın tepeden bakan bakışları işini daha da zorlaştırsa da güç bela önce ilmiğe, sonra yuvaya ulaşıyorsun.\n\n[tech][[itm:Rope]] eşyasını at.[/tech]",
+  "why": "Kız is used as a name elsewhere with apostrophe (Kız'ın, Kız'a)."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 635,
+  "severity": "improve",
+  "old": "Kurbanını açıkta, göz önünde bırakıyorsun; daha geri çekilmeye vakit bulamadan Canavar üstüne atılıyor. Kemikler kırılıyor, kan akıyor.\nCanavar onu tek lokmada yutuyor.\n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]",
+  "new": "Kurbanını açıkta, göz önünde bırakıyorsun; daha geri çekilmeye vakit bulamadan Canavar kurbanın üstüne atılıyor. Kemikler kırılıyor, kan akıyor.\nCanavar onu tek lokmada yutuyor.\n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]",
+  "why": "Bare 'üstüne atılıyor' after a 'you' clause reads as 'pounces on you'."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 639,
+  "severity": "improve",
+  "old": "Kurbanını açıkta, göz önünde bırakıyorsun; daha geri çekilmeye vakit bulamadan Canavar üstüne atılıyor. Kemikler kırılıyor, kan akıyor.\nCanavar zavallı hayvana yırtıcı bir vahşetle saldırıyor.\n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]",
+  "new": "Kurbanını açıkta, göz önünde bırakıyorsun; daha geri çekilmeye vakit bulamadan Canavar kurbanın üstüne atılıyor. Kemikler kırılıyor, kan akıyor.\nCanavar zavallı hayvana yırtıcı bir vahşetle saldırıyor.\n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]",
+  "why": "Bare 'üstüne atılıyor' after a 'you' clause reads as 'pounces on you'."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 653,
+  "severity": "improve",
+  "old": "Mızrağın uçuyor ve Canavar'ın bacağına saplanıyor. Yine de bu onun kaçmasına engel olmuyor; bir kez daha gözden kayboluyor… Ama bu yarayla er geç yere yığılacağını biliyorsun. Giderek kalabalıklaşan bir topluluk ardında, kanlı izini sürüyorsun.\n\n[tech][[itm:SilverSpear]] eşyasını at.[/tech]",
+  "new": "Mızrağın uçuyor ve Canavar'ın bacağına saplanıyor. Yine de bu onun kaçmasına engel olmuyor; bir kez daha gözden kayboluyor… Ama bu yarayla er geç yere yığılacağını biliyorsun. Ardında giderek kalabalıklaşan bir toplulukla kanlı izini sürüyorsun.\n\n[tech][[itm:SilverSpear]] eşyasını at.[/tech]",
+  "why": "'bir topluluk ardında' means 'behind a crowd'; the crowd follows you (cf. idx 644)."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 715,
+  "severity": "consistency",
+  "old": "Kiliseye girdiğin anda bütün gözler sana çevriliyor. Hepsi burada toplanmış, avında sana yardım edeceklerine söz verenlerin hepsi; yanlarında başkalarını da getirmişler. Milisin hazır.",
+  "new": "Kilise'ye girdiğin anda bütün gözler sana çevriliyor. Hepsi burada toplanmış, avında sana yardım edeceklerine söz verenlerin hepsi; yanlarında başkalarını da getirmişler. Milisin hazır.",
+  "why": "Kilise is a place name with apostrophe everywhere else."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 802,
+  "severity": "error",
+  "old": "[[s:finale.N.Recruit.4.howl]] Canavar karanlıkta ilerliyor, dosdoğru senin hazırladığın yola. Hazırlan![[s:finale.N.Recruit.4.workfast]] [[s:finale.N.Recruit.4.settrap]] [[s:finale.N.Recruit.4.bait]]",
+  "new": "[[s:finale.N.Recruit.4.howl]] Canavar karanlıkta ilerliyor, dosdoğru senin hazırladığın yola. Hazırlan! [[s:finale.N.Recruit.4.workfast]] [[s:finale.N.Recruit.4.settrap]] [[s:finale.N.Recruit.4.bait]]",
+  "why": "Missing space between 'Hazırlan!' and the inserted text."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 928,
+  "severity": "improve",
+  "old": "Yolunu kaybetmemeye çalışarak karanlığın içine yürüyorsun. Tam olarak ne aradığını bilmeden ilerlerken ağaçlara kazınmış, bir yol belirleyen yabancı simgeler fark ediyorsun! [[s:poi.woods.heart]]",
+  "new": "Yolunu kaybetmemeye çalışarak karanlığın içine yürüyorsun. Tam olarak ne aradığını bilmeden ilerlerken ağaçlara kazınmış, bir yolu işaret eden, tanımadığın simgeler fark ediyorsun! [[s:poi.woods.heart]]",
+  "why": "'yol belirleyen' and 'yabancı simgeler' are calques; cf. idx 79/1411 'tanımadığın'."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 971,
+  "severity": "consistency",
+  "old": "Piskopos'un çabaları boşa çıkıyor... hem de en acımasız biçimde. Kutsal topraklara aldırmayan Canavar kiliseye giriyor ve bir sonraki kurbanı olarak Piskopos'u seçiyor. İşi bittiğinde zavallı adamdan geriye pek bir şey kalmıyor. Canavar, küçük kardeşleri kurtların öcünü mü alıyordu, yoksa bu korkunç bir tesadüf müydü? Kasabayı bir dehşet dalgası kaplıyor; çünkü artık kilise bile sığınak değil.",
+  "new": "Piskopos'un çabaları boşa çıkıyor... hem de en acımasız biçimde. Kutsal topraklara aldırmayan Canavar Kilise'ye giriyor ve bir sonraki kurbanı olarak Piskopos'u seçiyor. İşi bittiğinde zavallı adamdan geriye pek bir şey kalmıyor. Canavar, küçük kardeşleri kurtların öcünü mü alıyordu, yoksa bu korkunç bir tesadüf müydü? Kasabayı bir dehşet dalgası kaplıyor; çünkü artık kilise bile sığınak değil.",
+  "why": "Kilise is a place name with apostrophe elsewhere."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 982,
+  "severity": "consistency",
+  "old": "Canavar söylentilerinin peşinden Piskopos bizzat kasabaya geliyor. Kiliseye yerleşiyor; dediklerine göre müminleri tehdit eden kurtları öldürene ödül verecekmiş. Kurtların Canavar'la aynı soydan olduğuna inanıyor.",
+  "new": "Canavar söylentilerinin peşinden Piskopos bizzat kasabaya geliyor. Kilise'ye yerleşiyor; dediklerine göre müminleri tehdit eden kurtları öldürene ödül verecekmiş. Kurtların Canavar'la aynı soydan olduğuna inanıyor.",
+  "why": "Kilise is a place name with apostrophe elsewhere."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1040,
+  "severity": "error",
+  "old": "Dengeni korumaya çalışarak atın sırtında ayağa kalkıyorsun. İlmik tam tepende; hiç zorlanmadan uzanıp yakalıyorsun. Kızın küçümseyen bakışları altında akrobasi hünerlerini sergilemek hiç de kolay olmasa da güç bela kendini yukarı çekiyor ve sonunda yuvaya ulaşıyorsun.",
+  "new": "Dengeni korumaya çalışarak atın sırtında ayağa kalkıyorsun. İlmik tam tepende; hiç zorlanmadan uzanıp yakalıyorsun. Kız'ın küçümseyen bakışları altında akrobasi hünerlerini sergilemek hiç de kolay olmasa da güç bela kendini yukarı çekip sonunda yuvaya ulaşıyorsun.",
+  "why": "Person mismatch: 'çekiyor' (3sg) reads as the girl pulling herself up; Kız'ın apostrophe as elsewhere."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1066,
+  "severity": "consistency",
+  "old": "Köpeğin cesaretlendirilmeye ihtiyacı yok: Avının üstüne atılıp işini çabucak bitiriyor, geriye kanlı birkaç parçadan başka bir şey bırakmıyor. Sonra seslenişlerine aldırmadan, yeni avların hevesiyle karanlığa dalıp kayboluyor... Ama tilki artık yok, zavallı çiftçi de sevinçten havalara uçuyor.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
+  "new": "Köpeğin cesaretlendirilmeye ihtiyacı yok: Avının üstüne atılıp işini çabucak bitiriyor, geriye kanlı birkaç parçadan başka bir şey bırakmıyor. Sonra seslenişlerine aldırmadan, yeni avların hevesiyle karanlığa dalıp kayboluyor... Ama tilki artık yok, zavallı Çiftçi de sevinçten havalara uçuyor.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
+  "why": "Çiftçi is capitalised as a character everywhere else."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1098,
+  "severity": "improve",
+  "old": "Doktor'un eleştiren bakışları altında çalışmak zor. Hazırladığın ilaç onun mesleğini icra ediş biçimine pek uymuyor olmalı! « Bunda bir cevher görüyorum, » diyor. « Belki bir daha denemelisin. »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "new": "Doktor'un eleştirel bakışları altında çalışmak zor. Hazırladığın ilaç onun mesleğini icra ediş biçimine pek uymuyor olmalı! « Bunda bir cevher görüyorum, » diyor. « Belki bir daha denemelisin. »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "why": "'eleştiren bakış' is unidiomatic; 'eleştirel bakış'."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1139,
+  "severity": "improve",
+  "old": "Canavar'a yaklaşırken onun sana öğrettiği kadim sözleri söylüyorsun... ve öfkesi sönüp yerini insanı ürperten, insana özgü bir korkuya bırakıyor. Silahını kaldırıyorsun; gümüş ağzı ay ışığında parlıyor. Canavar yıkılırken korku her şeye hâkim oluyor.",
+  "new": "Canavar'a yaklaşırken Büyücü Kadın'ın sana öğrettiği kadim sözleri söylüyorsun... ve öfkesi sönüp yerini insanı ürperten, insana özgü bir korkuya bırakıyor. Silahını kaldırıyorsun; gümüş ağzı ay ışığında parlıyor. Canavar yıkılırken korku her şeye hâkim oluyor.",
+  "why": "'onun' right after 'Canavar'a' reads as the Beast having taught you."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1167,
+  "severity": "consistency",
+  "old": "Kahramanları kan revan içinde ama muzaffer bir hâlde devrilmiş Canavar'ın başında dururken halk coşkuyla bayram etti. Nihayet o çok özlediği hayranlığı kazanmıştı! Köylüler canavarın leşini hayretle seyrederken bir anda şaşkın çığlıklar yükseldi! Onu biçimlendiren lanetten kurtulan Canavar'ın sureti kıpırdayıp dönüştü ve parçalanmış ama yine de tanınabilir bir yüz ortaya çıktı: Belediye Başkanı'nın ta kendisi! Lanetin aslını kimse tam olarak bilmiyordu, ama iki şeyden emindiler: suçlu, karısı Büyücü Kadın'dı; ve Asil, kuşkusuz bu toprakları yönetmeye layık bir kahramandı.\nKadın çok geçmeden Karanlık Orman'da saklanırken bulundu ve rezil edilerek sürgüne gönderildi. Asil ise uzun yıllar boyunca, adaletine ve yiğitliğine hayran tebaasının sevgisi içinde hüküm sürdü.",
+  "new": "Kahramanları kan revan içinde ama muzaffer bir hâlde devrilmiş Canavar'ın başında dururken halk coşkuyla bayram etti. Nihayet o çok özlediği hayranlığı kazanmıştı! Kasabalılar canavarın leşini hayretle seyrederken bir anda şaşkın çığlıklar yükseldi! Onu biçimlendiren lanetten kurtulan Canavar'ın sureti kıpırdayıp dönüştü ve parçalanmış ama yine de tanınabilir bir yüz ortaya çıktı: Belediye Başkanı'nın ta kendisi! Lanetin aslını kimse tam olarak bilmiyordu, ama iki şeyden emindiler: suçlu, karısı Büyücü Kadın'dı; ve Asil, kuşkusuz bu toprakları yönetmeye layık bir kahramandı.\nKadın çok geçmeden Karanlık Orman'da saklanırken bulundu ve rezil edilerek sürgüne gönderildi. Asil ise uzun yıllar boyunca, adaletine ve yiğitliğine hayran tebaasının sevgisi içinde hüküm sürdü.",
+  "why": "Town is 'kasaba'; townsfolk are 'kasabalılar' elsewhere."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1178,
+  "severity": "improve",
+  "old": "Kampın daha sakin bir köşesi. Falcı'nın arabasına büyük bir saygı gösteriliyor. Girişte yaşlı bir kadın bir tür tören yapıyor; tanımadığın bir tılsımın üstüne duman üflüyor. Arabaya girerken sana dişsiz bir gülümsemeyle bakıyor. « Sana yardım edebileceğimi hissediyorum, » diye söze başlıyor Falcı, « ama neye ihtiyacın olduğunu bana söylemelisin. »",
+  "new": "Kampın daha sakin bir köşesi. Falcı'nın arabasına büyük bir saygı gösteriliyor. Girişte yaşlı bir kadın bir tür tören yapıyor; tanımadığın bir tılsımın üstüne duman üflüyor. Sen arabaya girerken sana dişsiz bir gülümsemeyle bakıyor. « Sana yardım edebileceğimi hissediyorum, » diye söze başlıyor Falcı, « ama neye ihtiyacın olduğunu bana söylemelisin. »",
+  "why": "Subject is the old woman, so 'Arabaya girerken' reads as her entering."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1271,
+  "severity": "error",
+  "old": "Canavar yavaşça, büyük bir tereddütle Taş Çemberi'ne giriyor.[[cs:finale.W.recruit.6.wounds]] [[cs:finale.W.recruit.6.desc.magic]] Taşlar'ı saran bu tuhaf, huzurlu havada, şu kısacık an boyunca kimse korkmuyor. Artık değil.\nGözleri seninkilerle buluşuyor; gözlerinde derin bir keder var.",
+  "new": "Canavar yavaşça, büyük bir tereddütle Taş Çemberi'ne giriyor. [[cs:finale.W.recruit.6.wounds]] [[cs:finale.W.recruit.6.desc.magic]] Taşlar'ı saran bu tuhaf, huzurlu havada, şu kısacık an boyunca kimse korkmuyor. Artık değil.\nGözleri seninkilerle buluşuyor; gözlerinde derin bir keder var.",
+  "why": "Missing space before the inserted text (cf. idx 1274)."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1274,
+  "severity": "improve",
+  "old": "Canavar burnundan solup hırıldayarak Çember'e giriyor. [[cs:finale.W.Ritual.6.desc.blood]] Gözleri ıstırapla dolu. Hareketleri düzensiz ve kesik kesik; sanki iki ayrı doğa tek bir bedene hâkim olmak için çekişiyor.\n\nKarşısında dikiliyorsun; büsbütün savunmasız, tamamen onun insafına kalmış. Seni hatırlıyor mu? Başardın mı? Büyünle kutsanmış bu kutsal çemberde ona eski sureti ve aklı geri verilecek mi?",
+  "new": "Canavar burnundan solup hırıldayarak Çember'e giriyor. [[cs:finale.W.Ritual.6.desc.blood]] Gözleri ıstırapla dolu. Hareketleri düzensiz ve kesik kesik; sanki iki ayrı doğa tek bir bedene hâkim olmak için çekişiyor.\n\nKarşısında dikiliyorsun; büsbütün savunmasız, tamamen onun insafına kalmış. Seni hatırlıyor mu? Başardın mı? Büyünle kutsanmış bu çemberde ona eski sureti ve aklı geri verilecek mi?",
+  "why": "'kutsanmış bu kutsal' redundancy."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1279,
+  "severity": "error",
+  "old": "Zaferinin tadını çıkarmanın sırası değil. Henüz değil. Kalabalık yaklaşırken, şimdiden dönüşmeye başlamış bedeni önce kasabanın içinden, sonra karlı ovalardan sürüklüyorsun. Bütün hünerinle izlerini gizliyor ve peşindekileri atlatıyorsun… Şafak, seni bu iç karartıcı işi bitirirken yakaladığında, Büyücü Kadın'la birbirinize bakıp uğursuz bir kahkaha atıyorsunuz.",
+  "new": "Zaferinin tadını çıkarmanın sırası değil. Henüz değil. Kalabalık yaklaşırken, şimdiden dönüşmeye başlamış bedeni önce kasabanın içinden, sonra karlı ovalardan sürüklüyorsun. Bütün hünerinle izlerini gizleyip peşindekileri atlatıyorsun… Şafak, seni bu iç karartıcı işi bitirirken yakaladığında, Büyücü Kadın'la birbirinize bakıp uğursuz bir kahkaha atıyorsunuz.",
+  "why": "Person mismatch: 'gizliyor' (3sg) for your action."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1305,
+  "severity": "error",
+  "old": "Ama daha bitmedi! Can çekişen canavar son bir kez saldırıyor ve zavallı adamı bir kan sağanağı içinde havaya savuruyor. Mızrak kara düşüyor. Hemen davranıp yere düşen silahı kapıyor ve yaratığı toprağa çiviliyorsun. Son nefesini veriyor; her şey bitti. Ne alkış var ne sevinç çığlığı.",
+  "new": "Ama daha bitmedi! Can çekişen canavar son bir kez saldırıyor ve zavallı adamı bir kan sağanağı içinde havaya savuruyor. Mızrak kara düşüyor. Hemen davranıp yere düşen silahı kapıp yaratığı toprağa çiviliyorsun. Son nefesini veriyor; her şey bitti. Ne alkış var ne sevinç çığlığı.",
+  "why": "Person mismatch: 'kapıyor' (3sg) reads as the wounded man grabbing it."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1373,
+  "severity": "error",
+  "old": "Canavar ölü yatarken içine dönüp bakıyor ve vicdanının rahat olduğunu fark ediyorsun. Bu hikâyenin başka bir sonu olamazdı, diyorsun kendi kendine.",
+  "new": "Canavar ölü yatarken içine dönüp bakıyorsun ve vicdanının rahat olduğunu fark ediyorsun. Bu hikâyenin başka bir sonu olamazdı, diyorsun kendi kendine.",
+  "why": "Person mismatch: 'bakıyor' (3sg) reads as the dead Beast looking."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1415,
+  "severity": "error",
+  "old": "Mesafeni koruyarak mızrağınla Canavar'ı dürtüyor, gücünü tartıyorsun. Öfkeyle kükrüyor.",
+  "new": "Mesafeni koruyarak mızrağınla Canavar'ı dürtüp gücünü tartıyorsun. Öfkeyle kükrüyor.",
+  "why": "Person mismatch: 'dürtüyor' (3sg) reads as the Beast prodding."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1451,
+  "severity": "improve",
+  "old": "Senin komutanda milisler hızlı ve iyi çalışıyor.",
+  "new": "Senin komutan altında milisler hızlı ve iyi çalışıyor.",
+  "why": "'komutanda' reads as 'in the commander'; 'komutan altında' = under your command."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1490,
+  "severity": "error",
+  "old": "Zihninin gözüyle bir kurt canlandırıyor, içindeki gücün ondan öğrenmesine izin veriyorsun.",
+  "new": "Zihninin gözüyle bir kurt canlandırıp içindeki gücün ondan öğrenmesine izin veriyorsun.",
+  "why": "Person mismatch: 'canlandırıyor' (3sg) for your action."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1546,
+  "severity": "improve",
+  "old": "Bacakları dolaşıyor ve öfkeyle kükreyerek yüzüstü yere kapaklanıyor. Daha ayağa kalkamadan milisler üstüne çullanıyor; kılıçlarla, baltalarla etini doğruyor, bıçaklarla, mızraklarla saplıyorlar… Sen yaklaştığında çoktan ağır yaralanmış. Adamları geri sendeleten son bir kederli uluma koparıyor, ama sonunun yaklaştığını açıkça görüyorsun. Bağlarını koparıp sendeleyerek karanlığa geri kaçmaya çalışıyor… Onu çok geçmeden bulacaksın.",
+  "new": "Bacakları dolaşıyor ve öfkeyle kükreyerek yüzüstü yere kapaklanıyor. Daha ayağa kalkamadan milisler üstüne çullanıyor; kılıçlarla, baltalarla etini doğrayıp bıçaklarla, mızraklarla deşiyorlar… Sen yaklaştığında çoktan ağır yaralanmış. Adamları geri sendeleten son bir kederli uluma koparıyor, ama sonunun yaklaştığını açıkça görüyorsun. Bağlarını koparıp sendeleyerek karanlığa geri kaçmaya çalışıyor… Onu çok geçmeden bulacaksın.",
+  "why": "Mixed singular/plural verbs; 'saplıyorlar' lacks an object."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1570,
+  "severity": "error",
+  "old": "Ömrün boyunca böyle pek çok tören yaptın... ama hiçbirinde bu kadar çok şey tehlikede değildi. Tökezliyor, unutuyor, yaptığın her şeyden şüpheye düşüyorsun… Dikili Taşlar eski hâline gelene dek ne çok vakit kaybediyorsun…",
+  "new": "Ömrün boyunca böyle pek çok tören yaptın... ama hiçbirinde bu kadar çok şey tehlikede değildi. Tökezliyorsun, unutuyorsun, yaptığın her şeyden şüpheye düşüyorsun… Dikili Taşlar eski hâline gelene dek ne çok vakit kaybediyorsun…",
+  "why": "Person mismatch: 3sg verbs for your own actions."
+ }
+]
