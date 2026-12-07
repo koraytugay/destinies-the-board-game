@@ -55,6 +55,8 @@ These are the only rule list; GLOSSARY.md holds terms and names, review/PROMPTS.
 19. Write natural, idiomatic, literary Turkish, as a good translator of a dark folk tale would. Don't follow English word order. Story texts read like a novel; choices and buttons are short imperatives. Use the natural word, not a calque (Çiftçi, not "çift süren adam"). Idioms and proverbs: the established Turkish saying, or a faithful rendering.
 20. Don't fix what already reads well: `Büyücü Kadın diye bilinen kadın`, `tüyler ürpertici ölçüde insana ait korku` were judged fine.
 
+21. **Everyday Turkish, not Ottoman.** Prefer the word people say today over a bookish Arabic or Persian one: `boşuna` (not `nafile`, `beyhude`), `yorucu` (not `meşakkatli`), `ödül` (not `mükâfat`). Common loanwords (`hâlâ`, `cesaret`, `rağmen`) are fine; the literary tone comes from the sentence, not from old words.
+
 ### D. Form
 - Spoken lines always use « … », never straight "…" (`check` rejects them). Address the player as `sen`. Story text in literary present tense; endings (`ending.*`) in past tense.
 - Translate the **English**, always. The game must behave as the English version does. If `en` is a label for a screen that only another language shows (e.g. "FRENCH ERRATA TEXT FOR…", a correction for the French printed cards; the English game never shows it), write exactly `[[empty]]`, the game's own blank text. Report any such entry.
