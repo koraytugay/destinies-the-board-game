@@ -68,3 +68,4 @@ Status is rewritten by `python3 -I tool.py status`; the log is appended by the t
 - apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-06 23:34)
 - review/nature-of-the-beast-fidelity-2.json: 19 fixes from second fidelity check of long texts + spot check (2026-12-06 23:40)
 - apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-06 23:40)
+- Session end: Nature of the Beast finished and polished (5 quality passes); state and next steps written to CLAUDE.md "Where we left off" (2026-12-06 23:53)

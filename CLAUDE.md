@@ -12,6 +12,44 @@ Credits, legal or marketing text and similar details don't matter; leave them as
 
 **Quality process per scenario:** translate (Opus) → proofread the Turkish only (Opus) → fidelity check against the English (Opus) → user approves → apply. The review prompts are in `review/PROMPTS.md`; the outputs for Nature of the Beast are in `review/`.
 
+## Where we left off (2026-12-06)
+**Done and in both games (App Store + Steam):** menus, core item names and **Nature of the Beast**. The user plays it and is happy with it.
+- Translated by Opus, originally from the French (before the English-source decision).
+- Then 5 quality passes, about 210 fixes in all:
+  - proofread 106,
+  - second proofread 50,
+  - fidelity check against the English 34 (33 applied),
+  - long-text fidelity check 17,
+  - spot check 2.
+- The last passes found only small slips, so it has reached diminishing returns. Fix anything the user reports from play directly in `out/`, then apply.
+
+**Next, when the user returns:** translate the next scenario, from the English, using the full process (translate → proofread → fidelity → long-text fidelity → user approves → apply). Suggested order: smallest first.
+
+| Scenario | English words | Est. usage* | Est. time |
+|---|---|---|---|
+| All Shall Burn (core) | 23k | ~11% | ~17 min |
+| Something Wicked (Witchwood) | 23k | ~11% | ~17 min |
+| Such is Her Conquest (core) | 27k | ~12% | ~19 min |
+| The City of Secrets (Sea of Sand) | 28k | ~13% | ~21 min |
+| The Siege of Mahdia (Sea of Sand) | 29k | ~14% | ~21 min |
+| Feast of Famine (core) | 31k | ~14% | ~22 min |
+| To Catch the Flame (Witchwood) | 31k | ~15% | ~23 min |
+| The Fate of the Sahara (Sea of Sand) | 31k | ~15% | ~23 min |
+| The Brides of Blood and Iron (core) | 33k | ~15% | ~23 min |
+| Midsummer Rites (Witchwood) | 33k | ~16% | ~24 min |
+
+\*Estimated usage is the share of the user's 5-hour limit spent on translation alone. The reviews add roughly 10–15% more per scenario: proofread about 5%, fidelity about 5%, long-text check about 2%. Each expansion's item names (~70 words) go with its first scenario.
+
+**Before applying a new scenario:** ask the user to open or download it in **both** apps (App Store and Steam), so `apply` can write to both. Steam only has Nature of the Beast so far.
+
+**Not yet downloaded:** Hut-That-Walks (Witchwood), All That Glitters, and the three Myths & Folklore scenarios (The Lost Cathedral, The Enemy Within, The Passion of Thorns). Their item names are already registered. Use `discover` once the user downloads them.
+
+**Lessons learned:**
+- Sonnet's Turkish was too weak, so use Opus.
+- Translating via the French imported its errors: about 25 of the 34 fidelity errors came from it. So translate from the English.
+- An ad-hoc encoder once broke the conditional entries. Only tool.py touches game files.
+- Typical leftover errors: the player's own action written in third person ("-yor, … -yorsun" chains); pronouns pointing to the wrong person; added or dropped modifiers.
+
 ## Start here
 1. Run `python3 -I tool.py status`. It shows each target (menus, items, each scenario), its batches done/total, and the next batch. It also rewrites the status block in PROGRESS.md.
 2. Read the end of `PROGRESS.md` to see what happened last.
