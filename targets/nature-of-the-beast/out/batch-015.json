@@ -6,7 +6,7 @@
  "1030": "« Sana yardım ederim, » diyor, « ama önce şu ikilemimi çözmem gerek. »",
  "1031": "« Piskopos, bizi kurtlardan kurtaran herkese ödül sözü verdi. »",
  "1032": "Canavar meselesi çözülmeden kimse içeri giremeyecek.",
- "1033": "Kral gücüyle boşuna ün salmamış. Onu yenmene ramak kalıyor, ama sonunda üstün gelen o oluyor. Yenilginin ardından yükselen tezahüratlar yine de moralini düzeltiyor.\n\n[[s:gain.exp.1]]\n[[s:gain.dice.1]]",
+ "1033": "Kral gücüyle boşuna ün salmamış. Onu yenmene ramak kalıyor, ama sonunda üstün gelen o oluyor. Yenilginin ardından yükselen tezahüratlar yine de senin moralini düzeltiyor.\n\n[[s:gain.exp.1]]\n[[s:gain.dice.1]]",
  "1034": "Çiğnenmiş karda birbirinin üstünden geçen o kadar çok iz var ki yalnızca vakit kaybediyorsun ve hiçbir şey bulamıyorsun.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
  "1035": "« Ne demek istediğini anlıyorum. » Rahip belirgin biçimde tedirgin. « Ama bu kadar felaketin ortasında onlara bir şey anlatabileceğimi sanmıyorum… Ah, ne yapmalıyım… »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
  "1036": "« Hâlâ kana bulanmış. Belki kana ihtiyacın olur. »",
@@ -21,7 +21,7 @@
  "1045": "Sabır ve ustalıkla ata yaklaşmayı başarıyorsun.\n[[s:poi.manor.horse]]\n\n[[s:gain.horse]]",
  "1046": "Eyerin üstünde ayağa kalkarsan ilmiğe uzanabilirsin belki…",
  "1047": "Bir süre sonra teselli edici sözlerin onu kendine getiriyor.\n\n[[s:poi.manor.story.1]]",
- "1048": "Kutsama duasını Piskopos bizzat okuyor; o dua ederken mızrağının ucunun ışıldamaya başladığına yemin edebilirsin. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]",
+ "1048": "Kutsama duasını Piskopos bizzat okuyor; o dua ederken senin mızrağının ucunun ışıldamaya başladığına yemin edebilirsin. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]",
  "1049": "Sağlam bir ip ve biraz isabetle atı yakalamayı başarıyorsun. [[s:poi.manor.horse]]\n\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]",
  "1051": "Yaralarını elinden geldiğince sarıyorsun. Yardımına duygulanan adam kendine geliyor.\n\n[[s:poi.manor.story.1]]",
  "1052": "Eyerin üstüne çıkıp ayağa kalkıyorsun, ama dengeni koruyamıyorsun. Neyse ki aşağıdaki kar düşüşünü yumuşatıyor. Kız kahkahayı basıyor.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]",
@@ -29,12 +29,12 @@
  "1054": "Otla ve tahılla cezbedilen at kendi isteğiyle yaklaşıyor.\n[[s:poi.manor.horse]]\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]",
  "1055": "Söylenmesi gereken sözleri Taşlar'ın kendisi fısıldıyor; ama onları tekrarlama sırası ona geldiğinde, çevresinde dönüp duran büyüden tedirgin olup tökezliyor. Elini onun omzuna koyuyorsun; adam sakinleşiyor ve sonunda bağışlama sözlerini söylüyor. Kasabalılar bu tuhaf olaylar karşısında gözle görülür biçimde sarsılmış, ama yine de sessizce başlarını sallayıp onaylıyorlar.",
  "1059": "Canavar yine ormanda görülmüş. Kanı donduran uluması ıssız kırlarda yankılanıyor.",
- "1060": "Kutsama duasını Piskopos bizzat okuyor. Mızrağının ucunu kutsal nesneye değdirdiğinde daha da parlak ışıldıyor gibi. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]",
+ "1060": "Kutsama duasını Piskopos bizzat okuyor. Sen mızrağının ucunu kutsal nesneye değdirdiğinde daha da parlak ışıldıyor gibi. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]",
  "1062": "« Bir canavarı durdurmaya yetmeyebilir... ama kurtlara karşı epey işine yarar! »",
  "1064": "Asırlık ağaca vuruyorsun, ama tek başardığın baltanı gövdeye derin derin saplamak oluyor… Belki tırmanmak için onu basamak olarak kullanabilirsin…",
  "1065": "Demirci'nin çırağı sana bir armağan bırakmış. Kumaş örtüsünü açtığında gümüş ucu mum ışığında parıl parıl parlıyor. İşte gerçek bir canavar avcısının silahı.\n\n[[s:gain.silverspear]]",
  "1066": "Köpeğin cesaretlendirilmeye ihtiyacı yok: Avının üstüne atılıp işini çabucak bitiriyor, geriye kanlı birkaç parçadan başka bir şey bırakmıyor. Sonra seslenişlerine aldırmadan, yeni avların hevesiyle karanlığa dalıp kayboluyor... Ama tilki artık yok, Yoksul Çiftçi de sevinçten havalara uçuyor.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
  "1067": "Tuhaf sözler, tuhaf mühürler. Hiçbir şey anlamıyorsun, ama korku yine de içine işliyor. Evden aceleyle çıkıyorsun.\n\n[[s:lose.intelligence.1]]\n[[s:lose.dice.1]]",
  "1068": "« Akıllıca! » diye gülüyor Sabancı. « Çok akıllıca! Önünde ilginç bir gelecek olabilir! Ama benim demek istediğim bu değildi! »\n\n[[s:gain.exp.1]]",
- "1069": "Baltayla tırmanmak, fikir olarak ne kadar yenilikçi görünse de sanıldığından çok daha zor çıkıyor. Kız bu saçma fikrine gülüyor."
+ "1069": "Baltayla tırmanmak, fikir olarak ne kadar yenilikçi görünse de sanıldığından çok daha zor çıkıyor. Kız senin bu saçma fikrine gülüyor."
 }
