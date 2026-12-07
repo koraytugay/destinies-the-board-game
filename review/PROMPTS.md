@@ -23,7 +23,7 @@ Show the user the counts and the main findings. Once they approve, write each `n
 
 ## 2. Fidelity: Turkish vs English (`<target>-fidelity.json`)
 > You are a professional translation reviewer. Check the FIDELITY of the Turkish translation (targets/<target>/out) against the English source (targets/<target>/in, field `en`). The English is authoritative. The French is not a source, but `fr` is the source for French-only notes. Style has already been proofread, so report only real meaning problems:
-> - mistranslations, wrong subject or object, negation or tense that changes the meaning;
+> - mistranslations, wrong subject or object (especially *you* turned into `seni/sana` + a third-person verb, e.g. *Here you are, waiting!* → `seni bekliyor`), negation or tense that changes the meaning;
 > - omissions and additions;
 > - numbers, costs, conditions, names and [tech] rule text that would make a player act differently;
 > - clearly wrong tone.
@@ -77,6 +77,9 @@ label like "FRENCH ERRATA TEXT…": there the French is the real source.
       ("gözlerinde" = in your eyes, or in its eyes?). When a sentence has two people or
       creatures, it must be explicit ("senin gözlerinde"). Also active/passive pairs that flip
       the role (bağışlama = forgiving, bağışlanma = being forgiven).
+   a2. You as object instead of subject: where the English has *you* doing something, check that the
+       Turkish verb is yours (`-sın/-sun`), not `seni/sana` + a third-person verb (`Gelsin bakalım, seni
+       bekliyor!` for *Here you are, waiting!*). It reads as natural Turkish, so only the English shows it.
    b2. Any sentence starting with a bare third-person verb (e.g. `Birkaç adım geriliyor…`, `Dişlerini gösteriyor…`) or bare possessive (`Gözlerinde…`, `Elini omzuna…`) in a scene with the player (`sen`) or multiple characters: name the subject or owner explicitly (GLOSSARY.md → User decisions).
    b3. First appearance: a person the reader hasn't met yet, introduced as bare `Adam` / `Kadın`
        (= someone already known). It must be `Bir adam…` / `Bir kadın…` (GLOSSARY.md → User decisions).
