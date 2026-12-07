@@ -33,5 +33,50 @@
   "title": "The Brides of Blood and Iron",
   "hash": "192d7f7d37d927fea06aaa0ca8889c78b93a2483fdb3af283430c4e9721e4bdf",
   "layout": "f11"
+ },
+ "items-witchwood": {
+  "title": "Witchwood item names",
+  "hash": "2cf791f3737f7f089cf1cfed024b96aa4eec8aa05141ef95982dd763061642bf",
+  "layout": "top"
+ },
+ "something-wicked": {
+  "title": "Something Wicked",
+  "hash": "c3f091a444bcee56c4beb4b17b88caa9107ee4cd0012bd1f18da7a898ff09f26",
+  "layout": "f11"
+ },
+ "midsummer-rites": {
+  "title": "Midsummer Rites",
+  "hash": "77231c22943cd5e1243e243aae5a9116086494d8bdab27f2cf36534c8ecf85f6",
+  "layout": "f11"
+ },
+ "to-catch-the-flame": {
+  "title": "To Catch the Flame",
+  "hash": "365dee3471075825bb8ae79196c4fc0ab2a8fc57a58742a02852380d7a549116",
+  "layout": "f11"
+ },
+ "items-sea-of-sand": {
+  "title": "Sea of Sand item names",
+  "hash": "ea2eaab52b6d0b271aebebcf234f190e2234daa31ed3440d2df642c9e2f104bf",
+  "layout": "top"
+ },
+ "the-fate-of-the-sahara": {
+  "title": "The Fate of the Sahara",
+  "hash": "835bb17e76ed667e321be9a6cad59c631b0ec43fda3fb5c24b8b75873da3c98e",
+  "layout": "f11"
+ },
+ "the-siege-of-mahdia": {
+  "title": "The Siege of Mahdia",
+  "hash": "ac6e23465bbf747a5b6b27be19276c393ca3af49341f5ed3149489c205cace49",
+  "layout": "f11"
+ },
+ "the-city-of-secrets": {
+  "title": "The City of Secrets",
+  "hash": "9c8b65877dcf6f496557c1d571e2ae522d09da8e368485359faa1212167f020e",
+  "layout": "f11"
+ },
+ "items-myths-and-folklore": {
+  "title": "Myths & Folklore item names",
+  "hash": "fd1695f3674c6f2b52e39adeff2cb7219dad30722e726bf40a78c91e181a85b1",
+  "layout": "top"
  }
 }

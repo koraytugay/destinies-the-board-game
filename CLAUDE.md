@@ -15,7 +15,7 @@ The app has 16 scenarios (the titles are in the menu text):
 - Witchwood: Something Wicked, Midsummer Rites, To Catch the Flame, Hut-That-Walks.
 - All That Glitters: All That Glitters.
 
-Only downloaded content can be translated. As of 2026-12-06 only the core box is downloaded. When the core box is done, or the user asks for an expansion scenario: ask the user to open or download that expansion in the app (with the game closed afterwards), then run `python3 -I tool.py discover`. It adds the new scenario and item files to targets.json. An expansion's item names are a separate target, so translate them too.
+Only downloaded content can be translated. Downloaded as of 2026-12-06: the core box; Witchwood (Something Wicked, Midsummer Rites, To Catch the Flame; Hut-That-Walks not yet) and Sea of Sand (all 3), registered but not started; Myths & Folklore item names only (its scenarios not downloaded). "items-witchwood" is inferred from the item Hagstone. When the core box is done, or the user asks for an expansion scenario: ask the user to open or download that expansion in the app (with the game closed afterwards), then run `python3 -I tool.py discover`. It adds the new scenario and item files to targets.json. An expansion's item names are a separate target, so translate them too.
 
 ## Workflow
 - **Start a scenario:** `python3 -I tool.py setup <target>`, where `<target>` is from `targets.json`. Work through them in the order listed there unless the user says otherwise. Setup saves the untouched French game file as `targets/<target>/original.bin` and splits the text into batches of about 7,000 characters.

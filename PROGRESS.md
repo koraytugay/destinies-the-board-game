@@ -10,6 +10,15 @@ Status is rewritten by `python3 -I tool.py status`; the log is appended by the t
 - **feast-of-famine** (Feast of Famine): not started
 - **such-is-her-conquest** (Such is Her Conquest): not started
 - **brides-of-blood-and-iron** (The Brides of Blood and Iron): not started
+- **items-witchwood** (Witchwood item names): not started
+- **something-wicked** (Something Wicked): not started
+- **midsummer-rites** (Midsummer Rites): not started
+- **to-catch-the-flame** (To Catch the Flame): not started
+- **items-sea-of-sand** (Sea of Sand item names): not started
+- **the-fate-of-the-sahara** (The Fate of the Sahara): not started
+- **the-siege-of-mahdia** (The Siege of Mahdia): not started
+- **the-city-of-secrets** (The City of Secrets): not started
+- **items-myths-and-folklore** (Myths & Folklore item names): not started
 - **Next batch:** none: every started target is fully translated (apply, or setup the next target)
 <!--/status-->
 
