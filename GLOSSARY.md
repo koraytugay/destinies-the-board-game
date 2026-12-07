@@ -8,6 +8,7 @@ Read this before translating. Add new recurring terms to the right section. Scen
 - Use natural Turkish words, not literal calques: Çiftçi, not "çift süren adam".
 
 ## Style
+- **Make "whose" and "who" explicit (user decision).** Turkish often drops pronouns, and possessive suffixes can be ambiguous: "gözlerinde" can mean "in your eyes" or "in its eyes". When a sentence has two people or creatures, add the pronoun ("senin gözlerinde", "onun eli") or name them, so it is always clear who does what to whom and whose thing it is. Also watch active vs passive pairs that flip the role: bağışlamak (to forgive) vs bağışlanmak (to be forgiven).
 - Address the player as "sen" (singular), in menus, narration and NPC lines alike, even where the source is formal. Yes/no system questions may be impersonal ("Ana menüye dönülsün mü?").
 - Story text: literary present tense. Endings (`ending.*`): past tense (-di).
 - Choices and buttons: short imperatives ("Ona yaklaş.", "Koş.", "Hancı'yı seç.").

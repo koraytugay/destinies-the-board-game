@@ -15,7 +15,7 @@ Show the user the counts and the main findings. Once they approve, write each `n
 >
 > Look for:
 > 1. Errors: spelling, suffixes and vowel harmony, case, agreement, and wrong verb person, especially "-yor, … -yorsun" chains where the player's own action ends up in third person.
-> 2. Unnatural, translated-sounding Turkish: calques, stiff or ambiguous sentences, pronouns pointing to the wrong person.
+> 2. Unnatural, translated-sounding Turkish: calques, stiff or ambiguous sentences, pronouns pointing to the wrong person, and ambiguous "who/whose": dropped pronouns or possessives that could refer to either person ("gözlerinde" = your eyes or its eyes?) and active/passive forms that flip the role (bağışlama vs bağışlanma). The user wants these made explicit ("senin gözlerinde").
 > 3. Inconsistencies across the whole text: names, places, items and terms, plus accidental tense or register shifts.
 > 4. Game issues: buttons that are too long, confusing rule text.
 >

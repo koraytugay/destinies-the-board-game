@@ -22,6 +22,7 @@ You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.
 An output file only counts once `check` passes, so if you stop mid-batch, the next run redoes just that batch.
 
 ## Translation rules
+- Make "who" and "whose" explicit. Turkish drops pronouns and some possessives are ambiguous ("gözlerinde" = your eyes or its eyes?). When two people or creatures are in the sentence, add "senin/onun" or the name so the reader never has to guess who does what to whom. Watch active/passive pairs that flip the role (bağışlama = forgiving, bağışlanma = being forgiven). See GLOSSARY.md → Style.
 - Translate the **English**. It is the original; the French is a translation with typos and drift. Don't consult the French for meaning.
 - The only exception is when `en` is empty, a debug label, or a note *about* the French edition (e.g. "FRENCH ERRATA TEXT FOR…"). Then the real text exists only in French, so translate `fr`.
 - Write natural, idiomatic, literary Turkish, as a good Turkish translator of a dark folk-tale game would. Don't follow English word order. Story texts should read like a novel. Choices and buttons should be short imperatives.
