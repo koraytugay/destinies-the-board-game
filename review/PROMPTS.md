@@ -21,8 +21,8 @@ The rules live in **TRANSLATOR.md → Translation rules** (one list, meaning fir
 **2b. Compare:**
 > READ-ONLY except your review file. For batches <first>–<last> of <target>, compare the back-translation `/tmp/<target>-back-<first>.json` with the original English (`targets/<target>/in/`). Wherever they differ in meaning (claim, actor, roles, number, added or dropped content, a word sense), look at the Turkish (`out/`) and decide whether the Turkish is wrong or only the back-translation is loose. Report only Turkish problems, in the review-file format, with `why` saying what the back-translation revealed. Read TRANSLATOR.md → Translation rules first.
 
-## 3. Proofread, Turkish only (`<target>-proofread-<batch>.json`)
-> You are a senior Turkish literary editor. READ-ONLY except your review file. Proofread the Turkish of batches <first>–<last> of <target> as a native reader, without the English: read only the TR lines of the screens file. Read TRANSLATOR.md → Translation rules (parts B and C) and GLOSSARY.md first. Report: spelling, suffixes, case, agreement; the player's action in third person ("-yor, … -yorsun"); unclear who/whose; echoes; stiff or translated-sounding sentences; inconsistent names and terms; tense slips; buttons that are too long. Report everything you would change; Claude filters.
+## 3. Proofread and flow, Turkish only (`<target>-proofread-<batch>.json`)
+> You are a senior Turkish literary editor. READ-ONLY except your review file. Proofread the Turkish of batches <first>–<last> of <target> as a native reader, without the English: read only the TR lines of the screens file. Read TRANSLATOR.md → Translation rules (parts B and C) and GLOSSARY.md first. Report: spelling, suffixes, case, agreement; the player's action in third person ("-yor, … -yorsun"); unclear who/whose; echoes; stiff or translated-sounding sentences; missing or misplaced commas, unnatural word order, old or bookish words (rules 21–23); inconsistent names and terms; tense slips; buttons that are too long. Report everything you would change; Claude filters.
 
 ## 4. Story read-through (whole scenario, read-only, before the user approves)
 Checks that the story makes sense as a Turkish reader follows it, above all who does what to whom. Run it with two different models, one after the other: on Nature of the Beast each found slips the other missed. This is the one pass that reads the whole scenario at once, because it follows the plot.
@@ -55,14 +55,3 @@ go under /tmp.
 ```
 
 Show the user Part 1 first, Part 2 one finding at a time when they ask.
-
-## 5. Flow: commas and word order (`<target>-flow-<batch>.json`)
-Run order: after pass 3, before pass 4. Readability only; the meaning must not move.
-> You are a senior Turkish literary editor. READ-ONLY except your review file. Batches <first>–<last> of <target>. Read TRANSLATOR.md → Translation rules and GLOSSARY.md. Build the screens file and read the entries for your batches. The translation is already correct; improve only how it reads: commas that help the reader (after a long subject or adverbial clause), word order a native writer would choose, stiff or English-shaped sentences, unnatural punctuation, and old or bookish Arabic/Persian words (rule 21). Keep the claim, actors, number and every detail exactly; check each suggestion against the English. Don't change what already reads well. Category: flow. Severity: minor.
-
-Examples from Nature of the Beast (not yet applied):
-- #678 `Büyücü Kadın cesur sözlerine rağmen korkuyor.` → `Büyücü Kadın, cesur sözlerine rağmen korkuyor.`
-- #587 `bana lazım olan kargam.` → `bana kargam lazım.`
-- #686 `Kim kimi avlıyor, diye düşünüyorsun…` → `« Kim kimi avlıyor? » diye düşünüyorsun…`
-- #723 `Etrafı saran kargaşaya, kimsenin, hatta senin bile senden beklemeyeceğin … çeki düzen veriyorsun.` → `Kimsenin, hatta senin bile kendinden beklemeyeceğin …, etrafı saran kargaşaya çeki düzen veriyorsun.`
-- #680 `Hiçbir zaman uzakta olmadığını` (who?) → `Canavar'ın aslında hiç uzaklaşmadığını`

@@ -12,7 +12,7 @@ You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.
 - `targets/<target>/out/batch-NNN.json`: your output, `{"<idx>": "<turkish>"}` covering every idx in the input.
 - `targets/<target>/seed.json` (if present): earlier translations the user approved. If an idx in your batch is there, use it verbatim.
 - `python3 -I tool.py screens <target> /tmp/<target>-screens.txt`: every text with the pieces the game joins at runtime filled in (`[[s:key]]` → ⟦…⟧). Many short texts are pieces of a larger screen; look them up here so you know who the subject is on the screen, and whether the text around a piece already names it.
-- `reference/Nature-of-the-Beast-TR.md`: the style the user likes. Read it once to calibrate tone, and skim the latest finished `out/` batch too.
+- Style: the user is happy with Nature of the Beast. To calibrate tone, read `targets/nature-of-the-beast/` batches 009 and 018 (`in/` beside `out/`), and skim the latest finished `out/` batch.
 
 ## Per batch
 1. Run `python3 -I tool.py status`. The "Next batch" line gives `<target> <batch-file>`. Do batches in that order.
@@ -56,6 +56,8 @@ These are the only rule list; GLOSSARY.md holds terms and names, review/PROMPTS.
 20. Don't fix what already reads well: `Büyücü Kadın diye bilinen kadın`, `tüyler ürpertici ölçüde insana ait korku` were judged fine.
 
 21. **Everyday Turkish, not Ottoman.** Prefer the word people say today over a bookish Arabic or Persian one: *Meditate in the Circle* → `Çember'de derin düşüncelere dal` (not `tefekküre dal`). Also `boşuna` (not `nafile`), `yorucu` (not `meşakkatli`), `acı` (not `ıstırap`): the user finds the modern word easier to read. The full list is in GLOSSARY.md → Avoid. Common loanwords are fine: the literary tone comes from the sentence, not from old words.
+22. **Commas help the reader.** After a long subject or adverbial clause: `Büyücü Kadın, cesur sözlerine rağmen korkuyor.`; `Doğru dürüst aletin olmadığından, kurnaz hayvanı…`. A thought is quoted like speech: `« Kim kimi avlıyor? » diye düşünüyorsun`.
+23. **The word order a Turkish writer would choose.** *It's my crow that I need* → `bana kargam lazım` (not `bana lazım olan kargam`). Don't leave a long modifier chain that has to be read twice (`senin bile senden beklemeyeceğin` → `senin bile kendinden beklemeyeceğin`).
 
 ### D. Form
 - Spoken lines always use « … », never straight "…" (`check` rejects them). Address the player as `sen`. Story text in literary present tense; endings (`ending.*`) in past tense.

@@ -10,12 +10,12 @@ This is for personal use only: the user wants to play in their native language, 
 
 Credits, legal or marketing text and similar details don't matter; leave them as they are.
 
-**Quality process per scenario:** translate (Opus) → meaning check against the English, ~6 batches per agent (prompt 1) → blind back-translation + compare (prompt 2) → Turkish-only proofread (prompt 3) → flow: commas and word order (prompt 5) → story read-through, twice, read-only (prompt 4) → user approves → apply. Reviewers report every difference; Claude filters against the rules and the user's decisions. The review prompts are in `review/PROMPTS.md`; all translation rules are in TRANSLATOR.md (meaning first).
+**Quality process per scenario:** translate (Opus) → meaning check against the English, ~6 batches per agent (prompt 1) → blind back-translation + compare (prompt 2) → Turkish-only proofread and flow (prompt 3) → story read-through, twice, read-only (prompt 4) → user approves → apply. Reviewers report every difference; Claude filters against the rules and the user's decisions. The review prompts are in `review/PROMPTS.md`; all translation rules are in TRANSLATOR.md (meaning first).
 
 ## Where we left off (2026-12-06)
 **Done and in both games (App Store + Steam):** menus, core item names and **Nature of the Beast**. The user plays it and is happy with it.
 - Translated by Opus (from the French, before the English-source decision), then 5 review passes (proofread, second proofread, fidelity vs English, long-text fidelity, spot check). The last passes found only small slips, so it has reached diminishing returns. Fix anything the user reports from play directly in `out/`, then apply.
-- **Pending, when the user asks:** the flow pass (prompt 5) on Nature of the Beast, with Opus. Estimated ~15% of the 5-hour limit.
+- **Pending, when the user asks:** "run the flow pass on Nature of the Beast": prompt 3 with Opus (rules 21–23: old words, commas, word order), filter, show the user, apply. Estimated ~15% of the 5-hour limit.
 
 **Next, when the user returns:** translate the next scenario, from the English, using the full process (see **Quality process per scenario**). Suggested order: smallest first.
 
@@ -68,6 +68,7 @@ Only downloaded content can be translated. Downloaded as of 2026-12-06: the core
 ## Workflow
 - **Start a scenario:** `python3 -I tool.py setup <target>`, where `<target>` is from `targets.json`. Work through them in the order listed there unless the user says otherwise. Setup saves the untouched game file as `targets/<target>/original.bin` and splits the text into batches of about 7,000 characters.
 - **Translate:** use **Opus** subagents (`model: opus`). The user judged Sonnet too weak. Spawn them one after another, never in parallel, so terms stay consistent. Give each one 6 batches with this prompt: *"Read TRANSLATOR.md in the repository root and follow it exactly. Do the next 6 batches that `python3 -I tool.py status` gives you, one after another without pausing, then stop and report."* After each agent, run status, show the user 2–3 sample lines (English → Turkish), and pass on any judgement calls the agent made. One agent costs roughly 3% of the user's session limit and takes about 5 minutes.
+- **Sample first:** after the first agent of a new scenario (6 batches), show the user about 15 Turkish lines that give no plot away (buttons, places, scene-setting) and wait for their verdict. What they dislike becomes a rule before the other batches are translated.
 - **Apply:** the game must be closed; the tool checks this and refuses otherwise. Run `python3 -I tool.py apply`. It rebuilds every started target from `original.bin` plus `out/`, verifies the structure, saves the current game file as `targets/<t>/game-before-apply.bin` and writes the new one. `--dry-run` builds and compares without writing. Applying again is always safe.
 - **Fix a line:** edit `targets/<t>/out/batch-NNN.json` (replace only the exact words on that idx's line; keep the file's formatting), run `tool.py check`, then apply.
 - **Every change, before committing (any agent, any source of fixes: user, reviewer, yourself):**
@@ -88,7 +89,7 @@ Only downloaded content can be translated. Downloaded as of 2026-12-06: the core
 - Text that isn't in any of these tables (labels baked into the app's layout) can't be translated.
 
 ## Keep only the final product
-The user wants the repo lean: the translations (`out/`), what is needed to rebuild and apply them (`original.bin`, `in/`, `tool.py`, `targets.json`), and what guides future work (GLOSSARY, TRANSLATOR, review/PROMPTS, reference/). Don't keep history in files; git has it.
+The user wants the repo lean: the translations (`out/`), what is needed to rebuild and apply them (`original.bin`, `in/`, `tool.py`, `targets.json`), and what guides future work (GLOSSARY, TRANSLATOR, review/PROMPTS). Don't keep history in files; git has it.
 - Delete a review's `review/<target>-*.json` once its fixes are written into `out/` and applied.
 - Don't commit `game-before-apply.*.bin` (gitignored) or a finished scenario's `seed.json`.
 - When a target is finished, collapse its lines in the PROGRESS.md log to one summary line.
@@ -101,4 +102,3 @@ The user wants the repo lean: the translations (`out/`), what is needed to rebui
 - `TRANSLATOR.md`: instructions for the translation agents.
 - `GLOSSARY.md`: terms, style and user decisions.
 - `PROGRESS.md`: status block plus a short log (one summary line per finished target).
-- `reference/`: the style reference the user liked (`Nature-of-the-Beast-TR.md`, from the first Opus test).
