@@ -2,6 +2,7 @@
 """Destinies FR->TR translation tool. All binary work lives here; translators only write JSON.
 
   python3 -I tool.py status                 # every target: batches done/total, next batch (refreshes PROGRESS.md)
+  python3 -I tool.py discover               # add newly downloaded scenarios/item tables to targets.json
   python3 -I tool.py setup <target>         # start a target listed in targets.json: save original, build batches
   python3 -I tool.py check <target> <batch> # validate one out/ batch against its input
   python3 -I tool.py apply [--dry-run] [target ...]   # rebuild game files from originals + out/, verify, write
@@ -183,6 +184,31 @@ def build(t):
     print(f'{t}: {len(tr)} entries translated, verified')
     return new
 
+def discover():
+    """Add game text files not yet in targets.json (scenarios and item tables of newly downloaded boxes)."""
+    known = {c['hash'] for c in TARGETS.values()}; added = []
+    for p in sorted(glob.glob(f'{GAME}/*/*/*')):
+        h = os.path.basename(p)
+        if h in known or os.path.getsize(p) > 20_000_000: continue
+        blob = open(p, 'rb').read()
+        if blob.count(b'\n\x02fr\x12') < 20: continue
+        for layout in ('f11', 'top'):
+            try:
+                ents, rebuild = entries(blob, layout)
+                L = [x for x in (langs(v) for f, w, v in ents if w == 2) if x]
+                if not L or rebuild([v for f, w, v in ents]) != blob: continue
+            except Exception:
+                continue
+            name = next((l[1].get('en') for l in L if (l[0] or '').startswith('Scenario.Name')), None)
+            if not name and any((l[0] or '').startswith('DB.Item.InGameName') for l in L):
+                name = 'items ' + L[0][1].get('en', h[:8])
+            if not name: break  # other text (e.g. voice-over map): skip
+            slug = re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
+            while slug in TARGETS: slug += '-2'
+            TARGETS[slug] = {'title': name, 'hash': h, 'layout': layout}; added.append(slug); break
+    json.dump(TARGETS, open(f'{HERE}/targets.json', 'w'), ensure_ascii=False, indent=1)
+    print('added:', ', '.join(added) if added else 'nothing new (download more boxes in the app first)')
+
 def apply(args):
     dry = '--dry-run' in args
     ts = [a for a in args if a != '--dry-run'] or [t for t in TARGETS if started(t)]
@@ -202,6 +228,7 @@ if __name__ == '__main__':
     cmd, args = (sys.argv[1] if len(sys.argv) > 1 else 'status'), sys.argv[2:]
     if cmd == 'status': status()
     elif cmd == 'setup': setup(args[0])
+    elif cmd == 'discover': discover()
     elif cmd == 'check': check(args[0], args[1])
     elif cmd == 'apply': apply(args)
     else: sys.exit(__doc__)
