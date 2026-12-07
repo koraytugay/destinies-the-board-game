@@ -5,7 +5,7 @@
  "574": "Kuzey: Konak'a. Batı: kasabaya. Biri tabelaya rengârenk bir atkı bağlamış; güneyi gösteriyor. Tuhaf.",
  "576": "Olabildiğince sessiz adımlarla geri çekiliyorsun. Çıkardığın seslerin artık duyulmayacağından emin olur olmaz koşmaya başlıyorsun.\n\n[[s:gain.exp.1]]",
  "577": "Mallarından bir şey aşırmak için fırsat yakalıyorsun. Bunu yaparken vicdanının sesini bastırıyorsun.\n\n[tech]Demirci'nin Ticaret destesinden istediğin bir eşyayı al.[/tech]",
- "578": "Adam meşgul, ama bu, mallarına dikkatle göz kulak olmasına engel değil. Bir süre oyalanıyorsun ama bir fırsat bulamıyorsun. Adamın gözlerinde beliren şey kuşku mu yoksa?\n\n[[s:lose.dexterity.1]]\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
+ "578": "Demirci meşgul, ama bu, mallarına dikkatle göz kulak olmasına engel değil. Bir süre oyalanıyorsun ama bir fırsat bulamıyorsun. Demirci'nin gözlerinde beliren şey kuşku mu yoksa?\n\n[[s:lose.dexterity.1]]\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
  "580": "Bir adım geri atıyorsun; donmuş kar ayağının altında çatırdıyor. Bir kurt uluyor. [[s:poi.lair.run]]\n\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
  "581": "« Sana yardım edebilirim, » diyor parmağıyla ağacı göstererek, « sen de karşılığında şu yukarıdaki eşyalarımı almama yardım edersen. »",
  "583": "Deniyorsun ama beceremiyorsun. « Gördün mü, » diyor Kız, sanki bir çocukla konuşuyormuş gibi, « sana bir kuşun daha çok işe yarayacağını söylemiştim. »\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
