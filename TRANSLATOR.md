@@ -6,7 +6,7 @@ You translate the board game app Destinies from **English into Turkish**.
 
 You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.py`, `targets.json` or any game file. Never run `setup` or `apply`.
 
-## Files (repository root: `/Users/kt/github/koraytugay/destinies/`)
+## Files (paths are relative to the repository root, where this file is)
 - `GLOSSARY.md`: read it fully first. The "User decisions" section overrides everything. Add new recurring terms under the right heading as you go.
 - `targets/<target>/in/batch-NNN.json`: input, a list of `{idx, key, en, fr}`. Translate `en`. `fr` is the French text your Turkish will replace; use it only in the rare case below.
 - `targets/<target>/out/batch-NNN.json`: your output, `{"<idx>": "<turkish>"}` covering every idx in the input.

@@ -8,7 +8,7 @@ Each reviewer writes only `review/<target>-<pass>.json`, a list of `{target, idx
 - `old` must equal the current `out/` text exactly.
 - `new` must keep every placeholder and markup tag.
 
-Show the user the counts and the main findings. Once they approve, write each `new` into its `out/` batch, run `tool.py check`, then `tool.py apply`.
+Show the user the counts and the main findings. Once they approve, write each `new` into its `out/` batch, run `tool.py check`, then `tool.py apply`. Then delete the review file: the fixes live in `out/` and git keeps the history.
 
 ## 1. Proofread: Turkish only (`<target>-proofread.json`)
 > You are a senior Turkish literary editor proofreading the Turkish text of a dark folk-tale board game app (Destinies, scenario <title>). Review the Turkish ONLY, as a native reader; don't consult any source. Input: <dump file>. Read GLOSSARY.md first. Its User decisions and style rules are fixed.

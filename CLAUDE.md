@@ -10,18 +10,11 @@ This is for personal use only: the user wants to play in their native language, 
 
 Credits, legal or marketing text and similar details don't matter; leave them as they are.
 
-**Quality process per scenario:** translate (Opus) → proofread the Turkish only (Opus) → fidelity check against the English (Opus) → user approves → apply. The review prompts are in `review/PROMPTS.md`; the outputs for Nature of the Beast are in `review/`.
+**Quality process per scenario:** translate (Opus) → proofread the Turkish only (Opus) → fidelity check against the English (Opus) → user approves → apply. The review prompts are in `review/PROMPTS.md`.
 
 ## Where we left off (2026-12-06)
 **Done and in both games (App Store + Steam):** menus, core item names and **Nature of the Beast**. The user plays it and is happy with it.
-- Translated by Opus, originally from the French (before the English-source decision).
-- Then 5 quality passes, about 210 fixes in all:
-  - proofread 106,
-  - second proofread 50,
-  - fidelity check against the English 34 (33 applied),
-  - long-text fidelity check 17,
-  - spot check 2.
-- The last passes found only small slips, so it has reached diminishing returns. Fix anything the user reports from play directly in `out/`, then apply.
+- Translated by Opus (from the French, before the English-source decision), then 5 review passes (proofread, second proofread, fidelity vs English, long-text fidelity, spot check). The last passes found only small slips, so it has reached diminishing returns. Fix anything the user reports from play directly in `out/`, then apply.
 
 **Next, when the user returns:** translate the next scenario, from the English, using the full process (translate → proofread → fidelity → long-text fidelity → user approves → apply). Suggested order: smallest first.
 
@@ -67,24 +60,31 @@ Only downloaded content can be translated. Downloaded as of 2026-12-06: the core
 
 ## Workflow
 - **Start a scenario:** `python3 -I tool.py setup <target>`, where `<target>` is from `targets.json`. Work through them in the order listed there unless the user says otherwise. Setup saves the untouched French game file as `targets/<target>/original.bin` and splits the text into batches of about 7,000 characters.
-- **Translate:** use **Opus** subagents (`model: opus`). The user judged Sonnet too weak. Spawn them one after another, never in parallel, so terms stay consistent. Give each one 6 batches with this prompt: *"Read /Users/kt/github/koraytugay/destinies/TRANSLATOR.md and follow it exactly. Do the next 6 batches that `python3 -I tool.py status` gives you, one after another without pausing, then stop and report."* After each agent, run status, show the user 2–3 sample lines (French → Turkish), and pass on any judgement calls the agent made. One agent costs roughly 3% of the user's session limit and takes about 5 minutes.
+- **Translate:** use **Opus** subagents (`model: opus`). The user judged Sonnet too weak. Spawn them one after another, never in parallel, so terms stay consistent. Give each one 6 batches with this prompt: *"Read TRANSLATOR.md in the repository root and follow it exactly. Do the next 6 batches that `python3 -I tool.py status` gives you, one after another without pausing, then stop and report."* After each agent, run status, show the user 2–3 sample lines (French → Turkish), and pass on any judgement calls the agent made. One agent costs roughly 3% of the user's session limit and takes about 5 minutes.
 - **Apply:** the game must be closed; the tool checks this and refuses otherwise. Run `python3 -I tool.py apply`. It rebuilds every started target from `original.bin` plus `out/`, verifies the structure, saves the current game file as `targets/<t>/game-before-apply.bin` and writes the new one. `--dry-run` builds and compares without writing. Applying again is always safe.
 - **Fix a line:** edit `targets/<t>/out/batch-NNN.json`, run `tool.py check`, then apply. Record user term decisions in GLOSSARY.md → "User decisions".
 - **Revert a target:** copy `targets/<t>/original.bin` over the game file. The game file path is built from the hash in targets.json; see `game_path` in tool.py.
 
 ## Facts and rules
 - The game data is protobuf without a schema. **Never patch the game files by hand or with new scripts; always use tool.py.** An earlier ad-hoc encoder broke the "conditional" entries (field 3), which caused errors like `CONDITIONAL STRING_NOT_FOUND`. Entries are addressed by position (idx), because keys are not unique.
-- Translate from the English (the original), never from the French. This was decided by the user on 2026-12-06. Nature of the Beast, the menus and the items were translated from the French before that; their fidelity check against the English is in `review/`.
+- Translate from the English (the original), never from the French. This was decided by the user on 2026-12-06. Nature of the Beast, the menus and the items were translated from the French before that; they have since been fidelity-checked against the English.
 - Real Turkish letters (ı İ ş ğ) render fine in the game; this was tested. `FOLD_TR=1` exists only as a fallback.
 - The app is about 5 years old and gets no updates. Don't worry or warn about updates overwriting files.
 - Don't modify the app bundles. Only the downloaded data files are edited: App Store: `~/Library/Containers/4D9171DC-…/Data/Documents/cas/cache/data/`; Steam: `~/Library/Application Support/com.luckyduckgames.destinies.steam/cas/cache/data/`. The Steam copy only has the scenarios downloaded in it, so if a scenario is missing there, ask the user to download it in the Steam version too and then re-run apply.
 - Text that isn't in any of these tables (labels baked into the app's layout) can't be translated.
 
+## Keep only the final product
+The user wants the repo lean: the translations (`out/`), what is needed to rebuild and apply them (`original.bin`, `in/`, `tool.py`, `targets.json`), and what guides future work (GLOSSARY, TRANSLATOR, review/PROMPTS, reference/). Don't keep history in files; git has it.
+- Delete a review's `review/<target>-*.json` once its fixes are written into `out/` and applied.
+- Don't commit `game-before-apply.*.bin` (gitignored) or a finished scenario's `seed.json`.
+- When a target is finished, collapse its lines in the PROGRESS.md log to one summary line.
+- Keep this file to the current state and lessons learned, not counts of past fixes.
+
 ## Layout
 - `tool.py`: all binary work (status / setup / check / apply).
 - `targets.json`: translatable game files: name, title, hash, layout.
-- `targets/<name>/`: `original.bin`, `in/`, `out/`, optional `seed.json`, `game-before-apply.<copy>.bin`.
+- `targets/<name>/`: `original.bin`, `in/`, `out/`, optional `seed.json`; `game-before-apply.<copy>.bin` (made by apply, not committed).
 - `TRANSLATOR.md`: instructions for the translation agents.
 - `GLOSSARY.md`: terms, style and user decisions.
-- `PROGRESS.md`: status block plus an append-only log.
+- `PROGRESS.md`: status block plus a short log (one summary line per finished target).
 - `reference/`: the style reference the user liked (`Nature-of-the-Beast-TR.md`, from the first Opus test).
