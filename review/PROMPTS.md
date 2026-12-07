@@ -85,7 +85,7 @@ label like "FRENCH ERRATA TEXT…": there the French is the real source.
    b2. Any sentence starting with a bare third-person verb (e.g. `Birkaç adım geriliyor…`, `Dişlerini gösteriyor…`) or bare possessive (`Gözlerinde…`, `Elini omzuna…`) in a scene with the player (`sen`) or multiple characters: name the subject or owner explicitly (GLOSSARY.md → User decisions).
    b3. First appearance: a person the reader hasn't met yet, introduced as bare `Adam` / `Kadın`
        (= someone already known). It must be `Bir adam…` / `Bir kadın…` (GLOSSARY.md → User decisions).
-   b5. Go through the nine-point checklist in TRANSLATOR.md → "Who and whose" and "Add nothing,
+   b5. Go through the eleven-point checklist in TRANSLATOR.md → "Who and whose" and "Add nothing,
        explain nothing" for every text; those are the user's own verdicts from Nature of the Beast.
    b4. Known character called bare `Adam` / `Kadın` where it's unclear: two people in play, or a text
        opening on someone not just named (`Adam meşgul` → `Demirci meşgul`). Right after the person was

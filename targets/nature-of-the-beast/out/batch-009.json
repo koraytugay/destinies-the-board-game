@@ -1,8 +1,8 @@
 {
- "535": "Bacağı fena hâlde yaralı şişman Değirmenci, bütün kesesini aşırdığını fark etmiyor bile! Zaten yaşayacağa pek benzemiyor; artık paraya ihtiyacı olmaz... değil mi? Ne olursa olsun, vicdanın pek rahat değil.\n\n[[s:gain.coin.1]]",
+ "535": "Bacağı fena hâlde yaralı şişman Değirmenci, bütün kesesini aşırdığını fark etmiyor bile! Zaten yaşayacağa pek benzemiyor; artık paraya ihtiyacı olmaz... değil mi? Yine de vicdanın sana ağır geliyor.\n\n[[s:gain.coin.1]]",
  "536": "« Ha! Ben de zamanında iyi nişancıydım! » diyor, teklifine bakıp gülerek, « ama artık gözlerim eskisi gibi görmüyor… » İç çekiyor.",
  "537": "« Ormanda bir parça odun bulmak ne kadar zor olabilir ki? » diye düşünüyorsun; saatler gibi gelen bir süreyi boşa harcıyorsun… nafile.",
- "538": "« Söylediğin şey tehlikeli, » diyor, « ama ben kandan korkmam; sen de yolundan sapıp başkalarına yardım etmeyi bildin. Seninleyim. »\n\n[[s:progress.Recruit]]",
+ "538": "« Söylediğin şey tehlikeli, » diyor, « ama ben kandan korkmam; sen de başkalarına yardım etmek için zahmetten kaçınmadın. Seninleyim. »\n\n[[s:progress.Recruit]]",
  "539": "Kan, irin, bağırsaklar ve çığlıklar… Ah, o çığlıklar... Bu kadarı sana fazla. Dehşet içinde Belediye Binası'ndan koşarak çıkıyorsun.\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]",
  "540": "« Atı da köpeği de olmayan bu yaşlı adam ne işine yarar ki? » Yaşlı Kâşif iç çekiyor, bakışları uzaklarda kaybolmuş.",
  "541": "Yardımın bir fark yaratıyor. Acı çekenlere küçük bir umut ışığı. Oradan yorgun ama kendinden emin ayrılıyorsun.\n\n[[s:gain.exp.1]]\n[[s:gain.dice.all]]\n[[s:gain.coin.1]]",
@@ -32,7 +32,7 @@
  "565": "Kar çiğnenmiş, kana bulanmış. Neye baktığın hakkında en ufak bir fikrin yok, ama burada korkunç bir şey yaşandığı apaçık. Bu... Canavar mıydı?",
  "566": "Tetikte, hayvanı bulacağını düşündüğün yöne ilerliyorsun. Çok geçmeden bazı izlere rastlıyorsun, ama bunlar bir kurda ait olamayacak kadar küçük. Karda, çalıların arasında kendine yol açarak izleri takip ediyorsun. Belli ki yolunu kaybetmiş bir av köpeği, bir insanla karşılaştığına sevinerek seni coşkuyla karşılıyor. Onu peşinden gelmeye ikna etmekte hiç zorlanmıyorsun.\n\n[[s:gain.dog]]",
  "567": "Bir süre kemiklerin arasını eşeledikten sonra, burada bulunacak hiçbir şey olmadığına karar veriyorsun.\n\n[[s:gain.exp.1]]",
- "568": "Birkaç sandığı zorlayarak açıyorsun; donmuş, bozulmuş erzakın arasında yüklü miktarda para buluyorsun.\n[[cs:poi.cart.coins]]\n\n[[s:gain.coin.4]]",
+ "568": "Birkaç sandığı zorlayarak açıyorsun; donmuş, bozulmuş malların arasında yüklü miktarda para buluyorsun.\n[[cs:poi.cart.coins]]\n\n[[s:gain.coin.4]]",
  "569": "« Saf gümüş! » diyor Demirci, bulduğun şeye bir bakışta değer biçerek.",
  "570": "Hayvanın yerini sesinden bulmaya çalışıyorsun, ama rüzgârın uğultusu giderek artıyor. Yükselen tipide yol tabelasına giden yolu ancak büyük güçlükle bulabiliyorsun.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
 }
