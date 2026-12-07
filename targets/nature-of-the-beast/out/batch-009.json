@@ -29,10 +29,10 @@
  "562": "« Sen şu Canavar avcılarından değilsin, değil mi? » diye soruyor. « Gümüş muska ve tılsım isteyen bir sürü müşterim var. Buna iyi para veririm. »\n\n[[s:lose.last-scanned]]\n[[s:gain.coin.3]]\n[[s:gain.power.1]]",
  "563": "İni didik didik ararken kurtların daha önceki bir kurbanının kalıntılarını buluyorsun. Geriye birkaç değerli eşya kalmış.\n\n[[s:gain.coin.2]]",
  "564": "Demirci işinin ustası, malları da birinci sınıf.\n\n[tech]Demirci'nin Ticaret destesini kullan.[/tech]",
- "565": "Kar çiğnenmiş, kana bulanmış. Neye baktığın hakkında en ufak bir fikrin yok, ama burada korkunç bir şey yaşandığı apaçık. Bu... Canavar mıydı?",
+ "565": "Kar çiğnenmiş, kana bulanmış. Neye baktığın hakkında en ufak bir fikrin yok, ama burada korkunç bir şey yaşandığı apaçık. Canavar'ın işi miydi bu?",
  "566": "Tetikte, hayvanı bulacağını düşündüğün yöne ilerliyorsun. Çok geçmeden bazı izlere rastlıyorsun, ama bunlar bir kurda ait olamayacak kadar küçük. Karda, çalıların arasında kendine yol açarak izleri takip ediyorsun. Belli ki yolunu kaybetmiş bir av köpeği, bir insanla karşılaştığına sevinerek seni coşkuyla karşılıyor. Onu peşinden gelmeye ikna etmekte hiç zorlanmıyorsun.\n\n[[s:gain.dog]]",
  "567": "Bir süre kemiklerin arasını eşeledikten sonra, burada bulunacak hiçbir şey olmadığına karar veriyorsun.\n\n[[s:gain.exp.1]]",
  "568": "Birkaç sandığı zorlayarak açıyorsun; donmuş, bozulmuş malların arasında yüklü miktarda para buluyorsun.\n[[cs:poi.cart.coins]]\n\n[[s:gain.coin.4]]",
  "569": "« Saf gümüş! » diyor Demirci, bulduğun şeye bir bakışta değer biçerek.",
- "570": "Hayvanın yerini sesinden bulmaya çalışıyorsun, ama rüzgârın uğultusu giderek artıyor. Yükselen tipide yol tabelasına giden yolu ancak büyük güçlükle bulabiliyorsun.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
+ "570": "Hayvanın yerini sesinden bulmaya çalışıyorsun, ama rüzgârın uğultusu giderek artıyor. Yükselen tipide yol tabelasına ancak büyük güçlükle dönebiliyorsun.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
 }
