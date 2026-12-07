@@ -111,6 +111,17 @@ def worth_translating(fr):
 # popups) would appear, empty or not. Pointing it at a language nobody has makes the game behave as in English.
 IF_FR, IF_NONE = b'\xc2\x01\x04\n\x02fr', b'\xc2\x01\x04\n\x02xx'
 
+# Headings and buttons use a small-caps font that draws "i" as a dotless capital I. There, write a dotted capital
+# at small-caps size instead. Only keys known to be shown in that font: in normal text this would look wrong.
+SMALLCAPS = re.compile(r'^PoI\.Name|^Dialog\.Confirmation\.Text|^Button\.|\.Button\.|\.Prompt$|\.Title$')
+
+def dotted(key, text):
+    if not SMALLCAPS.search(key or ''): return text
+    parts, marks = PH.split(text), PH.findall(text) + ['']  # leave tags and placeholders alone
+    return ''.join(p.replace('i', '<size=80%>İ</size>') + m for p, m in zip(parts, marks))
+
+assert dotted('PoI.Name_1', 'iz {0}') == '<size=80%>İ</size>z {0}' and dotted('x', 'iz') == 'iz'
+
 def batch_names(t):
     return sorted(os.path.basename(p) for p in glob.glob(f'{tdir(t)}/in/batch-*.json'))
 
@@ -195,7 +206,8 @@ def build(t):
     tr = {}
     for n in batch_names(t):
         if not check(t, n, quiet=True): tr.update({int(k): v for k, v in json.load(open(f'{tdir(t)}/out/{n}')).items()})
-    vals = [set_fr(v, tr[i].translate(FOLD)) if i in tr else v for i, (f, w, v) in enumerate(ents)]
+    tr = {i: dotted((langs(ents[i][2]) or [None])[0], s.translate(FOLD)) for i, s in tr.items()}
+    vals = [set_fr(v, tr[i]) if i in tr else v for i, (f, w, v) in enumerate(ents)]
     new = rebuild(vals)
     # verify: same entry tags, untouched entries identical, only fr changed in touched ones
     ne, _ = entries(new, layout)
@@ -204,7 +216,7 @@ def build(t):
         if i not in tr: assert a == b, f'untouched entry {i} changed'; continue
         La, Lb = langs(a)[1], langs(b)[1]
         assert {k: x for k, x in La.items() if k != 'fr'} == {k: x for k, x in Lb.items() if k != 'fr'}, f'entry {i}: other language changed'
-        assert Lb['fr'] == tr[i].translate(FOLD)
+        assert Lb['fr'] == tr[i]
     if layout == 'f11':
         assert [r for f, w, v, r in raw(orig) if f != 11] == [r for f, w, v, r in raw(new) if f != 11], 'non-text sections changed'
         n = sum(r.count(IF_FR) for f, w, v, r in raw(new) if f != 11)
