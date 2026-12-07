@@ -132,6 +132,9 @@ def setup(t):
         if not french_only(e['en']): del e['fr']
     os.makedirs(f'{tdir(t)}/in'); os.makedirs(f'{tdir(t)}/out')
     open(f'{tdir(t)}/original.bin', 'wb').write(blob)
+    # batch by key (natural number order), so a scene's texts reach the translator together, not in file order
+    nat = lambda k: [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', k or '')]
+    todo.sort(key=lambda e: (nat(e['key']), e['idx']))
     batches, cur, size = [], [], 0
     for e in todo:
         n = len(e.get('fr') or e['en'])
