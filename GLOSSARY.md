@@ -6,6 +6,8 @@ Read this before translating. Add new recurring terms to the right section. Scen
 The user's rules for meaning, who/whose and natural Turkish live in **TRANSLATOR.md → Translation rules** (one list, with the user's examples). This file holds names, terms and style basics. When the user settles a new rule, add it there; when they settle a word, add it here (and to Avoid if a variant must not appear).
 - Plowman / laboureur = **Sabancı** (capitalised; suffixes with an apostrophe: Sabancı'nın, Sabancı'ya). The Farmer / fermier stays **Çiftçi**, a different character.
 - Use natural Turkish words, not literal calques: Çiftçi, not "çift süren adam".
+- *Your conscience weighs heavy* = `Vicdanın sana ağır geliyor` (judged fine; don't re-raise).
+- *occult symbols / sigils* = `gizemli simgeler / mühürler` (judged fine; the item *Occult Folio* stays `Gizli İlimler Kitabı`).
 
 ## Style
 - Address the player as "sen" (singular), in menus, narration and NPC lines alike, even where the source is formal. Yes/no system questions may be impersonal ("Ana menüye dönülsün mü?").
