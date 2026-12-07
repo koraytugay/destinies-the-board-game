@@ -1,6 +1,6 @@
 # Destinies: French → Turkish translation
 
-The user is translating the Destinies board game app (iOS app running on this Mac, `/Applications/Destinies.app`) into Turkish. The Turkish text replaces the French, so the game is played with its language set to **French**. The goal is eventually **all scenarios**, done gradually.
+The user is translating the Destinies board game app into Turkish. There are two copies on this Mac: the App Store version (`/Applications/Destinies.app`) and the Steam version. Both store identical text files under different folders (`GAMES` in tool.py). `apply` writes to every copy that has the file and backs up each one as `game-before-apply.<copy>.bin`. `discover` and `setup` read from either copy. The Turkish text replaces the French, so the game is played with its language set to **French**. The goal is eventually **all scenarios**, done gradually.
 
 ## Start here
 1. Run `python3 -I tool.py status`. It shows each target (menus, items, each scenario), its batches done/total, and the next batch. It also rewrites the status block in PROGRESS.md.
@@ -28,13 +28,13 @@ Only downloaded content can be translated. Downloaded as of 2026-12-06: the core
 - The game data is protobuf without a schema. **Never patch the game files by hand or with new scripts; always use tool.py.** An earlier ad-hoc encoder broke the "conditional" entries (field 3), which caused errors like `CONDITIONAL STRING_NOT_FOUND`. Entries are addressed by position (idx), because keys are not unique.
 - Real Turkish letters (ı İ ş ğ) render fine in the game; this was tested. `FOLD_TR=1` exists only as a fallback.
 - The app is about 5 years old and gets no updates. Don't worry or warn about updates overwriting files.
-- Don't modify the app bundle in /Applications (signed App Store app). Only the data files under `~/Library/Containers/4D9171DC-…/Data/Documents/cas/cache/data/` are edited.
+- Don't modify the app bundles. Only the downloaded data files are edited: App Store: `~/Library/Containers/4D9171DC-…/Data/Documents/cas/cache/data/`; Steam: `~/Library/Application Support/com.luckyduckgames.destinies.steam/cas/cache/data/`. The Steam copy only has the scenarios downloaded in it, so if a scenario is missing there, ask the user to download it in the Steam version too and then re-run apply.
 - Text that isn't in any of these tables (labels baked into the app's layout) can't be translated.
 
 ## Layout
 - `tool.py`: all binary work (status / setup / check / apply).
 - `targets.json`: translatable game files: name, title, hash, layout.
-- `targets/<name>/`: `original.bin`, `in/`, `out/`, optional `seed.json`, `game-before-apply.bin`.
+- `targets/<name>/`: `original.bin`, `in/`, `out/`, optional `seed.json`, `game-before-apply.<copy>.bin`.
 - `TRANSLATOR.md`: instructions for the translation agents.
 - `GLOSSARY.md`: terms, style and user decisions.
 - `PROGRESS.md`: status block plus an append-only log.

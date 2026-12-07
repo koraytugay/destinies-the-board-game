@@ -17,7 +17,10 @@ Entries are addressed by idx (position in the file), not key: keys are not uniqu
 import json, os, re, shutil, subprocess, sys, glob
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-GAME = os.path.expanduser('~/Library/Containers/4D9171DC-2E80-45B6-A313-22B422D72658/Data/Documents/cas/cache/data')
+GAMES = {  # every installed copy of the game; same file names and contents in both
+    'appstore': os.path.expanduser('~/Library/Containers/4D9171DC-2E80-45B6-A313-22B422D72658/Data/Documents/cas/cache/data'),
+    'steam': os.path.expanduser('~/Library/Application Support/com.luckyduckgames.destinies.steam/cas/cache/data'),
+}
 TARGETS = json.load(open(f'{HERE}/targets.json'))  # name: {title, hash, layout}; listed in work order
 MAX_CHARS, MAX_ENTRIES = 7000, 80
 FOLD = {}  # real Turkish letters render fine in-game (tested 2026-12-06); FOLD_TR=1 converts ı İ ş ğ to i I s g
@@ -25,7 +28,8 @@ if os.environ.get('FOLD_TR') == '1': FOLD = str.maketrans('ıİşŞğĞ', 'iIsSg
 PH = re.compile(r'\[\[.*?\]\]|<[^>]*>|\{\d+\}|\[/?[a-zA-Z_]+\]')
 
 def tdir(t): return f'{HERE}/targets/{t}'
-def game_path(t): h = TARGETS[t]['hash']; return f'{GAME}/{h[:2]}/{h[2:4]}/{h}'
+def game_path(t, g='appstore'): h = TARGETS[t]['hash']; return f'{GAMES[g]}/{h[:2]}/{h[2:4]}/{h}'
+def installed(t): return [g for g in GAMES if os.path.exists(game_path(t, g))]
 def started(t): return os.path.exists(f'{tdir(t)}/original.bin')
 
 # ---- minimal protobuf ----
@@ -106,7 +110,8 @@ def batch_names(t):
 def setup(t):
     if t not in TARGETS: sys.exit(f'unknown target {t}; see targets.json')
     if started(t): sys.exit(f'{t} already set up')
-    blob = open(game_path(t), 'rb').read()
+    if not installed(t): sys.exit(f'{t}: not downloaded in any game copy')
+    blob = open(game_path(t, installed(t)[0]), 'rb').read()
     ents, rebuild = entries(blob, TARGETS[t]['layout'])
     assert rebuild([v for f, w, v in ents]) == blob, 'round trip not byte-identical'
     todo = []
@@ -187,9 +192,9 @@ def build(t):
 def discover():
     """Add game text files not yet in targets.json (scenarios and item tables of newly downloaded boxes)."""
     known = {c['hash'] for c in TARGETS.values()}; added = []
-    for p in sorted(glob.glob(f'{GAME}/*/*/*')):
+    for p in sorted(p for d in GAMES.values() for p in glob.glob(f'{d}/*/*/*')):
         h = os.path.basename(p)
-        if h in known or os.path.getsize(p) > 20_000_000: continue
+        if h in known or h in {c['hash'] for c in TARGETS.values()} or os.path.getsize(p) > 20_000_000: continue
         blob = open(p, 'rb').read()
         if blob.count(b'\n\x02fr\x12') < 20: continue
         for layout in ('f11', 'top'):
@@ -216,12 +221,15 @@ def apply(args):
         sys.exit('Destinies is running: quit it first. Nothing written.')
     built = {t: build(t) for t in ts}
     if dry:
-        for t, new in built.items(): print(t, 'same as game file' if open(game_path(t), 'rb').read() == new else 'differs from game file')
+        for t, new in built.items():
+            for g in installed(t): print(t, g, 'same as game file' if open(game_path(t, g), 'rb').read() == new else 'differs from game file')
         return
     for t, new in built.items():
-        shutil.copy2(game_path(t), f'{tdir(t)}/game-before-apply.bin')
-        open(game_path(t), 'wb').write(new)
-    log(f'apply: {", ".join(ts)} written into game')
+        for g in installed(t):
+            shutil.copy2(game_path(t, g), f'{tdir(t)}/game-before-apply.{g}.bin')
+            open(game_path(t, g), 'wb').write(new)
+        print(t, '->', ', '.join(installed(t)))
+    log(f'apply: {", ".join(ts)} written into game ({", ".join(GAMES)})')
     print('written into game')
 
 if __name__ == '__main__':
