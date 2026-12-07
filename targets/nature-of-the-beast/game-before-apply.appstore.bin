@@ -1,6 +1,6 @@
 
 &
-$25a46470-8f52-4f78-86d0-8ab120e07491R$�Z���
+$25a46470-8f52-4f78-86d0-8ab120e07491R$�Z���
 �
 solo.daysremain�
 0
@@ -3115,8 +3115,8 @@ gain.horse�
 pl�Udręczona dusza tocząca nierówny bój z bestialską klątwą. Gromadzisz całą posiadaną moc. Wypowiadasz mroczne słowa, których nauczyłeś się w służbie tej, którą zwą Czarodziejką.
 �
 hu�Egy megkínzott lélek, amely nem adja fel a szörnyű átok elleni harcot. Összegyűjtöd a megszerzett hatalmat, és elmondod a varázslónő szolgálatában tanult sötét varázsigéket.
-�
-finale.W.Ritual.1.mind.win�
+�
+finale.W.Ritual.1.mind.win�
 �
 it�Chiudi gli occhi e fai un respiro profondo. Tutto quello che hai fatto ti ha portato in questo posto. Con il potere che scorre nelle tue vene, il tuo scopo è chiaro. Adesso sei pronta a comunicare con gli antichi dèi.
 �
@@ -3131,8 +3131,8 @@ gain.horse�
 es�Cierras los ojos y respiras profundamente. Todo lo que has hecho te ha llevado a este lugar. Con el poder fluyendo por sus venas, tu propósito está claro. Estás listo para comulgar con los viejos dioses.
 �
 ru�Вы закрываете глаза и делаете глубокий вдох. Всё, что вы делали, привело вас к этому месту. Сейчас, когда по вашим венам течёт сила, ваша цель ясна как никогда. Вы готовы к общению с древними богами.
-�
-fr�Gözlerini kapayıp derin bir nefes alıyorsun. Yaptığın her şey seni buraya getirdi. Damarlarında akan bu güçle amacın apaçık. Eski tanrılarla bir olmaya hazırsın.
+�
+fr�Gözlerini kapayıp derin bir nefes alıyorsun. Yaptığın her şey seni buraya getirdi. Damarlarında akan bu güçle amacın apaçık. Eski tanrılarla ruhen buluşmaya hazırsın.
 �
 ja�目を閉じて深呼吸する。あなたが行った全てが、あなたをこの場所に導いた。力があなたの血管の中を流れ、あなたの目的は明確だ。あなたは古き神々と交信する準備ができた。
 �
@@ -3635,8 +3635,8 @@ L
 plNatura Bestii
 
 huA fenevad természete
-�
-finale.N.Recruit.2.glory.win�
+�
+finale.N.Recruit.2.glory.win�
 �
 it�Parli di azioni eroiche con un tale fervore che molti si chiedono come qualcuno possa aver pensato che fossi una persona codarda. Gli uomini applaudono, pronti ad affrontare ciò che accadrà.
 �
@@ -3651,8 +3651,8 @@ L
 es�Hablas de hazañas heroicas con tal fervor que muchos se preguntan cómo alguien pudo pensar que eras un cobarde. Los hombres vitorean, dispuestos a afrontar lo que venga.
 �
 ru�Вы говорите о героических деяниях с таким пылом, что многие задаются вопросом, как кто-то мог считать вас трусом. Люди с ликованием кричат вам в ответ. Они готовы встретиться с тем, что их ждёт.
-�
-fr�Kahramanlıklardan öyle bir coşkuyla söz ediyorsun ki birilerinin seni bir zamanlar nasıl korkak sanabildiğine sen bile şaşıyorsun. Adamlar heyecanla bağırıyor, ne gelirse göğüslemeye hazır.
+�
+fr�Kahramanlıklardan öyle bir coşkuyla söz ediyorsun ki birilerinin seni bir zamanlar nasıl korkak sanabildiğine pek çok kişi şaşıyor. Adamlar heyecanla bağırıyor, ne gelirse göğüslemeye hazır.
 �
 ja�あなたは英雄的な行為をあまりに熱意をもって語り、それは多くの者が、どうして誰もがあなたを臆病者だなどと考えたのか不思議に思うほどだ。男たちは歓声を上げ、何が来ようと準備は万端だ。
 �
@@ -4414,8 +4414,8 @@ _
 plYMroczna magia jest coraz silniejsza. Musisz tu zakopać jeszcze jeden przedmiot rytualny.
 ^
 huXA sötét mágia egyre erősödik. A rituálé még egy kellékét el kell itt temetned.
-�
-progress.H.Ritual.2�
+�
+progress.H.Ritual.2�
 f
 it`La terra reclama un altro oggetto rituale. Ora devi lanciare l'incantesimo nella Foresta Oscura!
 b
@@ -4430,8 +4430,8 @@ a
 es[La tierra reclama otro objeto ritual. ¡Ahora debes invocar el hechizo en el Bosque Oscuro!
 �
 ru�Земля получила ещё один предмет с атрибутом «Ритуал». Теперь вам нужно наложить заклинание в Тёмном лесу!
-a
-fr[Toprak bir ritüel eşyası daha istiyor. Şimdi büyüyü Karanlık Orman'da yapmalısın!
+b
+fr\Toprak bir ritüel eşyasını daha aldı. Şimdi büyüyü Karanlık Orman'da yapmalısın!
 �
 ja�大地はまた新たな儀式の対象を求めている。あなたは今、暗闇森で呪文を唱えなければならない！
 �
@@ -6390,8 +6390,8 @@ l
 pl�Bezbronne stworzenie jest w niebezpieczeństwie! Nadzwyczajnej urody Rumaka nęka wygłodniały wilk. Póki co koniowi udaje się trzymać napastnika na dystans, ale jest wyraźnie zmęczony, zaś zamarznięte pola nie oferują żadnego schronienia. Dzięki twemu przybyciu zwierzę zyskuje na czasie, gdyż chwilowo wilk zwraca swoją uwagę ku tobie.
 �
 hu�Egy védtelen teremtmény bajba került! Egy éhes farkas próbál becserkészni egy gyönyörű csődört. A lónak egyelőre sikerült távol tartania a támadóját, de láthatóan kimerült, a fagyos mező pedig semmilyen menedéket nem kínál. Érkeztedre a farkas figyelme rád irányul, ezzel a csődör némi időt nyer.
-�
-Action.DisplayText.Text_41�
+�
+Action.DisplayText.Text_41�
 �
 it�"Nessuno ha visto il Sindaco da quando è arrivata la Bestia. E' un uomo ricco; forse occorrerebbe controllare casa sua? E' di fronte al Fabbro."
 �
@@ -6406,8 +6406,8 @@ l
 es�"Nadie ha visto al Alcalde desde que apareció la Bestia. Es un hombre rico; ¿Tal vez deberías registrar su casa? Está enfrente a la del Herrero".
 �
 ru�— Никто не видел градоправителя с тех пор, как появился Зверь. Он богатый человек, может, стоит проверить его дом? Он живёт напротив кузнеца.
-�
-fr�« Canavar ortaya çıktığından beri Belediye Başkanı'nı gören olmadı. Belki evine bir bakmak gerekir? Demirci'nin tam karşısında. »
+�
+fr�« Canavar ortaya çıktığından beri Belediye Başkanı'nı gören olmadı. Varlıklı bir adamdır; belki evine bir bakmak gerekir? Demirci'nin tam karşısında. »
 �
 ja�「“ビースト”が現れて以来、誰も町長を見ていない。彼は金持ちだ；彼の家を調べてみたら？鍛冶屋の向かいにあるよ。」
 �
@@ -10166,10 +10166,10 @@ m
 es�Las ramas crujen con el viento, haciéndose eco de tus hechizos. No estando familiarizado con las artes oscuras, trabajas lenta y meticulosamente, evitando cometer cualquier error en las incomprensibles palabras y los sigilos grabados. El aire se enfría y el bosque se oscurece.
 �
 ru�Ветви скрипят на ветру, вторя вашему заклинанию. Незнакомый с тёмной магией, вы работаете медленно и усердно, стараясь не ошибиться в произнесении непонятных слов и нанесении магических символов. Воздух становится холоднее, а лес — темнее.
-� 
-finale.H.Ritual.1.fail2�
-�
-fr�Büyüne yine bütün özenini veriyorsun. Bu tür büyücülüğe dair bilmediğin öyle çok şey var ki... Ama her hatanın ölümcül, hatta daha beter olabileceğini biliyorsun. Karanlık, kurumuş ağaçlardan zift gibi sızıyor.
+�
+finale.H.Ritual.1.fail2�
+�
+fr�Büyüne yine bütün özenini veriyorsun. Bu tür büyücülüğe dair bilmediğin öyle çok şey var ki... Ama hataların ölümcül olabileceği konusunda uyarıldın. Karanlık, kurumuş ağaçlardan zift gibi sızıyor.
 �
 ja�再び、あなたは自分の呪文に細心の注意を払う。このような魔術については知らないことばかりだが、しかし、間違いは命取りになるだろうと警告されている。暗闇がまるで樹液のごとく枯れ木から染み出してくる。
 �
@@ -11490,10 +11490,10 @@ D
 esBusca en el mausoleo.
 '
 ru!Обыскать мавзолей
-�
-finale.W.Ritual.6.desc.blood�
-`
-frZKürkü öyle kana bulanmış ki üstüne koyu kızıl ikinci bir post geçirilmiş sanki.
+�
+finale.W.Ritual.6.desc.blood�
+
+frKürkü kana bulanmış.
 *
 ja$その毛は血で汚れている。
 5
@@ -14038,10 +14038,10 @@ A
 Action.DisplayText.Text_104"
  
 en[[s:poi.mausoleum.escape]]
-�
- finale.W.recruit.5.confused.pray�
-�
-fr�Duaya bir ses önderlik ediyor, ama herkes ona katılıyor. Kimileri gökteki Tanrı'ya, kimileri bu yere hükmeden güçlere dua ediyor. Kimilerinin sesi çıkmıyor, ama bunun bir önemi yok.
+�
+ finale.W.recruit.5.confused.pray�
+�
+fr�Duaya bir ses önderlik ediyor, ama herkes ona katılıyor. Kimileri gökteki Tanrı'ya, kimileri bu yere hükmeden güçlere dua ediyor. Kimilerinin kime dua ettiğini duyamıyorsun, ama bunun bir önemi yok.
 �
 ja�一人の声が祈りを導くが、皆がそれに加わる。天国の神に祈る者もいれば、この場所を支配する力に祈る者もいる。あなたにはまだ聞き取れない者もいるが、それは問題ではない。
 �
@@ -16155,8 +16155,8 @@ x
 hur…és a bosszantó állat holtan terül el. A szegény gazda örömujjongásban tör ki.
 
 [[s:gain.bloodytrophy]]
-�
-Action.DisplayText.Text_138�
+�
+Action.DisplayText.Text_138�
 �
 it�Appronti una semplice trappola e dopo circa un'ora di attesa, senti il lamento di una volpe. Corri alla trappola e rapidamente finisci l'animale. Il povero Contadino gioisce.
 
@@ -16192,8 +16192,8 @@ x
 
 [[s:gain.bloodytrophy]]
 [[s:lose.last-scanned]]
-�
-fr�Basit bir tuzak kuruyorsun; yarım saat kadar sonra bir tilkinin acı acı ciyakladığını duyuyorsun. Tuzağa koşup hayvanın işini çabucak bitiriyorsun. Yoksul Çiftçi memnun.
+�
+fr�Basit bir tuzak kuruyorsun; bir saat kadar beklemenin ardından bir tilkinin acı acı ciyakladığını duyuyorsun. Tuzağa koşup hayvanın işini çabucak bitiriyorsun. Yoksul Çiftçi memnun.
 
 [[s:gain.bloodytrophy]]
 [[s:lose.last-scanned]]
@@ -18556,8 +18556,8 @@ D
 pl5Mnich zniknął bez śladu. Co za dziwny człowiek…
 B
 hu<A szerzetes nyom nélkül eltűnt. Milyen különös alak…
-�
-Action.DisplayText.Text_215�
+�
+Action.DisplayText.Text_215�
 �
 it�È così basso che la neve gli arriva quasi alla vita, e la sua mole gli rende difficile muoversi nella neve spessa. Tenti di aprirgli una strada, ma procedi lentamente. Presto dovrete entrambi riposare.
 �
@@ -18572,8 +18572,8 @@ B
 es�Es tan bajo que la nieve casi le llega a la cintura y su volumen le dificulta moverse a través de la espesa nieve. Intentas despejarle el camino, pero el progreso es muy lento. Pronto ambos tenéis que descansar.
 �
 ru�Он настолько невысок, что снега ему почти по пояс. Ему крайне сложно передвигаться через сугробы. Вы пытаетесь расчистить для него путь, но выходит очень медленно. Скоро вам обоим приходится остановиться, чтобы передохнуть.
-�
-fr�O kadar kısa boylu ki kar neredeyse göğsüne geliyor; tombulluğu da derin karda attığı her adımı zorlaştırıyor. Ona bir yol açmaya çalışıyorsun, ama iş uzun ve meşakkatli. Çok geçmeden ikiniz de soluklanmak zorunda kalıyorsunuz.
+�
+fr�O kadar kısa boylu ki kar neredeyse beline geliyor; tombulluğu da derin karda attığı her adımı zorlaştırıyor. Ona bir yol açmaya çalışıyorsun, ama iş uzun ve meşakkatli. Çok geçmeden ikiniz de soluklanmak zorunda kalıyorsunuz.
 �
 ja�彼はとても背が低いためほとんど腰まで雪に埋まり、さらに体が大きいため深く積もった雪の中を進むのは困難だ。あなたは彼のために道を切り開こうとするが、歩みは非常に遅い。すぐに2人とも休憩が必要になる。
 �
@@ -19435,8 +19435,8 @@ z
 hutA kovács igazi mestere szakmájának, áruja a lehető legjobb.
 
 [tech]Vásárolj a kovács kínálatából.[/tech]
-�
-Action.DisplayText.Text_225�
+�
+Action.DisplayText.Text_225�
 �
 it�La neve è coperta di sangue e calpestata. Non hai idea di cosa stai guardando, ma di sicuro qui è successo qualcosa di macabro. È stata la Bestia?
 �
@@ -19451,8 +19451,8 @@ z
 es�La nieve está ensangrentada y pisoteada. No tienes idea de lo que estás viendo, pero es seguro que aquí sucedió algo espantoso. ¿Fue la Bestia?
 �
 ru�На снегу кровь и множество следов. Вы не знаете, что здесь произошло, но явно что-то ужасающее. Это был Зверь?
-�
-fr�Kar çiğnenmiş, kana bulanmış. Ne aradığın hakkında en ufak bir fikrin yok, ama burada korkunç bir şey yaşandığı apaçık. Bu... Canavar mıydı?
+�
+fr�Kar çiğnenmiş, kana bulanmış. Neye baktığın hakkında en ufak bir fikrin yok, ama burada korkunç bir şey yaşandığı apaçık. Bu... Canavar mıydı?
 �
 ja�雪は血まみれで踏み荒らされている。今見ている光景が何を意味するのかは分からないが、ここで何か恐ろしいことが起こったのは確かだ。“ビースト”の仕業だろうか？
 �
@@ -19779,8 +19779,8 @@ Q
 
 [[s:lose.intelligence.1]]
 [[s:gain.exp.1]]
-�	
-Action.DisplayText.Text_177�	
+�	
+Action.DisplayText.Text_177�	
 H
 itB"Ho bisogno di argento! Puoi sicuramente trovarne un po' in giro!"
 O
@@ -19795,8 +19795,8 @@ I
 esC"¡Necesito plata! ¡Seguramente puedas encontrar algo por aquí!".
 f
 ru`— Мне нужно серебро! Вы его точно где-нибудь отыщете!
-P
-frJ« Bana gümüş lazım, maden olanından! Bu civarda mutlaka bulursun! »
+>
+fr8« Bana gümüş lazım! Bu civarda mutlaka bulursun! »
 T
 jaN「必要なのは銀だよ！この辺りで何か見つかるはずだ！」
 \
@@ -21456,8 +21456,8 @@ Hosszú, szinte örökkévalóságnak tetsző ideig várakozol, és semmi nem t�
 [[s:finale.N.Silver.3.sighting]]
 
 [[s:lose.last-scanned]]
-�&
-Action.DisplayText.Text_302�&
+�&
+Action.DisplayText.Text_302�&
 �
 it�[[cs:poi.king.quest]] "Ma prima devi dimostrare quanto vali." Egli sorride di nuovo. "Se è come dici, devi avere forza e coraggio per affrontare la Bestia. Trovala. Guardala negli occhi. Dimmi cosa hai visto. Allora avrai il mio aiuto."
 �
@@ -21473,8 +21473,8 @@ Hosszú, szinte örökkévalóságnak tetsző ideig várakozol, és semmi nem t�
 �
 ru�[[cs:poi.king.quest]] 
 — Но сначала вы должны проявить себя, — он снова улыбается. — Если всё так, как вы говорите, то у вас внутри есть как сила, так и смелость для встречи со Зверем. Найдите его. Взгляните ему в глаза и скажите мне, что вы в них увидели. Затем я помогу вам.
-�
-fr�[[cs:poi.king.quest]] « Ama önce kendini kanıtlaman gerekecek! » diyor, yine gülümseyerek. « Dediğin gibiyse, Canavar'ın karşısına çıkacak hem güce hem yürekliliğe sahip olmalısın. Gözlerinin içine bak. Ve orada ne gördüğünü bana anlat. O zaman sana yardım ederim. »
+�
+fr�[[cs:poi.king.quest]] « Ama önce kendini kanıtlaman gerekecek! » diyor, yine gülümseyerek. « Dediğin gibiyse, Canavar'ın karşısına çıkacak hem güce hem yürekliliğe sahip olmalısın. Onu bul. Gözlerinin içine bak. Ve orada ne gördüğünü bana anlat. O zaman sana yardım ederim. »
 �
 ja�[[cs:poi.king.quest]] 「だが、まずはお前の力を証明してもらわなくてはな。」彼は再び微笑む。「お前の言うとおりだとしたら、“ビースト”に立ち向かうためには強さと勇気の両方が必要だ。彼奴を見つけよ。その目を見よ。何を見たのかを私に伝えよ。さすれば、お前は私の助けが得られよう。」
 �
@@ -26938,10 +26938,10 @@ a
 ru�[[s:poi.fortuneteller.trade]]
 
 [tech]Используйте стопку торговли цыганского табора.[/tech]
-�B
-Action.DisplayText.Text_617�B
-�
-fr�Gözlerini kapayıp buz gibi kayaya dokunuyorsun; parmaklarının altında çağların izlerini hissediyorsun. Uğursuz bir ayinin getirdiği karanlık bir güç bu yere musallat olmuş, tefekkürünü bölüyor. Zihninden kırık dökük görüntüler geçiyor. Fareler ziyafet çekiyor, tırpan ve kılıç havaya kalkıyor. Alevler her şeyi yutuyor. Dehşetten başka hiçbir şey anlamıyorsun; her yerde, durmadan dehşet...
+�B
+Action.DisplayText.Text_617�B
+�
+fr�Gözlerini kapayıp buz gibi kayaya dokunuyorsun; parmaklarının altında çağların izlerini hissediyorsun. Uğursuz bir ayinin getirdiği karanlık bir güç bu yere musallat olmuş, tefekkürünü bölüyor. Zihninden kırık dökük görüntüler geçiyor. Fareler ziyafet çekiyor, tırpan ve kılıç havaya kalkıyor. Alevler her şeyi yutuyor. Dehşetten başka hiçbir şey anlamıyorsun.
 Burada görülecek başka şeyler de olduğu hissinden kurtulamadan aceleyle oradan ayrılıyorsun.
 
 [[s:lose.intelligence.1]]
@@ -27901,10 +27901,10 @@ K
 Action.DisplayText.Text_584
 
 en[[s:poi.woods.husk]]
-� 
-Action.DisplayText.Text_634� 
-�
-fr�« Cadının kocası, cadının oğlu; bundan hayır çıkmazdı zaten, » diyorlar Belediye Başkanı'nın kayboluşu hakkında. Başka söylentilere göre ise Büyücü Kadın, Karanlık Orman'da saklanırken Canavar'ı çağırmış.
+� 
+Action.DisplayText.Text_634� 
+�
+fr�« Cadının kocası, cadının oğlu; bundan hayır çıkmazdı zaten, » diyorlar Belediye Başkanı'nın kayboluşu hakkında. Başka söylentilere göre ise Büyücü Kadın, Karanlık Orman'da saklanırken onu öldürsün diye Canavar'ı çağırmış.
 �
 ja�「奥様は魔女で母親も魔女、それじゃろくな事にならないに決まってる。」と、失踪した町長について言う者もいる。また、彼を殺すために女魔術師が“ビースト”を召還し、彼女は暗闇森に隠れたと主張する者もいる。
 �
@@ -27933,10 +27933,10 @@ K
 es�"Esposo de una bruja, hijo de una bruja, nada bueno podía salir de esto", dicen algunos sobre el Alcalde desaparecido. Otros afirman que la Hechicera convocó a la Bestia para matarlo mientras se escondía en el Bosque Oscuro.
 �
 ru�— Муж ведьмы, сын ведьмы — из этого не могло выйти ничего хорошего, — поговаривают горожане об исчезнувшем градоправителе. Другие заявляют, что колдунья призвала Зверя, чтобы убить мужа, пока сама отсиживалась в Тёмном лесу.
-� 
-Action.DisplayText.Text_629� 
-�
-fr�Canavar söylentilerinin peşinden Piskopos bizzat kasabaya geliyor. Kilise'ye yerleşiyor; dediklerine göre müminleri tehdit eden kurtları öldürene ödül verecekmiş. Kurtların Canavar'la aynı soydan olduğuna inanıyor.
+� 
+Action.DisplayText.Text_629� 
+�
+fr�Canavar söylentilerinin peşinden Piskopos bizzat kasabaya geliyor. Kilise'ye yerleşiyor; dediklerine göre müminleri tehdit eden kurtları öldürene ödül verecekmiş. Kurtların Canavar'la iş birliği içinde olduğuna inanıyor.
 �
 ja�怪物の噂に惹かれて、司教自らが町にやってきた。彼は教会に居を構え、信者を脅かす狼を退治した者には誰でも報酬を与えるとのことだ。彼は、狼が“ビースト”と仲間同士だと信じている。
 �
@@ -29389,10 +29389,10 @@ w
 es�"¿De verdad piensas así?". El Sacerdote aún está indeciso pero sus argumentos parecen funcionar. "Entonces, qué así sea. En cuanto la Adivina acceda a verme, iré a visitarla".
 �
 ru�— Вы правда так считаете? — священник всё ещё переживает, но, кажется, ваши аргументы убедили его. — Так тому и быть. Когда гадалка согласится встретиться, я навещу её.
-�	
-Action.DisplayText.Text_710�	
-7
-fr1« Hâlâ kana bulanmış. Belki işine yarar. »
+�	
+Action.DisplayText.Text_710�	
+?
+fr9« Hâlâ kana bulanmış. Belki kana ihtiyacın olur. »
 l
 jaf「これはまだ血に覆われている。あなたは血を必要とするかもしれない。」
 ^
@@ -30137,10 +30137,10 @@ f
 
 [[s:lose.intelligence.1]]
 [[s:gain.exp.1]]
-�	
-Action.DisplayText.Text_709�	
-:
-fr4« Üstü hâlâ kan içinde. Belki işine yarar. »
+�	
+Action.DisplayText.Text_709�	
+B
+fr<« Üstü hâlâ kan içinde. Belki kana ihtiyacın olur. »
 l
 jaf「これはまだ血に覆われている。あなたは血を必要とするかもしれない。」
 ^
@@ -34226,11 +34226,11 @@ e
 es�Y aún persistes, con tu poder prestado y tus oscuras palabras. Las sombras se hacen más profundas. Los bosques susurran. El aullido que arrastra el viento está lleno de angustia.
 �
 ru�Вы продолжаете борьбу, вооружённый магической силой и словами тёмного заклинания. Тьма сгущается. Лес шепчет. Ветер уносит вдаль вой, полный муки.
-�,
-finale.W.recruit.6.fail�,
-�
-fr�Herkes korku ve inanmazlıkla soluğunu tutuyor; kimileri kaçmaya çalışıyor, kimileri silahına uzanıyor. Canavar kendi doğasına hâkim olmaya çabalarken panik içinde kükrüyor; ilk başta kimse senin sözlerini duymuyor…
-Bir adım öne çıkıp ona elini uzatıyorsun, sözlerini yatıştırıcı bir sesle tekrarlıyorsun. Pençelerini çıkarıyor…
+�,
+finale.W.recruit.6.fail�,
+�
+fr�Herkes korku ve inanmazlıkla soluğunu tutuyor; kimileri kaçmaya çalışıyor, kimileri silahına uzanıyor. Canavar kendi doğasına hâkim olmaya çabalarken panik içinde kükrüyor; ilk başta kimse senin sözlerini duymuyor…
+Bir adım öne çıkıp ona elini uzatıyorsun, sözlerini yatıştırıcı bir sesle tekrarlıyorsun. Dişlerini gösteriyor…
 �
 ja�誰もが恐怖と不信で息を呑む；ある者は逃げようとする；ある者は武器を手にする。怪物がパニックして吠え、必死で自分の本質を制御しようとする中、あなたの言葉は、すぐに届かなくなる……
 あなたは前に進み出てそれに手を差し伸べると、なだめるような声で自らの言葉を繰り返す。それは牙をむき出しにする…
@@ -34272,10 +34272,10 @@ Das un paso hacia adelante y lo alcanzas, repitiendo tus palabras con voz suave.
 �
 ru�В страхе кто-то пытается убежать, а кто-то тянется за оружием. Они не слышат вас. Чудовище испуганно рычит, изо всех сил пытаясь контролировать свою природу…
 Вы делаете шаг вперёд и протягиваете к нему руки, повторяя свои слова спокойным голосом. Оно обнажает клыки…
-�#
-poi.manor.story.1�"
-�
-fr�Karşılığında sana hikâyesini anlatıyor. O ve yoldaşları, soylu efendilerinin savaşta topladığı değerli eşyaları Kilise'ye bağışlanmak üzere taşıyorlarmış.
+�#
+poi.manor.story.1�"
+�
+fr�Karşılığında sana hikâyesini anlatıyor. O ve yoldaşı, soylu efendilerinin savaşta topladığı değerli eşyaları Kilise'ye bağışlanmak üzere taşıyorlarmış.
 Ama Konak'ın kapılarına varmadan hemen önce canavarın saldırısına uğramışlar…
 �
 ja�その見返りに、彼は自分の話をしてくれる。彼と相棒は、彼らの高貴な主人が教会に寄付する目的で戦地から持ち帰った、貴重な戦利品を輸送していた。
@@ -35696,10 +35696,10 @@ l
 es�Para su propia sorpresa, se encuentra recitando palabras de perdón. Las Piedras se hacen eco de sus palabras cuando presenta a la Bestia como una víctima digna de compasión, no como un enemigo. La gente del pueblo, a pesar de estar visiblemente nerviosa por los extraños sucesos, asiente con la cabeza.
 �
 ru�Он произносит слова прощения — к своему собственному удивлению. Камни вторят его словам, когда он говорит о Звере как о жертве, которую нужно пожалеть, а не как о враге. Горожане, хоть и напуганные этими странными событиями, согласно кивают.
-�3
-poi.fortuneteller.desc.inner�3
-�
-fr�Kampın daha sakin bir köşesi. Falcı'nın arabasına büyük bir saygı gösteriliyor. Girişte yaşlı bir kadın bir tür tören yapıyor; tanımadığın bir tılsımın üstüne duman üflüyor. Sen arabaya girerken sana dişsiz bir gülümsemeyle bakıyor. « Sana yardım edebileceğimi hissediyorum, » diye söze başlıyor Falcı, « ama neye ihtiyacın olduğunu bana söylemelisin. »
+�3
+poi.fortuneteller.desc.inner�3
+�
+fr�Kampın daha sakin bir köşesi. Falcı'nın arabasına büyük bir saygı gösteriliyor. Girişte birkaç yaşlı kadın bir tür tören yapıyor; tanımadığın bir tılsımın üstüne duman üflüyorlar. Sen arabaya girerken içlerinden biri sana dişsiz bir gülümsemeyle bakıyor. « Sana yardım edebileceğimi hissediyorum, » diye söze başlıyor Falcı, « ama neye ihtiyacın olduğunu bana söylemelisin. »
 �
 ja�キャンプの中でも特に静かな場所。占い師のワゴンは畏敬の念をもって扱われている。入り口のそばで、年かさの女たちが何人か、見たことも無いタリスマンに煙を吹きかけて、何やら儀式を行っている。あなたがワゴンに入ると、相手は欠けた歯を見せて微笑む。「あなたを手助けできると私にはわかっているよ」占い師は言う。「ただ、あなたが何を求めているのかを話してもらわないとね。」
 �
@@ -37371,11 +37371,11 @@ Carro Roto
 es¡Pero ya has hecho esto!
 +
 ru%Но вы уже это делали!
-�"
-finale.H.ritual.6.joy�"
-�
-fr�Bitti! Bütün tanrılar ve iblisler adına, sonunda bitti!
-Dostunun ve akıl hocanın, gerçekte ne kadar vahşi biri olduğunu kimsenin fark etmediği –ya da görmek istemediği– bu adamın yanında acı çekişini uzun zamandır izliyordun. Ceza adil. Hak ettiğini buldu.
+�"
+finale.H.ritual.6.joy�"
+�
+fr�Bitti! Bütün tanrılar ve iblisler adına, sonunda bitti!
+Dostunun ve akıl hocanın, gerçekte ne kadar vahşi biri olduğunu kimsenin fark etmediği bu adamın yanında acı çekişini uzun zamandır izliyordun. Ceza adil. Hak ettiğini buldu.
 �
 ja�やった！全ての神と悪魔の名において、ついにやったのだ！
 あなたは長い間、あなたの友人であり導師でもある者が、誰にもその残忍さが見抜けなかったこの男の側で苦しんでいるのを見てきたのだ。これは当然の罰だ。彼は当然の報いを受けたのだ。
@@ -38053,10 +38053,10 @@ Trebuie să ademenești Fiara în afara orașului!”, șoptește Magiciana. Und
 esSolo queda 1 día.
 +
 ru%Остался всего 1 день.
-�
--Action.SetPoIDialogDescription.Description_19�
-�
-fr�Kilise'de ağır bir hava var. Hepinizin bu geceden sağ çıkamayacağını gayet iyi biliyorsunuz. Yine de herkes senin emirlerini bekliyor.
+�
+-Action.SetPoIDialogDescription.Description_19�
+�
+fr�Kilise'de ağır bir hava var. Muhtemelen bazılarınızın bu geceden sağ çıkamayacağını hepiniz biliyorsunuz. Yine de herkes senin emirlerini bekliyor.
 �
 ja�教会の雰囲気は厳粛だ。あなたたちは皆、たぶん全員がこの夜を生き延びられることは無いと知っている。それでも、彼らはあなたの指示を待っている。
 �
@@ -38693,11 +38693,11 @@ B
 -Action.SetPoIDialogDescription.Description_44
 
 en	[[empty]]
-�'
--Action.SetPoIDialogDescription.Description_39�&
-�
-fr�Ritüel doruğuna ulaştı. Güç dizginlerini senin eline teslim etmiş. Her şey hazır. Lanetli adama gerçekte kim olduğunu hatırlatma vakti.
-İncelikle mi davranacaksın, duymaması pahasına; yoksa dolambaçsız mı, elindeki büyünün kontrolünü yitirme pahasına?
+�'
+-Action.SetPoIDialogDescription.Description_39�&
+�
+fr�Ritüel doruğuna ulaştı. Güç dizginlerini senin eline teslim etmiş. Her şey hazır. Lanetli adama gerçekte kim olduğunu hatırlatma vakti.
+İncelikle mi davranacaksın, duymaması pahasına; yoksa pervasızca mı, elindeki büyünün kontrolünü yitirme pahasına?
 �
 ja�儀式は最終段階を迎えた。力はあなたの制御下で行使されている。あなたの準備は整った。呪われた男に、本当の自分を思い出させる時だ。
 あなたは、彼が聞き入れようとしない危険を冒して繊細に行うか、それとも、自分が持つ魔法の制御を失う危険を冒して大胆に行うか？
@@ -40427,8 +40427,8 @@ PoI.Name_5�
 zh_Hant聖泉
 
 huSzent forrás
-�)
-poi.devil.charm�)
+�)
+poi.devil.charm�)
 �
 it�Il Villico grida, un suono acuto e agghiacciante, e scappa facendo strani salti disumani, scomparendo rapidamente alla vista. Al suo posto rimangono alcuni ratti, ma anche loro si disperdono. Il macabro trofeo che aveva in mano giace nella neve. Rabbrividisci nel toccarlo.
 �
@@ -40443,8 +40443,8 @@ PoI.Name_5�
 es�El Labrador chilla, un sonido penetrante e inhumano, y corre, moviéndose con extraños saltos inhumanos, desapareciendo rápidamente de la vista. En el lugar en el que estaba, quedan algunas ratas, pero también se dispersan. El trofeo espeluznante que sostenía yace en la nieve. Te estremeces cuando lo tocas.
 �
 ru�Пахарь издаёт пронзительный нечеловеческий визг и быстро уносится вдаль странными длинными прыжками. Там, где он стоял, осталось несколько крыс, но они вскоре разбегаются в стороны. В снегу остался лишь зловещий трофей, который пахарь держал в руках. Вы вздрагиваете, прикоснувшись к нему.
-�
-fr�Sabancı tiz, insanlıkla hiç ilgisi olmayan bir çığlık atıyor, sonra yine hiçbir insani yanı olmayan tuhaf sıçrayışlarla koşmaya başlıyor ve kısa sürede gözden kayboluyor. Durduğu yerde yalnızca birkaç sıçan kalıyor; onlar da dört bir yana dağılıyor. Elinde tuttuğu o tüyler ürpertici ganimet karın üstüne düşmüş. Ona yaklaşırken ürperiyorsun.
+�
+fr�Sabancı tiz, insanlıkla hiç ilgisi olmayan bir çığlık atıyor, sonra yine hiçbir insani yanı olmayan tuhaf sıçrayışlarla koşmaya başlıyor ve kısa sürede gözden kayboluyor. Durduğu yerde yalnızca birkaç sıçan kalıyor; onlar da dört bir yana dağılıyor. Elinde tuttuğu o tüyler ürpertici ganimet karın üstüne düşmüş. Ona dokunurken ürperiyorsun.
 �
 ja�農夫は人間離れした鋭い声で叫び、人間離れした奇怪な跳躍をしながら走ると、あっという間に視界から消える。彼がいた場所にはネズミが何匹か残っていたが、だがそれも散っていく。彼が持っていた不気味なトロフィーが雪の中に落ちている。あなたはそれに触れて身震いする。
 �
@@ -41098,7 +41098,7 @@ G
 �
 ru�И снова камни шепчут слова, которые нужно произнести — словно древние боги находятся здесь вместе с вами. Морозный зимний воздух теплеет. Луна проливает свой серебряный свет на место ритуала.
 �
-fr�Taşlar, söylenmesi gereken sözleri bir kez daha fısıldıyor; sanki kadim tanrıların kendileri de toplantınızda hazır bulunuyor. Kışın soğuğuna rağmen hava ılıyor ve ay, sahneyi gümüşi bir ışıkla yıkıyor.
+fr�Taşlar, söylenmesi gereken sözleri bir kez daha fısıldıyor; sanki ölü tanrıların kendileri de toplantınızda hazır bulunuyor. Kışın soğuğuna rağmen hava ılıyor ve ay, sahneyi gümüşi bir ışıkla yıkıyor.
 �
 ja�再び、まるで死せる神々そのものが集会に立ち会っているかのように、巨石が言うべき言葉をささやく。冬の寒さにもかかわらず、空気は暖かくなっていき、月が銀色の光でその光景を包み込む。
 �
@@ -42727,8 +42727,8 @@ _
 zh_HantT教士踏入石圈，鎮上的人都認識他，但彼此之間還是有些距離。
 X
 huRAz egész közösség által ismert, mégis távolságtartó pap lép be a körbe.
-�
-&Action.SetPoIDescription.Description_1�
+�
+&Action.SetPoIDescription.Description_1�
 -
 it'La Bestia è sparita. Dove si nasconde?
 )
@@ -42743,8 +42743,8 @@ X
 es)La Bestia se ha ido. ¿Dónde se esconde?
 6
 ru0Зверя нет. Где он прячется?
-+
-fr%Canavar gitti mi? Nerede saklanıyor?
+(
+fr"Canavar gitti. Nerede saklanıyor?
 Q
 jaK“ビースト”は去って行った。どこに隠れているのか？
 ?
@@ -42824,8 +42824,8 @@ Y
 plSKrew kapie na zamarzniętą ziemię i płynie, kreśląc linie ostatniej pieczęci.
 k
 hueVér csöpög az átfagyott talajra, és ahogy elfolyik, kirajzolódik belőle az utolsó varázsjel.
-�	
-poi.woods.H�	
+�	
+poi.woods.H�	
 I
 itCForse qui l'Incantatrice non ha lasciato niente che tu possa usare?
 ?
@@ -42840,8 +42840,8 @@ C
 es=¿Quizás la Hechicera no dejó nada aquí que pudieras usar?
 q
 rukВдруг колдунья не оставила здесь ничего полезного для вас?
-O
-frIBüyücü Kadın burada işine yarayacak bir şey bırakmış olamaz mı?
+W
+frQBelki de Büyücü Kadın burada işine yarayacak hiçbir şey bırakmamıştır?
 c
 ja]女魔術師は、あなたが必要なものをここに何も残していないのでは？
 \

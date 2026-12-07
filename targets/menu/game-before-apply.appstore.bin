@@ -341,10 +341,10 @@ A
 es.Reemplaza la loseta [[mt:{0}]] como se indica.
 g
 ruaЗамените фрагмент [[mt:{0}]] на другой, как показано выше.
-�
-+Box.WW.Scenario.SomethingWicked.Description�
-�
-fr�Korkunç bir güce sahip kadim bir varlık uykusunda kıpırdanıyor. Karanlık yayılıyor, bir zamanlar güvenli olan patikalarda artık canavarlar kol geziyor.
+�
++Box.WW.Scenario.SomethingWicked.Description�
+�
+fr�Kadim bir güç uykusunda kıpırdanıyor. Gölgeler koyulaşıyor; bir zamanlar güvenli olan patikalarda artık canavarlar kol geziyor.
 �
 it|Un potere antico si agita nel suo sonno. Le ombre diventano più scure. I mostri si aggirano per i sentieri un tempo sicuri.
 �
@@ -1140,8 +1140,8 @@ $
 plKoniec twojej tury.
 
 huA köröd véget ér.
-�
-AskAboutSharingToBGG.Prompt�
+�
+AskAboutSharingToBGG.Prompt�
 �
 it}Ti preghiamo di valutare Destinies su BoardGameGeek.
 Le valutazioni ci aiutano enormemente e vogliamo sempre il tuo feedback!
@@ -1163,9 +1163,9 @@ Ratingul și feedbackul vostru ne ajută foarte mult!
 �
 ru�Пожалуйста, оцените игру на BoardGameGeek.
 Нам помогают ваши оценки и обратная связь!
-s
-frmDestinies'i BoardGameGeek'te puanlamayı unutma.
-Puanların ve görüşlerin bize çok büyük destek oluyor!
+�
+fr�Lütfen Destinies'i BoardGameGeek'te puanlamayı düşün.
+Puanlar bize çok büyük destek oluyor; görüşlerini de her zaman duymak isteriz!
 �
 ja�ぜひ“BoardGameGeek”で『デスティニーズ』の評価を投稿してください。
 いただいた評価は当社の参考となりますので、ご意見はお気軽に投稿してください。
@@ -1355,8 +1355,8 @@ H
 plUmieść [[i:poi]]: {0}.
  
 huHelyezd le: [[i:poi]] {0}.
-�
-+Box.MaF.Scenario.TheEnemyWithin.Description�
+�
++Box.MaF.Scenario.TheEnemyWithin.Description�
 �
 it�L'isola di Mont-Saint-Michel è sempre stata un luogo straordinario, ma la quantità di eventi miracolosi accaduti qui negli ultimi giorni ha superato qualsiasi cosa nella storia della cristianità. Quale forza si nasconde veramente dietro questi eventi?
 �
@@ -1371,8 +1371,8 @@ H
 es�La isla del Mont-Saint-Michel siempre ha sido un lugar extraordinario, pero el número de acontecimientos milagrosos ocurridos aquí en los últimos días supera cualquier cosa en la historia de la cristiandad. ¿Qué fuerza se esconde realmente detrás de estos acontecimientos?
 �
 ru�Живописный остров Мон-Сен-Мишель считался священным местом с тех пор, как на него ступила нога человека. На протяжение многих веков здесь происходил необъяснимые чудеса, внушая жителям острова особый религиозный трепет. Однако в последнее время подобные события стали случаться всё чаще... Что за сила стоит за так называемыми чудесами?
-�
-fr�Mont-Saint-Michel adası her zaman olağanüstü bir yer olmuştur; ama son günlerde burada yaşanan olağanüstü olayların sayısı, Hristiyan âleminin tarihinde görülmüş her şeyi aşıyor. Bu şüpheli mucizelerin ardında gerçekte hangi güç yatıyor?
+�
+fr�Mont-Saint-Michel adası her zaman olağanüstü bir yer olmuştur; ama son günlerde burada yaşanan mucizevi olayların sayısı, Hristiyan âleminin tarihinde görülmüş her şeyi aşıyor. Bu olayların ardında gerçekte hangi güç yatıyor?
 �
 ja�The island of Mont-Saint-Michel has always been an extraordinary place, but the number of miraculous events occurring here in recent days exceeds anything in the history of Christendom. What force really lies behind these events?
 �
@@ -3653,10 +3653,10 @@ Portocaliu
 esNaranja
 
 ruОранжевая
-�
-Box.SoS.Description�
-�
-fr�Yıl 1390; Berberi Haçlı Seferi başlamak üzere. Akdeniz'i aşıp haçlı ordusuna katıl. Gizemli Sarazen kıyıları seni bekliyor... Bu macera seni nerelere sürükleyecek, kim bilir?
+�
+Box.SoS.Description�
+�
+fr�Yıl 1390; Berberi Haçlı Seferi başlamak üzere. Sen de sefere katıl ve haçlı ordusuyla birlikte Akdeniz'i aş. Gizemli Sarazen kıyıları seni bekliyor... Bu macera seni nerelere sürükleyecek, kim bilir?
 �
 ja�The year is 1390, and the Barbary Crusade is about to start. Join it and sail across the Mediterranean Sea together with the crusader forces. The unknown Saracens' coast awaits you, and who knows how much further this adventure will take you?
 �
@@ -6296,10 +6296,10 @@ Na tahu je
 esEs tu turno,
 
 ruВаш ход,
-�	
-!Scenario.Error.OnlineAvailability�	
-
-frAğ hatası.
+�	
+!Scenario.Error.OnlineAvailability�	
+9
+fr3Ağ hatası. Senaryo indirme bilgileri alınamadı.
 �
 ja�ネットワークエラーが発生しました。シナリオ・ダウンロード・マニフェストの読み込みに失敗しました。
 ^
@@ -6328,10 +6328,10 @@ Q
 esKError de red. No se pudo obtener la información de descarga del escenario.
 [
 ruUОшибка сети. Не получилось загрузить сценарий.
-�+
-(Camera.Permission.OpenSettings.Rationale�+
-�
-fr�Görünüşe göre kameraya erişim iznini reddettin. Bu yüzden kamera çalışmıyor... ve oynayamıyorsun!
+�+
+(Camera.Permission.OpenSettings.Rationale�+
+�
+fr�Görünüşe göre kameraya erişim iznini reddettin. Bu yüzden oyun düzgün çalışamıyor... ve oynayamıyorsun!
  
 Sorunu çözmek için cihazının ayarlarına git, Destinies uygulamasını bul ve izinlerini değiştir. Ya da izin isteğinin yeniden karşına çıkması için uygulamayı yeniden yükle.
 �

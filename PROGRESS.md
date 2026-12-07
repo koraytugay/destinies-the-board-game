@@ -66,3 +66,5 @@ Status is rewritten by `python3 -I tool.py status`; the log is appended by the t
 - Source switched to English (French is only the target slot); 50 second-pass fixes written into App Store + Steam (2026-12-06 23:31)
 - review/nature-of-the-beast-fidelity.json: 33 fidelity fixes vs English applied (credits left as is) (2026-12-06 23:34)
 - apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-06 23:34)
+- review/nature-of-the-beast-fidelity-2.json: 19 fixes from second fidelity check of long texts + spot check (2026-12-06 23:40)
+- apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-06 23:40)

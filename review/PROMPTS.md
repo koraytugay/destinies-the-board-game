@@ -31,4 +31,4 @@ Show the user the counts and the main findings. Once they approve, write each `n
 > Glossary choices are not errors. Severity: major | minor. Add an `en` field to each finding. Report the counts, the top 10 findings, recurring patterns and a verdict.
 
 ## Optional 3. Second proofread
-Run prompt 1 again on the fixed text, telling the reviewer that the earlier review files exist and those fixes must not be reverted. For Nature of the Beast, the first proofread gave 106 fixes, the second 50 and the fidelity check 34. The credits were left as they are.
+Run prompt 1 again on the fixed text, telling the reviewer that the earlier review files exist and those fixes must not be reverted. For Nature of the Beast: first proofread 106 fixes, second proofread 50, fidelity check 34 (credits left as they are), then a second fidelity check of the long texts (English 200+ chars, sentence by sentence) 17, plus 2 from a manual spot check of 20 random lines. The long-text check is worth repeating for every scenario, since endings and place texts matter most for immersion.

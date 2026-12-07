@@ -1,0 +1,171 @@
+[
+ {
+  "target": "nature-of-the-beast",
+  "idx": 85,
+  "severity": "minor",
+  "en": "Some try to fight, but soon fall.",
+  "old": "Onlar yalnızca hayvan; ateşe karşı koyamazlar. Bazıları direnmeye çalışıyor, ama boşuna. Diğerleri inlerine sığınıyor, ama alevler onları orada da buluyor. Bu zaferle gurur duymuyorsun, ama iş bitti.",
+  "new": "Onlar yalnızca hayvan; ateşe karşı koyamazlar. Bazıları direnmeye çalışıyor, ama çok geçmeden düşüyor. Diğerleri inlerine sığınıyor, ama alevler onları orada da buluyor. Bu zaferle gurur duymuyorsun, ama iş bitti.",
+  "why": "'Soon fall' (they die) became 'in vain'; the wolves' deaths are lost."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 346,
+  "severity": "minor",
+  "en": "The blackness beneath the trees calls out to you.",
+  "old": "Ağaçların ötesindeki karanlık seni çağırıyor. Görünmez eller ruhunu çekiştiriyor, damarlarında buz gibi bir soğuk dolaşıyor. Dua etmeye cesaret edemiyorsun, şimdi olmaz; yalnızca bilmeden fazlasını vermemiş olmayı umuyorsun.",
+  "new": "Ağaçların altındaki karanlık seni çağırıyor. Görünmez eller ruhunu çekiştiriyor, damarlarında buz gibi bir soğuk dolaşıyor. Dua etmeye cesaret edemiyorsun, şimdi olmaz; yalnızca bilmeden fazlasını vermemiş olmayı umuyorsun.",
+  "why": "'Beneath' the trees became 'beyond' the trees."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 595,
+  "severity": "minor",
+  "en": "You recognize a patch of herbs growing among the gnarly roots, despite the chill.",
+  "old": "Ölü gövdeyi dikkatle inceliyorsun; yeşil bir şey gözüne çarpıyor. Yoksa…? « Bak, şurada! » diye bağırıyor Kız, şüpheni doğrulayarak. Boğumlu gövdede, soğuğa rağmen bitmiş bir tutam ot görüyorsun. « Bunlar hem büyüde hem hekimlikte işe yarar, » diye açıklıyor Kız.\n\n[[s:gain.herbs]]",
+  "new": "Ölü gövdeyi dikkatle inceliyorsun; yeşil bir şey gözüne çarpıyor. Yoksa…? « Bak, şurada! » diye bağırıyor Kız, şüpheni doğrulayarak. Boğumlu köklerin arasında, soğuğa rağmen bitmiş bir tutam ot görüyorsun. « Bunlar hem büyüde hem hekimlikte işe yarar, » diye açıklıyor Kız.\n\n[[s:gain.herbs]]",
+  "why": "Herbs grow among the roots, not on the trunk."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 635,
+  "severity": "minor",
+  "en": "You leave your sacrifice out in the open, and as you retreat, the Beast pounces.",
+  "old": "Kurbanını açıkta, göz önünde bırakıyorsun; daha geri çekilmeye vakit bulamadan Canavar kurbanın üstüne atılıyor. Kemikler kırılıyor, kan akıyor.\nCanavar onu tek lokmada yutuyor.\n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]",
+  "new": "Kurbanını açıkta, göz önünde bırakıyorsun; sen geri çekilirken Canavar kurbanın üstüne atılıyor. Kemikler kırılıyor, kan akıyor.\nCanavar onu tek lokmada yutuyor.\n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]",
+  "why": "EN: the Beast pounces AS you retreat; TR says before you even have time to retreat."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 639,
+  "severity": "minor",
+  "en": "You leave your sacrifice out in the open, and as you retreat, the Beast pounces.",
+  "old": "Kurbanını açıkta, göz önünde bırakıyorsun; daha geri çekilmeye vakit bulamadan Canavar kurbanın üstüne atılıyor. Kemikler kırılıyor, kan akıyor.\nCanavar zavallı hayvana yırtıcı bir vahşetle saldırıyor.\n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]",
+  "new": "Kurbanını açıkta, göz önünde bırakıyorsun; sen geri çekilirken Canavar kurbanın üstüne atılıyor. Kemikler kırılıyor, kan akıyor.\nCanavar zavallı hayvana yırtıcı bir vahşetle saldırıyor.\n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]",
+  "why": "Same as idx 635: timing changed."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 643,
+  "severity": "minor",
+  "en": "the gaze it turns toward the village's lights seems… wistful?",
+  "old": "Tam olarak ne beklediğini sen de bilmiyorsun. Hayvani bir öfke belki? Canavar, bedeninden ara ara geçen seğirmeler ve kasılmalar dışında tuhaf biçimde sakin. Uluması hüzünlü; kasabaya çevirdiği bakış ise… özlem dolu sanki? Canavar ağzı kan içinde başını kaldırıyor ve bakışlarınız buluşuyor. İnsana özgü bir acıyla hayvana özgü bir açlığın tuhaf bir karışımı.\n[[cs:poi.beast.who]]\n\n[[s:gain.dice.1]]",
+  "new": "Tam olarak ne beklediğini sen de bilmiyorsun. Hayvani bir öfke belki? Canavar, bedeninden ara ara geçen seğirmeler ve kasılmalar dışında tuhaf biçimde sakin. Uluması hüzünlü; kasabanın ışıklarına çevirdiği bakış ise… özlem dolu sanki? Canavar ağzı kan içinde başını kaldırıyor ve bakışlarınız buluşuyor. İnsana özgü bir acıyla hayvana özgü bir açlığın tuhaf bir karışımı.\n[[cs:poi.beast.who]]\n\n[[s:gain.dice.1]]",
+  "why": "Dropped 'lights': it gazes wistfully at the village's lights."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 646,
+  "severity": "minor",
+  "en": "with a strangely human expression of relief on its monstrous face",
+  "old": "Yaralı ve ağır, bu yüzden ona yetişmek kolay. Acı dolu bir kükremeyle sana dönüyor, ama çok geç. Mızrağı dosdoğru göğsüne saplıyorsun. Canavar, korkunç yüzünde neredeyse insana özgü tuhaf bir rahatlama ifadesiyle dizlerinin üstüne çöküyor.",
+  "new": "Yaralı ve ağır, bu yüzden ona yetişmek kolay. Acı dolu bir kükremeyle sana dönüyor, ama çok geç. Mızrağı dosdoğru göğsüne saplıyorsun. Canavar, korkunç yüzünde tuhaf biçimde insana özgü bir rahatlama ifadesiyle dizlerinin üstüne çöküyor.",
+  "why": "Added 'almost' weakens the key image: the expression IS strangely human."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 663,
+  "severity": "minor",
+  "en": "watching the bloody scene almost with sadness",
+  "old": "[[s:finale.N.Silver.6.pity]]\nKalabalık sessizliğine ortak oluyor, kanlı manzarayı hüzünle seyrediyor. Onların kahramanısın, bunu biliyorsun. Ama öyle çok kan döküldü ki… Şenlikler yasın ardından gelecek.",
+  "new": "[[s:finale.N.Silver.6.pity]]\nKalabalık sessizliğine ortak oluyor, kanlı manzarayı neredeyse hüzünle seyrediyor. Onların kahramanısın, bunu biliyorsun. Ama öyle çok kan döküldü ki… Şenlikler yasın ardından gelecek.",
+  "why": "Dropped 'almost'; the crowd's mood is overstated."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 678,
+  "severity": "minor",
+  "en": "The chain of events she started is now rapidly rushing toward its conclusion.",
+  "old": "Güven veren sözlerine rağmen korkuyor. Başlattığı olaylar zinciri sonuna yaklaşıyor. Yine de sen ona da büyüsüne de güveniyorsun. Öldürmen için canavarı bulacağından hiç şüphen yok. Sonunda razı oluyor.",
+  "new": "Güven veren sözlerine rağmen korkuyor. Başlattığı olaylar zinciri hızla sonuna yaklaşıyor. Yine de sen ona da büyüsüne de güveniyorsun. Öldürmen için canavarı bulacağından hiç şüphen yok. Sonunda razı oluyor.",
+  "why": "Dropped 'rapidly rushing'; the urgency is lost."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 975,
+  "severity": "minor",
+  "en": "The Sorceress, some called her behind her back.",
+  "old": "Belediye Başkanı'nın ortadan kaybolması kasabada dilden dile dolaşıyor. Kimileri suçu, pek az kişinin güvendiği karısına yüklüyor. Gizli ilimlerle uğraştığı söylenen tuhaf bir kadın bu. Pek çok kişi arkasından ona Büyücü Kadın diyor. Kocası kaybolduğunda o da ortadan kaybolmuş.",
+  "new": "Belediye Başkanı'nın ortadan kaybolması kasabada dilden dile dolaşıyor. Kimileri suçu, pek az kişinin güvendiği karısına yüklüyor. Gizli ilimlerle uğraştığı söylenen tuhaf bir kadın bu. Bazıları arkasından ona Büyücü Kadın diyor. Kocası kaybolduğunda o da ortadan kaybolmuş.",
+  "why": "'Some' became 'many'."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1006,
+  "severity": "minor",
+  "en": "the Plowman gives you a mischievous smile and winks.",
+  "old": "Ne biçim deli kışın tarla sürer? Ağzından dökülen bu tuhaf bilmeceler de ne? Fareler nereden geliyor? Sahnedeki… tuhaflığın… ayrıntıları yavaş yavaş kafana dank ediyor. Kükürt kokusu. Karda ne sabanın ne de Sabancı'nın izi var...\nGözlemlerinin korkunç anlamını kavramaya başladığın sırada Sabancı sana suç ortağıymışsın gibi gülümseyip muzipçe göz kırpıyor.",
+  "new": "Ne biçim deli kışın tarla sürer? Ağzından dökülen bu tuhaf bilmeceler de ne? Fareler nereden geliyor? Sahnedeki… tuhaflığın… ayrıntıları yavaş yavaş kafana dank ediyor. Kükürt kokusu. Karda ne sabanın ne de Sabancı'nın izi var...\nGözlemlerinin korkunç anlamını kavramaya başladığın sırada Sabancı sana muzipçe gülümseyip göz kırpıyor.",
+  "why": "Added 'as if you were his accomplice', which is not in EN."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1040,
+  "severity": "minor",
+  "en": "The noose is right above you, and you reach up and grab it. With some difficulty, all the worse under the Girl's condescending gaze, you manage to pull yourself up",
+  "old": "Dengeni korumaya çalışarak atın sırtında ayağa kalkıyorsun. İlmik tam tepende; hiç zorlanmadan uzanıp yakalıyorsun. Kız'ın küçümseyen bakışları altında akrobasi hünerlerini sergilemek hiç de kolay olmasa da güç bela kendini yukarı çekip sonunda yuvaya ulaşıyorsun.",
+  "new": "Dengeni korumaya çalışarak atın sırtında ayağa kalkıyorsun. İlmik tam tepende; uzanıp yakalıyorsun. Kız'ın küçümseyen bakışları işini daha da zorlaştırsa da güç bela kendini yukarı çekip sonunda yuvaya ulaşıyorsun.",
+  "why": "Added 'without any effort' and 'showing off acrobatic skills'; EN has neither (cf. idx 600, same sentence)."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1053,
+  "severity": "minor",
+  "en": "The noose is right above you, and you reach up and grab it.",
+  "old": "Dengeni korumaya çalışarak atın sırtında ayağa kalkıyorsun. İlmik tam tepende; artık hiç zorlanmadan uzanıp kavrıyorsun. Sen kendini yukarı çekerken at dörtnala uzaklaşıyor, Kız da gülmeye başlıyor. « Gördün mü? Kargalar. Çok daha güvenilir. » Biraz uğraştırıyor, ama sonunda yuvaya ulaşıyorsun.\n\n[tech][[itm:Horse]] eşyasını at.[/tech]",
+  "new": "Dengeni korumaya çalışarak atın sırtında ayağa kalkıyorsun. İlmik tam tepende; uzanıp kavrıyorsun. Sen kendini yukarı çekerken at dörtnala uzaklaşıyor, Kız da gülmeye başlıyor. « Gördün mü? Kargalar. Çok daha güvenilir. » Biraz uğraştırıyor, ama sonunda yuvaya ulaşıyorsun.\n\n[tech][[itm:Horse]] eşyasını at.[/tech]",
+  "why": "Added 'now without any effort', which is not in EN."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1066,
+  "severity": "minor",
+  "en": "But the fox is gone, and the Poor Farmer rejoices.",
+  "old": "Köpeğin cesaretlendirilmeye ihtiyacı yok: Avının üstüne atılıp işini çabucak bitiriyor, geriye kanlı birkaç parçadan başka bir şey bırakmıyor. Sonra seslenişlerine aldırmadan, yeni avların hevesiyle karanlığa dalıp kayboluyor... Ama tilki artık yok, zavallı Çiftçi de sevinçten havalara uçuyor.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
+  "new": "Köpeğin cesaretlendirilmeye ihtiyacı yok: Avının üstüne atılıp işini çabucak bitiriyor, geriye kanlı birkaç parçadan başka bir şey bırakmıyor. Sonra seslenişlerine aldırmadan, yeni avların hevesiyle karanlığa dalıp kayboluyor... Ama tilki artık yok, Yoksul Çiftçi de sevinçten havalara uçuyor.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
+  "why": "Character name: 'Poor Farmer' is Yoksul Çiftçi everywhere else; 'zavallı' (pitiful) reads as a comment."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1073,
+  "severity": "minor",
+  "en": "Some dark sorcery is written here.",
+  "old": "« Kurdun pençesi. Hırsızın eti. Kurbanın kanı. Suret değişir, akıl söner. Karanlık şeyler gözetliyor; sakın hata etme, yoksa dikkatlerini çekersin! » Buraya yazılanlar düpedüz en karanlık büyücülük. Söylentiler doğru gibi görünüyor.\n\n[[s:gain.exp.1]]",
+  "new": "« Kurdun pençesi. Hırsızın eti. Kurbanın kanı. Suret değişir, akıl söner. Karanlık şeyler gözetliyor; sakın hata etme, yoksa dikkatlerini çekersin! » Buraya bir tür kara büyü yazılmış. Söylentiler doğru gibi görünüyor.\n\n[[s:gain.exp.1]]",
+  "why": "'Some dark sorcery' became 'outright the darkest sorcery': overstated."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1098,
+  "severity": "minor",
+  "en": "The remedy you prepare might not meet his exacting standards.",
+  "old": "Doktor'un eleştirel bakışları altında çalışmak zor. Hazırladığın ilaç onun mesleğini icra ediş biçimine pek uymuyor olmalı! « Bunda bir cevher görüyorum, » diyor. « Belki bir daha denemelisin. »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "new": "Doktor'un eleştirel bakışları altında çalışmak zor. Hazırladığın ilaç onun titiz ölçütlerini karşılamayabilir. « Bunda bir cevher görüyorum, » diyor. « Belki bir daha denemelisin. »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "why": "Mistranslated: EN is about his exacting standards (quality), not his way of practising medicine; 'might' became 'must'."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1259,
+  "severity": "minor",
+  "en": "resonating with the unholy power you've consumed",
+  "old": "Asırlık ağaçların altındaki karanlık her zamankinden daha derin geliyor. Seni çağırıyor; kullandığın o kara güçle titreşiyor… Bu güç şimdi, kurbanın hâlâ direndiği kurt lanetini tamamlamak için salıverilmeli.",
+  "new": "Asırlık ağaçların altındaki karanlık her zamankinden daha derin geliyor. Seni çağırıyor; içine aldığın o kara güçle titreşiyor… Bu güç şimdi, kurbanın hâlâ direndiği kurt lanetini tamamlamak için salıverilmeli.",
+  "why": "'Consumed' (taken into yourself) became 'used'."
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 654,
+  "severity": "minor",
+  "old": "« Bu canavarlara ağır bir darbe indirdin! » diye sevinçle bağırıyor Piskopos. Kâhyalarına ödülünü getirmelerini buyuruyor.\nÖrtüyü kaldırdıklarında gümüş ışıl ışıl parlıyor.\n\n[[s:lose.last-scanned]]\n[[s:gain.censer]]",
+  "new": "« Bu canavarlara ağır bir darbe indirdin! » diye sevinçle bağırıyor Piskopos. Kâhyasına ödülünü getirmesini buyuruyor.\nÖrtüyü kaldırdıklarında gümüş ışıl ışıl parlıyor.\n\n[[s:lose.last-scanned]]\n[[s:gain.censer]]",
+  "why": "added after review (spot check / skipped omission)"
+ },
+ {
+  "target": "nature-of-the-beast",
+  "idx": 1137,
+  "severity": "minor",
+  "old": "Karşılığında sana hikâyesini anlatıyor. O ve yoldaşı, soylu efendilerinin savaşta topladığı değerli eşyaları Kilise'ye bağışlanmak üzere taşıyorlarmış.\nAma Konak'ın kapılarına varmadan hemen önce canavarın saldırısına uğramışlar…",
+  "new": "Karşılığında sana hikâyesini anlatıyor. O ve yoldaşı, soylu efendilerinin savaştan buraya geri gönderdiği değerli ganimeti Kilise'ye bağışlanmak üzere taşıyorlarmış.\nAma Konak'ın kapılarına varmadan hemen önce canavarın saldırısına uğramışlar…",
+  "why": "added after review (spot check / skipped omission)"
+ }
+]
