@@ -10,7 +10,7 @@ This is for personal use only: the user wants to play in their native language, 
 
 Credits, legal or marketing text and similar details don't matter; leave them as they are.
 
-**Quality process per scenario:** translate (Opus) → proofread the Turkish only (Opus) → fidelity check against the English (Opus) → story read-through, read-only (Opus, prompt 4) → user approves → apply. The review prompts are in `review/PROMPTS.md`.
+**Quality process per scenario:** translate (Opus) → meaning check against the English, ~6 batches per agent (prompt 1) → blind back-translation + compare (prompt 2) → Turkish-only proofread (prompt 3) → story read-through, twice, read-only (prompt 4) → user approves → apply. Reviewers report every difference; Claude filters against the rules and the user's decisions. The review prompts are in `review/PROMPTS.md`; all translation rules are in TRANSLATOR.md (meaning first).
 
 ## Where we left off (2026-12-06)
 **Done and in both games (App Store + Steam):** menus, core item names and **Nature of the Beast**. The user plays it and is happy with it.
@@ -43,7 +43,9 @@ Credits, legal or marketing text and similar details don't matter; leave them as
 - An ad-hoc encoder once broke the conditional entries. Only tool.py touches game files.
 - Typical leftover errors: the player's own action written in third person ("-yor, … -yorsun" chains); pronouns pointing to the wrong person; added or dropped modifiers.
 - **Applying a review can add errors.** Each pass looks through its own lens, and its fixes are not re-checked: one pass added a second `kurt` in back-to-back sentences, another (mine) changed *old gods* to `kadim tanrılar` by searching the Turkish, which also hit *old **powers***. So: change a term by searching the **English**, never the Turkish; after applying any review, run `tool.py lint` and reread every changed line against the TRANSLATOR.md checklist.
-- **When to stop reviewing:** when a new pass finds mostly polish and starts undoing earlier passes (as Sonnet round 3 did for Nature of the Beast), stop; the user's own play-testing is the better next check.
+- **When to stop reviewing:** when a meaning pass and a back-translation both find almost nothing. "Mostly polish" is not a stop signal: after a Sonnet pass that found mostly polish, a meaning-only pass still found 16 real problems in Nature of the Beast.
+- Fluent Turkish hides wrong meaning (`Sende kavga var`, `yolundan sapmak`, `ağır` for *slow*): reviewers reading with the English in mind see what it should say. Hence the blind back-translation.
+- Batches follow the key order (since 2026-12-07), so a scene reaches the translator together.
 - Ambiguous who/whose survives proofreading and fidelity checks; only reading the story through catches it (review pass 4). Two read-throughs by different models each found slips the other missed, so run pass 4 twice.
 
 ## Start here

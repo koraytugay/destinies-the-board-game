@@ -1,127 +1,57 @@
 # Review prompts (reuse for every scenario)
 
-Run each one as an Opus subagent after a scenario is fully translated, one after another. Replace `<target>` with the target, for example `all-shall-burn`.
+The rules live in **TRANSLATOR.md → Translation rules** (one list, meaning first) and the names and terms in **GLOSSARY.md**. The prompts below point there; don't copy rules into them.
 
-**Dump the text first:** `python3 -I tool.py screens <target> <scratch file>`. It shows every text as the player sees it, with inserted pieces filled in. (For the Turkish-only proofread, ignore the EN lines.)
+## How to run a review
+- **Chunks:** one agent per ~6 batches (`targets/<target>/in/batch-NNN.json`), one after another. A single agent on a whole scenario skims.
+- **Text to read:** `python3 -I tool.py screens <target> /tmp/<target>-screens.txt` shows every text as the player sees it, with inserted pieces filled in (⟦…⟧, ⟦if: …⟧). Reviewers judge each sentence on its full screen, and each text together with the one that follows it. A chunk agent reads the screens entries for its batches' idx values.
+- **Report everything:** every difference in meaning, however small, goes in the report. Claude filters afterwards against GLOSSARY.md, TRANSLATOR.md and the user's earlier decisions, and shows the user only what survives. Reviewers don't hold back.
+- **Suggestions must follow the rules themselves** (TRANSLATOR.md, GLOSSARY.md → Avoid). Earlier passes proposed fixes that broke a rule, and the next pass had to undo them. Don't re-raise a user decision recorded in either file.
+- **Output:** each agent writes only `review/<target>-<pass>-<first batch>.json`, a list of `{idx, severity, category, en, old, new, why}`. `old` must equal the current `out/` text exactly; `new` keeps every placeholder and tag. The agent checks both with a short script before finishing.
+- **Applying:** show the user the counts and the main findings, one by one where judgment is needed. Once approved, write each `new` into `out/` with an exact replacement, run `tool.py check` and `tool.py lint`, reread every changed line against TRANSLATOR.md, then delete the review files. Commit and push after each step.
+- **When to stop:** when a meaning pass (1) and a back-translation (2) both find almost nothing. A pass that finds mostly polish is not a stop signal: on Nature of the Beast, a meaning-only pass after a "mostly polish" pass still found 16 real problems.
 
-**Every suggestion must itself follow GLOSSARY.md (User decisions, Avoid) and the TRANSLATOR.md checklist.** Earlier passes proposed fixes that broke a rule (a name repeated in back-to-back sentences, a term changed where the English differs), and the next pass had to undo them. Don't re-raise anything GLOSSARY.md records as a user decision.
+## 1. Meaning, sentence by sentence (`<target>-meaning-<batch>.json`)
+> You are a professional English→Turkish translation reviewer. READ-ONLY: create only your review file. Scenario <title>, target <target>, batches <first>–<last>. Read TRANSLATOR.md → Translation rules (part A and B are your checklist) and GLOSSARY.md. Build the screens file and read the entries for your batches. For EVERY entry, compare the Turkish to the English sentence by sentence and ask: same claim or question, same actor and roles, same number, nothing added, nothing dropped, no word with a false sense here? Report every difference, however small; don't judge style. Categories: meaning | added | dropped | who | number | grammar. Severity: major (misleads the player) | minor.
 
-Each reviewer writes only `review/<target>-<pass>.json`, a list of `{target, idx, severity, old, new, why}`.
-- `old` must equal the current `out/` text exactly.
-- `new` must keep every placeholder and markup tag.
+## 2. Blind back-translation (two agents per chunk)
+**2a. Back-translate (no English):**
+> READ-ONLY except your output file. You translate Turkish into literal English for a translation check. Read ONLY `targets/<target>/out/` batches <first>–<last>; do not open `targets/<target>/in/`, the screens file, or any English. For every entry, write a literal, word-for-word-faithful English rendering of what the Turkish actually says, including its ambiguities (if a pronoun could refer to two people, say so in brackets). Don't smooth or guess the intended meaning. Write `/tmp/<target>-back-<first>.json` as `{idx: english}`.
 
-Show the user the counts and the main findings. Once they approve, write each `new` into its `out/` batch, run `tool.py check`, then `tool.py apply`. Then delete the review file: the fixes live in `out/` and git keeps the history.
+**2b. Compare:**
+> READ-ONLY except your review file. For batches <first>–<last> of <target>, compare the back-translation `/tmp/<target>-back-<first>.json` with the original English (`targets/<target>/in/`). Wherever they differ in meaning (claim, actor, roles, number, added or dropped content, a word sense), look at the Turkish (`out/`) and decide whether the Turkish is wrong or only the back-translation is loose. Report only Turkish problems, in the review-file format, with `why` saying what the back-translation revealed. Read TRANSLATOR.md → Translation rules first.
 
-## 1. Proofread: Turkish only (`<target>-proofread.json`)
-> You are a senior Turkish literary editor proofreading the Turkish text of a dark folk-tale board game app (Destinies, scenario <title>). Review the Turkish ONLY, as a native reader; don't consult any source. Input: <dump file>. Read GLOSSARY.md first. Its User decisions and style rules are fixed.
->
-> Look for:
-> 1. Errors: spelling, suffixes and vowel harmony, case, agreement, and wrong verb person, especially "-yor, … -yorsun" chains where the player's own action ends up in third person.
-> 2. Unnatural, translated-sounding Turkish: calques, stiff or ambiguous sentences, pronouns pointing to the wrong person, and ambiguous "who/whose": dropped pronouns or possessives that could refer to either person ("gözlerinde" = your eyes or its eyes?) and active/passive forms that flip the role (bağışlama vs bağışlanma). The user wants these made explicit ("senin gözlerinde"). Any sentence starting with a bare third-person verb (e.g. `Birkaç adım geriliyor…`, `Dişlerini gösteriyor…`) or bare possessive (`Gözlerinde…`, `Elini omzuna…`) in a scene with the player (`sen`) or multiple characters: name the subject or owner explicitly (GLOSSARY.md → User decisions). A person appearing for the first time, unnamed, introduced as bare `Adam`/`Kadın` instead of `Bir adam`/`Bir kadın`. A known character called bare `Adam`/`Kadın` where that's unclear: two people in play, or a text opening on someone not just named (`Adam meşgul` → `Demirci meşgul`); right after the name, bare `adam` is fine.
-> 3. Inconsistencies across the whole text: names, places, items and terms, plus accidental tense or register shifts.
-> 4. Game issues: buttons that are too long, confusing rule text.
->
-> Only propose changes a good editor would really make. Severity: error | improve | consistency. Apply the checklist in TRANSLATOR.md → "Who and whose" and "Add nothing, explain nothing" to every line. Report the counts, the top 10 findings, recurring patterns and a verdict.
+## 3. Proofread, Turkish only (`<target>-proofread-<batch>.json`)
+> You are a senior Turkish literary editor. READ-ONLY except your review file. Proofread the Turkish of batches <first>–<last> of <target> as a native reader, without the English: read only the TR lines of the screens file. Read TRANSLATOR.md → Translation rules (parts B and C) and GLOSSARY.md first. Report: spelling, suffixes, case, agreement; the player's action in third person ("-yor, … -yorsun"); unclear who/whose; echoes; stiff or translated-sounding sentences; inconsistent names and terms; tense slips; buttons that are too long. Report everything you would change; Claude filters.
 
-## 2. Fidelity: Turkish vs English (`<target>-fidelity.json`)
-> You are a professional translation reviewer. Check the FIDELITY of the Turkish translation (targets/<target>/out) against the English source (targets/<target>/in, field `en`). The English is authoritative. The French is not a source, but `fr` is the source for French-only notes. Style has already been proofread, so report only real meaning problems:
-> - mistranslations, wrong subject or object (especially *you* turned into `seni/sana` + a third-person verb, e.g. *Here you are, waiting!* → `seni bekliyor`), negation or tense that changes the meaning;
-> - near-paraphrases that change the claim or question: same topic, different point (*Is your quest worth the sins?* ≠ `Arayış günahları dengelemeye yeter mi?`, which asks whether it makes up for them);
-> - omissions and additions;
-> - numbers, costs, conditions, names and [tech] rule text that would make a player act differently;
-> - clearly wrong tone.
->
-> Glossary choices are not errors. Severity: major | minor. Add an `en` field to each finding. Report the counts, the top 10 findings, recurring patterns and a verdict.
-
-## Optional 3. Second proofread
-Run prompt 1 again on the fixed text, telling the reviewer that the earlier review files exist and those fixes must not be reverted. For Nature of the Beast: first proofread 106 fixes, second proofread 50, fidelity check 34 (credits left as they are), then a second fidelity check of the long texts (English 200+ chars, sentence by sentence) 17, plus 2 from a manual spot check of 20 random lines. The long-text check is worth repeating for every scenario, since endings and place texts matter most for immersion.
-
-## 4. Story read-through (read-only, last pass before the user approves)
-Checks that the whole story makes sense as a Turkish reader follows it, above all who does what to whom. The agent changes nothing and only reports; the user decides which findings to fix. Replace `<target>` and `<title>`, and start the agent in the repository root.
+## 4. Story read-through (whole scenario, read-only, before the user approves)
+Checks that the story makes sense as a Turkish reader follows it, above all who does what to whom. Run it with two different models, one after the other: on Nature of the Beast each found slips the other missed. This is the one pass that reads the whole scenario at once, because it follows the plot.
 
 ```text
 You are reviewing the Turkish translation of one scenario of the board game app Destinies
-(scenario: <title>, target: <target>). This is a READ-ONLY review. Do not edit, create or
-delete any file in this repository, do not run `tool.py setup` or `tool.py apply`, and do not
-commit. You may write scratch files only under /tmp (or your scratch directory).
+(scenario: <title>, target: <target>). READ-ONLY: do not edit, create or delete any file in
+this repository, do not run `tool.py setup` or `tool.py apply`, do not commit. Scratch files
+go under /tmp.
 
-Background: the source text is English. The Turkish was translated from it and is stored in
-the game's French slot. Ignore the French text, except for entries whose English is empty or a
-label like "FRENCH ERRATA TEXT…": there the French is the real source.
-
-1. Read GLOSSARY.md (names, terms, style and the user's decisions) and CLAUDE.md for context.
-
-2. Build a side-by-side dump of the whole scenario, sorted by key so that each place,
-   conversation and finale step reads in sequence, with the pieces the game joins at runtime
-   filled in (⟦…⟧ = a text inserted with [[s:key]], ⟦if: …⟧ = inserted only under a condition):
-
-   python3 -I tool.py screens <target> /tmp/<target>-dump.txt
-
-   Judge every sentence as it reads on the full screen, not as an isolated piece: a piece that
-   starts with a bare verb is fine only if the text around it on the screen names the subject.
-
-3. Read the ENTIRE dump, every line, in parts if needed. Don't sample. Read it as a Turkish
-   reader would, following the story: places, dialogue, each character's path, each finale
-   from step 1 to the last step, and every ending. Use the English to settle any doubt.
-
-4. Look for, in this order of importance:
-   a. Role reversals: who does what to whom. Killer and victim, speaker and listener, giver and
-      receiver, forgiver and forgiven swapped. Example of the kind of error that matters most:
-      English "as I was killing you" translated as "as I was dying".
-   b. Ambiguous "who/whose" (see GLOSSARY.md → Style for the patterns). Turkish drops pronouns,
-      "onu" right after another noun gets read as that noun, participle clauses can attach to the
-      wrong noun ("mucize eseri geri dönen Belediye Başkanı'nın karısı": who returned?), and some
-      possessives can be read two ways
-      ("gözlerinde" = in your eyes, or in its eyes?). When a sentence has two people or
-      creatures, it must be explicit ("senin gözlerinde"). Also active/passive pairs that flip
-      the role (bağışlama = forgiving, bağışlanma = being forgiven).
-   a2. You as object instead of subject: where the English has *you* doing something, check that the
-       Turkish verb is yours (`-sın/-sun`), not `seni/sana` + a third-person verb (`Gelsin bakalım, seni
-       bekliyor!` for *Here you are, waiting!*). It reads as natural Turkish, so only the English shows it.
-   b1. A pronoun before the person it refers to (`Elin onun cebindeyken yaşlı bir adam…`), and `o` + noun
-       that reads as "that" (`ama o çaresizliğin…` → `ama o, çaresizliğin…`).
-   b1b. A noun right before a possessed noun that reads as one phrase (`Güç zincirlerini` = "the chains of
-       power"), and echoes: the same word or root twice in a sentence or in back-to-back sentences.
-   b2. Any sentence starting with a bare third-person verb (e.g. `Birkaç adım geriliyor…`, `Dişlerini gösteriyor…`) or bare possessive (`Gözlerinde…`, `Elini omzuna…`) in a scene with the player (`sen`) or multiple characters: name the subject or owner explicitly (GLOSSARY.md → User decisions).
-   b3. First appearance: a person the reader hasn't met yet, introduced as bare `Adam` / `Kadın`
-       (= someone already known). It must be `Bir adam…` / `Bir kadın…` (GLOSSARY.md → User decisions).
-   b5. Go through the eleven-point checklist in TRANSLATOR.md → "Who and whose" and "Add nothing,
-       explain nothing" for every text; those are the user's own verdicts from Nature of the Beast.
-   b4. Known character called bare `Adam` / `Kadın` where it's unclear: two people in play, or a text
-       opening on someone not just named (`Adam meşgul` → `Demirci meşgul`). Right after the person was
-       named, bare `adam` is fine. Report these as suggestions; the user judges them case by case.
-   c. Wrong person: the player is always "sen". Flag the player's own action written in third
-      person (e.g. "-yor … -yorsun" chains) and pronouns pointing to the wrong person.
-   d. Sequence and logic (read each text together with the text that follows it on the same screen;
-      figurative English verbs like *the Beast breaks* translated literally are a common cause): a line that contradicts what came just before or after it (something
-      collapses, then runs away), tense slips that change the order of events, a character
-      knowing something too early.
-   e. Consistency: characters, places, items and terms named the same way everywhere, matching
-      GLOSSARY.md, and relationships between characters staying the same across all paths and
-      endings.
-   f. Meaning changes against the English: added or dropped facts, negation flipped, wrong
-      numbers or conditions in [tech] rule text.
-   Don't report style preferences, glossary choices or credits/legal text. Report only what a
-   good editor would really change.
-
-5. Report back in two parts:
-
-   PART 1: SPOILER-FREE SUMMARY (the user has not finished the scenario):
-   - Does the story make sense to you as a whole? Are characters, places and relationships
-     consistent? One short paragraph, with no plot details.
-   - Counts: important / small / consistency findings.
-   - Each important finding in one line: idx, the type of slip (e.g. "forgiver vs forgiven",
-     "whose eyes"), and where it sits, only as vaguely as "a finale" or "a late scene".
-
-   PART 2: DETAILS (marked "SPOILERS BELOW"): for every finding, give
-   - idx and key
-   - the full English text
-   - the full current Turkish text
-   - what's wrong, in one or two sentences
-   - a suggested Turkish fix (keep every placeholder and tag such as [[...]], [tech], {0} exactly)
-   Order: important, then small, then consistency.
-
-Remember: read-only. Change nothing; just report.
+1. Read TRANSLATOR.md → Translation rules and GLOSSARY.md.
+2. Run: python3 -I tool.py screens <target> /tmp/<target>-screens.txt
+3. Read the ENTIRE file, every entry, in parts. Don't sample. Follow the story as a Turkish
+   reader: places, dialogue, each character's path, each finale from step 1 to the last, every
+   ending. Use the English to settle any doubt.
+4. Look for, in this order:
+   a. Role reversals: who does what to whom (killer/victim, speaker/listener, forgiver/forgiven,
+      you turned into the object). The error that matters most: "as I was killing you" rendered
+      as "as I was dying".
+   b. Every point of TRANSLATOR.md parts A and B, on the full screen.
+   c. Sequence and logic: a line that contradicts the one before or after it, tense slips that
+      change the order of events, a character knowing something too early.
+   d. Consistency: names, places, items, relationships across all paths and endings.
+   Report every problem you find; Claude filters against the user's decisions.
+5. Report in two parts.
+   PART 1, SPOILER-FREE: does the story make sense as a whole (one short paragraph, no plot);
+   counts; each important finding in one line (idx, type of slip, "a finale"/"a late scene").
+   PART 2, marked "SPOILERS BELOW": for every finding, idx and key, full English, full current
+   Turkish, what's wrong, a suggested fix (keep every tag exactly). Important first.
 ```
 
-Run this pass with two different models (e.g. Claude and Gemini), one after the other: for Nature of the Beast each found who/whose slips the other missed. Show the user Part 1 first. Show Part 2 line by line (English and current Turkish) only when they ask. Apply only the fixes they approve: edit `out/`, run `tool.py check`, then `apply`.
+Show the user Part 1 first, Part 2 one finding at a time when they ask.
