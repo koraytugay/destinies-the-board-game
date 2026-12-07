@@ -2,289 +2,241 @@
  {
   "idx": 1116,
   "key": "poi.mausoleum.escape",
-  "en": "The moment you take the Folio, the ground starts to shake. You escape in panic! As you clamber up the stairs, an avalanche of stones tumbles down, nearly crushing you. As soon as you are out and stop to take a calming breath, the Mausoleum collapses.",
-  "fr": "Au moment où vous vous saisissez du folio, le sol commence à trembler. Vous fuyez en paniquant ! Alors que vous grimpez les escaliers quatre à quatre, une avalanche de pierres tombe sur vous, manquant de vous écraser. À peine êtes-vous dehors et commencez-vous à reprendre votre souffle que le mausolée s'effondre."
+  "en": "The moment you take the Folio, the ground starts to shake. You escape in panic! As you clamber up the stairs, an avalanche of stones tumbles down, nearly crushing you. As soon as you are out and stop to take a calming breath, the Mausoleum collapses."
  },
  {
   "idx": 1117,
   "key": "progress.N.Silver.1",
-  "en": "The Smith starts working on your weapon. He will need one more silver item to melt down.",
-  "fr": "Le forgeron commence à travailler sur votre arme. Il aura encore besoin de fondre un objet en argent."
+  "en": "The Smith starts working on your weapon. He will need one more silver item to melt down."
  },
  {
   "idx": 1118,
   "key": "progress.N.Silver.2",
-  "en": "The Smith has received enough material. Meet his assistant in the Church to begin your hunt.",
-  "fr": "Le forgeron dispose d'assez de métal. Rejoignez son assistant à l'église pour commencer la grande battue."
+  "en": "The Smith has received enough material. Meet his assistant in the Church to begin your hunt."
  },
  {
   "idx": 1119,
   "key": "progress.N.Silver.3",
-  "en": "Your weapon is waiting in the Church. Hurry!",
-  "fr": "Votre arme vous attend à l'église. Hâtez-vous !"
+  "en": "Your weapon is waiting in the Church. Hurry!"
  },
  {
   "idx": 1120,
   "key": "poi.woods.search.fail",
-  "en": "The oppressive atmosphere of the Dark Woods makes you jump at shadows. You quickly look through the place, but if there's anything here you can use, you've missed it.",
-  "fr": "L'atmosphère oppressante des Bois sombres vous fait bondir à chaque mouvement que vous croyez percevoir dans les ombres. Vous fouillez rapidement l'endroit, mais s'il y avait quelque chose d'utile, cela vous a échappé."
+  "en": "The oppressive atmosphere of the Dark Woods makes you jump at shadows. You quickly look through the place, but if there's anything here you can use, you've missed it."
  },
  {
   "idx": 1121,
   "key": "finale.N.Recruit.4.settrap",
-  "en": "The trap is set and covered in snow; the men are waiting in ambush… now for the bait.",
-  "fr": "Le piège est en place et recouvert de neige ; embusqués, les hommes attendent… Maintenant, l'appât."
+  "en": "The trap is set and covered in snow; the men are waiting in ambush… now for the bait."
  },
  {
   "idx": 1122,
   "key": "finale.H.Silver.3.fallssilent",
-  "en": "Another sound rings through the cold air. A bestial growl and heavy footsteps. No need to lure it. The Beast is just around the corner.",
-  "fr": "Un autre son résonne dans l'air froid. Un grognement bestial, accompagné de lourds bruits de pas. Pas besoin de l'attirer. La Bête est juste au coin."
+  "en": "Another sound rings through the cold air. A bestial growl and heavy footsteps. No need to lure it. The Beast is just around the corner."
  },
  {
   "idx": 1123,
   "key": "finale.W.Ritual.4.hunt.yes",
-  "en": "Expertly guided, the power finds the Beast in the midst of its bloody struggle.",
-  "fr": "Guidé avec assurance, le pouvoir débusque la Bête au milieu de cette lutte sanglante."
+  "en": "Expertly guided, the power finds the Beast in the midst of its bloody struggle."
  },
  {
   "idx": 1124,
   "key": "finale.H.Silver.4.desc.mob",
-  "en": "In the distance, you hear cries of the townsfolk. Firelight flickers where they gather. You're running out of time!",
-  "fr": "Vous entendez au loin les cris des citadins. La lueur des flammes vacille à l'endroit où ils se sont rassemblés. Vous n'avez presque plus de temps !"
+  "en": "In the distance, you hear cries of the townsfolk. Firelight flickers where they gather. You're running out of time!"
  },
  {
   "idx": 1125,
   "key": "finale.W.recruit.5.pathfinder",
-  "en": "The Pathfinder steps forth.",
-  "fr": "L'explorateur fait un pas en avant."
+  "en": "The Pathfinder steps forth."
  },
  {
   "idx": 1126,
   "key": "event.smith.feedback.2",
-  "en": "\"This will be enough!\" says the Smith. \"Tomorrow, your blade will be ready.\"",
-  "fr": "« Cela suffira ! » indique le forgeron. « Demain, votre lame sera prête. »"
+  "en": "\"This will be enough!\" says the Smith. \"Tomorrow, your blade will be ready.\""
  },
  {
   "idx": 1127,
   "key": "event.smith.feedback.3",
-  "en": "\"It's very kind of you to bring more, but your weapon is already waiting for you!\"",
-  "fr": "« C'est très gentil à vous de m'en apporter davantage, mais votre arme vous attend déjà ! »"
+  "en": "\"It's very kind of you to bring more, but your weapon is already waiting for you!\""
  },
  {
   "idx": 1128,
   "key": "poi.church.desc.inner.priest.dillema",
-  "en": "[[cs:priest.dilemma.witch]] he confesses. \"I intended to visit the Romani Camp to spread the word of Christ among them… Now my trouble is twofold: first, I won't attempt it without permission from their Fortuneteller, otherwise it would be pointless to even try; and second… well, now, amid these hellish events, I'm not sure whether I'm prepared to spread the good news anymore…\"",
-  "fr": "[[cs:priest.dilemma.witch]] confesse-t-il. « J'avais l'intention de me rendre au camp tzigane pour y répandre la parole de Dieu… mais mon trouble est dorénavant double : premièrement, je n'irai pas sans avoir obtenu l'autorisation de la diseuse de bonne aventure, passer outre ne mènerait à rien ; et deuxièmement… eh bien, au milieu de tous ces événements infernaux, je ne suis plus certain d'être capable de répandre la bonne parole où que ce soit… »"
+  "en": "[[cs:priest.dilemma.witch]] he confesses. \"I intended to visit the Romani Camp to spread the word of Christ among them… Now my trouble is twofold: first, I won't attempt it without permission from their Fortuneteller, otherwise it would be pointless to even try; and second… well, now, amid these hellish events, I'm not sure whether I'm prepared to spread the good news anymore…\""
  },
  {
   "idx": 1129,
   "key": "poi.king.nope",
-  "en": "\"If what you say is true,\" the King says, suddenly serious, \"know that I can't offer you much, and you'd do best to seek elsewhere. But if you insist…\" He pauses.",
-  "fr": "« Si ce que vous dites est vrai, » dit le Roi, soudain sérieux, « sachez que je n'ai pas grand chose à offrir, et il vaudrait mieux que vous cherchiez ailleurs. Mais si vous insistez… » Il marque une pause."
+  "en": "\"If what you say is true,\" the King says, suddenly serious, \"know that I can't offer you much, and you'd do best to seek elsewhere. But if you insist…\" He pauses."
  },
  {
   "idx": 1130,
   "key": "Player.AlternativeSetupText_1",
-  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Torch]] as your starting item.[/tech]",
-  "fr": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Prenez une [[itm:Torch]] comme objet de départ.[/tech]"
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Torch]] as your starting item.[/tech]"
  },
  {
   "idx": 1131,
   "key": "Player.AlternativeSetupText_2",
-  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take [[itm:Herbs]] as your starting item.[/tech]",
-  "fr": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Prenez des [[itm:Herbs]] comme objet de départ.[/tech]"
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take [[itm:Herbs]] as your starting item.[/tech]"
  },
  {
   "idx": 1132,
   "key": "Player.AlternativeSetupText_3",
-  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Hatchet]] as your starting item.[/tech]",
-  "fr": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Prenez une [[itm:Hatchet]] comme objet de départ.[/tech]"
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Hatchet]] as your starting item.[/tech]"
  },
  {
   "idx": 1134,
   "key": "poi.abandoned.door.pow",
-  "en": "It takes some time, pain, and energy, but after many tries, the lock breaks.",
-  "fr": "Cela vous coûte du temps, de l'énergie et de la peine, mais après de nombreux essais, la serrure cède enfin."
+  "en": "It takes some time, pain, and energy, but after many tries, the lock breaks."
  },
  {
   "idx": 1135,
   "key": "finale.H.Ritual.3.win",
-  "en": "And still, you persist, with your borrowed power and dark words. Shadows grow deeper. The Woods whisper. The howling carried by the wind is full of anguish.",
-  "fr": "Vous persistez encore, avec le pouvoir et les sombres formules que vous avez empruntées. L'ombre grossit. Les bois murmurent. Le hurlement porté par le vent est plein d'angoisses."
+  "en": "And still, you persist, with your borrowed power and dark words. Shadows grow deeper. The Woods whisper. The howling carried by the wind is full of anguish."
  },
  {
   "idx": 1136,
   "key": "finale.W.recruit.6.fail",
-  "en": "All gasp in fear and disbelief; some try to run; some reach for weapons. Your words go unheard, at first, as the monster roars in panic, struggling to control its nature…\nYou take a step forward and reach out to it, repeating your words in a soothing voice. It bares its fangs…",
-  "fr": "Un sursaut de peur et d'incrédulité ; certains cherchent à fuir, d'autres se saisissent de leurs armes. Dans un premier temps, personne n'entend vos paroles lorsque le monstre rugit de panique, luttant pour le contrôle de sa nature…\nVous faites un pas en avant et vous approchez de lui, répétant vos paroles d'une voix douce. Il sort ses griffes…"
+  "en": "All gasp in fear and disbelief; some try to run; some reach for weapons. Your words go unheard, at first, as the monster roars in panic, struggling to control its nature…\nYou take a step forward and reach out to it, repeating your words in a soothing voice. It bares its fangs…"
  },
  {
   "idx": 1137,
   "key": "poi.manor.story.1",
-  "en": "In return, he tells you his story. He and his companion were transporting some valuable loot their noble masters sent back here from the war with the intention of donating it to the Church.\nThey were assailed by the monster just before reaching the Manor gates…",
-  "fr": "En retour, il vous raconte son histoire. Ses compagnons et lui transportaient des objets de valeur que leurs nobles maîtres avaient collectés pendant la guerre dans l'intention d'en faire don à l'Église.\nIls ont cependant été assaillis par le monstre juste avant d'arriver aux portes du manoir…"
+  "en": "In return, he tells you his story. He and his companion were transporting some valuable loot their noble masters sent back here from the war with the intention of donating it to the Church.\nThey were assailed by the monster just before reaching the Manor gates…"
  },
  {
   "idx": 1138,
   "key": "poi.manor.story.2",
-  "en": "\"You should be able to track my friend,\" he says. \"He ran with the treasure as soon as he saw the creature, and it gave chase. He's likely dead now…\" He stands up and prepares to leave. \"As for me, I'm off to seek safer employment.\"",
-  "fr": "« Vous devriez pourvoir retrouver mon ami, » dit-il. « Il s'est enfui avec le trésor dès qu'il a aperçu la créature, et cette dernière l'a pris en chasse. Il est probablement mort maintenant… » Il se relève et se prépare à partir. « Quant à moi, je vais chercher un travail moins dangereux. »"
+  "en": "\"You should be able to track my friend,\" he says. \"He ran with the treasure as soon as he saw the creature, and it gave chase. He's likely dead now…\" He stands up and prepares to leave. \"As for me, I'm off to seek safer employment.\""
  },
  {
   "idx": 1139,
   "key": "finale.H.Silver.4.curse",
-  "en": "As you approach the monster, you speak the ancient words she taught you, and you see its frenzy fade, replaced with disturbingly human fear. You raise your blade, silver gleaming in the moonlight. Fear takes over as the Beast breaks.",
-  "fr": "Alors que vous approchez du monstre, vous prononcez les mots anciens qu'elle vous a enseignés... et sa fureur disparaît, remplacée par une peur étrangement humaine. Vous levez la lame dont l'argent brille dans la lumière de la lune. La peur prend le dessus lorsque la Bête s'effondre."
+  "en": "As you approach the monster, you speak the ancient words she taught you, and you see its frenzy fade, replaced with disturbingly human fear. You raise your blade, silver gleaming in the moonlight. Fear takes over as the Beast breaks."
  },
  {
   "idx": 1140,
   "key": "poi.abandoned.outside.H",
-  "en": "They seem familiar; she must have put them here.",
-  "fr": "Ils semblent familiers ; elle doit les avoir placés ici."
+  "en": "They seem familiar; she must have put them here."
  },
  {
   "idx": 1141,
   "key": "finale.W.recruit.3.curse",
-  "en": "The bonds of the curse weaken. Somewhere, a human soul fights for control.",
-  "fr": "Les liens de la malédiction faiblissent. Quelque part, une âme humaine lutte pour reprendre le contrôle."
+  "en": "The bonds of the curse weaken. Somewhere, a human soul fights for control."
  },
  {
   "idx": 1142,
   "key": "Event.1st",
-  "en": "Draw two Adversity Cards,\nas detailed in the Adversity Mode rules.",
-  "fr": "Piochez deux cartes Adversité,\ncomme indiqué dans les règles du module Adversité."
+  "en": "Draw two Adversity Cards,\nas detailed in the Adversity Mode rules."
  },
  {
   "idx": 1143,
   "key": "poi.abandoned.outside.N",
-  "en": "You don't recognize them, but looking at them feels unsettling.",
-  "fr": "Vous ne les reconnaissez pas, mais le simple fait de les voir est perturbant."
+  "en": "You don't recognize them, but looking at them feels unsettling."
  },
  {
   "idx": 1144,
   "key": "poi.cart.desc.crow",
-  "en": "A crow, seemingly unafraid of you, is pecking at the gory remains, occasionally pausing to watch you with strangely clever eyes.",
-  "fr": "Un corbeau, n'ayant apparemment pas peur de vous, est en train de picorer la charogne, s'arrêtant par moments pour vous observer de ses yeux étrangement intelligents."
+  "en": "A crow, seemingly unafraid of you, is pecking at the gory remains, occasionally pausing to watch you with strangely clever eyes."
  },
  {
   "idx": 1145,
   "key": "poi.abandoned.outside.W",
-  "en": "Some you recognize. Some are much darker.",
-  "fr": "Vous en reconnaissez certains. D'autres sont plus sombres."
+  "en": "Some you recognize. Some are much darker."
  },
  {
   "idx": 1146,
   "key": "poi.fortuneteller.reading.close",
-  "en": "She lays a single card onto the table. Her words fill you with fear of something you don't yet understand, but you accept her gift.",
-  "fr": "Elle pose une unique carte sur la table. Ses mots vous remplissent de la peur de quelque chose que vous ne comprenez pas encore, mais vous acceptez son cadeau."
+  "en": "She lays a single card onto the table. Her words fill you with fear of something you don't yet understand, but you accept her gift."
  },
  {
   "idx": 1147,
   "key": "Action.SetPoIName.Name_1",
-  "en": "Bloody Remains",
-  "fr": "Restes sanguinolents"
+  "en": "Bloody Remains"
  },
  {
   "idx": 1148,
   "key": "poi.cart.desc.inner",
-  "en": "A merchant's cart lies overturned in a shallow ditch. Crates and barrels lie strewn around the path. There's no one in sight, and the horses have been scavenged down to bloody piles of bones.",
-  "fr": "Le chariot d'un marchand est retourné dans un fossé peu profond. Il y a des barils et des caisses un peu partout, mais personne en vue, et il ne reste plus des chevaux que des piles d'os sanguinolents."
+  "en": "A merchant's cart lies overturned in a shallow ditch. Crates and barrels lie strewn around the path. There's no one in sight, and the horses have been scavenged down to bloody piles of bones."
  },
  {
   "idx": 1149,
   "key": "finale.N.Silver.desc.3.waste",
-  "en": "But it won't come. It seems like your preparations may go to waste…",
-  "fr": "Mais elle ne vient pas. Il semblerait que vos préparatifs aient été inutiles…"
+  "en": "But it won't come. It seems like your preparations may go to waste…"
  },
  {
   "idx": 1150,
   "key": "Player.SetupText_1",
-  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Sword]] as your starting item.[/tech]",
-  "fr": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Prenez une [[itm:Sword]] comme objet de départ.[/tech]"
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Sword]] as your starting item.[/tech]"
  },
  {
   "idx": 1151,
   "key": "Player.SetupText_2",
-  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Talisman]] as your starting item.[/tech]",
-  "fr": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Prenez un [[itm:Talisman]] comme objet de départ.[/tech]"
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Talisman]] as your starting item.[/tech]"
  },
  {
   "idx": 1152,
   "key": "Player.SetupText_3",
-  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Bow]] as your starting item.[/tech]",
-  "fr": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Prenez un [[itm:Bow]] comme objet de départ.[/tech]"
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Bow]] as your starting item.[/tech]"
  },
  {
   "idx": 1154,
   "key": "finale.N.Recruit.5.inspired",
-  "en": "You've inspired these poor bloodied men, and they won't let you fight alone! Injured, the Beast stumbles and falls!",
-  "fr": "Vous avez galvanisé ces pauvres hommes en sang, et ils ne vous laisseront pas vous battre seul ! Blessée, la Bête trébuche et tombe !"
+  "en": "You've inspired these poor bloodied men, and they won't let you fight alone! Injured, the Beast stumbles and falls!"
  },
  {
   "idx": 1155,
   "key": "finale.no",
-  "en": "Not yet…",
-  "fr": "Pas encore…"
+  "en": "Not yet…"
  },
  {
   "idx": 1156,
   "key": "finale.N.Silver.4.desperate",
-  "en": "With desperate strength, you stab the monster's flank. It yelps in pain and lets go of you, crawling backward.",
-  "fr": "Vous frappez le monstre au flanc avec la force du désespoir. Il jappe de douleur et vous lâche, reculant en rampant."
+  "en": "With desperate strength, you stab the monster's flank. It yelps in pain and lets go of you, crawling backward."
  },
  {
   "idx": 1157,
   "key": "finale.H.Ritual.5.blood.crooked",
-  "en": "It drips onto the frozen earth, paints the final sigil… Its shape feels off. Crooked.",
-  "fr": "Il s'écoule goutte à goutte sur la terre gelée, formant l'ultime sceau. Sa forme vous semble étrange. Comme de travers..."
+  "en": "It drips onto the frozen earth, paints the final sigil… Its shape feels off. Crooked."
  },
  {
   "idx": 1158,
   "key": "Event.next",
-  "en": "Discard any Adversity Cards currently in play. \nDraw two new Adversity Cards.",
-  "fr": "Défaussez n’importe quelles cartes Adversité en jeu.\nPiochez-en deux nouvelles."
+  "en": "Discard any Adversity Cards currently in play. \nDraw two new Adversity Cards."
  },
  {
   "idx": 1159,
   "key": "poi.abandoned.desc.inner.outside",
-  "en": "The house is eerily quiet. Snowdrifts cover the path, and it's clear no one has been here for a few days at the very least. Both the Mayor and his wife disappeared just as the Beast showed up. What happened to them?",
-  "fr": "La maison est étrangement calme. Ces congères se sont formées sur le chemin, et il est évident que personne n'est venu ici au cours des derniers jours au moins. Le maire et sa femme ont tous deux disparu lorsque la Bête s'est montrée. Que leur est-il arrivé ?"
+  "en": "The house is eerily quiet. Snowdrifts cover the path, and it's clear no one has been here for a few days at the very least. Both the Mayor and his wife disappeared just as the Beast showed up. What happened to them?"
  },
  {
   "idx": 1160,
   "key": "poi.abandoned.door.win",
-  "en": "The path inside is open. The house is dark and quiet.",
-  "fr": "La voie est ouverte. La maison est sombre et silencieuse."
+  "en": "The path inside is open. The house is dark and quiet."
  },
  {
   "idx": 1161,
   "key": "poi.fortuneteller.trade",
-  "en": "Romani wares are often unusual, but maybe you'll find something of use. For a price.",
-  "fr": "Les marchandises des Tziganes sont le plus souvent inhabituelles, mais peut-être y découvrirez-vous quelque chose d'utile. Contre le juste prix."
+  "en": "Romani wares are often unusual, but maybe you'll find something of use. For a price."
  },
  {
   "idx": 1162,
   "key": "finale.H.Ritual.3.incorrect",
-  "en": "The soul fights it, still clinging to the remnants of the human mind.",
-  "fr": "L'âme le combat, s'accrochant toujours aux restes de l'esprit humain."
+  "en": "The soul fights it, still clinging to the remnants of the human mind."
  },
  {
   "idx": 1163,
   "key": "finale.N.Silver.1.march",
-  "en": "You leave the relative safety of the Church behind and march through the town, inspiring awe with the silver weapon you carry. Some folk cheer and wish you luck, and you already feel like a hero of legend.",
-  "fr": "Vous laissez la sécurité relative de l'église derrière vous et traversez la ville, inspirant de l'admiration avec l'arme en argent que vous tenez. Certains habitants vous acclament, vous souhaitent bonne chance, et vous vous sentez déjà comme un héros de légende."
+  "en": "You leave the relative safety of the Church behind and march through the town, inspiring awe with the silver weapon you carry. Some folk cheer and wish you luck, and you already feel like a hero of legend."
  },
  {
   "idx": 1164,
   "key": "finale.W.recruit.1.yell.win",
-  "en": "From up above, you show them the path they must follow. Some, half-remembering the way to the Stones from their youth, quickly catch on and lead others. Soon they're with you, in the shadow of the ancient Circle.",
-  "fr": "D'en haut, vous leur indiquez le chemin à suivre. Une partie, se rappelant à moitié le chemin vers les Pierres emprunté pendant sa jeunesse, réagit rapidement et prend la tête du cortège. Ils vous rejoignent rapidement dans l'ombre du Cercle ancien."
+  "en": "From up above, you show them the path they must follow. Some, half-remembering the way to the Stones from their youth, quickly catch on and lead others. Soon they're with you, in the shadow of the ancient Circle."
  },
  {
   "idx": 1165,
   "key": "finale.W.Ritual.5.scream.win",
-  "en": "You harness the great wave of power leaving your body, directing it so it will be heard.",
-  "fr": "Vous mobilisez l'immense vague de pouvoir qui quitte votre corps et la dirigez de telle sorte qu'elle soit entendue."
+  "en": "You harness the great wave of power leaving your body, directing it so it will be heard."
  }
 ]

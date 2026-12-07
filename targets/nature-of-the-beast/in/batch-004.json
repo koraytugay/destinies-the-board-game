@@ -2,229 +2,191 @@
  {
   "idx": 242,
   "key": "Action.DisplayText.Text_59",
-  "en": "\"Such a vile thing! Some say that at the Crossroads one can lay claim to such dark powers.\"",
-  "fr": "« Quelle chose abjecte ! Certains disent qu'à la Croisée des chemins, on peut prétendre à de tels pouvoirs occultes. »"
+  "en": "\"Such a vile thing! Some say that at the Crossroads one can lay claim to such dark powers.\""
  },
  {
   "idx": 243,
   "key": "Action.DisplayText.Text_70",
-  "en": "\"All your followers will be waiting in the Church. You should hurry to meet them.\"",
-  "fr": "« Tous vos partisans vous attendront à l'église. Vous devriez vous dépêcher d'aller à leur rencontre. »"
+  "en": "\"All your followers will be waiting in the Church. You should hurry to meet them.\""
  },
  {
   "idx": 244,
   "key": "Action.DisplayText.Text_66",
-  "en": "\"It seems the land has been picked clean of silver! Surely you will find some other way.\"",
-  "fr": "« Il semble que les terres ont été nettoyées de toute trace d'argent ! Il ne fait aucun doute que vous trouverez un autre moyen. »"
+  "en": "\"It seems the land has been picked clean of silver! Surely you will find some other way.\""
  },
  {
   "idx": 245,
   "key": "Action.DisplayText.Text_71",
-  "en": "\"Many have agreed to meet you at the Standing Stones. You should go there.\"",
-  "fr": "« Nombreux sont ceux qui ont accepté de vous rejoindre aux Pierres dressées. Vous devriez vous y rendre. »"
+  "en": "\"Many have agreed to meet you at the Standing Stones. You should go there.\""
  },
  {
   "idx": 246,
   "key": "Action.DisplayText.Text_67",
-  "en": "\"It would seem there is no more silver left in the land. You must think of something else.\"",
-  "fr": "« Il semblerait qu'il n'y ait plus du tout d'argent dans les terres. Vous devez trouver autre chose. »"
+  "en": "\"It would seem there is no more silver left in the land. You must think of something else.\""
  },
  {
   "idx": 247,
   "key": "Action.DisplayText.Text_72",
-  "en": "\"Something evil is stirring in the Dark Woods. That's where you wanted to go, right? You seem ready, but you should hurry!\"",
-  "fr": "« Quelque chose de maléfique s'agite dans les Bois sombres. C'est bien là que vous vouliez vous rendre, n'est-ce pas ? Vous semblez prêt, mais ne devriez pas perdre une minute ! »"
+  "en": "\"Something evil is stirring in the Dark Woods. That's where you wanted to go, right? You seem ready, but you should hurry!\""
  },
  {
   "idx": 248,
   "key": "Action.DisplayText.Text_68",
-  "en": "\"The Smith's assistant was seen carrying your weapon toward the Dark Woods! Go meet him there!\"",
-  "fr": "« L'assistant du forgeron a été vu portant votre arme vers les Bois sombres ! Allez l'y retrouver ! »"
+  "en": "\"The Smith's assistant was seen carrying your weapon toward the Dark Woods! Go meet him there!\""
  },
  {
   "idx": 249,
   "key": "Action.DisplayText.Text_73",
-  "en": "\"The Standing Stones rumble with strange power! You should go there fast! Whatever you're planning, you are ready!\"",
-  "fr": "« Les Pierres dressées vibrent d'un étrange pouvoir... Vous devriez vous y rendre rapidement ! Quel que soit votre plan, vous êtes prêt ! »"
+  "en": "\"The Standing Stones rumble with strange power! You should go there fast! Whatever you're planning, you are ready!\""
  },
  {
   "idx": 250,
   "key": "Action.DisplayText.Text_69",
-  "en": "\"The Smith has sent your weapon to the Church as you requested. Go! Don't hesitate!\"",
-  "fr": "« La forgeron a envoyé votre arme à l'église, comme vous l'avez demandé. Allez-y ! N'hésitez pas ! »"
+  "en": "\"The Smith has sent your weapon to the Church as you requested. Go! Don't hesitate!\""
  },
  {
   "idx": 266,
   "key": "Action.DisplayText.Text_90",
-  "en": "You pull with all your strength, and it finally relents.\n[[s:poi.ruins.chalice]]",
-  "fr": "Vous tirez de toutes vos forces, et il finit enfin par céder.\n[[s:poi.ruins.chalice]]"
+  "en": "You pull with all your strength, and it finally relents.\n[[s:poi.ruins.chalice]]"
  },
  {
   "idx": 267,
   "key": "Action.DisplayText.Text_85",
-  "en": "The howl resounds once more, closer than ever. In a torrent of claws and fangs, the Beast descends upon the village one last time.",
-  "fr": "Le hurlement résonne encore, toujours plus proche. Dans un torrent de griffes et de crocs, la Bête s'abat sur le village une ultime fois."
+  "en": "The howl resounds once more, closer than ever. In a torrent of claws and fangs, the Beast descends upon the village one last time."
  },
  {
   "idx": 270,
   "key": "Action.DisplayText.Text_92",
-  "en": "The old thing is jammed and won't budge. You notice a glimpse of tarnished silver through the crack, but the treasure remains out of reach.\n\n[[s:gain.power.1]]",
-  "fr": "Cette vieillerie est complètement coincée, impossible de la faire céder. Vous remarquez un éclat d'argent terni à travers la fissure, mais le trésor reste hors de portée.\n\n[[s:gain.power.1]]"
+  "en": "The old thing is jammed and won't budge. You notice a glimpse of tarnished silver through the crack, but the treasure remains out of reach.\n\n[[s:gain.power.1]]"
  },
  {
   "idx": 271,
   "key": "Action.DisplayText.Text_87",
-  "en": "Just the rocks, the snow, and the accusatory glances of the weathered stone saints.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
-  "fr": "Juste les rochers, la neige et le regard accusateur des saints de pierre, usés par le temps.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+  "en": "Just the rocks, the snow, and the accusatory glances of the weathered stone saints.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 273,
   "key": "Action.DisplayText.Text_93",
-  "en": "You take the silver chalice, leaving a few coins in the tabernacle before you close it again and shove some rubble against it to hide it.\nYour conscience rests easy.\n\n[[s:gain.chalice]]\n[[s:lose.coin.2]]",
-  "fr": "Vous prenez le calice en argent, laissant quelques pièces dans le tabernacle avant de le refermer et de replacer des gravats dessus pour le cacher.\nVotre conscience est en paix.\n\n[[s:gain.chalice]]\n[[s:lose.coin.2]]"
+  "en": "You take the silver chalice, leaving a few coins in the tabernacle before you close it again and shove some rubble against it to hide it.\nYour conscience rests easy.\n\n[[s:gain.chalice]]\n[[s:lose.coin.2]]"
  },
  {
   "idx": 274,
   "key": "Action.DisplayText.Text_88",
-  "en": "Can it be? The tabernacle is left intact. It seems unlocked, but ages of disuse have jammed the hinges shut.\n\n[[s:gain.dice.1]]",
-  "fr": "Est-ce possible ? Le tabernacle est toujours intact. Il ne semble pas verrouillé, mais les charnières en sont évidemment coincées, après des années sans avoir été utilisées.\n\n[[s:gain.dice.1]]"
+  "en": "Can it be? The tabernacle is left intact. It seems unlocked, but ages of disuse have jammed the hinges shut.\n\n[[s:gain.dice.1]]"
  },
  {
   "idx": 276,
   "key": "Action.DisplayText.Text_89",
-  "en": "With the clever application of tools, you manage to pry it open.\n[[s:poi.ruins.chalice]]\n\n[[s:lose.last-scanned]]",
-  "fr": "En utilisant astucieusement les outils, vous parvenez à en forcer l'ouverture.\n[[s:poi.ruins.chalice]]\n\n[[s:lose.last-scanned]]"
+  "en": "With the clever application of tools, you manage to pry it open.\n[[s:poi.ruins.chalice]]\n\n[[s:lose.last-scanned]]"
  },
  {
   "idx": 277,
   "key": "Action.DisplayText.Text_94",
-  "en": "You take the silver chalice. Who'd find a better use for it than you? And yet, you feel uneasy. Maybe the chalice was long since forgotten, but your conscience still gnaws at you.\n\n[[s:gain.chalice]]\n[[s:lose.dice.1]]",
-  "fr": "Vous prenez le calice en argent. Qui pourrait en faire meilleur usage que vous ? Et pourtant, vous n'êtes pas à l'aise. Le calice avait beau être oublié depuis longtemps, votre conscience vous ronge.\n\n[[s:gain.chalice]]\n[[s:lose.dice.1]]"
+  "en": "You take the silver chalice. Who'd find a better use for it than you? And yet, you feel uneasy. Maybe the chalice was long since forgotten, but your conscience still gnaws at you.\n\n[[s:gain.chalice]]\n[[s:lose.dice.1]]"
  },
  {
   "idx": 279,
   "key": "Action.DisplayText.Text_95",
-  "en": "The sun is briefly blocked, and as shadow dampens the light, the colorful glass takes on a semblance of life. A strange, eerie feeling overtakes you as you try to focus on the scene, and you quickly avert your gaze.\n\n[[s:gain.intelligence.1]]",
-  "fr": "Le soleil est brièvement caché, et alors que les ombres tamisent la lumière, le verre coloré semble prendre vie. Un sentiment étrange vous submerge lorsque vous tentez de vous concentrer sur la scène, et vous détournez rapidement votre regard.\n\n[[s:gain.intelligence.1]]"
+  "en": "The sun is briefly blocked, and as shadow dampens the light, the colorful glass takes on a semblance of life. A strange, eerie feeling overtakes you as you try to focus on the scene, and you quickly avert your gaze.\n\n[[s:gain.intelligence.1]]"
  },
  {
   "idx": 280,
   "key": "Action.DisplayText.Text_96",
-  "en": "The figures, vibrant in the rays of the sun, move as if alive. Three knights, burdened with chains, walk a long winding path, and at the end, an angel waits. As you try to focus on it, a shadow briefly falls over the ruin. A piece of glass is missing where the angel's face should be. You shiver and fall to your knees, burdened with knowledge you don't yet understand.\n\n[[s:gain.exp.1]]",
-  "fr": "Les silhouettes sont animées par les rayons du soleil, comme si elles étaient vivantes. Trois chevaliers, portant de lourdes chaînes, marchent le long d'un chemin venteux au bout duquel un ange attend. Au moment où vous tentez de vous concentrer dessus, une ombre fugitive s'abat sur la ruine. Il manque un morceau de verre au niveau du visage de l'ange. Vous tombez à genoux, assailli d'un savoir dont vous ne comprenez pas tout.\n\n[[s:gain.exp.1]]"
+  "en": "The figures, vibrant in the rays of the sun, move as if alive. Three knights, burdened with chains, walk a long winding path, and at the end, an angel waits. As you try to focus on it, a shadow briefly falls over the ruin. A piece of glass is missing where the angel's face should be. You shiver and fall to your knees, burdened with knowledge you don't yet understand.\n\n[[s:gain.exp.1]]"
  },
  {
   "idx": 281,
   "key": "Action.DisplayText.Text_97",
-  "en": "The air inside is cold, numbing your senses. A strange draft suggests there's a hidden pathway here, but for now, you're unable to find it.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
-  "fr": "L'air à l'intérieur est froid et engourdit vos sens. Une trace étrange au sol suggère qu'il y aurait quelque part un chemin dissimulé, mais vous ne parvenez pas à le trouver.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+  "en": "The air inside is cold, numbing your senses. A strange draft suggests there's a hidden pathway here, but for now, you're unable to find it.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 282,
   "key": "Action.DisplayText.Text_98",
-  "en": "Some old valuables, overlooked by past thieves, still glitter among the rubble. But what's this? You find a pathway, hidden behind the sarcophagus and masked with briars. Narrow stairs lead downwards.\n\n[[s:gain.dice.1]]",
-  "fr": "Quelques vieux objets de valeur, ignorés par les voleurs passés avant vous, brillent encore parmi les décombres. Mais qu'est-ce là ? Vous trouvez un chemin caché derrière un sarcophage, dissimulé par les ronces. Des escaliers étroits mènent plus bas.\n\n[[s:gain.dice.1]]"
+  "en": "Some old valuables, overlooked by past thieves, still glitter among the rubble. But what's this? You find a pathway, hidden behind the sarcophagus and masked with briars. Narrow stairs lead downwards.\n\n[[s:gain.dice.1]]"
  },
  {
   "idx": 283,
   "key": "Action.DisplayText.Text_99",
-  "en": "It doesn't feel right, stealing from the dead. This is a desperate time, you tell yourself, in a vain attempt to feel better.\n\n[[s:gain.coin.2]]",
-  "fr": "Il y a quelque chose de souverainement dérangeant dans le fait de dépouiller les morts. Vous avez beau vous répéter que les temps sont difficiles, cela ne vous aide pas à vous sentir mieux.\n\n[[s:gain.coin.2]]"
+  "en": "It doesn't feel right, stealing from the dead. This is a desperate time, you tell yourself, in a vain attempt to feel better.\n\n[[s:gain.coin.2]]"
  },
  {
   "idx": 284,
   "key": "finale.N.Recruit.6.hunter",
-  "en": "The Old Pathfinder approaches the Beast, raising the spear.",
-  "fr": "Le vieil explorateur approche de la Bête en levant la lance."
+  "en": "The Old Pathfinder approaches the Beast, raising the spear."
  },
  {
   "idx": 285,
   "key": "lose.coin.1",
-  "en": "[tech]Lose 1 [[i:coin]].[/tech]\n[info]If you don't have any, nothing happens.[/info]",
-  "fr": "[tech]Perdez 1 [[i:coin]].[/tech]\n[info]Si vous n'en avez pas, ne faites rien.[/info]"
+  "en": "[tech]Lose 1 [[i:coin]].[/tech]\n[info]If you don't have any, nothing happens.[/info]"
  },
  {
   "idx": 286,
   "key": "lose.coin.2",
-  "en": "[tech]Lose 2 [[i:coin]].[/tech]\n[info]If you don't have enough, lose all your [[i:coin]].[/info]",
-  "fr": "[tech]Perdez 2 [[i:coin]].[/tech]\n [info]Si vous n’en avez pas assez, perdez toutes vos [[i:coin]].[/info]"
+  "en": "[tech]Lose 2 [[i:coin]].[/tech]\n[info]If you don't have enough, lose all your [[i:coin]].[/info]"
  },
  {
   "idx": 287,
   "key": "finale.N.Silver.1.fear",
-  "en": "You worry that if you don't go now, you may be overcome by fear. You leave the Church behind and march through the town, each step straining your will. You can't help but feel that you might be walking to your death. The townsfolk watch in silence.",
-  "fr": "Vous craignez que la peur prenne le dessus si vous n'y allez pas. Vous laissez l'église derrière vous et traversez la ville, chaque pas en avant demandant un effort de volonté supplémentaire. Vous ne pouvez pas vous empêcher de penser que vous marchez vers votre mort. Les citadins observent en silence."
+  "en": "You worry that if you don't go now, you may be overcome by fear. You leave the Church behind and march through the town, each step straining your will. You can't help but feel that you might be walking to your death. The townsfolk watch in silence."
  },
  {
   "idx": 289,
   "key": "poi.fortuneteller.priest.followup",
-  "en": "The Priest arrives soon after, stopping you as you leave.",
-  "fr": "Le prêtre arrive peu de temps après, vous arrêtant alors que vous êtes sur le départ."
+  "en": "The Priest arrives soon after, stopping you as you leave."
  },
  {
   "idx": 290,
   "key": "finale.N.Recruit.5.duel",
-  "en": "You face the monster on the bloodied field. You wanted to prove yourself a hero? Fate won't deliver a better opportunity.",
-  "fr": "Vous faites face au monstre sur le champ de bataille recouvert de sang. Vous vouliez prouver que vous êtes un héros ? Jamais le destin ne vous offrira meilleure opportunité."
+  "en": "You face the monster on the bloodied field. You wanted to prove yourself a hero? Fate won't deliver a better opportunity."
  },
  {
   "idx": 291,
   "key": "lose.dice.all",
-  "en": "[tech]Exhaust all your [[i:effort_die]].[/tech]",
-  "fr": "[tech]Épuisez tous vos [[i:effort_die]].[/tech]"
+  "en": "[tech]Exhaust all your [[i:effort_die]].[/tech]"
  },
  {
   "idx": 293,
   "key": "finale.N.Silver.3.known",
-  "en": "You make your presence known. The Beast wants to strike again? Here you are, waiting!\nBehind you, curious villagers gather, whispering of both courage and insanity.",
-  "fr": "Vous faites savoir que vous êtes là. La Bête veut frapper à nouveau ? Eh bien qu'elle vienne, vous l'attendez !\nDerrière vous, les villageois curieux se rassemblent, leurs cuchotements évoquant à la fois le courage et la folie."
+  "en": "You make your presence known. The Beast wants to strike again? Here you are, waiting!\nBehind you, curious villagers gather, whispering of both courage and insanity."
  },
  {
   "idx": 294,
   "key": "solo.extratime.hard.more",
-  "en": "[info]You gain 3 extra days.[/info]",
-  "fr": "[info]Vous gagnez 3 jours supplémentaires.[/info]"
+  "en": "[info]You gain 3 extra days.[/info]"
  },
  {
   "idx": 295,
   "key": "finale.N.Recruit.2.beast",
-  "en": "Their confidence crumbles as they see it waiting. A huge furry silhouette against the full moon. Despite the freezing cold, you feel heat rush through your body… \"This is it!\" you hear yourself cry. \"Kill the Beast!\"",
-  "fr": "Leur assurance s'effondre lorsqu'ils la voient. Une énorme silhouette à fourrure se profilant contre la pleine lune. Malgré le froid glacial, vous sentez une chaleur courir à travers votre corps… « C'est le moment ! » vous entendez-vous crier. « Tuez la Bête ! »"
+  "en": "Their confidence crumbles as they see it waiting. A huge furry silhouette against the full moon. Despite the freezing cold, you feel heat rush through your body… \"This is it!\" you hear yourself cry. \"Kill the Beast!\""
  },
  {
   "idx": 296,
   "key": "solo.ending.H",
-  "en": "When both the bestial roars and the screams gave way to silence, those brave enough to leave their homes came upon a scene of massacre, with scavengers feasting upon the fallen. Strangest of all, the body of the lost Mayor's wife, the one some called the Sorceress, was found on the Church altar. Men whispered of a curse. Of a warning left by the Beast. No one knew what sins she committed to deserve this fate, but the villagers knew better than to give her a Christian burial. Neither the Mayor nor the Beast were ever seen again.",
-  "fr": "Lorsque les rugissements bestiaux et les cris laissèrent la place au silence, les citoyens assez courageux pour quitter leur maison virent une scène du massacre où les charognards se repaissaient des morts. Très étrangement, le corps de la femme du maire, celle que certains appelaient l'ensorceleuse et qui avait disparu, fut découvert sur l'autel de l'église. Les hommes parlèrent d'une malédiction. D'une mise en garde laissée par la Bête. Nul n'a jamais su quels péchés elle avait pu commettre pour mériter un tel sort, mais dans le doute les villageois préférèrent ne pas lui accorder d'enterrement chrétien. On ne revit jamais le maire ou la Bête."
+  "en": "When both the bestial roars and the screams gave way to silence, those brave enough to leave their homes came upon a scene of massacre, with scavengers feasting upon the fallen. Strangest of all, the body of the lost Mayor's wife, the one some called the Sorceress, was found on the Church altar. Men whispered of a curse. Of a warning left by the Beast. No one knew what sins she committed to deserve this fate, but the villagers knew better than to give her a Christian burial. Neither the Mayor nor the Beast were ever seen again."
  },
  {
   "idx": 297,
   "key": "solo.ending.N",
-  "en": "When the Beast attacked again, the Noble was caught unarmed and unprepared. Still, goaded by the mocking villagers, he tried. Standing against the monster's unholy might, he was slain, ripped into bloody shreds. His sacrifice, meaningless as it was, at least gained him some measure of respect, and in the years to come, long after the King's hunters finally put the monster down, some still raised a cup and drank in the poor Noble's name.",
-  "fr": "Lorsque la Bête attaqua à nouveau, le Noble n'était pas armé ni prêt. Ce qui ne l'empêcha d'essayer, sous les quolibets des villageois. Se dressant contre la puissance impie du monstre, il fut massacré et déchiré en lambeaux sanguinolents. Son sacrifice, même complètement vain, lui permit au moins de retrouver un semblant de respect, et dans les années qui suivirent, bien après que les chasseurs du Roi furent enfin parvenus à tuer la Bête, certains continuèrent à lever un verre et à boire à la santé du pauvre Noble."
+  "en": "When the Beast attacked again, the Noble was caught unarmed and unprepared. Still, goaded by the mocking villagers, he tried. Standing against the monster's unholy might, he was slain, ripped into bloody shreds. His sacrifice, meaningless as it was, at least gained him some measure of respect, and in the years to come, long after the King's hunters finally put the monster down, some still raised a cup and drank in the poor Noble's name."
  },
  {
   "idx": 298,
   "key": "finale.W.recruit.6.desc.shackles",
-  "en": "You can feel the dark shackles of other, hostile, magic falling from it.",
-  "fr": "Vous sentez les sombres chaînes de l'autre magie, hostile, relâcher l'emprise qu'elles avaient sur elle."
+  "en": "You can feel the dark shackles of other, hostile, magic falling from it."
  },
  {
   "idx": 299,
   "key": "Player.Name_1",
-  "en": "Noble",
-  "fr": "Noble"
+  "en": "Noble"
  },
  {
   "idx": 300,
   "key": "solo.ending.W",
-  "en": "The moon shone bright in the sky when the curse finally consumed its victim. With not even a vestige of humanity left to restrain it, the Beast descended upon the town, bathing it in blood. In a final desperate effort to stop her accursed son, the Witch confronted the monster, but proved powerless against its bestial rage. When the villagers came, armed and determined, and defeated the monster at the cost of many lives, it was too late to save her.",
-  "fr": "La lune brillait haut dans le ciel lorsque la malédiction consuma enfin sa victime. Dorénavant libérée de toute parcelle d'humanité, la Bête s'abattit sur la ville et y fit couler un bain de sang. Dans une tentative désespérée de stopper son fils maudit, la Sorcière affronta le monstre, mais elle n'était pas de taille face à sa colère bestiale. Quand les habitants arrivèrent, armés et déterminés, ils parvinrent à vaincre le monstre au prix de nombreuses vies, mais il était trop tard pour la sauver."
+  "en": "The moon shone bright in the sky when the curse finally consumed its victim. With not even a vestige of humanity left to restrain it, the Beast descended upon the town, bathing it in blood. In a final desperate effort to stop her accursed son, the Witch confronted the monster, but proved powerless against its bestial rage. When the villagers came, armed and determined, and defeated the monster at the cost of many lives, it was too late to save her."
  },
  {
   "idx": 301,
   "key": "Player.Name_2",
-  "en": "Witch",
-  "fr": "Sorcière"
+  "en": "Witch"
  }
 ]

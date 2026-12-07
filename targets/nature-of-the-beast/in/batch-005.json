@@ -2,385 +2,321 @@
  {
   "idx": 302,
   "key": "Player.Name_3",
-  "en": "Huntsman",
-  "fr": "Chasseur"
+  "en": "Huntsman"
  },
  {
   "idx": 304,
   "key": "finale.W.recruit.1.ritual",
-  "en": "The ritual can commence.",
-  "fr": "Le rituel peut commencer."
+  "en": "The ritual can commence."
  },
  {
   "idx": 305,
   "key": "poi.woods.husk",
-  "en": "A dead husk of a large tree stands before you, a door-like opening within its roots. Dark symbols are carved into its bark. You step in.",
-  "fr": "L'enveloppe vide d'un immense arbre se dresse devant vous, avec une ouverture ressemblant à une porte dans ses racines. De sombres symboles sont gravés dans son écorce. Vous entrez."
+  "en": "A dead husk of a large tree stands before you, a door-like opening within its roots. Dark symbols are carved into its bark. You step in."
  },
  {
   "idx": 306,
   "key": "finale.H.Ritual.2.knife",
-  "en": "The Knife, meant to spill blood.",
-  "fr": "Le Couteau, destiné à faire couler le sang."
+  "en": "The Knife, meant to spill blood."
  },
  {
   "idx": 307,
   "key": "finale.W.recruit.4.calm.fail",
-  "en": "They are afraid. Someone cowers behind a stone pillar. And yet, through the chaos and discord, you persevere with the power of an ancient prayer on your lips.",
-  "fr": "Ils sont effrayés. Certains se réfugient derrière un pilier en pierre. Cependant, malgré ce chaos et cette discorde, vous continuez à libérer le pouvoir de l'ancienne prière qui afflue à vos lèvres."
+  "en": "They are afraid. Someone cowers behind a stone pillar. And yet, through the chaos and discord, you persevere with the power of an ancient prayer on your lips."
  },
  {
   "idx": 308,
   "key": "finale.H.Ritual.2.correct",
-  "en": "It sings to the cursed body, twisted to a beastly form.",
-  "fr": "Un chant au corps maudit, tordu dans une forme bestiale."
+  "en": "It sings to the cursed body, twisted to a beastly form."
  },
  {
   "idx": 309,
   "key": "PoI.Description_10",
-  "en": "The horse is managing to evade the wolf, for now.",
-  "fr": "Le cheval parvient à échapper au loup. Pour l'instant."
+  "en": "The horse is managing to evade the wolf, for now."
  },
  {
   "idx": 310,
   "key": "PoI.Description_11",
-  "en": "What's happening here? A strange man seems to be plowing the field in the middle of winter!",
-  "fr": "Que se passe-t-il ici ? Un homme étrange est en train de labourer le champ en plein hiver !"
+  "en": "What's happening here? A strange man seems to be plowing the field in the middle of winter!"
  },
  {
   "idx": 311,
   "key": "PoI.Description_12",
-  "en": "A small farm stands at the edge of the town.",
-  "fr": "Une petite ferme est située en bordure de la ville."
+  "en": "A small farm stands at the edge of the town."
  },
  {
   "idx": 312,
   "key": "PoI.Description_13",
-  "en": "The Stable by the Manor suffered greatly in the Beast's attack.",
-  "fr": "L'étable à côté du manoir a grandement souffert de l'attaque de la Bête."
+  "en": "The Stable by the Manor suffered greatly in the Beast's attack."
  },
  {
   "idx": 313,
   "key": "PoI.Description_14",
-  "en": "The Manor towers over the land, its walls safe from the monster's ravages.",
-  "fr": "Le manoir surplombe les terres, ses murs le protégeant contre les ravages du monstre."
+  "en": "The Manor towers over the land, its walls safe from the monster's ravages."
  },
  {
   "idx": 314,
   "key": "PoI.Description_20",
-  "en": "The Mayor's House stands empty. What happened here?",
-  "fr": "La maison du maire est vide. Que s'est-il passé ici ?"
+  "en": "The Mayor's House stands empty. What happened here?"
  },
  {
   "idx": 315,
   "key": "PoI.Description_21",
-  "en": "Ropes hang from the gnarled branches. The Hanging Tree stands as a warning to those who would break the law.",
-  "fr": "Des cordes pendent des branches noueuses. L'Arbre du pendu fait office de mise en garde pour tous ceux qui voudraient enfreindre les lois."
+  "en": "Ropes hang from the gnarled branches. The Hanging Tree stands as a warning to those who would break the law."
  },
  {
   "idx": 316,
   "key": "PoI.Description_16",
-  "en": "The Town Hall is open, albeit in a different function.",
-  "fr": "La mairie est ouverte, mais pour remplir une fonction différente."
+  "en": "The Town Hall is open, albeit in a different function."
  },
  {
   "idx": 317,
   "key": "PoI.Description_22",
-  "en": "Two roads meet here. Some claim that Crossroads are places of power.",
-  "fr": "Deux routes se croisent ici. Certains affirment que les Croisées des chemins sont des lieux de pouvoir."
+  "en": "Two roads meet here. Some claim that Crossroads are places of power."
  },
  {
   "idx": 318,
   "key": "PoI.Description_17",
-  "en": "In these days of cold and blood, the Church is a beacon of hope.",
-  "fr": "En ces temps froids et sanglants, l'église est un flambeau d'espoir."
+  "en": "In these days of cold and blood, the Church is a beacon of hope."
  },
  {
   "idx": 319,
   "key": "PoI.Description_23",
-  "en": "A small hut stands among the trees. This is where the Old Pathfinder lives.",
-  "fr": "Une petite hutte se dresse parmi les arbres. C'est là que vit le vieil explorateur."
+  "en": "A small hut stands among the trees. This is where the Old Pathfinder lives."
  },
  {
   "idx": 320,
   "key": "PoI.Description_18",
-  "en": "Many find comfort in the Inn, always warm and welcoming.",
-  "fr": "L'auberge, accueillante et chaleureuse, est un symbole de réconfort pour beaucoup."
+  "en": "Many find comfort in the Inn, always warm and welcoming."
  },
  {
   "idx": 321,
   "key": "PoI.Description_19",
-  "en": "The workshop radiates heat. The Smith is hard at work.",
-  "fr": "La chaleur irradie de l'atelier. Le forgeron y travaille dur."
+  "en": "The workshop radiates heat. The Smith is hard at work."
  },
  {
   "idx": 322,
   "key": "PoI.Description_24",
-  "en": "Something dark stirs in the Woods. It's pitch black beneath the trees.",
-  "fr": "Quelque chose de sombre s'agite dans les bois. Rien n'est visible dans le noir d'encre qui s'étend derrière les arbres."
+  "en": "Something dark stirs in the Woods. It's pitch black beneath the trees."
  },
  {
   "idx": 323,
   "key": "finale.W.Ritual.6.return.wound",
-  "en": "Your son, although bruised and bloodied, has returned to you.",
-  "fr": "Votre fils, contusionné et blessé, vous a été rendu."
+  "en": "Your son, although bruised and bloodied, has returned to you."
  },
  {
   "idx": 325,
   "key": "PoI.Description_25",
-  "en": "A fat Monk slowly makes his way through the thick snow.",
-  "fr": "Un moine ventripotent progresse difficilement dans la neige épaisse."
+  "en": "A fat Monk slowly makes his way through the thick snow."
  },
  {
   "idx": 327,
   "key": "PoI.Description_26",
-  "en": "An overturned wagon. Crows circle above. You smell blood.",
-  "fr": "Un chariot renversé. Un cercle de corbeaux le survole. Vous sentez l'odeur du sang."
+  "en": "An overturned wagon. Crows circle above. You smell blood."
  },
  {
   "idx": 328,
   "key": "PoI.Description_32",
-  "en": "A place of old worship, now rarely visited.",
-  "fr": "Un ancien lieu d'un ancien culte, peu visité désormais."
+  "en": "A place of old worship, now rarely visited."
  },
  {
   "idx": 329,
   "key": "PoI.Description_27",
-  "en": "A wolf den. Few would dare approach it unprepared.",
-  "fr": "Une tanière de loups. Rares sont ceux qui s'en approchent sans s'être bien préparés."
+  "en": "A wolf den. Few would dare approach it unprepared."
  },
  {
   "idx": 330,
   "key": "PoI.Description_28",
-  "en": "The wagon belongs to the Romani King, always surrounded by celebration.",
-  "fr": "Le chariot appartient au Roi tzigane autour duquel la fête ne finit jamais."
+  "en": "The wagon belongs to the Romani King, always surrounded by celebration."
  },
  {
   "idx": 331,
   "key": "PoI.Description_33",
-  "en": "The Beast is still lurking nearby. Beware!",
-  "fr": "La Bête rôde toujours dans les parages... Attention !"
+  "en": "The Beast is still lurking nearby. Beware!"
  },
  {
   "idx": 333,
   "key": "PoI.Description_29",
-  "en": "The camp where trading takes place and where the Fortuneteller resides.",
-  "fr": "C'est le camp où l'on commerce, et où réside la diseuse de bonne aventure."
+  "en": "The camp where trading takes place and where the Fortuneteller resides."
  },
  {
   "idx": 334,
   "key": "finale.N.Silver.4.vision",
-  "en": "As your vision blurs, you lose sight of it!",
-  "fr": "Alors que votre vision se brouille, vous la perdez de vue !"
+  "en": "As your vision blurs, you lose sight of it!"
  },
  {
   "idx": 335,
   "key": "poi.abandoned.money.no",
-  "en": "You reach for the coins but hesitate. You'll manage without them, and without greed.",
-  "fr": "Vous tendez la main vers les pièces, mais hésitez. Vous pouvez faire sans, et sans céder à la cupidité."
+  "en": "You reach for the coins but hesitate. You'll manage without them, and without greed."
  },
  {
   "idx": 336,
   "key": "finale.W.Ritual.5.scream",
-  "en": "You release the spell with a great shout that rolls over the land like a tempest. A name, so dear to you, resounds over the woods and the town, forcing a memory into the cursed soul.",
-  "fr": "Vous libérez le sort dans un immense cri qui court le long des terres, tel une tempête. Un nom, si cher à vos yeux, résonne par-delà les bois et la ville, et réveille un souvenir dans l'âme maudite."
+  "en": "You release the spell with a great shout that rolls over the land like a tempest. A name, so dear to you, resounds over the woods and the town, forcing a memory into the cursed soul."
  },
  {
   "idx": 337,
   "key": "finale.H.Ritual.2.paw",
-  "en": "The Accursed Paw, a vile thing created in darkness.",
-  "fr": "La Patte maudite, vil objet enfanté par les ténèbres."
+  "en": "The Accursed Paw, a vile thing created in darkness."
  },
  {
   "idx": 338,
   "key": "finale.W.recruit.5.doctor",
-  "en": "The Doctor steps forth.",
-  "fr": "Le médecin fait un pas en avant."
+  "en": "The Doctor steps forth."
  },
  {
   "idx": 339,
   "key": "poi.abandoned.door.fail",
-  "en": "Raw strength may not be enough to break down this well-made door. You might need an alternate approach.",
-  "fr": "La force brute ne sera peut-être pas suffisante pour briser cette solide porte. Vous devriez trouver une autre approche."
+  "en": "Raw strength may not be enough to break down this well-made door. You might need an alternate approach."
  },
  {
   "idx": 340,
   "key": "finale.H.Ritual.1.fail1",
-  "en": "Branches creak in the wind, echoing your spells. Unfamiliar with the dark arts, you work slowly and meticulously, avoiding any mistakes in the incomprehensible words and carved sigils. The air grows colder, and the Woods grow darker.",
-  "fr": "Les branches craquent dans le vent et font écho à vos sorts. Peu familier des arts occultes, vous procédez lentement et méticuleusement afin d'éviter toute erreur dans la prononciation et l'inscription des mots et sceaux incompréhensibles. L'air se refroidit et les bois s'assombrissent..."
+  "en": "Branches creak in the wind, echoing your spells. Unfamiliar with the dark arts, you work slowly and meticulously, avoiding any mistakes in the incomprehensible words and carved sigils. The air grows colder, and the Woods grow darker."
  },
  {
   "idx": 341,
   "key": "finale.H.Ritual.1.fail2",
-  "en": "Again, you put the greatest care into your spell. There is much you don't know about sorceries such as these, but you've been warned that mistakes may be deadly. The darkness is like pitch seeping from the dead trees.",
-  "fr": "À nouveau , vous mettez toute votre application dans l'exécution de votre sort. Il y a tant de choses que vous ignorez sur la sorcellerie... Mais vous savez que toute erreur peut s'avérer fatale, ou pis encore. L'obscurité suinte des arbres morts comme de la poix."
+  "en": "Again, you put the greatest care into your spell. There is much you don't know about sorceries such as these, but you've been warned that mistakes may be deadly. The darkness is like pitch seeping from the dead trees."
  },
  {
   "idx": 342,
   "key": "gain.dexterity.1",
-  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_dex]].[/tech]",
-  "fr": "[tech]Gagnez [[i:pip_gain]] [[i:pip_dex]].[/tech]"
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_dex]].[/tech]"
  },
  {
   "idx": 343,
   "key": "gain.dexterity.2",
-  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_dex]], [[i:pip_gain]] [[i:pip_dex]].[/tech]",
-  "fr": "[tech]Gagnez [[i:pip_gain]] [[i:pip_dex]], [[i:pip_gain]] [[i:pip_dex]].[/tech]"
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_dex]], [[i:pip_gain]] [[i:pip_dex]].[/tech]"
  },
  {
   "idx": 344,
   "key": "poi.spring.desc.inner",
-  "en": "Despite the freezing cold, a small Spring flows from between the moss-covered rocks. The townsfolk believe that this is a holy fountain; they call it Saint Simon's Spring. The rocks are warm to the touch, and so is the water. Barely visible footprints dot the snow around.",
-  "fr": "Malgré le froid glacial, une petite source s'écoule d'entre les rochers recouverts de mousse. Les citadins sont convaincus qu'il s'agit d'une fontaine bénie ; ils l'appellent la Source de Saint-Simon. Les rochers sont chauds au toucher, tout comme l'eau. Des empreintes de pas à peine visibles parsèment la neige."
+  "en": "Despite the freezing cold, a small Spring flows from between the moss-covered rocks. The townsfolk believe that this is a holy fountain; they call it Saint Simon's Spring. The rocks are warm to the touch, and so is the water. Barely visible footprints dot the snow around."
  },
  {
   "idx": 345,
   "key": "finale.H.Ritual.1.proceed.win",
-  "en": "This is it, you think, ready to end this once and for all. As the dark power gathers all around you, you feel you've done everything exactly as you should. Soon, the curse will take its final hold.",
-  "fr": "L'heure est venue, vous dites-vous, prêt à en finir une bonne fois pour toutes. Alors que les sombres pouvoirs se rassemblent autour de vous, vous avez le sentiment d'avoir tout accompli comme il fallait. Bientôt, la malédiction prendra toute son emprise."
+  "en": "This is it, you think, ready to end this once and for all. As the dark power gathers all around you, you feel you've done everything exactly as you should. Soon, the curse will take its final hold."
  },
  {
   "idx": 346,
   "key": "finale.H.Ritual.4.pray",
-  "en": "The blackness beneath the trees calls out to you. Invisible hands tug at your soul and freezing cold runs through your veins. You dare not pray, not now, but you hope you haven't given away more than you know.",
-  "fr": "La noirceur au-delà des arbres vous appelle. Des mains invisibles tirent sur votre âme et un froid glacial coule dans vos veines. Vous n'osez pas prier, pas maintenant, mais espérez ne pas avoir cédé plus que vous le vouliez."
+  "en": "The blackness beneath the trees calls out to you. Invisible hands tug at your soul and freezing cold runs through your veins. You dare not pray, not now, but you hope you haven't given away more than you know."
  },
  {
   "idx": 347,
   "key": "MapTile.UnexploredDescription_1",
-  "en": "The ruins of the old Abbey lie in this direction.",
-  "fr": "Le ruines de l'ancienne abbaye se trouvent dans cette direction."
+  "en": "The ruins of the old Abbey lie in this direction."
  },
  {
   "idx": 348,
   "key": "MapTile.UnexploredDescription_2",
-  "en": "The fields are frozen solid.",
-  "fr": "Les champs sont totalement gelés."
+  "en": "The fields are frozen solid."
  },
  {
   "idx": 349,
   "key": "MapTile.UnexploredDescription_3",
-  "en": "A wolf howls somewhere in the meadow.",
-  "fr": "Un loup hurle quelque part dans le pré."
+  "en": "A wolf howls somewhere in the meadow."
  },
  {
   "idx": 350,
   "key": "MapTile.UnexploredDescription_4",
-  "en": "The noble Manor lies that way.",
-  "fr": "C'est dans cette direction que se trouve le noble manoir."
+  "en": "The noble Manor lies that way."
  },
  {
   "idx": 351,
   "key": "MapTile.UnexploredDescription_5",
-  "en": "The hills by the village, where the Stone Circle stands.",
-  "fr": "Les collines bordant le village. C'est là que se trouve le Cercle de pierres."
+  "en": "The hills by the village, where the Stone Circle stands."
  },
  {
   "idx": 352,
   "key": "MapTile.UnexploredDescription_6",
-  "en": "The eastern part of town, where the Smith and the Inn can be found.",
-  "fr": "La partie est de la ville, où vous trouverez le forgeron et l'auberge."
+  "en": "The eastern part of town, where the Smith and the Inn can be found."
  },
  {
   "idx": 353,
   "key": "MapTile.UnexploredDescription_7",
-  "en": "The Hanging Tree stands where two roads meet.",
-  "fr": "L'Arbre du pendu se trouve à l'intersection de deux routes."
+  "en": "The Hanging Tree stands where two roads meet."
  },
  {
   "idx": 354,
   "key": "MapTile.UnexploredDescription_8",
-  "en": "Few venture this far into the woods, and fewer still with the Beast around.",
-  "fr": "Peu de personnes s'aventurent loin dans les bois, et encore moins maintenant que la Bête rôde."
+  "en": "Few venture this far into the woods, and fewer still with the Beast around."
  },
  {
   "idx": 355,
   "key": "MapTile.UnexploredDescription_9",
-  "en": "The road through the forest used to be much safer.",
-  "fr": "La route qui traverse la forêt était autrefois plus sûre."
+  "en": "The road through the forest used to be much safer."
  },
  {
   "idx": 356,
   "key": "finale.H.ritual.6.blood",
-  "en": "Its fur is matted with blood, but there's still strength in its stride.",
-  "fr": "Sa fourrure est rouge de sang, mais ses foulées sont encore puissantes."
+  "en": "Its fur is matted with blood, but there's still strength in its stride."
  },
  {
   "idx": 357,
   "key": "Action.DisplaySkillTest.CancelButtonText_1",
-  "en": "Not now.",
-  "fr": "Pas maintenant."
+  "en": "Not now."
  },
  {
   "idx": 358,
   "key": "finale.W.Ritual.6.eventually",
-  "en": "Eventually, you regain your senses.",
-  "fr": "Enfin, vous revenez à vous."
+  "en": "Eventually, you regain your senses."
  },
  {
   "idx": 359,
   "key": "finale.N.Recruit.3.virtue.fail",
-  "en": "You've been called cowardly by some, but despite your less than virtuous reputation, you are the first to march into the darkness outside. Reluctantly, the militia follows.",
-  "fr": "Jadis, on vous traitait de lâche. Malgré une réputation loin d'être vertueuse, vous êtes le premier à avancer dans les ténèbres. Réticente, la milice vous suit."
+  "en": "You've been called cowardly by some, but despite your less than virtuous reputation, you are the first to march into the darkness outside. Reluctantly, the militia follows."
  },
  {
   "idx": 360,
   "key": "finale.N.Recruit.4.bait",
-  "en": "A collective gasp resounds as you place yourself at the center of the square, waiting. Let it come.",
-  "fr": "Tous ont le souffle coupé lorsque vous vous placez au centre de la place, attendant la Bête. Qu'elle vienne, vous êtes prêt."
+  "en": "A collective gasp resounds as you place yourself at the center of the square, waiting. Let it come."
  },
  {
   "idx": 362,
   "key": "finale.W.recruit.2.stableman",
-  "en": "The Stableman enters the Circle, a son of this land.",
-  "fr": "Le valet d'écurie, enfant de ces terres, entre dans le Cercle."
+  "en": "The Stableman enters the Circle, a son of this land."
  },
  {
   "idx": 363,
   "key": "finale.W.recruit.4.calm.win",
-  "en": "They listen. They know you. They, too, wish to see it done.",
-  "fr": "Ils écoutent. Ils vous connaissent. Eux aussi souhaitent que ce soit terminé."
+  "en": "They listen. They know you. They, too, wish to see it done."
  },
  {
   "idx": 364,
   "key": "event.smith.feedback",
-  "en": "\"If you want a silver blade, I'll need some more material, of course, but this is enough for me to get started.\"",
-  "fr": "« Si vous désirez une lame en argent, j'aurai bien évidemment besoin de plus de matériau, mais cela me suffit pour commencer. »"
+  "en": "\"If you want a silver blade, I'll need some more material, of course, but this is enough for me to get started.\""
  },
  {
   "idx": 365,
   "key": "poi.mausoleum.desc.inner.2",
-  "en": "As you descend, you notice occult symbols marking the walls of the burial vault. At the bottom of the stairs, you find a door, heavy and banded with iron. Another set of occult sigils marks it, and the lock is well-made and sturdy.",
-  "fr": "Alors que vous descendez, vous remarquez des symboles occultes sur les murs de la chambre funéraire. En bas des escaliers, vous découvrez une lourde porte renforcée de fer. D'autres symboles occultes la recouvrent, et sa serrure est de bonne facture et solide."
+  "en": "As you descend, you notice occult symbols marking the walls of the burial vault. At the bottom of the stairs, you find a door, heavy and banded with iron. Another set of occult sigils marks it, and the lock is well-made and sturdy."
  },
  {
   "idx": 366,
   "key": "finale.N.Recruit.2.glory.fail",
-  "en": "Your words of heroism don't go well with your dubious reputation. The men are willing to give you a chance to prove yourself, but you've overestimated their faith in you.",
-  "fr": "Vos paroles d'héroïsme sont en décalage avec votre réputation douteuse. Les hommes sont enclins à vous laisser une chance de faire vos preuves, mais vous avez surestimé leur confiance en vous."
+  "en": "Your words of heroism don't go well with your dubious reputation. The men are willing to give you a chance to prove yourself, but you've overestimated their faith in you."
  },
  {
   "idx": 367,
   "key": "finale.N.Recruit.3.virtue.win",
-  "en": "Some may have deemed you a coward in the past, but now your reputation of virtue precedes you. You waste no time and quickly restore their morale by your inspiring example as the first to march into the darkness outside.",
-  "fr": "Certains vous ont peut-être traité de lâche par le passé, mais aujourd'hui, votre réputation vertueuse vous précède. Vous ne perdez pas de temps et remontez le moral de tous ceux qui vous suivent en montrant l'exemple : vous vous engouffrez le premier dans les ténèbres."
+  "en": "Some may have deemed you a coward in the past, but now your reputation of virtue precedes you. You waste no time and quickly restore their morale by your inspiring example as the first to march into the darkness outside."
  },
  {
   "idx": 369,
   "key": "finale.W.Ritual.5.scream.fail",
-  "en": "The spell is like fire spilling from your throat. Not years of arcane practice, not the tribulations of the past days, nothing prepared you for the pain of casting this final spell. But even as your vision darkens, you welcome the sacrifice, screaming the name for the cursed soul to hear. To remember.",
-  "fr": "Le sort jaillit de votre gorge comme si vous crachiez du feu. Ni les années de pratique des arcanes, ni les tribulation de ces jours derniers ne vous avaient préparé à la douleur générée par cet ultime sort. Mais même lorsque votre vision s'assombrit, vous accueillez ce sacrifice, hurlant le nom afin que l'âme maudite l'entende. Pour qu'elle se souvienne."
+  "en": "The spell is like fire spilling from your throat. Not years of arcane practice, not the tribulations of the past days, nothing prepared you for the pain of casting this final spell. But even as your vision darkens, you welcome the sacrifice, screaming the name for the cursed soul to hear. To remember."
  },
  {
   "idx": 370,
   "key": "finale.W.recruit.1.yell.fail",
-  "en": "You scream your throat raw trying to lead the small crowd up to the Stone Circle. You anticipated obstacles of a more… arcane nature. This delay was unexpected. Finally, they reach you at the Circle. You see fear on their faces.",
-  "fr": "Vous vous égosillez à tenter de guider le petite foule vers le Cercle de pierres. Vous aviez imaginé des difficultés d'une nature… plus arcanique. Ce retard n'était pas prévu. Enfin, elle vous rejoint au Cercle. Vous lisez la peur sur tous les visages."
+  "en": "You scream your throat raw trying to lead the small crowd up to the Stone Circle. You anticipated obstacles of a more… arcane nature. This delay was unexpected. Finally, they reach you at the Circle. You see fear on their faces."
  },
  {
   "idx": 371,
   "key": "poi.manor.desc.horse",
-  "en": "The snow is covered in blood, and you can hear the distant neighing of a panicked horse that must have escaped from the Stable.",
-  "fr": "La neige est recouverte de sang, et vous entendez le hennissement lointain d'un cheval en panique qui s'est sans doute échappé de l'étable."
+  "en": "The snow is covered in blood, and you can hear the distant neighing of a panicked horse that must have escaped from the Stable."
  }
 ]

@@ -2,217 +2,181 @@
  {
   "idx": 535,
   "key": "Action.DisplayText.Text_157",
-  "en": "The fat Miller with a badly wounded leg doesn't notice when you take his entire purse! He probably won't survive anyway, so he doesn't need the coins anymore, does he…? Still, your conscience weighs heavy.\n\n[[s:gain.coin.1]]",
-  "fr": "Le gros meunier à la jambe salement blessée ne vous remarque pas lorsque vous vous emparez de sa bourse ! De toute façon, il est peu probable qu'il survive, de sorte qu'il n'aura plus besoin d'argent... pas vrai ? Quoi qu'il en soit, vous n'avez pas la conscience tout à fait tranquille.\n\n[[s:gain.coin.1]]"
+  "en": "The fat Miller with a badly wounded leg doesn't notice when you take his entire purse! He probably won't survive anyway, so he doesn't need the coins anymore, does he…? Still, your conscience weighs heavy.\n\n[[s:gain.coin.1]]"
  },
  {
   "idx": 536,
   "key": "Action.DisplayText.Text_208",
-  "en": "\"Ha! I used to be quite a good shot back in my day!\" he laughs, seeing your offering, \"but now my sight is not what it used to be…\" He sighs.",
-  "fr": "« Ah ! J'étais un bon tireur à l'époque ! » dit-il en riant, considérant votre offre, « mais aujourd'hui, ma vue n'est plus ce qu'elle était… » Il soupire."
+  "en": "\"Ha! I used to be quite a good shot back in my day!\" he laughs, seeing your offering, \"but now my sight is not what it used to be…\" He sighs."
  },
  {
   "idx": 537,
   "key": "Action.DisplayText.Text_213",
-  "en": "\"How hard can it be to find a piece of wood in a forest?\" you ask yourself, as you waste what feels like hours… to no avail.",
-  "fr": "« Comment pourrait-il être difficile de trouver un bout de bois dans une forêt ? » vous demandez-vous, alors que vous perdez ce qui vous semble être des heures… en vain."
+  "en": "\"How hard can it be to find a piece of wood in a forest?\" you ask yourself, as you waste what feels like hours… to no avail."
  },
  {
   "idx": 538,
   "key": "Action.DisplayText.Text_163",
-  "en": "\"What you speak of is dangerous,\" he says, \"but I'm no stranger to blood, and you've gone out of your way to help others. I'm with you.\"\n\n[[s:progress.Recruit]]",
-  "fr": "« Ce dont vous parlez est dangereux, » dit-il, « mais je n'ai pas peur du sang, et vous avec su dévier de votre quête pour aider votre prochain. Je suis des vôtres. »\n\n[[s:progress.Recruit]]"
+  "en": "\"What you speak of is dangerous,\" he says, \"but I'm no stranger to blood, and you've gone out of your way to help others. I'm with you.\"\n\n[[s:progress.Recruit]]"
  },
  {
   "idx": 539,
   "key": "Action.DisplayText.Text_158",
-  "en": "The blood, the pus, the viscera and screams… Oh, those screams. It's too much for you. You run out of the Town Hall in horror.\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]",
-  "fr": "Le sang, le pus, les viscères et les cris… Oh, ces cris... C'en est trop pour vous. Dégoûté et horrifié, vous quittez la mairie à toute vitesse.\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]"
+  "en": "The blood, the pus, the viscera and screams… Oh, those screams. It's too much for you. You run out of the Town Hall in horror.\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 540,
   "key": "Action.DisplayText.Text_209",
-  "en": "\"What use is this old man without his horse or hound?\" the Old Pathfinder sighs, staring into the distance.",
-  "fr": "« Quel intérêt pourriez-vous trouver à ce vieil homme sans son cheval et sans son chien ? » Le vieil explorateur soupire, le regard perdu dans le lointain."
+  "en": "\"What use is this old man without his horse or hound?\" the Old Pathfinder sighs, staring into the distance."
  },
  {
   "idx": 541,
   "key": "Action.DisplayText.Text_159",
-  "en": "You help enough to make a difference. A little hope brought to the suffering folk. You leave tired, but confident.\n\n[[s:gain.exp.1]]\n[[s:gain.dice.all]]\n[[s:gain.coin.1]]",
-  "fr": "Votre aide fait la différence. Une touche d'espoir pour ceux qui souffrent. Vous partez épuisé, mais profondément satisfait.\n\n[[s:gain.exp.1]]\n[[s:gain.dice.all]]\n[[s:gain.coin.1]]"
+  "en": "You help enough to make a difference. A little hope brought to the suffering folk. You leave tired, but confident.\n\n[[s:gain.exp.1]]\n[[s:gain.dice.all]]\n[[s:gain.coin.1]]"
  },
  {
   "idx": 542,
   "key": "Action.DisplayText.Text_214",
-  "en": "Soon, you return with a proper, sturdy stick. Shocked, you see the Monk is no longer there! You look around. Nothing. Not even footprints in the snow. There is no trace of the Jolly Monk, just a silver cross lying in the snow. You would swear you hear his laughter as you touch the crucifix.\n\n[[s:gain.crucifix]]",
-  "fr": "Bientôt, vous revenez avec un bâton convenable et solide. C'est avec surprise que vous constatez que le moine n'est plus là ! Vous cherchez alentour. Rien. Aucune empreinte de pas dans la neige. Il n'y a aucune trace du moine joyeux, juste une croix en argent dans la neige. Vous pourriez jurer entendre son rire au moment où vous touchez le crucifix.\n\n[[s:gain.crucifix]]"
+  "en": "Soon, you return with a proper, sturdy stick. Shocked, you see the Monk is no longer there! You look around. Nothing. Not even footprints in the snow. There is no trace of the Jolly Monk, just a silver cross lying in the snow. You would swear you hear his laughter as you touch the crucifix.\n\n[[s:gain.crucifix]]"
  },
  {
   "idx": 543,
   "key": "Action.DisplayText.Text_164",
-  "en": "\"I don't know much about this town of yours, and I don't care about all the local plots and schemes, but I know this: people are suffering, and you have helped. You deserve a reward.\"\n\n[[s:gain.coin.2]]\n[[s:gain.exp.1]]",
-  "fr": "« Je ne sais pas grand chose de votre ville et je n'ai que faire des histoires et des projets qui s'y trament, mais je sais ceci : des gens souffrent, et vous les avez aidés. Vous méritez une récompense. »\n\n[[s:gain.coin.2]]\n[[s:gain.exp.1]]"
+  "en": "\"I don't know much about this town of yours, and I don't care about all the local plots and schemes, but I know this: people are suffering, and you have helped. You deserve a reward.\"\n\n[[s:gain.coin.2]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 544,
   "key": "Action.DisplayText.Text_165",
-  "en": "\"I could help you. Your quest sounds noble enough,\" says the Doctor, \"but not before I can leave this place properly supplied with medicine.\"",
-  "fr": "« Je pourrais vous aider. Votre quête semble suffisamment noble, » dit le médecin, « mais je ne peux quitter ces lieux tant qu'ils ne sont pas correctement approvisionnés en médicaments. »"
+  "en": "\"I could help you. Your quest sounds noble enough,\" says the Doctor, \"but not before I can leave this place properly supplied with medicine.\""
  },
  {
   "idx": 545,
   "key": "Action.DisplayText.Text_170",
-  "en": "He rummages in his chest for a while. \"Your quest is a lonely one, and I can't offer much help, but at least take this with you.\"\n\n[[s:gain.bow]]\n[[s:gain.exp.2]]",
-  "fr": "Il fouille dans son coffre pendant un moment. « Votre menez une quête solitaire, et je ne peux pas être d'un grand secours, mais prenez au moins ça avec vous. »\n\n[[s:gain.bow]]\n[[s:gain.exp.2]]"
+  "en": "He rummages in his chest for a while. \"Your quest is a lonely one, and I can't offer much help, but at least take this with you.\"\n\n[[s:gain.bow]]\n[[s:gain.exp.2]]"
  },
  {
   "idx": 546,
   "key": "Action.DisplayText.Text_220",
-  "en": "The Monk is gone without a trace. What a strange man…",
-  "fr": "Le moine a disparu sans laisser la moindre trace. Quel homme étrange…"
+  "en": "The Monk is gone without a trace. What a strange man…"
  },
  {
   "idx": 547,
   "key": "Action.DisplayText.Text_215",
-  "en": "He is so short that the snow almost reaches his waist, and his bulk makes it difficult for him to move through the thick snow. You attempt to clear a path for him, but progress is very slow. Soon you must both rest.",
-  "fr": "Il est si petit que la neige lui arrive presque à la poitrine, et sa corpulence complique chaque mouvement dans la neige épaisse. Vous tentez de lui dégager un chemin, mais c'est un travail de longue haleine. Vous devez vite tous deux vous reposer."
+  "en": "He is so short that the snow almost reaches his waist, and his bulk makes it difficult for him to move through the thick snow. You attempt to clear a path for him, but progress is very slow. Soon you must both rest."
  },
  {
   "idx": 548,
   "key": "Action.DisplayText.Text_171",
-  "en": "\"You seem like a brave man after all, good sir.\" He points to the antlers adorning the wall. \"I was quite a hunter once. I will help you.\"\n\n[[s:progress.Recruit]]",
-  "fr": "« Réflexion faite, vous semblez être un brave homme, mon bon seigneur. » Il montre du doigt les bois de cerf qui ornent le mur. « J'étais un très bon chasseur dans le temps jadis. Je vous aiderai. »\n\n[[s:progress.Recruit]]"
+  "en": "\"You seem like a brave man after all, good sir.\" He points to the antlers adorning the wall. \"I was quite a hunter once. I will help you.\"\n\n[[s:progress.Recruit]]"
  },
  {
   "idx": 549,
   "key": "Action.DisplayText.Text_221",
-  "en": "There's something odd about this bird. It's clearly used to the presence of humans, and after you bribe it with some tasty morsels, it quickly decides to accompany you.\n\n[[s:lose.last-scanned]]\n[[s:gain.crow]]",
-  "fr": "Il y a quelque chose d'étrange avec cet oiseau. Il est manifestement habitué à la présence humaine, car il décide rapidement de vous suivre après que vous l'avez appâté avec quelques morceaux appétissants.\n\n[[s:lose.last-scanned]]\n[[s:gain.crow]]"
+  "en": "There's something odd about this bird. It's clearly used to the presence of humans, and after you bribe it with some tasty morsels, it quickly decides to accompany you.\n\n[[s:lose.last-scanned]]\n[[s:gain.crow]]"
  },
  {
   "idx": 550,
   "key": "Action.DisplayText.Text_216",
-  "en": "The snow is deep, and the Monk is short. After making slow progress for a while, you decide to clear the way for him, at least until you reach a proper path. You're both cold and tired as you reach friendlier terrain, but you succeed!",
-  "fr": "La neige est profonde et le moine est petit. Après une lente et longue progression, vous décidez de lui dégager un chemin, du moins jusqu'à ce que vous trouviez un sentier praticable. Vous êtes tous les deux transis de froid et épuisés quand vous arrivez sur un terrain plus accueillant... mais vous avez réussi !"
+  "en": "The snow is deep, and the Monk is short. After making slow progress for a while, you decide to clear the way for him, at least until you reach a proper path. You're both cold and tired as you reach friendlier terrain, but you succeed!"
  },
  {
   "idx": 551,
   "key": "Action.DisplayText.Text_222",
-  "en": "You move slowly and quietly, staying still when the bird raises its head. Soon, you're close enough to reach it, and you quickly grab it. It doesn't put up a fight.\n\n[[s:gain.crow]]",
-  "fr": "Vous vous déplacez lentement et prudemment, vous immobilisant lorsque l'oiseau relève la tête. Bientôt, vous êtes assez proche pour l'atteindre et vous l'attrapez d'un geste vif. Il ne se débat pas.\n\n[[s:gain.crow]]"
+  "en": "You move slowly and quietly, staying still when the bird raises its head. Soon, you're close enough to reach it, and you quickly grab it. It doesn't put up a fight.\n\n[[s:gain.crow]]"
  },
  {
   "idx": 552,
   "key": "Action.DisplayText.Text_217",
-  "en": "The Monk sits down on a fallen tree trunk, catching his breath. \"Tell me,\" he says, \"do you believe in fate?\"",
-  "fr": "Le moine s'assied sur le tronc d'un arbre abattu, reprenant sa respiration. « Dites-moi, » commence-t-il, « est-ce que vous croyez au destin ? »"
+  "en": "The Monk sits down on a fallen tree trunk, catching his breath. \"Tell me,\" he says, \"do you believe in fate?\""
  },
  {
   "idx": 553,
   "key": "Action.DisplayText.Text_167",
-  "en": "\"That will do it!\" he exclaims. \"How kind of you to pay another man's debt! I wonder what happened to that poor fellow…\" The Innkeeper sighs and looks at the many hunting trophies adorning the walls.",
-  "fr": "« Ça va suffire ! » s'exclame-t-il. « C'est vraiment adorable de payer la dette d'un autre homme ! Je me demande bien ce qui est arrivé à ce pauvre gars… » L'aubergiste soupire et regarde les nombreux trophées de chasse qui ornent les murs."
+  "en": "\"That will do it!\" he exclaims. \"How kind of you to pay another man's debt! I wonder what happened to that poor fellow…\" The Innkeeper sighs and looks at the many hunting trophies adorning the walls."
  },
  {
   "idx": 554,
   "key": "Action.DisplayText.Text_172",
-  "en": "\"You have a good heart, and maybe that's what we need now,\" he smiles. \"I will help in this witchcraft of yours.\"\n\n[[s:progress.Recruit]]",
-  "fr": "« Votre cœur est plein de bonté, et c'est peut-être ce dont nous avons besoin en ce moment, » sourit-il. « Je vous aiderai, votre sorcellerie et vous. »\n\n[[s:progress.Recruit]]"
+  "en": "\"You have a good heart, and maybe that's what we need now,\" he smiles. \"I will help in this witchcraft of yours.\"\n\n[[s:progress.Recruit]]"
  },
  {
   "idx": 555,
   "key": "Action.DisplayText.Text_173",
-  "en": "\"Bring any silver you can find to me, and I'll prepare what you need.\" He thinks for a moment.",
-  "fr": "« Apportez-moi tout ce que vous trouverez en argent, et je vous préparerai ce dont vous avez besoin. » Il réfléchit un moment."
+  "en": "\"Bring any silver you can find to me, and I'll prepare what you need.\" He thinks for a moment."
  },
  {
   "idx": 556,
   "key": "Action.DisplayText.Text_223",
-  "en": "The crow caws, as if offended, and hops several steps away, not afraid, but cautious.",
-  "fr": "Le corbeau croasse, comme s'il était vexé, et sautille en reculant de quelques pas, pas tant par peur que par prudence."
+  "en": "The crow caws, as if offended, and hops several steps away, not afraid, but cautious."
  },
  {
   "idx": 557,
   "key": "Action.DisplayText.Text_218",
-  "en": "\"Wise!\" he laughs. \"Many threads of destiny are being spun right now, waiting to be entangled. Or woven into a new tapestry? Keep an eye on yours!\"",
-  "fr": "« C'est sage ! » poursuit-il en riant. « De nombreux fils de la destinée se tissent en ce moment même, n'attendant que d'être entremêlés. Ou peut-être tissés dans une tapisserie toute nouvelle ? Gardez un œil sur la vôtre ! »"
+  "en": "\"Wise!\" he laughs. \"Many threads of destiny are being spun right now, waiting to be entangled. Or woven into a new tapestry? Keep an eye on yours!\""
  },
  {
   "idx": 558,
   "key": "Action.DisplayText.Text_168",
-  "en": "The food is hearty and filling. Your resolve strengthens as you prepare to resume your quest. You save some leftovers for later.\n\n[[s:gain.dice.all]]\n[[s:gain.food]]",
-  "fr": "La nourriture est copieuse et nourrissante. Votre détermination s'en trouve renforcée, tandis que vous vous apprêtez à reprendre votre quête. Vous gardez des restes pour plus tard.\n\n[[s:gain.dice.all]]\n[[s:gain.food]]"
+  "en": "The food is hearty and filling. Your resolve strengthens as you prepare to resume your quest. You save some leftovers for later.\n\n[[s:gain.dice.all]]\n[[s:gain.food]]"
  },
  {
   "idx": 559,
   "key": "Action.DisplayText.Text_174",
-  "en": "\"It's made of silver! You've brought this to the right place!\"",
-  "fr": "« C'est en argent ! Vous l'avez apporté au bon endroit ! »"
+  "en": "\"It's made of silver! You've brought this to the right place!\""
  },
  {
   "idx": 560,
   "key": "Action.DisplayText.Text_219",
-  "en": "\"Maybe it's for the best,\" he sighs. \"Destiny doesn't care whether you believe in it.\"",
-  "fr": "« Peut-être est-ce pour le mieux ! » soupire-t-il. « La destinée n'a que faire que vous croyiez en elle. »"
+  "en": "\"Maybe it's for the best,\" he sighs. \"Destiny doesn't care whether you believe in it.\""
  },
  {
   "idx": 561,
   "key": "Action.DisplayText.Text_169",
-  "en": "\"I could help you,\" ponders the Innkeeper, \"but I can't leave my business before my money problem is solved…\"",
-  "fr": "« Je pourrais vous aider, » médite l'aubergiste, « mais je ne peux pas abandonner mon affaire avant que mes problèmes d'argent soient résolus… »"
+  "en": "\"I could help you,\" ponders the Innkeeper, \"but I can't leave my business before my money problem is solved…\""
  },
  {
   "idx": 562,
   "key": "Action.DisplayText.Text_180",
-  "en": "\"You're not one of those Beast hunters, are you?\" he asks. \"I have a long line of clients waiting for silver charms and amulets. I'll give you a good price for that.\"\n\n[[s:lose.last-scanned]]\n[[s:gain.coin.3]]\n[[s:gain.power.1]]",
-  "fr": "« Vous n'êtes pas l'un de ces chasseurs de Bête, n'est-ce pas ? » demande-t-il. « J'ai de nombreux clients qui veulent des amulettes et des breloques en argent. Je vous paierai un bon prix pour cela. »\n\n[[s:lose.last-scanned]]\n[[s:gain.coin.3]]\n[[s:gain.power.1]]"
+  "en": "\"You're not one of those Beast hunters, are you?\" he asks. \"I have a long line of clients waiting for silver charms and amulets. I'll give you a good price for that.\"\n\n[[s:lose.last-scanned]]\n[[s:gain.coin.3]]\n[[s:gain.power.1]]"
  },
  {
   "idx": 563,
   "key": "Action.DisplayText.Text_230",
-  "en": "Searching the den, you find remnants of their previous victim. Some valuables remain.\n\n[[s:gain.coin.2]]",
-  "fr": "En fouillant la tanière, vous découvrez les restes de leur précédente victime. Il reste quelques objets de valeur.\n\n[[s:gain.coin.2]]"
+  "en": "Searching the den, you find remnants of their previous victim. Some valuables remain.\n\n[[s:gain.coin.2]]"
  },
  {
   "idx": 564,
   "key": "Action.DisplayText.Text_175",
-  "en": "The Smith is a master of his craft, and his goods are of top quality.\n\n[tech]Use the Smith's Trade Stack.[/tech]",
-  "fr": "Le forgeron est un maître dans son art, et ses marchandises sont de première qualité.\n\n[tech]Utilisez la pile Commerce du forgeron.[/tech]"
+  "en": "The Smith is a master of his craft, and his goods are of top quality.\n\n[tech]Use the Smith's Trade Stack.[/tech]"
  },
  {
   "idx": 565,
   "key": "Action.DisplayText.Text_225",
-  "en": "The snow is bloodied and trampled. You have no idea what you're looking at, but it's certain that something gruesome happened here. Was it the Beast?",
-  "fr": "La neige est piétinée et rouge de sang. Vous n'avez aucune idée de ce que vous recherchez, mais il est évident que quelque chose d'horrible s'est produit ici. Était-ce... la Bête ?"
+  "en": "The snow is bloodied and trampled. You have no idea what you're looking at, but it's certain that something gruesome happened here. Was it the Beast?"
  },
  {
   "idx": 566,
   "key": "Action.DisplayText.Text_181",
-  "en": "On your guard, you go where you think the animal is. Soon, you stumble upon a set of tracks, too small for a wolf. Fighting your way through the snow and bushes, you follow. A warm welcome awaits you as a hunting dog, clearly lost, jumps toward you, overjoyed to see a human. It doesn't take much to convince it to follow you.\n\n[[s:gain.dog]]",
-  "fr": "Sur vos gardes, vous progressez dans la direction où vous pensez trouver l'animal. Assez vite, vous tombez sur des traces, mais trop petites pour être celles d'un loup. Vous frayant un chemin dans la neige et à travers les buissons, vous les suivez. Un chien de chasse, visiblement perdu, vous accueille chaleureusement, ravi de rencontrer un humain. Vous n'avez aucun mal à le convaincre de vous suivre.\n\n[[s:gain.dog]]"
+  "en": "On your guard, you go where you think the animal is. Soon, you stumble upon a set of tracks, too small for a wolf. Fighting your way through the snow and bushes, you follow. A warm welcome awaits you as a hunting dog, clearly lost, jumps toward you, overjoyed to see a human. It doesn't take much to convince it to follow you.\n\n[[s:gain.dog]]"
  },
  {
   "idx": 567,
   "key": "Action.DisplayText.Text_231",
-  "en": "There is nothing to be found here, you reckon, after a moment of digging through bones.\n\n[[s:gain.exp.1]]",
-  "fr": "Après avoir fouillé parmi les os, vous devez bien admettre qu'il n'y a rien d'intéressant à dénicher ici.\n\n[[s:gain.exp.1]]"
+  "en": "There is nothing to be found here, you reckon, after a moment of digging through bones.\n\n[[s:gain.exp.1]]"
  },
  {
   "idx": 568,
   "key": "Action.DisplayText.Text_226",
-  "en": "You pry open some of the crates, and among the frozen and damaged goods you find quite a large sum of money.\n[[cs:poi.cart.coins]]\n\n[[s:gain.coin.4]]",
-  "fr": "Vous forcez plusieurs caisses, et parmi les provisions gelées et abîmées, vous découvrez une importante somme d'argent.\n[[cs:poi.cart.coins]]\n\n[[s:gain.coin.4]]"
+  "en": "You pry open some of the crates, and among the frozen and damaged goods you find quite a large sum of money.\n[[cs:poi.cart.coins]]\n\n[[s:gain.coin.4]]"
  },
  {
   "idx": 569,
   "key": "Action.DisplayText.Text_176",
-  "en": "\"Pure silver!\" the Smith says, quickly evaluating your finding.",
-  "fr": "« De l'argent pur ! » dit le forgeron, évaluant votre découverte d'un coup d'œil."
+  "en": "\"Pure silver!\" the Smith says, quickly evaluating your finding."
  },
  {
   "idx": 570,
   "key": "Action.DisplayText.Text_182",
-  "en": "You try to locate the animal by sound, but the wind's howling grows louder. You barely find your way back to the signpost in the rising blizzard.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
-  "fr": "Vous tentez de localiser l'animal à l'oreille, mais le hurlement du vent se fait plus fort. Vous retrouvez avec beaucoup de peine votre chemin vers le panneau indicateur dans le blizzard levant.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
+  "en": "You try to locate the animal by sound, but the wind's howling grows louder. You barely find your way back to the signpost in the rising blizzard.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
  }
 ]

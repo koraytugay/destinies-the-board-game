@@ -2,193 +2,161 @@
  {
   "idx": 666,
   "key": "finale.N.Silver.6.pity",
-  "en": "There is no joy as you end the Beast's suffering. You feel like you've taken part in something beyond your understanding; whatever curse befell this creature, it was not an evil you expected to face.",
-  "fr": "C'est sans aucune joie que vous mettez fin aux souffrances de la Bête. Vous avez l'impression d'avoir pris part à quelque chose qui dépasse votre entendement : de quelque nature que soit la malédiction qui a frappé cette créature, ce n'est pas exactement le mal que vous vous attendiez à affronter."
+  "en": "There is no joy as you end the Beast's suffering. You feel like you've taken part in something beyond your understanding; whatever curse befell this creature, it was not an evil you expected to face."
  },
  {
   "idx": 667,
   "key": "Action.DisplayText.Text_280",
-  "en": "You've spent years in the wilderness, and even in the winter snow, finding what you need comes easy to you. [[s:finale.H.Silver.2.accepts]] [[s:finale.H.Silver.2.inhales]]",
-  "fr": "Vous avez passé des années dans les régions sauvages, et il vous est facile de trouver ce dont vous avez besoin même dans la neige hivernale. [[s:finale.H.Silver.2.accepts]] [[s:finale.H.Silver.2.inhales]]"
+  "en": "You've spent years in the wilderness, and even in the winter snow, finding what you need comes easy to you. [[s:finale.H.Silver.2.accepts]] [[s:finale.H.Silver.2.inhales]]"
  },
  {
   "idx": 668,
   "key": "Action.DisplayText.Text_330",
-  "en": "As you sneak closer to the buildings, the dog barks again, louder. Before you can rethink your plan, it falls dead silent. [[s:finale.H.Silver.3.fallssilent]]",
-  "fr": "Alors que vous vous faufilez plus près des bâtiments, le chien aboie à nouveau, plus fort encore. Avant que vous puissiez réévaluer votre plan, il se tait brutalement. [[s:finale.H.Silver.3.fallssilent]]"
+  "en": "As you sneak closer to the buildings, the dog barks again, louder. Before you can rethink your plan, it falls dead silent. [[s:finale.H.Silver.3.fallssilent]]"
  },
  {
   "idx": 670,
   "key": "Action.DisplayText.Text_325",
-  "en": "\"We may not always see eye to eye, Witch,\" he adds, \"but I see your kind heart, and I will join you in this… ceremony. I'm sure you could use a good Christian on your side.\"\n\n[[s:progress.Recruit]]",
-  "fr": "« Nous ne sommes pas toujours d'accord, Sorcière, » ajoute-t-il, « mais je vois que votre cœur est bon et je vous aiderai pendant cette… cérémonie. Je suis persuadé qu'avoir un chrétien à vos côtés ne pourra qu'être bénéfique. »\n\n[[s:progress.Recruit]]"
+  "en": "\"We may not always see eye to eye, Witch,\" he adds, \"but I see your kind heart, and I will join you in this… ceremony. I'm sure you could use a good Christian on your side.\"\n\n[[s:progress.Recruit]]"
  },
  {
   "idx": 671,
   "key": "Action.DisplayText.Text_326",
-  "en": "\"What you intend is dangerous,\" he adds, \"but I'm ready to join you when the time comes. I'm sure God will protect his faithful.\"\n\n[[s:progress.Recruit]]",
-  "fr": "« Ce que vous tentez est dangereux, » ajoute-t-il, « mais je vous rejoindrai lorsque le temps sera venu. Je suis certain que Dieu protégera ceux qui ont foi en lui. »\n\n[[s:progress.Recruit]]"
+  "en": "\"What you intend is dangerous,\" he adds, \"but I'm ready to join you when the time comes. I'm sure God will protect his faithful.\"\n\n[[s:progress.Recruit]]"
  },
  {
   "idx": 672,
   "key": "Action.DisplayText.Text_331",
-  "en": "[[s:finale.H.Silver.4.curse]] In panic, it lashes out with its claws, smashing you backward, and before you can react, it turns and runs.\n\"After him!\" hisses the Sorceress, as the Beast disappears in the town.",
-  "fr": "[[s:finale.H.Silver.4.curse]] Dans la panique, elle riposte avec ses griffes, vous projetant en arrière, et avant que vous puissiez réagir, fait demi-tour pour prendre la fuite.\n« Poursuivez-la ! » siffle l'ensorceleuse, tandis que la Bête disparait dans la ville..."
+  "en": "[[s:finale.H.Silver.4.curse]] In panic, it lashes out with its claws, smashing you backward, and before you can react, it turns and runs.\n\"After him!\" hisses the Sorceress, as the Beast disappears in the town."
  },
  {
   "idx": 673,
   "key": "Action.DisplayText.Text_276",
-  "en": "\"I know you will, my brave hunter,\" she smiles. \"Even now, I can feel the Beast's presence. The curse I've cast calls to me still. It is…\" her smile fades, \"heading for the town! Quick! There is no time to lose!\" You run to where the church tower looms against the full moon. She follows.",
-  "fr": "« Je sais que vous le ferez, mon brave chasseur, » dit-elle en souriant. « Je peux sentir la présence de la Bête, même maintenant. La malédiction que j'ai lancée m'appelle toujours. Elle… » son sourire disparait, « se dirige vers la ville ! Vite ! Il n'y a pas de temps à perdre ! » Vous vous précipitez dans la direction de la tour de l'église qui se profile contre la pleine lune. Elle vous suit."
+  "en": "\"I know you will, my brave hunter,\" she smiles. \"Even now, I can feel the Beast's presence. The curse I've cast calls to me still. It is…\" her smile fades, \"heading for the town! Quick! There is no time to lose!\" You run to where the church tower looms against the full moon. She follows."
  },
  {
   "idx": 674,
   "key": "Action.DisplayText.Text_281",
-  "en": "It's not easy to find what you need under the layer of snow. You dig until your fingers are numb, and the moon travels dangerously far across the sky before you finally find what you need. [[s:finale.H.Silver.2.accepts]] [[s:finale.H.Silver.2.inhales]]",
-  "fr": "Il n'est pas facile de trouver ce dont vous avez besoin sous cette couche de neige. Vous creusez jusqu'à ce que vos doigts soient engourdis. La lune a avancé dangereusement loin dans sa course quand vous parvenez enfin à mettre la main sur ce que vous cherchiez. [[s:finale.H.Silver.2.accepts]] [[s:finale.H.Silver.2.inhales]]"
+  "en": "It's not easy to find what you need under the layer of snow. You dig until your fingers are numb, and the moon travels dangerously far across the sky before you finally find what you need. [[s:finale.H.Silver.2.accepts]] [[s:finale.H.Silver.2.inhales]]"
  },
  {
   "idx": 675,
   "key": "Action.DisplayText.Text_282",
-  "en": "The cut is clean, and you spill just enough blood to power her spell. [[s:finale.H.Silver.2.sigils]] \"It's headed for the town!\" Her eyes snap open, and you both run where the spell has guided you.",
-  "fr": "La coupure est propre, et vous ne versez que le sang nécessaire à l'accomplissement de son sort. [[s:finale.H.Silver.2.sigils]] « Elle s'est dirigée vers la ville ! » Ses yeux se rouvrent d'un coup et vous courez ensemble dans la direction indiquée par le sortilège."
+  "en": "The cut is clean, and you spill just enough blood to power her spell. [[s:finale.H.Silver.2.sigils]] \"It's headed for the town!\" Her eyes snap open, and you both run where the spell has guided you."
  },
  {
   "idx": 678,
   "key": "Action.DisplayText.Text_277",
-  "en": "Despite her bold words, she is afraid. The chain of events she started is now rapidly rushing toward its conclusion. Still, you believe in her and her magic. Surely, she can find the monster for you to kill. Finally, she relents.",
-  "fr": "Malgré ses mots rassurants, elle a peur. La chaine des événements qu'elle a initiée arrive à sa conclusion. Quoi qu'il en soit, vous avez toujours confiance en elle et en sa magie. Vous ne doutez pas qu'elle trouvera le monstre pour que vous le tuiez. Elle finit par céder."
+  "en": "Despite her bold words, she is afraid. The chain of events she started is now rapidly rushing toward its conclusion. Still, you believe in her and her magic. Surely, she can find the monster for you to kill. Finally, she relents."
  },
  {
   "idx": 679,
   "key": "Action.DisplayText.Text_283",
-  "en": "Your cut is too deep, and you cringe in pain as your lifeblood flows. [[s:finale.H.Silver.2.sigils]] \"It's headed for the town!\" Her eyes snap open, and you both run where the spell has guided you.",
-  "fr": "Votre coupure est trop profonde, et vous grimacez de douleur lorsque votre sang s'écoule. [[s:finale.H.Silver.2.sigils]] « Elle s'est dirigée vers la ville ! » Ses yeux s'ouvrent d'un coup, et vous courez tous deux dans la direction indiquée par le sortilège."
+  "en": "Your cut is too deep, and you cringe in pain as your lifeblood flows. [[s:finale.H.Silver.2.sigils]] \"It's headed for the town!\" Her eyes snap open, and you both run where the spell has guided you."
  },
  {
   "idx": 680,
   "key": "Action.DisplayText.Text_278",
-  "en": "Making use of your experience, you don't take very long to locate the Beast's trail. It was never far, you realize with dread. The Sorceress follows you as you track the monster… straight to town. \"Remember,\" she whispers as you approach the nearest huts, \"no one can see us!\"",
-  "fr": "Mettant votre expérience à profit, il ne vous faut pas longtemps pour débusquer la piste de la Bête. Vous réalisez avec effroi qu'elle n'a jamais été loin. L'ensorceleuse vous suit pendant la traque du monstre… qui vous mène droit en ville. « Souvenez-vous, » murmure-t-elle lorsque vous approchez des huttes les plus proches, « personne ne peut nous voir ! »"
+  "en": "Making use of your experience, you don't take very long to locate the Beast's trail. It was never far, you realize with dread. The Sorceress follows you as you track the monster… straight to town. \"Remember,\" she whispers as you approach the nearest huts, \"no one can see us!\""
  },
  {
   "idx": 682,
   "key": "Action.DisplayText.Text_328",
-  "en": "With no herbs at hand, you must search for them now. You dig until your fingers are numb, and the moon travels dangerously far across the sky before you finally find what you need. [[s:finale.H.Silver.2.accepts]] [[s:finale.H.Silver.2.inhales]]",
-  "fr": "N'ayant aucune herbe sous la main, vous devez en chercher. Vous creusez jusqu'à ce que vos doigts soient complètement engourdis, et la course de la lune a dramatiquement progressé lorsque vous trouvez enfin ce dont vous avez besoin. [[s:finale.H.Silver.2.accepts]] [[s:finale.H.Silver.2.inhales]]"
+  "en": "With no herbs at hand, you must search for them now. You dig until your fingers are numb, and the moon travels dangerously far across the sky before you finally find what you need. [[s:finale.H.Silver.2.accepts]] [[s:finale.H.Silver.2.inhales]]"
  },
  {
   "idx": 683,
   "key": "Action.DisplayText.Text_284",
-  "en": "\"Have you lost your mind?\" she hisses. \"Can you imagine how much it hates me? I will not place myself as bait!\" Suddenly, she falls silent.\n[[s:finale.H.Silver.3.fallssilent]]",
-  "fr": "« Avez-vous perdu l'esprit ? » siffle-t-elle. « Pouvez-vous imaginer à quel point elle me hait ? Je ne servirai pas d'appât ! » Elle se tait soudainement.\n[[s:finale.H.Silver.3.fallssilent]]"
+  "en": "\"Have you lost your mind?\" she hisses. \"Can you imagine how much it hates me? I will not place myself as bait!\" Suddenly, she falls silent.\n[[s:finale.H.Silver.3.fallssilent]]"
  },
  {
   "idx": 685,
   "key": "Action.DisplayText.Text_334",
-  "en": "Your mundane blade wounds the Beast, but it's not the killing blow you might have hoped. In response, its claws cut deep. [[s:finale.H.Silver.4.fail]]",
-  "fr": "Votre lame ordinaire blesse la Bête, mais sans lui porter le coup fatal que vous espériez. En revanche, ses griffes vous infligent de profondes blessures... [[s:finale.H.Silver.4.fail]]"
+  "en": "Your mundane blade wounds the Beast, but it's not the killing blow you might have hoped. In response, its claws cut deep. [[s:finale.H.Silver.4.fail]]"
  },
  {
   "idx": 686,
   "key": "Action.DisplayText.Text_279",
-  "en": "It only takes you a moment to locate the Beast's trail. Then another. And yet another, circling all around you… Who is hunting who, you wonder… \"Wait,\" says the Sorceress finally, \"there's another way!\"",
-  "fr": "Il ne vous faut que quelques instants pour trouver la piste de la Bête. Puis une autre. Et encore une, tout autour de vous… À se demander qui chasse qui… « Attendez ! » finit par dire l'ensorceleuse, « il existe une autre voie ! »"
+  "en": "It only takes you a moment to locate the Beast's trail. Then another. And yet another, circling all around you… Who is hunting who, you wonder… \"Wait,\" says the Sorceress finally, \"there's another way!\""
  },
  {
   "idx": 689,
   "key": "Action.DisplayText.Text_335",
-  "en": "[[s:finale.H.Silver.5.silver]] You end its life quickly. It is done.",
-  "fr": "[[s:finale.H.Silver.5.silver]] Vous l'achevez rapidement. C'est terminé."
+  "en": "[[s:finale.H.Silver.5.silver]] You end its life quickly. It is done."
  },
  {
   "idx": 690,
   "key": "Action.DisplayText.Text_285",
-  "en": "Still fearful, she shouts the name, the human name, into the night.\n[[s:finale.H.Silver.3.howl]]",
-  "fr": "Toujours effrayée, elle crie le nom, le nom humain, au cœur de la nuit.\n[[s:finale.H.Silver.3.howl]]"
+  "en": "Still fearful, she shouts the name, the human name, into the night.\n[[s:finale.H.Silver.3.howl]]"
  },
  {
   "idx": 691,
   "key": "Action.DisplayText.Text_336",
-  "en": "[[s:finale.H.Silver.5.claws]] Your final stab digs deep, and the Beast staggers backward. In pain, it attempts to crawl away and hide within the village!",
-  "fr": "[[s:finale.H.Silver.5.claws]] Votre dernier coup frappe profondément, et la Bête titube en arrière. Ivre de douleur, elle tente de se replier et de se cacher dans le village !"
+  "en": "[[s:finale.H.Silver.5.claws]] Your final stab digs deep, and the Beast staggers backward. In pain, it attempts to crawl away and hide within the village!"
  },
  {
   "idx": 693,
   "key": "Action.DisplayText.Text_341",
-  "en": "[[s:finale.H.Silver.5.silver]] You end its life quickly. It is done.",
-  "fr": "[[s:finale.H.Silver.5.silver]] Vous l'achevez rapidement. C'est fini."
+  "en": "[[s:finale.H.Silver.5.silver]] You end its life quickly. It is done."
  },
  {
   "idx": 694,
   "key": "Action.DisplayText.Text_286",
-  "en": "Moving inhumanly quietly, you sneak up on the poor creature guarding a nearby home. [[s:finale.H.Silver.3.ablood]] [[s:finale.H.Silver.3.howl]]",
-  "fr": "Vous déplaçant avec une discrétion inhumaine, vous surprenez la pauvre créature tandis qu'elle garde une maison voisine. [[s:finale.H.Silver.3.ablood]] [[s:finale.H.Silver.3.howl]]"
+  "en": "Moving inhumanly quietly, you sneak up on the poor creature guarding a nearby home. [[s:finale.H.Silver.3.ablood]] [[s:finale.H.Silver.3.howl]]"
  },
  {
   "idx": 697,
   "key": "Action.DisplayText.Text_342",
-  "en": "[[s:finale.H.Silver.5.silver]] You end its life quickly. It is done.",
-  "fr": "[[s:finale.H.Silver.5.silver]] Vous l'achevez rapidement. C'est fini."
+  "en": "[[s:finale.H.Silver.5.silver]] You end its life quickly. It is done."
  },
  {
   "idx": 699,
   "key": "Action.DisplayText.Text_288",
-  "en": "Your silver blade cuts deep, but so do the Beast's claws. [[s:finale.H.Silver.4.fail]]",
-  "fr": "Votre lame en argent inflige de profondes coupures, mais les griffes de la Bête ne sont pas en reste. [[s:finale.H.Silver.4.fail]]"
+  "en": "Your silver blade cuts deep, but so do the Beast's claws. [[s:finale.H.Silver.4.fail]]"
  },
  {
   "idx": 705,
   "key": "Action.DisplayText.Text_339",
-  "en": "[[s:finale.H.Silver.5.claws]] Your final stab digs deep, and the Beast staggers backward. In pain, it attempts to crawl away and hide within the village!",
-  "fr": "[[s:finale.H.Silver.5.claws]] Votre dernier coup se plante profondément dans la peau de la Bête, qui titube en arrière. Ivre de douleur, elle tente de se replier et de se cacher dans le village !"
+  "en": "[[s:finale.H.Silver.5.claws]] Your final stab digs deep, and the Beast staggers backward. In pain, it attempts to crawl away and hide within the village!"
  },
  {
   "idx": 708,
   "key": "Action.DisplayText.Text_345",
-  "en": "In the last moment, it turns toward you! [[s:finale.H.Silver.5.claws]] Your final stab digs deep, and the Beast staggers backward. In pain, it attempts to crawl away and hide within the village!",
-  "fr": "Au dernier moment, elle se tourne vers vous ! [[s:finale.H.Silver.5.claws]] Votre dernier coup se plante profondément sous la peau de la Bête, qui titube en arrière. Ivre de douleur, elle tente de se replier et de se cacher dans le village !"
+  "en": "In the last moment, it turns toward you! [[s:finale.H.Silver.5.claws]] Your final stab digs deep, and the Beast staggers backward. In pain, it attempts to crawl away and hide within the village!"
  },
  {
   "idx": 709,
   "key": "Action.DisplayText.Text_400",
-  "en": "[[s:finale.N.Recruit.4.howl]] The Beast moves in the darkness, straight through the path you've set. Get ready!",
-  "fr": "[[s:finale.N.Recruit.4.howl]] La Bête se déplace dans les ténèbres, droit dans le chemin que vous avez tracé. Préparez-vous !"
+  "en": "[[s:finale.N.Recruit.4.howl]] The Beast moves in the darkness, straight through the path you've set. Get ready!"
  },
  {
   "idx": 710,
   "key": "Action.DisplayText.Text_346",
-  "en": "[[s:finale.H.Silver.5.claws]] Your final stab digs deep, and the Beast staggers backward. In pain, it attempts to crawl away and hide within the village!",
-  "fr": "[[s:finale.H.Silver.5.claws]] Votre dernier coup se plante profondément dans la peau de la Bête, qui titube en arrière. Ivre de douleur, elle tente de se replier dans le village !"
+  "en": "[[s:finale.H.Silver.5.claws]] Your final stab digs deep, and the Beast staggers backward. In pain, it attempts to crawl away and hide within the village!"
  },
  {
   "idx": 715,
   "key": "Action.DisplayText.Text_347",
-  "en": "As you enter the Church, all eyes turn to you. They have gathered here, all those who promised to hunt with you, and they brought others. Your militia is ready.",
-  "fr": "Au moment où vous entrez dans l'église, tous les yeux se tournent vers vous. Ils sont tous rassemblés là, ceux qui ont promis de vous assister dans votre traque, et ils en ont amené d'autres. Votre milice est prête."
+  "en": "As you enter the Church, all eyes turn to you. They have gathered here, all those who promised to hunt with you, and they brought others. Your militia is ready."
  },
  {
   "idx": 716,
   "key": "Action.DisplayText.Text_402",
-  "en": "[[s:finale.N.Recruit.4.howl]] The Beast moves in the darkness, straight through the path you've set. Get ready!",
-  "fr": "[[s:finale.N.Recruit.4.howl]] La Bête se déplace dans les ténèbres, droit dans le chemin que vous avez tracé. Préparez-vous !"
+  "en": "[[s:finale.N.Recruit.4.howl]] The Beast moves in the darkness, straight through the path you've set. Get ready!"
  },
  {
   "idx": 718,
   "key": "Action.DisplayText.Text_298",
-  "en": "The King is rightfully praised for his strength. He easily bests you, laughing. The cheers you earn for trying make you feel better about your loss.\n\n[[s:gain.exp.1]]",
-  "fr": "Le Roi est à juste titre apprécié pour sa force. Il triomphe sans mal de vous, et rit aux éclats. Les encouragements que vous recevez pour avoir essayé vous consolent un peu de votre défaite.\n\n[[s:gain.exp.1]]"
+  "en": "The King is rightfully praised for his strength. He easily bests you, laughing. The cheers you earn for trying make you feel better about your loss.\n\n[[s:gain.exp.1]]"
  },
  {
   "idx": 719,
   "key": "Action.DisplayText.Text_403",
-  "en": "[[s:finale.N.Recruit.4.beast.perish]] [[s:finale.N.Recruit.4.beast.trap]] It won't run far in this state.",
-  "fr": "[[s:finale.N.Recruit.4.beast.perish]] [[s:finale.N.Recruit.4.beast.trap]] Elle n'ira pas loin dans cet état."
+  "en": "[[s:finale.N.Recruit.4.beast.perish]] [[s:finale.N.Recruit.4.beast.trap]] It won't run far in this state."
  },
  {
   "idx": 722,
   "key": "Action.DisplayText.Text_299",
-  "en": "\"Incredible! This one is stronger than the King himself!\"\nThe King doesn't seem bothered by his loss at all, and he enthusiastically praises your victory. You find yourself holding the reins of a fine horse.\n\n[[s:gain.horse]]",
-  "fr": "« Incroyable ! Il est plus fort que le Roi en personne ! »\nLe Roi ne semble en aucun cas ennuyé par cette défaite, et vous félicite même chaudement pour votre victoire. Vous vous retrouvez aux rênes d'un beau cheval.\n\n[[s:gain.horse]]"
+  "en": "\"Incredible! This one is stronger than the King himself!\"\nThe King doesn't seem bothered by his loss at all, and he enthusiastically praises your victory. You find yourself holding the reins of a fine horse.\n\n[[s:gain.horse]]"
  }
 ]

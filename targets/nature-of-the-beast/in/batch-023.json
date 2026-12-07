@@ -2,241 +2,201 @@
  {
   "idx": 1480,
   "key": "finale.W.recruit.2.farmer",
-  "en": "The Farmer enters the Circle, familiar to all.",
-  "fr": "Le fermier, que tout le monde connait, entre dans le Cercle."
+  "en": "The Farmer enters the Circle, familiar to all."
  },
  {
   "idx": 1481,
   "key": "solo.extra.N.Recruit",
-  "en": "The village becomes a little safer. You may yet have some time.",
-  "fr": "Les villageois sont un peu plus en sécurité. Vous avez peut-être encore un peu de temps."
+  "en": "The village becomes a little safer. You may yet have some time."
  },
  {
   "idx": 1482,
   "key": "finale.N.Silver.1.edgebad",
-  "en": "You reach the edge of town, hesitant and full of doubt. It's time for you to seek out the Beast – unless it finds you first.",
-  "fr": "Vous atteignez les limites de la ville, hésitant, en proie au doute. Il est temps pour vous de débusquer la Bête – à moins que ce soit elle qui vous trouve d'abord."
+  "en": "You reach the edge of town, hesitant and full of doubt. It's time for you to seek out the Beast – unless it finds you first."
  },
  {
   "idx": 1483,
   "key": "finale.N.Recruit.5.graze",
-  "en": "Your blade barely grazes the Beast's iron-hard flesh, and you're sent reeling backward as it slashes at you with its claws.",
-  "fr": "Votre lame écorche à peine la chair dure comme l'acier de la Bête et vous êtes projeté en arrière lorsqu'elle vous frappe de ses griffes."
+  "en": "Your blade barely grazes the Beast's iron-hard flesh, and you're sent reeling backward as it slashes at you with its claws."
  },
  {
   "idx": 1484,
   "key": "finale.N.Silver.1.trackgood",
-  "en": "You barely reach the edge of the town before finding the Beast's tracks in the snow. The bloody prints are impossibly large. The blood is still fresh. Will yours be spilled as well?",
-  "fr": "À peine avez-vous atteint les limites de la ville que vous découvrez les traces de la Bête dans la neige. Les empreintes sanglantes sont incroyablement grandes. Le sang est encore frais. Est-ce que le vôtre sera également répandu ?"
+  "en": "You barely reach the edge of the town before finding the Beast's tracks in the snow. The bloody prints are impossibly large. The blood is still fresh. Will yours be spilled as well?"
  },
  {
   "idx": 1485,
   "key": "finale.W.Ritual.2.desc.1",
-  "en": "Traces of the curse cast to transform a man into a Beast still linger here. Stains of dark power spilled by the faulty spell. The powers guarding the Standing Stones look ill upon such desecration.",
-  "fr": "Il reste des traces de la malédiction qui a transformé un homme en Bête. Des restes du sombre pouvoir d'un sort défaillant. Les puissances qui protègent les Pierres dressées sont affaiblies par un tel sacrilège."
+  "en": "Traces of the curse cast to transform a man into a Beast still linger here. Stains of dark power spilled by the faulty spell. The powers guarding the Standing Stones look ill upon such desecration."
  },
  {
   "idx": 1486,
   "key": "lose.intelligence.1",
-  "en": "[tech]Lose [[i:pip_int]] [[i:pip_lose]].[/tech]",
-  "fr": "[tech]Perdez [[i:pip_int]] [[i:pip_lose]].[/tech]"
+  "en": "[tech]Lose [[i:pip_int]] [[i:pip_lose]].[/tech]"
  },
  {
   "idx": 1487,
   "key": "finale.W.Ritual.2.desc.2",
-  "en": "When the curse of the Beast was cast, dark powers touched the Stones. That much you have learned. No lone mortal can contend with such sorcery. But here, in the place of old worship, you are not alone… It's just a matter of rousing the ancient sleepers from their slumber, if only for a short while.",
-  "fr": "Lorsque la malédiction de la Bête a été lancée, de sombres pouvoirs ont touché les Pierres. C'est ce que vous avez appris. Aucun mortel ne peut affronter une telle sorcellerie. Mais ici, dans cet ancien lieu de culte, vous n'êtes pas seule… Il s'agit juste de réveiller les anciens dormeurs de leur léthargie, ne serait-ce que pour un court instant."
+  "en": "When the curse of the Beast was cast, dark powers touched the Stones. That much you have learned. No lone mortal can contend with such sorcery. But here, in the place of old worship, you are not alone… It's just a matter of rousing the ancient sleepers from their slumber, if only for a short while."
  },
  {
   "idx": 1488,
   "key": "finale.W.Ritual.2.nothing.win",
-  "en": "You come empty-handed now, in a time of desperation, but it has not always been so. The Stones know you. You've never brought anything but peace and reverence here. It is not forgotten.",
-  "fr": "Vous arrivez les mains vides en ces temps troublés, même si cela n'a pas toujours été le cas. \nLes Pierres savent qui vous êtes. Vous \nn'a jamais colporté que paix et révérence en ces lieux. Et cela n'a pas été oublié."
+  "en": "You come empty-handed now, in a time of desperation, but it has not always been so. The Stones know you. You've never brought anything but peace and reverence here. It is not forgotten."
  },
  {
   "idx": 1489,
   "key": "finale.W.recruit.5.stableman",
-  "en": "The Stableman steps forth.",
-  "fr": "Le valet d'écurie fait un pas en avant."
+  "en": "The Stableman steps forth."
  },
  {
   "idx": 1490,
   "key": "finale.W.Ritual.4.memory",
-  "en": "You visualize a wolf with your mind's eye, letting the power within you learn.",
-  "fr": "Vous visualisez un loup avec les yeux de votre esprit, et laissez le pouvoir s'en imprégner."
+  "en": "You visualize a wolf with your mind's eye, letting the power within you learn."
  },
  {
   "idx": 1491,
   "key": "poi.fortuneteller.ritual.sell",
-  "en": "They ask no questions. They pay with gold. Your mind is no longer burdened by the darkness you've been carrying.",
-  "fr": "Ils ne posent aucune question. Ils paient en or. Votre esprit est libéré des ténèbres que vous portiez."
+  "en": "They ask no questions. They pay with gold. Your mind is no longer burdened by the darkness you've been carrying."
  },
  {
   "idx": 1492,
   "key": "finale.yes",
-  "en": "It is time.",
-  "fr": "C’est le moment."
+  "en": "It is time."
  },
  {
   "idx": 1493,
   "key": "finale.N.Recruit.1.pray.bishop",
-  "en": "The Bishop himself leads you all in prayer.",
-  "fr": "L'évêque en personne mène la prière collective."
+  "en": "The Bishop himself leads you all in prayer."
  },
  {
   "idx": 1494,
   "key": "finale.N.Recruit.6.stableman",
-  "en": "The Stableman approaches the Beast, raising the spear.",
-  "fr": "Le valet d'écurie approche de la Bête, levant la lance."
+  "en": "The Stableman approaches the Beast, raising the spear."
  },
  {
   "idx": 1495,
   "key": "finale.W.recruit.4.calm",
-  "en": "Despite the rising fear and rumbling earth, you implore the townsfolk to trust you. Just this one final part, and the ritual will be complete.",
-  "fr": "Malgré la peur croissante et la terre grondante, vous implorez les citadins de vous croire. Il ne reste que cette dernière partie et le rituel sera achevé."
+  "en": "Despite the rising fear and rumbling earth, you implore the townsfolk to trust you. Just this one final part, and the ritual will be complete."
  },
  {
   "idx": 1496,
   "key": "finale.N.Silver.2.nochoice",
-  "en": "There's no choice now. You follow the tracks, a winding path all through the town, to the outskirts… It leads back to the woods. Do you glimpse a movement among the trees?",
-  "fr": "Il n'y a plus le choix, maintenant. Vous suivez les traces qui forment un chemin sinueux à travers la ville, en direction de la périphérie… Elles ramènent dans les bois. Avez-vous aperçu un mouvement parmi les arbres ?"
+  "en": "There's no choice now. You follow the tracks, a winding path all through the town, to the outskirts… It leads back to the woods. Do you glimpse a movement among the trees?"
  },
  {
   "idx": 1504,
   "key": "finale.H.Ritual.2.blood",
-  "en": "The Blood spilled by the Beast.",
-  "fr": "Le sang versé par la Bête."
+  "en": "The Blood spilled by the Beast."
  },
  {
   "idx": 1514,
   "key": "PoI.DialogDescription_24",
-  "en": "Bones litter the ground around the den. There are several wolves in there; a direct attack may be foolish.",
-  "fr": "Des os recouvrent le sol tout autour de l'antre. Plusieurs loups l'occupent. Une attaque directe paraît suicidaire."
+  "en": "Bones litter the ground around the den. There are several wolves in there; a direct attack may be foolish."
  },
  {
   "idx": 1516,
   "key": "PoI.DialogDescription_25",
-  "en": "Ancient symbols carved into the Stones are faded, but there's still power here. The townsfolk fear and avoid this place.",
-  "fr": "Les symboles anciens gravés dans la pierre sont à moitié effacés, mais un pouvoir en émane toujours. Les citadins craignent ce lieu et l'évitent."
+  "en": "Ancient symbols carved into the Stones are faded, but there's still power here. The townsfolk fear and avoid this place."
  },
  {
   "idx": 1517,
   "key": "PoI.DialogDescription_30",
-  "en": "Some say Crossroads are places of arcane power, where dark deals are made. In times like these, in the shadow of the Hanging Tree, you're inclined to agree.\n[[cs:poi.crossroads.dog]]\n[[cs:poi.crossroads.priest]]\n\n[[cs:event.priest.dilemma.crossroads]]",
-  "fr": "Certains disent que la Croisée des chemins est un lieu de pouvoir arcanique où se concluent de sombres pactes. Vu l'époque actuelle, et depuis l'ombre sinistre de l'Arbre du pendu, vous auriez peine à le récuser.\n[[cs:poi.crossroads.dog]]\n[[cs:poi.crossroads.priest]]\n\n[[cs:event.priest.dilemma.crossroads]]"
+  "en": "Some say Crossroads are places of arcane power, where dark deals are made. In times like these, in the shadow of the Hanging Tree, you're inclined to agree.\n[[cs:poi.crossroads.dog]]\n[[cs:poi.crossroads.priest]]\n\n[[cs:event.priest.dilemma.crossroads]]"
  },
  {
   "idx": 1518,
   "key": "PoI.DialogDescription_26",
-  "en": "Not much is left of the Abbey… Just a crumbling ruin lost on a snowy hill. By some miracle, some cracked stained glass in a remaining window is partially preserved. The rare winter sun gives life to its vibrant colors. Masterfully crafted, it must have been magnificent in the Abbey's glory days.",
-  "fr": "Il ne reste plus grand chose de l'abbaye… Ce n'est plus qu'une ruine à moitié effondrée située sur une colline enneigée. Par un miracle inexpliqué, un vitrail fêlé est toujours en place dans une fenêtre presque intacte. Le rare soleil d'hiver semble donner vie à ses couleurs vives. Réalisé de main de maître, il devait être magnifique au temps de la splendeur de l'abbaye."
+  "en": "Not much is left of the Abbey… Just a crumbling ruin lost on a snowy hill. By some miracle, some cracked stained glass in a remaining window is partially preserved. The rare winter sun gives life to its vibrant colors. Masterfully crafted, it must have been magnificent in the Abbey's glory days."
  },
  {
   "idx": 1519,
   "key": "PoI.DialogDescription_31",
-  "en": "The Smith is extremely busy. Apart from his regular work, the appearance of the Beast has caused many frightened townsfolk to seek out protective amulets and charms. Fortunately for you, he is well-versed in working with silver.",
-  "fr": "Le forgeron est très occupé. En plus de son travail habituel, de nombreux citadins effrayés sont venus chercher des amulettes et des charmes de protection depuis l'apparition de la Bête. Heureusement pour vous, il a l'habitude de travailler l'argent."
+  "en": "The Smith is extremely busy. Apart from his regular work, the appearance of the Beast has caused many frightened townsfolk to seek out protective amulets and charms. Fortunately for you, he is well-versed in working with silver."
  },
  {
   "idx": 1520,
   "key": "PoI.DialogDescription_27",
-  "en": "You approach the hut where the Old Pathfinder lives. He sits in front of the house, examining a large pile of wolf hides awaiting preparation. \"You want my help with the Beast?\" he guesses. \"Alas, it got to me first. Ambushed me in the woods, took my horse, chased away my hound. I'd be of little help to you without either of them.\"",
-  "fr": "Vous vous approchez de la hutte dans laquelle vit le vieil explorateur. Il est assis devant sa demeure, examinant une grosse pile de fourrures de loups qui attendent d'être préparées. « Vous avez besoin de mon aide avec la Bête ? » hasarde-t-il. « Hélas, elle m'a eu la première. Elle m'a tendu une embuscade dans les bois, a pris mon cheval et a fait fuir mon chien. Je ne vous serai pas d'une grande aide sans aucun de ces deux compagnons. »"
+  "en": "You approach the hut where the Old Pathfinder lives. He sits in front of the house, examining a large pile of wolf hides awaiting preparation. \"You want my help with the Beast?\" he guesses. \"Alas, it got to me first. Ambushed me in the woods, took my horse, chased away my hound. I'd be of little help to you without either of them.\""
  },
  {
   "idx": 1521,
   "key": "PoI.DialogDescription_32",
-  "en": "As you approach the Manor, it quickly becomes clear that you won't be getting in any time soon. The walls are tall and the gate is securely locked, despite the deep claw marks it now bears. [[cs:poi.manor.desc.horse]] \n[[cs:poi.manor.desc.merc]]",
-  "fr": "Alors que vous approchez du manoir, vous comprenez vite que vous ne parviendrez pas à y entrer de sitôt. Les murs sont hauts et la porte est toujours verrouillée et bien protégée, malgré les profondes traces de griffes qu'elle a subies.[[cs:poi.manor.desc.horse]]\n[[cs:poi.manor.desc.merc]]"
+  "en": "As you approach the Manor, it quickly becomes clear that you won't be getting in any time soon. The walls are tall and the gate is securely locked, despite the deep claw marks it now bears. [[cs:poi.manor.desc.horse]] \n[[cs:poi.manor.desc.merc]]"
  },
  {
   "idx": 1522,
   "key": "PoI.DialogDescription_28",
-  "en": "He pushes his plow, yet no oxen pull it. Rats sit on his shoulders and skitter through his clothes. What is this strange scene? The Plowman greets you with a smile and a wink. \"You are not like the others,\" he notes. \"The others are unaware of fate.\"",
-  "fr": "Il pousse sa charrue bien qu'aucun bœuf ne la tracte. Des rats sont assis sur ses épaules, quand d'autres se faufilent sous ses vêtements. Quelle est donc cette scène étrange ? Le laboureur vous accueille avec un sourire et un clin d'œil malicieux. « Vous n'êtes pas comme les autres, » remarque-t-il. « Les autres n'ont pas conscience du destin. »"
+  "en": "He pushes his plow, yet no oxen pull it. Rats sit on his shoulders and skitter through his clothes. What is this strange scene? The Plowman greets you with a smile and a wink. \"You are not like the others,\" he notes. \"The others are unaware of fate.\""
  },
  {
   "idx": 1525,
   "key": "poi.church.desc.inner.postattack",
-  "en": "Despite the attack, the Church still attracts the faithful. What else can they do?",
-  "fr": "Malgré l'attaque, l'église attire toujours les fidèles. Que pourraient-ils faire d'autre ?"
+  "en": "Despite the attack, the Church still attracts the faithful. What else can they do?"
  },
  {
   "idx": 1526,
   "key": "finale.H.ritual.6.smile",
-  "en": "You smile. The Sorceress smiles back.",
-  "fr": "Vous souriez. L'ensorceleuse vous sourit en retour."
+  "en": "You smile. The Sorceress smiles back."
  },
  {
   "idx": 1527,
   "key": "poi.woods.Knife",
-  "en": "Among them, one object draws your attention with the sheer malevolence it radiates. If anything here holds real power, it's this obsidian knife, still streaked with dried blood.",
-  "fr": "Parmi eux, un objet attire votre attention à cause de la malignité pure qu'il irradie. Si quelque chose ici renferme du pouvoir, c'est bien ce couteau en obsidienne toujours zébré de sang séché."
+  "en": "Among them, one object draws your attention with the sheer malevolence it radiates. If anything here holds real power, it's this obsidian knife, still streaked with dried blood."
  },
  {
   "idx": 1528,
   "key": "finale.W.Ritual.4.item",
-  "en": "A link to his home, back before the curse. Some connection lingers.",
-  "fr": "Un lien avec sa maison, bien avant la malédiction. Il reste les traces d'une connexion."
+  "en": "A link to his home, back before the curse. Some connection lingers."
  },
  {
   "idx": 1529,
   "key": "poi.woods.desc.inner.in",
-  "en": "So the rumors were true! This is where the Mayor's strange wife has made her hideout! The place is deserted now, left in a hurry. The hollow tree, lit by candle flame, has a hollow that has been transformed into an austere room. A simple bed of straw and blankets and a table with scattered scrolls and amulets are all you can see inside.\n[[cs:poi.woods.who2]]",
-  "fr": "Les rumeurs étaient donc vraies ! C'est là que l'étrange femme du maire a établi sa planque ! L'endroit est dorénavant désert, abandonné à la hâte. L'arbre creux, éclairé par la flamme d'une bougie, dispose d'une cavité qui a été transformée en chambre austère. Un lit tout simple fait de paille et d'une couverture, et une table sur laquelle sont éparpillés des parchemins et des amulettes, sont les seules choses que vous y voyez.\n[[cs:poi.woods.who2]]"
+  "en": "So the rumors were true! This is where the Mayor's strange wife has made her hideout! The place is deserted now, left in a hurry. The hollow tree, lit by candle flame, has a hollow that has been transformed into an austere room. A simple bed of straw and blankets and a table with scattered scrolls and amulets are all you can see inside.\n[[cs:poi.woods.who2]]"
  },
  {
   "idx": 1530,
   "key": "poi.monk.desc.inner",
-  "en": "Humming a happy tune, a fat Monk trudges through the snow. Red-faced, with his tonsure glistening in the winter sun, he waves at you and smiles as you approach. It seems as though he's drinking wine from his waterskin. \"Care to help a fellow traveler?\"",
-  "fr": "Fredonnant un air joyeux, la Moine crapahute dans la neige. Le visage rouge et sa tonsure brillant sous le soleil d'hiver, il vous adresse un signe et vous sourit alors que vous approchez. Il semblerait que sa gourde à eau contienne du vin. « Viendrez vous en aide à un compagnon voyageur ? »"
+  "en": "Humming a happy tune, a fat Monk trudges through the snow. Red-faced, with his tonsure glistening in the winter sun, he waves at you and smiles as you approach. It seems as though he's drinking wine from his waterskin. \"Care to help a fellow traveler?\""
  },
  {
   "idx": 1531,
   "key": "finale.H.ritual.6.doubts",
-  "en": "You hold your breath, reaching for a weapon, expecting, despite everything, that he… it… will attack, but it turns and disappears into the deep forest. \n\nYou will never see it again.",
-  "fr": "Vous retenez votre souffle, saisissant une arme et vous attendant, malgré tout, à ce qu'il… elle… à ce que la chose attaque, mais elle fait demi-tour et disparaît dans la profonde forêt.\n\nVous ne la reverrez jamais."
+  "en": "You hold your breath, reaching for a weapon, expecting, despite everything, that he… it… will attack, but it turns and disappears into the deep forest. \n\nYou will never see it again."
  },
  {
   "idx": 1532,
   "key": "poi.lair.run",
-  "en": "You run. Much, much later, exhausted and covered in scratches, you collapse to the ground, finally safe.",
-  "fr": "Vous courez. Bien plus tard, dans un état d'épuisement total, vous vous effondrez sur le sol, enfin en sécurité."
+  "en": "You run. Much, much later, exhausted and covered in scratches, you collapse to the ground, finally safe."
  },
  {
   "idx": 1533,
   "key": "finale.W.recruit.4.animal",
-  "en": "The gift of life, set free. Innocent.",
-  "fr": "Le don de vie, libéré. Innocent."
+  "en": "The gift of life, set free. Innocent."
  },
  {
   "idx": 1534,
   "key": "finale.W.Ritual.4.fever",
-  "en": "Your body burns with fever. You're covered in cold sweat. You rise back to your feet, leaning against the stone.",
-  "fr": "Vous êtes brûlante de fièvre. Vous êtes trempée de sueur froide. Vous vous remettez debout, vous appuyant contre la pierre."
+  "en": "Your body burns with fever. You're covered in cold sweat. You rise back to your feet, leaning against the stone."
  },
  {
   "idx": 1535,
   "key": "finale.W.Ritual.5.whisper.win",
-  "en": "The spell, woven with such finesse, reaches the broken mind. Brings back memories. Restores purpose.",
-  "fr": "Le sort, tissé avec une telle finesse, atteint l'esprit brisé. Réveille les souvenirs. Redonne un but."
+  "en": "The spell, woven with such finesse, reaches the broken mind. Brings back memories. Restores purpose."
  },
  {
   "idx": 1536,
   "key": "finale.H.Ritual.4.fail",
-  "en": "It is too late! With nothing more you can offer, your own body and soul feed the ravenous curse.",
-  "fr": "Il est trop tard ! N'ayant plus rien à offrir, ce sont votre corps et votre âme qui nourrissent dorénavant la malédiction vorace."
+  "en": "It is too late! With nothing more you can offer, your own body and soul feed the ravenous curse."
  },
  {
   "idx": 1537,
   "key": "finale.W.Ritual.5.whisper",
-  "en": "You release all the arcane power contained within you, not long ago raging and wild, as a faint whisper carried by the wind. A calming spell, to bring peace to a cursed soul. A name, so dear to you, to be remembered.",
-  "fr": "Vous libérez la totalité du pouvoir arcanique qui est en vous. Alors qu'il était il y a peu encore furieux et sauvage, vous en faites un murmure léger porté par le vent. Un sort apaisant, pour porter la paix à une âme maudite. Un nom, qui vous est si cher, dont elle doit se souvenir."
+  "en": "You release all the arcane power contained within you, not long ago raging and wild, as a faint whisper carried by the wind. A calming spell, to bring peace to a cursed soul. A name, so dear to you, to be remembered."
  },
  {
   "idx": 1538,
   "key": "poi.manor.desc.merc",
-  "en": "A wounded mercenary sits by the gate, shocked and wide-eyed. He doesn't respond to your greeting.",
-  "fr": "Un mercenaire blessé est assis à côté de la porte, en état de choc et les yeux écarquillés. Il ne répond pas à votre salut."
+  "en": "A wounded mercenary sits by the gate, shocked and wide-eyed. He doesn't respond to your greeting."
  }
 ]

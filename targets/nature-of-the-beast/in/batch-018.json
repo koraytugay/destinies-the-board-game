@@ -2,403 +2,336 @@
  {
   "idx": 1167,
   "key": "ending.N.win",
-  "en": "People rejoiced as their hero, bloodied but triumphant, stood over the fallen Beast. Finally, he gained the admiration he craved! As the bravest of the villagers marveled at the monster's carcass, gasps of disbelief resounded! The Beast's form, no longer held by the curse that shaped it, shifted and transformed, revealing the maimed but recognizable face of the Mayor himself! No one knew what curse befell him, but they were sure of two things: his wife, the Sorceress, was to blame, and surely, the Noble was a hero, worthy of presiding over the land.\nShe was soon found, hiding in the Dark Woods, and exiled in shame. He reigned for long years, a just and brave man, beloved by his subjects.",
-  "fr": "La population était en liesse lorsque leur héros, couvert de sang mais vainqueur, se tint devant la Bête vaincue. Enfin il avait gagné l'admiration dont il rêvait tant ! Pendant que les villageois s'émerveillaient devant la carcasse du monstre, des sursauts d'incompréhension se répandirent ! L'apparence de la Bête, libérée de la malédiction qui l'avait façonnée, se changea et se transforma, révélant le visage mutilé, mais parfaitement reconnaissable, du maire ! Personne ne connaissait exactement la nature de la malédiction, mais deux choses étaient certaines : sa femme, l'ensorceleuse, en était coupable, et de toute évidence, le Noble était devenu un héros digne de régner sur la région.\nElle fut rapidement retrouvée, terrée dans les bois sombres, et exilée dans la honte. Quant au Noble, il régna de nombreuses années dans l'adoration de ses sujets, éperdus d'admiration pour son sens de la justice et sa bravoure."
+  "en": "People rejoiced as their hero, bloodied but triumphant, stood over the fallen Beast. Finally, he gained the admiration he craved! As the bravest of the villagers marveled at the monster's carcass, gasps of disbelief resounded! The Beast's form, no longer held by the curse that shaped it, shifted and transformed, revealing the maimed but recognizable face of the Mayor himself! No one knew what curse befell him, but they were sure of two things: his wife, the Sorceress, was to blame, and surely, the Noble was a hero, worthy of presiding over the land.\nShe was soon found, hiding in the Dark Woods, and exiled in shame. He reigned for long years, a just and brave man, beloved by his subjects."
  },
  {
   "idx": 1168,
   "key": "finale.W.recruit.6.desc.nowounds",
-  "en": "It's strangely calm; gone is its bloodlust from recent days.",
-  "fr": "Elle est étrangement calme ; sa récente soif de sang a disparu."
+  "en": "It's strangely calm; gone is its bloodlust from recent days."
  },
  {
   "idx": 1169,
   "key": "hint.vague.recruit.1",
-  "en": "The Innkeeper knows many people around here. He can certainly tell you more!",
-  "fr": "L'aubergiste connait de nombreuses personnes dans les environs. Il peut sans doute vous en dire plus !"
+  "en": "The Innkeeper knows many people around here. He can certainly tell you more!"
  },
  {
   "idx": 1170,
   "key": "hint.vague.recruit.2",
-  "en": "The Priest will know more than I do.",
-  "fr": "Le prêtre en saura plus que moi."
+  "en": "The Priest will know more than I do."
  },
  {
   "idx": 1171,
   "key": "hint.vague.recruit.3",
-  "en": "Ask the Fortuneteller. She knows many things.",
-  "fr": "Demandez à la diseuse de bonne aventure. Elle sait bien des choses."
+  "en": "Ask the Fortuneteller. She knows many things."
  },
  {
   "idx": 1172,
   "key": "finale.N.Silver.desc.4.emerge",
-  "en": "The Beast slowly emerges from between the huts.",
-  "fr": "La Bête sort lentement d'entre les huttes."
+  "en": "The Beast slowly emerges from between the huts."
  },
  {
   "idx": 1173,
   "key": "poi.tree.nest",
-  "en": "What a bounty the nest contains! Trinkets and baubles, stolen from God knows where, some seemingly of considerable worth! \"Here,\" says the Girl after searching through them. She hands you a ring.",
-  "fr": "Que de richesses dans ce nid ! Des colifichets et autres babioles, volés Dieu sait où, dont certains semblent avoir une grande valeur ! « Tiens, » dit la fille, en vous tendant un anneau pris dans le butin."
+  "en": "What a bounty the nest contains! Trinkets and baubles, stolen from God knows where, some seemingly of considerable worth! \"Here,\" says the Girl after searching through them. She hands you a ring."
  },
  {
   "idx": 1174,
   "key": "finale.W.recruit.6.gaze",
-  "en": "The Beast's gaze meets yours.",
-  "fr": "Le regard de la Bête croise le vôtre."
+  "en": "The Beast's gaze meets yours."
  },
  {
   "idx": 1175,
   "key": "finale.N.Recruit.2.weapon",
-  "en": "The most experienced hunter is soon chosen from among the militia. The weapon changes hands, and morale rises.",
-  "fr": "Le chasseur le plus expérimenté est rapidement sélectionné parmi la milice. L'arme change de mains, et le moral s'améliore."
+  "en": "The most experienced hunter is soon chosen from among the militia. The weapon changes hands, and morale rises."
  },
  {
   "idx": 1176,
   "key": "finale.W.Ritual.6.together",
-  "en": "Together, you descend back to the town awaiting its Mayor. And what a tale he has to tell!",
-  "fr": "Ensemble, vous redescendez vers la ville qui attend son maire. Et quelle histoire à raconter !"
+  "en": "Together, you descend back to the town awaiting its Mayor. And what a tale he has to tell!"
  },
  {
   "idx": 1177,
   "key": "finale.W.recruit.2.win",
-  "en": "He finds himself, much to his own surprise, speaking words of forgiveness. The Stones echo his words as he presents the Beast as a victim to be pitied, not an enemy. The townsfolk, despite being visibly unnerved by the strange happenings, nod in agreement.",
-  "fr": "À sa grande surprise, il se retrouve à prononcer les paroles de pardon. Les Pierres font écho à ses mots lorsqu'il présente la Bête comme une victime qui doit être prise en pitié, et non comme un ennemi. Les citadins, visiblement troublés par toutes ces étrangetés, acquiescent pourtant en silence."
+  "en": "He finds himself, much to his own surprise, speaking words of forgiveness. The Stones echo his words as he presents the Beast as a victim to be pitied, not an enemy. The townsfolk, despite being visibly unnerved by the strange happenings, nod in agreement."
  },
  {
   "idx": 1178,
   "key": "poi.fortuneteller.desc.inner",
-  "en": "A quieter part of the camp. The Fortuneteller's wagon is treated with reverence. By the entrance, a few older women are performing a ceremony of some sort, blowing smoke over a talisman you don't recognize. One gives you a toothless smile as you enter the wagon. \"I feel I can help you,\" says the Fortuneteller, \"but you must tell me what you need.\"",
-  "fr": "Une partie plus calme du camp. Le chariot de la diseuse de bonne aventure est traité avec énormément de respect. Au niveau de l'entrée, une vieille femme est en train d'effectuer une sorte de cérémonie, soufflant de la fumée sur un talisman que vous ne reconnaissez pas. On vous adresse un sourire édenté au moment où vous entrez dans le chariot. « Je sens que je peux vous aider, » commence la diseuse de bonne aventure, « mais vous devez me dire ce dont vous avez besoin. »"
+  "en": "A quieter part of the camp. The Fortuneteller's wagon is treated with reverence. By the entrance, a few older women are performing a ceremony of some sort, blowing smoke over a talisman you don't recognize. One gives you a toothless smile as you enter the wagon. \"I feel I can help you,\" says the Fortuneteller, \"but you must tell me what you need.\""
  },
  {
   "idx": 1179,
   "key": "poi.mausoleum.desc.inner",
-  "en": "You approach the Mausoleum, noticing old but still visible footprints in the snow. Someone must have been here recently. Time has not been kind to the structure, leaving the stones crumbling and the entrance wide open. The interior was robbed and desecrated long ago; the cover of the sarcophagus is broken and cast aside. But a few forgotten coins glitter among the bones. Yet, you have a strange feeling there must be more to this place.",
-  "fr": "Vous approchez du mausolée et distinguez des traces anciennes, mais toujours visibles, dans la neige. Quelqu'un a dû venir ici récemment. Le temps n'a pas eu pitié de l'édifice, dont les pierres s'effondrent et dont l'entrée est grande ouverte. L'intérieur a été pillé et sa sacralité souillée il y a longtemps, bien sûr le couvercle du sarcophage est brisé et repoussé sur le côté. Mais quelques pièces oubliées scintillent au milieu des os. Vous avez pourtant le sentiment que cet endroit renferme autre chose."
+  "en": "You approach the Mausoleum, noticing old but still visible footprints in the snow. Someone must have been here recently. Time has not been kind to the structure, leaving the stones crumbling and the entrance wide open. The interior was robbed and desecrated long ago; the cover of the sarcophagus is broken and cast aside. But a few forgotten coins glitter among the bones. Yet, you have a strange feeling there must be more to this place."
  },
  {
   "idx": 1180,
   "key": "Dialog.Confirmation.NoButtonText_1",
-  "en": "Pull hard.",
-  "fr": "Tirer fort."
+  "en": "Pull hard."
  },
  {
   "idx": 1181,
   "key": "Dialog.Confirmation.NoButtonText_2",
-  "en": "Break it down.",
-  "fr": "La forcer."
+  "en": "Break it down."
  },
  {
   "idx": 1182,
   "key": "Dialog.Confirmation.NoButtonText_3",
-  "en": "With your bare hands!",
-  "fr": "À mains nues !"
+  "en": "With your bare hands!"
  },
  {
   "idx": 1183,
   "key": "Dialog.Confirmation.NoButtonText_4",
-  "en": "Lead it away.",
-  "fr": "L'éloigner."
+  "en": "Lead it away."
  },
  {
   "idx": 1184,
   "key": "Dialog.Confirmation.NoButtonText_5",
-  "en": "With soft words and patience.",
-  "fr": "Par la patience et de douces paroles."
+  "en": "With soft words and patience."
  },
  {
   "idx": 1185,
   "key": "Dialog.Confirmation.NoButtonText_6",
-  "en": "No.",
-  "fr": "Non."
+  "en": "No."
  },
  {
   "idx": 1186,
   "key": "Dialog.Confirmation.NoButtonText_7",
-  "en": "Sneak up on it.",
-  "fr": "S'approcher furtivement."
+  "en": "Sneak up on it."
  },
  {
   "idx": 1187,
   "key": "Dialog.Confirmation.NoButtonText_8",
-  "en": "Pray.",
-  "fr": "Prier."
+  "en": "Pray."
  },
  {
   "idx": 1188,
   "key": "Dialog.Confirmation.NoButtonText_9",
-  "en": "Improvise.",
-  "fr": "Improviser."
+  "en": "Improvise."
  },
  {
   "idx": 1189,
   "key": "finale.H.Ritual.1.body",
-  "en": "Its form is half bestial, to be further shaped into what it was meant to be. The Sorceress has taught you well. You speak the dark words of the spell without hesitation.",
-  "fr": "Son apparence est à moitié bestiale, afin de continuer d'être façonnée jusqu'à la forme prévue. L'ensorceleuse vous a appris tout ce dont vous aviez besoin. Vous prononcez les sombres paroles du sort sans aucune hésitation."
+  "en": "Its form is half bestial, to be further shaped into what it was meant to be. The Sorceress has taught you well. You speak the dark words of the spell without hesitation."
  },
  {
   "idx": 1190,
   "key": "finale.H.Silver.2.sigils",
-  "en": "She marks bloody sigils on the snow around her, whispering her dark words.",
-  "fr": "Avec du sang, elle trace des sceaux autour d'elle dans la neige, tout en murmurant ses ténébreuses formules."
+  "en": "She marks bloody sigils on the snow around her, whispering her dark words."
  },
  {
   "idx": 1191,
   "key": "finale.N.Silver.desc.6.fromfail",
-  "en": "There it is. The final pursuit is short, and you soon see your quarry again.",
-  "fr": "La voilà. L'ultime poursuite est brève, et vous retrouvez rapidement votre proie."
+  "en": "There it is. The final pursuit is short, and you soon see your quarry again."
  },
  {
   "idx": 1192,
   "key": "finale.H.Ritual.5.Witch",
-  "en": "\"You've done well, friend,\" you hear, as the one called the Sorceress emerges from the darkness. Hiding in the Woods for so many days has left its mark on her, but she's unharmed, and a proud smile adorns her face. \"You succeeded where I failed, and soon I will finally live free from that man's cruelty!\"\nYou smile as well. It's almost done now.",
-  "fr": "« Vous avez bien agi, mon amie, » entendez vous, alors que celle que l'on appelle l'ensorceleuse émerge des ténèbres. Ces derniers jours passés à se cacher dans les bois lui ont laissé des marques, mais elle est sauve et arbore un sourire d'une lumineuse fierté. « Vous avez réussi là où j'ai échoué, et bientôt je pourrai enfin vivre libérée de la cruauté de cet homme ! »\nVous souriez également. C'est presque fini."
+  "en": "\"You've done well, friend,\" you hear, as the one called the Sorceress emerges from the darkness. Hiding in the Woods for so many days has left its mark on her, but she's unharmed, and a proud smile adorns her face. \"You succeeded where I failed, and soon I will finally live free from that man's cruelty!\"\nYou smile as well. It's almost done now."
  },
  {
   "idx": 1193,
   "key": "finale.H.Ritual.2.bothdone",
-  "en": "A curse cast on both the body and the soul. Your work is reaching its conclusion.",
-  "fr": "Une malédiction lancée à la fois sur le corps et sur l'âme. Votre œuvre approche de sa conclusion."
+  "en": "A curse cast on both the body and the soul. Your work is reaching its conclusion."
  },
  {
   "idx": 1194,
   "key": "gain.coin.1",
-  "en": "[tech]Gain 1 [[i:coin]].[/tech]",
-  "fr": "[tech]Gagnez 1 [[i:coin]].[/tech]"
+  "en": "[tech]Gain 1 [[i:coin]].[/tech]"
  },
  {
   "idx": 1195,
   "key": "gain.coin.2",
-  "en": "[tech]Gain 2 [[i:coin]].[/tech]",
-  "fr": "[tech]Gagnez 2 [[i:coin]].[/tech]"
+  "en": "[tech]Gain 2 [[i:coin]].[/tech]"
  },
  {
   "idx": 1196,
   "key": "gain.coin.3",
-  "en": "[tech]Gain 3 [[i:coin]].[/tech]",
-  "fr": "[tech]Gagnez 3 [[i:coin]].[/tech]"
+  "en": "[tech]Gain 3 [[i:coin]].[/tech]"
  },
  {
   "idx": 1197,
   "key": "gain.coin.4",
-  "en": "[tech]Gain 4 [[i:coin]].[/tech]",
-  "fr": "[tech]Gagnez 4 [[i:coin]].[/tech]"
+  "en": "[tech]Gain 4 [[i:coin]].[/tech]"
  },
  {
   "idx": 1206,
   "key": "finale.N.Recruit.4.howl",
-  "en": "The accursed howl resounds, close by. Something moves in the darkness and disappears again. The air smells of blood.",
-  "fr": "Le hurlement maudit résonne, tout proche. Quelque chose se déplace dans l'obscurité avant de disparaître à nouveau. L'air est imprégné de l'odeur du sang."
+  "en": "The accursed howl resounds, close by. Something moves in the darkness and disappears again. The air smells of blood."
  },
  {
   "idx": 1209,
   "key": "poi.king.desc.inner",
-  "en": "Bonfires illuminate the meadow. Music and laughter is heard in the cold wind. Sitting on a heavy chair, surrounded by dancers and musicians, you notice a handsome man with long dark hair. He claps and laughs as you come closer. It must be the Romani King!",
-  "fr": "Un feu de joie illumine la clairière. Le vent glacial porte musique et rires. Assis sur une lourde chaise, entouré par des danseurs et des musiciens, vous remarquez un homme à fière allure, portant de longs cheveux noirs. Il applaudit et se met à rire à votre approche. C'est sans aucun doute le Roi tzigane !"
+  "en": "Bonfires illuminate the meadow. Music and laughter is heard in the cold wind. Sitting on a heavy chair, surrounded by dancers and musicians, you notice a handsome man with long dark hair. He claps and laughs as you come closer. It must be the Romani King!"
  },
  {
   "idx": 1210,
   "key": "finale.H.Ritual.2.mask",
-  "en": "The Mask, an inhuman visage.",
-  "fr": "Le Masque, un visage inhumain."
+  "en": "The Mask, an inhuman visage."
  },
  {
   "idx": 1211,
   "key": "PoI.Name_10",
-  "en": "Manor",
-  "fr": "Manoir"
+  "en": "Manor"
  },
  {
   "idx": 1212,
   "key": "PoI.Name_11",
-  "en": "Hanging Tree",
-  "fr": "Arbre du pendu"
+  "en": "Hanging Tree"
  },
  {
   "idx": 1213,
   "key": "PoI.Name_12",
-  "en": "Crossroads",
-  "fr": "Croisée des chemins"
+  "en": "Crossroads"
  },
  {
   "idx": 1214,
   "key": "PoI.Name_13",
-  "en": "Mayor's House",
-  "fr": "Maison du maire"
+  "en": "Mayor's House"
  },
  {
   "idx": 1215,
   "key": "PoI.Name_14",
-  "en": "Smith",
-  "fr": "Forgeron"
+  "en": "Smith"
  },
  {
   "idx": 1216,
   "key": "PoI.Name_20",
-  "en": "Old Pathfinder",
-  "fr": "Vieil explorateur"
+  "en": "Old Pathfinder"
  },
  {
   "idx": 1217,
   "key": "PoI.Name_15",
-  "en": "Inn",
-  "fr": "Auberge"
+  "en": "Inn"
  },
  {
   "idx": 1218,
   "key": "PoI.Name_16",
-  "en": "Church",
-  "fr": "Église"
+  "en": "Church"
  },
  {
   "idx": 1219,
   "key": "PoI.Name_21",
-  "en": "Dark Woods",
-  "fr": "Bois sombres"
+  "en": "Dark Woods"
  },
  {
   "idx": 1220,
   "key": "PoI.Name_22",
-  "en": "Romani Camp",
-  "fr": "Camp des Tziganes"
+  "en": "Romani Camp"
  },
  {
   "idx": 1221,
   "key": "PoI.Name_17",
-  "en": "Town Hall",
-  "fr": "Mairie"
+  "en": "Town Hall"
  },
  {
   "idx": 1222,
   "key": "PoI.Name_23",
-  "en": "King's Wagon",
-  "fr": "Chariot du Roi"
+  "en": "King's Wagon"
  },
  {
   "idx": 1223,
   "key": "PoI.Name_24",
-  "en": "Wolf Lair",
-  "fr": "Antre de loups"
+  "en": "Wolf Lair"
  },
  {
   "idx": 1224,
   "key": "PoI.Name_19",
-  "en": "Standing Stones",
-  "fr": "Pierres dressées"
+  "en": "Standing Stones"
  },
  {
   "idx": 1225,
   "key": "PoI.Name_25",
-  "en": "Broken Cart",
-  "fr": "Chariot brisé"
+  "en": "Broken Cart"
  },
  {
   "idx": 1226,
   "key": "PoI.Name_30",
-  "en": "FINALE",
-  "fr": "DÉNOUEMENT"
+  "en": "FINALE"
  },
  {
   "idx": 1227,
   "key": "PoI.Name_26",
-  "en": "Lost Monk",
-  "fr": "Moine perdu"
+  "en": "Lost Monk"
  },
  {
   "idx": 1228,
   "key": "PoI.Name_31",
-  "en": "FINALE",
-  "fr": "DÉNOUEMENT"
+  "en": "FINALE"
  },
  {
   "idx": 1229,
   "key": "PoI.Name_27",
-  "en": "Beast",
-  "fr": "Bête"
+  "en": "Beast"
  },
  {
   "idx": 1230,
   "key": "PoI.Name_32",
-  "en": "FINALE",
-  "fr": "DÉNOUEMENT"
+  "en": "FINALE"
  },
  {
   "idx": 1231,
   "key": "PoI.Name_28",
-  "en": "FINALE",
-  "fr": "DÉNOUEMENT"
+  "en": "FINALE"
  },
  {
   "idx": 1232,
   "key": "PoI.Name_33",
-  "en": "FINALE",
-  "fr": "DÉNOUEMENT"
+  "en": "FINALE"
  },
  {
   "idx": 1233,
   "key": "PoI.Name_34",
-  "en": "FINALE THING",
-  "fr": "CHOSES FINALES"
+  "en": "FINALE THING"
  },
  {
   "idx": 1234,
   "key": "PoI.Name_29",
-  "en": "FINALE",
-  "fr": "DÉNOUEMENT"
+  "en": "FINALE"
  },
  {
   "idx": 1235,
   "key": "poi.king.donethis",
-  "en": "But you've already done that!",
-  "fr": "Mais vous avez déjà fait ça !"
+  "en": "But you've already done that!"
  },
  {
   "idx": 1236,
   "key": "finale.H.ritual.6.joy",
-  "en": "It is done! By all gods and demons, it's finally done!\nLong have you watched your friend and mentor suffer by the side of this man, who no one else saw for the brute he was. The punishment is just. He got what he deserved.",
-  "fr": "C'est fini ! Par tous les dieux et les démons, c'est enfin terminé !\nCela fait longtemps que vous êtes témoin de la souffrance subie par votre amie et mentor aux côtés de cet homme dont personne n'avait remarqué – ou voulu voir – à quel point il était brutal. Le châtiment est juste. Il a eu ce qu'il méritait."
+  "en": "It is done! By all gods and demons, it's finally done!\nLong have you watched your friend and mentor suffer by the side of this man, who no one else saw for the brute he was. The punishment is just. He got what he deserved."
  },
  {
   "idx": 1237,
   "key": "finale.W.recruit.2.howl",
-  "en": "The wind carries a painful howl, as if in response.",
-  "fr": "Le vent relaie un hurlement de douleur, comme pour vous répondre."
+  "en": "The wind carries a painful howl, as if in response."
  },
  {
   "idx": 1238,
   "key": "a.basic.setup",
-  "en": "[tech]Standard setup:\nTake 1 [[i:coin]], exhaust all your [[i:effort_die]].\n\n\nCharacter bonus:[/tech]",
-  "fr": "[tech]Mise en place standard :\n Prenez 1 [[i:coin]], épuisez tous vos [[i:effort_die]].\n \n \n Bonus personnage :[/tech]"
+  "en": "[tech]Standard setup:\nTake 1 [[i:coin]], exhaust all your [[i:effort_die]].\n\n\nCharacter bonus:[/tech]"
  },
  {
   "idx": 1239,
   "key": "ending.H.win",
-  "en": "The Beast was no more. The townsfolk never learned its final fate, for the Huntsman was discreet and never spoke a word about those strange events. Some suspected his role in ridding the town of the monster, for how else would he deserve the praise he received from the Mayor's wife, miraculously returned?\nThe Mayor himself was never seen again, but he was soon forgotten. One more victim of the Beast. His widow governed in his stead and proved herself effective and just. Under the Huntsman's watchful eye, men's distrust for her faded, despite the rumors of the sorceries she practiced.",
-  "fr": "La Bête n'était plus. Les citadins n'ont jamais su ce qu'il en était advenu car le Chasseur était un homme discret, et n'a jamais parlé de ces événements étranges. Certains sont convaincus qu'il a participé à la disparition du monstre, car pour quelle autre raison aurait-il reçu de tels éloges de la femme du maire, miraculeusement réapparue ?\nLe maire n'est quant à lui jamais revenu, et fut rapidement oublié. Une victime de plus à mettre au compte de la Bête. Sa veuve dirigea à sa place et s'avéra aussi efficace que juste. Sous l'œil vigilant du Chasseur, les hommes oublièrent toute la méfiance qu'ils avaient pour elle et les rumeurs sur ses pratiques occultes."
+  "en": "The Beast was no more. The townsfolk never learned its final fate, for the Huntsman was discreet and never spoke a word about those strange events. Some suspected his role in ridding the town of the monster, for how else would he deserve the praise he received from the Mayor's wife, miraculously returned?\nThe Mayor himself was never seen again, but he was soon forgotten. One more victim of the Beast. His widow governed in his stead and proved herself effective and just. Under the Huntsman's watchful eye, men's distrust for her faded, despite the rumors of the sorceries she practiced."
  },
  {
   "idx": 1240,
   "key": "poi.crossroads.priest",
-  "en": "The Priest stands by the Crossroads, distraught. He approaches you as you come.",
-  "fr": "La prêtre se trouve à la Croisée des chemins, désemparé. Il s'approche de vous à votre arrivée."
+  "en": "The Priest stands by the Crossroads, distraught. He approaches you as you come."
  },
  {
   "idx": 1241,
   "key": "finale.N.Recruit.1.pray.priest",
-  "en": "The Priest leads you all in prayer.",
-  "fr": "Le Prêtre mène votre prière."
+  "en": "The Priest leads you all in prayer."
  },
  {
   "idx": 1245,
   "key": "Action.SetPoIDialogDescription.Description_13",
-  "en": "\"It must end soon, friend,\" you hear, just as you enter the forest's shadow. The Sorceress - the Mayor's wife and your mistress - sits on a fallen log, disheveled but otherwise unharmed. \"No more hiding. The Beast must die.\"",
-  "fr": "« Tout ceci doit prendre fin rapidement, mon ami, » entendez-vous juste au moment où vous pénétrez dans les ombres de la forêt. L'ensorceleuse – la femme du maire et votre patronne – est assise sur une bûche, les cheveux en bataille, mais indemne. « Il n'est plus temps de se cacher. La Bête doit mourir. »"
+  "en": "\"It must end soon, friend,\" you hear, just as you enter the forest's shadow. The Sorceress - the Mayor's wife and your mistress - sits on a fallen log, disheveled but otherwise unharmed. \"No more hiding. The Beast must die.\""
  },
  {
   "idx": 1246,
   "key": "Action.SetPoIDialogDescription.Description_14",
-  "en": "\"There's a bond between us,\" she explains, \"between me and this… monster. We must find it soon, and I will need your help.\" She looks around. \"I need ingredients for a spell.\"",
-  "fr": "« Il y a un lien entre nous, » explique-t-elle, « entre moi et ce… monstre. Nous devons le trouver rapidement, et j'aurai besoin de votre aide. » Elle jette un regard alentour. « J'ai besoin d'ingrédients pour un sort. »"
+  "en": "\"There's a bond between us,\" she explains, \"between me and this… monster. We must find it soon, and I will need your help.\" She looks around. \"I need ingredients for a spell.\""
  }
 ]

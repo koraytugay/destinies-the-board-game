@@ -2,421 +2,351 @@
  {
   "idx": 1710,
   "key": "Dialog.Text_44",
-  "en": "Ask him what he's doing alone in the wilderness.",
-  "fr": "Lui demander ce qu'il fait tout seul dans la nature."
+  "en": "Ask him what he's doing alone in the wilderness."
  },
  {
   "idx": 1711,
   "key": "Dialog.Text_45",
-  "en": "Ask the Monk about your destiny.",
-  "fr": "Interroger le moine sur votre destinée."
+  "en": "Ask the Monk about your destiny."
  },
  {
   "idx": 1712,
   "key": "Dialog.Text_50",
-  "en": "Search the cart for lost valuables.",
-  "fr": "Fouiller le chariot à la recherche d'objets de valeur."
+  "en": "Search the cart for lost valuables."
  },
  {
   "idx": 1713,
   "key": "finale.W.recruit.2.correct",
-  "en": "As it should be.",
-  "fr": "Comme il se doit."
+  "en": "As it should be."
  },
  {
   "idx": 1714,
   "key": "Dialog.Text_46",
-  "en": "Search for a good stick.",
-  "fr": "Chercher un bon bâton."
+  "en": "Search for a good stick."
  },
  {
   "idx": 1715,
   "key": "Dialog.Text_51",
-  "en": "Run!",
-  "fr": "Courir !"
+  "en": "Run!"
  },
  {
   "idx": 1716,
   "key": "Dialog.Text_52",
-  "en": "Time to track down the Beast.",
-  "fr": "Il est temps de traquer la Bête."
+  "en": "Time to track down the Beast."
  },
  {
   "idx": 1717,
   "key": "finale.N.Recruit.2.weapon.fail",
-  "en": "Are there not enough weapons for all? Everyone armed themselves as best they could, but now, their confidence crumbles…",
-  "fr": "N'y a-t-il pas assez d'armes pour tout le monde ? Chacun s'est équipé du mieux qu'il pouvait, mais maintenant, leur confiance s'effrite…"
+  "en": "Are there not enough weapons for all? Everyone armed themselves as best they could, but now, their confidence crumbles…"
  },
  {
   "idx": 1718,
   "key": "Dialog.Text_47",
-  "en": "Help him brave the snow.",
-  "fr": "L'aider à affronter la neige."
+  "en": "Help him brave the snow."
  },
  {
   "idx": 1719,
   "key": "Dialog.Text_48",
-  "en": "Catch the crow.",
-  "fr": "Attraper le corbeau."
+  "en": "Catch the crow."
  },
  {
   "idx": 1720,
   "key": "Dialog.Text_53",
-  "en": "You can't leave without a blessing.",
-  "fr": "Vous ne pouvez pas partir sans bénédiction."
+  "en": "You can't leave without a blessing."
  },
  {
   "idx": 1721,
   "key": "Dialog.Text_54",
-  "en": "Set a trap.",
-  "fr": "Poser un piège."
+  "en": "Set a trap."
  },
  {
   "idx": 1722,
   "key": "finale.N.Silver.2.settrap",
-  "en": "You set your trap; it's too weak to stop a monster of this size, but maybe it's strong enough to slow it down.",
-  "fr": "Vous préparez votre piège. Il n'est pas assez résistant pour un monstre de cette taille, mais peut-être suffisamment pour le ralentir."
+  "en": "You set your trap; it's too weak to stop a monster of this size, but maybe it's strong enough to slow it down."
  },
  {
   "idx": 1723,
   "key": "Dialog.Text_49",
-  "en": "Take a look at the tracks.",
-  "fr": "Observer les traces."
+  "en": "Take a look at the tracks."
  },
  {
   "idx": 1724,
   "key": "Dialog.Text_55",
-  "en": "Follow the tracks.",
-  "fr": "Suivre les traces."
+  "en": "Follow the tracks."
  },
  {
   "idx": 1725,
   "key": "Dialog.Text_60",
-  "en": "Pursue it!",
-  "fr": "La poursuivre !"
+  "en": "Pursue it!"
  },
  {
   "idx": 1726,
   "key": "Dialog.Text_56",
-  "en": "Call out to the Beast.",
-  "fr": "Appeler la Bête."
+  "en": "Call out to the Beast."
  },
  {
   "idx": 1727,
   "key": "Dialog.Text_61",
-  "en": "Throw your spear!",
-  "fr": "Jetez votre lance !"
+  "en": "Throw your spear!"
  },
  {
   "idx": 1728,
   "key": "Dialog.Text_62",
-  "en": "End this. With joy.",
-  "fr": "Y mettre fin. Avec allégresse."
+  "en": "End this. With joy."
  },
  {
   "idx": 1729,
   "key": "Dialog.Text_57",
-  "en": "Lure it with blood.",
-  "fr": "L'attirer avec du sang."
+  "en": "Lure it with blood."
  },
  {
   "idx": 1730,
   "key": "Dialog.Text_63",
-  "en": "End this. With pity.",
-  "fr": "Y mettre fin. Avec pitié."
+  "en": "End this. With pity."
  },
  {
   "idx": 1731,
   "key": "Dialog.Text_58",
-  "en": "Be careful. Concentrate on defense.",
-  "fr": "Rester sur vos gardes. Vous concentrer sur la défense."
+  "en": "Be careful. Concentrate on defense."
  },
  {
   "idx": 1732,
   "key": "Dialog.Text_59",
-  "en": "This is your moment of glory. Attack!",
-  "fr": "C'est votre heure de gloire. Attaquer !"
+  "en": "This is your moment of glory. Attack!"
  },
  {
   "idx": 1733,
   "key": "Dialog.Text_64",
-  "en": "Promise to protect her.",
-  "fr": "Jurer de la protéger."
+  "en": "Promise to protect her."
  },
  {
   "idx": 1734,
   "key": "Dialog.Text_65",
-  "en": "Track down the Beast.",
-  "fr": "Traquer la Bête."
+  "en": "Track down the Beast."
  },
  {
   "idx": 1735,
   "key": "Dialog.Text_70",
-  "en": "Call upon the Beast's curse!",
-  "fr": "Faire appel à la malédiction de la Bête !"
+  "en": "Call upon the Beast's curse!"
  },
  {
   "idx": 1736,
   "key": "Dialog.Text_71",
-  "en": "Fight the Beast!",
-  "fr": "Combattre la Bête !"
+  "en": "Fight the Beast!"
  },
  {
   "idx": 1737,
   "key": "Dialog.Text_66",
-  "en": "Give her herbs.",
-  "fr": "Lui donner les herbes."
+  "en": "Give her herbs."
  },
  {
   "idx": 1738,
   "key": "Dialog.Text_67",
-  "en": "Give her your blood.",
-  "fr": "Lui donner votre sang."
+  "en": "Give her your blood."
  },
  {
   "idx": 1739,
   "key": "Dialog.Text_72",
-  "en": "Get its attention!",
-  "fr": "Attirer son attention !"
+  "en": "Get its attention!"
  },
  {
   "idx": 1740,
   "key": "Dialog.Text_68",
-  "en": "Convince the Sorceress to call the Beast's name.",
-  "fr": "Convaincre l'ensorceleuse de prononcer le nom de la Bête."
+  "en": "Convince the Sorceress to call the Beast's name."
  },
  {
   "idx": 1741,
   "key": "Dialog.Text_73",
-  "en": "Stab it in the back!",
-  "fr": "La frapper dans le dos !"
+  "en": "Stab it in the back!"
  },
  {
   "idx": 1742,
   "key": "Dialog.Text_74",
-  "en": "Long have you waited to do this…",
-  "fr": "Cela fait bien longtemps que vous attendez de le faire…"
+  "en": "Long have you waited to do this…"
  },
  {
   "idx": 1743,
   "key": "Dialog.Text_69",
-  "en": "Lure the Beast with some bait.",
-  "fr": "Attirer la Bête avec un appât."
+  "en": "Lure the Beast with some bait."
  },
  {
   "idx": 1744,
   "key": "Dialog.Text_80",
-  "en": "Join their celebrations.",
-  "fr": "Se joindre à leurs festivités."
+  "en": "Join their celebrations."
  },
  {
   "idx": 1745,
   "key": "Dialog.Text_75",
-  "en": "It brings no joy. But it must be done.",
-  "fr": "Il n'y a aucune joie à en tirer. Mais cela doit être fait."
+  "en": "It brings no joy. But it must be done."
  },
  {
   "idx": 1746,
   "key": "Dialog.Text_81",
-  "en": "Challenge the King in arm wrestling.",
-  "fr": "Défier le Roi au bras de fer."
+  "en": "Challenge the King in arm wrestling."
  },
  {
   "idx": 1747,
   "key": "Dialog.Text_76",
-  "en": "Search the den.",
-  "fr": "Fouiller l'antre."
+  "en": "Search the den."
  },
  {
   "idx": 1748,
   "key": "Dialog.Text_77",
-  "en": "Destroy the den.",
-  "fr": "Détruire l'antre."
+  "en": "Destroy the den."
  },
  {
   "idx": 1749,
   "key": "Dialog.Text_82",
-  "en": "Ask for his help.",
-  "fr": "Demander son aide."
+  "en": "Ask for his help."
  },
  {
   "idx": 1750,
   "key": "Dialog.Text_78",
-  "en": "Set a trap.",
-  "fr": "Poser un piège."
+  "en": "Set a trap."
  },
  {
   "idx": 1751,
   "key": "Dialog.Text_83",
-  "en": "Meet the Beast's gaze.",
-  "fr": "Croiser le regard de la Bête."
+  "en": "Meet the Beast's gaze."
  },
  {
   "idx": 1752,
   "key": "Dialog.Text_84",
-  "en": "Run.",
-  "fr": "Courir."
+  "en": "Run."
  },
  {
   "idx": 1753,
   "key": "Dialog.Text_90",
-  "en": "A reward for the first to land a blow! (4 [[i:coin]].)",
-  "fr": "Une récompense pour celui qui porte le premier coup ! (4 [[i:coin]].)"
+  "en": "A reward for the first to land a blow! (4 [[i:coin]].)"
  },
  {
   "idx": 1754,
   "key": "Dialog.Text_85",
-  "en": "Give a living sacrifice for the Beast to devour.",
-  "fr": "Offrir un sacrifice vivant à l'appétit de la Bête."
+  "en": "Give a living sacrifice for the Beast to devour."
  },
  {
   "idx": 1755,
   "key": "Dialog.Text_86",
-  "en": "Prove you've killed the wolves.",
-  "fr": "Fournir la preuve que vous avez tué les loups."
+  "en": "Prove you've killed the wolves."
  },
  {
   "idx": 1756,
   "key": "Dialog.Text_91",
-  "en": "Glory for all of us!",
-  "fr": "Gloire sur nous tous !"
+  "en": "Glory for all of us!"
  },
  {
   "idx": 1757,
   "key": "finale.H.Silver.4.blade",
-  "en": "The silver blade sinks into the Beast's heart. With an unnervingly human gasp, the monster falls to its knees, baring its fangs in a last desperate attempt, but too weak to attack again.",
-  "fr": "La lame en argent plonge dans le cœur de la Bête. Dans un souffle étrangement humain, le monstre tombe à genoux, agitant les crocs dans une tentative désespérée, mais bien trop faible pour porter une nouvelle attaque."
+  "en": "The silver blade sinks into the Beast's heart. With an unnervingly human gasp, the monster falls to its knees, baring its fangs in a last desperate attempt, but too weak to attack again."
  },
  {
   "idx": 1758,
   "key": "Dialog.Text_92",
-  "en": "The light will give them courage.",
-  "fr": "La lumière leur donnera du courage."
+  "en": "The light will give them courage."
  },
  {
   "idx": 1759,
   "key": "Dialog.Text_87",
-  "en": "You must pray first.",
-  "fr": "Vous devez d'abord prier."
+  "en": "You must pray first."
  },
  {
   "idx": 1760,
   "key": "Dialog.Text_88",
-  "en": "Set out. The hunt awaits.",
-  "fr": "Se mettre en route. La grande battue attend."
+  "en": "Set out. The hunt awaits."
  },
  {
   "idx": 1761,
   "key": "Dialog.Text_93",
-  "en": "You will prevail, you swear on your honor.",
-  "fr": "Vous allez triompher, vous le jurez sur votre honneur."
+  "en": "You will prevail, you swear on your honor."
  },
  {
   "idx": 1762,
   "key": "Dialog.Text_89",
-  "en": "A fine weapon for the best hunter!",
-  "fr": "Une excellente arme pour le meilleur chasseur !"
+  "en": "A fine weapon for the best hunter!"
  },
  {
   "idx": 1763,
   "key": "Dialog.Text_94",
-  "en": "Prepare barricades.",
-  "fr": "Préparer les barricades."
+  "en": "Prepare barricades."
  },
  {
   "idx": 1764,
   "key": "Dialog.Text_95",
-  "en": "Prepare a trap.",
-  "fr": "Préparer un piège."
+  "en": "Prepare a trap."
  },
  {
   "idx": 1765,
   "key": "Dialog.Text_96",
-  "en": "Face the Beast!",
-  "fr": "Affronter la Bête !"
+  "en": "Face the Beast!"
  },
  {
   "idx": 1766,
   "key": "Dialog.Text_97",
-  "en": "Restore order!",
-  "fr": "Rétablir l'ordre !"
+  "en": "Restore order!"
  },
  {
   "idx": 1767,
   "key": "Dialog.Text_98",
-  "en": "Kill it. You deserve the final blow.",
-  "fr": "La tuer. Vous méritez de porter le coup fatal."
+  "en": "Kill it. You deserve the final blow."
  },
  {
   "idx": 1768,
   "key": "Dialog.Text_99",
-  "en": "Let the militia kill it. They earned it.",
-  "fr": "Laisser la milice la tuer. Ils l'ont bien mérité."
+  "en": "Let the militia kill it. They earned it."
  },
  {
   "idx": 1769,
   "key": "poi.church.desc.inner.bishop",
-  "en": "The Bishop has taken over and made the Church his own. So far, no one has earned his reward.",
-  "fr": "L'évêque a pris le pouvoir et s'est approprié l'église. Jusqu'à présent, personne n'a mérité la récompense qu'il a promise."
+  "en": "The Bishop has taken over and made the Church his own. So far, no one has earned his reward."
  },
  {
   "idx": 1770,
   "key": "finale.W.recruit.6.skin",
-  "en": "The Beast's form shrinks. Fur falls away, revealing human skin.",
-  "fr": "La forme de la Bête se rétrécit. La fourrure tombe, révélant une peau humaine."
+  "en": "The Beast's form shrinks. Fur falls away, revealing human skin."
  },
  {
   "idx": 1771,
   "key": "finale.N.Recruit.6.doctor",
-  "en": "The Doctor approaches the Beast, raising the spear.",
-  "fr": "Le médecin approche de la Bête en levant la lance."
+  "en": "The Doctor approaches the Beast, raising the spear."
  },
  {
   "idx": 1772,
   "key": "finale.H.Ritual.4.fire",
-  "en": "The flame burns bright, but the blackness quickly consumes it, feeding on the stolen warmth.",
-  "fr": "La flamme est vive, mais la noirceur la consume rapidement, se nourrissant de la chaleur volée."
+  "en": "The flame burns bright, but the blackness quickly consumes it, feeding on the stolen warmth."
  },
  {
   "idx": 1773,
   "key": "finale.N.Recruit.4.beast.perish",
-  "en": "It is but a beast, and like a beast it will perish. In its frenzy, it charges right into your trap.",
-  "fr": "Ce n'est qu'une bête, et comme toute autre bête, elle est mortelle et périra. Dans sa fureur, elle s'élance directement vers votre piège."
+  "en": "It is but a beast, and like a beast it will perish. In its frenzy, it charges right into your trap."
  },
  {
   "idx": 1774,
   "key": "finale.W.Ritual.1.break.win",
-  "en": "The dark magic you've consumed. The power of the stone keepers. Both intermingled into one arcane tempest you now hold in your body. Will it be enough to break the curse?",
-  "fr": "La magie noire dont vous vous êtes servie. Le pouvoir des gardiens de pierre. Tous deux mélangés dans une tempête arcanique au sein de votre corps. Sera-ce suffisant pour rompre la malédiction ?"
+  "en": "The dark magic you've consumed. The power of the stone keepers. Both intermingled into one arcane tempest you now hold in your body. Will it be enough to break the curse?"
  },
  {
   "idx": 1775,
   "key": "finale.W.recruit.5.confused.unity",
-  "en": "This is a moment of unity. The community is gathered together to forgive the one who, against his will, brought them fear and suffering.\nThe Stones whisper no more, as mortal voices take over. Soon, the curse will be broken.",
-  "fr": "C'est un moment d'union. La communauté est rassemblée pour accorder son pardon à celui qui, contre sa volonté, leur a apporté peur et souffrance.\nLes Pierres arrêtent de murmurer lorsque la voix des mortels prend le dessus. Bientôt, la malédiction sera brisée."
+  "en": "This is a moment of unity. The community is gathered together to forgive the one who, against his will, brought them fear and suffering.\nThe Stones whisper no more, as mortal voices take over. Soon, the curse will be broken."
  },
  {
   "idx": 1776,
   "key": "poi.king.agree.H",
-  "en": "\"I hope this gift will be of use to you. You're a brave man and your task is dangerous.\" He hands you an object wrapped in cloth.",
-  "fr": "« J'espère que ce présent vous sera utile. Vous êtes un homme brave et votre tâche est des plus dangereuses. » Il vous tend un objet enveloppé dans un tissu."
+  "en": "\"I hope this gift will be of use to you. You're a brave man and your task is dangerous.\" He hands you an object wrapped in cloth."
  },
  {
   "idx": 1777,
   "key": "poi.king.agree.N",
-  "en": "\"I will help in your hunt.\"",
-  "fr": "« Je vous aiderai dans votre traque. »"
+  "en": "\"I will help in your hunt.\""
  },
  {
   "idx": 1778,
   "key": "finale.W.recruit.4.dire",
-  "en": "You respond with an ancient prayer of dire power, not spoken aloud for ages. The old powers listen in their sleep.",
-  "fr": "Vous répondez par une ancienne prière très puissante qui n'a pas été prononcée depuis des siècles. Les anciens pouvoirs écoutent dans leur sommeil."
+  "en": "You respond with an ancient prayer of dire power, not spoken aloud for ages. The old powers listen in their sleep."
  },
  {
   "idx": 1779,
   "key": "poi.king.agree.W",
-  "en": "\"I will help with your spells.\"",
-  "fr": "« Je vous aiderai avec vos sortilèges. »"
+  "en": "\"I will help with your spells.\""
  }
 ]

@@ -2,229 +2,191 @@
  {
   "idx": 1026,
   "key": "Action.DisplayText.Text_657",
-  "en": "The Plowman laughs. \"There's fight in you! I like that, so I'll leave you be. But if you want to be rid of me, mind this: it's not yet my time! You cannot kill me in any way that matters!\"\n\n[[s:lose.dice.1]]",
-  "fr": "Le laboureur rit. « Il y a de la pugnacité en vous ! J'aime ça, donc je vais vous laisser tranquille. Mais si vous voulez vous débarrasser de moi, pensez à ceci : mon heure n'est pas encore arrivée ! Vous ne pouvez me tuer d'aucune façon qui ferait la différence ! »\n\n[[s:lose.dice.1]]"
+  "en": "The Plowman laughs. \"There's fight in you! I like that, so I'll leave you be. But if you want to be rid of me, mind this: it's not yet my time! You cannot kill me in any way that matters!\"\n\n[[s:lose.dice.1]]"
  },
  {
   "idx": 1027,
   "key": "Action.DisplayText.Text_712",
-  "en": "Amidst the blood and trampled snow, you recognize the tracks of the wolf pack. Judging by the tracks, the wolves are still nearby. You resolve to leave this place by a different path than the one they took.\n\n[[s:gain.intelligence.1]]",
-  "fr": "Au milieu du sang et de la neige piétinée, vous discernez les traces de la meute de loups. Elles indiquent clairement que les loups sont encore proches. Vous prenez la décision de quitter les lieux par un sentier différent de celui qu'ils ont emprunté.\n\n[[s:gain.intelligence.1]]"
+  "en": "Amidst the blood and trampled snow, you recognize the tracks of the wolf pack. Judging by the tracks, the wolves are still nearby. You resolve to leave this place by a different path than the one they took.\n\n[[s:gain.intelligence.1]]"
  },
  {
   "idx": 1028,
   "key": "Action.DisplayText.Text_707",
-  "en": "The Town Hall is hastily transformed into a field hospital. The victims are lucky a Doctor was passing through town!",
-  "fr": "La mairie est rapidement convertie en hôpital de campagne. Les victimes ont de la chance qu'un médecin soit arrivé en ville !"
+  "en": "The Town Hall is hastily transformed into a field hospital. The victims are lucky a Doctor was passing through town!"
  },
  {
   "idx": 1029,
   "key": "Action.DisplayText.Text_713",
-  "en": "Amidst the blood and trampled snow, you recognize the tracks of the wolf pack. This would be a dangerous place if the pack were still around.\n\n[[s:gain.intelligence.1]]",
-  "fr": "Au milieu du sang et de la neige piétinée, vous discernez les traces de la meute de loups. L'endroit serait très dangereux si elle était encore dans le coin.\n\n[[s:gain.intelligence.1]]"
+  "en": "Amidst the blood and trampled snow, you recognize the tracks of the wolf pack. This would be a dangerous place if the pack were still around.\n\n[[s:gain.intelligence.1]]"
  },
  {
   "idx": 1030,
   "key": "Action.DisplayText.Text_658",
-  "en": "\"I would help you,\" he says, \"but not before my dilemma is resolved.\"",
-  "fr": "« Je vous aiderai, » dit-il, « mais pas avant d'avoir résolu mon dilemme. »"
+  "en": "\"I would help you,\" he says, \"but not before my dilemma is resolved.\""
  },
  {
   "idx": 1031,
   "key": "Action.DisplayText.Text_708",
-  "en": "\"The Bishop promised to reward anyone that rids us of wolves.\"",
-  "fr": "« L'évêque a promis une récompense à quiconque nous débarrassera des loups. »"
+  "en": "\"The Bishop promised to reward anyone that rids us of wolves.\""
  },
  {
   "idx": 1032,
   "key": "Action.DisplayText.Text_663",
-  "en": "No one will get inside until the matter of the Beast is resolved.",
-  "fr": "Personne n'entrera tant que le problème de la Bête n'aura pas été réglé."
+  "en": "No one will get inside until the matter of the Beast is resolved."
  },
  {
   "idx": 1033,
   "key": "Action.DisplayText.Text_714",
-  "en": "The King is rightfully praised for his strength. You come close to besting him, but he proves victorious. The celebratory cheers make you feel better about your loss.\n\n[[s:gain.exp.1]]\n[[s:gain.dice.1]]",
-  "fr": "Le Roi est reconnu à juste titre pour sa force. Vous n'êtes pas loin de le battre, mais il finit par l'emporter. Les acclamations que vous recevez après votre défaite vous remontent le moral.\n\n[[s:gain.exp.1]]\n[[s:gain.dice.1]]"
+  "en": "The King is rightfully praised for his strength. You come close to besting him, but he proves victorious. The celebratory cheers make you feel better about your loss.\n\n[[s:gain.exp.1]]\n[[s:gain.dice.1]]"
  },
  {
   "idx": 1034,
   "key": "Action.DisplayText.Text_664",
-  "en": "With many tracks crisscrossing the trampled snow, you waste time and find nothing.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
-  "fr": "Il y a tellement de traces qui s'entrecroisent dans la neige piétinée que vous ne faites que perdre du temps et ne découvrez rien.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+  "en": "With many tracks crisscrossing the trampled snow, you waste time and find nothing.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 1035,
   "key": "Action.DisplayText.Text_659",
-  "en": "\"I see your point.\" The Priest is visibly uncomfortable. \"But I still don't think I could convince them of anything in the face of such tragedies… Oh, what should I do…\"\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
-  "fr": "« Je comprends votre point de vue. » Le prêtre est visiblement mal à l'aise. « Mais je ne pense toujours pas pouvoir les convaincre de quoi que ce soit face à de telles tragédies… Oh, que dois-je faire… »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
+  "en": "\"I see your point.\" The Priest is visibly uncomfortable. \"But I still don't think I could convince them of anything in the face of such tragedies… Oh, what should I do…\"\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 1036,
   "key": "Action.DisplayText.Text_709",
-  "en": "\"Blood still covers it. Maybe you'll be in need of blood.\"",
-  "fr": "« Il est encore couvert de sang. Peut-être en aurez-vous besoin. »"
+  "en": "\"Blood still covers it. Maybe you'll be in need of blood.\""
  },
  {
   "idx": 1037,
   "key": "Action.DisplayText.Text_670",
-  "en": "Despite your best efforts, you are unable to elicit a response. The man is terrified beyond measure.",
-  "fr": "Malgré tous vos efforts, vous ne parvenez pas à obtenir de réponse. L'homme est terrorisé au-delà de toute mesure."
+  "en": "Despite your best efforts, you are unable to elicit a response. The man is terrified beyond measure."
  },
  {
   "idx": 1038,
   "key": "Action.DisplayText.Text_715",
-  "en": "You climb up to stand on the saddle, but keeping balance proves beyond your capabilities. Luckily, the snow below cushions your impact. The Girl laughs.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]",
-  "fr": "Vous montez et vous asseyez sur la selle, mais vous ne parvenez pas à garder l'équilibre. Par chance, la neige amortit la chute. La fille éclate de rire.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
+  "en": "You climb up to stand on the saddle, but keeping balance proves beyond your capabilities. Luckily, the snow below cushions your impact. The Girl laughs.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 1039,
   "key": "Action.DisplayText.Text_665",
-  "en": "It's a grisly sight you see after following the other mercenary's tracks to the nearby thicket. The Beast got him and didn't leave much… A small chest lies smashed in the bloody snow. Silver and gold gleam inside.\n\n[[s:gain.handmirror]]\n[[s:gain.coin.2]]",
-  "fr": "Vous tombez sur une scène macabre après avoir suivi la piste de l'autre mercenaire jusqu'au bosquet proche. La Bête l'a trouvé et n'en a pas laissé grand-chose… Il y a un petit coffre écrasé au milieu de la neige ensanglantée. S'en échappent des lueurs dorées et argentées.\n\n[[s:gain.handmirror]]\n[[s:gain.coin.2]]"
+  "en": "It's a grisly sight you see after following the other mercenary's tracks to the nearby thicket. The Beast got him and didn't leave much… A small chest lies smashed in the bloody snow. Silver and gold gleam inside.\n\n[[s:gain.handmirror]]\n[[s:gain.coin.2]]"
  },
  {
   "idx": 1040,
   "key": "Action.DisplayText.Text_720",
-  "en": "Carefully balancing, you stand up on the horse's back. The noose is right above you, and you reach up and grab it. With some difficulty, all the worse under the Girl's condescending gaze, you manage to pull yourself up and finally reach the nest.",
-  "fr": "Vous efforçant de rester en équilibre, vous vous dressez sur le dos du cheval. Le nœud coulant est juste au-dessus de vous, de sorte que vous n'avez aucune peine à l'atteindre et à vous en saisir. Vous parvenez difficilement à vous hisser et à enfin atteindre le nid, le regard condescendant de la fille ne facilitant pas vraiment vos exploits acrobatiques."
+  "en": "Carefully balancing, you stand up on the horse's back. The noose is right above you, and you reach up and grab it. With some difficulty, all the worse under the Girl's condescending gaze, you manage to pull yourself up and finally reach the nest."
  },
  {
   "idx": 1041,
   "key": "Action.DisplayText.Text_721",
-  "en": "The Smith's assistant approaches, afraid. He carries what must be your weapon.\n\n[[s:gain.dice.1]]",
-  "fr": "L'assistant du forgeron s'approche, visiblement effrayé. Il porte ce qui semble être votre arme.\n\n[[s:gain.dice.1]]"
+  "en": "The Smith's assistant approaches, afraid. He carries what must be your weapon.\n\n[[s:gain.dice.1]]"
  },
  {
   "idx": 1042,
   "key": "Action.DisplayText.Text_716",
-  "en": "If you stand on the saddle, you might be able to reach the noose…",
-  "fr": "Si vous vous mettez debout sur la selle, vous devriez pouvoir atteindre le nœud coulant…"
+  "en": "If you stand on the saddle, you might be able to reach the noose…"
  },
  {
   "idx": 1043,
   "key": "Action.DisplayText.Text_671",
-  "en": "The offer of a free meal is remarkably effective in bringing him back to his senses.\n\n[[s:poi.manor.story.1]]",
-  "fr": "La proposition d'un repas gratuit permet de lui faire rapidement retrouver ses esprits.\n\n[[s:poi.manor.story.1]]"
+  "en": "The offer of a free meal is remarkably effective in bringing him back to his senses.\n\n[[s:poi.manor.story.1]]"
  },
  {
   "idx": 1044,
   "key": "Action.DisplayText.Text_666",
-  "en": "The old animal is evasive and fearful. It won't let you close.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
-  "fr": "Le vieil animal est fuyant et craintif. Il ne se laissera pas approcher.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+  "en": "The old animal is evasive and fearful. It won't let you close.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 1045,
   "key": "Action.DisplayText.Text_667",
-  "en": "With some skill and patience, you manage to approach the horse.\n[[s:poi.manor.horse]]\n\n[[s:gain.horse]]",
-  "fr": "À force de patience et d'habileté, vous parvenez à approcher le cheval.\n[[s:poi.manor.horse]]\n\n[[s:gain.horse]]"
+  "en": "With some skill and patience, you manage to approach the horse.\n[[s:poi.manor.horse]]\n\n[[s:gain.horse]]"
  },
  {
   "idx": 1046,
   "key": "Action.DisplayText.Text_717",
-  "en": "If you stand on the saddle, you might be able to reach the noose…",
-  "fr": "Si vous vous mettez debout sur la selle, vous devriez pouvoir atteindre le nœud coulant…"
+  "en": "If you stand on the saddle, you might be able to reach the noose…"
  },
  {
   "idx": 1047,
   "key": "Action.DisplayText.Text_672",
-  "en": "In time, your kind words bring him back to his senses.\n\n[[s:poi.manor.story.1]]",
-  "fr": "Après un certain temps, vos paroles réconfortantes lui permettent de retrouver ses esprits.\n\n[[s:poi.manor.story.1]]"
+  "en": "In time, your kind words bring him back to his senses.\n\n[[s:poi.manor.story.1]]"
  },
  {
   "idx": 1048,
   "key": "Action.DisplayText.Text_722",
-  "en": "The Bishop himself performs the blessing, and as he prays, you could swear the tip of your spear glows. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]",
-  "fr": "C'est l'évêque en personne qui récite la bénédiction, et pendant sa prière, vous jureriez que la pointe de votre arme se met à luire. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]"
+  "en": "The Bishop himself performs the blessing, and as he prays, you could swear the tip of your spear glows. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]"
  },
  {
   "idx": 1049,
   "key": "Action.DisplayText.Text_668",
-  "en": "With a good rope and some precision, you manage to catch the horse. [[s:poi.manor.horse]]\n\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]",
-  "fr": "Armé d'une bonne corde et en mettant toute votre dextérité à profit, vous parvenez à attraper le cheval. [[s:poi.manor.horse]]\n\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]"
+  "en": "With a good rope and some precision, you manage to catch the horse. [[s:poi.manor.horse]]\n\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]"
  },
  {
   "idx": 1051,
   "key": "Action.DisplayText.Text_673",
-  "en": "You treat his wounds to the best of your ability. Moved by your help, he returns to his senses.\n\n[[s:poi.manor.story.1]]",
-  "fr": "Vous soignez ses blessures du mieux que vous pouvez. Ému par votre aide, il récupère ses esprits.\n\n[[s:poi.manor.story.1]]"
+  "en": "You treat his wounds to the best of your ability. Moved by your help, he returns to his senses.\n\n[[s:poi.manor.story.1]]"
  },
  {
   "idx": 1052,
   "key": "Action.DisplayText.Text_718",
-  "en": "You climb up to stand on the saddle, but keeping balance proves beyond your capabilities. Luckily, the snow below cushions your impact. The Girl laughs.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]",
-  "fr": "Vous montez et vous asseyez sur la selle, mais vous ne parvenez pas à garder l'équilibre. Par chance, la neige amortit la chute. La fille éclate de rire.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
+  "en": "You climb up to stand on the saddle, but keeping balance proves beyond your capabilities. Luckily, the snow below cushions your impact. The Girl laughs.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 1053,
   "key": "Action.DisplayText.Text_719",
-  "en": "Carefully balancing, you stand up on the horse's back. The noose is right above you, and you reach up and grab it. The horse runs off as soon as you pull yourself up, and the Girl laughs. \"See? Crows. Much more reliable.\" It takes some work, but finally, you reach the nest.\n\n[tech]Discard the [[itm:Horse]].[/tech]",
-  "fr": "Vous efforçant de conserver votre équilibre, vous vous dressez sur le dos du cheval. Le nœud coulant est juste au-dessus de vous, de sorte que vous n'avez désormais aucune peine à l'atteindre et à l'agripper. Le cheval part au galop au moment où vous vous hissez, et la fille se met à rire. « Tu vois ? Les corbeaux. Bien plus efficaces.» Cela vous prend du temps, mais vous parvenez enfin à atteindre le nid.\n\n[tech]Défaussez le [[itm:Horse]].[/tech]"
+  "en": "Carefully balancing, you stand up on the horse's back. The noose is right above you, and you reach up and grab it. The horse runs off as soon as you pull yourself up, and the Girl laughs. \"See? Crows. Much more reliable.\" It takes some work, but finally, you reach the nest.\n\n[tech]Discard the [[itm:Horse]].[/tech]"
  },
  {
   "idx": 1054,
   "key": "Action.DisplayText.Text_669",
-  "en": "Lured by herbs and grain, the horse approaches willingly.\n[[s:poi.manor.horse]]\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]",
-  "fr": "Attiré par l'herbe et le grain, le cheval s'approche de son plein gré.\n[[s:poi.manor.horse]]\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]"
+  "en": "Lured by herbs and grain, the horse approaches willingly.\n[[s:poi.manor.horse]]\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]"
  },
  {
   "idx": 1055,
   "key": "finale.W.recruit.2.fail",
-  "en": "The Stones themselves whisper the words that should be said, but when he should repeat them, he stumbles, unnerved by the sorcery swirling around him. You place your hand on his shoulder, and he becomes calm, speaking the words of forgiveness at last. The townsfolk are visibly shaken by these strange things, but nod in agreement.",
-  "fr": "Les Pierres elles-mêmes susurrent les mots qui doivent être prononcés, mais lorsqu'il doit les répéter, il hésite, troublé par la sorcellerie qui tournoie autour de lui. Vous posez votre main sur son épaule, ce qui le calme et lui permet enfin de prononcer les paroles de pardon. Les citadins sont visiblement secoués par ces événements étranges, ce qui ne les empêche pas d'acquiescer silencieusement."
+  "en": "The Stones themselves whisper the words that should be said, but when he should repeat them, he stumbles, unnerved by the sorcery swirling around him. You place your hand on his shoulder, and he becomes calm, speaking the words of forgiveness at last. The townsfolk are visibly shaken by these strange things, but nod in agreement."
  },
  {
   "idx": 1059,
   "key": "Action.DisplayText.Text_680",
-  "en": "The Beast has been seen in the woods again. Its bloodcurdling howl echoes in the wilderness.",
-  "fr": "La Bête a de nouveau été vue dans les bois. Son hurlement à glacer le sang y résonne."
+  "en": "The Beast has been seen in the woods again. Its bloodcurdling howl echoes in the wilderness."
  },
  {
   "idx": 1060,
   "key": "Action.DisplayText.Text_725",
-  "en": "The Bishop himself performs the blessing. As you touch the holy item with the tip of your spear, it seems to gleam brighter. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]",
-  "fr": "C'est l'évêque en personne qui récite la bénédiction. Lorsque vous touchez l'objet sacré de la pointe de votre lance, cette dernière luit plus intensément. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]"
+  "en": "The Bishop himself performs the blessing. As you touch the holy item with the tip of your spear, it seems to gleam brighter. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]"
  },
  {
   "idx": 1062,
   "key": "Action.DisplayText.Text_731",
-  "en": "\"Might not be enough to stop a monster, but against wolves it will serve you well.\"",
-  "fr": "« Il n'est pas certain que cela suffise à arrêter un monstre... mais contre des loups, cela pourrait vous être fort utile ! »"
+  "en": "\"Might not be enough to stop a monster, but against wolves it will serve you well.\""
  },
  {
   "idx": 1064,
   "key": "Action.DisplayText.Text_726",
-  "en": "You strike the ancient tree, but all you achieve is embedding the hatchet deep in the wood… You could possibly use it as a foothold to help climb up…",
-  "fr": "Vous frappez l'arbre séculaire mais ne parvenez guère qu'à coincer profondément votre hachette dans le tronc… Vous pourriez éventuellement vous en servir comme marchepied pour grimper…"
+  "en": "You strike the ancient tree, but all you achieve is embedding the hatchet deep in the wood… You could possibly use it as a foothold to help climb up…"
  },
  {
   "idx": 1065,
   "key": "Action.DisplayText.Text_681",
-  "en": "The Smith's assistant left a gift for you. As you unwrap it from its cloth cover, its silver tip shines bright in the candlelight. Truly, a monster slayer's weapon.\n\n[[s:gain.silverspear]]",
-  "fr": "L'assistant du forgeron a laissé un présent pour vous. Lorsque vous déroulez la couverture en tissu, sa pointe argentée brille à la lumière de la bougie. Voilà en vérité une arme de chasseur de monstres.\n\n[[s:gain.silverspear]]"
+  "en": "The Smith's assistant left a gift for you. As you unwrap it from its cloth cover, its silver tip shines bright in the candlelight. Truly, a monster slayer's weapon.\n\n[[s:gain.silverspear]]"
  },
  {
   "idx": 1066,
   "key": "Action.DisplayText.Text_732",
-  "en": "The dog needs no encouragement: it rushes towards its quarry and quickly disposes of it, leaving nothing but bloody scraps. Then, ignoring your calls, it runs off into darkness, eager to hunt again.  But the fox is gone, and the Poor Farmer rejoices.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
-  "fr": "Le chien n'a pas besoin d'autre encouragement : il se précipite derrière sa proie et en dispose promptement, ne laissant derrière lui que des restes sanglants. Ignorant vos appels, il fuit ensuite dans les ténèbres, avide de nouvelles chasses... Mais le renard n'est plus là, et le pauvre fermier se réjouit.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]"
+  "en": "The dog needs no encouragement: it rushes towards its quarry and quickly disposes of it, leaving nothing but bloody scraps. Then, ignoring your calls, it runs off into darkness, eager to hunt again.  But the fox is gone, and the Poor Farmer rejoices.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]"
  },
  {
   "idx": 1067,
   "key": "Action.DisplayText.Text_682",
-  "en": "Strange words, strange sigils. You understand nothing, and still, you feel fear. You leave the house in a hurry.\n\n[[s:lose.intelligence.1]]\n[[s:lose.dice.1]]",
-  "fr": "Des mots étranges, des signes étranges. Vous ne comprenez rien, et ressentez toujours la peur. Vous quittez la maison à la hâte.\n\n[[s:lose.intelligence.1]]\n[[s:lose.dice.1]]"
+  "en": "Strange words, strange sigils. You understand nothing, and still, you feel fear. You leave the house in a hurry.\n\n[[s:lose.intelligence.1]]\n[[s:lose.dice.1]]"
  },
  {
   "idx": 1068,
   "key": "Action.DisplayText.Text_677",
-  "en": "\"Clever!\" laughs the Plowman. \"Very clever! There might be an interesting future before you! But that is not what I meant!\"\n\n[[s:gain.exp.1]]",
-  "fr": "« Malin ! » se moque le laboureur. « Très malin ! Vous avez peut-être un avenir intéressant devant vous ! Mais ce n'est pas ce que je voulais dire ! »\n\n[[s:gain.exp.1]]"
+  "en": "\"Clever!\" laughs the Plowman. \"Very clever! There might be an interesting future before you! But that is not what I meant!\"\n\n[[s:gain.exp.1]]"
  },
  {
   "idx": 1069,
   "key": "Action.DisplayText.Text_727",
-  "en": "Climbing using a hatchet, innovative as it may be, turns out to be harder than expected. The Girl laughs at your misguided idea.",
-  "fr": "Grimper en utilisant une hachette, aussi novateur que cela paraisse dans l'idée, s'avère curieusement un exercice plus délicat que prévu. La fille rit de votre idée saugrenue."
+  "en": "Climbing using a hatchet, innovative as it may be, turns out to be harder than expected. The Girl laughs at your misguided idea."
  }
 ]

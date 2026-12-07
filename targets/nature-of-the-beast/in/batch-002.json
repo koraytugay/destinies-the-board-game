@@ -2,379 +2,316 @@
  {
   "idx": 89,
   "key": "poi.lair.bladewin",
-  "en": "Fangs against iron. An uneven match, but they have the advantage of numbers. There's no running away now - they're furious, and they can run faster than you. The fight is long and bloody. You emerge aching and exhausted… but victorious.",
-  "fr": "Crocs contre acier. Un combat déséquilibré, mais ils ont l'avantage du nombre. Il n'y a plus de fuite possible – ils sont furieux, et ils peuvent courir plus vite que vous. Le combat est long et sanglant. Vous en sortez, portant maintes blessures et dans un état d'épuisement total… mais vous avez prévalu."
+  "en": "Fangs against iron. An uneven match, but they have the advantage of numbers. There's no running away now - they're furious, and they can run faster than you. The fight is long and bloody. You emerge aching and exhausted… but victorious."
  },
  {
   "idx": 90,
   "key": "finale.W.recruit.2.doctor",
-  "en": "The Doctor enters the Circle, a stranger in town.",
-  "fr": "Le médecin, étranger à la ville où il vient d'arriver, entre dans le Cercle."
+  "en": "The Doctor enters the Circle, a stranger in town."
  },
  {
   "idx": 91,
   "key": "poi.spring.body.unknown",
-  "en": "What fate has befallen him?",
-  "fr": "Quel sort s'est abattu sur lui ?"
+  "en": "What fate has befallen him?"
  },
  {
   "idx": 92,
   "key": "finale.W.Ritual.6.return",
-  "en": "Your son has returned to you.",
-  "fr": "Votre fils vous a été rendu."
+  "en": "Your son has returned to you."
  },
  {
   "idx": 93,
   "key": "finale.W.recruit.5.farmer",
-  "en": "The Farmer steps forth.",
-  "fr": "Le fermier fait un pas en avant."
+  "en": "The Farmer steps forth."
  },
  {
   "idx": 95,
   "key": "finale.N.Recruit.6.cheers",
-  "en": "Cheers resound. It is done.",
-  "fr": "Les acclamations résonnent. C'est fini."
+  "en": "Cheers resound. It is done."
  },
  {
   "idx": 96,
   "key": "finale.N.Recruit.6.discontent",
-  "en": "You hear murmurs of discontent among some, eager to slay the Beast themselves, but they are soon silenced. Was this the right choice? No matter.",
-  "fr": "Vous entendez les murmures de mécontentement de ceux qui souhaiteraient achever la Bête eux-mêmes, mais ils sont rapidement étouffés. Était-ce le bon choix ? Peu importe."
+  "en": "You hear murmurs of discontent among some, eager to slay the Beast themselves, but they are soon silenced. Was this the right choice? No matter."
  },
  {
   "idx": 98,
   "key": "finale.N.Recruit.1.leave.good",
-  "en": "There's no time to waste! Without further delay, your militia sets out and gathers in the town square. A Beastly howl resounds in the distance. The men's faces are pale in the moonlight as they await your command.",
-  "fr": "Il n'y a pas de temps à perdre ! Sans laisser passer une seconde de plus, votre milice se met en route et se rassemble sur la place de la ville. Un hurlement bestial résonne au loin. Les visages des hommes sont pâles dans la lumière de la lune, tandis qu'ils attendent vos ordres..."
+  "en": "There's no time to waste! Without further delay, your militia sets out and gathers in the town square. A Beastly howl resounds in the distance. The men's faces are pale in the moonlight as they await your command."
  },
  {
   "idx": 100,
   "key": "finale.H.Ritual.1.soul",
-  "en": "A tormented spirit, ever fighting the bestial curse. You gather the power you now hold. You speak the dark words you've learned in your service to the one they call the Sorceress.",
-  "fr": "Un esprit tourmenté, qui combat toujours la malédiction bestiale. Vous rassemblez le pouvoir qui est désormais vôtre. Vous prononcez les sombres paroles que vous avez apprises lors de votre apprentissage auprès de celle qu'ils appellent l'ensorceleuse."
+  "en": "A tormented spirit, ever fighting the bestial curse. You gather the power you now hold. You speak the dark words you've learned in your service to the one they call the Sorceress."
  },
  {
   "idx": 101,
   "key": "finale.W.Ritual.1.mind.win",
-  "en": "You close your eyes and take a deep breath. Everything you've done has led you to this place. With power flowing through your veins, your purpose is clear. You are ready to commune with the old gods.",
-  "fr": "Vous fermez vos yeux et prenez une profonde inspiration. Tous vos actes vous ont mené ici. Avec ce pouvoir qui coule dans vos veines, votre objectif est clair. Vous être prête à communier avec les anciens dieux."
+  "en": "You close your eyes and take a deep breath. Everything you've done has led you to this place. With power flowing through your veins, your purpose is clear. You are ready to commune with the old gods."
  },
  {
   "idx": 102,
   "key": "finale.H.Ritual.5.inhuman",
-  "en": "You feel something inhuman guiding your hand, ensuring the execution is flawless. Somewhere far away, the man within the Beast cries out in pain.",
-  "fr": "Vous sentez quelque chose d'inhumain guider votre main, garantissant un tracé impeccable. Quelque part au loin, l'homme prisonnier de la Bête hurle de douleur."
+  "en": "You feel something inhuman guiding your hand, ensuring the execution is flawless. Somewhere far away, the man within the Beast cries out in pain."
  },
  {
   "idx": 103,
   "key": "poi.lair.unprepared",
-  "en": "You underestimated your enemy! The pack falls upon you, growling and biting, and you realize you're no match for the wolves.",
-  "fr": "Vous avez sous-estimé votre ennemi ! La meute tombe sur vous, grondante et mordante et vous réalisez que vous ne faites pas le poids contre eux."
+  "en": "You underestimated your enemy! The pack falls upon you, growling and biting, and you realize you're no match for the wolves."
  },
  {
   "idx": 104,
   "key": "Action.DisplayText.CustomButton1Text_1",
-  "en": "Take the chalice.",
-  "fr": "Prendre le calice."
+  "en": "Take the chalice."
  },
  {
   "idx": 105,
   "key": "Action.DisplayText.CustomButton1Text_2",
-  "en": "Take the chalice.",
-  "fr": "Prendre le calice."
+  "en": "Take the chalice."
  },
  {
   "idx": 106,
   "key": "finale.W.Ritual.5.nohunt",
-  "en": "Elsewhere, the Beast turns toward the Stones and starts running as fast as its cursed form allows.",
-  "fr": "Ailleurs, la Bête se tourne vers les Pierres et commence à courir aussi vite que sa forme maudite le lui permet."
+  "en": "Elsewhere, the Beast turns toward the Stones and starts running as fast as its cursed form allows."
  },
  {
   "idx": 107,
   "key": "Action.DisplayText.CustomButton1Text_3",
-  "en": "Yes.",
-  "fr": "Oui."
+  "en": "Yes."
  },
  {
   "idx": 108,
   "key": "Action.DisplayText.CustomButton1Text_4",
-  "en": "Steal the coins.",
-  "fr": "Voler les pièces."
+  "en": "Steal the coins."
  },
  {
   "idx": 109,
   "key": "Action.DisplayText.CustomButton1Text_5",
-  "en": "Approach.",
-  "fr": "Approcher."
+  "en": "Approach."
  },
  {
   "idx": 110,
   "key": "Action.DisplayText.CustomButton1Text_7",
-  "en": "Yes.",
-  "fr": "Oui."
+  "en": "Yes."
  },
  {
   "idx": 111,
   "key": "Action.DisplayText.CustomButton1Text_8",
-  "en": "Easy",
-  "fr": "Facile"
+  "en": "Easy"
  },
  {
   "idx": 112,
   "key": "event.road.feedback",
-  "en": "You bury it at the Crossroads, as the old lore commands. You feel its power draining, flowing into you.",
-  "fr": "Vous l'enterrez à la Croisée des chemins, comme le requiert l'ancienne légende. Vous sentez son pouvoir s'écouler en vous."
+  "en": "You bury it at the Crossroads, as the old lore commands. You feel its power draining, flowing into you."
  },
  {
   "idx": 113,
   "key": "solo.intro.H",
-  "en": "You fear for your Mistress's safety. If you don't hurry, the Beast will claim her.",
-  "fr": "Vous craignez pour la sécurité de votre patronne. Si vous ne vous hâtez pas, la Bête s'en prendra à elle."
+  "en": "You fear for your Mistress's safety. If you don't hurry, the Beast will claim her."
  },
  {
   "idx": 114,
   "key": "solo.intro.N",
-  "en": "The Beast draws ever closer. Soon it will be too late to stop it.",
-  "fr": "La Bête se rapproche encore. Il sera bientôt trop tard pour l'arrêter."
+  "en": "The Beast draws ever closer. Soon it will be too late to stop it."
  },
  {
   "idx": 115,
   "key": "solo.intro.W",
-  "en": "You fear that if you don't hurry, the Beast's soul will be lost forever.",
-  "fr": "Vous craignez que si vous ne vous hâtez pas, l'âme de la Bête soit perdue pour toujours."
+  "en": "You fear that if you don't hurry, the Beast's soul will be lost forever."
  },
  {
   "idx": 116,
   "key": "Scenario.Name_1",
-  "en": "Nature of the Beast",
-  "fr": "La Nature de la Bête"
+  "en": "Nature of the Beast"
  },
  {
   "idx": 117,
   "key": "finale.N.Recruit.2.glory.win",
-  "en": "You speak of heroic deeds with such fervor that many wonder how anyone could have thought you a coward. Men cheer, ready to face what comes.",
-  "fr": "Vous leur parlez d'exploits héroïques avec une telle ferveur que vous vous demandez comment on a déjà pu vous traiter de lâche. Les hommes applaudissent, prêts à affronter n'importe quoi."
+  "en": "You speak of heroic deeds with such fervor that many wonder how anyone could have thought you a coward. Men cheer, ready to face what comes."
  },
  {
   "idx": 118,
   "key": "finale.H.ritual.6.duty",
-  "en": "It is over. No triumph or joy, only relief. You've done what she, your friend and mentor, told you to, and you believe it was what had to be done. It's truly over.",
-  "fr": "C'est terminé. Nul triomphe et nulle joie, juste du soulagement. Vous avez fait ce qu'elle, votre amie et mentor, vous a dit de faire, et vous êtes persuadé que c'était ce qu'il fallait faire. C'est réellement terminé."
+  "en": "It is over. No triumph or joy, only relief. You've done what she, your friend and mentor, told you to, and you believe it was what had to be done. It's truly over."
  },
  {
   "idx": 119,
   "key": "finale.H.Ritual.3.fail",
-  "en": "You assault the Beast's essence with the cursed power, but it resists with desperate strength. It takes all your will to subdue the unruly spirit, and even so, you're uncertain whether you truly succeed.",
-  "fr": "Vous assaillez l'essence de la Bête avec le pouvoir maudit, mais elle résiste avec l'énergie du désespoir. Il vous faut toute votre volonté pour soumettre l'esprit indiscipliné, et même en la mettant toute entière à disposition, vous n'êtes pas certain d'avoir totalement réussi."
+  "en": "You assault the Beast's essence with the cursed power, but it resists with desperate strength. It takes all your will to subdue the unruly spirit, and even so, you're uncertain whether you truly succeed."
  },
  {
   "idx": 121,
   "key": "MapTile.Description_1",
-  "en": "An Abbey stood here once. Now, nothing but a wind-blasted ruin remains.",
-  "fr": "Une abbaye se dressait ici autrefois. Aujourd'hui, il ne reste plus que des ruines balayées par les vents."
+  "en": "An Abbey stood here once. Now, nothing but a wind-blasted ruin remains."
  },
  {
   "idx": 122,
   "key": "MapTile.Description_2",
-  "en": "The briars and rocks are covered in snow. Not much else to be seen here.",
-  "fr": "Les ronces et les rochers sont recouverts de neige. Il n'y a pas grand chose d'autre à voir ici."
+  "en": "The briars and rocks are covered in snow. Not much else to be seen here."
  },
  {
   "idx": 123,
   "key": "MapTile.Description_3",
-  "en": "A patchwork of frozen mud, snow and dried grass. A bleak sight.",
-  "fr": "Un patchwork de boue gelée, de neige et d'herbes séchées. Une vue désolante."
+  "en": "A patchwork of frozen mud, snow and dried grass. A bleak sight."
  },
  {
   "idx": 124,
   "key": "MapTile.Description_4",
-  "en": "A noble abode. The grounds include a Stable, gardens, and servants' hovels. The smell of blood is in the air.",
-  "fr": "Une noble demeure. Les terres attenantes comportent une étable, des jardins et les masures des serviteurs. L'odeur du sang remplit l'air."
+  "en": "A noble abode. The grounds include a Stable, gardens, and servants' hovels. The smell of blood is in the air."
  },
  {
   "idx": 125,
   "key": "MapTile.Description_5",
-  "en": "The wind sings through the ancient Stones, chilling you to the bone.",
-  "fr": "Le vent chante à travers les Pierres anciennes, vous glaçant jusqu'aux os."
+  "en": "The wind sings through the ancient Stones, chilling you to the bone."
  },
  {
   "idx": 126,
   "key": "MapTile.Description_6",
-  "en": "The western part of the town. The Church welcomes all. The Town Hall is locked and barred.",
-  "fr": "La partie ouest de la ville. L'église accueille tout le monde. La mairie est fermée et barricadée."
+  "en": "The western part of the town. The Church welcomes all. The Town Hall is locked and barred."
  },
  {
   "idx": 127,
   "key": "MapTile.Description_7",
-  "en": "This part of town houses the Inn and the craftsmen's dwellings. Usually it's teeming with life. Now the street is empty.",
-  "fr": "Cette partie de la ville abrite l'auberge et les habitations des artisans. Elle est d'ordinaire grouillante de vie. Mais les rues sont maintenant désertes."
+  "en": "This part of town houses the Inn and the craftsmen's dwellings. Usually it's teeming with life. Now the street is empty."
  },
  {
   "idx": 128,
   "key": "MapTile.Description_8",
-  "en": "The Crossroads, where the Hanging Tree grows. An ominous place.",
-  "fr": "La Croisée des chemins, où pousse l'Arbre du pendu. Un endroit inquiétant."
+  "en": "The Crossroads, where the Hanging Tree grows. An ominous place."
  },
  {
   "idx": 129,
   "key": "MapTile.Description_9",
-  "en": "The forest is dark and dense. It doesn't want you here.",
-  "fr": "La forêt est sombre et dense. Elle ne souhaite pas que vous soyez là."
+  "en": "The forest is dark and dense. It doesn't want you here."
  },
  {
   "idx": 130,
   "key": "progress.N.Recruit.1",
-  "en": "You've gained the trust of your first follower. You'll need to convince more.",
-  "fr": "Vous avez gagné la confiance de votre premier partisan. Vous devez en convaincre d'autres."
+  "en": "You've gained the trust of your first follower. You'll need to convince more."
  },
  {
   "idx": 131,
   "key": "progress.N.Recruit.2",
-  "en": "Your party grows! One more follower, and your hunt can begin!",
-  "fr": "Votre groupe grandit ! Encore un partisan, et la grande battue pourra commencer !"
+  "en": "Your party grows! One more follower, and your hunt can begin!"
  },
  {
   "idx": 132,
   "key": "progress.N.Recruit.3",
-  "en": "Your hunting party is ready! Meet them in the Church.",
-  "fr": "Votre groupe de chasse est prêt ! Allez les rejoindre à l'église."
+  "en": "Your hunting party is ready! Meet them in the Church."
  },
  {
   "idx": 133,
   "key": "progress.N.Recruit.4",
-  "en": "Your followers are waiting in the Church. Hurry!",
-  "fr": "Vos partisans vous attendent à l'église. Hâtez-vous !"
+  "en": "Your followers are waiting in the Church. Hurry!"
  },
  {
   "idx": 134,
   "key": "finale.N.Silver.2.howl",
-  "en": "A monstrous howl echoes through the woods.",
-  "fr": "Un hurlement monstrueux résonne à travers les bois."
+  "en": "A monstrous howl echoes through the woods."
  },
  {
   "idx": 135,
   "key": "finale.W.recruit.1.guide.win",
-  "en": "With nimbleness surprising for your age, you descend the rocky path and meet the small crowd down below. You lead them through the longer path around, finally reaching the Circle.",
-  "fr": "Avec une agilité surprenante pour votre âge, vous descendez le long du chemin rocailleux afin de venir à la rencontre de la foule qui s'est rassemblée en contrebas. Vous les menez par le long chemin avant d'arriver enfin au Cercle."
+  "en": "With nimbleness surprising for your age, you descend the rocky path and meet the small crowd down below. You lead them through the longer path around, finally reaching the Circle."
  },
  {
   "idx": 136,
   "key": "poi.fortuneteller.priest.fail",
-  "en": "The Fortuneteller laughs. \"Don't talk to me on the poor man's behalf. Or at least, be more persuasive if you do. Can't he do his business himself?\"",
-  "fr": "La diseuse de bonne aventure rit. « Ne venez pas me parler au nom de ce pauvre homme. Ou, au moins, mettez-y de la conviction si vous le faites. Il n'est donc pas capable de conduire ses affaires lui-même ? »"
+  "en": "The Fortuneteller laughs. \"Don't talk to me on the poor man's behalf. Or at least, be more persuasive if you do. Can't he do his business himself?\""
  },
  {
   "idx": 137,
   "key": "finale.N.Recruit.6.kill",
-  "en": "You look the monster straight in the eye one final time, and your blade pierces its heart.",
-  "fr": "Vous regardez le monstre droit dans les yeux une dernière fois. Enfin, votre lame lui transperce le cœur."
+  "en": "You look the monster straight in the eye one final time, and your blade pierces its heart."
  },
  {
   "idx": 138,
   "key": "finale.N.Recruit.6.king",
-  "en": "The Romani King approaches the Beast, raising the spear.",
-  "fr": "Le Roi tzigane approche de la Bête en levant la lance."
+  "en": "The Romani King approaches the Beast, raising the spear."
  },
  {
   "idx": 148,
   "key": "progress.H.Ritual.1",
-  "en": "The dark magic grows stronger. One more ritual item must be buried here.",
-  "fr": "La magie noire devient de plus en plus forte. Un autre objet de rituel doit être enterré ici."
+  "en": "The dark magic grows stronger. One more ritual item must be buried here."
  },
  {
   "idx": 149,
   "key": "progress.H.Ritual.2",
-  "en": "The earth claims another ritual object. Now you must cast the spell in the Dark Woods!",
-  "fr": "La terre demande un autre objet de rituel. Vous devez maintenant lancer le sort dans les Bois sombres !"
+  "en": "The earth claims another ritual object. Now you must cast the spell in the Dark Woods!"
  },
  {
   "idx": 150,
   "key": "progress.H.Ritual.3",
-  "en": "Hurry, to the Dark Woods, before it's too late! You don't need any more ritual items!",
-  "fr": "Vite, vers les Bois sombres avant qu'il soit trop tard ! Vous n'avez plus besoin d'autres objets de rituel !"
+  "en": "Hurry, to the Dark Woods, before it's too late! You don't need any more ritual items!"
  },
  {
   "idx": 151,
   "key": "solo.extra.W.Recruit",
-  "en": "The Beast's howls are full of sorrow. Something human still lives within.",
-  "fr": "Les hurlements de la Bête sont tristes. Il y a toujours quelque chose d'humain en elle."
+  "en": "The Beast's howls are full of sorrow. Something human still lives within."
  },
  {
   "idx": 152,
   "key": "finale.W.recruit.5.innkeeper",
-  "en": "The Innkeeper steps forth.",
-  "fr": "L'aubergiste fait un pas en avant."
+  "en": "The Innkeeper steps forth."
  },
  {
   "idx": 153,
   "key": "solo.extratime.hard.less",
-  "en": "[info]You gain 2 extra days.[/info]",
-  "fr": "[info]Vous gagnez 2 jours supplémentaires.[/info]"
+  "en": "[info]You gain 2 extra days.[/info]"
  },
  {
   "idx": 154,
   "key": "finale.H.Ritual.5.carve",
-  "en": "You carve the dark mark into the ground at your feet, each stroke placed with the utmost precision.",
-  "fr": "Vous tracez la marque occulte dans le sol à vos pieds, chaque trait dessiné avec la plus scrupuleuse précision."
+  "en": "You carve the dark mark into the ground at your feet, each stroke placed with the utmost precision."
  },
  {
   "idx": 155,
   "key": "finale.H.Silver.2.accepts",
-  "en": "The Sorceress accepts the bundle of dried herbs and sets them alight.",
-  "fr": "L'ensorceleuse accepte le bouquet d'herbes séchées et les enflamme."
+  "en": "The Sorceress accepts the bundle of dried herbs and sets them alight."
  },
  {
   "idx": 156,
   "key": "finale.W.Ritual.5.whisper.fail",
-  "en": "But it is so faint, compared to the bloodied memories of recent days. You whisper again, to imbue it with strength, and again, and many times more, until your breath is all but gone.",
-  "fr": "Mais il est si faible comparé aux souvenirs violents de ces jours passés. Vous murmurez une nouvelle fois afin de le renforcer, puis une autre fois, et d'autres encore, jusqu'à ce que vous n'ayez plus aucun souffle."
+  "en": "But it is so faint, compared to the bloodied memories of recent days. You whisper again, to imbue it with strength, and again, and many times more, until your breath is all but gone."
  },
  {
   "idx": 157,
   "key": "poi.king.beastmemory",
-  "en": "You recall the Beast's dreadful gaze, the pain you've seen in its eyes, and you tell the King of it. He listens. He nods. \"When you need my help,\" he says, now serious,",
-  "fr": "Vous vous remémorez le regard effrayant de la Bête, la douleur que vous avez perçue dans ses yeux, et en faites part au Roi. Il écoute. Il acquiesce. « Lorsque vous aurez besoin de mon aide, » dit-il le plus sérieusement du monde,"
+  "en": "You recall the Beast's dreadful gaze, the pain you've seen in its eyes, and you tell the King of it. He listens. He nods. \"When you need my help,\" he says, now serious,"
  },
  {
   "idx": 158,
   "key": "poi.spring.body.vision",
-  "en": "What fate has befallen him?",
-  "fr": "Quel sort s'est abattu sur lui ?"
+  "en": "What fate has befallen him?"
  },
  {
   "idx": 159,
   "key": "finale.H.Ritual.1.proceed.fail",
-  "en": "This is it, you think, ready to end this once and for all. But something… something is wrong. Fear grips you as you realize you must have made a mistake somewhere!",
-  "fr": "Vous êtes prêt, vous dites-vous, à mettre fin à tout ceci une bonne fois pour toutes. Mais quelque chose… quelque chose ne va pas. La peur vous assaille lorsque vous réalisez que vous devez avoir commis une erreur quelque part !"
+  "en": "This is it, you think, ready to end this once and for all. But something… something is wrong. Fear grips you as you realize you must have made a mistake somewhere!"
  },
  {
   "idx": 160,
   "key": "finale.W.Ritual.6.claws",
-  "en": "The Beast's claws flash before your eyes. An unexpected blow knocks you against a stone. Blood flows over your eyes, and your vision blurs. The world dims, and all that remains is a howl, full of pain. As you slip into blackness, something changes. The bestial howl shifts in tone, becoming a human cry…",
-  "fr": "Las griffes de la Bête apparaissent d'un coup devant vos yeux. Un coup inattendu vous expédie contre une pierre. Le sang coule de vos yeux et votre vision se trouble. Le monde s'estompe et il ne reste plus qu'un hurlement de douleur. Alors que vous sombrez dans les ténèbres, quelque chose change. Le hurlement bestial s'adoucit et devient un cri humain…"
+  "en": "The Beast's claws flash before your eyes. An unexpected blow knocks you against a stone. Blood flows over your eyes, and your vision blurs. The world dims, and all that remains is a howl, full of pain. As you slip into blackness, something changes. The bestial howl shifts in tone, becoming a human cry…"
  },
  {
   "idx": 161,
   "key": "finale.N.Recruit.6.innkeeper",
-  "en": "The Innkeeper approaches the Beast, raising the spear.",
-  "fr": "L'aubergiste approche de la Bête en levant la lance."
+  "en": "The Innkeeper approaches the Beast, raising the spear."
  },
  {
   "idx": 164,
   "key": "Dialog.Confirmation.Text_12",
-  "en": "Do you wish to spend 5 [[i:coin]]?",
-  "fr": "Voulez-vous payer 5 [[i:coin]] ?"
+  "en": "Do you wish to spend 5 [[i:coin]]?"
  },
  {
   "idx": 165,
   "key": "finale.W.Ritual.6.bow",
-  "en": "As you bow your head, you hear footsteps approaching you. You dare not look. Not until the gentle touch of a human hand assures you that the nightmare is finally over.",
-  "fr": "Alors que vous baissez la tête, vous entendez des bruits de pas se rapprocher de vous. Vous n'osez pas regarder. Pas avant que le tendre toucher d'une main humaine vous assure que le cauchemar est enfin terminé."
+  "en": "As you bow your head, you hear footsteps approaching you. You dare not look. Not until the gentle touch of a human hand assures you that the nightmare is finally over."
  },
  {
   "idx": 166,
   "key": "gain.dice.1",
-  "en": "[tech]Refresh 1 of your [[i:effort_die]].[/tech]",
-  "fr": "[tech]Régénérez 1 de vos [[i:effort_die]].[/tech]"
+  "en": "[tech]Refresh 1 of your [[i:effort_die]].[/tech]"
  }
 ]

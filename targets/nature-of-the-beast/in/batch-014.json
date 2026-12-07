@@ -2,229 +2,191 @@
  {
   "idx": 966,
   "key": "Action.DisplayText.Text_575",
-  "en": "\"This does not concern you,\" says the Fortuneteller, \"but I can take this off your hands. You won't find a better price.\"",
-  "fr": "« Cela ne vous concerne pas, » dit la diseuse de bonne aventure, « mais je peux vous en débarrasser. C'est la meilleure offre que l'on puisse vous faire. »"
+  "en": "\"This does not concern you,\" says the Fortuneteller, \"but I can take this off your hands. You won't find a better price.\""
  },
  {
   "idx": 967,
   "key": "finale.W.Ritual.4.unleash",
-  "en": "Now to unleash it. To break the curse.",
-  "fr": "Il est temps de le libérer. De briser la malédiction."
+  "en": "Now to unleash it. To break the curse."
  },
  {
   "idx": 968,
   "key": "Action.DisplayText.Text_626",
-  "en": "The Spring finally freezes, surrendering to winter. Did those gruesome events weaken its power?",
-  "fr": "La Source finit par geler, rendant les armes face à l'hiver. Les épouvantables événements auraient-ils affaibli son pouvoir ?"
+  "en": "The Spring finally freezes, surrendering to winter. Did those gruesome events weaken its power?"
  },
  {
   "idx": 969,
   "key": "Action.DisplayText.Text_631",
-  "en": "The Beast attacks! The grounds around the noble Manor to the northeast become a scene of slaughter. Men and animals alike lie dead. The Manor's gates are shut.",
-  "fr": "La Bête attaque ! Le terrain autour du vénérable manoir au nord-est se transforme en scène de massacre. Les hommes et les animaux y sont tués sans discernement. Les portes du manoir sont fermées."
+  "en": "The Beast attacks! The grounds around the noble Manor to the northeast become a scene of slaughter. Men and animals alike lie dead. The Manor's gates are shut."
  },
  {
   "idx": 970,
   "key": "Action.DisplayText.Text_576",
-  "en": "\"Why would you bring that to me, Huntsman? This is not what you want.\"",
-  "fr": "« Pourquoi m'apporter cela, Chasseur ? Ce n'est pas ce que vous voulez. »"
+  "en": "\"Why would you bring that to me, Huntsman? This is not what you want.\""
  },
  {
   "idx": 971,
   "key": "Action.DisplayText.Text_632",
-  "en": "The Bishop's efforts prove misguided in a most cruel way. The Beast, unimpeded by the sacred ground, enters the Church and chooses the Bishop as its next victim. There's not much left of the poor man after it is done. Is this vengeance for its lesser brethren, or just a horrible coincidence? A wave of terror floods the town, as even the Church proves to offer no sanctuary.",
-  "fr": "Les efforts de l'évêque s'avèrent vains... à un point terriblement cruel. Insensible à la sacralité des lieux, la Bête entre dans l'église et choisit l'évêque comme prochaine victime. Une fois que c'est fait, il ne reste plus grand chose du pauvre homme. Vengeait-il le sort de ses frères inférieurs, ou n'est-ce qu'une horrible coïncidence ? Une vague de terreur submerge la ville, car l'église n'est désormais plus un sanctuaire."
+  "en": "The Bishop's efforts prove misguided in a most cruel way. The Beast, unimpeded by the sacred ground, enters the Church and chooses the Bishop as its next victim. There's not much left of the poor man after it is done. Is this vengeance for its lesser brethren, or just a horrible coincidence? A wave of terror floods the town, as even the Church proves to offer no sanctuary."
  },
  {
   "idx": 972,
   "key": "Action.DisplayText.Text_577",
-  "en": "\"As it was foretold,\" says the Fortuneteller. \"Will you allow us to purify this cursed thing?\"",
-  "fr": "« C'est ce qui était annoncé, » explique solennellement la diseuse de bonne aventure. « Nous permettez-vous de purifier cette chose maudite ? »"
+  "en": "\"As it was foretold,\" says the Fortuneteller. \"Will you allow us to purify this cursed thing?\""
  },
  {
   "idx": 974,
   "key": "Action.DisplayText.Text_627",
-  "en": "In the far corner of the meadow, a dramatic scene is unfolding! A horse of rare beauty is assailed by a ravenous wolf! For now, it manages to evade the predator, but how long can it last?\n\n[[s:gain.dice.1]]",
-  "fr": "Une scène dramatique se déroule dans le coin le plus éloigné du pâturage. Un cheval d'une rare beauté est assailli par un loup affamé ! Pour le moment, il parvient à échapper à son prédateur, mais pour combien de temps ?\n\n[[s:gain.dice.1]]"
+  "en": "In the far corner of the meadow, a dramatic scene is unfolding! A horse of rare beauty is assailed by a ravenous wolf! For now, it manages to evade the predator, but how long can it last?\n\n[[s:gain.dice.1]]"
  },
  {
   "idx": 975,
   "key": "Action.DisplayText.Text_633",
-  "en": "The missing Mayor is the main topic of town gossip. Some blame his disappearance on his wife, who is widely distrusted. She's a strange woman who is rumored to dabble in the arcane arts. The Sorceress, some called her behind her back. When he disappeared, so did she.",
-  "fr": "La disparition du maire alimente tous les ragots du village. Certains accusent sa femme, en qui peu de gens ont confiance. C'est une femme étrange dont certaines rumeurs évoquent une pratique des arts de l'arcane. Derrière son dos, beaucoup l'appellent l'ensorceleuse. Elle a disparu en même temps que lui."
+  "en": "The missing Mayor is the main topic of town gossip. Some blame his disappearance on his wife, who is widely distrusted. She's a strange woman who is rumored to dabble in the arcane arts. The Sorceress, some called her behind her back. When he disappeared, so did she."
  },
  {
   "idx": 977,
   "key": "Action.DisplayText.Text_628",
-  "en": "The grounds look like a battlefield. The Beast's recent attack wreaked havoc on the Stable and the servants' quarters, leaving the place ruined and stained with blood.\n\n[[s:gain.dice.1]]",
-  "fr": "Le terrain ressemble à un champ de bataille. L'attaque récente de la Bête a fait des ravages dans l'étable et les quartiers des serviteurs, les transformant en ruines constellées de sang.\n\n[[s:gain.dice.1]]"
+  "en": "The grounds look like a battlefield. The Beast's recent attack wreaked havoc on the Stable and the servants' quarters, leaving the place ruined and stained with blood.\n\n[[s:gain.dice.1]]"
  },
  {
   "idx": 981,
   "key": "Action.DisplayText.Text_634",
-  "en": "\"Husband of a witch, son of a witch, nothing good could have come from this,\" some say about the missing Mayor. Others claim the Sorceress summoned the Beast to kill him as she hid in the Dark Woods.",
-  "fr": "« Époux d'une sorcière, fils d'une sorcière, il ne pouvait rien en ressortir de bon, » entend-on au sujet de la disparition du maire. D'autres rumeurs affirment que l'ensorceleuse a invoqué la Bête pendant qu'elle se cachait dans les Bois sombres."
+  "en": "\"Husband of a witch, son of a witch, nothing good could have come from this,\" some say about the missing Mayor. Others claim the Sorceress summoned the Beast to kill him as she hid in the Dark Woods."
  },
  {
   "idx": 982,
   "key": "Action.DisplayText.Text_629",
-  "en": "Drawn by rumors of the monster, the Bishop himself arrives in town. He takes up residence in the Church, and it's said that he offers a reward to anyone who slays the wolves threatening the faithful. He believes them to be in league with the Beast.",
-  "fr": "Attiré par les rumeurs autour du monstre, l'évêque en personne arrive en ville. Il s'établit dans l'église, et il se dit qu'il récompensera quiconque tuera les loups qui menacent les fidèles. Il est persuadé qu'ils sont de la même engeance que la Bête."
+  "en": "Drawn by rumors of the monster, the Bishop himself arrives in town. He takes up residence in the Church, and it's said that he offers a reward to anyone who slays the wolves threatening the faithful. He believes them to be in league with the Beast."
  },
  {
   "idx": 984,
   "key": "Action.DisplayText.Text_640",
-  "en": "Set up the Old Pathfinder's Trade Stack with:\n\n[[itm:Bow]]\n[[itm:Torch]]\n[[itm:Trap]] × 2\n[[itm:Rope]]\n[[itm:Net]]",
-  "fr": "Préparez la pile Commerce du vieil explorateur avec :\n\n[[itm:Bow]]\n[[itm:Torch]]\n[[itm:Trap]] × 2\n[[itm:Rope]]\n[[itm:Net]]"
+  "en": "Set up the Old Pathfinder's Trade Stack with:\n\n[[itm:Bow]]\n[[itm:Torch]]\n[[itm:Trap]] × 2\n[[itm:Rope]]\n[[itm:Net]]"
  },
  {
   "idx": 986,
   "key": "Action.DisplayText.Text_641",
-  "en": "Set up the Smith's Trade Stack with:\n\n[[itm:Hatchet]] × 2\n[[itm:Lockpick]] × 2\n[[itm:Sword]] × 2\n[[itm:Trap]]\n[[itm:Crossbow]]",
-  "fr": "Préparez la pile Commerce du forgeron avec :\n\n[[itm:Hatchet]] × 2\n[[itm:Lockpick]] × 2\n[[itm:Sword]] × 2\n[[itm:Trap]]\n[[itm:Crossbow]]"
+  "en": "Set up the Smith's Trade Stack with:\n\n[[itm:Hatchet]] × 2\n[[itm:Lockpick]] × 2\n[[itm:Sword]] × 2\n[[itm:Trap]]\n[[itm:Crossbow]]"
  },
  {
   "idx": 989,
   "key": "Action.DisplayText.Text_642",
-  "en": "Set up the Romani's Trade Stack with:\n\n[[itm:Horse]]\n[[itm:Medicine]] x2\n[[itm:Torch]]\n[[itm:Lantern]]",
-  "fr": "Préparez la pile Commerce des Tziganes avec :\n\n[[itm:Horse]]\n[[itm:Medicine]] x2\n[[itm:Torch]]\n[[itm:Lantern]]"
+  "en": "Set up the Romani's Trade Stack with:\n\n[[itm:Horse]]\n[[itm:Medicine]] x2\n[[itm:Torch]]\n[[itm:Lantern]]"
  },
  {
   "idx": 992,
   "key": "Action.DisplayText.Text_643",
-  "en": "The townsfolk inside are busy discussing current events. In the days of the Beast, there's much to talk about, but they fall silent as you join them, and they quickly make their excuses. Rumors of your interest in the monster are spreading.\nSomeone pushes a talisman into your hand. \"It protects you from evil,\" they say, almost apologetically.\n\n[[s:gain.talisman]]",
-  "fr": "Les citadins présents sont accaparés par leurs discussions au sujet des événements récents. Pendant ces jours de la Bête, il y a beaucoup à dire, mais quand vous les rejoignez, tous se taisent et s'excusent. Les rumeurs sur votre intérêt pour le monstre se répandent.\nQuelqu'un fourre un talisman dans votre main. « Il vous protègera du mal, » vous dit-on, sur un ton presque désolé.\n\n[[s:gain.talisman]]"
+  "en": "The townsfolk inside are busy discussing current events. In the days of the Beast, there's much to talk about, but they fall silent as you join them, and they quickly make their excuses. Rumors of your interest in the monster are spreading.\nSomeone pushes a talisman into your hand. \"It protects you from evil,\" they say, almost apologetically.\n\n[[s:gain.talisman]]"
  },
  {
   "idx": 993,
   "key": "Action.DisplayText.Text_593",
-  "en": "It's of no use when it comes to opening this door. You only waste time.",
-  "fr": "Cela ne vous est d'aucune utilité pour ouvrir la porte. Vous ne faites que perdre votre temps."
+  "en": "It's of no use when it comes to opening this door. You only waste time."
  },
  {
   "idx": 994,
   "key": "Action.DisplayText.Text_588",
-  "en": "Perhaps foolishly, you shout out, demanding that whoever can hear you show themselves. Only wolves respond. The Woods feel even more hostile than before.\nYou gather all your determination.\n\n[[s:gain.dice.1]]\n[[s:gain.power.1]]",
-  "fr": "Vous vous montrez peut-être d'une imprudence assez naïve en criant à quiconque vous entend de se manifester. Seuls les loups vous répondent. Les Bois semblent encore plus hostiles qu'auparavant.\nVous rassemblez toute votre détermination.\n\n[[s:gain.dice.1]]\n[[s:gain.power.1]]"
+  "en": "Perhaps foolishly, you shout out, demanding that whoever can hear you show themselves. Only wolves respond. The Woods feel even more hostile than before.\nYou gather all your determination.\n\n[[s:gain.dice.1]]\n[[s:gain.power.1]]"
  },
  {
   "idx": 998,
   "key": "Action.DisplayText.Text_639",
-  "en": "The Beast slinks back into the shadows, leaving behind only the bloody remains of its latest victim.",
-  "fr": "La Bête s'en retourne dans les ombres, ne laissant derrière elle que les restes sanguinolents de sa dernière victime."
+  "en": "The Beast slinks back into the shadows, leaving behind only the bloody remains of its latest victim."
  },
  {
   "idx": 1000,
   "key": "Action.DisplayText.Text_700",
-  "en": "The Doctor is overjoyed. \"This will save lives! It's so hard to get any proper supplies in a town this insignificant… Sorry, no offense intended.\" He looks around, quickly assessing his patients. \"It's a good deed you've done today.\"\n\n[tech]Discard the [[itm:Herbs]].[/tech]",
-  "fr": "Le médecin ne retient pas sa joie. « Cela va sauver des vies ! Si vous saviez comme il est difficile d'obtenir des produits de qualité dans une ville aussi insignifiante… Désolé, je ne voulais pas vous offenser. » Il jette un regard alentour, jaugeant ses patients d'un coup d'œil. « Vous avez accompli une bonne action aujourd'hui. »\n\n[tech]Défaussez les [[itm:Herbs]].[/tech]"
+  "en": "The Doctor is overjoyed. \"This will save lives! It's so hard to get any proper supplies in a town this insignificant… Sorry, no offense intended.\" He looks around, quickly assessing his patients. \"It's a good deed you've done today.\"\n\n[tech]Discard the [[itm:Herbs]].[/tech]"
  },
  {
   "idx": 1001,
   "key": "Action.DisplayText.Text_650",
-  "en": "It is said there are powers older and stronger than mere devils.\n[[s:poi.devil.charm]]\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]",
-  "fr": "Il paraît qu'il existe des pouvoirs plus anciens et plus puissants que les simples démons.\n[[s:poi.devil.charm]]\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]"
+  "en": "It is said there are powers older and stronger than mere devils.\n[[s:poi.devil.charm]]\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]"
  },
  {
   "idx": 1003,
   "key": "Action.DisplayText.Text_701",
-  "en": "\"The Priest would gladly help you,\" she laughs, \"if you solve his problem with… me!\"",
-  "fr": "« Le prêtre vous aidera volontiers, » dit-elle en riant, « Si vous parvenez à résoudre le problème qu'il a… avec moi ! »"
+  "en": "\"The Priest would gladly help you,\" she laughs, \"if you solve his problem with… me!\""
  },
  {
   "idx": 1005,
   "key": "Action.DisplayText.Text_646",
-  "en": "This is not a ritual item. There is no point in leaving it here.",
-  "fr": "Ce n'est pas un objet de rituel. Cela ne sert à rien de le laisser ici."
+  "en": "This is not a ritual item. There is no point in leaving it here."
  },
  {
   "idx": 1006,
   "key": "Action.DisplayText.Text_651",
-  "en": "What sort of madman plows the fields in winter? What sort of strange riddles leave his mouth? Where do the rats come from? The details of the… wrongness… of the scene come to you gradually. The smell of sulfur. The fact that neither the plow nor the Plowman himself seem to leave any tracks in the snow. \nAs the dreadful realization dawns upon you, the Plowman gives you a mischievous smile and winks.",
-  "fr": "Quel genre de fou laboure les champs en hiver ? Quelles énigmes étranges sortent de sa bouche ? D'où viennent les rats ? Les détails de… l'incongruité… de la scène vous viennent petit à petit. L'odeur du souffre. Le fait que ni la charrue ni le laboureur ne laissent de traces dans la neige...\nAlors que vous commencez à percevoir les implications de vos terrifiantes observations, le laboureur vous adresse un sourire complice et un clin d'œil malicieux."
+  "en": "What sort of madman plows the fields in winter? What sort of strange riddles leave his mouth? Where do the rats come from? The details of the… wrongness… of the scene come to you gradually. The smell of sulfur. The fact that neither the plow nor the Plowman himself seem to leave any tracks in the snow. \nAs the dreadful realization dawns upon you, the Plowman gives you a mischievous smile and winks."
  },
  {
   "idx": 1009,
   "key": "Action.DisplayText.Text_652",
-  "en": "It is said no dark creature can bear the sight of a holy symbol.\n[[s:poi.devil.charm]]\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]",
-  "fr": "Il se dit qu'aucune créature des ombres ne peut supporter la vue d'un symbole sacré.\n[[s:poi.devil.charm]]\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]"
+  "en": "It is said no dark creature can bear the sight of a holy symbol.\n[[s:poi.devil.charm]]\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]"
  },
  {
   "idx": 1010,
   "key": "Action.DisplayText.Text_647",
-  "en": "You gather some of the blood of the Beast's victim. It is said that it can hold magical properties.\n\n[[s:gain.innocentblood]]",
-  "fr": "Vous rassemblez un peu de sang de la victime de la Bête. Il paraît qu'il peut posséder certaines propriétés magiques.\n\n[[s:gain.innocentblood]]"
+  "en": "You gather some of the blood of the Beast's victim. It is said that it can hold magical properties.\n\n[[s:gain.innocentblood]]"
  },
  {
   "idx": 1012,
   "key": "Action.DisplayText.Text_648",
-  "en": "Sometimes discretion is the better part of valor. You decide to avoid the monster for now.\n\n[[s:gain.dice.1]]",
-  "fr": "Quelquefois, il y a du courage à rester discret. Vous décidez qu'il vaut mieux éviter le monstre pour le moment.\n\n[[s:gain.dice.1]]"
+  "en": "Sometimes discretion is the better part of valor. You decide to avoid the monster for now.\n\n[[s:gain.dice.1]]"
  },
  {
   "idx": 1013,
   "key": "Action.DisplayText.Text_653",
-  "en": "It is said that salt wards off evil.\n[[s:poi.devil.charm]]\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]",
-  "fr": "Il se dit que le sel protège du mal.\n[[s:poi.devil.charm]]\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]"
+  "en": "It is said that salt wards off evil.\n[[s:poi.devil.charm]]\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]"
  },
  {
   "idx": 1014,
   "key": "Action.DisplayText.Text_703",
-  "en": "…and the pesky animal falls dead. The Poor Farmer rejoices.\n\n[[s:gain.bloodytrophy]]",
-  "fr": "… et l'animal nuisible s'effondre. Le pauvre fermier est ravi !\n\n[[s:gain.bloodytrophy]]"
+  "en": "…and the pesky animal falls dead. The Poor Farmer rejoices.\n\n[[s:gain.bloodytrophy]]"
  },
  {
   "idx": 1016,
   "key": "Action.DisplayText.Text_704",
-  "en": "You wait, patiently, hidden near the chicken coop. You don't have to wait long; the fox appears again, in search of easy prey. You line up a shot…",
-  "fr": "Vous attendez patiemment, en planque près du poulailler. Vous n'avez pas à attendre longtemps : le renard réapparait, à la recherche d'une proie facile. Vous le mettez en joue…"
+  "en": "You wait, patiently, hidden near the chicken coop. You don't have to wait long; the fox appears again, in search of easy prey. You line up a shot…"
  },
  {
   "idx": 1017,
   "key": "Action.DisplayText.Text_649",
-  "en": "A bloodcurdling howl rings in the air. It may be unwise to approach the Beast without a good reason.",
-  "fr": "Un hurlement à glacer le sang résonne dans l'air. Il n'est sans doute pas sage d'approcher la Bête sans une bonne raison."
+  "en": "A bloodcurdling howl rings in the air. It may be unwise to approach the Beast without a good reason."
  },
  {
   "idx": 1018,
   "key": "Action.DisplayText.Text_660",
-  "en": "\"Do you really think so?\" The Priest is still torn, but your arguments seem to work. \"So be it, then. As soon as the Fortuneteller agrees to see me, I'll go pay her a visit.\"",
-  "fr": "« Vous le pensez réellement ? » Le prêtre est toujours partagé, mais vos arguments semblent porter. « Qu'il en soit donc ainsi. Dès que la diseuse de bonne aventure acceptera de me rencontrer, je lui rendrai visite. »"
+  "en": "\"Do you really think so?\" The Priest is still torn, but your arguments seem to work. \"So be it, then. As soon as the Fortuneteller agrees to see me, I'll go pay her a visit.\""
  },
  {
   "idx": 1019,
   "key": "Action.DisplayText.Text_710",
-  "en": "\"Blood still covers it. Maybe you'll be in need of blood.\"",
-  "fr": "« Il est encore recouvert de sang. Peut-être en aurez-vous besoin. »"
+  "en": "\"Blood still covers it. Maybe you'll be in need of blood.\""
  },
  {
   "idx": 1020,
   "key": "Action.DisplayText.Text_705",
-  "en": "The Beast slinks back to the shadows. Where is it hiding?",
-  "fr": "La Bête s'en retourne dans les ombres. Où se cache-t-elle ?"
+  "en": "The Beast slinks back to the shadows. Where is it hiding?"
  },
  {
   "idx": 1021,
   "key": "finale.W.Ritual.1.workfast",
-  "en": "You work fast, preparing the altar, the fires, the protective circle. Your experience serves you well as you restore the Standing Stones to their former glory. The sacrifice can commence.",
-  "fr": "Vous agissez vite, préparant l'autel, les feux, le cercle de protection. Votre expérience vous est d'une grande utilité et vous rendez les Pierres dressées à leur ancienne gloire. Le sacrifice peut commencer."
+  "en": "You work fast, preparing the altar, the fires, the protective circle. Your experience serves you well as you restore the Standing Stones to their former glory. The sacrifice can commence."
  },
  {
   "idx": 1022,
   "key": "Action.DisplayText.Text_711",
-  "en": "\"The Bishop promised to reward anyone who rids us of wolves, and this looks like convincing proof!\"",
-  "fr": "« L'évêque a promis une récompense à quiconque nous débarrassera des loups, et cela a l'air d'en être une preuve convaincante ! »"
+  "en": "\"The Bishop promised to reward anyone who rids us of wolves, and this looks like convincing proof!\""
  },
  {
   "idx": 1023,
   "key": "Action.DisplayText.Text_706",
-  "en": "The Bishop offers a reward for slain wolves, but what can one like him know of wolves? Quite possibly, he'd accept this as well.",
-  "fr": "L'évêque propose une récompense pour chaque loup tué, mais qu'est-ce que quelqu'un comme lui peut connaître aux loups ? Il est fort possible qu'il l'accepte également."
+  "en": "The Bishop offers a reward for slain wolves, but what can one like him know of wolves? Quite possibly, he'd accept this as well."
  },
  {
   "idx": 1024,
   "key": "Action.DisplayText.Text_661",
-  "en": "[[s:poi.fortuneteller.priest.followup]] \"Believe it or not, you were of much help to me.\"",
-  "fr": "[[s:poi.fortuneteller.priest.followup]] « Croyez-le ou non, vous m'avez été d'une grande aide. »"
+  "en": "[[s:poi.fortuneteller.priest.followup]] \"Believe it or not, you were of much help to me.\""
  }
 ]

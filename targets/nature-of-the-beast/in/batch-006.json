@@ -2,427 +2,356 @@
  {
   "idx": 372,
   "key": "finale.H.Silver.6.fail",
-  "en": "Why do you feel regret?\n\nWhat should be the story of a monster slayer feels like a common murder. You silence these thoughts. There's no room for doubts now. For better or for worse, the Beast has met its end.",
-  "fr": "Pourquoi ressentez-vous des regrets ?\n\nCe qui devrait être l'histoire épique d'un tueur de monstres ressemble à un meurtre ordinaire. Vous étouffez ces pensées. Il n'est plus temps de douter. Pour le meilleur ou pour le pire, la Bête est morte."
+  "en": "Why do you feel regret?\n\nWhat should be the story of a monster slayer feels like a common murder. You silence these thoughts. There's no room for doubts now. For better or for worse, the Beast has met its end."
  },
  {
   "idx": 373,
   "key": "ending.N.fail",
-  "en": "The Noble, having lost his one chance of earning glory, left in shame, mocked by the villagers. It's said that he soon perished in some other misguided heroic endeavor.",
-  "fr": "Le Noble, qui avait perdu toute chance de se couvrir de gloire, est parti couvert de honte sous les moqueries des villageois. Il paraît qu'il mourut bientôt lors d'une autre aventure héroïque malencontreuse."
+  "en": "The Noble, having lost his one chance of earning glory, left in shame, mocked by the villagers. It's said that he soon perished in some other misguided heroic endeavor."
  },
  {
   "idx": 374,
   "key": "finale.N.Recruit.4.barricade",
-  "en": "Everything from sharpened stakes to overturned carts is used as material to quickly form barricades that will funnel the Beast right here, to your defensive position in the square. Then comes the wait… dreadfully short.",
-  "fr": "Des pieux aiguisés aux chariots renversés, tout est utilisé comme matériau pour former rapidement les barricades qui guideront la Bête vers votre position défensive sur la place. Puis vient l'attente… terriblement courte."
+  "en": "Everything from sharpened stakes to overturned carts is used as material to quickly form barricades that will funnel the Beast right here, to your defensive position in the square. Then comes the wait… dreadfully short."
  },
  {
   "idx": 375,
   "key": "solo.extra.H.Silver",
-  "en": "Is the Beast avoiding you? Your preparations have made it hesitant.",
-  "fr": "Est-ce que la Bête vous évite ? Vos préparatifs l'ont rendue hésitante."
+  "en": "Is the Beast avoiding you? Your preparations have made it hesitant."
  },
  {
   "idx": 376,
   "key": "poi.mausoleum.folio",
-  "en": "Inside, drowned in an eerie light, stands a pedestal, upon which an occult Folio lies. Its cover is adorned with sigils that make your vision blur. You can feel an aura of unholy power around the book…",
-  "fr": "À l'intérieur, noyé dans une lumière étrange, se trouve un piédestal sur lequel un folio occulte est posé. Sa couverture est ornée de sceaux qui vous troublent la vue. Vous sentez une aura de pouvoir impie entourer le livre…"
+  "en": "Inside, drowned in an eerie light, stands a pedestal, upon which an occult Folio lies. Its cover is adorned with sigils that make your vision blur. You can feel an aura of unholy power around the book…"
  },
  {
   "idx": 377,
   "key": "Dialog.Text_1",
-  "en": "Open the tabernacle.",
-  "fr": "Ouvrir le tabernacle."
+  "en": "Open the tabernacle."
  },
  {
   "idx": 378,
   "key": "poi.king.hunt",
-  "en": "\"I can lend you my strength,\" the King says, suddenly serious.",
-  "fr": "« Je vous apporterai ma force, » dit le Roi, soudain très sérieux."
+  "en": "\"I can lend you my strength,\" the King says, suddenly serious."
  },
  {
   "idx": 379,
   "key": "Dialog.Text_2",
-  "en": "Look at the stained glass.",
-  "fr": "Regarder les vitraux."
+  "en": "Look at the stained glass."
  },
  {
   "idx": 380,
   "key": "Dialog.Text_3",
-  "en": "Steal the coins.",
-  "fr": "Voler les pièces."
+  "en": "Steal the coins."
  },
  {
   "idx": 381,
   "key": "Dialog.Text_4",
-  "en": "Search the Mausoleum.",
-  "fr": "Fouiller le mausolée."
+  "en": "Search the Mausoleum."
  },
  {
   "idx": 382,
   "key": "finale.W.Ritual.6.desc.blood",
-  "en": "Its fur is matted with blood.",
-  "fr": "Ses poils sont si imprégnés de sang qu'ils forment comme une deuxième fourrure, d'un rouge profond."
+  "en": "Its fur is matted with blood."
  },
  {
   "idx": 383,
   "key": "Dialog.Text_5",
-  "en": "Get through the door.",
-  "fr": "Passer la porte."
+  "en": "Get through the door."
  },
  {
   "idx": 384,
   "key": "finale.H.Ritual.2.incorrect",
-  "en": "The body resists it, no matter how wicked the curse.",
-  "fr": "Le corps résiste, malgré la malignité de la malédiction."
+  "en": "The body resists it, no matter how wicked the curse."
  },
  {
   "idx": 385,
   "key": "Dialog.Text_6",
-  "en": "Pry the mask from his fingers.",
-  "fr": "Arracher le masque de ses doigts."
+  "en": "Pry the mask from his fingers."
  },
  {
   "idx": 386,
   "key": "finale.N.Recruit.3.fire.win",
-  "en": "Flames burn bright, basking the town square in red light. There's determination on the men's faces as they watchfully peer into the darkness beyond.",
-  "fr": "Les flammes brûlent haut, baignant la place de la ville d'une lumière rouge. La détermination se lit sur le visage des hommes alors qu'ils scrutent minutieusement l'obscurité."
+  "en": "Flames burn bright, basking the town square in red light. There's determination on the men's faces as they watchfully peer into the darkness beyond."
  },
  {
   "idx": 387,
   "key": "finale.N.Recruit.5.bygod",
-  "en": "By God, how strong it is! You scramble back to your feet as the monster rushes toward you. You dodge its attack by mere inches and strike again. It howls in pain and retaliates with a blow that knocks you off your feet.",
-  "fr": "Par Dieu, ce qu'il est fort ! Vous vous remettez debout en toute hâte alors que le monstre se précipite vers vous. Vous esquivez son attaque de quelques centimètres et frappez à nouveau. Il hurle de douleur et réplique d'un coup qui vous fait perdre l'équilibre."
+  "en": "By God, how strong it is! You scramble back to your feet as the monster rushes toward you. You dodge its attack by mere inches and strike again. It howls in pain and retaliates with a blow that knocks you off your feet."
  },
  {
   "idx": 388,
   "key": "Dialog.Text_7",
-  "en": "Pick up the mask.",
-  "fr": "Ramasser le masque."
+  "en": "Pick up the mask."
  },
  {
   "idx": 389,
   "key": "Dialog.Text_8",
-  "en": "Analyze the footprints.",
-  "fr": "Analyser les empreintes de pas."
+  "en": "Analyze the footprints."
  },
  {
   "idx": 390,
   "key": "Dialog.Text_9",
-  "en": "Drink the water.",
-  "fr": "Boire l'eau."
+  "en": "Drink the water."
  },
  {
   "idx": 391,
   "key": "poi.field.desc.inner.2",
-  "en": "The Stallion trots around the frozen field, keeping a safe distance. It's safe for now, but the wolves may yet return.",
-  "fr": "L'étalon trotte autour du champ gelé, conservant une certaine distance de sécurité. Il est pour le moment à l'abri, mais le loup risque de revenir."
+  "en": "The Stallion trots around the frozen field, keeping a safe distance. It's safe for now, but the wolves may yet return."
  },
  {
   "idx": 392,
   "key": "finale.H.Ritual.2.book",
-  "en": "The Folio - what dark secrets have been bound within?",
-  "fr": "Le Folio – quels sombres secrets ont été capturés dans ses pages ?"
+  "en": "The Folio - what dark secrets have been bound within?"
  },
  {
   "idx": 393,
   "key": "lose.power.1",
-  "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]].[/tech]",
-  "fr": "[tech]Perdez [[i:pip_pow]] [[i:pip_lose]].[/tech]"
+  "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]].[/tech]"
  },
  {
   "idx": 394,
   "key": "lose.power.2",
-  "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]].[/tech]",
-  "fr": "[tech]Perdez [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]].[/tech]"
+  "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]].[/tech]"
  },
  {
   "idx": 395,
   "key": "lose.power.3",
-  "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]].[/tech]",
-  "fr": "[tech]Perdez [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]].[/tech]"
+  "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]].[/tech]"
  },
  {
   "idx": 396,
   "key": "finale.H.Silver.5.provoke.fail",
-  "en": "It utterly ignores you, towering over its cornered victim. You curse and stumble through the snow, unsure whether you'll reach it in time. The Beast itself gives you a chance! Instead of killing the woman instantly, it howls once again, in cruel triumph. How… human of it, you think.",
-  "fr": "Elle vous ignore totalement, dominant sa victime acculée. Vous jurez en trébuchant dans la neige, incapable de savoir si vous l'atteindrez à temps. C'est la Bête elle-même qui vous donne une opportunité ! Au lieu de tuer la femme tout de suite, elle pousse un puissant hurlement pour signifier sa cruelle victoire. Voilà un comportement décidément très... humain, pensez-vous."
+  "en": "It utterly ignores you, towering over its cornered victim. You curse and stumble through the snow, unsure whether you'll reach it in time. The Beast itself gives you a chance! Instead of killing the woman instantly, it howls once again, in cruel triumph. How… human of it, you think."
  },
  {
   "idx": 398,
   "key": "finale.W.recruit.3.words",
-  "en": "The words of forgiveness are spoken again.",
-  "fr": "Les paroles de pardon sont de nouveau prononcées."
+  "en": "The words of forgiveness are spoken again."
  },
  {
   "idx": 401,
   "key": "finale.W.recruit.6.wounds",
-  "en": "The wounds remain, you notice with pity, but they're not beyond your skill.",
-  "fr": "Vous remarquez avec tristesse que les blessures restent, mais vous pensez pouvoir les soigner."
+  "en": "The wounds remain, you notice with pity, but they're not beyond your skill."
  },
  {
   "idx": 402,
   "key": "poi.farm.desc.inner",
-  "en": "You enter the hut and come upon a quarrel between the Poor Farmer and his wife. \"Not only did our boy disappear,\" you hear, \"but we'll soon have no chickens, if nothing is done about that fox!\" The farmer looks to you for help, with nothing in return but his future assistance.",
-  "fr": "Vous entrez dans la hutte et arrivez au milieu d'une dispute entre le pauvre fermier et sa femme. « Non seulement notre fils a disparu, » entendez-vous, « mais nous n'aurons bientôt plus de poulets si l'on ne fait rien contre ce renard ! » Le fermier se tourne vers vous en espérant votre aide, sans rien d'autre à offrir que son aide en retour."
+  "en": "You enter the hut and come upon a quarrel between the Poor Farmer and his wife. \"Not only did our boy disappear,\" you hear, \"but we'll soon have no chickens, if nothing is done about that fox!\" The farmer looks to you for help, with nothing in return but his future assistance."
  },
  {
   "idx": 407,
   "key": "finale.W.recruit.6.changes",
-  "en": "And a human, compassionate glint returns to its eyes. Among cries of panic, its shape shifts and changes.",
-  "fr": "Puis une lueur de compassion humaine revient dans ses yeux. Au milieu des pleurs et des cris de panique, son apparence se trouble et change."
+  "en": "And a human, compassionate glint returns to its eyes. Among cries of panic, its shape shifts and changes."
  },
  {
   "idx": 408,
   "key": "poi.ruins.chalice",
-  "en": "There's a chalice inside, its surface shining as only silver can. How long has it been here, forgotten by all?",
-  "fr": "Il y a un calice à l'intérieur, dont la surface brille comme seul l'argent est capable de briller. Combien de temps est-il resté là, oublié de tous ?"
+  "en": "There's a chalice inside, its surface shining as only silver can. How long has it been here, forgotten by all?"
  },
  {
   "idx": 409,
   "key": "finale.H.Ritual.2.fail",
-  "en": "Somewhere, barely audible, a defiant howl rings. The Beast resists, clinging to its shape. You strain your will, you spend your power, you overwhelm the resistance. Even then, you're not sure whether you've succeeded.",
-  "fr": "Quelque part, à peine audible, retentit un hurlement de défi. La Bête résiste, s'accrochant à sa forme. Vous canalisez votre volonté, puisez dans votre pouvoir et parvenez à surmonter sa résistance. Et malgré tous vos efforts, vous n'avez la certitude d'avoir réussi..."
+  "en": "Somewhere, barely audible, a defiant howl rings. The Beast resists, clinging to its shape. You strain your will, you spend your power, you overwhelm the resistance. Even then, you're not sure whether you've succeeded."
  },
  {
   "idx": 410,
   "key": "poi.beast.H",
-  "en": "No matter. What was started must be finished, and you'll be the one to do it.",
-  "fr": "Peu importe. Ce qui a été commencé doit être achevé, et ce sera par vos actions."
+  "en": "No matter. What was started must be finished, and you'll be the one to do it."
  },
  {
   "idx": 411,
   "key": "finale.N.Silver.2.villagers",
-  "en": "Curious villagers gather behind you, watching. Do they expect a spectacle?",
-  "fr": "Les villageois curieux se rassemblent derrière vous et observent. Attendent-ils un spectacle ?"
+  "en": "Curious villagers gather behind you, watching. Do they expect a spectacle?"
  },
  {
   "idx": 412,
   "key": "poi.beast.N",
-  "en": "No matter. It's a monster, it must be slain, and when the time comes, you won't hesitate.",
-  "fr": "Peu importe. C'est un monstre. Il doit être abattu, et quand le temps sera venu, vous n'hésiterez pas."
+  "en": "No matter. It's a monster, it must be slain, and when the time comes, you won't hesitate."
  },
  {
   "idx": 413,
   "key": "Dialog.Confirmation.YesButtonText_10",
-  "en": "Sacrifice an animal.",
-  "fr": "Sacrifier un animal."
+  "en": "Sacrifice an animal."
  },
  {
   "idx": 414,
   "key": "Dialog.Confirmation.YesButtonText_11",
-  "en": "You have an animal with you.",
-  "fr": "Vous avez un animal avec vous."
+  "en": "You have an animal with you."
  },
  {
   "idx": 415,
   "key": "Dialog.Confirmation.YesButtonText_12",
-  "en": "Burn it.",
-  "fr": "Y mettre le feu."
+  "en": "Burn it."
  },
  {
   "idx": 416,
   "key": "Dialog.Confirmation.YesButtonText_13",
-  "en": "You are prepared.",
-  "fr": "Vous êtes prêt."
+  "en": "You are prepared."
  },
  {
   "idx": 417,
   "key": "Dialog.Confirmation.YesButtonText_14",
-  "en": "You have herbs.",
-  "fr": "Vous avez des herbes."
+  "en": "You have herbs."
  },
  {
   "idx": 418,
   "key": "Dialog.Confirmation.YesButtonText_20",
-  "en": "Hand them something to trap the Beast.",
-  "fr": "Leur donner quelque chose permettant de piéger la Bête."
+  "en": "Hand them something to trap the Beast."
  },
  {
   "idx": 419,
   "key": "Dialog.Confirmation.YesButtonText_15",
-  "en": "Use a holy item.",
-  "fr": "Utiliser un objet sacré."
+  "en": "Use a holy item."
  },
  {
   "idx": 420,
   "key": "Dialog.Confirmation.YesButtonText_16",
-  "en": "You have fire.",
-  "fr": "Vous avez du feu."
+  "en": "You have fire."
  },
  {
   "idx": 421,
   "key": "Dialog.Confirmation.YesButtonText_21",
-  "en": "You've prepared some.",
-  "fr": "Vous en avez préparé."
+  "en": "You've prepared some."
  },
  {
   "idx": 422,
   "key": "Dialog.Confirmation.YesButtonText_17",
-  "en": "You are well armed.",
-  "fr": "Vous êtes bien armé."
+  "en": "You are well armed."
  },
  {
   "idx": 423,
   "key": "poi.beast.W",
-  "en": "Painful as it is to watch, your hope is renewed. You still have a chance.",
-  "fr": "Aussi douloureux que ce soit à regarder, vous retrouvez de l'espoir. Vous avez encore une chance."
+  "en": "Painful as it is to watch, your hope is renewed. You still have a chance."
  },
  {
   "idx": 424,
   "key": "Dialog.Confirmation.YesButtonText_22",
-  "en": "You've brought a charm.",
-  "fr": "Vous avez apporté un charme."
+  "en": "You've brought a charm."
  },
  {
   "idx": 425,
   "key": "Dialog.Confirmation.YesButtonText_18",
-  "en": "Yes.",
-  "fr": "Oui."
+  "en": "Yes."
  },
  {
   "idx": 426,
   "key": "Dialog.Confirmation.YesButtonText_23",
-  "en": "You have fire with you.",
-  "fr": "Vous avez du feu avec vous."
+  "en": "You have fire with you."
  },
  {
   "idx": 427,
   "key": "Dialog.Confirmation.YesButtonText_19",
-  "en": "Distribute some tools.",
-  "fr": "Distribuer des outils."
+  "en": "Distribute some tools."
  },
  {
   "idx": 428,
   "key": "Dialog.Confirmation.YesButtonText_24",
-  "en": "With a sacrifice.",
-  "fr": "Avec un sacrifice."
+  "en": "With a sacrifice."
  },
  {
   "idx": 429,
   "key": "Dialog.Confirmation.YesButtonText_30",
-  "en": "Yes.",
-  "fr": "Oui."
+  "en": "Yes."
  },
  {
   "idx": 430,
   "key": "Dialog.Confirmation.YesButtonText_25",
-  "en": "You brought offerings.",
-  "fr": "Vous avez apporté des offrandes."
+  "en": "You brought offerings."
  },
  {
   "idx": 431,
   "key": "Dialog.Confirmation.YesButtonText_31",
-  "en": "Light the way.",
-  "fr": "Éclairer le chemin."
+  "en": "Light the way."
  },
  {
   "idx": 432,
   "key": "Dialog.Confirmation.YesButtonText_26",
-  "en": "You have a proper charm.",
-  "fr": "Vous possédez un charme approprié."
+  "en": "You have a proper charm."
  },
  {
   "idx": 434,
   "key": "Dialog.Confirmation.YesButtonText_27",
-  "en": "With wolf flesh.",
-  "fr": "Avec de la chair de loup."
+  "en": "With wolf flesh."
  },
  {
   "idx": 435,
   "key": "Dialog.Confirmation.YesButtonText_28",
-  "en": "With something from his home.",
-  "fr": "Avec quelque chose provenant de sa maison."
+  "en": "With something from his home."
  },
  {
   "idx": 437,
   "key": "Dialog.Confirmation.YesButtonText_29",
-  "en": "Get through the lock.",
-  "fr": "Utiliser un objet sur la serrure."
+  "en": "Get through the lock."
  },
  {
   "idx": 439,
   "key": "Dialog.Confirmation.YesButtonText_40",
-  "en": "Tend to his wounds.",
-  "fr": "Panser ses blessures."
+  "en": "Tend to his wounds."
  },
  {
   "idx": 441,
   "key": "Dialog.Confirmation.YesButtonText_41",
-  "en": "Yes.",
-  "fr": "Oui."
+  "en": "Yes."
  },
  {
   "idx": 443,
   "key": "ScenarioDetails.Description_1",
-  "en": "It was a dark night in the dead of winter when the terrible howl resounded for the first time. No strangers to wolves, the men quickly assembled a hunting party. \nThe few who returned, bloodied and terrified, spoke of a monster. A werewolf, hungry for human flesh.\nThe townsfolk turned to the Mayor, once a famed warrior, but they found his house dark and abandoned! Did he abandon his kin to the mercy of the monster? Or had some other darker fate befallen him? As the Beast prowled the woods, many wondered: What does it want? Where did it come from? And, most of all, how to put an end to this nightmare? \nBut there were a few who knew their fates were, for various reasons, tied to the monster. And so, the threads of Destiny became interwoven for the first time.",
-  "fr": "C'est au plus profond de la nuit, dans le froid mortel de l'hiver, que l'effroyable hurlement retentit pour la première fois. Les hommes avaient l'habitude des loups, et se réunirent promptement pour traquer l'animal.\nLa poignée qui revint, couverte de sang et d'une pâleur cadavérique, décrivait un monstre. Un loup-garou, se nourrissant de chair humaine.\nLes villageois se tournèrent vers le maire, qui fut en son temps un guerrier célèbre, mais sa demeure était vide. Avait-il abandonné ses semblables à l'appétit du monstre ? Ou avait-il subi quelque destin plus funeste encore ? Alors que la Bête rôdait dans les bois, beaucoup s'interrogeaient : que veut-elle ? D'où vient-elle ? Et surtout... comment mettre un terme à ce cauchemar ?\nCertains savaient cependant que, d'une manière ou d'une autre, leur sort était étroitement lié au monstre. Et ainsi les fils de la destinée s'entrelacèrent-ils pour la première fois."
+  "en": "It was a dark night in the dead of winter when the terrible howl resounded for the first time. No strangers to wolves, the men quickly assembled a hunting party. \nThe few who returned, bloodied and terrified, spoke of a monster. A werewolf, hungry for human flesh.\nThe townsfolk turned to the Mayor, once a famed warrior, but they found his house dark and abandoned! Did he abandon his kin to the mercy of the monster? Or had some other darker fate befallen him? As the Beast prowled the woods, many wondered: What does it want? Where did it come from? And, most of all, how to put an end to this nightmare? \nBut there were a few who knew their fates were, for various reasons, tied to the monster. And so, the threads of Destiny became interwoven for the first time."
  },
  {
   "idx": 446,
   "key": "finale.N.Recruit.3.fire.fail",
-  "en": "Firewood is scarce in the winter months, and despite your best efforts, darkness still reigns. The militia follows you only with great reluctance.",
-  "fr": "Le bois de chauffage est rare pendant les mois d'hiver, et malgré tous vos efforts, l'obscurité règne toujours. La milice ne vous suit qu'avec la plus grande réticence."
+  "en": "Firewood is scarce in the winter months, and despite your best efforts, darkness still reigns. The militia follows you only with great reluctance."
  },
  {
   "idx": 447,
   "key": "Dialog.Confirmation.YesButtonText_39",
-  "en": "Lure it with food.",
-  "fr": "L'attirer avec de la nourriture."
+  "en": "Lure it with food."
  },
  {
   "idx": 449,
   "key": "finale.confirm",
-  "en": "There is no stopping now.",
-  "fr": "Il n'est désormais plus question de vous interrompre."
+  "en": "There is no stopping now."
  },
  {
   "idx": 450,
   "key": "lose.dexterity.1",
-  "en": "[tech]Lose [[i:pip_dex]] [[i:pip_lose]].[/tech]",
-  "fr": "[tech]Perdez [[i:pip_dex]] [[i:pip_lose]].[/tech]"
+  "en": "[tech]Lose [[i:pip_dex]] [[i:pip_lose]].[/tech]"
  },
  {
   "idx": 451,
   "key": "finale.W.Ritual.2.restore.win",
-  "en": "The wind and rain have weathered it through the ages. Maybe if the old symbols of power were in better shape, the Circle would banish the defilement on its own?\nThe shapes are familiar; you've seen them many times through the years. Meticulously scraping the Stones, you remove layers of lichen and deepen the marks… The moonlight grows brighter.",
-  "fr": "Le vent et la pluie l'ont patiné avec le temps. Peut-être que si les anciens symboles étaient en meilleur état, le Cercle pourrait bannir cette souillure de lui-même ?\nLes formes sont familières : vous les avez vues de nombreuses fois au fil des ans. Grattant méticuleusement les Pierres, vous retirez plusieurs couches de lichen et approfondissez les marques… L'éclat de la lune s'intensifie."
+  "en": "The wind and rain have weathered it through the ages. Maybe if the old symbols of power were in better shape, the Circle would banish the defilement on its own?\nThe shapes are familiar; you've seen them many times through the years. Meticulously scraping the Stones, you remove layers of lichen and deepen the marks… The moonlight grows brighter."
  },
  {
   "idx": 452,
   "key": "finale.N.Recruit.5.youlie",
-  "en": "You lie on the rapidly reddening snow, unable to stand up, with the monstrous shape of the Beast towering over you… and the monster howls in pain, struck from the side by a spear! And again, from behind, an axe falls!",
-  "fr": "Vous êtes allongé sur la neige qui rougit rapidement, incapable de vous relever tandis que le monstrueuse silhouette de la Bête vous surplombe… puis le monstre se met à hurler de douleur, frappé au flanc par une lance ! Puis encore, cette fois-ci par une hache dans le dos !"
+  "en": "You lie on the rapidly reddening snow, unable to stand up, with the monstrous shape of the Beast towering over you… and the monster howls in pain, struck from the side by a spear! And again, from behind, an axe falls!"
  },
  {
   "idx": 453,
   "key": "gain.intelligence.1",
-  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_int]].[/tech]",
-  "fr": "[tech]Gagnez [[i:pip_gain]] [[i:pip_int]].[/tech]"
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_int]].[/tech]"
  },
  {
   "idx": 454,
   "key": "Action.DisplayText.Text_1",
-  "en": "\"You will find no more folks willing to help you with your spells, Witch.\"",
-  "fr": "« Vous ne trouverez plus personne pour accepter de vous aider avec vos sorts, Sorcière. »"
+  "en": "\"You will find no more folks willing to help you with your spells, Witch.\""
  },
  {
   "idx": 455,
   "key": "Action.DisplayText.Text_2",
-  "en": "\"There are no more people willing to trust you. You must find another way.\"",
-  "fr": "« Plus personne ne veut vous faire confiance. Vous devez trouver une autre solution. »"
+  "en": "\"There are no more people willing to trust you. You must find another way.\""
  },
  {
   "idx": 458,
   "key": "finale.N.Silver.desc.3.tooclose",
-  "en": "Too close, in fact, for you to make any further preparations.",
-  "fr": "Trop proche, en fait, pour que vous puissiez effectuer d'autres préparatifs."
+  "en": "Too close, in fact, for you to make any further preparations."
  },
  {
   "idx": 459,
   "key": "Action.DisplayText.Text_100",
-  "en": "The door guards its treasures well. Your attempts bring no progress and leave no mark.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]",
-  "fr": "La porte protège bien ses trésors. Vos tentatives ne donnent rien et n'y laissent aucune marque.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
+  "en": "The door guards its treasures well. Your attempts bring no progress and leave no mark.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
  }
 ]

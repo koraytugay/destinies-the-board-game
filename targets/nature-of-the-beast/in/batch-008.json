@@ -2,193 +2,161 @@
  {
   "idx": 503,
   "key": "Action.DisplayText.Text_138",
-  "en": "You set up a simple trap, and after about an hour of waiting, you hear a fox wailing. You run to the trap and quickly dispatch the animal. The Poor Farmer rejoices.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
-  "fr": "Vous installez un piège tout simple, et après une demi-heure, vous entendez les gémissements d'un renard. Vous vous hâtez vers le piège et éliminez rapidement l'animal. Le pauvre fermier est satisfait.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]"
+  "en": "You set up a simple trap, and after about an hour of waiting, you hear a fox wailing. You run to the trap and quickly dispatch the animal. The Poor Farmer rejoices.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]"
  },
  {
   "idx": 504,
   "key": "Action.DisplayText.Text_143",
-  "en": "You wait patiently, hidden near the chicken coop. You don't have to wait long; the fox appears again, in search of easy prey. You aim, waiting for a good shot. The animal must hold still eventually.",
-  "fr": "Vous patientez, en planque à proximité du poulailler. Il ne se passe pas longtemps avant que le renard ne réapparaisse, toujours à la recherche d'une proie facile. Vous visez, attendant le bon moment. Il faut que l'animal se tienne immobile."
+  "en": "You wait patiently, hidden near the chicken coop. You don't have to wait long; the fox appears again, in search of easy prey. You aim, waiting for a good shot. The animal must hold still eventually."
  },
  {
   "idx": 505,
   "key": "Action.DisplayText.Text_139",
-  "en": "With no proper tools, you waste hours trying to corner the cunning animal. It will be another dangerous night for the Poor Farmer's chickens.",
-  "fr": "Ne disposant pas des bons outils, vous perdez des heures à tenter d'acculer l'animal rusé. Une autre nuit dangereuse se profile pour les poules du pauvre fermier."
+  "en": "With no proper tools, you waste hours trying to corner the cunning animal. It will be another dangerous night for the Poor Farmer's chickens."
  },
  {
   "idx": 506,
   "key": "Action.DisplayText.Text_144",
-  "en": "Their son is missing, you learn. The boy has been causing trouble recently, sneaking around and picking pockets, causing his parents great worry, then suddenly, a few days ago, he simply disappeared. They swear they heard him crying not long ago, near the Spring, but they couldn't find him. Did the Beast take him?\n\n[[s:gain.exp.1]]",
-  "fr": "Vous apprenez que leur fils a disparu. Il causait un peu de grabuge ces derniers temps, furetant et volant à la tire, de sorte que ses parents se faisaient un sang d'encre. Et soudain, il y a quelques jours, il avait simplement disparu. Ils jurent l'avoir entendu pleurer il n'y a pas longtemps, près de la Source, mais n'ont pas réussi à le retrouver. La Bête se serait-elle emparée de lui ?\n\n[[s:gain.exp.1]]"
+  "en": "Their son is missing, you learn. The boy has been causing trouble recently, sneaking around and picking pockets, causing his parents great worry, then suddenly, a few days ago, he simply disappeared. They swear they heard him crying not long ago, near the Spring, but they couldn't find him. Did the Beast take him?\n\n[[s:gain.exp.1]]"
  },
  {
   "idx": 507,
   "key": "Action.DisplayText.Text_200",
-  "en": "\"We may not see eye to eye, but you've done me a kindness…\" He disappears into his hut and returns bearing a gift for you. \"You deserve a reward.\"\n\n[[s:gain.exp.2]]\n[[s:gain.coin.2]]\n[[s:lose.last-scanned]]",
-  "fr": "« On ne voit peut-être pas les choses du même œil, mais vous m'avez fait une faveur… » Il disparaît dans sa hutte et revient avec un cadeau pour vous. « Vous méritez une récompense. »\n\n[[s:gain.exp.2]]\n[[s:gain.coin.2]]\n[[s:lose.last-scanned]]"
+  "en": "\"We may not see eye to eye, but you've done me a kindness…\" He disappears into his hut and returns bearing a gift for you. \"You deserve a reward.\"\n\n[[s:gain.exp.2]]\n[[s:gain.coin.2]]\n[[s:lose.last-scanned]]"
  },
  {
   "idx": 508,
   "key": "Action.DisplayText.Text_150",
-  "en": "Although the monster's attack and the ensuing chaos left the Stable in a shambles, you still manage to find something useful amid the trampled debris.\n\n[[s:gain.rope]]",
-  "fr": "Bien que l'attaque du monstre et le chaos qui s'est ensuivi aient causé un épouvantable désordre, vous parvenez à découvrir quelque chose d'utile au milieu des débris piétinés.\n\n[[s:gain.rope]]"
+  "en": "Although the monster's attack and the ensuing chaos left the Stable in a shambles, you still manage to find something useful amid the trampled debris.\n\n[[s:gain.rope]]"
  },
  {
   "idx": 509,
   "key": "Action.DisplayText.Text_145",
-  "en": "\"I could help you,\" he replies with hesitation, \"but I'm afraid I have to go search for the lost Stallion instead. The horses ran when the monster attacked, and my masters will have my head if I don't bring it back.\"",
-  "fr": "« Je vous aiderais bien, vraiment, » répond-il, hésitant, « mais je crains de devoir partir plutôt à la recherche de l'étalon égaré. Les chevaux se sont enfuis lorsque le monstre a attaqué, et mes maîtres auront ma tête si je ne le ramène pas. »"
+  "en": "\"I could help you,\" he replies with hesitation, \"but I'm afraid I have to go search for the lost Stallion instead. The horses ran when the monster attacked, and my masters will have my head if I don't bring it back.\""
  },
  {
   "idx": 510,
   "key": "Action.DisplayText.Text_146",
-  "en": "He looks back at the Stable one more time.\n\"It's not true what they say about you. You're a good and courageous man, good sir. I'll help you prove it. I'll join your hunt.\"\n\n[[s:progress.Recruit]]",
-  "fr": "Il regarde encore une fois vers l'étable.\n« C'est faux, ce qu'ils racontent sur vous. Vous, monsieur, êtes un homme bon et courageux. Je vous aiderai à la prouver. Je me joindrai à votre traque. »\n\n[[s:progress.Recruit]]"
+  "en": "He looks back at the Stable one more time.\n\"It's not true what they say about you. You're a good and courageous man, good sir. I'll help you prove it. I'll join your hunt.\"\n\n[[s:progress.Recruit]]"
  },
  {
   "idx": 511,
   "key": "Action.DisplayText.Text_201",
-  "en": "A little surprised, he welcomes your help. The hides are heavy, and the work is hard, but sometimes, it seems, it's good to take a break from your task: you are rewarded with a trophy from his recent hunt.\n\n[[s:gain.bloodytrophy]]",
-  "fr": "Un peu surpris, il accepte volontiers votre aide. Les peaux sont lourdes et le travail est harassant, mais il semble quelquefois bon de faire une pause dans votre quête : comme récompense, il vous offre un trophée de sa dernière chasse.\n\n[[s:gain.bloodytrophy]]"
+  "en": "A little surprised, he welcomes your help. The hides are heavy, and the work is hard, but sometimes, it seems, it's good to take a break from your task: you are rewarded with a trophy from his recent hunt.\n\n[[s:gain.bloodytrophy]]"
  },
  {
   "idx": 512,
   "key": "Action.DisplayText.Text_151",
-  "en": "\"This might be one of our lost horses,\" he says uncertainly, \"but that's not our prized Stallion. I'm not sure if it really helps me.\"",
-  "fr": "« C'est peut-être un de nos chevaux égarés, » dit-il sans certitude, « mais ce n'est pas notre précieux étalon. Je ne suis pas certain que cela me soit d'une grande aide... »"
+  "en": "\"This might be one of our lost horses,\" he says uncertainly, \"but that's not our prized Stallion. I'm not sure if it really helps me.\""
  },
  {
   "idx": 513,
   "key": "finale.H.Silver.6.duty",
-  "en": "You will not judge the man who became the Beast. But as she commands, so you will do. You take his life with no sense of triumph, driven only by duty to the one you serve. This is what must be done.",
-  "fr": "Vous ne jugerez pas l'homme devenu la Bête. Mais vous ferez ce qu'elle ordonne. Vous prenez donc sa vie sans aucun triomphalisme, avec pour seul guide le devoir envers celle que vous servez. C'est ce qui doit être fait."
+  "en": "You will not judge the man who became the Beast. But as she commands, so you will do. You take his life with no sense of triumph, driven only by duty to the one you serve. This is what must be done."
  },
  {
   "idx": 514,
   "key": "Action.DisplayText.Text_147",
-  "en": "He looks back at the Stable one more time.\n\"Maybe kind hearts are what we need right now. I don't know much about sorcery and curses, but I will be with you when the time's right.\"\n\n[[s:progress.Recruit]]",
-  "fr": "Il regarde vers l'étable une fois de plus.\n« C'est peut-être de personnes bienveillantes que nous avons besoin de nos jours. Je ne connais pas grand chose à la sorcellerie et aux malédictions, mais je serai à vos côtés lorsque le temps sera venu. »\n\n[[s:progress.Recruit]]"
+  "en": "He looks back at the Stable one more time.\n\"Maybe kind hearts are what we need right now. I don't know much about sorcery and curses, but I will be with you when the time's right.\"\n\n[[s:progress.Recruit]]"
  },
  {
   "idx": 515,
   "key": "Action.DisplayText.Text_152",
-  "en": "\"Truly, you're my savior!\" rejoices the Stableman. \"It really is the lost Stallion!\" He pats the animal. \"You saved my skin!\"\n[[s:lose.last-scanned]]",
-  "fr": "« Franchement, vous êtes mon sauveur ! » se réjouit le valet d'écurie. « C'est l'étalon perdu ! » Il tapote l'animal. « Vous m'avez sauvé la peau ! »\n[[s:lose.last-scanned]]"
+  "en": "\"Truly, you're my savior!\" rejoices the Stableman. \"It really is the lost Stallion!\" He pats the animal. \"You saved my skin!\"\n[[s:lose.last-scanned]]"
  },
  {
   "idx": 516,
   "key": "Action.DisplayText.Text_202",
-  "en": "You offer to help with the hides, but it seems you've overestimated your ability. You stumble and fall under the weight of the furs the Pathfinder piles on you.",
-  "fr": "Vous proposez de l'aider avec les peaux, mais il semblerait que vous ayez surestimé vos capacités. Vous trébuchez et tombez sous le poids des fourrures que l'explorateur empile sur vous."
+  "en": "You offer to help with the hides, but it seems you've overestimated your ability. You stumble and fall under the weight of the furs the Pathfinder piles on you."
  },
  {
   "idx": 517,
   "key": "Action.DisplayText.Text_148",
-  "en": "He looks back at the Stable one more time.\n\"I can't accompany you on your path, but I know you will do what you must. If you are to succeed, you'll need strength. I can teach you a thing or two.\"\n\n[[s:gain.power.2]]\n[[s:gain.exp.1]]",
-  "fr": "Il regarde vers l'étable encore une fois.\n« Je ne peux pas vous accompagner sur la voie que vous avez choisie, mais je sais que vous ferez ce qui doit être fait. Vous aurez besoin de toute la force possible pour réussir. Je peux vous apprendre une chose ou deux. »\n\n[[s:gain.power.2]]\n[[s:gain.exp.1]]"
+  "en": "He looks back at the Stable one more time.\n\"I can't accompany you on your path, but I know you will do what you must. If you are to succeed, you'll need strength. I can teach you a thing or two.\"\n\n[[s:gain.power.2]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 518,
   "key": "finale.H.Silver.4.knees",
-  "en": "It falls to its knees and lets out a mournful howl, unable to bear its cursed nature any longer.",
-  "fr": "Il tombe à genoux et laisse échapper un hurlement lugubre, comme incapable de supporter plus longtemps sa nature maudite."
+  "en": "It falls to its knees and lets out a mournful howl, unable to bear its cursed nature any longer."
  },
  {
   "idx": 519,
   "key": "Action.DisplayText.Text_203",
-  "en": "He seems to have gathered quite a collection in his hunts and patrols. He's willing to part with some of it.\n\n[tech]Use the Pathfinder's Trade Stack.[/tech]",
-  "fr": "Il semble avoir rassemblé une belle collection au cours de ses chasses et autres patrouilles. Il est prêt à en céder une partie.\n\n[tech]Utilisez la pile Commerce de l'explorateur.[/tech]"
+  "en": "He seems to have gathered quite a collection in his hunts and patrols. He's willing to part with some of it.\n\n[tech]Use the Pathfinder's Trade Stack.[/tech]"
  },
  {
   "idx": 520,
   "key": "Action.DisplayText.Text_153",
-  "en": "\"No,\" he replies. \"When the good lords come back from the war and see I've lost the Stallion, this horse won't help me much,\" the Stableman sighs. \"But if you do find it, you'll have any help from me you might require.\"\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
-  "fr": "« Non, » répond-il. « Lorsque nos bons seigneurs reviendront de la guerre et verront que j'ai perdu l'étalon, ce cheval-ci ne me sera pas d'un grand secours, » soupire le valet d'écurie. « Mais si vous le trouvez, je vous apporterai toute l'aide possible ! »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
+  "en": "\"No,\" he replies. \"When the good lords come back from the war and see I've lost the Stallion, this horse won't help me much,\" the Stableman sighs. \"But if you do find it, you'll have any help from me you might require.\"\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 521,
   "key": "Action.DisplayText.Text_204",
-  "en": "\"If only I still had my hound or my horse, I'd be of use to you…\"",
-  "fr": "« Si seulement j'avais encore mon chien ou mon cheval, je pourrais vous être d'une quelconque aide… »"
+  "en": "\"If only I still had my hound or my horse, I'd be of use to you…\""
  },
  {
   "idx": 522,
   "key": "Action.DisplayText.Text_154",
-  "en": "The Stableman hesitates. \"Do you think my masters will understand? Maybe you're right. There's a terrible monster running around, and at least I kept some of the horses… All right.\"\n\n[tech]Discard the [[itm:Horse]].[/tech]",
-  "fr": "Le valet d'écurie hésite. « Est-ce que vous pensez que mes maîtres comprendront ? Vous avez peut-être raison. Il y a un monstre terrible qui rôde dans le coin, et j'ai tout de même su préserver certains chevaux… Très bien. »\n\n[tech]Défaussez le [[itm:Horse]].[/tech]"
+  "en": "The Stableman hesitates. \"Do you think my masters will understand? Maybe you're right. There's a terrible monster running around, and at least I kept some of the horses… All right.\"\n\n[tech]Discard the [[itm:Horse]].[/tech]"
  },
  {
   "idx": 523,
   "key": "Action.DisplayText.Text_149",
-  "en": "The Stable is in disarray. The monster's attack and the ensuing chaos left the place in a shambles. You find nothing.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
-  "fr": "Le désordre règne dans les étables. L'attaque du monstre et le chaos qui s'est ensuivi ont engendré une terrible pagaille. Vous ne découvrez rien.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+  "en": "The Stable is in disarray. The monster's attack and the ensuing chaos left the place in a shambles. You find nothing.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 524,
   "key": "Action.DisplayText.Text_155",
-  "en": "\"Not really what I need,\" he shrugs. \"Haven't you seen any lost horses around? Especially the Stallion?\"",
-  "fr": "« Ce n'est pas vraiment ce dont j'ai besoin, » dit-il avec un haussement d'épaules. « Est-ce que vous avez repéré des chevaux égarés dans le coin ? Particulièrement l'étalon ? »"
+  "en": "\"Not really what I need,\" he shrugs. \"Haven't you seen any lost horses around? Especially the Stallion?\""
  },
  {
   "idx": 525,
   "key": "Action.DisplayText.Text_160",
-  "en": "The Doctor is overjoyed. \"This will save lives! It's so hard to get any proper supplies in a town this insignificant… Sorry, no offense intended.\" He looks around, quickly assessing his patients. \"It's a good deed you've done today.\"\n\n[[s:lose.last-scanned]]",
-  "fr": "Le médecin est ravi. « Voilà qui va en sauver, des vies ! C'est si difficile de se fournir convenablement dans une ville aussi insignifiante… Désolé, je n'avais pas l'intention de vous offenser. » Il regarde autour de lui, observant rapidement ses patients. « Vous avez vraiment fait une bonne action aujourd'hui. »\n\n[[s:lose.last-scanned]]"
+  "en": "The Doctor is overjoyed. \"This will save lives! It's so hard to get any proper supplies in a town this insignificant… Sorry, no offense intended.\" He looks around, quickly assessing his patients. \"It's a good deed you've done today.\"\n\n[[s:lose.last-scanned]]"
  },
  {
   "idx": 526,
   "key": "Action.DisplayText.Text_210",
-  "en": "\"Sometimes, one's purpose is just to be a stranger in need!\" he answers cryptically, then smiles and reaches into his bag. \"Would you care for a bite?\" He offers some bread and smoked fish.\n\n[[s:gain.food]]\n[[s:gain.dice.1]]",
-  "fr": "« Parfois, on n'a pas d'autre rôle à jouer que celui de l'étranger dans le besoin ! » répond-il de façon énigmatique avant de sourire et de prendre son sac. « Vous en voulez une bouchée ? » Il vous offre du pain et du poisson fumé.\n\n[[s:gain.food]]\n[[s:gain.dice.1]]"
+  "en": "\"Sometimes, one's purpose is just to be a stranger in need!\" he answers cryptically, then smiles and reaches into his bag. \"Would you care for a bite?\" He offers some bread and smoked fish.\n\n[[s:gain.food]]\n[[s:gain.dice.1]]"
  },
  {
   "idx": 527,
   "key": "Action.DisplayText.Text_205",
-  "en": "As the dog leaps toward him, the Pathfinder rejoices. \"My faithful companion!\" As they're reunited, you can't help but share their joy.",
-  "fr": "Un grand sourire illumine le visage de l'explorateur lorsque le chien se précipite vers lui. « Mon fidèle compagnon ! ». Vous ne pouvez vous empêcher de partager la joie de leurs retrouvailles."
+  "en": "As the dog leaps toward him, the Pathfinder rejoices. \"My faithful companion!\" As they're reunited, you can't help but share their joy."
  },
  {
   "idx": 528,
   "key": "Action.DisplayText.Text_206",
-  "en": "The Pathfinder quickly assesses the Stallion. \"A fine steed! Much better than the one I lost.\" He hesitates, unsure whether he should accept such an expensive gift.",
-  "fr": "L'explorateur évalue rapidement l'étalon. « Une belle monture ! Bien meilleure que celle que j'ai perdue ! » Il hésite à accepter un présent aussi onéreux."
+  "en": "The Pathfinder quickly assesses the Stallion. \"A fine steed! Much better than the one I lost.\" He hesitates, unsure whether he should accept such an expensive gift."
  },
  {
   "idx": 529,
   "key": "Action.DisplayText.Text_211",
-  "en": "\"Is it important?\" the Monk winks. \"I can clearly see you're in need of some good deeds!\" You start to object, but realize he's right. Your deeds have left you with a heavy weight on your conscience.\n\n[[s:gain.dice.1]]",
-  "fr": "« Est-ce si important ? » vous demande le moine malicieusement. « Vous avez de toute évidence grand besoin d'accomplir quelques bonnes actions ! » Vous allez protester quand vous réalisez qu'il a raison. Vos actes pèsent sur votre conscience.\n\n[[s:gain.dice.1]]"
+  "en": "\"Is it important?\" the Monk winks. \"I can clearly see you're in need of some good deeds!\" You start to object, but realize he's right. Your deeds have left you with a heavy weight on your conscience.\n\n[[s:gain.dice.1]]"
  },
  {
   "idx": 530,
   "key": "Action.DisplayText.Text_156",
-  "en": "An old man wakes up suddenly with your hand in his pocket. \"N-no!\" he moans. \"Thief! Leave me be!\" You hastily leave the Town Hall before anyone notices.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
-  "fr": "Un vieil homme se réveille soudainement alors que vous avez la main dans sa poche. « N-non ! » gémit-il. « Voleur ! Va-t-en ! » Vous quittez la mairie à la hâte, avant que quiconque ne vous remarque.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+  "en": "An old man wakes up suddenly with your hand in his pocket. \"N-no!\" he moans. \"Thief! Leave me be!\" You hastily leave the Town Hall before anyone notices.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 531,
   "key": "Action.DisplayText.Text_161",
-  "en": "The Doctor shakes his head. \"Not only am I stuck in the middle of nowhere, but even as I'm needed, I have nothing to work with! What have I done to deserve this?\"",
-  "fr": "Le docteur secoue la tête. « Non seulement je suis coincé au milieu de nulle part, mais maintenant qu'on a besoin de moi, je n'ai pas de quoi travailler correctement. Qu'ai-je fait pour mériter cela ? »"
+  "en": "The Doctor shakes his head. \"Not only am I stuck in the middle of nowhere, but even as I'm needed, I have nothing to work with! What have I done to deserve this?\""
  },
  {
   "idx": 532,
   "key": "Action.DisplayText.Text_207",
-  "en": "\"It's a good horse,\" the Pathfinder says, brushing the animal's flank with his hand. Then he turns to you.",
-  "fr": "« C'est un bon cheval, » dit l'explorateur en brossant le flanc de l'animal de la main. Il se tourne ensuite vers vous."
+  "en": "\"It's a good horse,\" the Pathfinder says, brushing the animal's flank with his hand. Then he turns to you."
  },
  {
   "idx": 533,
   "key": "Action.DisplayText.Text_212",
-  "en": "The Monk laughs merrily. \"I have a little something for you, if you help me on my way!\"",
-  "fr": "Le moine rit joyeusement. « J'ai un petit quelque chose pour vous, si vous m'aidez en retour ! »"
+  "en": "The Monk laughs merrily. \"I have a little something for you, if you help me on my way!\""
  },
  {
   "idx": 534,
   "key": "Action.DisplayText.Text_162",
-  "en": "\"I'm a stranger here,\" says the Doctor, \"but I can see you're someone who helps people in need, much as I do. I will help you.\"\n\n[[s:progress.Recruit]]",
-  "fr": "« Je suis un étranger, ici, » dit le docteur, « mais je sais reconnaître une personne qui aide les nécessiteux, tout comme moi. Je vous aiderai. »\n\n[[s:progress.Recruit]]"
+  "en": "\"I'm a stranger here,\" says the Doctor, \"but I can see you're someone who helps people in need, much as I do. I will help you.\"\n\n[[s:progress.Recruit]]"
  }
 ]

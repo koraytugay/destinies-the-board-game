@@ -2,463 +2,386 @@
  {
   "idx": 0,
   "key": "solo.daysremain",
-  "en": "Days remaining: [[wv:SoloDaysRemaining]]",
-  "fr": "Jours restants : [[wv:SoloDaysRemaining]]"
+  "en": "Days remaining: [[wv:SoloDaysRemaining]]"
  },
  {
   "idx": 1,
   "key": "finale.H.Ritual.2.soul.warning",
-  "en": "As long as the soul persists, the body may heal. Your work is not yet done.",
-  "fr": "Tant que l'âme résiste, le corps peut se soigner. Votre travail n'est pas encore achevé."
+  "en": "As long as the soul persists, the body may heal. Your work is not yet done."
  },
  {
   "idx": 2,
   "key": "poi.church.notwitch",
-  "en": "\"Friend, I have a dilemma,\"",
-  "fr": "« Mon ami, je fais face à un dilemme, »"
+  "en": "\"Friend, I have a dilemma,\""
  },
  {
   "idx": 3,
   "key": "hint.notitem",
-  "en": "Ask about an ITEM.",
-  "fr": "Posez des questions sur un OBJET."
+  "en": "Ask about an ITEM."
  },
  {
   "idx": 4,
   "key": "finale.W.Ritual.4.affection",
-  "en": "You remember how he was before the curse struck, letting the aimless power search for the shards of his spirit left within the Beast.",
-  "fr": "Vous vous rappelez comment il était avant d'être frappé par la malédiction, et laissez le pouvoir errer à la recherche des fragments de son esprit enfouis dans la Bête."
+  "en": "You remember how he was before the curse struck, letting the aimless power search for the shards of his spirit left within the Beast."
  },
  {
   "idx": 5,
   "key": "finale.H.ritual.6.calm",
-  "en": "It's so calm, looking at both of you with neither fear nor recognition.",
-  "fr": "Elle est si calme, vous regardant tous deux sans vous reconnaître, et sans la moindre peur."
+  "en": "It's so calm, looking at both of you with neither fear nor recognition."
  },
  {
   "idx": 6,
   "key": "finale.N.Recruit.5.attackagain",
-  "en": "It's not enough to stop you, and you attack again. Blood flows from the many wounds you've suffered, and your arms are weak, when suddenly, the monster cries out in pain, struck in the flank by a spear. And again, from behind, an axe falls!",
-  "fr": "Ce n'est pas suffisant pour vous arrêter, et vous attaquez à nouveau. Le sang coule des nombreuses blessures que vous avez reçues et vos bras faiblissent lorsque, soudain, le monstre hurle de douleur, frappé en plein flanc par une lance. Puis, une hache s'abat dans son dos !"
+  "en": "It's not enough to stop you, and you attack again. Blood flows from the many wounds you've suffered, and your arms are weak, when suddenly, the monster cries out in pain, struck in the flank by a spear. And again, from behind, an axe falls!"
  },
  {
   "idx": 7,
   "key": "finale.N.Recruit.6.theykill",
-  "en": "The Beast, struck with the deadly blade, gives out its last breath. Cheers resound.",
-  "fr": "La Bête, touchée par la lame mortelle, rend son dernier souffle. Les acclamations fusent."
+  "en": "The Beast, struck with the deadly blade, gives out its last breath. Cheers resound."
  },
  {
   "idx": 9,
   "key": "finale.W.Ritual.2.earth",
-  "en": "A simple sacrifice of the Earth's gifts, as it was in the days of yore when the Standing Stones still attracted the faithful.",
-  "fr": "Un simple sacrifice des dons de la Terre, comme aux temps anciens où les Pierres dressées attiraient encore des fidèles."
+  "en": "A simple sacrifice of the Earth's gifts, as it was in the days of yore when the Standing Stones still attracted the faithful."
  },
  {
   "idx": 11,
   "key": "finale.W.recruit.1.path",
-  "en": "The way to the Standing Stones, steep and treacherous even in the best weather, is difficult to navigate for the uninitiated.",
-  "fr": "Le chemin vers les Pierres dressées, raide et traître même lorsque le temps est clément, est particulièrement difficile à suivre pour le néophyte."
+  "en": "The way to the Standing Stones, steep and treacherous even in the best weather, is difficult to navigate for the uninitiated."
  },
  {
   "idx": 12,
   "key": "MapTile.Description_10",
-  "en": "An old road skirts the forest's edge.",
-  "fr": "Une ancienne route longe la lisière de la forêt."
+  "en": "An old road skirts the forest's edge."
  },
  {
   "idx": 13,
   "key": "MapTile.Description_11",
-  "en": "There are wolves in these woods. Is it wise to venture alone?",
-  "fr": "Il y a des loups dans ces bois. Est-il sage de s'y aventurer seul ?"
+  "en": "There are wolves in these woods. Is it wise to venture alone?"
  },
  {
   "idx": 14,
   "key": "MapTile.Description_12",
-  "en": "The Romani Camp is warm and welcoming. Are they not afraid of the Beast?",
-  "fr": "Le Camp tzigane est accueillant et chaleureux. N'ont-ils pas peur de la Bête ?"
+  "en": "The Romani Camp is warm and welcoming. Are they not afraid of the Beast?"
  },
  {
   "idx": 15,
   "key": "poi.stables.desc.inner.1",
-  "en": "The place looks as if it's been attacked not by a monster, but a tempest. The Stable gates are torn from their hinges; the snow is trampled and blood-soaked. Most of the horse carcasses have been cleared away already, but the stench of death remains.",
-  "fr": "On croirait qu'une tempête s'est abattue ici plutôt qu'à l'attaque d'un monstre. Les portes de l'étable ont été dégondées, la neige est piétinée et tachée de sang. La plupart des carcasses de chevaux ont été débarrassées, mais l'odeur de mort persiste."
+  "en": "The place looks as if it's been attacked not by a monster, but a tempest. The Stable gates are torn from their hinges; the snow is trampled and blood-soaked. Most of the horse carcasses have been cleared away already, but the stench of death remains."
  },
  {
   "idx": 16,
   "key": "poi.stables.desc.inner.2",
-  "en": "\"All gone!\" cries the Stableman, \"dead or run away - I lost all the horses! And no matter about the lesser ones - when my masters learn I lost their prized Stallion, they'll have my head!\"",
-  "fr": "« Tous partis ! » s'écrie le valet d'écurie, « morts ou enfuis – j'ai perdu tous les chevaux ! À la rigueur, ce n'est pas dramatique pour les moins importants, mais lorsque mes maîtres apprendront que j'ai perdu leur précieux étalon, ils me couperont la tête ! »"
+  "en": "\"All gone!\" cries the Stableman, \"dead or run away - I lost all the horses! And no matter about the lesser ones - when my masters learn I lost their prized Stallion, they'll have my head!\""
  },
  {
   "idx": 17,
   "key": "poi.woods.amulets",
-  "en": "Amulets, scrolls and less savory things beyond your understanding of magic.",
-  "fr": "Des amulettes, des parchemins et des objets de moindre importance qui dépassent votre compréhension de la magie."
+  "en": "Amulets, scrolls and less savory things beyond your understanding of magic."
  },
  {
   "idx": 19,
   "key": "finale.W.recruit.5.priest",
-  "en": "The Priest steps forth.",
-  "fr": "Le prêtre fait un pas en avant."
+  "en": "The Priest steps forth."
  },
  {
   "idx": 20,
   "key": "finale.N.Silver.6.joy",
-  "en": "The Beast raises its clawed hand in a last futile act of defense as you end its life. Bloodied, dead tired, you stand over the monstrous corpse.",
-  "fr": "La Bête lève une main griffue dans une dernière et inutile tentative de se protéger. Recouvert de sang et mort de fatigue, vous vous tenez au-dessus du corps monstrueux."
+  "en": "The Beast raises its clawed hand in a last futile act of defense as you end its life. Bloodied, dead tired, you stand over the monstrous corpse."
  },
  {
   "idx": 21,
   "key": "finale.W.recruit.4.earth",
-  "en": "The gifts of the earth, an offering suited to more peaceful times.",
-  "fr": "Les dons de la terre, une offrande plus appropriée aux temps de paix."
+  "en": "The gifts of the earth, an offering suited to more peaceful times."
  },
  {
   "idx": 23,
   "key": "poi.woods.heart",
-  "en": "You follow into what must be the forest's cold heart.",
-  "fr": "Vous avancez dans ce qui semble être le cœur froid de la forêt."
+  "en": "You follow into what must be the forest's cold heart."
  },
  {
   "idx": 24,
   "key": "finale.W.recruit.2.incorrect",
-  "en": "Not as it should be. You hope this will not disrupt the ceremony.",
-  "fr": "Cela ne devrait pas exactement se passer comme ça. Vous espérez que cela ne perturbera pas la cérémonie."
+  "en": "Not as it should be. You hope this will not disrupt the ceremony."
  },
  {
   "idx": 25,
   "key": "finale.H.Silver.5.silver",
-  "en": "The silver blade strikes true, piercing its skin and lodging itself deep between its ribs. The monster cries out in pain and staggers back, bleeding… With a final, human, moan, it falls to its knees.",
-  "fr": "La lame en argent fait mouche, perçant la peau et se logeant profondément entre ses côtes. Le monstre hurle de douleur et recule en titubant, saignant abondamment… Dans un gémissement humain, elle tombe à genoux."
+  "en": "The silver blade strikes true, piercing its skin and lodging itself deep between its ribs. The monster cries out in pain and staggers back, bleeding… With a final, human, moan, it falls to its knees."
  },
  {
   "idx": 26,
   "key": "Dialog.Confirmation.NoButtonText_10",
-  "en": "Spill your own.",
-  "fr": "Verser le vôtre."
+  "en": "Spill your own."
  },
  {
   "idx": 27,
   "key": "Dialog.Confirmation.NoButtonText_11",
-  "en": "Catch the dog you heard.",
-  "fr": "Attraper le chien que vous avez entendu."
+  "en": "Catch the dog you heard."
  },
  {
   "idx": 28,
   "key": "Dialog.Confirmation.NoButtonText_12",
-  "en": "Fight the wolves.",
-  "fr": "Combattre les loups."
+  "en": "Fight the wolves."
  },
  {
   "idx": 29,
   "key": "Dialog.Confirmation.NoButtonText_13",
-  "en": "Improvise.",
-  "fr": "Improviser."
+  "en": "Improvise."
  },
  {
   "idx": 30,
   "key": "Dialog.Confirmation.NoButtonText_14",
-  "en": "Find some.",
-  "fr": "En trouver."
+  "en": "Find some."
  },
  {
   "idx": 31,
   "key": "Dialog.Confirmation.NoButtonText_20",
-  "en": "Help them haul the material.",
-  "fr": "Les aider à acheminer le matériel."
+  "en": "Help them haul the material."
  },
  {
   "idx": 32,
   "key": "Dialog.Confirmation.NoButtonText_15",
-  "en": "Say your prayers.",
-  "fr": "Réciter vos prières."
+  "en": "Say your prayers."
  },
  {
   "idx": 33,
   "key": "Dialog.Confirmation.NoButtonText_16",
-  "en": "Build a pyre.",
-  "fr": "Construire un bûcher."
+  "en": "Build a pyre."
  },
  {
   "idx": 34,
   "key": "Dialog.Confirmation.NoButtonText_21",
-  "en": "Use your own.",
-  "fr": "Utiliser le vôtre."
+  "en": "Use your own."
  },
  {
   "idx": 35,
   "key": "Dialog.Confirmation.NoButtonText_17",
-  "en": "You have your resolve.",
-  "fr": "Vous avez votre détermination."
+  "en": "You have your resolve."
  },
  {
   "idx": 36,
   "key": "Dialog.Confirmation.NoButtonText_22",
-  "en": "Craft a charm.",
-  "fr": "Fabriquer un charme."
+  "en": "Craft a charm."
  },
  {
   "idx": 37,
   "key": "Dialog.Confirmation.NoButtonText_23",
-  "en": "Light a fire.",
-  "fr": "Allumer un feu."
+  "en": "Light a fire."
  },
  {
   "idx": 38,
   "key": "Dialog.Confirmation.NoButtonText_18",
-  "en": "No.",
-  "fr": "Non."
+  "en": "No."
  },
  {
   "idx": 39,
   "key": "Dialog.Confirmation.NoButtonText_19",
-  "en": "Find a good spot for a trap.",
-  "fr": "Trouver le bon endroit pour le piège."
+  "en": "Find a good spot for a trap."
  },
  {
   "idx": 40,
   "key": "Dialog.Confirmation.NoButtonText_24",
-  "en": "With spells and prayers.",
-  "fr": "Avec des sorts et des prières."
+  "en": "With spells and prayers."
  },
  {
   "idx": 41,
   "key": "Dialog.Confirmation.NoButtonText_30",
-  "en": "No.",
-  "fr": "Non."
+  "en": "No."
  },
  {
   "idx": 42,
   "key": "Dialog.Confirmation.NoButtonText_25",
-  "en": "Remind of your past offerings.",
-  "fr": "Vous souvenir de vos offrandes passées."
+  "en": "Remind of your past offerings."
  },
  {
   "idx": 43,
   "key": "finale.W.Ritual.4.flesh",
-  "en": "Flesh and blood, taken in bloody struggle. Strange kinship with the Beast's own violent form.",
-  "fr": "De la chair et du sang pris au cours d'une lutte sanglante. Voilà qui rappelle étrangement la forme violente de la Bête..."
+  "en": "Flesh and blood, taken in bloody struggle. Strange kinship with the Beast's own violent form."
  },
  {
   "idx": 44,
   "key": "Dialog.Confirmation.NoButtonText_31",
-  "en": "Go in blind.",
-  "fr": "Y aller dans le noir."
+  "en": "Go in blind."
  },
  {
   "idx": 45,
   "key": "Dialog.Confirmation.NoButtonText_26",
-  "en": "Craft a talisman.",
-  "fr": "Fabriquer un talisman."
+  "en": "Craft a talisman."
  },
  {
   "idx": 47,
   "key": "Dialog.Confirmation.NoButtonText_27",
-  "en": "With a memory of a wolf.",
-  "fr": "Avec le souvenir d'un loup."
+  "en": "With a memory of a wolf."
  },
  {
   "idx": 48,
   "key": "Dialog.Confirmation.NoButtonText_28",
-  "en": "With memory of your affection.",
-  "fr": "Avec le souvenir de votre affection."
+  "en": "With memory of your affection."
  },
  {
   "idx": 50,
   "key": "Dialog.Confirmation.NoButtonText_29",
-  "en": "Force it open.",
-  "fr": "Par la force."
+  "en": "Force it open."
  },
  {
   "idx": 51,
   "key": "Dialog.Confirmation.NoButtonText_40",
-  "en": "Speak kind words.",
-  "fr": "Employer des mots gentils."
+  "en": "Speak kind words."
  },
  {
   "idx": 53,
   "key": "finale.N.Recruit.2.gold",
-  "en": "All cheer at the sight of the shining gold, ready for great feats of valor.",
-  "fr": "Tous applaudissent à la vue de l'or, prêts à accomplir les exploits les plus valeureux."
+  "en": "All cheer at the sight of the shining gold, ready for great feats of valor."
  },
  {
   "idx": 54,
   "key": "Dialog.Confirmation.NoButtonText_41",
-  "en": "No.",
-  "fr": "Non."
+  "en": "No."
  },
  {
   "idx": 58,
   "key": "Dialog.Confirmation.NoButtonText_39",
-  "en": "Approach it.",
-  "fr": "L'approcher."
+  "en": "Approach it."
  },
  {
   "idx": 59,
   "key": "poi.priest.dilemma.priestdone",
-  "en": "\"Hello, friend. Did you have a chance to talk to the Fortuneteller on my behalf yet?\"",
-  "fr": "« Salutations, ami. Avez-vous eu l'opportunité de parler à la diseuse de bonne aventure en mon nom ? »"
+  "en": "\"Hello, friend. Did you have a chance to talk to the Fortuneteller on my behalf yet?\""
  },
  {
   "idx": 60,
   "key": "poi.fortuneteller.girl",
-  "en": "\"Have you met her?\" the Fortuneteller laughs. \"She's a wise one! I thought she'd take my place some day, but there's a much grander destiny before her.\" You see the Girl not far away, laughing at something some old women are telling her.",
-  "fr": "« L'avez-vous rencontrée ? » demande la diseuse de bonne aventure en riant. « C'est une fille futée ! J'ai longtemps pensé qu'elle prendrait ma place un jour ou l'autre, mais une destinée autrement plus grande l'attend. » Non loin, vous voyez la fille rire à ce que des vieilles femmes lui racontent."
+  "en": "\"Have you met her?\" the Fortuneteller laughs. \"She's a wise one! I thought she'd take my place some day, but there's a much grander destiny before her.\" You see the Girl not far away, laughing at something some old women are telling her."
  },
  {
   "idx": 61,
   "key": "poi.tree.desc.inner",
-  "en": "A red-headed Girl in Romani clothes stands beneath the dead tree, looking at something high up. \"See that?\" She points at a gnarled branch high up, right next to the old hangman's noose. She doesn't even turn toward you. You realize she's showing you a bird's nest. \"I had a crow,\" she explains, \"and she found all sorts of treasures for me. She stashed some real valuable things up there and left.\" Finally, the Girl looks at you. \"Maybe you could help me?\"",
-  "fr": "Une fille rousse habillée en Tzigane est debout à côté d'un arbre mort et regarde quelque chose en hauteur. « Tu vois ? » Elle tend le doigt vers une branche noueuse située plus haut, juste à côté du vieux nœud coulant. Elle ne daigne même pas se tourner vers vous. Vous réalisez qu'elle vous désigne un nid. « J'ai eu un corbeau, » dit-elle, « et il m'a trouvé tout un tas de choses. Il a accumulé tout un tas d'objets de valeur ici avant de partir.» Enfin, la fille se tourne vers vous. « Peut-être pourrais-tu m'aider ? »"
+  "en": "A red-headed Girl in Romani clothes stands beneath the dead tree, looking at something high up. \"See that?\" She points at a gnarled branch high up, right next to the old hangman's noose. She doesn't even turn toward you. You realize she's showing you a bird's nest. \"I had a crow,\" she explains, \"and she found all sorts of treasures for me. She stashed some real valuable things up there and left.\" Finally, the Girl looks at you. \"Maybe you could help me?\""
  },
  {
   "idx": 62,
   "key": "Dialog.Confirmation.YesButtonText_1",
-  "en": "Pry it open.",
-  "fr": "En forcer l'ouverture."
+  "en": "Pry it open."
  },
  {
   "idx": 63,
   "key": "Dialog.Confirmation.YesButtonText_2",
-  "en": "Unlock it.",
-  "fr": "La déverrouiller."
+  "en": "Unlock it."
  },
  {
   "idx": 64,
   "key": "Dialog.Confirmation.YesButtonText_3",
-  "en": "With a weapon!",
-  "fr": "Avec une arme !"
+  "en": "With a weapon!"
  },
  {
   "idx": 65,
   "key": "Dialog.Confirmation.YesButtonText_4",
-  "en": "Scare it off with fire.",
-  "fr": "L'effrayer avec le feu."
+  "en": "Scare it off with fire."
  },
  {
   "idx": 66,
   "key": "Dialog.Confirmation.YesButtonText_5",
-  "en": "You came prepared.",
-  "fr": "Vous êtes venu préparé."
+  "en": "You came prepared."
  },
  {
   "idx": 67,
   "key": "Dialog.Confirmation.YesButtonText_6",
-  "en": "Yes.",
-  "fr": "Oui."
+  "en": "Yes."
  },
  {
   "idx": 68,
   "key": "Dialog.Confirmation.YesButtonText_7",
-  "en": "Lure it with food.",
-  "fr": "L'attirer avec de la nourriture."
+  "en": "Lure it with food."
  },
  {
   "idx": 69,
   "key": "Dialog.Confirmation.YesButtonText_8",
-  "en": "Use a holy symbol.",
-  "fr": "Utiliser un symbole sacré."
+  "en": "Use a holy symbol."
  },
  {
   "idx": 70,
   "key": "Dialog.Confirmation.YesButtonText_9",
-  "en": "You are prepared.",
-  "fr": "Tout est prêt."
+  "en": "You are prepared."
  },
  {
   "idx": 71,
   "key": "finale.W.Ritual.5.alldone",
-  "en": "You have done all that could have been done. Now you wait.",
-  "fr": "Vous avez fait tout ce qui était en votre pouvoir. Il ne reste qu'à attendre."
+  "en": "You have done all that could have been done. Now you wait."
  },
  {
   "idx": 72,
   "key": "gain.power.1",
-  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_pow]].[/tech]",
-  "fr": "[tech]Gagnez [[i:pip_gain]] [[i:pip_pow]].[/tech]"
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_pow]].[/tech]"
  },
  {
   "idx": 73,
   "key": "gain.power.2",
-  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_pow]], [[i:pip_gain]] [[i:pip_pow]].[/tech]",
-  "fr": "[tech]Gagnez [[i:pip_gain]] [[i:pip_pow]], [[i:pip_gain]] [[i:pip_pow]].[/tech]"
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_pow]], [[i:pip_gain]] [[i:pip_pow]].[/tech]"
  },
  {
   "idx": 74,
   "key": "finale.W.recruit.4.restored",
-  "en": "All let out a breath of relief as harmony is restored.",
-  "fr": "Tous laissent échapper un soupir de soulagement une fois l'harmonie restaurée."
+  "en": "All let out a breath of relief as harmony is restored."
  },
  {
   "idx": 76,
   "key": "finale.W.Ritual.2.nothing.fail",
-  "en": "You come empty-handed. Nothing you bring is accepted for the sacrifice.",
-  "fr": "Vous arrivez les mains vides. Rien de ce que vous avez apporté n'est accepté comme sacrifice."
+  "en": "You come empty-handed. Nothing you bring is accepted for the sacrifice."
  },
  {
   "idx": 77,
   "key": "finale.H.Silver.3.ablood",
-  "en": "Animal blood paints the snow, its smell clear in the frozen air.",
-  "fr": "Du sang animal a repeint la neige, et sa forte odeur imprègne l'air glacé."
+  "en": "Animal blood paints the snow, its smell clear in the frozen air."
  },
  {
   "idx": 78,
   "key": "finale.W.recruit.5.confused.doctor",
-  "en": "The Doctor looks around, confused.",
-  "fr": "Le médecin regarde autour de lui, troublé."
+  "en": "The Doctor looks around, confused."
  },
  {
   "idx": 79,
   "key": "poi.woods.crumbs",
-  "en": "As in the tales of old, you mark your way with breadcrumbs, wandering the dark paths. Unsure what you're searching for, you notice someone has adorned the trees with sigils you don't recognize, marking the way.",
-  "fr": "Vous marquez votre chemin avec des morceaux de pain, comme dans les légendes anciennes, errant sur ces sombres sentiers. Ne sachant pas ce que vous cherchez vraiment, vous remarquez que quelqu'un a orné les arbres de sceaux que vous ne reconnaissez pas, mais qui semblent indiquer une direction."
+  "en": "As in the tales of old, you mark your way with breadcrumbs, wandering the dark paths. Unsure what you're searching for, you notice someone has adorned the trees with sigils you don't recognize, marking the way."
  },
  {
   "idx": 80,
   "key": "lose.last-scanned",
-  "en": "[tech]Discard the [[last-scanned:item]].[/tech]",
-  "fr": "[tech]Défaussez votre [[last-scanned:item]].[/tech]"
+  "en": "[tech]Discard the [[last-scanned:item]].[/tech]"
  },
  {
   "idx": 81,
   "key": "finale.N.Silver.4.trap",
-  "en": "Its attention entirely on you, it overlooks your trap and stumbles right into it with a surprised roar. Now's your chance!",
-  "fr": "Toute son attention tournée vers vous, elle ne voit pas votre piège et tombe directement dedans avec un rugissement de surprise. C'est votre chance !"
+  "en": "Its attention entirely on you, it overlooks your trap and stumbles right into it with a surprised roar. Now's your chance!"
  },
  {
   "idx": 82,
   "key": "poi.king.magic",
-  "en": "\"I can lend you my will,\" the King says, suddenly serious.",
-  "fr": "« Je peux vous apporter ma volonté, » dit le Roi, soudain très sérieux."
+  "en": "\"I can lend you my will,\" the King says, suddenly serious."
  },
  {
   "idx": 83,
   "key": "poi.crossroads.dog",
-  "en": "In the distance, you hear a sad howl. The Beast? No. Not even a wolf. Something smaller.",
-  "fr": "Vous entendez un hurlement triste au loin. La Bête ? Non. Même pas un loup. Quelque chose de plus petit."
+  "en": "In the distance, you hear a sad howl. The Beast? No. Not even a wolf. Something smaller."
  },
  {
   "idx": 84,
   "key": "ending.followup",
-  "en": "Soon the winter ended, and with it, the memory of this bloody time. As spring came, celebrations were held, as survivors of the winter days feasted, merry and eager to leave the darkness behind. Little did they know that their predicament was but the beginning of something much grander.",
-  "fr": "L'hiver prit rapidement fin, et avec lui les souvenirs de cette époque sanglante. Des célébrations se tinrent à l'arrivée du printemps, au cours desquelles les survivants de l'hiver festoyèrent allègrement, pressés de sentir que les ténèbres étaient désormais derrière eux. Ils étaient loin de se douter que ces épreuves n'étaient guère que le commencement de quelque chose de bien plus grand."
+  "en": "Soon the winter ended, and with it, the memory of this bloody time. As spring came, celebrations were held, as survivors of the winter days feasted, merry and eager to leave the darkness behind. Little did they know that their predicament was but the beginning of something much grander."
  },
  {
   "idx": 85,
   "key": "poi.lair.firewin",
-  "en": "They're mere animals; they can't win against fire. Some try to fight, but soon fall. Others cower in their lair, and the flames reach them there, too. You feel no pride in your victory, but the deed is done.",
-  "fr": "Ce sont de simples animaux, ils ne peuvent l'emporter contre le feu. Certains tentent de résister, mais en vain. D'autres se réfugient dans leur antre, et les flammes les y poursuivent. Vous ne ressentez aucune fierté pour cette victoire, du moins la tâche est-elle accomplie."
+  "en": "They're mere animals; they can't win against fire. Some try to fight, but soon fall. Others cower in their lair, and the flames reach them there, too. You feel no pride in your victory, but the deed is done."
  },
  {
   "idx": 86,
   "key": "finale.W.recruit.6.end",
-  "en": "The familiar face looks around, in shock and confusion, at all the people gathered to bring salvation to the cursed man.\nThe town's Mayor, your son, has returned.",
-  "fr": "Le visage familier regarde aux alentours, confus et choqué, et observe tous ceux qui se sont rassemblés pour apporter le salut à l'homme maudit.\nLe maire, votre fils, est de retour."
+  "en": "The familiar face looks around, in shock and confusion, at all the people gathered to bring salvation to the cursed man.\nThe town's Mayor, your son, has returned."
  },
  {
   "idx": 87,
   "key": "poi.lair.trapwin",
-  "en": "The trap works, catching one and weakening their assault. The pack falls into chaos, and you fight, knowing all too well there might be no escape. You pay with blood for every fallen wolf, but eventually, bloodied, you prevail.",
-  "fr": "Le piège fonctionne, en attrapant un et affaiblissant ainsi leur assaut. La meute bascule dans le chaos et vous les combattez, sachant pertinemment qu'il n'y aura sans doute plus aucun moyen de fuir. C'est avec votre sang que vous payez chaque loup abattu, mais vous parvenez finalement à les vaincre."
+  "en": "The trap works, catching one and weakening their assault. The pack falls into chaos, and you fight, knowing all too well there might be no escape. You pay with blood for every fallen wolf, but eventually, bloodied, you prevail."
  }
 ]

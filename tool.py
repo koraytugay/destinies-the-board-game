@@ -8,7 +8,7 @@
   python3 -I tool.py apply [--dry-run] [target ...]   # rebuild game files from originals + out/, verify, write
 
 Per target (targets/<target>/):  original.bin  untouched French game file (never edit)
-                                 in/batch-NNN.json   [{idx,key,en,fr}]  input (never edit)
+                                 in/batch-NNN.json   [{idx,key,en[,fr]}]  input (never edit); fr only for French-only entries
                                  out/batch-NNN.json  {idx: turkish}     translator output
                                  seed.json           optional {idx: turkish} preferred earlier translations
                                  game-before-apply.bin  game file as it was before the last apply
@@ -103,6 +103,10 @@ def set_fr(v, text):
 def worth_translating(fr):
     return bool(re.search(r'[A-Za-zÀ-ÿ]', PH.sub('', fr)))
 
+def french_only(en):
+    # the real text exists only in French: empty/label English, or a note about the French edition
+    return not worth_translating(en) or 'ERRATA' in en.upper() or 'FRENCH' in en.upper()
+
 def batch_names(t):
     return sorted(os.path.basename(p) for p in glob.glob(f'{tdir(t)}/in/batch-*.json'))
 
@@ -121,17 +125,21 @@ def setup(t):
             todo.append({'idx': i, 'key': L[0], 'en': L[1].get('en', ''), 'fr': L[1]['fr']})
     if any(re.search('[ıİşŞğĞ]', e['fr']) for e in todo):
         sys.exit(f'{t}: game file already contains Turkish, not an untouched original')
+    # translators see only the English: the French drifts from it and pulled earlier translations off
+    for e in todo:
+        if not french_only(e['en']): del e['fr']
     os.makedirs(f'{tdir(t)}/in'); os.makedirs(f'{tdir(t)}/out')
     open(f'{tdir(t)}/original.bin', 'wb').write(blob)
     batches, cur, size = [], [], 0
     for e in todo:
-        if cur and (size + len(e['fr']) > MAX_CHARS or len(cur) >= MAX_ENTRIES):
+        n = len(e.get('fr') or e['en'])
+        if cur and (size + n > MAX_CHARS or len(cur) >= MAX_ENTRIES):
             batches.append(cur); cur, size = [], 0
-        cur.append(e); size += len(e['fr'])
+        cur.append(e); size += n
     if cur: batches.append(cur)
     for n, b in enumerate(batches, 1):
         json.dump(b, open(f'{tdir(t)}/in/batch-{n:03}.json', 'w'), ensure_ascii=False, indent=1)
-    print(f'{t}: {len(todo)} entries, {sum(len(e["fr"]) for e in todo)} French chars, {len(batches)} batches')
+    print(f'{t}: {len(todo)} entries, {sum(len(e["en"]) for e in todo)} English chars, {len(batches)} batches')
     log(f'{t}: setup, {len(batches)} batches')
 
 def check(t, name, quiet=False):
@@ -143,7 +151,7 @@ def check(t, name, quiet=False):
         s = out.get(str(e['idx']))
         if s is None: errs.append(f"idx {e['idx']} ({e['key']}): not translated"); continue
         got = sorted(PH.findall(s))
-        if got not in (sorted(PH.findall(e['en'])), sorted(PH.findall(e['fr']))):  # source is en; fr for French-only entries
+        if got not in (sorted(PH.findall(e['en'])), sorted(PH.findall(e.get('fr', '')))):  # source is en; fr only for French-only entries
             errs.append(f"idx {e['idx']} ({e['key']}): placeholders {sorted(PH.findall(e['en']))} -> {got}")
         if '"' in re.sub(r'"\{\d+\}"', '', s):  # spoken lines use « … » (GLOSSARY.md → Style)
             errs.append(f"idx {e['idx']} ({e['key']}): straight quotes \"…\"; use « … »")

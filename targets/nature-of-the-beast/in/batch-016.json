@@ -2,74 +2,62 @@
  {
   "idx": 1070,
   "key": "Action.DisplayText.Text_678",
-  "en": "\"If you want answers, you must wait, or give the card that holds your fate!\" He frowns. \"I should have gone with this. Everything sounds better when it rhymes. Thank you kindly for your help, stranger! I would love to stay and chat, but I seem to have festivities to prepare.\" The Plowman turns and runs with strange inhuman leaps, quickly disappearing from sight. You shiver.\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]",
-  "fr": "« Si des réponses voulez, il faudra patienter, ou la carte qui renferme votre destin donner ! » Il fronce les sourcils. « J'aurai dû partir là-dessus. Tout sonne mieux avec des rimes. Un grand merci pour votre aide, étranger ! J'adorerais rester pour papoter, mais il semble que j'ai des festivités à préparer. » Le laboureur fait demi-tour, et court en faisant des bonds étrangement inhumains, disparaissant rapidement de votre vue. Vous frissonnez.\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]"
+  "en": "\"If you want answers, you must wait, or give the card that holds your fate!\" He frowns. \"I should have gone with this. Everything sounds better when it rhymes. Thank you kindly for your help, stranger! I would love to stay and chat, but I seem to have festivities to prepare.\" The Plowman turns and runs with strange inhuman leaps, quickly disappearing from sight. You shiver.\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]"
  },
  {
   "idx": 1071,
   "key": "Action.DisplayText.Text_733",
-  "en": "The arrow bounces of the iron lock. As was to be expected.",
-  "fr": "La flèche rebondit sur la serrure de fer. Comme vous pouviez vous y attendre."
+  "en": "The arrow bounces of the iron lock. As was to be expected."
  },
  {
   "idx": 1072,
   "key": "Action.DisplayText.Text_728",
-  "en": "It turns out that a single point where you can place your foot is all that was needed to make the tree climbable! The Girl seems genuinely impressed as you reach first the noose, then the branches, and finally the nest.\n\n[tech]Discard the [[itm:Hatchet]].[/tech]",
-  "fr": "Vous découvrez avec surprise qu'il ne fallait qu'un seul endroit où placer votre pied pour pouvoir grimper à l'arbre ! La fille semble sincèrement impressionnée lorsque vous atteignez le nœud coulant, puis les branches, et enfin le nid.\n\n[tech]Défaussez la [[itm:Hatchet]].[/tech]"
+  "en": "It turns out that a single point where you can place your foot is all that was needed to make the tree climbable! The Girl seems genuinely impressed as you reach first the noose, then the branches, and finally the nest.\n\n[tech]Discard the [[itm:Hatchet]].[/tech]"
  },
  {
   "idx": 1073,
   "key": "Action.DisplayText.Text_683",
-  "en": "\"Paw of the wolf. Flesh of the thief. Blood of the sacrifice. Shape changes, mind fades. Dark things are watching, make no mistake, or you'll attract their attention.\" Some dark sorcery is written here. The rumors seem to be true!\n\n[[s:gain.exp.1]]",
-  "fr": "« Patte du loup. Chair du voleur. Sang du sacrifice. L'apparence change, l'esprit s'estompe. De sombres choses observent, ne commettez pas d'erreur sous peine d'attirer leur attention ! » Ce qui est écrit ici relève clairement de la sorcellerie la plus occulte. Les rumeurs semblent vraies.\n\n[[s:gain.exp.1]]"
+  "en": "\"Paw of the wolf. Flesh of the thief. Blood of the sacrifice. Shape changes, mind fades. Dark things are watching, make no mistake, or you'll attract their attention.\" Some dark sorcery is written here. The rumors seem to be true!\n\n[[s:gain.exp.1]]"
  },
  {
   "idx": 1074,
   "key": "Action.DisplayText.Text_679",
-  "en": "The Beast was seen running toward the woods. It moved inhumanly fast.",
-  "fr": "La Bête a été vue courant en direction des bois. Elle se déplaçait à une vitesse qui n'avait rien d'humain."
+  "en": "The Beast was seen running toward the woods. It moved inhumanly fast."
  },
  {
   "idx": 1075,
   "key": "Action.DisplayText.Text_734",
-  "en": "The lock is decidedly mundane. Charms have no effect.",
-  "fr": "Cette serrure est décidément de ce monde. Les charmes sont sans effet."
+  "en": "The lock is decidedly mundane. Charms have no effect."
  },
  {
   "idx": 1076,
   "key": "Action.DisplayText.Text_684",
-  "en": "You have lingered for too long! A snarling pack of wolves is on your trail! This is not a moment for valor - you must run!",
-  "fr": "Vous avez trainé trop longtemps. Une meute de loups hargneux est sur vos traces ! Ce n'est pas le moment de faire preuve de courage – courez !"
+  "en": "You have lingered for too long! A snarling pack of wolves is on your trail! This is not a moment for valor - you must run!"
  },
  {
   "idx": 1077,
   "key": "Action.DisplayText.Text_729",
-  "en": "\"What a shame. I could really use some medicine.\"",
-  "fr": "« Quel dommage.... J'aurais vraiment besoin de médicaments. »"
+  "en": "\"What a shame. I could really use some medicine.\""
  },
  {
   "idx": 1078,
   "key": "Action.DisplayText.Text_690",
-  "en": "He speaks of strange events, of rats, plagues and wars… It's unnerving, but you don't understand much. He notices your interest and reaches for a tattered bag on his belt.",
-  "fr": "Il parle d'événements étranges, de rats, d'épidémies et de guerres… C'est troublant, mais vous ne comprenez pas grand chose. Il remarque votre intérêt et se saisit d'un sac abimé accroché à sa ceinture."
+  "en": "He speaks of strange events, of rats, plagues and wars… It's unnerving, but you don't understand much. He notices your interest and reaches for a tattered bag on his belt."
  },
  {
   "idx": 1079,
   "key": "Action.DisplayText.Text_685",
-  "en": "You are in luck. The carrion still strewn around the crashed cart attracts their interest, and they abandon their pursuit.\n\n[[s:gain.dexterity.1]]",
-  "fr": "Vous avez de la chance. La charogne éparpillée autour du chariot brisé attire leur attention et ils abandonnent la poursuite.\n\n[[s:gain.dexterity.1]]"
+  "en": "You are in luck. The carrion still strewn around the crashed cart attracts their interest, and they abandon their pursuit.\n\n[[s:gain.dexterity.1]]"
  },
  {
   "idx": 1080,
   "key": "Action.DisplayText.Text_735",
-  "en": "You would only break your blade. A sword is not a woodworker's tool.",
-  "fr": "Vous ne parviendriez qu'à briser votre lame. L'épée n'est pas l'outil d'un menuisier."
+  "en": "You would only break your blade. A sword is not a woodworker's tool."
  },
  {
   "idx": 1081,
   "key": "Action.DisplayText.Text_740",
-  "en": "Choose your difficulty level.\n",
-  "fr": "Choisissez votre niveau de difficulté :\n"
+  "en": "Choose your difficulty level.\n"
  },
  {
   "idx": 1082,
@@ -80,26 +68,22 @@
  {
   "idx": 1083,
   "key": "Action.DisplayText.Text_691",
-  "en": "His words of rats, plagues and wars may be confusing, but as he notices your attention, he turns to you. \"You! Your sins are delightful, I must admit. And like all good sins, they must be rewarded!\" He laughs, and you find yourself holding a gift.\n\n[[s:gain.coin.1]]",
-  "fr": "Ce qu'il raconte au sujet des rats, des épidémies et des guerres est déroutant, mais lorsqu'il décèle votre intérêt, il se tourne vers vous. « Vous ! Vos péchés sont délicieux, je dois l'admettre. Et comme tout bon péché, ils doivent être récompensés ! » Il se met à rire et vous vous retrouvez avec un cadeau entre les mains.\n\n[[s:gain.coin.1]]"
+  "en": "His words of rats, plagues and wars may be confusing, but as he notices your attention, he turns to you. \"You! Your sins are delightful, I must admit. And like all good sins, they must be rewarded!\" He laughs, and you find yourself holding a gift.\n\n[[s:gain.coin.1]]"
  },
  {
   "idx": 1084,
   "key": "Action.DisplayText.Text_686",
-  "en": "You run as fast as you can, but the wolves are faster. A short and desperate fight ensues, but luckily, the carrion still strewn around the crashed cart makes for an easier meal. The pack abandons the chase, leaving you utterly exhausted.\n\n[[s:lose.dice.all]]",
-  "fr": "Vous courez aussi vite que possible, mais les loups sont plus rapides. S'ensuit un combat succinct et désespéré, mais par chance, la charogne éparpillée autour du chariot brisé représente une proie plus facile. La meute abandonne la chasse, vous laissant dans un état d'épuisement total.\n\n[[s:lose.dice.all]]"
+  "en": "You run as fast as you can, but the wolves are faster. A short and desperate fight ensues, but luckily, the carrion still strewn around the crashed cart makes for an easier meal. The pack abandons the chase, leaving you utterly exhausted.\n\n[[s:lose.dice.all]]"
  },
  {
   "idx": 1085,
   "key": "Action.DisplayText.Text_687",
-  "en": "\"Oh no, this will not do,\" says the Plowman with a wink. \"A card that holds your fate, remember?\"",
-  "fr": "« Oh, non, ça ne marchera pas, » dit le laboureur avec un clin d'œil. « Souvenez-vous : une carte qui renferme votre destin. »"
+  "en": "\"Oh no, this will not do,\" says the Plowman with a wink. \"A card that holds your fate, remember?\""
  },
  {
   "idx": 1086,
   "key": "Action.DisplayText.Text_692",
-  "en": "\"Oh, curious things you seek,\" laughs the Plowman. [[s:poi.devil.card]]",
-  "fr": "« Oh, vous cherchez des choses bien curieuses, » répond le laboureur en riant. [[s:poi.devil.card]]"
+  "en": "\"Oh, curious things you seek,\" laughs the Plowman. [[s:poi.devil.card]]"
  },
  {
   "idx": 1087,
@@ -110,14 +94,12 @@
  {
   "idx": 1088,
   "key": "Action.DisplayText.Text_688",
-  "en": "His words are meaningless, and the scene is eerily wrong. You find your mind foggy and uncertain as you try to think about what you see. The Plowman laughs.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
-  "fr": "Ses paroles n'ont aucun sens et toute la scène sonne étrangement faux. Vos tentatives de comprendre ce que vous voyez ne font qu'aggraver la confusion de votre esprit embrumé. Le laboureur rit.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
+  "en": "His words are meaningless, and the scene is eerily wrong. You find your mind foggy and uncertain as you try to think about what you see. The Plowman laughs.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 1089,
   "key": "Action.DisplayText.Text_693",
-  "en": "\"Feel free to come back when you change your mind,\" laughs the Plowman. [[s:poi.devil.card]]",
-  "fr": "« Revenez quand vous voulez si vous changez d'avis, » dit le laboureur en riant. [[s:poi.devil.card]]"
+  "en": "\"Feel free to come back when you change your mind,\" laughs the Plowman. [[s:poi.devil.card]]"
  },
  {
   "idx": 1090,
@@ -128,14 +110,12 @@
  {
   "idx": 1091,
   "key": "Action.DisplayText.Text_694",
-  "en": "Under the pale moonlight, you reach the Stones. Alone. Maybe it's for the best. If you fail, the consequences will be yours only.",
-  "fr": "C'est sous une lune pâle que vous atteignez les Pierres. Seule. Peut-être est-ce pour le mieux. Si vous échouez, vous serez seule responsable des conséquences, et seule à les subir."
+  "en": "Under the pale moonlight, you reach the Stones. Alone. Maybe it's for the best. If you fail, the consequences will be yours only."
  },
  {
   "idx": 1092,
   "key": "Action.DisplayText.Text_689",
-  "en": "Then he laughs again and shows you… By God, what is that thing? A cruel amalgamation of flesh, stitched together, oozing corruption… He notices your look and waves the terrible thing at you. \"This? I noticed it at the Stones when I came here. It was too delightful to leave there. Do you want it? Planning any rituals?\"",
-  "fr": "Il rit encore avant de vous montrer… Par Dieu, quelle est cette chose ? Un amalgame atroce de chairs cousues ensemble, suintant la corruption… Il remarque votre regard et agite cette terrible chose dans votre direction. « Ça ? Je l'ai remarqué aux Pierres en me rendant ici. C'était trop adorable pour que je l'y laisse. Vous le voulez ? Vous envisagez de pratiquer un rituel ? »"
+  "en": "Then he laughs again and shows you… By God, what is that thing? A cruel amalgamation of flesh, stitched together, oozing corruption… He notices your look and waves the terrible thing at you. \"This? I noticed it at the Stones when I came here. It was too delightful to leave there. Do you want it? Planning any rituals?\""
  },
  {
   "idx": 1093,
@@ -146,127 +126,106 @@
  {
   "idx": 1094,
   "key": "Action.DisplayText.Text_695",
-  "en": "You enter the Dark Woods. Where else could the darkest deeds be performed, really? The power taken from the ritual artifacts rings in your ears, yearning to be released.",
-  "fr": "Vous entrez dans les Bois sombres. Il n'y a pas meilleur endroit pour accomplir les actes les plus sombres, n'est-ce pas ? Le pouvoir puisé dans les artefacts de rituel bourdonne dans vos oreilles, aspirant à être libéré."
+  "en": "You enter the Dark Woods. Where else could the darkest deeds be performed, really? The power taken from the ritual artifacts rings in your ears, yearning to be released."
  },
  {
   "idx": 1095,
   "key": "Action.DisplayText.Text_698",
-  "en": "The Doctor is skeptical. \"Do you really think that would help as much as real medicine? I have no experience with your folk remedies; how do you use it?\"",
-  "fr": "La médecin est sceptique. « Est-ce que vous pensez réellement que cela fonctionnera comme de vrais médicaments ? Je n'ai aucune expérience de ces remèdes populaires... Comment les utilisez-vous ? »"
+  "en": "The Doctor is skeptical. \"Do you really think that would help as much as real medicine? I have no experience with your folk remedies; how do you use it?\""
  },
  {
   "idx": 1096,
   "key": "Action.DisplaySkillTest.Text_10",
-  "en": "Run!",
-  "fr": "Courez !"
+  "en": "Run!"
  },
  {
   "idx": 1097,
   "key": "Action.DisplaySkillTest.Text_11",
-  "en": "Prepare a herbal remedy.",
-  "fr": "Préparer un remède à base de plantes."
+  "en": "Prepare a herbal remedy."
  },
  {
   "idx": 1098,
   "key": "Action.DisplayText.Text_699",
-  "en": "It's hard to work under the Doctor's judgemental gaze. The remedy you prepare might not meet his exacting standards. \"I see some potential in it,\" he says. \"Maybe you should try again.\"\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
-  "fr": "Il est difficile de travailler sous le regard critique du médecin. Le remède que vous êtes en train de préparer ne doit pas correspondre pas à sa manière de pratiquer son art ! «J'y vois un certain potentiel, » dit-il. Peut-être devriez-vous réessayer. »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
+  "en": "It's hard to work under the Doctor's judgemental gaze. The remedy you prepare might not meet his exacting standards. \"I see some potential in it,\" he says. \"Maybe you should try again.\"\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 1099,
   "key": "Action.DisplaySkillTest.Text_12",
-  "en": "Keep your balance.",
-  "fr": "Garder votre équilibre."
+  "en": "Keep your balance."
  },
  {
   "idx": 1100,
   "key": "Action.DisplaySkillTest.Text_13",
-  "en": "Keep your balance.",
-  "fr": "Garder votre équilibre."
+  "en": "Keep your balance."
  },
  {
   "idx": 1101,
   "key": "Action.DisplaySkillTest.Text_14",
-  "en": "Use the hatchet as a foothold.",
-  "fr": "Utiliser la hachette comme point d'appui."
+  "en": "Use the hatchet as a foothold."
  },
  {
   "idx": 1102,
   "key": "progress.H.Silver.1",
-  "en": "The Smith can begin working on your weapon. He will need one more piece of silver to finish it.",
-  "fr": "Le forgeron peut commencer à travailler sur votre arme. Il lui faudra encore une pièce en argent pour la terminer."
+  "en": "The Smith can begin working on your weapon. He will need one more piece of silver to finish it."
  },
  {
   "idx": 1103,
   "key": "progress.H.Silver.2",
-  "en": "The Smith can now finish your weapon. It will be waiting for you at the edge of the Dark Woods. He dares not accompany you.",
-  "fr": "Le forgeron est désormais en mesure de terminer votre arme. Elle vous attendra à la lisière des Bois sombres. Il n'ose pas vous accompagner."
+  "en": "The Smith can now finish your weapon. It will be waiting for you at the edge of the Dark Woods. He dares not accompany you."
  },
  {
   "idx": 1104,
   "key": "progress.H.Silver.3",
-  "en": "Your weapon awaits by the Dark Woods. Time to end this!",
-  "fr": "Votre arme vous attend aux Bois sombres. Il est temps de mettre fin à tout cela !"
+  "en": "Your weapon awaits by the Dark Woods. Time to end this!"
  },
  {
   "idx": 1105,
   "key": "poi.woods.read",
-  "en": "You don't understand much of the notes, but what you do is unsettling enough. Words of curses, failed spells, and something entering the mortal world. A demon, proclaiming the coming of the End Times… How much of it is just fear-driven ramblings?",
-  "fr": "Vous ne comprenez pas grand-chose aux notes, mais le peu que vous en saisissez suffit à vous donner la chair de poule : les formules de malédictions et de sortilèges échoués, et quelque chose au sujet d'un démon pénétrant dans le monde des mortels, annonçant la Fin des Temps… Ne sont-ce là que les divagations d'un esprit terrorisé ?"
+  "en": "You don't understand much of the notes, but what you do is unsettling enough. Words of curses, failed spells, and something entering the mortal world. A demon, proclaiming the coming of the End Times… How much of it is just fear-driven ramblings?"
  },
  {
   "idx": 1106,
   "key": "finale.W.Ritual.2.instead",
-  "en": "Instead, you feel the Circle's spirits feeding upon your very essence, hungry for gifts.\nIt comes with pain, for when there's nothing else to be given, pain is often the price.",
-  "fr": "Au lieu de cela, vous sentez les esprits du Cercle se nourrir de votre essence, avides d'offrandes.\nCela engendre de la douleur, car lorsqu'il n'y a rien d'autre à offrir, c'est souvent la douleur qui se substitue à ce qu'il manque."
+  "en": "Instead, you feel the Circle's spirits feeding upon your very essence, hungry for gifts.\nIt comes with pain, for when there's nothing else to be given, pain is often the price."
  },
  {
   "idx": 1107,
   "key": "bug",
-  "en": "If you see this, please tell us. You shouldn't see this. Get yourself 1 [[i:exp]] as a compensation prize. Get 2 [[i:exp]] more if you actually report this bug to us -> info@luckyduckgames.com.",
-  "fr": "Si vous lisez ceci, merci de nous en avertir. Vous ne devriez pas voir ce message. Obtenez 1 [[i:exp]] en compensation. Obtenez 2 [[i:exp]] de plus si vous nous signalez le bug -> info@luckyduckgames.com."
+  "en": "If you see this, please tell us. You shouldn't see this. Get yourself 1 [[i:exp]] as a compensation prize. Get 2 [[i:exp]] more if you actually report this bug to us -> info@luckyduckgames.com."
  },
  {
   "idx": 1108,
   "key": "finale.W.recruit.6.desc.wounds",
-  "en": "It's injured, bleeding from many wounds.",
-  "fr": "Elle est blessée, et le sang coule abondamment de ses nombreuses blessures."
+  "en": "It's injured, bleeding from many wounds."
  },
  {
   "idx": 1109,
   "key": "poi.manor.horse",
-  "en": "It's an old animal, calm and easy to handle.",
-  "fr": "C'est un animal âgé, calme et facile à approcher."
+  "en": "It's an old animal, calm and easy to handle."
  },
  {
   "idx": 1110,
   "key": "finale.W.recruit.4.finally",
-  "en": "And finally, all goes quiet. This is a ritual of peace. All is as it should be.",
-  "fr": "Et enfin, tout redevient calme. Il s'agit d'un rituel de paix. Comme il se devait."
+  "en": "And finally, all goes quiet. This is a ritual of peace. All is as it should be."
  },
  {
   "idx": 1111,
   "key": "hint.vague.ritual.1",
-  "en": "I don't know of such matters, but the Old Pathfinder might.",
-  "fr": "Je ne sais rien à ce sujet, mais peut-être que le vieil explorateur saura, lui."
+  "en": "I don't know of such matters, but the Old Pathfinder might."
  },
  {
   "idx": 1112,
   "key": "hint.vague.ritual.2",
-  "en": "The Fortuneteller can surely tell you much about this!",
-  "fr": "La diseuse de bonne aventure pourra certainement vous en dire plus !"
+  "en": "The Fortuneteller can surely tell you much about this!"
  },
  {
   "idx": 1113,
   "key": "hint.vague.ritual.3",
-  "en": "The Farmer is a superstitious man and knows of such things.",
-  "fr": "Le fermier est un homme superstitieux qui connait ce genre de choses."
+  "en": "The Farmer is a superstitious man and knows of such things."
  },
  {
   "idx": 1114,
   "key": "finale.W.Ritual.1.break.fail",
-  "en": "The power held within the Stones flows through you, mixing with the dark magic you've brought with you, and their merging is discordant. You must have done something wrong!",
-  "fr": "Le pouvoir des Pierres s'écoule en vous, et se mélange à la magie noire que vous possédiez déjà... dans une association discordante. Vous devez avoir fait quelque chose de travers !"
+  "en": "The power held within the Stones flows through you, mixing with the dark magic you've brought with you, and their merging is discordant. You must have done something wrong!"
  }
 ]

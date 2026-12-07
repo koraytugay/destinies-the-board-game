@@ -2,163 +2,136 @@
  {
   "idx": 1247,
   "key": "Action.SetPoIDialogDescription.Description_20",
-  "en": "Your ragtag crew spills out of the Church and into the town square. They shout reassuring cries, but you feel the underlying fear. What if, when the Beast comes, that fear takes over? How do you raise their spirits?",
-  "fr": "Votre petite troupe indisciplinée envahit l'église et la place de la ville. Ses cris sont réconfortants, mais vous y sentez une peur profonde. Est-ce que cette peur prendra la dessus si la Bête arrive ? Comment leur donner du courage ?"
+  "en": "Your ragtag crew spills out of the Church and into the town square. They shout reassuring cries, but you feel the underlying fear. What if, when the Beast comes, that fear takes over? How do you raise their spirits?"
  },
  {
   "idx": 1248,
   "key": "Action.SetPoIDialogDescription.Description_15",
-  "en": "You're on the outskirts of town now.\n[[cs:finale.H.Silver.3.desc.mob]]\n\"You must lure the Beast out of town!\" whispers the Sorceress. A dog barks somewhere nearby.",
-  "fr": "Vous êtes maintenant en périphérie de la ville.\n[[cs:finale.H.Silver.3.desc.mob]]\n« Vous devez attirer la Bête dehors ! » murmure l'ensorceleuse. À quelques mètres de là, un chien aboie."
+  "en": "You're on the outskirts of town now.\n[[cs:finale.H.Silver.3.desc.mob]]\n\"You must lure the Beast out of town!\" whispers the Sorceress. A dog barks somewhere nearby."
  },
  {
   "idx": 1249,
   "key": "Action.SetPoIDialogDescription.Description_16",
-  "en": "It comes, bounding through the snow on all fours. This is it. You grasp your weapon tighter as you march to meet it at last… and end this once and for all. [[cs:finale.H.silver.4.desc.mob]]",
-  "fr": "Elle arrive, bondissant à travers la neige sur ses quatre pattes. Ça y est. Vous resserrez votre emprise sur votre arme, avançant vers elle pour en finir une bonne fois pour toutes. [[cs:finale.H.silver.4.desc.mob]]"
+  "en": "It comes, bounding through the snow on all fours. This is it. You grasp your weapon tighter as you march to meet it at last… and end this once and for all. [[cs:finale.H.silver.4.desc.mob]]"
  },
  {
   "idx": 1250,
   "key": "Action.SetPoIDialogDescription.Description_21",
-  "en": "They're not the hardened warriors you'd like to have by your side in a moment like this. Yes, they volunteered to follow, but now some are hesitating. Some whisper of the death that awaits you all. You must do something to encourage them!",
-  "fr": "Ce ne sont pas les guerriers chevronnés que vous auriez aimé avoir à vos côtés dans un moment comme celui-là. S'ils ont accepté de vous suivre, certains sont désormais hésitants. Vous en entendez même susurrer que la mort vous attend tous. Il va falloir essayer de les encourager !"
+  "en": "They're not the hardened warriors you'd like to have by your side in a moment like this. Yes, they volunteered to follow, but now some are hesitating. Some whisper of the death that awaits you all. You must do something to encourage them!"
  },
  {
   "idx": 1251,
   "key": "Action.SetPoIDialogDescription.Description_22",
-  "en": "In the pale moonlight, the square is active in frantic preparation. Despite the freezing cold, men are working fast, wary not to be caught off guard when the Beast comes. \"I fear we don't have much time,\" someone says. \"What should we do?\"",
-  "fr": "Sous la pâle lueur de la lune, la place est en proie à des préparatifs frénétiques. Malgré le froid glacial, les hommes travaillent vite, craignant d'être pris au dépourvu par l'arrivée de la Bête. « Je crains que nous n'ayons plus beaucoup de temps, » dit quelqu'un. « Que devons-nous faire ? »"
+  "en": "In the pale moonlight, the square is active in frantic preparation. Despite the freezing cold, men are working fast, wary not to be caught off guard when the Beast comes. \"I fear we don't have much time,\" someone says. \"What should we do?\""
  },
  {
   "idx": 1252,
   "key": "Action.SetPoIDialogDescription.Description_17",
-  "en": "The Beast reappears suddenly, out of nowhere. Where did it come from?! How can a monster this large hide itself so well? It's behind you now, charging at your companion with a frenzied roar.",
-  "fr": "La Bête réapparait soudainement, sortie de nulle part. Par où est-elle arrivée ? ! Comment un monstre aussi grand peut-il si bien se cacher ? Il est derrière vous, et charge votre compagnon avec un rugissement frénétique."
+  "en": "The Beast reappears suddenly, out of nowhere. Where did it come from?! How can a monster this large hide itself so well? It's behind you now, charging at your companion with a frenzied roar."
  },
  {
   "idx": 1253,
   "key": "Action.SetPoIDialogDescription.Description_18",
-  "en": "The Beast lies broken at your feet. Somewhere close, you hear townsfolk approaching. \"Kill it! Kill it now!\" whispers your mistress. \"No one can see it like this!\"",
-  "fr": "Brisée, la Bête est allongée à vos pieds. Non loin, vous entendez les citadins approcher. « Tuez-la ! Tuez-la maintenant ! » murmure votre patronne. « Personne ne doit la voir comme ça ! »"
+  "en": "The Beast lies broken at your feet. Somewhere close, you hear townsfolk approaching. \"Kill it! Kill it now!\" whispers your mistress. \"No one can see it like this!\""
  },
  {
   "idx": 1254,
   "key": "Action.SetPoIDialogDescription.Description_23",
-  "en": "Crashing through the walls and fences, the Beast rampages back into view, leaving a trail of blood behind it. Men cry out in fear. Some try to run, and some hold their ground, only to be swept aside. Chaos reigns!",
-  "fr": "Fonçant droit à travers les murs et les barrières, la Bête se déchaîne à nouveau, laissant des traces sanglantes dans son sillage. Les hommes hurlent de peur. Certains tentent de s'enfuir alors que d'autres tentent de tenir leur position... pour être vite balayés. Le chaos règne !"
+  "en": "Crashing through the walls and fences, the Beast rampages back into view, leaving a trail of blood behind it. Men cry out in fear. Some try to run, and some hold their ground, only to be swept aside. Chaos reigns!"
  },
  {
   "idx": 1255,
   "key": "solo.daysremain.1",
-  "en": "Only 1 day remains.",
-  "fr": "Plus que 1 jour."
+  "en": "Only 1 day remains."
  },
  {
   "idx": 1256,
   "key": "Action.SetPoIDialogDescription.Description_19",
-  "en": "The mood in the Church is solemn. You all know that probably not all of you will survive the night. Still, they await your orders.",
-  "fr": "Dans l'église, l'atmosphère est solennelle. Vous savez pertinemment que vous ne survivrez pas tous à cette nuit. Et pourtant, chacun attend vos ordres."
+  "en": "The mood in the Church is solemn. You all know that probably not all of you will survive the night. Still, they await your orders."
  },
  {
   "idx": 1257,
   "key": "Action.SetPoIDialogDescription.Description_24",
-  "en": "You find it soon, lying on blood-drenched snow in the town square. Your men surround the wounded monster, awaiting your final command.",
-  "fr": "Vous la retrouvez rapidement, allongé dans la neige inondée de sang au milieu de la place de la ville. Vos hommes entourent le monstre blessé, attendant votre ultime ordre."
+  "en": "You find it soon, lying on blood-drenched snow in the town square. Your men surround the wounded monster, awaiting your final command."
  },
  {
   "idx": 1258,
   "key": "Action.SetPoIDialogDescription.Description_30",
-  "en": "You can already feel the dark power receding from your body, its task already performed. The final sigil of binding, holding the last remnants of the human soul, is all that's left. When it's gone, your work will be complete. You hesitate. \"What are you waiting for?\" asks the Sorceress. A good question, you think, staring at the symbol. You've wanted this for a long time, driven by… what?",
-  "fr": "Vous sentez déjà le sombre pouvoir refluer de votre corps une fois sa tâche accomplie. Le sceau final du lien, renfermant les derniers restes de l'âme humaine, est tout ce qui reste. Lorsqu'il aura disparu, votre travail sera achevé. Vous hésitez. « Qu'attendez-vous ? » demande l'ensorceleuse. C'est une bonne question, vous dites-vous, fixant le symbole. Cela fait longtemps que vous vouliez arrivez à cet instant, poussé par… quoi ?"
+  "en": "You can already feel the dark power receding from your body, its task already performed. The final sigil of binding, holding the last remnants of the human soul, is all that's left. When it's gone, your work will be complete. You hesitate. \"What are you waiting for?\" asks the Sorceress. A good question, you think, staring at the symbol. You've wanted this for a long time, driven by… what?"
  },
  {
   "idx": 1259,
   "key": "Action.SetPoIDialogDescription.Description_25",
-  "en": "The darkness beneath the ancient trees feels deeper than usual. It calls to you, resonating with the unholy power you've consumed… Now this power must be unleashed to complete the wolf's curse, still resisted by its victim.",
-  "fr": "Les ténèbres qui règnent sous les arbres séculaires semblent plus profondes que d'habitude. Elles vous appellent, répondant au sombre pouvoir dont vous vous êtes servi… Ce pouvoir doit dorénavant être libéré pour parachever la malédiction du loup, à laquelle la victime résiste toujours."
+  "en": "The darkness beneath the ancient trees feels deeper than usual. It calls to you, resonating with the unholy power you've consumed… Now this power must be unleashed to complete the wolf's curse, still resisted by its victim."
  },
  {
   "idx": 1260,
   "key": "Action.SetPoIDialogDescription.Description_26",
-  "en": "A monstrous form, reflecting a monstrous mind. Time for the curse to finish its work. Time for the final transformation. What will be the focus of your spell?",
-  "fr": "Une forme monstrueuse, reflet d'un esprit qui l'est tout autant. Il est temps que la malédiction termine son œuvre. L'heure de la transformation finale est venue. Sur quoi votre sort sera-t-il focalisé ?"
+  "en": "A monstrous form, reflecting a monstrous mind. Time for the curse to finish its work. Time for the final transformation. What will be the focus of your spell?"
  },
  {
   "idx": 1261,
   "key": "Action.SetPoIDialogDescription.Description_31",
-  "en": "You hear faint voices from the snowy valley below. The townsfolk have arrived! You see them gathered at the base of the frozen cliff, unsure what to do next. Does no one remember the path to the Stones anymore?",
-  "fr": "Vous entendez de faibles voix provenant de la vallée enneigée située en contrebas. Les citadins sont arrivés ! Ils se sont rassemblés au pied de la falaise gelée, incertains de la marche à suivre. Aucun d'entre eux ne se souvient donc du chemin qui mène aux Pierres ?"
+  "en": "You hear faint voices from the snowy valley below. The townsfolk have arrived! You see them gathered at the base of the frozen cliff, unsure what to do next. Does no one remember the path to the Stones anymore?"
  },
  {
   "idx": 1262,
   "key": "finale.W.Ritual.3.pray.win",
-  "en": "Old words. Old prayers. You speak, and the Stones listen. You tell them of your plight. You talk of the curse, of the Beast and its pain, of your pain.",
-  "fr": "Des mots anciens. d'anciennes prières. Vous parlez, et les Pierres écoutent. Vous leur parlez de votre détresse. Vous évoquez la malédiction, la Bête et sa douleur, votre douleur."
+  "en": "Old words. Old prayers. You speak, and the Stones listen. You tell them of your plight. You talk of the curse, of the Beast and its pain, of your pain."
  },
  {
   "idx": 1263,
   "key": "Action.SetPoIDialogDescription.Description_27",
-  "en": "There was always a bloodlust in his soul. Now, as the forbidden power creeps from the darkness all around you, it's time for it to consume what remains. What will be the conduit of your curse?",
-  "fr": "Son âme a toujours été rongée par la soif de sang. Maintenant que des pouvoirs interdits rampent dans les ténèbres tout autour de vous, il est temps pour eux de consumer ce qu'il reste. Qu'est ce qui servira de canal à votre malédiction ?"
+  "en": "There was always a bloodlust in his soul. Now, as the forbidden power creeps from the darkness all around you, it's time for it to consume what remains. What will be the conduit of your curse?"
  },
  {
   "idx": 1264,
   "key": "Action.SetPoIDialogDescription.Description_32",
-  "en": "Among the Standing Stones, such ceremonies have been performed far longer than anyone remembers. It's almost as if the Stones themselves remind you what you must do. \"One must come forward,\" they whisper. \"One must forgive.\" Best if it's one bound to this land, this village. One familiar to all. \nWho will it be?",
-  "fr": "Des cérémonies similaires ont été pratiquées au milieu des Pierres dressées depuis des temps antérieurs à la mémoire des hommes. C'est comme si les Pierres elles-mêmes vous rappelaient ce que vous devez faire. « L'un doit avancer, » murmurent-elles. « L'un doit pardonner. » Il est préférable que cette personne soit liée à cette terre, à ce village. Quelqu'un que tout le monde connaitrait.\nQui sera-ce donc ?"
+  "en": "Among the Standing Stones, such ceremonies have been performed far longer than anyone remembers. It's almost as if the Stones themselves remind you what you must do. \"One must come forward,\" they whisper. \"One must forgive.\" Best if it's one bound to this land, this village. One familiar to all. \nWho will it be?"
  },
  {
   "idx": 1265,
   "key": "Action.SetPoIDialogDescription.Description_33",
-  "en": "Another one must come forth, the Stones whisper. One seen as an outsider, to bring a new blessing to the gathered. The outsider, too, must forgive. Who will it be?",
-  "fr": "Un autre doit s'approcher, murmurent les Pierres. Un qui serait perçu comme un étranger, et qui donnera une nouvelle bénédiction à l'assemblée. Cet étranger aussi devra pardonner. Qui sera-t-il ?"
+  "en": "Another one must come forth, the Stones whisper. One seen as an outsider, to bring a new blessing to the gathered. The outsider, too, must forgive. Who will it be?"
  },
  {
   "idx": 1266,
   "key": "Action.SetPoIDialogDescription.Description_28",
-  "en": "Something… something is wrong. You were so careful; where did you make a mistake? Body and soul both buckle under the weight of the curse, but the creature still resists! More power! You must summon more power!",
-  "fr": "Quelque chose… quelque chose ne va pas. Vous avec pourtant fait preuve de tant de prudence... où avez-vous commis une erreur ? Le corps et l'âme ploient sous le poids de la malédiction, mais la créature résiste encore ! Plus de pouvoir ! Vous devez invoquer plus de pouvoir !"
+  "en": "Something… something is wrong. You were so careful; where did you make a mistake? Body and soul both buckle under the weight of the curse, but the creature still resists! More power! You must summon more power!"
  },
  {
   "idx": 1267,
   "key": "Action.SetPoIDialogDescription.Description_34",
-  "en": "The Stones crack and rumble, and their music is discordant. Something is amiss. Something else must be given to them to restore their harmony. The gathered townsfolk whisper fearfully among themselves. \nAn anguished howl resounds somewhere far away.",
-  "fr": "Les Pierres craquent et grondent, et leur musique est discordante. Quelque chose ne va pas. Il faut leur donner autre chose afin de retrouver l'harmonie. Les citadins échangent des murmures inquiets.\nUn hurlement angoissé résonne quelque part au loin."
+  "en": "The Stones crack and rumble, and their music is discordant. Something is amiss. Something else must be given to them to restore their harmony. The gathered townsfolk whisper fearfully among themselves. \nAn anguished howl resounds somewhere far away."
  },
  {
   "idx": 1268,
   "key": "Action.SetPoIDialogDescription.Description_29",
-  "en": "Another howl in the distance. Animalistic, with no trace of human pain. The curse is taking its final hold. When you are done, it will change its victim forever… as he rightly deserves.",
-  "fr": "Un autre hurlement au loin. Animal, sans aucune trace de douleur humaine. La malédiction prend enfin toute son emprise. Lorsque vous en aurez terminé, elle changera sa victime à jamais… comme elle le mérite."
+  "en": "Another howl in the distance. Animalistic, with no trace of human pain. The curse is taking its final hold. When you are done, it will change its victim forever… as he rightly deserves."
  },
  {
   "idx": 1270,
   "key": "Action.SetPoIDialogDescription.Description_35",
-  "en": "It's peaceful, now. The air feels warmer than harsh winter should permit. The townsfolk, now at ease, await what comes next. Time for the third to step forward, you realize, as the dead gods whisper to you. [[cs:finale.W.recruit.5.who]]",
-  "fr": "Tout est en paix maintenant. L'air est plus doux que ce que le rude hiver devrait permettre. Les citadins, dorénavant plus à l'aise, attendent la suite. Vous réalisez qu'il est temps pour le troisième de faire un pas en avant lorsque les dieux morts se mettent à murmurer à votre oreille. [[cs:finale.W.recruit.5.who]]"
+  "en": "It's peaceful, now. The air feels warmer than harsh winter should permit. The townsfolk, now at ease, await what comes next. Time for the third to step forward, you realize, as the dead gods whisper to you. [[cs:finale.W.recruit.5.who]]"
  },
  {
   "idx": 1271,
   "key": "Action.SetPoIDialogDescription.Description_36",
-  "en": "Slowly, with great hesitation, the Beast enters the Stone Circle.[[cs:finale.W.recruit.6.wounds]] [[cs:finale.W.recruit.6.desc.magic]] In this strange, peaceful atmosphere at the Stones, just for this short moment, no one seems afraid. Not anymore.\nIts eyes meet yours, and they're full of grief.",
-  "fr": "Lentement, avec une grande hésitation, la Bête entre dans le Cercle de pierres.[[cs:finale.W.recruit.6.wounds]] [[cs:finale.W.recruit.6.desc.magic]] Pendant ce court instant et dans l'étrange atmosphère paisible qui enveloppe les lieux, personne n'a peur. Plus maintenant.\nSes yeux croisent les vôtres, et ils sont remplis de tristesse."
+  "en": "Slowly, with great hesitation, the Beast enters the Stone Circle.[[cs:finale.W.recruit.6.wounds]] [[cs:finale.W.recruit.6.desc.magic]] In this strange, peaceful atmosphere at the Stones, just for this short moment, no one seems afraid. Not anymore.\nIts eyes meet yours, and they're full of grief."
  },
  {
   "idx": 1274,
   "key": "Action.SetPoIDialogDescription.Description_42",
-  "en": "Huffing and panting, the Beast enters the Circle. [[cs:finale.W.Ritual.6.desc.blood]] Its eyes are full of anguish. Its moves are erratic and twitchy, as if two natures were fighting for control over its body.\n\nYou stand before it, utterly defenseless and at its mercy. Does it remember you? Have you succeeded? In this sacred Circle, sanctified by your magic, will its form and mind be restored?",
-  "fr": "La Bête pénètre dans le Cercle en soufflant et en haletant. [[cs:finale.W.Ritual.6.desc.blood]] Ses yeux sont remplis d'angoisse. Ses déplacements sont erratiques et saccadés, comme si deux natures différentes tentaient de contrôler un unique corps.\n\nVous vous tenez devant elle, absolument sans défense, complètement à sa merci. Se souvient-elle de vous ? Avez-vous réussi ? Dans ce cercle sacré, sanctifié par votre magie, son apparence et son esprit lui seront-ils restitués ?"
+  "en": "Huffing and panting, the Beast enters the Circle. [[cs:finale.W.Ritual.6.desc.blood]] Its eyes are full of anguish. Its moves are erratic and twitchy, as if two natures were fighting for control over its body.\n\nYou stand before it, utterly defenseless and at its mercy. Does it remember you? Have you succeeded? In this sacred Circle, sanctified by your magic, will its form and mind be restored?"
  },
  {
   "idx": 1276,
   "key": "Action.SetPoIDialogDescription.Description_38",
-  "en": "Spasms run through your body as the arcane imbalance threatens to tear you apart… But, you notice through the pain, there's a link between the two forces. They demand to be guided. Let them find their way to the cursed Beast.",
-  "fr": "Les spasmes envahissent votre corps lorsque le déséquilibre arcanique menace de vous réduire en lambeaux… Mais, à travers la douleur, vous remarquez qu'il y a un lien entre les deux forces. Elles demandent à être guidées. Aidez-les à trouver un chemin vers la Bête."
+  "en": "Spasms run through your body as the arcane imbalance threatens to tear you apart… But, you notice through the pain, there's a link between the two forces. They demand to be guided. Let them find their way to the cursed Beast."
  },
  {
   "idx": 1278,
   "key": "Action.SetPoIDialogDescription.Description_39",
-  "en": "The ritual has reached its finale. The power is harnessed under your control. You are ready. Time to remind the cursed man who he really is.\nWill you be subtle, risking that he won't hear, or reckless, risking losing control over the magic you possess?",
-  "fr": "Le rituel approche de son dénouement. Le pouvoir est canalisé sous votre contrôle. Tout est prêt. Il est temps de rappeler à l'homme maudit qui il est en réalité.\nAgirez-vous avec finesse, au risque qu'il n'entende pas, ou à l'inverse sans ambages, au risque de perdre le contrôle de la magie que vous contrôlez ?"
+  "en": "The ritual has reached its finale. The power is harnessed under your control. You are ready. Time to remind the cursed man who he really is.\nWill you be subtle, risking that he won't hear, or reckless, risking losing control over the magic you possess?"
  }
 ]

@@ -2,181 +2,151 @@
  {
   "idx": 623,
   "key": "Action.DisplayText.Text_249",
-  "en": "You cut too deep, clouding your mind with pain and weakening your body. Will this be your doom?\n[[s:finale.N.Silver.3.blood]]\n[[s:finale.N.Silver.3.sighting]]\n\n[[s:lose.power.2]]",
-  "fr": "Vous coupez trop profondément, ce qui embrume votre esprit de douleur et affaiblit votre corps. Sera-ce votre perte ?\n[[s:finale.N.Silver.3.blood]]\n[[s:finale.N.Silver.3.sighting]]\n\n[[s:lose.power.2]]"
+  "en": "You cut too deep, clouding your mind with pain and weakening your body. Will this be your doom?\n[[s:finale.N.Silver.3.blood]]\n[[s:finale.N.Silver.3.sighting]]\n\n[[s:lose.power.2]]"
  },
  {
   "idx": 624,
   "key": "Action.DisplayText.Text_310",
-  "en": "A twig snaps underfoot. The Beast sniffs the air, tracking the source of the disturbance. You turn and run, hoping to outrun it. In the desperate chase that follows, you swear you feel its warm breath on your back, before the monster finally lets you go. You collapse in a shivering heap as soon as you lose sight of it.\n\n[[s:lose.dice.all]]",
-  "fr": "Une brindille craque sous votre pied. La Bête renifle l'air à la recherche de la cause de cette perturbation. Vous faites demi-tour et vous mettez à courir, espérant mettre rapidement le plus de distance possible entre vous. Au cours de la poursuite désespérée qui s'ensuit, vous pourriez jurer sentir son souffle chaud dans votre nuque, avant qu'elle vous laisse finalement partir. Vous vous effondrez en tremblant dès qu'elle est hors de vue.\n\n[[s:lose.dice.all]]"
+  "en": "A twig snaps underfoot. The Beast sniffs the air, tracking the source of the disturbance. You turn and run, hoping to outrun it. In the desperate chase that follows, you swear you feel its warm breath on your back, before the monster finally lets you go. You collapse in a shivering heap as soon as you lose sight of it.\n\n[[s:lose.dice.all]]"
  },
  {
   "idx": 628,
   "key": "finale.N.Silver.3.sighting",
-  "en": "And there it is, a glimpse of movement behind the trees! A howl, disturbingly taunting!",
-  "fr": "Et voilà, un frémissement derrière les arbres ! Puis un hurlement, étonnamment provocateur !"
+  "en": "And there it is, a glimpse of movement behind the trees! A howl, disturbingly taunting!"
  },
  {
   "idx": 630,
   "key": "Action.DisplayText.Text_311",
-  "en": "A twig snaps underfoot, and the bloodshot eyes turn in your direction. The Beast sniffs the air, tracking the source of the disturbance. You turn and run, hoping to outrun it. In the desperate chase that follows, you swear you feel its warm breath on your back, before the monster finally lets you go. You collapse in a shivering heap as soon as you lose sight of it.\n\n[[s:lose.dice.all]]",
-  "fr": "Une brindille craque sous vos pieds, et les yeux injectés de sang se tournent dans votre direction. La Bête renifle l'air à la recherche de la cause de cette perturbation. Vous faites demi-tour et vous mettez à courir, espérant mettre le plus de distance possible entre vous. Au cours de la poursuite désespérée qui suit, vous pourriez jurer sentir son souffle chaud dans votre nuque... avant qu'elle vous laisse finalement partir. Vous vous effondrez en tremblant aussitôt qu'elle est hors de vue.\n\n[[s:lose.dice.all]]"
+  "en": "A twig snaps underfoot, and the bloodshot eyes turn in your direction. The Beast sniffs the air, tracking the source of the disturbance. You turn and run, hoping to outrun it. In the desperate chase that follows, you swear you feel its warm breath on your back, before the monster finally lets you go. You collapse in a shivering heap as soon as you lose sight of it.\n\n[[s:lose.dice.all]]"
  },
  {
   "idx": 633,
   "key": "Action.DisplayText.Text_257",
-  "en": "The mere touch of silver inflicts a painful wound upon the monster's flesh, but your strike, poorly timed, only kindles its fury.\n[[s:finale.N.Silver.4.leap]]\n\n[[s:lose.power.2]]",
-  "fr": "Le simple contact de l'argent inflige une douloureuse blessure à la chair du monstre... mais votre coup, porté au mauvais moment, ne fait qu'attiser sa fureur.\n[[s:finale.N.Silver.4.leap]]\n\n[[s:lose.power.2]]"
+  "en": "The mere touch of silver inflicts a painful wound upon the monster's flesh, but your strike, poorly timed, only kindles its fury.\n[[s:finale.N.Silver.4.leap]]\n\n[[s:lose.power.2]]"
  },
  {
   "idx": 635,
   "key": "Action.DisplayText.Text_312",
-  "en": "You leave your sacrifice out in the open, and as you retreat, the Beast pounces. Bones break and blood flows.\nIt is but a morsel for the Beast. \n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]",
-  "fr": "Vous laissez votre sacrifice bien en vue, et vous avez à peine le temps de vous replier que la Bête bondit. Des os se brisent et le sang coule.\nLa Bête n'en fait qu'une bouchée.\n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]"
+  "en": "You leave your sacrifice out in the open, and as you retreat, the Beast pounces. Bones break and blood flows.\nIt is but a morsel for the Beast. \n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]"
  },
  {
   "idx": 636,
   "key": "Action.DisplayText.Text_307",
-  "en": "Wise enough not to linger for long, you run. The Beast doesn't pursue you, but the echo of its howls will haunt you.\n\n[[s:gain.dexterity.2]]\n[[s:lose.intelligence.1]]",
-  "fr": "Vous courez, suffisamment avisé pour ne pas vous attarder. La Bête ne vous poursuit pas, mais l'écho de son hurlement vous hantera.\n\n[[s:gain.dexterity.2]]\n[[s:lose.intelligence.1]]"
+  "en": "Wise enough not to linger for long, you run. The Beast doesn't pursue you, but the echo of its howls will haunt you.\n\n[[s:gain.dexterity.2]]\n[[s:lose.intelligence.1]]"
  },
  {
   "idx": 637,
   "key": "solo.statupgrade",
-  "en": "Your experience grows. [[i:pip_gain]][[i:pip]].",
-  "fr": "Votre expérience croît. [[i:pip_gain]][[i:pip]]."
+  "en": "Your experience grows. [[i:pip_gain]][[i:pip]]."
  },
  {
   "idx": 639,
   "key": "Action.DisplayText.Text_313",
-  "en": "You leave your sacrifice out in the open, and as you retreat, the Beast pounces. Bones break and blood flows.\nThe Beast attacks the poor animal with savage ferocity.\n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]",
-  "fr": "Vous laissez votre sacrifice bien en vue, et vous avez à peine le temps de vous replier que la Bête bondit. Les os se brisent et le sang coule.\nLa Bête attaque le pauvre animal avec une sauvagerie féroce.\n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]"
+  "en": "You leave your sacrifice out in the open, and as you retreat, the Beast pounces. Bones break and blood flows.\nThe Beast attacks the poor animal with savage ferocity.\n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]"
  },
  {
   "idx": 640,
   "key": "Action.DisplayText.Text_308",
-  "en": "It is said that only a living sacrifice will satiate the Beast. This is not it.",
-  "fr": "Il est dit que seul un sacrifice vivant rassasiera la Bête. Ce n'est pas le cas ici."
+  "en": "It is said that only a living sacrifice will satiate the Beast. This is not it."
  },
  {
   "idx": 642,
   "key": "Action.DisplayText.Text_314",
-  "en": "The Romani King will gladly hear about this encounter.",
-  "fr": "Le Roi tzigane écoutera le récit de cette rencontre avec plaisir."
+  "en": "The Romani King will gladly hear about this encounter."
  },
  {
   "idx": 643,
   "key": "Action.DisplayText.Text_309",
-  "en": "You're not sure what you were expecting. Bestial rage, maybe? The Beast is oddly calm, save for the occasional twitch and spasm coursing through its body. Its howls sound sad, and the gaze it turns toward the village's lights seems… wistful? The beast raises its head, its muzzle bloody, and your eyes meet. Human pain, bestial hunger, all in one.\n[[cs:poi.beast.who]]\n\n[[s:gain.dice.1]]",
-  "fr": "Vous ne sauriez dire exactement à quoi vous vous attendiez. Quelque fureur bestiale sans doute ? La Bête est étrangement calme, à l'exception des spasmes et tressautements occasionnels qui parcourent son corps. Son hurlement est triste, et le regard qu'elle tourne vers le village semble… mélancolique ? La Bête redresse la tête, la gueule en sang, et vos regards se croisent. Curieuse alchimie d'une douleur toute humaine et d'une faim toute bestiale.\n[[cs:poi.beast.who]]\n\n[[s:gain.dice.1]]"
+  "en": "You're not sure what you were expecting. Bestial rage, maybe? The Beast is oddly calm, save for the occasional twitch and spasm coursing through its body. Its howls sound sad, and the gaze it turns toward the village's lights seems… wistful? The beast raises its head, its muzzle bloody, and your eyes meet. Human pain, bestial hunger, all in one.\n[[cs:poi.beast.who]]\n\n[[s:gain.dice.1]]"
  },
  {
   "idx": 644,
   "key": "Action.DisplayText.Text_264",
-  "en": "The spear flies true, hitting the Beast directly in the center of its furry back. It collapses to the ground, its blood drenching the street. You slowly approach it, followed by the growing crowd. Some cheering begins.\n\n[tech]Discard [[itm:SilverSpear]].[/tech]",
-  "fr": "La lance vole droit au but, frappant la Bête en plein centre de son dos velu. Elle s'effondre au sol, et son sang inonde la rue. Vous vous approchez lentement, suivi par une foule de plus en plus importante. Des acclamations commencent à fuser.\n\n[tech]Défaussez [[itm:SilverSpear]].[/tech]"
+  "en": "The spear flies true, hitting the Beast directly in the center of its furry back. It collapses to the ground, its blood drenching the street. You slowly approach it, followed by the growing crowd. Some cheering begins.\n\n[tech]Discard [[itm:SilverSpear]].[/tech]"
  },
  {
   "idx": 646,
   "key": "Action.DisplayText.Text_265",
-  "en": "It's wounded and slow, and you easily catch it. It turns toward you with a tormented roar, but too slowly. You thrust the spear directly into its chest. The Beast, with a strangely human expression of relief on its monstrous face, falls to its knees.",
-  "fr": "Elle est blessée, et lente, ce qui vous permet de l'atteindre facilement. Elle se tourne vers vous avec un rugissement torturé, mais trop lentement. Vous plantez la lance droit sans sa poitrine. La Bête, avec une étrange expression de soulagement presque humain sur son visage monstrueux, tombe à genoux."
+  "en": "It's wounded and slow, and you easily catch it. It turns toward you with a tormented roar, but too slowly. You thrust the spear directly into its chest. The Beast, with a strangely human expression of relief on its monstrous face, falls to its knees."
  },
  {
   "idx": 647,
   "key": "Action.DisplayText.Text_270",
-  "en": "[[s:finale.N.Silver.6.joy]]\nThe crowd is silent. Fearful. This is not the triumph you imagined. Your weapon falls from your hand, and you sit on the snow, utterly exhausted. Finally, someone cheers.",
-  "fr": "[[s:finale.N.Silver.6.joy]]\nLa foule est silencieuse. Effrayée. Ce n'est pas le triomphe que vous aviez imaginé. Votre arme tombe de votre main et vous vous asseyez dans la neige, épuisé. Et puis, quelqu'un applaudit."
+  "en": "[[s:finale.N.Silver.6.joy]]\nThe crowd is silent. Fearful. This is not the triumph you imagined. Your weapon falls from your hand, and you sit on the snow, utterly exhausted. Finally, someone cheers."
  },
  {
   "idx": 648,
   "key": "Action.DisplayText.Text_315",
-  "en": "Your convictions and your conscience are clear. The prayer fills you with new determination.\n\n[[s:gain.dice.all]]",
-  "fr": "Vos convictions et votre conscience sont limpides. Les prières renforcent votre détermination.\n\n[[s:gain.dice.all]]"
+  "en": "Your convictions and your conscience are clear. The prayer fills you with new determination.\n\n[[s:gain.dice.all]]"
  },
  {
   "idx": 649,
   "key": "Action.DisplayText.Text_320",
-  "en": "\"No,\" he says, shaking his head and striking the floor with his staff. \"Bring me a more substantial trophy if you want a reward.\"\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
-  "fr": "« Non, » dit-il, en secouant la tête et en frappant la sol de son bâton, « Apportez-moi un trophée plus significatif si vous voulez une récompense. »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
+  "en": "\"No,\" he says, shaking his head and striking the floor with his staff. \"Bring me a more substantial trophy if you want a reward.\"\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
  },
  {
   "idx": 650,
   "key": "Action.DisplayText.Text_316",
-  "en": "Your conscience weighs heavy. Is your quest truly worth the sins you've committed? Can they be forgiven?\n\n[[s:lose.dice.1]]",
-  "fr": "Votre conscience vous pèse. Votre quête peut-elle suffire à contrebalancer tous vos péchés ? En serez-vous un jour pardonné ?\n\n[[s:lose.dice.1]]"
+  "en": "Your conscience weighs heavy. Is your quest truly worth the sins you've committed? Can they be forgiven?\n\n[[s:lose.dice.1]]"
  },
  {
   "idx": 651,
   "key": "Action.DisplayText.Text_271",
-  "en": "[[s:finale.N.Silver.6.pity]]\nCheers resound, breaking your moment of reflection. You try to object, but the growing enthusiastic crowd sweeps you away. A hero, they call you. Maybe you truly are.",
-  "fr": "[[s:finale.N.Silver.6.pity]]\nLes acclamations résonnent, interrompant votre méditation. Vous tentez de protester, mais une foule de plus en plus enthousiaste vous emporte. Vous êtes leur héros, disent-ils. Après tout, peut-être l'êtes vous vraiment."
+  "en": "[[s:finale.N.Silver.6.pity]]\nCheers resound, breaking your moment of reflection. You try to object, but the growing enthusiastic crowd sweeps you away. A hero, they call you. Maybe you truly are."
  },
  {
   "idx": 652,
   "key": "Action.DisplayText.Text_321",
-  "en": "\"So be it, then!\" he nods. \"May it help you in your quest.\" His gift gleams as only pure silver can.\n\n[tech]Discard the [[itm:BloodyTrophy]].[/tech]\n[[s:gain.censer]]",
-  "fr": "« Qu'il en soit donc ainsi ! » approuve-t-il. « Puisse-t-il vous aider dans votre quête. » Son présent luit comme seul peut luire l'argent le plus pur.\n\n[tech]Défaussez le [[itm:BloodyTrophy]].[/tech]\n[[s:gain.censer]]"
+  "en": "\"So be it, then!\" he nods. \"May it help you in your quest.\" His gift gleams as only pure silver can.\n\n[tech]Discard the [[itm:BloodyTrophy]].[/tech]\n[[s:gain.censer]]"
  },
  {
   "idx": 653,
   "key": "Action.DisplayText.Text_266",
-  "en": "Your spear flies, lodging itself in the Beast's leg. Still, it runs away, again disappearing from sight… but you know that in its wounded state, it will collapse sooner or later. You follow its bloody trail, a growing crowd close behind you.\n\n[tech]Discard [[itm:SilverSpear]].[/tech]",
-  "fr": "Votre lance s'envole et se loge dans la jambe de la Bête. Ce qui ne l'empêche pas de fuir, disparaissant à nouveau… Mais vous savez qu'avec sa blessure, elle s'effondrera tôt ou tard. Vous suivez sa piste ensanglantée, accompagné d'une foule de plus en plus importante.\n\n[tech]Défaussez [[itm:SilverSpear]].[/tech]"
+  "en": "Your spear flies, lodging itself in the Beast's leg. Still, it runs away, again disappearing from sight… but you know that in its wounded state, it will collapse sooner or later. You follow its bloody trail, a growing crowd close behind you.\n\n[tech]Discard [[itm:SilverSpear]].[/tech]"
  },
  {
   "idx": 654,
   "key": "Action.DisplayText.Text_322",
-  "en": "\"You've struck a serious blow against those monsters!\" rejoices the Bishop. He orders his attendant to bring your reward.\nSilver shines as they unveil it.\n\n[[s:lose.last-scanned]]\n[[s:gain.censer]]",
-  "fr": "« Vous avez porté un rude coup à ces monstres ! » se réjouit l'évêque. Il ordonne à ses intendants de vous apporter votre récompense.\nL'argent brille lorsqu'ils le dévoilent.\n\n[[s:lose.last-scanned]]\n[[s:gain.censer]]"
+  "en": "\"You've struck a serious blow against those monsters!\" rejoices the Bishop. He orders his attendant to bring your reward.\nSilver shines as they unveil it.\n\n[[s:lose.last-scanned]]\n[[s:gain.censer]]"
  },
  {
   "idx": 656,
   "key": "Action.DisplayText.Text_267",
-  "en": "Bruised and aching, you follow the monster, supporting yourself on the spear shaft. It's out of sight again, hidden somewhere in town, but, wounded as it is, you will catch it soon. The trail of blood is easy to follow.",
-  "fr": "Contusionné et endolori, vous suivez le monstre en vous appuyant sur le manche de votre lance. Il est de nouveau hors de vue, caché quelque part en ville, mais, blessé comme il l'est, il ne faudra pas longtemps avant que vous l'attrapiez. La piste ensanglantée est facile à remonter."
+  "en": "Bruised and aching, you follow the monster, supporting yourself on the spear shaft. It's out of sight again, hidden somewhere in town, but, wounded as it is, you will catch it soon. The trail of blood is easy to follow."
  },
  {
   "idx": 657,
   "key": "Action.DisplayText.Text_317",
-  "en": "Is there not a single moment when no one is looking at you? You loiter around the offering box suspiciously long, but not a single opportunity arises.",
-  "fr": "Ne pourrez-vous donc pas trouver une seule seconde à l'abri des regards ? Le temps que vous passez près de la boîte à offrandes est déjà suspicieusement long, et pourtant aucune opportunité ne se présente."
+  "en": "Is there not a single moment when no one is looking at you? You loiter around the offering box suspiciously long, but not a single opportunity arises."
  },
  {
   "idx": 658,
   "key": "Action.DisplayText.Text_323",
-  "en": "\"With no proof you've struck a blow against the wolves,\" the Bishop admonishes you, \"you can't possibly expect a reward.\"",
-  "fr": "« N'ayant pas apporté la preuve que vous avez porté un coup à l'invasion des loups, » vous réprimande l'évêque, « vous ne devez pas vous attendre à obtenir une récompense. »"
+  "en": "\"With no proof you've struck a blow against the wolves,\" the Bishop admonishes you, \"you can't possibly expect a reward.\""
  },
  {
   "idx": 659,
   "key": "Action.DisplayText.Text_318",
-  "en": "Who could need it more than you, you ask yourself. The coins are heavy. So is your guilt.\n\n[[s:gain.coin.1]]",
-  "fr": "Vous vous demandez qui pourrait en avoir plus besoin que vous. Les pièces sont lourdes. Comme votre culpabilité.\n\n[[s:gain.coin.1]]"
+  "en": "Who could need it more than you, you ask yourself. The coins are heavy. So is your guilt.\n\n[[s:gain.coin.1]]"
  },
  {
   "idx": 660,
   "key": "Action.DisplayText.Text_268",
-  "en": "[[s:finale.N.Silver.6.joy]]\nCheers resound, and the crowd sweeps you away. A hero, they call you. And certainly you deserve that.",
-  "fr": "[[s:finale.N.Silver.6.joy]]\nLes acclamations fusent et la foule vous entraîne. Elle vous considère comme un héros, titre que vous méritez sans aucun doute."
+  "en": "[[s:finale.N.Silver.6.joy]]\nCheers resound, and the crowd sweeps you away. A hero, they call you. And certainly you deserve that."
  },
  {
   "idx": 663,
   "key": "Action.DisplayText.Text_269",
-  "en": "[[s:finale.N.Silver.6.pity]]\nThe crowd shares your silence, watching the bloody scene almost with sadness. You are their hero - you know that. But so much blood has been spilled… The time for celebrations will come after mourning.",
-  "fr": "[[s:finale.N.Silver.6.pity]]\nLa foule partage votre silence, regardant la scène sanglante avec tristesse. Vous êtes leur héros – vous le savez. Mais tant de sang a été versé… Les réjouissances attendront la fin du deuil."
+  "en": "[[s:finale.N.Silver.6.pity]]\nThe crowd shares your silence, watching the bloody scene almost with sadness. You are their hero - you know that. But so much blood has been spilled… The time for celebrations will come after mourning."
  },
  {
   "idx": 664,
   "key": "Action.DisplayText.Text_324",
-  "en": "\"I'm not sure what I can do for you in return,\" he confesses, \"but at least accept this token of my gratitude.\"\n\n[[s:gain.exp.2]]\n[[s:gain.coin.2]]",
-  "fr": "« J'ignore ce que je peux faire pour vous en échange, » confesse-t-il, « mais acceptez eu moins cette marque de gratitude. »\n\n[[s:gain.exp.2]]\n[[s:gain.coin.2]]"
+  "en": "\"I'm not sure what I can do for you in return,\" he confesses, \"but at least accept this token of my gratitude.\"\n\n[[s:gain.exp.2]]\n[[s:gain.coin.2]]"
  },
  {
   "idx": 665,
   "key": "Action.DisplayText.Text_319",
-  "en": "The Bishop seems unconvinced. \"You've brought me proof that you killed one of them, but does that really make a difference? Wolves still howl at night, and men of God still live in fear.\"",
-  "fr": "L'Évêque ne semble pas convaincu. « Vous m'avez apporté la preuve que vous avez tué l'un d'entre eux, mais au fond, qu'est-ce que cela a changé ? Les loups hurlent toujours à la nuit, et les hommes de Dieu vivent toujours dans la peur. »"
+  "en": "The Bishop seems unconvinced. \"You've brought me proof that you killed one of them, but does that really make a difference? Wolves still howl at night, and men of God still live in fear.\""
  }
 ]

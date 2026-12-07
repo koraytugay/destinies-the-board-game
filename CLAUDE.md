@@ -39,7 +39,7 @@ Credits, legal or marketing text and similar details don't matter; leave them as
 
 **Lessons learned:**
 - Sonnet's Turkish was too weak, so use Opus.
-- Translating via the French imported its errors: about 25 of the 34 fidelity errors came from it. So translate from the English. Some French drift is a near-paraphrase that still survived the fidelity passes: *Is your quest truly worth the sins?* went through the French *contrebalancer* (counterbalance) to `günahı dengelemeye yeter mi`. Fidelity reviewers must ask "is this the same question/claim?", not "is it roughly the same topic?".
+- Translating via the French imported its errors: about 25 of the 34 fidelity errors came from it. So translate from the English; since 2026-12-07 the translators never see the French at all. Some French drift is a near-paraphrase that still survived the fidelity passes: *Is your quest truly worth the sins?* went through the French *contrebalancer* (counterbalance) to `günahı dengelemeye yeter mi`. Fidelity reviewers must ask "is this the same question/claim?", not "is it roughly the same topic?".
 - An ad-hoc encoder once broke the conditional entries. Only tool.py touches game files.
 - Typical leftover errors: the player's own action written in third person ("-yor, … -yorsun" chains); pronouns pointing to the wrong person; added or dropped modifiers.
 - Ambiguous who/whose survives proofreading and fidelity checks; only reading the story through catches it (review pass 4). Two read-throughs by different models each found slips the other missed, so run pass 4 twice.
@@ -68,7 +68,7 @@ Only downloaded content can be translated. Downloaded as of 2026-12-06: the core
 
 ## Facts and rules
 - The game data is protobuf without a schema. **Never patch the game files by hand or with new scripts; always use tool.py.** An earlier ad-hoc encoder broke the "conditional" entries (field 3), which caused errors like `CONDITIONAL STRING_NOT_FOUND`. Entries are addressed by position (idx), because keys are not unique.
-- Translate from the English (the original), never from the French. This was decided by the user on 2026-12-06. Nature of the Beast, the menus and the items were translated from the French before that; they have since been fidelity-checked against the English.
+- Translate from the English (the original), never from the French. `in/` files carry no French (`tool.py setup` leaves it out) except the few entries whose real text exists only in French (errata notes, the credits). This was decided by the user on 2026-12-06. Nature of the Beast, the menus and the items were translated from the French before that; they have since been fidelity-checked against the English.
 - Real Turkish letters (ı İ ş ğ) render fine in the game; this was tested. `FOLD_TR=1` exists only as a fallback.
 - The app is about 5 years old and gets no updates. Don't worry or warn about updates overwriting files.
 - Don't modify the app bundles. Only the downloaded data files are edited: App Store: `~/Library/Containers/4D9171DC-…/Data/Documents/cas/cache/data/`; Steam: `~/Library/Application Support/com.luckyduckgames.destinies.steam/cas/cache/data/`. The Steam copy only has the scenarios downloaded in it, so if a scenario is missing there, ask the user to download it in the Steam version too and then re-run apply.

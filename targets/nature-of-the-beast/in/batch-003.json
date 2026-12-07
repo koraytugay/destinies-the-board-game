@@ -2,403 +2,336 @@
  {
   "idx": 167,
   "key": "poi.abandoned.outside.win",
-  "en": "You walk around the house but find no other way in. Strange amulets hung outside and symbols carved into the beams attract your attention.",
-  "fr": "Vous faites le tour de la maison mais ne trouvez pas d'autre chemin. D'étranges amulettes sont accrochées à l'extérieur, et des symboles gravés dans les poutres attirent votre attention."
+  "en": "You walk around the house but find no other way in. Strange amulets hung outside and symbols carved into the beams attract your attention."
  },
  {
   "idx": 168,
   "key": "ending.W.fail",
-  "en": "The Witch, stricken with grief, retreated into the woods, no longer interfering in the affairs of men. She likely died there, alone and forgotten.",
-  "fr": "Accablée par le chagrin, la Sorcière s'est repliée dans les bois et n'intervient plus dans les affaires des hommes. Il est probable qu'elle y soit morte, seule et oubliée de tous."
+  "en": "The Witch, stricken with grief, retreated into the woods, no longer interfering in the affairs of men. She likely died there, alone and forgotten."
  },
  {
   "idx": 169,
   "key": "finale.N.Silver.1notime",
-  "en": "There is no time to lose.",
-  "fr": "Il n'y a pas de temps à perdre."
+  "en": "There is no time to lose."
  },
  {
   "idx": 170,
   "key": "Trait.setup",
-  "en": "[tech] Choose your Trait card, as detailed in the Character Trait Module rules. [/tech]",
-  "fr": "[tech]Choisissez votre carte Trait, comme indiqué dans les règles du module Traits de Personnages.[/tech]"
+  "en": "[tech] Choose your Trait card, as detailed in the Character Trait Module rules. [/tech]"
  },
  {
   "idx": 171,
   "key": "finale.W.recruit.3.fail",
-  "en": "Whispered words echo in the Stone Circle, urging the chosen one to voice his forgiveness. The townsfolk shudder, unused to witchcraft and old rites. The man stumbles on his words, but you reassure him, and his resolve returns.",
-  "fr": "Les mots murmurés font écho dans le Cercle de pierres, pressant l'élu de verbaliser son pardon. Les citadins frissonnent, peu rassurés par cette sorcellerie et ces rites anciens. L'homme bafouille, mais il reprend possession de ses moyens après que vous l'avez rassuré."
+  "en": "Whispered words echo in the Stone Circle, urging the chosen one to voice his forgiveness. The townsfolk shudder, unused to witchcraft and old rites. The man stumbles on his words, but you reassure him, and his resolve returns."
  },
  {
   "idx": 172,
   "key": "finale.H.Silver.3.howl",
-  "en": "A howl responds, ringing with accusation. The Beast, a mass of fur and muscle, appears between the buildings.",
-  "fr": "Un hurlement répond, sur un ton accusateur. La Bête, masse de muscles et de fourrure, apparaît entre les bâtiments."
+  "en": "A howl responds, ringing with accusation. The Beast, a mass of fur and muscle, appears between the buildings."
  },
  {
   "idx": 173,
   "key": "finale.W.Ritual.4.toll",
-  "en": "The mental toll it takes is greater than anticipated. Perhaps greater than you've ever experienced. Fragmented visions of rituals, demons and rats assault your mind as you slowly guide the power toward its target. After a long arduous time, it finds the Beast.",
-  "fr": "Le tribut mental est plus important que prévu. Et peut-être plus intense que tout ce que vous avez déjà expérimenté. Des visions fragmentaires de rituels, de démons et de rats assaillent votre esprit pendant que vous guidez lentement le pouvoir vers sa cible. Après une période laborieuse, il atteint la Bête."
+  "en": "The mental toll it takes is greater than anticipated. Perhaps greater than you've ever experienced. Fragmented visions of rituals, demons and rats assault your mind as you slowly guide the power toward its target. After a long arduous time, it finds the Beast."
  },
  {
   "idx": 175,
   "key": "poi.beast.feast",
-  "en": "You watch its gruesome feast, wide-eyed and unable to avert your gaze. It is over in mere moments. With a growl, the monster turns and runs, taking long, bounding leaps through the snow. You are free to collect your due.",
-  "fr": "Vous observez ce répugnant festin, les yeux grands ouverts et incapable de détourner le regard. Il ne lui faut que quelques instants. Avec un grondement, le monstre fait demi-tour et part en courant, effectuant de grands bonds la neige. Vous pouvez aller récupérer votre dû."
+  "en": "You watch its gruesome feast, wide-eyed and unable to avert your gaze. It is over in mere moments. With a growl, the monster turns and runs, taking long, bounding leaps through the snow. You are free to collect your due."
  },
  {
   "idx": 176,
   "key": "finale.W.recruit.5.confused.king",
-  "en": "The Romani King looks around, confused.",
-  "fr": "Le Roi tzigane regarde autour de lui, troublé."
+  "en": "The Romani King looks around, confused."
  },
  {
   "idx": 182,
   "key": "PoI.Description_7",
-  "en": "The ruins, ominous as they might look, radiate calm.",
-  "fr": "Le calme se dégage de ces ruines malgré leur apparence inquiétante."
+  "en": "The ruins, ominous as they might look, radiate calm."
  },
  {
   "idx": 183,
   "key": "PoI.Description_8",
-  "en": "Time has not been kind to the Mausoleum.",
-  "fr": "Le passage du temps n'a pas épargné le mausolée."
+  "en": "Time has not been kind to the Mausoleum."
  },
  {
   "idx": 184,
   "key": "PoI.Description_9",
-  "en": "Despite the freezing cold, water still flows.",
-  "fr": "Malgré le froid glacial, l'eau coule toujours."
+  "en": "Despite the freezing cold, water still flows."
  },
  {
   "idx": 186,
   "key": "gain.item",
-  "en": "Gain",
-  "fr": "Gagnez"
+  "en": "Gain"
  },
  {
   "idx": 188,
   "key": "poi.cart.coins",
-  "en": "These must be the coins the Innkeeper is after!",
-  "fr": "Ce sont sans doute les pièces que cherche l'aubergiste !"
+  "en": "These must be the coins the Innkeeper is after!"
  },
  {
   "idx": 189,
   "key": "finale.W.recruit.5.confused.innkeeper",
-  "en": "The Innkeeper looks around, confused.",
-  "fr": "L'aubergiste regarde autour de lui, troublé."
+  "en": "The Innkeeper looks around, confused."
  },
  {
   "idx": 190,
   "key": "finale.W.Ritual.1.mind.fail",
-  "en": "You mastered the art of clearing your mind years ago. It should come easy to you, as it always has. But not now. Not when the stolen power burns in your veins and makes your heart race. As it threatens to break free, you breathe, concentrating on the breath alone. Slowly, very slowly, the inner calm comes. Much time has been lost.",
-  "fr": "Cela fait des années que vous maîtrisez l'art d'éclaircir votre esprit. Cela devrait vous venir facilement, comme c'est toujours le cas. Mais pas aujourd'hui. Pas alors que le pouvoir volé brûle dans vos veines et accélère les battements de votre cœur. Alors qu'il menace de se libérer, vous respirez en vous concentrant sur votre seul souffle, en oubliant tout le reste. Doucement, très lentement, vous retrouvez le calme intérieur. Mais vous avez perdu beaucoup de temps."
+  "en": "You mastered the art of clearing your mind years ago. It should come easy to you, as it always has. But not now. Not when the stolen power burns in your veins and makes your heart race. As it threatens to break free, you breathe, concentrating on the breath alone. Slowly, very slowly, the inner calm comes. Much time has been lost."
  },
  {
   "idx": 191,
   "key": "poi.fortuneteller.reading.open",
-  "en": "Her eyes lock onto yours, gazing deep, as if into your heart.",
-  "fr": "Son regard se fixe sur le vôtre, profond, comme s'il plongeait jusqu'à votre cœur."
+  "en": "Her eyes lock onto yours, gazing deep, as if into your heart."
  },
  {
   "idx": 192,
   "key": "Action.DisplayText.Text_11",
-  "en": "\"Good for hunting, but no mundane weapon can harm the Beast.\"",
-  "fr": "« Même si elle est efficace pour la chasse, aucune arme ordinaire ne peut blesser le Bête. »"
+  "en": "\"Good for hunting, but no mundane weapon can harm the Beast.\""
  },
  {
   "idx": 193,
   "key": "Action.DisplayText.Text_12",
-  "en": "\"Keep it for protection!\"",
-  "fr": "« Conservez-la pour vous protéger ! »"
+  "en": "\"Keep it for protection!\""
  },
  {
   "idx": 194,
   "key": "Action.DisplayText.Text_13",
-  "en": "\"A perfect tool for hunting!\"",
-  "fr": "« Un outil parfait pour la chasse ! »"
+  "en": "\"A perfect tool for hunting!\""
  },
  {
   "idx": 195,
   "key": "Action.DisplayText.Text_14",
-  "en": "\"The Romani Girl trains those. Quite a clever one, she is. Maybe she'll want it?\"",
-  "fr": "« La jeune Tzigane les entraîne. Elle paraît très maline. Peut-être en aurait-elle l'usage ? »"
+  "en": "\"The Romani Girl trains those. Quite a clever one, she is. Maybe she'll want it?\""
  },
  {
   "idx": 196,
   "key": "Action.DisplayText.Text_15",
-  "en": "\"Is that the Old Hunter's hound?\"",
-  "fr": "« Est-ce là le chien du vieux chasseur ? »"
+  "en": "\"Is that the Old Hunter's hound?\""
  },
  {
   "idx": 197,
   "key": "Action.DisplayText.Text_20",
-  "en": "\"The Manor's Stable used to hold many horses. The Beast killed some and scattered the rest.\"",
-  "fr": "« L'étable du manoir abritait de nombreux chevaux. La Bête en a tué certains et les autres se sont dispersés. »"
+  "en": "\"The Manor's Stable used to hold many horses. The Beast killed some and scattered the rest.\""
  },
  {
   "idx": 198,
   "key": "Action.DisplayText.Text_16",
-  "en": "\"Those who share food with those in need may find themselves unexpectedly rewarded!\"",
-  "fr": "« Ceux qui partagent de la nourriture avec les nécessiteux peuvent obtenir des récompenses inattendues ! »"
+  "en": "\"Those who share food with those in need may find themselves unexpectedly rewarded!\""
  },
  {
   "idx": 199,
   "key": "Action.DisplayText.Text_21",
-  "en": "\"Wherever there's darkness, be it cavern or the woods, you will need light.\"",
-  "fr": "« Là où il y a des ténèbres, que ce soit dans une caverne ou dans les bois, vous aurez besoin de lumière. »"
+  "en": "\"Wherever there's darkness, be it cavern or the woods, you will need light.\""
  },
  {
   "idx": 200,
   "key": "Action.DisplayText.Text_17",
-  "en": "\"Whether for chopping wood, breaking doors, or cracking skulls, it will serve you well.\"",
-  "fr": "« Que ce soit pour couper du bois, enfoncer une porte ou fracasser des crânes, elle devrait vous être utile ! »"
+  "en": "\"Whether for chopping wood, breaking doors, or cracking skulls, it will serve you well.\""
  },
  {
   "idx": 201,
   "key": "Action.DisplayText.Text_22",
-  "en": "\"Why would you want to open doors that don't belong to you?\"",
-  "fr": "« Pourquoi vouloir ouvrir des portes qui ne sont pas les vôtres ? »"
+  "en": "\"Why would you want to open doors that don't belong to you?\""
  },
  {
   "idx": 202,
   "key": "Action.DisplayText.Text_18",
-  "en": "\"A rare find in winter! Those herbs heal many ailments.\"",
-  "fr": "« Une découverte rare en plein hiver ! Ces herbes guérissent de nombreuses afflictions. »"
+  "en": "\"A rare find in winter! Those herbs heal many ailments.\""
  },
  {
   "idx": 203,
   "key": "Action.DisplayText.Text_23",
-  "en": "\"The Doctor is in desperate need of supplies. So many wounded!\"",
-  "fr": "« Le médecin a désespérément besoin de matériel. Il y a tant de blessés ! »"
+  "en": "\"The Doctor is in desperate need of supplies. So many wounded!\""
  },
  {
   "idx": 204,
   "key": "Action.DisplayText.Text_24",
-  "en": "\"If you want to catch an animal, it will prove invaluable.\"",
-  "fr": "« Si vous voulez attraper un animal, cela s'avèrera indispensable. »"
+  "en": "\"If you want to catch an animal, it will prove invaluable.\""
  },
  {
   "idx": 205,
   "key": "Action.DisplayText.Text_19",
-  "en": "\"May it protect you from the dark spirits.\"",
-  "fr": "« Puisse-t-elle vous protéger des sombres esprits. »"
+  "en": "\"May it protect you from the dark spirits.\""
  },
  {
   "idx": 206,
   "key": "Action.DisplayText.Text_30",
-  "en": "\"How did you even get this?\"",
-  "fr": "« Comment avez-vous eu ça ? »"
+  "en": "\"How did you even get this?\""
  },
  {
   "idx": 207,
   "key": "Action.DisplayText.Text_26",
-  "en": "\"Whether for climbing or binding, it's good to have some rope.\"",
-  "fr": "« Que ce soit pour grimper ou attacher, il est toujours bon d'avoir une corde. »"
+  "en": "\"Whether for climbing or binding, it's good to have some rope.\""
  },
  {
   "idx": 208,
   "key": "Action.DisplayText.Text_31",
-  "en": "\"This is no ordinary horse! The Stableman will be very grateful if you bring it back to him!\"",
-  "fr": "« Ce n'est pas un cheval ordinaire ! Le valet d'écurie vous sera reconnaissant de le lui ramener ! »"
+  "en": "\"This is no ordinary horse! The Stableman will be very grateful if you bring it back to him!\""
  },
  {
   "idx": 209,
   "key": "Action.DisplayText.Text_32",
-  "en": "\"Beware: it is said that no mundane weapon can harm the Beast!\"",
-  "fr": "« Attention : il est dit qu'aucune arme ordinaire ne peut blesser la Bête ! »"
+  "en": "\"Beware: it is said that no mundane weapon can harm the Beast!\""
  },
  {
   "idx": 210,
   "key": "Action.DisplayText.Text_27",
-  "en": "\"Salt is said to ward off evil spirits!\"",
-  "fr": "« Il est dit que le sel repousse les esprits diaboliques ! »"
+  "en": "\"Salt is said to ward off evil spirits!\""
  },
  {
   "idx": 211,
   "key": "Action.DisplayText.Text_28",
-  "en": "\"Such an innocent creature…\"",
-  "fr": "« Une créature si innocente… »"
+  "en": "\"Such an innocent creature…\""
  },
  {
   "idx": 212,
   "key": "Action.DisplayText.Text_33",
-  "en": "\"Many still believe those to ward off evil.\"",
-  "fr": "« Beaucoup sont encore convaincus de leur efficacité contre le mal. »"
+  "en": "\"Many still believe those to ward off evil.\""
  },
  {
   "idx": 213,
   "key": "Action.DisplayText.Text_34",
-  "en": "\"The Fortuneteller says the cards are the key to one's destiny.\"",
-  "fr": "« La diseuse de bonne aventure dit que les cartes sont les clefs de la destinée de chacun. »"
+  "en": "\"The Fortuneteller says the cards are the key to one's destiny.\""
  },
  {
   "idx": 214,
   "key": "Action.DisplayText.Text_29",
-  "en": "\"How did you even get this?\"",
-  "fr": "« Comment avez-vous eu ça ? »"
+  "en": "\"How did you even get this?\""
  },
  {
   "idx": 215,
   "key": "Action.DisplayText.Text_35",
-  "en": "\"A good thing to have in the wilds. It will light your way and scare away the wolves.\"",
-  "fr": "« Voilà qui est bien utile dans la nature. Elle éclairera votre chemin et effraiera les loups. »"
+  "en": "\"A good thing to have in the wilds. It will light your way and scare away the wolves.\""
  },
  {
   "idx": 216,
   "key": "Action.DisplayText.Text_40",
-  "en": "\"I've heard of a Monk who lost his way in the wilderness. He'd certainly reward his savior.\"",
-  "fr": "« J'ai entendu parler d'un moine qui s'est perdu dans la nature. Il récompensera sans nul doute la personne qui le secourra. »"
+  "en": "\"I've heard of a Monk who lost his way in the wilderness. He'd certainly reward his savior.\""
  },
  {
   "idx": 217,
   "key": "poi.field.desc.inner",
-  "en": "A defenseless creature is in peril! A Stallion of great beauty is being harassed by a hungry wolf. For now, the Horse is able to keep its attacker at bay, but it's clearly exhausted, and the frozen field offers no shelter. Your arrival buys it some time as the wolf's attention turns momentarily to you.",
-  "fr": "Une créature sans défense est en danger ! Un étalon d'une grande beauté est harcelé par un loup affamé. Pour le moment, le cheval parvient à garder son agresseur à distance, mais il est de toute évidence épuisé et les champs gelés ne lui offrent aucun abri. Votre arrivée lui offre un répit car l'attention du loup se tourne temporairement vers vous."
+  "en": "A defenseless creature is in peril! A Stallion of great beauty is being harassed by a hungry wolf. For now, the Horse is able to keep its attacker at bay, but it's clearly exhausted, and the frozen field offers no shelter. Your arrival buys it some time as the wolf's attention turns momentarily to you."
  },
  {
   "idx": 218,
   "key": "Action.DisplayText.Text_41",
-  "en": "\"No one has seen the Mayor since the Beast showed up. He's a rich man; maybe check his house? It's across from the Smith.\"",
-  "fr": "« Personne n'a vu le maire depuis que la Bête s'est montrée. Peut-être faudrait-il aller vérifier sa maison ? Elle est en face de celle du forgeron. »"
+  "en": "\"No one has seen the Mayor since the Beast showed up. He's a rich man; maybe check his house? It's across from the Smith.\""
  },
  {
   "idx": 219,
   "key": "Action.DisplayText.Text_42",
-  "en": "\"The Manor would surely be the best place to find something so precious.\"",
-  "fr": "« Quel autre lieu que le Manoir pourrait receler quelque chose d'aussi précieux ? »"
+  "en": "\"The Manor would surely be the best place to find something so precious.\""
  },
  {
   "idx": 220,
   "key": "Action.DisplayText.Text_43",
-  "en": "\"The Bishop promises his treasures as a reward for brave hunters!\"",
-  "fr": "« L'évêque promet de donner ses trésors comme récompense aux chasseurs pleins de bravoure ! »"
+  "en": "\"The Bishop promises his treasures as a reward for brave hunters!\""
  },
  {
   "idx": 221,
   "key": "Action.DisplayText.Text_38",
-  "en": "\"That Romani Girl who loiters by the Hanging Tree often has shiny baubles. Where does she get them?\"",
-  "fr": "« Cette jeune Tzigane qui traîne près de l'Arbre du pendu a souvent des babioles brillantes. Où les trouve-t-elle ? »"
+  "en": "\"That Romani Girl who loiters by the Hanging Tree often has shiny baubles. Where does she get them?\""
  },
  {
   "idx": 222,
   "key": "Action.DisplayText.Text_44",
-  "en": "\"There are rumors about some dark dealings in the Mausoleum by the ruins!\"",
-  "fr": "« Les rumeurs évoquent de ténébreux agissements dans le Mausolée situé à côté des ruines ! »"
+  "en": "\"There are rumors about some dark dealings in the Mausoleum by the ruins!\""
  },
  {
   "idx": 223,
   "key": "Action.DisplayText.Text_39",
-  "en": "\"The Abbey used to hold many treasures, but now it lies in ruins. Maybe something remains?\"",
-  "fr": "« L'abbaye renfermait de nombreux trésors, mais maintenant, tout est en ruine. Peut-être reste-t-il quelque chose ? »"
+  "en": "\"The Abbey used to hold many treasures, but now it lies in ruins. Maybe something remains?\""
  },
  {
   "idx": 224,
   "key": "Action.DisplayText.Text_50",
-  "en": "\"The Innkeeper fears something has happened to his supplier.\"",
-  "fr": "« L'aubergiste craint qu'il soit arrivé quelque chose à son fournisseur. »"
+  "en": "\"The Innkeeper fears something has happened to his supplier.\""
  },
  {
   "idx": 225,
   "key": "Action.DisplayText.Text_45",
-  "en": "\"There are rumors of witchcraft in the Dark Woods to the southwest. You don't intend to go there, do you?\"",
-  "fr": "« La rumeur veut que l'on pratique la sorcellerie dans les Bois sombres, au sud-ouest. Vous n'avez pas l'intention de vous y rendre, pas vrai ? »"
+  "en": "\"There are rumors of witchcraft in the Dark Woods to the southwest. You don't intend to go there, do you?\""
  },
  {
   "idx": 226,
   "key": "Action.DisplayText.Text_51",
-  "en": "\"The Priest speaks of his problems with the Romani.\"",
-  "fr": "« Le prêtre évoque ses problèmes avec les Tziganes. »"
+  "en": "\"The Priest speaks of his problems with the Romani.\""
  },
  {
   "idx": 227,
   "key": "Action.DisplayText.Text_46",
-  "en": "\"It is said that the fresh blood of a creature sacrificed to the Beast holds much power!\"",
-  "fr": "« Il se dit que le sang frais d'une créature sacrifiée à la Bête est particulièrement puissant ! »"
+  "en": "\"It is said that the fresh blood of a creature sacrificed to the Beast holds much power!\""
  },
  {
   "idx": 228,
   "key": "Action.DisplayText.Text_52",
-  "en": "\"The Old Pathfinder barely escaped the Beast; he had to leave behind all he had with him!\"",
-  "fr": "« Le vieil explorateur n'est parvenu à échapper à la Bête que de justesse : il lui a fallu abandonner tout ce qu'il avait pour ne pas succomber ! »"
+  "en": "\"The Old Pathfinder barely escaped the Beast; he had to leave behind all he had with him!\""
  },
  {
   "idx": 229,
   "key": "Action.DisplayText.Text_47",
-  "en": "\"Something dark has taken up residence in the northern fields. Be careful.\"",
-  "fr": "« Quelque chose de sombre a élu résidence dans les champs au nord. Faites attention. »"
+  "en": "\"Something dark has taken up residence in the northern fields. Be careful.\""
  },
  {
   "idx": 230,
   "key": "Action.DisplayText.Text_53",
-  "en": "\"The Beast scattered the horses. The Stableman will be grateful if you help.\"",
-  "fr": "« La Bête a dispersé les chevaux. Le valet d'écurie vous sera reconnaissant si vous l'aidez. »"
+  "en": "\"The Beast scattered the horses. The Stableman will be grateful if you help.\""
  },
  {
   "idx": 231,
   "key": "Action.DisplayText.Text_48",
-  "en": "\"Folk claim something dark has defiled the Sacred Spring. What happened there?\"",
-  "fr": "« Les gens affirment que quelque chose de sombre a profané la Source sacrée. Que s'y est-il passé ? »"
+  "en": "\"Folk claim something dark has defiled the Sacred Spring. What happened there?\""
  },
  {
   "idx": 232,
   "key": "Action.DisplayText.Text_49",
-  "en": "\"The Doctor helping the wounded is desperate for supplies.\"",
-  "fr": "« Le médecin qui vient en aide aux blessés a un besoin critique de ravitaillement. »"
+  "en": "\"The Doctor helping the wounded is desperate for supplies.\""
  },
  {
   "idx": 233,
   "key": "Action.DisplayText.Text_54",
-  "en": "\"The Romani King promises to help those who go after the Beast.\"",
-  "fr": "« Le Roi tzigane promet d'aider ceux qui partent chasser la Bête. »"
+  "en": "\"The Romani King promises to help those who go after the Beast.\""
  },
  {
   "idx": 234,
   "key": "Action.DisplayText.Text_55",
-  "en": "\"The Farmer up North could use your help with some pests.\"",
-  "fr": "« Le fermier plus au nord acceptera volontiers toute aide lui permettant de résoudre son problème de nuisibles. »"
+  "en": "\"The Farmer up North could use your help with some pests.\""
  },
  {
   "idx": 235,
   "key": "Action.DisplayText.Text_60",
-  "en": "\"This is a thing of dark magic! Bring it to the Romani Camp; they deal with such things.\"",
-  "fr": "« C'est de la magie noire ! Apportez cette chose au Camp tzigane, eux sauront quoi en faire. »"
+  "en": "\"This is a thing of dark magic! Bring it to the Romani Camp; they deal with such things.\""
  },
  {
   "idx": 236,
   "key": "Action.DisplayText.Text_61",
-  "en": "\"A vile thing. The Romani will likely buy that from you.\"",
-  "fr": "« Un objet ignoble. Je ne vois que les Tziganes pour vous l'acheter avec plaisir. »"
+  "en": "\"A vile thing. The Romani will likely buy that from you.\""
  },
  {
   "idx": 237,
   "key": "Action.DisplayText.Text_56",
-  "en": "\"The Smith can do wonders with silver! It is said a silver blade can kill the unholy Beast!\"",
-  "fr": "« Le forgeron peut faire des merveilles avec de l'argent ! Il paraît même qu'une lame en argent pourrait tuer la Bête impie... »"
+  "en": "\"The Smith can do wonders with silver! It is said a silver blade can kill the unholy Beast!\""
  },
  {
   "idx": 238,
   "key": "Action.DisplayText.Text_57",
-  "en": "\"The Smith can do wonders with silver! It is said a silver blade can kill the unholy Beast!\"",
-  "fr": "« Le forgeron peut faire des merveilles avec de l'argent ! Il paraît même qu'une lame en argent pourrait tuer la Bête impie... »"
+  "en": "\"The Smith can do wonders with silver! It is said a silver blade can kill the unholy Beast!\""
  },
  {
   "idx": 239,
   "key": "Action.DisplayText.Text_62",
-  "en": "\"There are no more items of this kind. You must find some other way!\"",
-  "fr": "« Il n'y a plus d'autres objets de ce type. Vous devez trouver un autre moyen ! »"
+  "en": "\"There are no more items of this kind. You must find some other way!\""
  },
  {
   "idx": 240,
   "key": "Action.DisplayText.Text_63",
-  "en": "\"There are no more items of this kind. I fear you must follow another path.\"",
-  "fr": "« Il n'y a plus d'objets de ce genre. Je crains que vous deviez suivre un autre chemin. »"
+  "en": "\"There are no more items of this kind. I fear you must follow another path.\""
  },
  {
   "idx": 241,
   "key": "Action.DisplayText.Text_58",
-  "en": "\"The Smith will pay you handsomely for this.\"",
-  "fr": "« Le forgeron vous paiera grassement pour cela. »"
+  "en": "\"The Smith will pay you handsomely for this.\""
  }
 ]

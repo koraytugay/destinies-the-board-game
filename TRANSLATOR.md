@@ -8,7 +8,7 @@ You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.
 
 ## Files (paths are relative to the repository root, where this file is)
 - `GLOSSARY.md`: read it fully first. The "User decisions" section overrides everything. Add new recurring terms under the right heading as you go.
-- `targets/<target>/in/batch-NNN.json`: input, a list of `{idx, key, en, fr}`. Translate `en`. `fr` is the French text your Turkish will replace; use it only in the rare case below.
+- `targets/<target>/in/batch-NNN.json`: input, a list of `{idx, key, en}`. Translate `en`. The French is deliberately left out; it appears as `fr` only in the rare case below.
 - `targets/<target>/out/batch-NNN.json`: your output, `{"<idx>": "<turkish>"}` covering every idx in the input.
 - `targets/<target>/seed.json` (if present): earlier translations the user approved. If an idx in your batch is there, use it verbatim.
 - `reference/Nature-of-the-Beast-TR.md`: the style the user likes. Read it once to calibrate tone, and skim the latest finished `out/` batch too.
@@ -33,7 +33,7 @@ An output file only counts once `check` passes, so if you stop mid-batch, the ne
 - **Add nothing, explain nothing.** Don't add a modifier, a detail or an event that isn't in the English. Example: *among cries of panic* was translated `Ağlamalar ve panik çığlıkları arasında`, adding weeping that isn't there; correct is `Panik çığlıkları arasında`. (The words themselves are fine wherever the English has them.) Don't spell out what the scene makes clear (`Bıçağın Canavar'ı yaralıyor`, not `Gümüş olmayan bıçağın`). Prefer the natural Turkish turn over a literal one (*human pain* → `tıpkı bir insanınki gibi acı`, not `insana ait acı`).
 - Spoken lines always use « … », never straight "…"; `check` rejects them.
 - Translate the **English**. It is the original; the French is a translation with typos and drift. Don't consult the French for meaning.
-- The only exception is when `en` is empty, a debug label, or a note *about* the French edition (e.g. "FRENCH ERRATA TEXT FOR…"). Then the real text exists only in French, so translate `fr`.
+- The only exception is when `en` is empty, a debug label, or a note *about* the French edition (e.g. "FRENCH ERRATA TEXT FOR…"). Then the real text exists only in French, and the entry carries `fr`: translate that.
 - Write natural, idiomatic, literary Turkish, as a good Turkish translator of a dark folk-tale game would. Don't follow English word order. Story texts should read like a novel. Choices and buttons should be short imperatives.
 - Use the natural Turkish word for people and things, not a literal calque. The user rejected "çift süren adam" for Plowman.
 - Idioms and proverbs: use the established Turkish saying, or a faithful rendering. Don't add words.

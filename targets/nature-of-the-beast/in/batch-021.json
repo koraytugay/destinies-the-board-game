@@ -2,355 +2,296 @@
  {
   "idx": 1356,
   "key": "finale.W.recruit.5.nudge",
-  "en": "You nudge him further, pushing him to action before the magic is gone. He takes the lead and others, too, shake off the haze.",
-  "fr": "Vous l'incitez à aller plus loin, le poussant à agir avant que la magie disparaisse. Il prend les événements en main, et les autres ne tardent pas à sortir de leur état de trouble."
+  "en": "You nudge him further, pushing him to action before the magic is gone. He takes the lead and others, too, shake off the haze."
  },
  {
   "idx": 1357,
   "key": "solo.reminder.N",
-  "en": "The townsfolk are no cowards. If you don't make a move against the Beast fast, you fear they will find a way without you. If you want to be a hero, act fast!",
-  "fr": "Les habitants de la ville ne sont pas des lâches. Si vous n'agissez pas rapidement contre la Bête, vous craignez qu'ils trouvent une façon d'en triompher sans vous. Si vous voulez devenir un héros, agissez vite !"
+  "en": "The townsfolk are no cowards. If you don't make a move against the Beast fast, you fear they will find a way without you. If you want to be a hero, act fast!"
  },
  {
   "idx": 1358,
   "key": "finale.W.recruit.3.win",
-  "en": "Again, the Stones whisper the words that must be said, as if the dead gods themselves are present at your gathering. The air grows warmer despite the winter's chill, and the moon bathes the scene in silver light.",
-  "fr": "À nouveau, les Pierres murmurent les mots qui doivent être prononcés alors que les anciens dieux eux-mêmes sont présents à votre assemblée. L'air se réchauffe malgré le froid de l'hiver, et la lune baigne la scène d'une lumière argentée."
+  "en": "Again, the Stones whisper the words that must be said, as if the dead gods themselves are present at your gathering. The air grows warmer despite the winter's chill, and the moon bathes the scene in silver light."
  },
  {
   "idx": 1359,
   "key": "poi.townhall.desc.inner",
-  "en": "Screams of agony greet you in the dim Town Hall. Turned into a hospital overnight, it is now a place of blood and death. A dozen inhabitants wounded by the Beast are howling in pain, while those who were spared are doing what they can to help get them back on their feet or ease their pain. The Doctor, a new arrival from the city, sits by the entrance, regaining what strength he has.",
-  "fr": "Des cris d'agonie vous accueillent dans la mairie faiblement éclairée. transformée en hôpital du jour au lendemain, en un lieu où règnent désormais le sang et la mort. Une douzaine d'habitants blessés par la Bête hurlent de douleur pendant que ceux qui ont été épargnés font ce qu'ils peuvent pour les remettre sur pied, ou au moins atténuer leur douleur. Le médecin, nouvellement arrivé en ville, est assis à côté de l'entrée, tentant de récupérer un peu de forces."
+  "en": "Screams of agony greet you in the dim Town Hall. Turned into a hospital overnight, it is now a place of blood and death. A dozen inhabitants wounded by the Beast are howling in pain, while those who were spared are doing what they can to help get them back on their feet or ease their pain. The Doctor, a new arrival from the city, sits by the entrance, regaining what strength he has."
  },
  {
   "idx": 1360,
   "key": "solo.reminder.W",
-  "en": "As the beastly howl resounds, you fear you have but a few days before the poor soul is lost to the curse forever. You must hurry!",
-  "fr": "Alors que le hurlement bestial retentit, vous craignez ne plus avoir que quelques jours avant que cette pauvre âme soit à tout jamais perdue. Vous devez vous hâter !"
+  "en": "As the beastly howl resounds, you fear you have but a few days before the poor soul is lost to the curse forever. You must hurry!"
  },
  {
   "idx": 1361,
   "key": "finale.N.Recruit.1.leave.bad",
-  "en": "As you give the order, the Beast howls again, dangerously close. Men's courage falters as they, only now, fully realize what they're up against. The militia leaves the Church only with great reluctance.",
-  "fr": "Lors que vous donnez l'ordre, la Bête hurle à nouveau, dangereusement proche. Le courage des hommes vacille alors qu'ils réalisent enfin réellement ce à quoi ils ont affaire. La milice ne quitte l'église qu'avec la plus grande réticence."
+  "en": "As you give the order, the Beast howls again, dangerously close. Men's courage falters as they, only now, fully realize what they're up against. The militia leaves the Church only with great reluctance."
  },
  {
   "idx": 1362,
   "key": "finale.N.Silver.4.leap",
-  "en": "With speed too fast for you to follow, the monster leaps at you. You barely raise your weapon to defend yourself as you crumble under the Beast's weight. Blood flows.",
-  "fr": "Le monstre bondit sur vous trop vite pour que vous ayez le temps de réagir. Vous levez tant bien que mal votre arme pour vous défendre, mais vous vous effondrez sous le poids de la Bête. Le sang coule."
+  "en": "With speed too fast for you to follow, the monster leaps at you. You barely raise your weapon to defend yourself as you crumble under the Beast's weight. Blood flows."
  },
  {
   "idx": 1363,
   "key": "finale.W.recruit.5.confused.pathfinder",
-  "en": "The Pathfinder looks around, confused.",
-  "fr": "L'explorateur regarde autour de lui, troublé."
+  "en": "The Pathfinder looks around, confused."
  },
  {
   "idx": 1364,
   "key": "progress.W.Ritual.1",
-  "en": "The first ritual item has been purified. One more, and you can begin your ceremony.",
-  "fr": "Le premier objet de rituel a été purifié. Encore un et vous pourrez commencer la cérémonie."
+  "en": "The first ritual item has been purified. One more, and you can begin your ceremony."
  },
  {
   "idx": 1365,
   "key": "progress.W.Ritual.2",
-  "en": "The second ritual item is free from its dark magic. Your ceremony at the Standing Stones can commence.",
-  "fr": "Le deuxième objet de rituel a été libéré de sa magie noire. Votre cérémonie aux Pierres dressées peut commencer."
+  "en": "The second ritual item is free from its dark magic. Your ceremony at the Standing Stones can commence."
  },
  {
   "idx": 1366,
   "key": "progress.W.Ritual.3",
-  "en": "It's enough! Quickly, to the Standing Stones, before it's too late!",
-  "fr": "C'est suffisant ! Vite, aux Pierres dressées avant qu'il soit trop tard !"
+  "en": "It's enough! Quickly, to the Standing Stones, before it's too late!"
  },
  {
   "idx": 1373,
   "key": "finale.H.Silver.6.win",
-  "en": "As the Beast lies dead, you search your feelings and realize you are at peace with your conscience. There was, you tell yourself, no other possible ending to this story.",
-  "fr": "Une fois la Bête morte, vous prenez un instant pour réaliser que vous êtes en paix avec votre conscience. Il n'y avait, vous dites-vous, aucun autre moyen de mettre fin à cette histoire."
+  "en": "As the Beast lies dead, you search your feelings and realize you are at peace with your conscience. There was, you tell yourself, no other possible ending to this story."
  },
  {
   "idx": 1377,
   "key": "poi.spring.body.farmer",
-  "en": "Is that the Farmer's lost son?",
-  "fr": "Serait-ce le fils égaré du fermier ?"
+  "en": "Is that the Farmer's lost son?"
  },
  {
   "idx": 1378,
   "key": "Player.AlternativeName_1",
-  "en": "Henchman",
-  "fr": "Homme de main"
+  "en": "Henchman"
  },
  {
   "idx": 1379,
   "key": "Player.AlternativeName_2",
-  "en": "Herbalist",
-  "fr": "Herboriste"
+  "en": "Herbalist"
  },
  {
   "idx": 1380,
   "key": "Player.AlternativeName_3",
-  "en": "Servant",
-  "fr": "Serviteur"
+  "en": "Servant"
  },
  {
   "idx": 1382,
   "key": "finale.W.Ritual.6.speak",
-  "en": "You speak to him as if he was not a half-wolf monster, but the man you remember. A town Mayor, liked and respected. Your son. Does he listen? Does he understand?",
-  "fr": "Vous lui parlez comme s'il n'était pas un monstre à moitié loup, mais l'homme dont vous vous souvenez. Le maire d'une ville, aimé et respecté. Est-ce qu'il écoute ? Et comprend-il ?"
+  "en": "You speak to him as if he was not a half-wolf monster, but the man you remember. A town Mayor, liked and respected. Your son. Does he listen? Does he understand?"
  },
  {
   "idx": 1383,
   "key": "finale.N.Silver.desc.5.fromfail",
-  "en": "You pass the corner and see it again, limping at the town's edge!",
-  "fr": "Vous tournez au coin de la rue et l'apercevez à nouveau, boitant vers la sortie de la ville !"
+  "en": "You pass the corner and see it again, limping at the town's edge!"
  },
  {
   "idx": 1384,
   "key": "poi.fortuneteller.ritual.next",
-  "en": "Again, the strange rites you perform with the Romani purify the dark artifact. You can feel their magic strengthening you again. You are ready now.",
-  "fr": "Une nouvelle fois, le rite étrange que vous accomplissez avec les Tziganes purifie le sombre artefact. Vous sentez une nouvelle fois que leur magie vous renforce. Tout est prêt."
+  "en": "Again, the strange rites you perform with the Romani purify the dark artifact. You can feel their magic strengthening you again. You are ready now."
  },
  {
   "idx": 1385,
   "key": "finale.W.recruit.6.name",
-  "en": "The name, known to all, and so dear to you, spoken aloud.",
-  "fr": "Le nom, si cher à votre cœur et que tout le monde connait, est prononcé à haute voix."
+  "en": "The name, known to all, and so dear to you, spoken aloud."
  },
  {
   "idx": 1386,
   "key": "solo.extratime.nothard.less",
-  "en": "[info]You gain 3 extra days.[/info]",
-  "fr": "[info]Vous gagnez 3 jours supplémentaires.[/info]"
+  "en": "[info]You gain 3 extra days.[/info]"
  },
  {
   "idx": 1387,
   "key": "Action.DisplayText.CustomButton3Text_1",
-  "en": "Hard",
-  "fr": "Difficile"
+  "en": "Hard"
  },
  {
   "idx": 1388,
   "key": "finale.N.Recruit.2.charge",
-  "en": "Screaming, your men charge. The Beast howls, but the howl is cut short by a well-placed arrow. Shocked and injured, the monster retreats, skulking back into darkness.",
-  "fr": "Vous hommes chargent en criant. La Bête hurle, mais son hurlement est interrompu par une flèche bien placée. Sous le choc et blessé, le monstre bat en retraite, retournant se cacher dans les ténèbres."
+  "en": "Screaming, your men charge. The Beast howls, but the howl is cut short by a well-placed arrow. Shocked and injured, the monster retreats, skulking back into darkness."
  },
  {
   "idx": 1389,
   "key": "poi.abandoned.money.yes",
-  "en": "You need it more than they do. The feeling of guilt is almost imperceptible.",
-  "fr": "Vous en avez plus besoin qu'eux. La sensation de culpabilité est presque imperceptible."
+  "en": "You need it more than they do. The feeling of guilt is almost imperceptible."
  },
  {
   "idx": 1390,
   "key": "finale.W.recruit.5.confused.priest",
-  "en": "The Priest looks around, confused.",
-  "fr": "Le prêtre regarde autour de lui, troublé."
+  "en": "The Priest looks around, confused."
  },
  {
   "idx": 1391,
   "key": "MapTile.UnexploredDescription_10",
-  "en": "Wolves howl. The forest does not welcome you.",
-  "fr": "Des loups hurlent. La forêt n'a rien d'accueillant."
+  "en": "Wolves howl. The forest does not welcome you."
  },
  {
   "idx": 1392,
   "key": "MapTile.UnexploredDescription_11",
-  "en": "There's music in the distance. The Romani have made their camp there.",
-  "fr": "Il y a de la musique au loin. Les Tziganes ont établi leur camp dans le coin."
+  "en": "There's music in the distance. The Romani have made their camp there."
  },
  {
   "idx": 1393,
   "key": "finale.N.Recruit.6.farmer",
-  "en": "The Poor Farmer approaches the Beast, raising the spear.",
-  "fr": "Le pauvre fermier approche de la Bête en levant la lance."
+  "en": "The Poor Farmer approaches the Beast, raising the spear."
  },
  {
   "idx": 1395,
   "key": "finale.H.Ritual.4.build",
-  "en": "It's not the first time you've had to quickly build a fire in the woods, but never before was it to feed hungry magic.",
-  "fr": "Ce n'est pas la première fois que vous devez rapidement allumer un feu dans les bois, mais jamais cela n'avait été dans le but d'alimenter une magie vorace."
+  "en": "It's not the first time you've had to quickly build a fire in the woods, but never before was it to feed hungry magic."
  },
  {
   "idx": 1397,
   "key": "finale.W.recruit.4.understand",
-  "en": "The old powers understand your intention.",
-  "fr": "Les anciens pouvoirs comprennent votre intention."
+  "en": "The old powers understand your intention."
  },
  {
   "idx": 1398,
   "key": "hint.vague.silver.1",
-  "en": "The Smith should know about such matters.",
-  "fr": "Le forgeron devrait être au courant."
+  "en": "The Smith should know about such matters."
  },
  {
   "idx": 1399,
   "key": "hint.vague.silver.2",
-  "en": "The Fortuneteller holds a great deal of knowledge. Maybe she can help?",
-  "fr": "La diseuse de bonne aventure sait énormément de choses. Peut-être pourra-t-elle vous aider ?"
+  "en": "The Fortuneteller holds a great deal of knowledge. Maybe she can help?"
  },
  {
   "idx": 1400,
   "key": "hint.vague.silver.3",
-  "en": "The Innkeeper should have heard something about this!",
-  "fr": "L'aubergiste pourrait avoir entendu quelque chose à ce sujet !"
+  "en": "The Innkeeper should have heard something about this!"
  },
  {
   "idx": 1401,
   "key": "ending.H.fail",
-  "en": "The Huntsman joined his mistress in exile, who was no longer protected by her status and her husband's good name. Who knows what fate befell them.",
-  "fr": "Le Chasseur a rejoint sa patronne en exil, loin de la protection jadis conférée par son statut et le nom de son mari. Qui sait ce qu'ils sont devenus."
+  "en": "The Huntsman joined his mistress in exile, who was no longer protected by her status and her husband's good name. Who knows what fate befell them."
  },
  {
   "idx": 1402,
   "key": "finale.H.Ritual.4.ritual",
-  "en": "More dark magic stolen for the insatiable curse!",
-  "fr": "Toujours plus de magie noire volée pour cette malédiction insatiable !"
+  "en": "More dark magic stolen for the insatiable curse!"
  },
  {
   "idx": 1403,
   "key": "finale.N.Recruit.1.pray.fail",
-  "en": "Somewhere outside, the Beast's howl resounds. Fearful prayers ring hollow. Few are willing to leave the relative safety of the Church.",
-  "fr": "Le hurlement de la Bête résonne quelque part à l'extérieur. Les prières empreintes de terreur sonnent désormais bien creux. Ils sont peu nombreux à avoir envie de quitter la relative sécurité de l'église."
+  "en": "Somewhere outside, the Beast's howl resounds. Fearful prayers ring hollow. Few are willing to leave the relative safety of the Church."
  },
  {
   "idx": 1404,
   "key": "finale.N.Silver.desc.4.wound",
-  "en": "Blood is dripping onto the snow. Is it wounded?",
-  "fr": "Du sang goutte sur la neige. Est-elle blessée ?"
+  "en": "Blood is dripping onto the snow. Is it wounded?"
  },
  {
   "idx": 1405,
   "key": "finale.H.Ritual.4.craft",
-  "en": "Sticks and twigs and twine. You work fast, crafting a talisman of protection for the darkness to consume.",
-  "fr": "Des bâtons, des brindilles et de la ficelle. Vous agissez vite, fabriquant un talisman de protection qui sera consumé par les ténèbres."
+  "en": "Sticks and twigs and twine. You work fast, crafting a talisman of protection for the darkness to consume."
  },
  {
   "idx": 1406,
   "key": "finale.N.Silver.2.treeline",
-  "en": "You wait, your eyes fixed on the tree line.",
-  "fr": "Vous attendez, le regard rivé sur la lisière des bois."
+  "en": "You wait, your eyes fixed on the tree line."
  },
  {
   "idx": 1407,
   "key": "finale.H.ritual.6.curse",
-  "en": "With a swipe, you erase the sigil from the ground. The final mark of the deeds performed here is gone. The curse is finally complete.",
-  "fr": "Vous effacez le sceau au sol d'un effleurement. L'ultime marque des actes perpétrés ici a disparu. La malédiction est enfin levée."
+  "en": "With a swipe, you erase the sigil from the ground. The final mark of the deeds performed here is gone. The curse is finally complete."
  },
  {
   "idx": 1408,
   "key": "poi.woods.othersdontknow",
-  "en": "You feel unwelcome.",
-  "fr": "Vous vous sentez indésirable."
+  "en": "You feel unwelcome."
  },
  {
   "idx": 1409,
   "key": "poi.fortuneteller.ritual.1",
-  "en": "What knowledge of witchcraft you may have is dwarfed by that of the Fortuneteller and her companions. They guide you in their rites of song and smoke, and you learn much. The darkness that lingers in the unholy thing recedes, and only an empty husk remains. You, however, feel a newfound power inside you.",
-  "fr": "Votre connaissance de la sorcellerie n'est rien en comparaison de celle de la diseuse de bonne aventure et de ses compagnes. Elles vous guident à travers leurs rituels de chants et de fumée, et vous apprenez énormément. L'obscurité qui parcourait l'objet impie bat en retraite, et il n'est plus qu'une coque vide. Vous, à l'inverse, ressentez un nouveau pouvoir."
+  "en": "What knowledge of witchcraft you may have is dwarfed by that of the Fortuneteller and her companions. They guide you in their rites of song and smoke, and you learn much. The darkness that lingers in the unholy thing recedes, and only an empty husk remains. You, however, feel a newfound power inside you."
  },
  {
   "idx": 1410,
   "key": "finale.W.recruit.5.confused.nothing",
-  "en": "Nothing happens at first; all is still, caught in the strange trance. You feel the ancient whispers slowly fading as the ceremony slows to a halt.",
-  "fr": "Dans un premier temps, rien ne se produit ; tout reste immobile, pris dans cette transe étrange. Vous sentez que les murmures anciens disparaissent lentement alors que la cérémonie ralentit jusqu'à s'arrêter."
+  "en": "Nothing happens at first; all is still, caught in the strange trance. You feel the ancient whispers slowly fading as the ceremony slows to a halt."
  },
  {
   "idx": 1411,
   "key": "poi.woods.light",
-  "en": "The light and warmth of the flame accompany you as you explore the forest's dark paths. In the firelight, you notice that someone has adorned the trees with sigils that you don't recognize, marking the way.",
-  "fr": "La lumière et la chaleur de la flamme sont vos seules compagnes pendant que vous explorez les sombres sentiers de la forêt. À la lueur de la flamme, vous remarquez que quelqu'un a orné les arbres de signes que vous ne reconnaissez pas, mais qui semblent indiquer un chemin."
+  "en": "The light and warmth of the flame accompany you as you explore the forest's dark paths. In the firelight, you notice that someone has adorned the trees with sigils that you don't recognize, marking the way."
  },
  {
   "idx": 1412,
   "key": "poi.lair.trap",
-  "en": "You set a trap on the wolf path, hoping they choose this way.",
-  "fr": "Vous dressez un piège sur le trajet du loup, en espérant qu'il suivra cette direction."
+  "en": "You set a trap on the wolf path, hoping they choose this way."
  },
  {
   "idx": 1413,
   "key": "poi.woods.desc.inner.out",
-  "en": "The Woods are ominous, unwelcoming and, most of all, dark. No one comes here without a dire need, except for the Sorceress, if you believe the rumors. Is this where she disappeared? How will you ever find anything in this labyrinth of pitch black paths?",
-  "fr": "Les bois sont sinistres, peu accueillants et surtout très sombres. Personne ne vient ici sans un besoin impérieux... sauf l'ensorceleuse, si vous en croyez les rumeurs. Est-ce là qu'elle a disparu ? Comment allez-vous réussir à découvrir quoi que ce soit dans ce labyrinthe de sentiers, tous plus sombres les uns que les autres ?"
+  "en": "The Woods are ominous, unwelcoming and, most of all, dark. No one comes here without a dire need, except for the Sorceress, if you believe the rumors. Is this where she disappeared? How will you ever find anything in this labyrinth of pitch black paths?"
  },
  {
   "idx": 1414,
   "key": "solo.extra.N.Silver",
-  "en": "Is the Beast afraid? You feel like you have delayed its attack.",
-  "fr": "Est-ce que la Bête a peur ? Il semblerait que vous ayez retardé son attaque."
+  "en": "Is the Beast afraid? You feel like you have delayed its attack."
  },
  {
   "idx": 1415,
   "key": "finale.N.Silver.4.careful",
-  "en": "Keeping your distance, you jab the Beast with your spear, assessing its strength. It bellows in rage.",
-  "fr": "Conservant vos distances, vous piquez la Bête avec votre lance, jaugeant sa force. Elle rugit de colère."
+  "en": "Keeping your distance, you jab the Beast with your spear, assessing its strength. It bellows in rage."
  },
  {
   "idx": 1416,
   "key": "poi.church.desc.inner.box",
-  "en": "With so many eager to repent for their sins, the offering box is always full.",
-  "fr": "Comme tant de gens cherchent à se faire pardonner leurs péchés, la boîte à offrandes est toujours pleine."
+  "en": "With so many eager to repent for their sins, the offering box is always full."
  },
  {
   "idx": 1417,
   "key": "finale.W.Ritual.6.aftermath",
-  "en": "Strong arms lift you off the ground as your son, crying, sees the aftermath of the last bloody act of the curse that controlled him.",
-  "fr": "Des bras forts vous soulèvent du sol, tandis que votre fils découvre en pleurs l'horreur sanguinaire à peine perpétrée sous l'influence de sa forme maudite."
+  "en": "Strong arms lift you off the ground as your son, crying, sees the aftermath of the last bloody act of the curse that controlled him."
  },
  {
   "idx": 1418,
   "key": "finale.W.recruit.2.priest",
-  "en": "The Priest enters the Circle, familiar to the community, but still apart.",
-  "fr": "Le prêtre, que toute la communauté connait même s'il s'en isole, entre dans le Cercle."
+  "en": "The Priest enters the Circle, familiar to the community, but still apart."
  },
  {
   "idx": 1419,
   "key": "Action.SetPoIDescription.Description_1",
-  "en": "The Beast is gone. Where is it hiding?",
-  "fr": "La Bête est partie ? Où se cache-t-elle ?"
+  "en": "The Beast is gone. Where is it hiding?"
  },
  {
   "idx": 1421,
   "key": "finale.H.Ritual.5.drips",
-  "en": "Blood drips onto the frozen earth and flows, forming the lines of the final sigil.",
-  "fr": "Le sang tombe goutte à goutte sur la terre gelée, et s'écoule en formant les lignes de l'ultime sceau."
+  "en": "Blood drips onto the frozen earth and flows, forming the lines of the final sigil."
  },
  {
   "idx": 1422,
   "key": "poi.woods.H",
-  "en": "Maybe the Sorceress didn't leave anything here that you could use?",
-  "fr": "Peut-être que l'ensorceleuse n'a rien laissé qui pourrait vous être utile ?"
+  "en": "Maybe the Sorceress didn't leave anything here that you could use?"
  },
  {
   "idx": 1423,
   "key": "poi.woods.N",
-  "en": "Utterly alien to you.",
-  "fr": "Complètement étranger à vos yeux."
+  "en": "Utterly alien to you."
  },
  {
   "idx": 1424,
   "key": "Dialog.Confirmation.Text_2",
-  "en": "Do you wish to spend 1 [[i:coin]]?",
-  "fr": "Voulez-vous dépenser 1 [[i:coin]] ?"
+  "en": "Do you wish to spend 1 [[i:coin]]?"
  },
  {
   "idx": 1425,
   "key": "Dialog.Confirmation.Text_3",
-  "en": "Do you wish to spend 4 [[i:coin]]?",
-  "fr": "Voulez-vous payer 4 [[i:coin]] ?"
+  "en": "Do you wish to spend 4 [[i:coin]]?"
  },
  {
   "idx": 1426,
   "key": "Dialog.Confirmation.Text_4",
-  "en": "Do you wish to spend 1 [[i:coin]]?",
-  "fr": "Voulez-vous dépenser 1 [[i:coin]] ?"
+  "en": "Do you wish to spend 1 [[i:coin]]?"
  },
  {
   "idx": 1429,
   "key": "poi.woods.W",
-  "en": "Beyond what you've ever learned. Darker.",
-  "fr": "Bien au-delà de ce que vous avez appris. Plus sombres."
+  "en": "Beyond what you've ever learned. Darker."
  }
 ]
