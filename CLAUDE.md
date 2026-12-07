@@ -42,6 +42,8 @@ Credits, legal or marketing text and similar details don't matter; leave them as
 - Translating via the French imported its errors: about 25 of the 34 fidelity errors came from it. So translate from the English; since 2026-12-07 the translators never see the French at all. Some French drift is a near-paraphrase that still survived the fidelity passes: *Is your quest truly worth the sins?* went through the French *contrebalancer* (counterbalance) to `günahı dengelemeye yeter mi`. Fidelity reviewers must ask "is this the same question/claim?", not "is it roughly the same topic?".
 - An ad-hoc encoder once broke the conditional entries. Only tool.py touches game files.
 - Typical leftover errors: the player's own action written in third person ("-yor, … -yorsun" chains); pronouns pointing to the wrong person; added or dropped modifiers.
+- **Applying a review can add errors.** Each pass looks through its own lens, and its fixes are not re-checked: one pass added a second `kurt` in back-to-back sentences, another (mine) changed *old gods* to `kadim tanrılar` by searching the Turkish, which also hit *old **powers***. So: change a term by searching the **English**, never the Turkish; after applying any review, run `tool.py lint` and reread every changed line against the TRANSLATOR.md checklist.
+- **When to stop reviewing:** when a new pass finds mostly polish and starts undoing earlier passes (as Sonnet round 3 did for Nature of the Beast), stop; the user's own play-testing is the better next check.
 - Ambiguous who/whose survives proofreading and fidelity checks; only reading the story through catches it (review pass 4). Two read-throughs by different models each found slips the other missed, so run pass 4 twice.
 
 ## Start here

@@ -4,6 +4,8 @@ Run each one as an Opus subagent after a scenario is fully translated, one after
 
 **Dump the text first:** `python3 -I tool.py screens <target> <scratch file>`. It shows every text as the player sees it, with inserted pieces filled in. (For the Turkish-only proofread, ignore the EN lines.)
 
+**Every suggestion must itself follow GLOSSARY.md (User decisions, Avoid) and the TRANSLATOR.md checklist.** Earlier passes proposed fixes that broke a rule (a name repeated in back-to-back sentences, a term changed where the English differs), and the next pass had to undo them. Don't re-raise anything GLOSSARY.md records as a user decision.
+
 Each reviewer writes only `review/<target>-<pass>.json`, a list of `{target, idx, severity, old, new, why}`.
 - `old` must equal the current `out/` text exactly.
 - `new` must keep every placeholder and markup tag.
@@ -78,10 +80,12 @@ label like "FRENCH ERRATA TEXT…": there the French is the real source.
        bekliyor!` for *Here you are, waiting!*). It reads as natural Turkish, so only the English shows it.
    b1. A pronoun before the person it refers to (`Elin onun cebindeyken yaşlı bir adam…`), and `o` + noun
        that reads as "that" (`ama o çaresizliğin…` → `ama o, çaresizliğin…`).
+   b1b. A noun right before a possessed noun that reads as one phrase (`Güç zincirlerini` = "the chains of
+       power"), and echoes: the same word or root twice in a sentence or in back-to-back sentences.
    b2. Any sentence starting with a bare third-person verb (e.g. `Birkaç adım geriliyor…`, `Dişlerini gösteriyor…`) or bare possessive (`Gözlerinde…`, `Elini omzuna…`) in a scene with the player (`sen`) or multiple characters: name the subject or owner explicitly (GLOSSARY.md → User decisions).
    b3. First appearance: a person the reader hasn't met yet, introduced as bare `Adam` / `Kadın`
        (= someone already known). It must be `Bir adam…` / `Bir kadın…` (GLOSSARY.md → User decisions).
-   b5. Go through the seven-point checklist in TRANSLATOR.md → "Who and whose" and "Add nothing,
+   b5. Go through the nine-point checklist in TRANSLATOR.md → "Who and whose" and "Add nothing,
        explain nothing" for every text; those are the user's own verdicts from Nature of the Beast.
    b4. Known character called bare `Adam` / `Kadın` where it's unclear: two people in play, or a text
        opening on someone not just named (`Adam meşgul` → `Demirci meşgul`). Right after the person was
