@@ -1,0 +1,482 @@
+[
+ {
+  "idx": 1539,
+  "key": "ending.W.win",
+  "en": "The Mayor returned, and he brought a tale of treachery! The townsfolk did not react kindly to the story of his wife's betrayal. Only at his behest, she found herself exiled, a sentence too lenient in the opinion of many. Was it kindness on his part, or was sentencing her to wandering in poverty a more cruel punishment in the end?\nThe Witch proudly watched her son regain his rightful place, and for many years to come she helped him guide the town toward a brighter future. Some called her a miracle worker, claiming no witchcraft could be used for good. In return, she offered only mysterious smiles.",
+  "fr": "Le maire revint et parla de traîtrise ! Le moins que l'on puisse dire, c'est que les citadins ne prirent pas bien l'histoire de la fourberie de sa femme. À la demande du maire, elle fut exilée, une sentence que beaucoup jugèrent encore bien trop clémente. Était-ce de la bienveillance de sa part, ou cette condamnation à l'errance dans la pauvreté était-elle au contraire un comble de cruauté ?\nLa Sorcière fut ravie de voir son fils reprendre la place qui lui revenait de droit, et elle l'aida pendant de nombreuses années à guider la ville vers un avenir plus rayonnant. Certains la considéraient comme une faiseuse de miracles, affirmant qu'une sorcière n'aurait pu utiliser des forces occultes pour le Bien. Elle ne leur répondit que par des sourires mystérieux."
+ },
+ {
+  "idx": 1540,
+  "key": "finale.N.Recruit.2.fail",
+  "en": "They leave the Church wary and jumping at shadows, not really the fighting force you imagined. The howl echoes somewhere in the darkness.",
+  "fr": "Ils quittent l'église avec une prudence craintive, bondissant au moindre mouvement dans les ombres. Ce n'est pas vraiment là la troupe héroïque que vous aviez imaginée. Le hurlement résonne quelque part dans les ténèbres."
+ },
+ {
+  "idx": 1541,
+  "key": "solo.extra.W.Ritual",
+  "en": "Some claim to have seen the Beast gazing longingly at the village. Does people's compassion calm its rage?",
+  "fr": "Certains affirment avoir vu la Bête observer le village avec nostalgie. Est-ce que la compassion des gens calme sa colère ?"
+ },
+ {
+  "idx": 1542,
+  "key": "poi.fortuneteller.priest.present",
+  "en": "You notice the Priest some distance away, deep in conversation with the Romani.",
+  "fr": "Vous remarquez le prêtre à quelque distance de vous, en pleine discussion avec les Tziganes."
+ },
+ {
+  "idx": 1543,
+  "key": "poi.abandoned.desc.inner.inside",
+  "en": "Quiet darkness. A faint smell of herbs and dust. Neither the Mayor nor his wife, the Sorceress, are here. Books and ledgers lie on the table, along with some coins. The walls and the floor are decorated with animal hides.",
+  "fr": "Une obscurité calme. Une légère odeur d'herbes et de poussière. Ni le maire ou sa femme, l'ensorceleuse, ne sont présents. Des livres et des registres sont posés sur la table, avec quelques pièces. Les murs et le sol sont décorés de peaux d'animaux."
+ },
+ {
+  "idx": 1545,
+  "key": "Dialog.Text_100",
+  "en": "Draw the final sigil.",
+  "fr": "Dessiner le sceau final."
+ },
+ {
+  "idx": 1546,
+  "key": "finale.N.Recruit.4.beast.trap",
+  "en": "Its limbs become entangled, and it falls flat on its face, bellowing in rage. Before it regains its footing, the militiamen are upon it, hacking at its flesh with swords and axes, stabbing with knives and spears… When you get close, it's already heavily wounded. It lets out one more mournful howl that sends the men reeling back, but you can clearly see its time is coming to an end. It tries to run, staggering back into darkness, breaking its bonds… You will find it soon enough.",
+  "fr": "Ses pattes s'emmêlent et elle tombe sur le ventre, hurlant de rage. Avant qu'elle parvienne à se remettre sur pied, les miliciens sont sur elle, lacérant sa chair de coups d'épée et de hache, la poignardant avec des couteaux et des lances… Lorsque vous vous rapprochez, elle est déjà grièvement blessée. Elle laisse échapper un hurlement plaintif qui fait reculer les hommes, mais vous savez que le moment est venu de mettre un terme à tout cela. Elle tente de fuir, se repliant dans l'obscurité après avoir brisé ses liens… Vous savez que vous la retrouverez assez vite."
+ },
+ {
+  "idx": 1547,
+  "key": "Dialog.Text_101",
+  "en": "Make a sacrifice of blood.",
+  "fr": "Faire un sacrifice de sang."
+ },
+ {
+  "idx": 1548,
+  "key": "Dialog.Text_102",
+  "en": "Curse the body; it's still half human.",
+  "fr": "Maudire le corps ; il est encore à moitié humain."
+ },
+ {
+  "idx": 1549,
+  "key": "Dialog.Text_103",
+  "en": "Curse the soul; it's still fighting.",
+  "fr": "Maudire l'âme ; elle est encore combative."
+ },
+ {
+  "idx": 1550,
+  "key": "Dialog.Text_104",
+  "en": "All is set. Finish the ritual.",
+  "fr": "Tout est prêt. Achever le rituel."
+ },
+ {
+  "idx": 1552,
+  "key": "Dialog.Text_105",
+  "en": "All is set. Finish the ritual.",
+  "fr": "Tout est prêt. Achever le rituel."
+ },
+ {
+  "idx": 1555,
+  "key": "finale.W.recruit.5.confused.stableman",
+  "en": "The Stableman looks around, confused.",
+  "fr": "Le valet d'écurie regarde autour de lui, troublé."
+ },
+ {
+  "idx": 1563,
+  "key": "Dialog.Text_120",
+  "en": "Guide them to the Circle.",
+  "fr": "Les guider jusqu'au Cercle."
+ },
+ {
+  "idx": 1564,
+  "key": "Dialog.Text_116",
+  "en": "Draw the power from charms.",
+  "fr": "Puiser le pouvoir des charmes."
+ },
+ {
+  "idx": 1565,
+  "key": "Dialog.Text_121",
+  "en": "Call out to them.",
+  "fr": "Les appeler."
+ },
+ {
+  "idx": 1566,
+  "key": "Dialog.Text_117",
+  "en": "Fire. Fire will fuel the curse!",
+  "fr": "Le feu. Le feu nourrira la malédiction !"
+ },
+ {
+  "idx": 1567,
+  "key": "Dialog.Text_122",
+  "en": "Choose the Innkeeper.",
+  "fr": "Choisir l'aubergiste."
+ },
+ {
+  "idx": 1568,
+  "key": "Dialog.Text_123",
+  "en": "Choose the Old Pathfinder.",
+  "fr": "Choisir le vieil explorateur."
+ },
+ {
+  "idx": 1569,
+  "key": "Dialog.Text_118",
+  "en": "Break the final sigil, with devotion.",
+  "fr": "Briser le sceau final avec dévotion."
+ },
+ {
+  "idx": 1570,
+  "key": "finale.W.Ritual.1.waste",
+  "en": "You've performed many such ceremonies in your lifetime, but never with stakes as high as now. You stumble, you forget, you second-guess your actions… before the Standing Stones are restored, you waste so much time…",
+  "fr": "Vous avez pratiqué tant de cérémonies au cours de votre vie... mais jamais avec des enjeux aussi importants. Vous hésitez, vous oubliez, vous remettez chacune de vos actions en question… Vous avez perdu beaucoup de temps avant que les Pierres dressées soient restaurées…"
+ },
+ {
+  "idx": 1571,
+  "key": "Dialog.Text_119",
+  "en": "Break the final sigil, with joy.",
+  "fr": "Briser le sceau final avec allégresse."
+ },
+ {
+  "idx": 1572,
+  "key": "Dialog.Text_124",
+  "en": "Choose the Romani King.",
+  "fr": "Choisir le Roi tzigane."
+ },
+ {
+  "idx": 1573,
+  "key": "Dialog.Text_130",
+  "en": "Choose the Old Pathfinder.",
+  "fr": "Choisir le vieil explorateur."
+ },
+ {
+  "idx": 1574,
+  "key": "Dialog.Text_125",
+  "en": "Choose the Poor Farmer.",
+  "fr": "Choisir le pauvre fermier."
+ },
+ {
+  "idx": 1575,
+  "key": "Dialog.Text_131",
+  "en": "Choose the Romani King.",
+  "fr": "Choisir le Roi tzigane."
+ },
+ {
+  "idx": 1576,
+  "key": "Dialog.Text_126",
+  "en": "Choose the Stableman.",
+  "fr": "Choisir le valet d'écurie."
+ },
+ {
+  "idx": 1577,
+  "key": "poi.inn.desc.inner.money",
+  "en": "The Innkeeper seems distraught. When you ask, he explains that his trading partner, carrying a substantial amount of coin, is days late. \"The path through the woods is growing dangerous,\" he explains. \"And I'm not sure about the Inn's future if I don't get the money soon…\"",
+  "fr": "L'aubergiste a l'air bouleversé. Lorsque vous posez la question, il vous explique que son partenaire commercial, qui transporte une grosse somme en espèces, a un jour de retard. « Le chemin qui passe par les bois est de plus en plus dangereux, » explique-t-il. « Et j'ignore ce qu'il adviendra de l'auberge si je n'ai pas cet argent rapidement… »"
+ },
+ {
+  "idx": 1578,
+  "key": "Dialog.Text_132",
+  "en": "Choose the Poor Farmer.",
+  "fr": "Choisir le pauvre fermier."
+ },
+ {
+  "idx": 1579,
+  "key": "Dialog.Text_127",
+  "en": "Choose the Priest.",
+  "fr": "Choisir le prêtre."
+ },
+ {
+  "idx": 1580,
+  "key": "Dialog.Text_133",
+  "en": "Choose the Stableman.",
+  "fr": "Choisir le valet d'écurie."
+ },
+ {
+  "idx": 1581,
+  "key": "Dialog.Text_128",
+  "en": "Choose the Doctor.",
+  "fr": "Choisir le médecin."
+ },
+ {
+  "idx": 1582,
+  "key": "Dialog.Text_129",
+  "en": "Choose the Innkeeper.",
+  "fr": "Choisir l'aubergiste."
+ },
+ {
+  "idx": 1583,
+  "key": "Dialog.Text_134",
+  "en": "Choose the Priest.",
+  "fr": "Choisir le prêtre."
+ },
+ {
+  "idx": 1584,
+  "key": "Dialog.Text_135",
+  "en": "Choose the Doctor.",
+  "fr": "Choisir le médecin."
+ },
+ {
+  "idx": 1585,
+  "key": "Dialog.Text_140",
+  "en": "Speak the words of forgiveness.",
+  "fr": "Prononcer les paroles de pardon."
+ },
+ {
+  "idx": 1586,
+  "key": "Dialog.Text_136",
+  "en": "Calm the old powers.",
+  "fr": "Apaiser les anciens pouvoirs."
+ },
+ {
+  "idx": 1587,
+  "key": "Dialog.Text_141",
+  "en": "Call your son by his name.",
+  "fr": "Appeler votre fils par son nom."
+ },
+ {
+  "idx": 1588,
+  "key": "Dialog.Text_142",
+  "en": "Prepare to pray to the old gods.",
+  "fr": "Vous préparer à prier les anciens dieux."
+ },
+ {
+  "idx": 1589,
+  "key": "Dialog.Text_137",
+  "en": "Calm the townsfolk. The ritual must continue.",
+  "fr": "Apaiser les citadins. Le rituel doit se poursuivre."
+ },
+ {
+  "idx": 1590,
+  "key": "Dialog.Text_138",
+  "en": "Let all join in prayer.",
+  "fr": "Les laisser se joindre à la prière."
+ },
+ {
+  "idx": 1591,
+  "key": "Dialog.Text_143",
+  "en": "Prepare to make a sacrifice.",
+  "fr": "Vous préparer à pratiquer un sacrifice."
+ },
+ {
+  "idx": 1592,
+  "key": "Dialog.Text_139",
+  "en": "Let all form a circle.",
+  "fr": "Les laisser former un cercle."
+ },
+ {
+  "idx": 1593,
+  "key": "Dialog.Text_144",
+  "en": "You are ready. Break the curse.",
+  "fr": "Tout est prêt. Briser la malédiction."
+ },
+ {
+  "idx": 1594,
+  "key": "finale.W.Ritual.3.othercharm",
+  "en": "Not a charm of yarn and twigs like the ones that men once crafted to adorn the Stones, but a charm nonetheless. You place it in the Circle for the old gods to see.",
+  "fr": "Ce n'est pas un charme composé de brindilles et de fils tels que les hommes en fabriquaient autrefois pour décorer les Pierres, mais cela n'en reste pas moins un charme. Vous le placez dans le Cercle de façon à ce qu'il soit visible des anciens dieux."
+ },
+ {
+  "idx": 1595,
+  "key": "Dialog.Text_150",
+  "en": "Guide the power to the wolf.",
+  "fr": "Guider le pouvoir vers le loup."
+ },
+ {
+  "idx": 1596,
+  "key": "Dialog.Text_145",
+  "en": "You are ready. Break the curse.",
+  "fr": "Tout est prêt. Briser la malédiction."
+ },
+ {
+  "idx": 1597,
+  "key": "Dialog.Text_200",
+  "en": "Calm him down.",
+  "fr": "Le calmer."
+ },
+ {
+  "idx": 1598,
+  "key": "Dialog.Text_146",
+  "en": "The Stones demand a sacrifice.",
+  "fr": "Les Pierres exigent un sacrifice."
+ },
+ {
+  "idx": 1599,
+  "key": "Dialog.Text_151",
+  "en": "Guide the power to the man.",
+  "fr": "Guider le pouvoir vers l'homme."
+ },
+ {
+  "idx": 1600,
+  "key": "Dialog.Text_201",
+  "en": "Take a closer look. Something is wrong.",
+  "fr": "Regarder de plus près. Quelque chose ne va pas."
+ },
+ {
+  "idx": 1601,
+  "key": "Dialog.Text_147",
+  "en": "Restore the old carvings.",
+  "fr": "Restaurer les anciennes gravures."
+ },
+ {
+  "idx": 1602,
+  "key": "Dialog.Text_202",
+  "en": "Decipher the notes you found.",
+  "fr": "Déchiffrer les notes que vous avez trouvées."
+ },
+ {
+  "idx": 1603,
+  "key": "Dialog.Text_152",
+  "en": "Scream his name.",
+  "fr": "Hurler son nom."
+ },
+ {
+  "idx": 1604,
+  "key": "Dialog.Text_148",
+  "en": "Use a talisman to commune with the old powers.",
+  "fr": "Utiliser un talisman pour communier avec les anciens dieux."
+ },
+ {
+  "idx": 1605,
+  "key": "Dialog.Text_153",
+  "en": "Whisper his name.",
+  "fr": "Murmurer son nom."
+ },
+ {
+  "idx": 1606,
+  "key": "Dialog.Text_203",
+  "en": "Tell him of the Beast.",
+  "fr": "Lui parler de la Bête."
+ },
+ {
+  "idx": 1607,
+  "key": "Dialog.Text_204",
+  "en": "n recruit",
+  "fr": "n recruit"
+ },
+ {
+  "idx": 1608,
+  "key": "Dialog.Text_149",
+  "en": "Speak the words of an old prayer.",
+  "fr": "Réciter une ancienne prière."
+ },
+ {
+  "idx": 1609,
+  "key": "Dialog.Text_154",
+  "en": "Speak to the man inside. He must take control.",
+  "fr": "Parler à l'homme dans la Bête. Il faut qu'il prenne le contrôle !"
+ },
+ {
+  "idx": 1610,
+  "key": "Dialog.Text_205",
+  "en": "w ritual",
+  "fr": "w ritual"
+ },
+ {
+  "idx": 1611,
+  "key": "Dialog.Text_155",
+  "en": "You can do nothing more. Surrender yourself to the Beast.",
+  "fr": "Il n'y a plus rien à faire. Vous soumettre à la Bête."
+ },
+ {
+  "idx": 1612,
+  "key": "Dialog.Text_160",
+  "en": "Ask the Fortuneteller about the Clever Girl.",
+  "fr": "Interroger la diseuse de bonne aventure sur la fille futée."
+ },
+ {
+  "idx": 1613,
+  "key": "Dialog.Text_210",
+  "en": "Ask what troubles him.",
+  "fr": "Lui demander ce qui le trouble."
+ },
+ {
+  "idx": 1614,
+  "key": "Dialog.Text_161",
+  "en": "Let the Fortuneteller divine your fate for 1 [[i:coin]].",
+  "fr": "Laisser la diseuse de bonne aventure prédire votre destin pour 1 [[i:coin]]."
+ },
+ {
+  "idx": 1615,
+  "key": "Dialog.Text_206",
+  "en": "n silver",
+  "fr": "n silver"
+ },
+ {
+  "idx": 1616,
+  "key": "Dialog.Text_156",
+  "en": "Open the door.",
+  "fr": "Ouvrir la porte."
+ },
+ {
+  "idx": 1617,
+  "key": "Dialog.Text_157",
+  "en": "Search the house.",
+  "fr": "Fouiller la maison."
+ },
+ {
+  "idx": 1618,
+  "key": "Dialog.Text_162",
+  "en": "Ask the Fortuneteller about your destiny.",
+  "fr": "Interroger la diseuse de bonne aventure sur votre destinée."
+ },
+ {
+  "idx": 1619,
+  "key": "Dialog.Text_207",
+  "en": "w recruit",
+  "fr": "w recruit"
+ },
+ {
+  "idx": 1620,
+  "key": "Dialog.Text_163",
+  "en": "Ask the Fortuneteller about an item.",
+  "fr": "Interroger la diseuse de bonne aventure sur un objet."
+ },
+ {
+  "idx": 1621,
+  "key": "Dialog.Text_158",
+  "en": "Look around outside.",
+  "fr": "Regarder les alentours depuis l'extérieur."
+ },
+ {
+  "idx": 1622,
+  "key": "Dialog.Text_208",
+  "en": "h silver",
+  "fr": "h silver"
+ },
+ {
+  "idx": 1623,
+  "key": "Dialog.Text_209",
+  "en": "h ritual",
+  "fr": "h ritual"
+ },
+ {
+  "idx": 1624,
+  "key": "Dialog.Text_164",
+  "en": "Let the Romani purify a ritual item.",
+  "fr": "Laisser les Tziganes purifier un objet de rituel."
+ },
+ {
+  "idx": 1625,
+  "key": "Dialog.Text_165",
+  "en": "Sell a ritual item to the Romani.",
+  "fr": "Vendre un objet de rituel aux Tziganes."
+ },
+ {
+  "idx": 1626,
+  "key": "Dialog.Text_170",
+  "en": "Ask the Poor Farmer about an item.",
+  "fr": "Interroger le pauvre fermier sur un objet."
+ },
+ {
+  "idx": 1627,
+  "key": "Action.DisplayText.CustomButton2Text_1",
+  "en": "Take the chalice, but leave an offering in return. (2 [[i:coin]].)",
+  "fr": "Prendre le calice, mais laisser une offrande en échange. (2 [[i:coin]].)"
+ },
+ {
+  "idx": 1628,
+  "key": "Dialog.Text_166",
+  "en": "Speak in defense of the Priest.",
+  "fr": "Prendre la défense du prêtre."
+ },
+ {
+  "idx": 1629,
+  "key": "Dialog.Text_171",
+  "en": "See what he has to sell.",
+  "fr": "Regarder ce qu'il a à vendre."
+ }
+]

@@ -1,0 +1,392 @@
+[
+ {
+  "idx": 1279,
+  "key": "finale.H.Silver.6.end",
+  "en": "There's no time to enjoy your victory. Not yet. As the mob closes in, you drag the already shifting body, first through the village, then the snowy plains. Using all your craft, you mask your tracks and lose the pursuers… As the dawn catches you finishing your morbid task, you and the Sorceress look at each other and share a morbid laugh.",
+  "fr": "L'heure n'est pas encore venue de vous réjouir de votre victoire. Pas encore. Alors que la foule se rapproche, vous tirez le corps qui se transforme déjà, dans un premier temps à travers le village, puis dans les plaines enneigées. Grâce à vos compétences, vous dissimulez vos traces et réussissez à semer vos poursuivants… Lorsque l'aube vous surprend, en train d'achever cette tâche morbide, l'ensorceleuse et vous vous esclaffez d'un rire sinistre."
+ },
+ {
+  "idx": 1280,
+  "key": "Action.SetPoIDialogDescription.Description_45",
+  "en": "There are no more wolves here. The place stinks of death.",
+  "fr": "Il n'y a plus de loups ici. L'endroit empeste la mort."
+ },
+ {
+  "idx": 1281,
+  "key": "Action.SetPoIDialogDescription.Description_46",
+  "en": "There are no more wolves here. The place stinks of death.",
+  "fr": "Il n'y a plus de loups ici. L'endroit empeste la mort."
+ },
+ {
+  "idx": 1282,
+  "key": "Action.SetPoIDialogDescription.Description_47",
+  "en": "The Old Pathfinder is preparing for the hunt, but he's still willing to trade.",
+  "fr": "Le vieil explorateur se prépare pour la traque, mais il accepte toujours de commercer."
+ },
+ {
+  "idx": 1283,
+  "key": "Action.SetPoIDialogDescription.Description_48",
+  "en": "Was this an animal or a man? You can't be certain. Scraps of flesh and a pool of blood are all that remain.",
+  "fr": "Était-ce un animal ou un homme ? Vous ne sauriez dire. Il n'en reste que des lambeaux de chair et une mare de sang."
+ },
+ {
+  "idx": 1284,
+  "key": "finale.N.Silver.1.silver",
+  "en": "Pure silver, shaped, sharpened, and now blessed. You are more than ready.",
+  "fr": "De l'argent pur, modelé, aiguisé et maintenant béni. Vous êtes plus que prêt."
+ },
+ {
+  "idx": 1285,
+  "key": "poi.church.desc.inner.preattack",
+  "en": "The Church gathers the faithful every day since the Beast attacked. Some see the Beast as a divine punishment; most believe it can't step onto sacred ground.",
+  "fr": "L'église rassemble chaque jour les fidèles depuis le jour où la Bête a attaqué. Certains la voient comme un châtiment divin ; la plupart sont convaincus qu'elle ne peut pas fouler un sol sacré."
+ },
+ {
+  "idx": 1286,
+  "key": "finale.W.Ritual.4.hunt.no",
+  "en": "Expertly guided, the power finds the Beast roaming the woods.",
+  "fr": "Guidé avec assurance, le pouvoir débusque la Bête qui parcourt les bois."
+ },
+ {
+  "idx": 1287,
+  "key": "finale.H.ritual.6.nodoubts",
+  "en": "You meet its eyes with defiance. It will see no regret in you. It turns and disappears into the deep forest. \n\nYou will never see it again.",
+  "fr": "Vous lui adressez un regard de défi. Elle n'y trouvera pas la moindre trace de regret. Elle fait demi-tour et disparaît dans la forêt profonde.\n\nVous ne la reverrez jamais."
+ },
+ {
+  "idx": 1288,
+  "key": "poi.abandoned.door.pick",
+  "en": "You make short work of the lock.",
+  "fr": "Vous vous défaites rapidement de la serrure."
+ },
+ {
+  "idx": 1290,
+  "key": "finale.W.Ritual.2.restore.fail",
+  "en": "You work your fingers bloody on the icy stone. With your own blood, you trace the old sigils. This is not the sacrifice you were expected to make.",
+  "fr": "Vous œuvrez sur les pierres gelées de vos doigts ensanglantés. C'est avec votre sang que vous tracez les anciens sceaux. Ce n'est pas le sacrifice que vous vous attendiez à effectuer."
+ },
+ {
+  "idx": 1291,
+  "key": "finale.N.Silver.3.bait",
+  "en": "What better bait than you, eagerly awaiting the predator's arrival?",
+  "fr": "Quel meilleur appât que vous, qui attendez impatiemment l'arrivée du prédateur ?"
+ },
+ {
+  "idx": 1292,
+  "key": "Action.DisplaySkillTest.Text_1",
+  "en": "Wait for the right moment.",
+  "fr": "Attendre le bon moment."
+ },
+ {
+  "idx": 1293,
+  "key": "Action.DisplaySkillTest.Text_2",
+  "en": "You will have to convince him to accept this lesser horse.",
+  "fr": "Vous allez devoir le convaincre d'accepter ce cheval plus faible."
+ },
+ {
+  "idx": 1294,
+  "key": "finale.H.Ritual.3.correct",
+  "en": "The cursed soul hears its call, silencing what remains of the human mind.",
+  "fr": "L'âme maudite entend son appel, réduisant au silence ce qui reste de l'esprit humain."
+ },
+ {
+  "idx": 1295,
+  "key": "Action.DisplaySkillTest.Text_3",
+  "en": "Throw the rope.",
+  "fr": "Lancer la corde."
+ },
+ {
+  "idx": 1296,
+  "key": "Action.DisplaySkillTest.Text_4",
+  "en": "You've prepared well. The silver shines brightly. Strike!",
+  "fr": "Votre préparation est idéale. L'argent brille de mille feux. Frapper !"
+ },
+ {
+  "idx": 1297,
+  "key": "Action.DisplaySkillTest.Text_5",
+  "en": "It seems you'll need to convince him your trophy is sufficient.",
+  "fr": "Il va falloir le convaincre que votre trophée suffit..."
+ },
+ {
+  "idx": 1298,
+  "key": "Action.DisplaySkillTest.Text_6",
+  "en": "The silver shines bright in the moonlight. It's time to put your blade to the test.",
+  "fr": "L'argent brille de mille feux dans la lumière de la lune. Il est temps de tester votre lame."
+ },
+ {
+  "idx": 1299,
+  "key": "finale.H.Silver.3.desc.mob",
+  "en": "Firelight illuminates the Church steeple. Voices echo among the buildings. You must be careful.",
+  "fr": "La lumière des flammes illumine le clocher de l'église. Des voix résonnent dans les bâtiments. Vous devez faire preuve de prudence."
+ },
+ {
+  "idx": 1300,
+  "key": "Action.DisplaySkillTest.Text_7",
+  "en": "Let the silver prove its worth.",
+  "fr": "Laisser l'argent prouver sa valeur."
+ },
+ {
+  "idx": 1301,
+  "key": "Action.DisplaySkillTest.Text_8",
+  "en": "Defend yourself!",
+  "fr": "Vous défendre !"
+ },
+ {
+  "idx": 1302,
+  "key": "Action.DisplaySkillTest.Text_9",
+  "en": "Attack!",
+  "fr": "Attaquez !"
+ },
+ {
+  "idx": 1303,
+  "key": "finale.H.Ritual.4.win",
+  "en": "Like a great wind, the wave of power rustles the dead branches, lashes out, seeks its cursed victim.",
+  "fr": "À la manière d'une forte rafale de vent, la vague de pouvoir bruisse dans les branches mortes, se déchaîne et cherche sa victime maudite."
+ },
+ {
+  "idx": 1304,
+  "key": "finale.W.Ritual.5.hunt",
+  "en": "Elsewhere, the Beast, bloody and hunted, turns toward the Stones and starts running as fast as its cursed form allows.",
+  "fr": "Ailleurs, la Bête traquée et sanguinolente se tourne en direction des Pierres et se met à courir aussi vite que sa forme maudite le lui permet."
+ },
+ {
+  "idx": 1305,
+  "key": "finale.N.Recruit.6.notover",
+  "en": "But it is not over yet! Dying, the monster lashes out again, sending the poor man flying in a shower of blood. The spear falls onto the snow. You react immediately, grabbing the discarded weapon and pinning the creature to the ground. With its last breath, it is over. There are no cheers.",
+  "fr": "Mais ce n'est pas encore terminé ! Mourant, le monstre se déchaîne une nouvelle fois, envoyant le pauvre homme voler dans une douche de sang. La lance tombe dans la neige. Vous réagissez immédiatement, saisissant l'arme abandonnée et la plantant dans la créature au sol. Laissant échapper un ultime souffle, elle s'éteint. Personne n'applaudit ou ne crie de joie."
+ },
+ {
+  "idx": 1306,
+  "key": "poi.lair.improvise",
+  "en": "Knowing you don't have much time, you work quickly. Using branches and snow, you mask a natural pit you found nearby.",
+  "fr": "Le temps vous manquant, vous œuvrez au plus vite. Vous servant de branches et de neige, vous dissimulez une fosse naturelle située à proximité."
+ },
+ {
+  "idx": 1307,
+  "key": "finale.W.recruit.2.king",
+  "en": "The Romani King enters the Circle, a man from other lands.",
+  "fr": "Le Roi tzigane, originaire d'autres terres, entre dans le Cercle."
+ },
+ {
+  "idx": 1309,
+  "key": "poi.lair.nobait",
+  "en": "With no proper bait prepared, you decide to put yourself in peril. The wolves notice. They come.",
+  "fr": "Comme vous n'avez pas d'appât, vous décidez de vous placer vous-même en danger. Les loups vous remarquent. Ils approchent."
+ },
+ {
+  "idx": 1310,
+  "key": "finale.N.Recruit.6.standback",
+  "en": "You stand back, passing your weapon to the boldest of the militia.",
+  "fr": "Vous reculez et passez l'arme au plus hardi de la milice."
+ },
+ {
+  "idx": 1311,
+  "key": "finale.W.Ritual.4.item.fail",
+  "en": "No. Not this, not like that. With no physical link, you must strain your mind. It takes time and pain.",
+  "fr": "Non. Pas ça, pas comme ça. Sans aucun lien physique, vous devez contraindre votre esprit. C'est long et douloureux."
+ },
+ {
+  "idx": 1312,
+  "key": "finale.H.Ritual.4.talisman",
+  "en": "A talisman of protection, spent to fuel the curse.",
+  "fr": "Un talisman de protection, utilisé pour alimenter la malédiction."
+ },
+ {
+  "idx": 1313,
+  "key": "finale.W.recruit.6.forgiveness",
+  "en": "For the final time, forgiveness is granted.",
+  "fr": "Pour la dernière fois, le pardon est accordé."
+ },
+ {
+  "idx": 1314,
+  "key": "poi.devil.card",
+  "en": "\"In return, I will only require a card that holds your fate!\" What could he mean? A card? Like the ones the Fortuneteller uses?",
+  "fr": "« En retour, je n'aurai besoin que d'une carte renfermant votre destin ! » Qu'est-ce que cela peut signifier ? Une carte ? Comme celles dont se sert la diseuse de bonne aventure ?"
+ },
+ {
+  "idx": 1315,
+  "key": "finale.H.Silver.6.joy",
+  "en": "He was a monster even in his human form. You take his life with great pleasure, and as silver is painted with blood for the last time, you feel that justice has been served.",
+  "fr": "C'était un monstre même sous sa forme humaine. C'est avec délectation que vous lui ôtez la vie, et lorsque le sang coule sur l'argent pour la dernière fois, vous avez le sentiment que justice a été rendue."
+ },
+ {
+  "idx": 1316,
+  "key": "hint.notdestiny",
+  "en": "Ask about DESTINY.",
+  "fr": "Posez des questions sur votre DESTINÉE."
+ },
+ {
+  "idx": 1317,
+  "key": "finale.H.ritual.6.wolf",
+  "en": "A great gray wolf enters the glade.",
+  "fr": "Un grand loup gris entre dans la clairière."
+ },
+ {
+  "idx": 1318,
+  "key": "finale.N.Recruit.6.priest",
+  "en": "The Priest approaches the Beast, raising the spear.",
+  "fr": "La prêtre approche de la Bête, levant la lance."
+ },
+ {
+  "idx": 1319,
+  "key": "poi.woods.hunterknows",
+  "en": "It's clearly not yet the time when you meet her again.",
+  "fr": "Il est clair que l'heure de vos retrouvailles n'est pas encore venue."
+ },
+ {
+  "idx": 1320,
+  "key": "poi.abandoned.outside.fail",
+  "en": "You find no other way in. There's only darkness behind the dirty windows. Nothing of interest draws your attention.",
+  "fr": "Vous ne trouvez pas d'autre chemin. L'obscurité règne en maître derrière les fenêtres sales. Rien d'intéressant n'attire votre attention."
+ },
+ {
+  "idx": 1321,
+  "key": "finale.W.Ritual.1.mind",
+  "en": "Every ritual requires preparations, and in this case, it is your mind that must be prepared.",
+  "fr": "Tout rituel nécessite des préparatifs, et ici, c'est votre esprit qui doit être préparé."
+ },
+ {
+  "idx": 1322,
+  "key": "finale.N.Silver.2.seekambush",
+  "en": "Under the stares of the curious townsfolk, you seek a location for an ambush. \"What if it doesn't come?\" someone whispers. Others laugh, but their mockery is cut short.",
+  "fr": "Sous le regard curieux de citadins, vous cherchez à déterminer l'endroit où se tiendra l'embuscade. « Et si elle ne vient pas ? » chuchote quelqu'un. D'autres rient, mais leur moment de raillerie n'est que de courte durée."
+ },
+ {
+  "idx": 1323,
+  "key": "PoI.Name_1",
+  "en": ".SOLO MANAGER",
+  "fr": ".SOLO MANAGER"
+ },
+ {
+  "idx": 1324,
+  "key": "finale.W.recruit.4.nothing",
+  "en": "You have nothing to give. Your prayer, hardly audible in the rising chaos and discord, feels as if every word was a heavy burden to carry. As if you were forced to move the Standing Stones by hand. Still, you persevere.",
+  "fr": "Vous n'avez rien à offrir. Votre prière, à peine perceptible dans le chaos et le trouble qui s'intensifient, vous pèse à chaque mot prononcé. Comme si vous deviez déplacer les Pierres dressées de vos mains. Mais cela ne vous empêche pas de poursuivre."
+ },
+ {
+  "idx": 1325,
+  "key": "finale.H.Ritual.3.bodywarning",
+  "en": "As long as the body remembers, the soul can yet awake. Your work is not done.",
+  "fr": "Tant que le corps se souvient, l'âme peut se réveiller. Votre travail n'est pas encore achevé."
+ },
+ {
+  "idx": 1326,
+  "key": "PoI.Name_2",
+  "en": ".ASK ABOUT",
+  "fr": ".ASK ABOUT"
+ },
+ {
+  "idx": 1327,
+  "key": "PoI.Name_3",
+  "en": "Ruined Abbey",
+  "fr": "Abbaye en ruine"
+ },
+ {
+  "idx": 1328,
+  "key": "PoI.Name_4",
+  "en": "Mausoleum",
+  "fr": "Mausolée"
+ },
+ {
+  "idx": 1329,
+  "key": "PoI.Name_5",
+  "en": "Holy Spring",
+  "fr": "Source sacrée"
+ },
+ {
+  "idx": 1330,
+  "key": "poi.devil.charm",
+  "en": "The Plowman shrieks, a piercing inhuman sound, and runs, moving in strange inhuman leaps, quickly disappearing from sight. Where he was, a few rats remain, but they, too, scatter. The grisly trophy he was holding lies in the snow. You shudder as you touch it.",
+  "fr": "La laboureur hurle, d'un son aigü absolument inhumain, puis se met à courir par des bonds étranges où vous ne reconnaissez pas non plus la moindre trace d'humanité, avant de disparaître rapidement de votre vue. Il ne reste que quelques rats à l'endroit où il se trouvait, qui s'éparpillent eux aussi. La macabre trophée qu'il tenait est tombé dans la neige. Vous frissonnez en vous en approchant."
+ },
+ {
+  "idx": 1331,
+  "key": "PoI.Name_6",
+  "en": "Horse in Peril",
+  "fr": "Cheval en péril"
+ },
+ {
+  "idx": 1332,
+  "key": "PoI.Name_7",
+  "en": "Farmhouse",
+  "fr": "Ferme"
+ },
+ {
+  "idx": 1333,
+  "key": "PoI.Name_8",
+  "en": "Strange Plowman",
+  "fr": "Laboureur étrange"
+ },
+ {
+  "idx": 1334,
+  "key": "PoI.Name_9",
+  "en": "Stable",
+  "fr": "Étable"
+ },
+ {
+  "idx": 1344,
+  "key": "finale.W.Ritual.3.common",
+  "en": "It was once a common skill, crafting charms of twigs and yarn. A simple form of worship it was, and in the days past, the Stones were adorned with many such gifts.",
+  "fr": "Il était autrefois fréquent de fabriquer des charmes à partir de brindilles et de fils. C'était une forme de vénération parmi les plus simples, et en ces temps-là, les Pierres étaient ornées de très nombreuses offrandes de ce genre."
+ },
+ {
+  "idx": 1345,
+  "key": "finale.H.Silver.2.inhales",
+  "en": "She inhales the smoke, whispering her spells, searching. \"It's headed for the town!\" Her eyes snap open, and you both run where the spell has guided you.",
+  "fr": "Elle inhale la fumée, murmurant son sort et cherchant. « Elle s'est dirigée vers la ville ! » Ses yeux s'ouvrent d'un coup et vous vous dirigez ensemble dans la direction indiquée par le sortilège."
+ },
+ {
+  "idx": 1346,
+  "key": "poi.church.desc.inner.priest",
+  "en": "The Priest approaches you as you enter. He seems distracted.",
+  "fr": "Le prêtre approche au moment où vous entrez. Il semble distrait."
+ },
+ {
+  "idx": 1347,
+  "key": "finale.W.Ritual.3.quickly",
+  "en": "Now, working quickly, you weave one more and place it in the Circle for the old gods to see.",
+  "fr": "Œuvrant rapidement, vous en tissez un autre et le placez dans le Cercle à la vue des anciens dieux."
+ },
+ {
+  "idx": 1348,
+  "key": "finale.W.recruit.2.pathfinder",
+  "en": "The Pathfinder enters the Circle, one who lives apart from others and yet is known to all.",
+  "fr": "L'éclaireur, lui qui vit en marge des autres mais que tout le monde connait, entre dans le Cercle."
+ },
+ {
+  "idx": 1350,
+  "key": "finale.W.recruit.1.fear",
+  "en": "They whisper to each other, unsure where you are leading them and what your intention might be. But despite this uncertainty, they've chosen to trust you.",
+  "fr": "Ils chuchotent, ne sachant pas où vous les menez ni quelles sont au juste vos intentions. Mais malgré ce doute, ils ont choisi de vous faire confiance."
+ },
+ {
+  "idx": 1351,
+  "key": "poi.spring.desc.body.no",
+  "en": "The boy's body is no longer here; only the mask remains.",
+  "fr": "Le corps du garçon n'est plus ici ; il ne reste que la masque."
+ },
+ {
+  "idx": 1352,
+  "key": "poi.fortuneteller.priest.win",
+  "en": "The Fortuneteller laughs. \"I had hoped he would gather enough courage to come here himself, instead of sending messengers, but it is what it is. If you can convince him that he can ask his questions safely, I will welcome him.\"",
+  "fr": "La diseuse de bonne aventure se met à rire. « J'aurais espéré qu'il trouve le courage nécessaire pour venir de lui-même au lieu d'envoyer des messagers, mais bon, c'est ainsi. Si vous parvenez à le convaincre qu'il pourra poser ses questions en toute sécurité, je le recevrai. »"
+ },
+ {
+  "idx": 1353,
+  "key": "gain.dice.all",
+  "en": "[tech]Refresh all your [[i:effort_die]].[/tech]",
+  "fr": "[tech]Régénérez tous vos [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 1354,
+  "key": "solo.reminder.H",
+  "en": "You fear you have but a few days until the Beast attacks the one who brought this fate upon it: your Mistress. You must finish it fast.",
+  "fr": "Vous craignez de n'avoir plus que quelques jours avant que la Bête attaque celle qui est la cause de son destin : votre patronne. Vous devez en finir rapidement."
+ },
+ {
+  "idx": 1355,
+  "key": "finale.W.recruit.5.confused.circle",
+  "en": "Everyone joins hands as you guide them to form a perfect circle, mirroring the Stones. One voice leads all in the final words of forgiveness.",
+  "fr": "Tout le monde se donne la main alors que vous les aidez à former un cercle parfait, reflet des Pierres. Une unique voix les guide pour ces dernières paroles de pardon."
+ }
+]

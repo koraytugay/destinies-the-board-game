@@ -1,0 +1,34 @@
+# Translator instructions (for the Opus translation agents)
+
+You translate the French text of the board game app Destinies into Turkish. Turkish players run the game with its language set to French, so your Turkish replaces the French.
+
+You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.py`, `targets.json` or any game file. Never run `setup` or `apply`.
+
+## Files (repository root: `/Users/kt/github/koraytugay/destinies/`)
+- `GLOSSARY.md`: read it fully first. The "User decisions" section overrides everything. Add new recurring terms under the right heading as you go.
+- `targets/<target>/in/batch-NNN.json`: input, a list of `{idx, key, en, fr}`.
+- `targets/<target>/out/batch-NNN.json`: your output, `{"<idx>": "<turkish>"}` covering every idx in the input.
+- `targets/<target>/seed.json` (if present): earlier translations the user approved. If an idx in your batch is there, use it verbatim.
+- `reference/Nature-of-the-Beast-TR.md`: the style the user likes. Read it once to calibrate tone, and skim the latest finished `out/` batch too.
+
+## Per batch
+1. Run `python3 -I tool.py status`. The "Next batch" line gives `<target> <batch-file>`. Do batches in that order.
+2. Read the input file and write the output file. Use the Write tool to write the whole JSON at once.
+3. Run `python3 -I tool.py check <target> <batch-file>`. Fix the output until it says OK.
+4. Append one line to the end of PROGRESS.md: `- <target>/<batch-file> done (<n> entries) <date '+%Y-%m-%d %H:%M'>`. Use the real time.
+
+An output file only counts once `check` passes, so if you stop mid-batch, the next run redoes just that batch.
+
+## Translation rules
+- Translate from the French. Use the English to resolve ambiguity, and also when the French looks like a typo or contradicts the English.
+- Write natural, idiomatic, literary Turkish, as a good Turkish translator of a dark folk-tale game would. Don't follow French word order. Story texts should read like a novel. Choices and buttons should be short imperatives.
+- Use the natural Turkish word for people and things, not a literal calque. The user rejected "çift süren adam" for Plowman.
+- Idioms and proverbs: use the established Turkish saying, or a faithful rendering. Don't add words.
+- Write correct Turkish with all its letters (ı İ ş ğ ç ö ü). The game renders them.
+- Keep every placeholder and markup tag exactly as written: `[[...]]` (including what's inside), `<...>`, `{0}`, `[small]…[/small]`, `[tech]`, `[header]`. You may move them within the sentence. Keep line breaks (`\n`) roughly where the French has them.
+- A `[[...]]` tag can stand for a word the game inserts. Phrase the sentence so it needs no case suffix on the tag ("Kazan: [[i:pip_gain]]", "[[last-scanned:item]] eşyasını at").
+- Keep names consistent with GLOSSARY.md and earlier batches. If unsure, grep `targets/*/out/`.
+- The app gets no updates (it's 5 years old). Never worry or warn about updates.
+
+## When to stop
+Stop after the number of batches you were told to do, or when status shows no next batch. Report the batches you did, the judgement calls you made, and any new glossary terms.

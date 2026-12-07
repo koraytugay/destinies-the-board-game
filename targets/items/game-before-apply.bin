@@ -1,0 +1,2527 @@
+
+�
+DB.Item.InGameName_60�
+
+frKürek
+	
+ja鋤
+
+ukЛопата
+
+pt_BRPá
+
+deSchaufel
+
+zh_Hant鋤頭
+
+plSzpadel
+
+huÁsó
+
+itVanga
+
+csRýč
+	
+ko삽
+
+enSpade
+
+roLopată
+
+
+esPala
+
+ruЛопата
+�
+DB.Item.InGameName_55�
+
+frKalkan
+	
+ja盾
+
+ukЩит
+
+pt_BREscudo
+
+deSchild
+
+plTarcza
+
+zh_Hant盾牌
+
+huPajzs
+
+itScudo
+
+csŠtít
+
+ko방패
+
+enShield
+
+
+roScut
+
+esEscudo
+
+ruЩит
+�
+DB.Item.InGameName_61�
+
+frAygir
+
+ja駿馬
+
+ukЖеребець
+
+pt_BR	Garanhão
+
+deHengst
+
+plRumak
+
+zh_Hant種馬
+
+huCsődör
+
+itStallone
+
+csHřebec
+
+ko종마
+
+enStallion
+
+roArmăsar
+
+esSemental
+
+ruЖеребец
+�
+DB.Item.InGameName_56�
+
+frMühür Yüzügü
+
+ja印章付き指輪
+*
+uk$Перстень з печаткою
+
+pt_BRAnel de Sinete
+
+de
+Siegelring
+
+plSygnet
+
+zh_Hant印章戒指
+
+huPecsétgyűrű
+
+itAnello con Sigillo
+
+csPečetní prsten
+
+ko인장 반지
+
+enSignet Ring
+
+roInel cu sigiliu
+
+esAnillo con Sello
+(
+ru"Перстень с печатью
+�
+DB.Item.InGameName_57�
+
+frGümüs Hançer
+
+ja銀のダガー
+#
+ukСрібний кинджал
+
+pt_BRAdaga de Prata
+
+deSilberdolch
+
+plSrebrny sztylet
+
+zh_Hant	銀匕首
+
+huEzüst tőr
+
+itPugnale d'Argento
+
+csStříbrná dýka
+
+ko은제 단검
+
+enSilver Dagger
+
+roPumnal de Argint
+
+esDaga de Plata
+'
+ru!Серебряный кинжал
+�
+DB.Item.InGameName_62�
+
+frTas Put
+
+ja石の偶像
+ 
+ukКам’яний ідол
+
+pt_BRÍdolo de Pedra
+
+deSteingötze
+
+plKamienny bożek
+
+zh_Hant石像
+
+huKőbálvány
+
+itIdolo di Pietra
+
+csKamenná soška
+
+ko
+돌 우상
+
+en
+Stone Idol
+
+roIdol de piatră
+
+esÍdolo de Piedra
+
+ruКаменный идол
+�
+DB.Item.InGameName_58�
+
+frGümüs Mizrak
+
+ja	銀の槍
+
+ukСрібний спис
+
+pt_BRLança de Prata
+
+deSilberspeer
+
+plSrebrna włócznia
+
+zh_Hant銀槍
+
+huEzüst lándzsa
+
+itLancia d'Argento
+
+csStříbrné kopí
+
+ko
+은제 창
+
+enSilver Spear
+
+roLance de Argint
+
+esLanza de Plata
+%
+ruСеребряное копьё
+�
+DB.Item.InGameName_63�
+
+frKiliç
+	
+ja剣
+
+ukМеч
+
+pt_BREspada
+
+deSchwert
+
+plMiecz
+
+zh_Hant劍
+
+
+huKard
+
+itSpada
+
+
+csMeč
+
+ko장검
+
+enSword
+
+roSabie
+
+esEspada
+
+ruМеч
+�
+DB.Item.InGameName_59�
+
+frAziz Kafatasi
+
+ja聖者の頭蓋骨
+
+ukЧереп святого
+
+pt_BRCrânio do Santo
+
+deSchädel eines Heiligen
+
+plCzaszka świętego
+
+zh_Hant聖人之骷髏
+
+huA szent koponyája
+
+itTeschio del Santo
+
+csLebka svatého
+
+ko성자의 해골
+
+enSkull of Saint
+
+roCraniul Sfântului
+
+esCráneo de Santo
+
+ruЧереп святого
+�
+DB.Item.InGameName_64�
+
+frTilsim
+
+jaタリスマン
+
+ukТалісман
+
+pt_BRTalismã
+
+deTalisman
+
+plTalizman
+
+zh_Hant	幸運符
+
+hu	Talizmán
+
+it	Talismano
+
+csTalisman
+
+ko탈리스만
+
+enTalisman
+
+roTalisman
+
+es	Talismán
+
+ruТалисман
+�
+DB.Item.InGameName_70�
+
+frTarot Karti: Dünya
+%
+jaタロットカード： 世界
+#
+ukКарта таро: Світ
+
+pt_BRCarta de Tarô: Mundo
+
+deTarotkarte: Die Welt
+
+plKarta tarota: Świat
+
+zh_Hant塔羅牌：世界
+
+huTarot kártya: A világ
+
+itTarocco: Mondo
+
+csTarotová karta: svět
+
+ko타로 카드: 세계
+
+enTarot Card: World
+
+roCarte de Tarot: Lumea
+
+esEl Mundo
+!
+ruКарта Таро: Мир
+�
+DB.Item.InGameName_65�
+
+frTarot Karti: Ölüm
+%
+jaタロットカード： 死神
+'
+uk!Карта таро: Смерть
+ 
+pt_BRCarta de Tarô: A Morte
+
+deTarotkarte: Der Tod
+
+plKarta tarota: Śmierć
+
+zh_Hant塔羅牌：死亡
+
+huTarot kártya: A halál
+
+itTarocco: Morte
+
+csTarotová karta: smrt
+
+ko타로 카드: 죽음
+
+enTarot Card: Death
+
+roCarte de Tarot: Moartea
+
+es	La Muerte
+'
+ru!Карта Таро: Смерть
+�
+DB.Item.InGameName_71�
+
+frAlet Çantasi
+
+ja	工具箱
+
+ukІнструменти
+
+pt_BRCaixa de Ferramentas
+
+deWerkzeugkiste
+
+pl
+Narzędzia
+
+zh_Hant	工具箱
+
+huSzerszámosláda
+
+itCassetta degli Attrezzi
+
+cs	Nářadí
+
+ko공구상자
+
+enToolbox
+
+roCutie de unelte
+
+es	Utillajes
+,
+ru&Ящик с инструментами
+�
+DB.Item.InGameName_66�
+
+frTarot Karti: Deli
+%
+jaタロットカード： 愚者
+'
+uk!Карта таро: Дурень
+
+pt_BRCarta de Tarô: Tolo
+
+deTarotkarte: Der Narr
+
+plKarta tarota: Głupiec
+
+zh_Hant塔羅牌：愚者
+
+huTarot kártya: A bolond
+
+itTarocco: Buffone
+
+csTarotová karta: blázen
+
+ko타로 카드: 광대
+
+enTarot Card: Fool
+
+roCarte de Tarot: Nebunul
+
+esEl Loco
+!
+ruКарта Таро: Шут
+�
+DB.Item.InGameName_72�
+
+frMesale
+
+ja	トーチ
+
+ukСмолоскип
+
+pt_BRTocha
+
+deFackel
+
+pl	Pochodnia
+
+zh_Hant火炬
+
+huFáklya
+
+itTorcia
+
+cs	Pochodeň
+
+ko횃불
+
+enTorch
+
+roTorță
+
+esAntorcha
+
+ru
+Факел
+�
+DB.Item.InGameName_67�
+
+frTarot Karti: Yargi
+%
+jaタロットカード： 審判
+2
+uk,Карта таро: Страшний Суд
+#
+pt_BRCarta de Tarô: Julgamento
+
+deTarotkarte: Das Gericht
+
+zh_Hant塔羅牌：審判
+#
+plKarta tarota: Sąd ostateczny
+ 
+huTarot kártya: Az ítélet
+
+itTarocco: Giudizio
+
+csTarotová karta: soud
+
+ko타로 카드: 심판
+
+enTarot Card: Judgement
+
+roCarte de Tarot: Judecata
+
+es	El Juicio
+!
+ruКарта Таро: Суд
+�
+DB.Item.InGameName_73�
+
+frTuzak
+
+ja仕掛け罠
+
+ukПастка
+
+pt_BR	Armadilha
+
+deFalle
+
+zh_Hant陷阱
+
+plPułapka
+
+huCsapda
+
+itTrappola
+
+
+csPast
+	
+ko덫
+
+
+enTrap
+
+roCapcană
+
+esTrampa
+
+ruКапкан
+�
+DB.Item.InGameName_68�
+
+frTarot Karti: Ay
+"
+jaタロットカード： 月
+'
+uk!Карта таро: Місяць
+
+pt_BRCarta de Tarô: Lua
+
+deTarotkarte: Der Mond
+
+zh_Hant塔羅牌：月亮
+
+plKarta tarota: Księżyc
+
+huTarot kártya: A Hold
+
+itTarocco: Luna
+
+csTarotová karta: měsíc
+
+ko타로 카드: 달
+
+enTarot Card: Moon
+
+roCarte de Tarot: Luna
+
+esLa Luna
+#
+ruКарта Таро: Луна
+�
+DB.Item.InGameName_74�
+
+fr	Adak Mumu
+
+ja灯明
+#
+ukЦерковна свічка
+
+pt_BRVela Votiva
+
+deGebetskerze
+
+zh_Hant許願蠟燭
+
+plŚwieca wotywna
+
+huFogadalmi gyertya
+
+itCandela Votiva
+
+csModlitební svíce
+
+ko봉헌용 양초
+
+enVotive Candle
+
+ro	Lumânare
+
+esVela Votiva
+#
+ruЦерковная свеча
+�
+DB.Item.InGameName_69�
+
+frTarot Karti: Basrahibe
+(
+ja"タロットカード： 女教皇
+6
+uk0Карта таро: Верховна Жриця
+
+pt_BRCarta de Tarô: Papisa
+$
+deTarotkarte: Die Hohepriesterin
+ 
+zh_Hant塔羅牌：女祭司
+
+plKarta tarota: Papieżyca
+
+huTarot kártya: A nőpápa
+
+itTarocco: Papessa
+
+csTarotová karta: papežka
+
+ko타로 카드: 여교황
+
+enTarot Card: Popess
+&
+ro Carte de Tarot: Marea Preoteasă
+
+esLa Sacerdotisa
+%
+ruКарта Таро: Жрица
+�
+DB.Item.InGameName_75�
+
+fr
+Cin Feneri
+$
+jaウィル・オ・ウィスプ
+'
+uk!Мандрівний вогник
+
+pt_BRFogo Fátuo
+
+deIrrlicht
+
+zh_Hant鬼火
+
+plBłędny ognik
+
+huLidércfény
+
+itFuoco Fatuo
+
+cs	Bludička
+
+ko도깨비불
+
+enWill-o'-Wisp
+
+roȘoapta Voinței
+
+esFuego Fatuo
+'
+ru!Блуждающий огонёк
+�
+DB.Item.InGameName_76�
+
+frKurt Ini Ganimeti
+!
+ja狼の塒のトロフィー
+
+ukВовчий трофей
+!
+pt_BRTroféu do Covil do Lobo
+
+deTrophäe der Wolfjagd
+
+zh_Hant狼穴徽章
+
+plTrofeum z leża wilków
+
+huA farkasodú trófeája
+
+itTrofeo Tana dei Lupi
+ 
+csTrofej z vlčího doupěte
+
+ko늑대 소굴 전리품
+
+enWolf Den Trophy
+
+roTrofeul Lup de Vizuină
+
+esTrofeo de Manada
+
+ruВолчий трофей
+�
+DB.Item.InGameName_1�
+
+frAlkol
+	
+ja酒
+
+ukВипивка
+
+pt_BRÁlcool
+
+deAlkohol
+
+zh_Hant美酒
+
+plAlkohol
+
+huAlkohol
+
+itAlcolico
+
+csAlkohol
+	
+ko술
+
+enAlcohol
+
+roAlcool
+
+esAlcohol
+
+ruАлкоголь
+�
+DB.Item.InGameName_2�
+
+frAziz Külleri
+
+ja聖者の遺灰
+
+ukПрах святого
+
+pt_BRCinzas do Santo
+
+deAsche eines Heiligen
+
+zh_Hant聖人骨灰
+
+plProchy świętego
+
+huA szent hamvai
+
+itCeneri del Santo
+
+csPopel svatého
+
+ko성자의 유골
+
+enAshes of Saint
+
+roCenușa Sfântului
+
+esCenizas de Santo
+
+ruПрах святого
+�
+DB.Item.InGameName_3�
+
+
+frÇan
+
+jaベル
+
+uk
+Дзвін
+
+pt_BRSino
+
+de
+Handglocke
+
+zh_Hant鈴
+
+plDzwonek
+
+huCsengettyű
+
+itCampana
+
+
+csZvon
+	
+ko종
+
+
+enBell
+
+ro	Clopoțel
+
+esCampana
+
+ruКолокольчик
+�
+DB.Item.InGameName_4�
+
+frKutsanmis Ruh
+
+ja聖魂
+)
+uk#Благословенна душа
+
+pt_BRAlma abençoada
+
+deGesegnete Seele
+
+zh_Hant受祝福之靈體
+
+plBłogosławiona dusza
+
+huÁldott lélek
+
+itAnima Benedetta
+
+csPožehnaná duše
+
+ko축복받은 영혼
+
+enBlessed Soul
+
+roSuflet binecuvântat
+
+esAlma Bendita
++
+ru%Благословенная душа
+�
+DB.Item.InGameName_5�
+
+frKanli Ganimet
+
+ja血腥いトロフィー
+#
+ukКривавий трофей
+
+pt_BRTroféu Sangrento
+
+deBlutbefleckte Trophäe
+
+zh_Hant血腥徽章
+
+plKrwawe trofeum
+
+huVéres trófea
+
+itTrofeo Dannato
+
+csKrvavá trofej
+
+ko핏빛 전리품
+
+enBloody Trophy
+
+roTrofeu însângerat
+
+esTrofeo Sangriento
+#
+ruКровавый трофей
+�
+DB.Item.InGameName_6�
+	
+frYay
+	
+ja弓
+
+ukЛук
+
+pt_BRArco
+
+deBogen
+
+zh_Hant弓箭
+
+
+plŁuk
+	
+huÍj
+
+
+itArco
+	
+csLuk
+	
+ko활
+	
+enBow
+	
+roArc
+
+
+esArco
+
+ruЛук
+�
+DB.Item.InGameName_7�
+
+frBuhurdan
+
+ja吊り香炉
+
+ukКадило
+
+pt_BRIncensário
+
+deWeihrauchfass
+
+zh_Hant香爐
+
+plKadzielnica
+
+hu
+Füstölő
+
+itTuribolo
+
+csKadidelnice
+
+ko향로
+
+enCenser
+
+roCădelniță
+
+es
+Incensario
+
+ruКадило
+�
+DB.Item.InGameName_8�
+
+frZincir Zirh
+
+jaチェインメイル
+
+ukКольчуга
+
+pt_BRCota de Malha
+
+de
+Kettenhemd
+
+zh_Hant	鎖子甲
+
+plKolczuga
+
+huLáncing
+
+itMaglia Metallica
+
+csKroužkové brnění
+
+ko사슬갑옷
+
+en	Chainmail
+
+roArmură de zale
+
+esCota de Mallas
+
+ruКольчуга
+�
+DB.Item.InGameName_9�
+
+frKadeh
+
+ja聖杯
+
+ukЧаша
+
+pt_BRCálice
+
+deKelch
+
+zh_Hant聖杯
+
+plKielich
+
+huKehely
+
+itCalice
+
+csKalich
+
+ko성배
+
+enChalice
+
+roPotir
+
+esCáliz
+
+ruЧаша
+�
+DB.Item.InGameName_10�
+
+fr
+Bakir Orak
+
+ja	銅の鎌
+
+ukМідяний серп
+
+pt_BRFoice de Bronze
+
+deKupfersichel
+
+zh_Hant	銅鐮刀
+
+plMiedziany sierp
+
+hu
+Rézsarló
+
+itFalce di Rame
+
+csMěděný srp
+
+ko
+구리 낫
+
+enCopper Sickle
+
+roSeceră din cupru
+
+esHoz de Cobre
+
+ruМедный серп
+�
+DB.Item.InGameName_11�
+
+frBozulmus Pençe
+
+ja穢れた獣足
+
+ukПроклята лапа
+
+pt_BRPata Corrompida
+
+deVerfluchte Pfote
+
+zh_Hant腐化之爪
+
+plWypaczona łapa
+
+huRomlás mancsa
+
+itZampa Marcia
+
+csZnetvořená packa
+
+ko오염된 앞발
+
+enCorrupted Paw
+
+roLabă retezată
+
+esPezuña Corrupta
+)
+ru#Изуродованная лапа
+�
+DB.Item.InGameName_12�
+
+frPiskopos Asasi
+
+ja	司教杖
+
+ukПатериця
+
+pt_BRBáculo
+
+de	Krummstab
+
+zh_Hant牧杖
+
+pl	Pastorał
+
+huPásztorbot
+
+it	Pastorale
+
+csBiskupská berla
+
+ko	주교장
+
+enCrosier
+
+roToiag episcopal
+
+esBáculo
+
+ru
+Посох
+�
+DB.Item.InGameName_13�
+
+frArbalet
+
+jaクロスボウ
+
+ukАрбалет
+
+pt_BRBesta
+
+deArmbrust
+
+zh_Hant弩
+
+plKusza
+
+huSzámszeríj
+
+itBalestra
+
+csKuše
+
+ko석궁
+
+enCrossbow
+
+ro	Arbaletă
+
+esBallesta
+
+ruАрбалет
+�
+DB.Item.InGameName_14�
+
+frKarga
+
+ja	カラス
+
+ukКрук
+
+pt_BRCorvo
+
+deKrähe
+
+zh_Hant烏鴉
+
+plWrona
+
+huVarjú
+
+itCorvo
+
+csVrána
+
+ko	까마귀
+
+
+enCrow
+
+roCioară
+
+esCuervo
+
+ruВорона
+�
+DB.Item.InGameName_15�
+
+
+frHaç
+
+ja	十字架
+
+ukРозп’яття
+
+pt_BR	Crucifixo
+
+deKruzifix
+
+zh_Hant	十字架
+
+pl	Krucyfiks
+
+hu	Feszület
+
+it
+Crocifisso
+
+csKříž
+
+ko	십자가
+
+enCrucifix
+
+roCrucifix
+
+es	Crucifijo
+
+ruРаспятие
+�
+DB.Item.InGameName_20�
+
+frDoktor Maskesi
+
+ja医者用マスク
+
+ukМаска лікаря
+
+pt_BRMáscara de Médico
+
+de	Arztmaske
+
+zh_Hant醫療面罩
+
+plMaska lekarza
+
+huOrvosi maszk
+
+itMaschera del Dottore
+
+csDoktorská maska
+
+ko의사 마스크
+
+enDoctor's Mask
+
+roMasca Medicului
+
+esMáscara del Doctor
+
+ruМаска доктора
+�
+DB.Item.InGameName_16�
+
+frLanetli Ruh
+
+ja呪魂
+
+ukПроклята душа
+
+pt_BRAlma amaldiçoada
+
+deVerfluchte Seele
+
+zh_Hant受詛咒之靈體
+
+plPrzeklęta dusza
+
+huÁtkozott lélek
+
+itAnima Maledetta
+
+csProkletá duše
+
+ko저주받은 영혼
+
+enCursed Soul
+
+roSuflet blestemat
+
+esAlma Maldita
+!
+ruПроклятая душа
+�
+DB.Item.InGameName_21�
+
+frKöpek
+	
+ja犬
+
+ukСобака
+
+pt_BRCão
+
+
+deHund
+
+zh_Hant狗
+
+
+plPies
+
+huKutya
+
+
+itCane
+	
+csPes
+	
+ko개
+	
+enDog
+
+roCâine
+
+esPerro
+
+ruСобака
+�
+DB.Item.InGameName_17�
+
+frSeytan Boynuzu
+
+ja悪魔の角
+
+ukРіг чорта
+
+pt_BRChifre do Diabo
+
+deTeufelshorn
+
+zh_Hant惡魔之角
+
+plDiabelski róg
+
+huÖrdögszarv
+
+itCorno del Diavolo
+
+csĎáblův roh
+
+ko악마의 뿔
+
+enDevil's Horn
+
+roCornul Diavolului
+
+esCuerno del Diablo
+
+ruРог беса
+�
+DB.Item.InGameName_22�
+
+frZincirli Gürz
+
+jaフレイル
+
+ukБойовий ціп
+
+pt_BRMangual
+
+deMorgenstern
+
+zh_Hant槤枷
+
+plKorbacz
+
+huLáncos buzogány
+
+itMazzafrusto
+
+csŘemdih
+
+ko	플레일
+
+enFlail
+
+roBuzdugan
+
+esMayal
+
+ruКистень
+�
+DB.Item.InGameName_18�
+
+frZarlar
+
+ja	ダイス
+
+ukКістки
+
+pt_BRDados
+
+deWürfel
+
+zh_Hant骰子
+
+plKości
+
+huDobókockák
+
+
+itDadi
+
+csKostky
+
+ko	주사위
+
+
+enDice
+
+roZaruri
+
+esDados
+
+ru
+Кости
+�
+DB.Item.InGameName_23�
+
+frFlüt
+
+jaフルート
+
+ukСопілка
+
+pt_BRFlauta
+
+deFlöte
+
+zh_Hant直笛
+
+
+plFlet
+
+huFurulya
+
+itFlauto
+
+csFlétna
+
+ko	플루트
+
+enFlute
+
+roFlaut
+
+esFlauta
+
+ruФлейта
+�
+DB.Item.InGameName_19�
+
+frIlahi Kiliç
+
+ja神剣
+%
+ukБожественний меч
+
+pt_BREspada Divina
+
+deHeiliges Schwert
+
+zh_Hant聖劍
+
+plBoski miecz
+
+huIsteni kard
+
+itSpada Divina
+
+cs
+Meč bohů
+
+ko성검
+
+enDivine Sword
+
+roSabie Divină
+
+esEspada Divina
+%
+ruБожественный меч
+�
+DB.Item.InGameName_24�
+
+frYiyecek
+
+ja食料
+
+ukЇжа
+
+pt_BRComida
+
+deNahrung
+
+zh_Hant食物
+
+plJedzenie
+
+huÉtel
+
+
+itCibo
+
+csJídlo
+
+ko음식
+
+
+enFood
+
+roMâncare
+
+esComida
+
+ruЕда
+�
+DB.Item.InGameName_30�
+
+frSürünün Kalbi
+0
+ja*ハート・オブ・ザ・スウォーム
+
+ukСерце зграї
+
+pt_BRCoração do Enxame
+
+deHerz des Schwarms
+
+zh_Hant鼠群之心
+
+pl
+Serce roju
+
+huA raj szíve
+
+itCuore dello Sciame
+
+csSrdce hejna
+
+ko군단의 심장
+
+enHeart of the Swarm
+
+roInima coloniei
+
+esCorazón de la Plaga
+
+ruСердце стаи
+�
+DB.Item.InGameName_25�
+
+fr
+Bogma Teli
+
+ja	絞殺紐
+
+ukҐарота
+
+pt_BRGarrote
+
+deGarotte
+
+zh_Hant	絞殺器
+
+plGarota
+
+huFojtózsinór
+
+itGarrotta
+
+csGarota
+
+ko	가로테
+
+enGarotte
+
+roArmă de strangulare
+
+esGarrote Vil
+
+ruГаррота
+�
+DB.Item.InGameName_31�
+
+frSifali Otlar
+
+ja薬草
+
+uk
+Трави
+
+pt_BRErvas
+
+deKräuter
+
+zh_Hant草藥
+
+plZioła
+
+huGyógynövény
+
+
+itErbe
+
+csBylinky
+
+ko허브
+
+enHerbs
+
+roIerburi
+
+esHierbas
+
+ru
+Травы
+�
+DB.Item.InGameName_26�
+
+fr	El Aynasi
+
+ja手鏡
+
+ukЛюстерко
+
+pt_BREspelho de Mão
+
+deHandspiegel
+
+zh_Hant小鏡
+
+plLusterko
+
+huKézitükör
+
+itSpecchio a Mano
+
+csZrcátko
+
+ko	손거울
+
+enHand Mirror
+
+roOglindă de mână
+
+esEspejo de Mano
+
+ruЗеркальце
+�
+DB.Item.InGameName_32�
+
+fr	Kutsal Su
+
+ja聖水
+
+ukСвята вода
+
+pt_BRÁgua Benta
+
+de
+Weihwasser
+
+zh_Hant聖水
+
+plWoda święcona
+
+huSzenteltvíz
+
+it
+Acquasanta
+
+csSvěcená voda
+
+ko성수
+
+en
+Holy Water
+
+roApă Sfințită
+
+esAgua Bendita
+
+ruСвятая вода
+�
+DB.Item.InGameName_27�
+
+frHasat Çelengi
+
+ja収穫祭リース
+
+uk
+Вінок
+
+pt_BRGuirlanda da Colheita
+
+de
+Erntekranz
+
+zh_Hant收穫花圈
+
+plWianek
+
+huAratási koszorú
+
+itGhirlanda del Raccolto
+
+csDožínkový věnec
+
+ko추수 화환
+
+enHarvest Wreath
+
+roCoroana Recoltei
+
+esCorona de Cosecha
+
+ruВенок жатвы
+�
+DB.Item.InGameName_33�
+
+frBoynuzlu Maske
+
+ja角のある仮面
+ 
+ukМаска з рогами
+
+pt_BRMáscara de Chifre
+
+deGehörnte Maske
+
+zh_Hant角之面具
+
+plRogata maska
+
+huSzarvas maszk
+
+itMaschera con le Corna
+
+csRohatá maska
+
+ko뿔 달린 가면
+
+enHorned Mask
+
+roMască cu coarne
+
+esMáscara Cornuda
+
+ruРогатая маска
+�
+DB.Item.InGameName_28�
+
+frBalta
+
+ja手斧
+
+ukСокира
+
+pt_BR
+Machadinha
+
+
+deBeil
+
+zh_Hant手斧
+
+plSiekiera
+
+huFejsze
+
+itAccetta
+
+csSekyrka
+
+ko	손도끼
+
+enHatchet
+
+roSecure
+
+esHacha
+
+ru
+Топор
+�
+DB.Item.InGameName_34�
+
+frAt
+	
+ja馬
+
+ukКінь
+
+pt_BRCavalo
+
+dePferd
+
+zh_Hant馬
+
+
+plKoń
+	
+huLó
+
+itCavallo
+
+csKůň
+	
+ko말
+
+enHorse
+	
+roCal
+
+esCaballo
+
+ruЛошадь
+�
+DB.Item.InGameName_29�
+
+fr
+Aziz Kalbi
+
+ja聖者の心臓
+
+ukСерце святого
+
+pt_BRCoração de Santo
+
+deHerz eines Heiligen
+
+zh_Hant聖人之心
+
+plSerce świętego
+
+huA szent szíve
+
+itCuore del Santo
+
+csSrdce svatého
+
+ko성자의 심장
+
+enHeart of Saint
+
+roInima Sfântului
+
+esCorazón de Santo
+!
+ruСердце святого
+�
+DB.Item.InGameName_40�
+	
+frLir
+
+ja竪琴
+
+ukЛіра
+
+pt_BRLira
+
+deLeier
+
+zh_Hant	里拉琴
+
+
+plLira
+
+huLíra
+
+
+itLira
+
+
+csLyra
+
+ko리라
+
+
+enLyre
+
+roLiră
+
+
+esLira
+
+ruЛира
+�
+DB.Item.InGameName_35�
+
+frMasumlarin Kani
+
+ja無垢なる血
+
+ukЖертовна кров
+
+pt_BRSangue de Inocente
+
+deBlut der Unschuldigen
+
+zh_Hant無玷之血
+
+plKrew niewinnych
+
+huÁrtatlanok vére
+
+itSangue di Innocente
+
+csKrev nevinného
+
+ko순결한 피
+
+enInnocent Blood
+
+roSânge nevinovat
+
+esSangre Inocente
+!
+ruКровь невинных
+�
+DB.Item.InGameName_41�
+
+frBüyülü Çiçek
+
+ja	魔法花
+!
+ukЧарівна квітка
+
+pt_BRFlor Mágica
+
+deZauberblume
+
+zh_Hant魔法之花
+
+plMagiczny kwiat
+
+huMágikus virág
+
+itFiore Magico
+
+csKouzelná květina
+
+ko
+마법 꽃
+
+enMagic Flower
+
+roFloare magică
+
+esFlor Mágica
+'
+ru!Магический цветок
+�
+DB.Item.InGameName_36�
+
+frMerdiven
+
+ja梯子
+
+ukДрабина
+
+pt_BREscada
+
+deLeiter
+
+zh_Hant梯子
+
+plDrabina
+
+huLétra
+
+itScala
+
+cs	Žebřík
+
+ko	사다리
+
+enLadder
+
+roScară
+
+esEscalera
+
+ruЛестница
+�
+DB.Item.InGameName_42�
+
+frIlaç
+
+ja薬品
+
+ukЛіки
+
+pt_BRRemédio
+
+deMedizin
+
+zh_Hant藥物
+
+pl	Lekarstwo
+
+hu
+Gyógyszer
+
+it
+Medicinale
+
+csLektvar
+	
+ko약
+
+enMedicine
+
+
+roLeac
+
+esMedicina
+
+ruЛекарство
+�
+DB.Item.InGameName_37�
+
+frFener
+
+jaランタン
+
+ukЛіхтар
+
+pt_BRLanterna
+
+deLaterne
+
+zh_Hant燈籠
+
+plLatarnia
+
+huLámpás
+
+itLanterna
+
+csLucerna
+
+ko랜턴
+
+enLantern
+
+roFelinar
+
+esFarol
+
+ruФонарь
+�
+DB.Item.InGameName_43�
+
+frAg
+
+ja	ネット
+
+ukТенета
+
+pt_BRRede
+
+
+deNetz
+
+zh_Hant網
+
+plSieć
+
+huHáló
+
+
+itRete
+
+csSíť
+
+ko그물
+	
+enNet
+
+roNăvod
+	
+esRed
+
+ruСеть
+�
+DB.Item.InGameName_38�
+
+frResmî Belge
+
+ja	公文書
+
+ukГрамота
+
+pt_BRDocumento Legal
+
+deUrkunde
+
+zh_Hant法律文件
+
+plDokument prawny
+
+hu	Jogi irat
+
+itDocumento Legale
+
+csPrávní dokument
+
+ko	공문서
+
+enLegal Document
+
+roDocument oficial
+
+esDocumento Legal
+
+ruГрамота
+�
+DB.Item.InGameName_44�
+
+frObsidyen Biçak
+
+ja黒曜石のナイフ
+%
+ukОбсидіановий ніж
+
+pt_BRFaca de Obsidiana
+
+deObsidianmesser
+
+zh_Hant黑曜石匕首
+
+plNóż z obsydianu
+
+huObszidián kés
+
+itColtello in Ossidiana
+
+csObsidiánový nůž
+
+ko흑요석 단검
+
+enObsidian Knife
+
+roCuțit de Obsidian
+
+esHoja de Obsidiana
+%
+ruОбсидиановый нож
+�
+DB.Item.InGameName_39�
+
+fr	Maymuncuk
+
+ja鍵開け道具
+
+ukВідмикачка
+
+pt_BRKit de Arrombamento
+
+de	Dietriche
+
+zh_Hant撬鎖工具
+
+plWytrychy
+
+huTolvajkulcs
+
+itGrimaldello
+
+csZlodějské náčiní
+
+ko자물쇠 따개
+
+enLockpick
+
+roUnelte pentru descuiat
+
+esGanzúas
+
+ruОтмычки
+�
+DB.Item.InGameName_45�
+
+frGizli Ilimler Kitabi
+
+ja秘学の書
+'
+uk!Таємничий фоліант
+
+pt_BRTomo Oculto
+
+deOkkulter Foliant
+
+plKsięga tajemna
+
+zh_Hant異教之書
+
+huOkkult fóliáns
+
+itLibro dell'Occulto
+
+csOkultní kniha
+
+ko비술용 책
+
+enOccult Folio
+
+roCarte de Ocultism
+
+esLibro Secreto
+)
+ru#Оккультный фолиант
+�
+DB.Item.InGameName_50�
+
+frIp
+
+ja	ロープ
+
+ukМотузка
+
+pt_BRCorda
+
+
+deSeil
+
+zh_Hant繩
+
+
+plLina
+
+huKötél
+
+itCorda
+
+
+csLano
+
+ko밧줄
+
+
+enRope
+
+ro	Frânghie
+
+esCuerda
+
+ruВерёвка
+�
+DB.Item.InGameName_51�
+
+frTespih
+
+jaロザリオ
+
+uk
+Чотки
+
+pt_BRRosário
+
+de
+Rosenkranz
+
+pl
+Różaniec
+
+zh_Hant念珠
+
+huRózsafüzér
+
+itRosario
+
+cs	Růženec
+
+ko묵주
+
+enRosary
+
+roMătanie
+
+esRosario
+
+ru
+Чётки
+�
+DB.Item.InGameName_46�
+
+frSüslü Anahtar
+
+ja	飾り鍵
+!
+ukВишуканий ключ
+
+pt_BRChave ornamentada
+!
+deReich verzierter Schlüssel
+
+plZdobiony klucz
+
+zh_Hant有雕飾的鑰匙
+
+huDíszes kulcs
+
+itChiave Decorata
+
+csZdobený klíč
+
+ko장식이 달린 열쇠
+
+enOrnamented Key
+
+roCheie decorată
+
+esLlave Decorada
+
+ruРезной ключ
+�
+DB.Item.InGameName_52�
+
+frKutsal Sancak
+
+ja聖なる御旗
+!
+ukСвященний стяг
+
+pt_BREstandarte Sagrado
+
+deHeiliges Banner
+
+plUświęcony sztandar
+
+zh_Hant聖旗
+
+huSzent lobogó
+
+itStendardo Sacro
+
+csPosvátný prapor
+
+ko신성한 깃발
+
+enSacred Banner
+
+roSteag sacru
+
+esPendón Sagrado
+#
+ruСвященное знамя
+�
+DB.Item.InGameName_47�
+
+frParsömenler
+
+ja	羊皮紙
+
+ukРукописи
+
+pt_BRPergaminhos
+
+de
+Pergamente
+
+pl	Pergaminy
+
+zh_Hant	羊皮紙
+
+hu
+Pergamenek
+
+it	Pergamene
+
+csListiny
+
+ko양피지 문서
+
+en
+Parchments
+
+ro
+Pergamente
+
+es
+Pergaminos
+
+ruПергаменты
+�
+DB.Item.InGameName_53�
+	
+frTuz
+	
+ja塩
+
+ukСіль
+
+pt_BRSal
+
+
+deSalz
+
+
+plSól
+
+zh_Hant鹽
+	
+huSó
+
+
+itSale
+
+
+csSůl
+
+ko소금
+
+
+enSalt
+
+
+roSare
+	
+esSal
+
+ruСоль
+�
+DB.Item.InGameName_48�
+
+frZehir
+
+ja毒薬
+
+ukОтрута
+
+pt_BRVeneno
+
+
+deGift
+
+plTrucizna
+
+zh_Hant毒藥
+
+huMéreg
+
+itVeleno
+	
+csJed
+
+ko독약
+
+enPoison
+
+roOtravă
+
+esVeneno
+
+
+ruЯд
+�
+DB.Item.InGameName_54�
+
+frKoyun
+	
+ja羊
+
+uk
+Вівця
+
+pt_BROvelha
+
+deSchaf
+
+zh_Hant綿羊
+
+
+plOwca
+
+huBárány
+
+itPecora
+
+
+csOvce
+	
+ko양
+
+enSheep
+
+
+roOaie
+
+esOveja
+
+ruОвца
+�
+DB.Item.InGameName_49�
+
+frAzrail'in Tirpani
+
+ja収穫者の大鎌
+
+ukКоса женця
+
+pt_BRLâmina do Ceifador
+
+deSense des Todes
+
+zh_Hant收割鐮刀
+
+plOstrze kostuchy
+
+huA kaszás fegyvere
+
+itLama del Mietitore
+
+cs
+Kosa smrti
+
+ko사신의 낫
+
+enReaper's Blade
+
+roCoasă
+
+esHoja del Segador
+
+ruКоса жнецаRen�4
+Destinies LocalizationmasterDBs/Base Box/Items

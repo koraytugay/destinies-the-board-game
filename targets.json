@@ -1,0 +1,9 @@
+{
+ "menu": {"title": "App menus, dialogs, box texts", "hash": "3fd5e10b3c467c163e33c6e564b1917ebeac5b77ae292f7196ef66472bbdd7b2", "layout": "top"},
+ "items": {"title": "Core box item names", "hash": "a98d34541648cd20e8f00e3056331af1723f8c5914a176e3c7f75c750f6f1c8a", "layout": "top"},
+ "nature-of-the-beast": {"title": "Nature of the Beast", "hash": "2db5aeb595125c95b0668b6cf09c7b42e6306b92567f65a0aef8edc324801209", "layout": "f11"},
+ "all-shall-burn": {"title": "All Shall Burn", "hash": "81adb04567778478f454d6094e5e98199937c8b48c00dd5d366974bfe1ccf0c1", "layout": "f11"},
+ "feast-of-famine": {"title": "Feast of Famine", "hash": "cb54ca5a76e4975246d03563e95b2e5b08e3f6ed63742d903707993d05fd3a9e", "layout": "f11"},
+ "such-is-her-conquest": {"title": "Such is Her Conquest", "hash": "b19a736d70f29bf51c688d64a802fc8c64116d8ad572146df478ee18c552bb00", "layout": "f11"},
+ "brides-of-blood-and-iron": {"title": "The Brides of Blood and Iron", "hash": "192d7f7d37d927fea06aaa0ca8889c78b93a2483fdb3af283430c4e9721e4bdf", "layout": "f11"}
+}

@@ -1,0 +1,31 @@
+# Destinies: French → Turkish translation
+
+The user is translating the Destinies board game app (iOS app running on this Mac, `/Applications/Destinies.app`) into Turkish. The Turkish text replaces the French, so the game is played with its language set to **French**. The goal is eventually **all scenarios**, done gradually.
+
+## Start here
+1. Run `python3 -I tool.py status`. It shows each target (menus, items, each scenario), its batches done/total, and the next batch. It also rewrites the status block in PROGRESS.md.
+2. Read the end of `PROGRESS.md` to see what happened last.
+3. Then do what the user asks. The usual case is "continue" or "translate the next scenario".
+
+## Workflow
+- **Start a scenario:** `python3 -I tool.py setup <target>`, where `<target>` is from `targets.json`. Work through them in the order listed there unless the user says otherwise. Setup saves the untouched French game file as `targets/<target>/original.bin` and splits the text into batches of about 7,000 characters.
+- **Translate:** use **Opus** subagents (`model: opus`). The user judged Sonnet too weak. Spawn them one after another, never in parallel, so terms stay consistent. Give each one 6 batches with this prompt: *"Read /Users/kt/github/koraytugay/destinies/TRANSLATOR.md and follow it exactly. Do the next 6 batches that `python3 -I tool.py status` gives you, one after another without pausing, then stop and report."* After each agent, run status, show the user 2–3 sample lines (French → Turkish), and pass on any judgement calls the agent made. One agent costs roughly 3% of the user's session limit and takes about 5 minutes.
+- **Apply:** the game must be closed; the tool checks this and refuses otherwise. Run `python3 -I tool.py apply`. It rebuilds every started target from `original.bin` plus `out/`, verifies the structure, saves the current game file as `targets/<t>/game-before-apply.bin` and writes the new one. `--dry-run` builds and compares without writing. Applying again is always safe.
+- **Fix a line:** edit `targets/<t>/out/batch-NNN.json`, run `tool.py check`, then apply. Record user term decisions in GLOSSARY.md → "User decisions".
+- **Revert a target:** copy `targets/<t>/original.bin` over the game file. The game file path is built from the hash in targets.json; see `game_path` in tool.py.
+
+## Facts and rules
+- The game data is protobuf without a schema. **Never patch the game files by hand or with new scripts; always use tool.py.** An earlier ad-hoc encoder broke the "conditional" entries (field 3), which caused errors like `CONDITIONAL STRING_NOT_FOUND`. Entries are addressed by position (idx), because keys are not unique.
+- Real Turkish letters (ı İ ş ğ) render fine in the game; this was tested. `FOLD_TR=1` exists only as a fallback.
+- The app is about 5 years old and gets no updates. Don't worry or warn about updates overwriting files.
+- Don't modify the app bundle in /Applications (signed App Store app). Only the data files under `~/Library/Containers/4D9171DC-…/Data/Documents/cas/cache/data/` are edited.
+- Text that isn't in any of these tables (labels baked into the app's layout) can't be translated.
+
+## Layout
+- `tool.py`: all binary work (status / setup / check / apply).
+- `targets.json`: translatable game files: name, title, hash, layout.
+- `targets/<name>/`: `original.bin`, `in/`, `out/`, optional `seed.json`, `game-before-apply.bin`.
+- `TRANSLATOR.md`: instructions for the translation agents.
+- `GLOSSARY.md`: terms, style and user decisions.
+- `PROGRESS.md`: status block plus an append-only log.
+- `reference/`: the style reference the user liked (`Nature-of-the-Beast-TR.md`, from the first Opus test).

@@ -1,0 +1,207 @@
+#!/usr/bin/env python3
+"""Destinies FR->TR translation tool. All binary work lives here; translators only write JSON.
+
+  python3 -I tool.py status                 # every target: batches done/total, next batch (refreshes PROGRESS.md)
+  python3 -I tool.py setup <target>         # start a target listed in targets.json: save original, build batches
+  python3 -I tool.py check <target> <batch> # validate one out/ batch against its input
+  python3 -I tool.py apply [--dry-run] [target ...]   # rebuild game files from originals + out/, verify, write
+
+Per target (targets/<target>/):  original.bin  untouched French game file (never edit)
+                                 in/batch-NNN.json   [{idx,key,en,fr}]  input (never edit)
+                                 out/batch-NNN.json  {idx: turkish}     translator output
+                                 seed.json           optional {idx: turkish} preferred earlier translations
+                                 game-before-apply.bin  game file as it was before the last apply
+Entries are addressed by idx (position in the file), not key: keys are not unique.
+"""
+import json, os, re, shutil, subprocess, sys, glob
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+GAME = os.path.expanduser('~/Library/Containers/4D9171DC-2E80-45B6-A313-22B422D72658/Data/Documents/cas/cache/data')
+TARGETS = json.load(open(f'{HERE}/targets.json'))  # name: {title, hash, layout}; listed in work order
+MAX_CHARS, MAX_ENTRIES = 7000, 80
+FOLD = {}  # real Turkish letters render fine in-game (tested 2026-12-06); FOLD_TR=1 converts ı İ ş ğ to i I s g
+if os.environ.get('FOLD_TR') == '1': FOLD = str.maketrans('ıİşŞğĞ', 'iIsSgG')
+PH = re.compile(r'\[\[.*?\]\]|<[^>]*>|\{\d+\}|\[/?[a-zA-Z_]+\]')
+
+def tdir(t): return f'{HERE}/targets/{t}'
+def game_path(t): h = TARGETS[t]['hash']; return f'{GAME}/{h[:2]}/{h[2:4]}/{h}'
+def started(t): return os.path.exists(f'{tdir(t)}/original.bin')
+
+# ---- minimal protobuf ----
+def varint(b, i):
+    r = s = 0
+    while True:
+        x = b[i]; i += 1; r |= (x & 0x7f) << s; s += 7
+        if x < 0x80: return r, i
+def enc(n):
+    o = bytearray()
+    while True:
+        x = n & 0x7f; n >>= 7
+        if n: o.append(x | 0x80)
+        else: o.append(x); return bytes(o)
+def raw(b):
+    i = 0
+    while i < len(b):
+        s = i; k, i = varint(b, i); f, w = k >> 3, k & 7
+        if w == 2: n, i = varint(b, i); v = b[i:i+n]; i += n
+        elif w == 0: v, i = varint(b, i)
+        elif w == 5: v = b[i:i+4]; i += 4
+        elif w == 1: v = b[i:i+8]; i += 8
+        else: raise ValueError(f'wire type {w}')
+        yield f, w, v, b[s:i]
+def ld(f, v): return enc(f << 3 | 2) + enc(len(v)) + v
+
+def entries(blob, layout):
+    """-> list of (tag, wire, value) per entry, and rebuild(values) -> blob.
+    layout 'f11': entries inside top-level field 11 (scenarios); 'top': entries at top level (menu, items)."""
+    if layout == 'top':
+        ents = [(f, w, v) for f, w, v, r in raw(blob)]
+        def rebuild(vals):
+            return b''.join(ld(f, nv) if w == 2 else r for (f, w, v, r), nv in zip(raw(blob), vals))
+        return ents, rebuild
+    top = list(raw(blob)); [body] = [v for f, w, v, r in top if f == 11]
+    ents = [(f, w, v) for f, w, v, r in raw(body)]
+    def rebuild(vals):
+        nb = b''.join(ld(f, nv) if w == 2 else r for (f, w, v, r), nv in zip(raw(body), vals))
+        return b''.join(ld(11, nb) if f == 11 else r for f, w, v, r in top)
+    return ents, rebuild
+
+def langs(v):
+    """(key, {lang: text}) of a plain string entry, else None (conditional entries etc.)."""
+    try:
+        fl = list(raw(v)); key = next((x for f, w, x, r in fl if f == 1 and w == 2), None)
+        out = {}
+        for f, w, x, r in fl:
+            if f == 2 and w == 2:
+                for f4, w4, v4, r4 in raw(x):
+                    if f4 != 1 or w4 != 2: continue  # flags beside the records
+                    d = {a: c for a, ww, c, rr in raw(v4)}
+                    out[d[1].decode()] = d[2].decode()
+        return (key.decode() if key else None, out) if out else None
+    except Exception:
+        return None
+
+def set_fr(v, text):
+    out = b''
+    for f, w, x, r in raw(v):
+        if f == 2 and w == 2:
+            recs = b''
+            for f4, w4, v4, r4 in raw(x):
+                fl = list(raw(v4)) if (f4, w4) == (1, 2) else []
+                if any(a == 1 and c == b'fr' for a, ww, c, rr in fl):
+                    r4 = ld(1, b''.join(ld(2, text.encode()) if a == 2 else rr for a, ww, c, rr in fl))
+                recs += r4
+            r = ld(2, recs)
+        out += r
+    return out
+
+def worth_translating(fr):
+    return bool(re.search(r'[A-Za-zÀ-ÿ]', PH.sub('', fr)))
+
+def batch_names(t):
+    return sorted(os.path.basename(p) for p in glob.glob(f'{tdir(t)}/in/batch-*.json'))
+
+# ---- commands ----
+def setup(t):
+    if t not in TARGETS: sys.exit(f'unknown target {t}; see targets.json')
+    if started(t): sys.exit(f'{t} already set up')
+    blob = open(game_path(t), 'rb').read()
+    ents, rebuild = entries(blob, TARGETS[t]['layout'])
+    assert rebuild([v for f, w, v in ents]) == blob, 'round trip not byte-identical'
+    todo = []
+    for i, (f, w, v) in enumerate(ents):
+        L = langs(v) if w == 2 else None
+        if L and worth_translating(L[1].get('fr', '')):
+            todo.append({'idx': i, 'key': L[0], 'en': L[1].get('en', ''), 'fr': L[1]['fr']})
+    if any(re.search('[ıİşŞğĞ]', e['fr']) for e in todo):
+        sys.exit(f'{t}: game file already contains Turkish, not an untouched original')
+    os.makedirs(f'{tdir(t)}/in'); os.makedirs(f'{tdir(t)}/out')
+    open(f'{tdir(t)}/original.bin', 'wb').write(blob)
+    batches, cur, size = [], [], 0
+    for e in todo:
+        if cur and (size + len(e['fr']) > MAX_CHARS or len(cur) >= MAX_ENTRIES):
+            batches.append(cur); cur, size = [], 0
+        cur.append(e); size += len(e['fr'])
+    if cur: batches.append(cur)
+    for n, b in enumerate(batches, 1):
+        json.dump(b, open(f'{tdir(t)}/in/batch-{n:03}.json', 'w'), ensure_ascii=False, indent=1)
+    print(f'{t}: {len(todo)} entries, {sum(len(e["fr"]) for e in todo)} French chars, {len(batches)} batches')
+    log(f'{t}: setup, {len(batches)} batches')
+
+def check(t, name, quiet=False):
+    inp = json.load(open(f'{tdir(t)}/in/{name}'))
+    p = f'{tdir(t)}/out/{name}'
+    if not os.path.exists(p): return ['missing']
+    out = json.load(open(p)); errs = []
+    for e in inp:
+        s = out.get(str(e['idx']))
+        if s is None: errs.append(f"idx {e['idx']} ({e['key']}): not translated"); continue
+        if sorted(PH.findall(s)) != sorted(PH.findall(e['fr'])):
+            errs.append(f"idx {e['idx']} ({e['key']}): placeholders {sorted(PH.findall(e['fr']))} -> {sorted(PH.findall(s))}")
+    extra = set(out) - {str(e['idx']) for e in inp}
+    if extra: errs.append(f'unexpected idx: {sorted(extra)[:10]}')
+    if not quiet: print('\n'.join(errs) or f'{t}/{name}: OK ({len(inp)} entries)')
+    return errs
+
+def log(line):
+    import datetime
+    p = f'{HERE}/PROGRESS.md'
+    open(p, 'a').write(f'- {line} ({datetime.datetime.now():%Y-%m-%d %H:%M})\n')
+
+def status():
+    lines, nxt = [], None
+    for t, cfg in TARGETS.items():
+        if not started(t): lines.append(f'- **{t}** ({cfg["title"]}): not started'); continue
+        names = batch_names(t); done = [n for n in names if not check(t, n, quiet=True)]
+        lines.append(f'- **{t}** ({cfg["title"]}): {len(done)}/{len(names)} batches done')
+        left = [n for n in names if n not in done]
+        if left and nxt is None: nxt = f'{t} {left[0]}'
+    lines.append(f'- **Next batch:** {nxt or "none: every started target is fully translated (apply, or setup the next target)"}')
+    block = '\n'.join(lines); print(block)
+    p = f'{HERE}/PROGRESS.md'
+    txt = open(p).read()
+    open(p, 'w').write(re.sub(r'<!--status-->.*?<!--/status-->', f'<!--status-->\n{block}\n<!--/status-->', txt, flags=re.S))
+
+def build(t):
+    orig = open(f'{tdir(t)}/original.bin', 'rb').read(); layout = TARGETS[t]['layout']
+    ents, rebuild = entries(orig, layout)
+    tr = {}
+    for n in batch_names(t):
+        if not check(t, n, quiet=True): tr.update({int(k): v for k, v in json.load(open(f'{tdir(t)}/out/{n}')).items()})
+    vals = [set_fr(v, tr[i].translate(FOLD)) if i in tr else v for i, (f, w, v) in enumerate(ents)]
+    new = rebuild(vals)
+    # verify: same entry tags, untouched entries identical, only fr changed in touched ones
+    ne, _ = entries(new, layout)
+    assert [(f, w) for f, w, v in ne] == [(f, w) for f, w, v in ents], 'entry tags changed'
+    for i, ((f, w, a), (_, _, b)) in enumerate(zip(ents, ne)):
+        if i not in tr: assert a == b, f'untouched entry {i} changed'; continue
+        La, Lb = langs(a)[1], langs(b)[1]
+        assert {k: x for k, x in La.items() if k != 'fr'} == {k: x for k, x in Lb.items() if k != 'fr'}, f'entry {i}: other language changed'
+        assert Lb['fr'] == tr[i].translate(FOLD)
+    if layout == 'f11':
+        assert [r for f, w, v, r in raw(orig) if f != 11] == [r for f, w, v, r in raw(new) if f != 11], 'non-text sections changed'
+    print(f'{t}: {len(tr)} entries translated, verified')
+    return new
+
+def apply(args):
+    dry = '--dry-run' in args
+    ts = [a for a in args if a != '--dry-run'] or [t for t in TARGETS if started(t)]
+    if not dry and subprocess.run(['pgrep', '-il', 'destinies'], capture_output=True).stdout.strip():
+        sys.exit('Destinies is running: quit it first. Nothing written.')
+    built = {t: build(t) for t in ts}
+    if dry:
+        for t, new in built.items(): print(t, 'same as game file' if open(game_path(t), 'rb').read() == new else 'differs from game file')
+        return
+    for t, new in built.items():
+        shutil.copy2(game_path(t), f'{tdir(t)}/game-before-apply.bin')
+        open(game_path(t), 'wb').write(new)
+    log(f'apply: {", ".join(ts)} written into game')
+    print('written into game')
+
+if __name__ == '__main__':
+    cmd, args = (sys.argv[1] if len(sys.argv) > 1 else 'status'), sys.argv[2:]
+    if cmd == 'status': status()
+    elif cmd == 'setup': setup(args[0])
+    elif cmd == 'check': check(args[0], args[1])
+    elif cmd == 'apply': apply(args)
+    else: sys.exit(__doc__)

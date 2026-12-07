@@ -1,0 +1,242 @@
+[
+ {
+  "idx": 460,
+  "key": "Action.DisplayText.Text_101",
+  "en": "The old wood is strong, but you prove stronger.\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]",
+  "fr": "Si le bois ancien s'avère robuste, vous l'êtes davantage.\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]"
+ },
+ {
+  "idx": 461,
+  "key": "Action.DisplayText.Text_102",
+  "en": "The lock clicks open!\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]\n[[s:lose.last-scanned]]",
+  "fr": "La porte s'ouvre !\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 462,
+  "key": "Action.DisplayText.Text_103",
+  "en": "The key fits! The door opens smoothly; it's clearly been used recently.\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]",
+  "fr": "C'est la bonne clef ! La porte s'ouvre facilement... elle a de toute évidence été actionnée il y a peu.\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]"
+ },
+ {
+  "idx": 464,
+  "key": "finale.W.recruit.5.confused.pray",
+  "en": "One voice leads the prayer, but everyone joins in. Some pray to God in Heaven, some to the powers ruling this place. Others still you can't hear, but it doesn't matter.",
+  "fr": "Une voix mène la prière, mais tous la rejoignent. certains prient le Dieu des Cieux, et d'autres les puissances qui gouvernent cet endroit. D'autres se taisent, mais cela n'a pas d'importance."
+ },
+ {
+  "idx": 465,
+  "key": "Action.DisplayText.Text_110",
+  "en": "The devilish mask lies in the snow, left here by the Farmer who wouldn't dare take it with him. It's warm to the touch, like fresh blood. Dark power hangs over it.\n\n[[s:gain.hornedmask]]",
+  "fr": "Le masque diabolique repose dans la neige, abandonné là par le fermier qui n'a pas osé l'emporter avec lui. Il est chaud au toucher, comme du sang frais. Un sombre pouvoir en émane.\n\n[[s:gain.hornedmask]]"
+ },
+ {
+  "idx": 467,
+  "key": "poi.abandoned.door.axe",
+  "en": "You put all your strength behind the steel you hold. One strike, then another, and the door splinters and breaks.",
+  "fr": "Vous mettez toutes vos forces dans l'acier que vous tenez. Un coup, puis un autre, et la porte finit par se fendre et céder."
+ },
+ {
+  "idx": 468,
+  "key": "Action.DisplayText.Text_111",
+  "en": "Carefully and delicately, you pry open his dead fingers. The mask is warm to the touch, like fresh blood. Dark power hangs over it.\n\n[[s:gain.hornedmask]]",
+  "fr": "Aussi doucement que délicatement, vous desserrez les doigts morts. Le masque est chaud au toucher, comme le sang frais. Un sombre pouvoir flotte au-dessus de lui.\n\n[[s:gain.hornedmask]]"
+ },
+ {
+  "idx": 470,
+  "key": "Action.DisplayText.Text_107",
+  "en": "They say the water from Saint Simon's Spring holds miraculous properties. Feeling its strange warmth, you're inclined to agree.\n\n[[s:gain.holywater]]\n[[s:gain.dice.1]]",
+  "fr": "Ils disent que l'eau de la Source de Saint-Simon possède des propriétés miraculeuses. Ayant ressenti son étrange chaleur, vous auriez tendance à être d'accord.\n\n[[s:gain.holywater]]\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 471,
+  "key": "Action.DisplayText.Text_112",
+  "en": "You feel uneasy touching it, even more so taking it from the dead. His fingers are like stone. You must relent.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]",
+  "fr": "Vous vous sentez mal à l'aise en le touchant, et le fait de le prendre à un mort n'est pas pour vous rassurer. Ses doigts sont durs comme la pierre. Vous devez renoncer.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 472,
+  "key": "Action.DisplayText.Text_108",
+  "en": "The tracks are half-covered by fresh snow. You quickly lose the trail between the rocks and briars. As you turn back, you feel a strange sense of unease.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "fr": "Les traces sont à moitié recouvertes de neige fraiche. Entre les rochers et les ronces, vous perdez rapidement la piste. Alors que vous vous apprêtez à faire demi-tour, vous éprouvez un curieux malaise.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 473,
+  "key": "Action.DisplayText.Text_113",
+  "en": "A boy in peasant's garb lies dead in the snow. Cold and almost blue, there is no question that he froze to death. In his hand, he clutches a devilish, horned mask. His other hand is bloody and mutilated, missing its fingers.\n[[cs:poi.spring.body]]\n\n[[s:gain.exp.1]]",
+  "fr": "Un garçon vêtu en paysan est allongé, mort, dans la neige. Gelé et presque bleu, il ne fait aucun doute qu'il est mort de froid. Dans une de ses mains, il serre un masque à cornes diabolique. Son autre main est rouge de sang et mutilée... elle a perdu ses doigts.\n[[cs:poi.spring.body]]\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 474,
+  "key": "Action.DisplayText.Text_114",
+  "en": "The animal, forced to feed on frozen grass for who knows how long, eagerly approaches you. Not long after, it trusts you enough for you to get on its back.\n\n[[s:gain.stallion]]\n[[s:lose.last-scanned]]",
+  "fr": "Contraint de se nourrir d'herbe gelée depuis Dieu sait combien de temps, l'animal s'approche de vous avec empressement. Assez vite, il vous fait suffisamment confiance pour vous accepter sur son dos.\n\n[[s:gain.stallion]]\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 475,
+  "key": "Action.DisplayText.Text_109",
+  "en": "The tracks are a few days old and covered by fresh snow, but you never lose sight of them. As you follow the trail into a thorny thicket, you stumble upon a grim sight.",
+  "fr": "Les traces sont vieilles de quelques jours et recouvertes de neige fraîche, mais vous parvenez à ne pas les perdre. Alors que vous suivez la piste dans un buisson d'épines, vous tombez sur un spectacle désolant."
+ },
+ {
+  "idx": 476,
+  "key": "Action.DisplayText.Text_115",
+  "en": "Seems like you have a good hand for horses… Spending time to approach slowly and speak softly, you manage to climb onto the Stallion's back. It doesn't object.\n\n[[s:gain.stallion]]",
+  "fr": "Vous êtes doué avec les chevaux ! En vous approchant patiemment de lui et en lui parlant doucement, vous parvenez à monter sur le dos de l'étalon sans qu'il manifeste la moindre réticence.\n\n[[s:gain.stallion]]"
+ },
+ {
+  "idx": 477,
+  "key": "Action.DisplayText.Text_120",
+  "en": "You get its attention and keep a safe distance. It follows you, cautiously, seeing you as perhaps easier prey. By guile and patience, you lead it astray while you yourself return to the field. The horse is safe for now.",
+  "fr": "Vous attirez son attention tout en restant à distance. Il vous suit prudemment, vous percevant comme une proie sans doute plus facile. À force de ruse et de patience, vous parvenez à le semer, puis à retourner au champ. Pour l'heure, le cheval est sauf."
+ },
+ {
+  "idx": 478,
+  "key": "finale.W.recruit.4.exhaustion",
+  "en": "Exhaustion grips you, but whatever powers preside here accept your gift of determination.",
+  "fr": "La fatigue vous assaille, mais les pouvoirs qui sont à l'œuvre ici acceptent votre don si volontaire."
+ },
+ {
+  "idx": 479,
+  "key": "Action.DisplayText.Text_121",
+  "en": "Did you take it by surprise? By your strength and determination alone, you drive the wolf away, with nothing but some grazes in return.\n\n[[s:gain.bloodytrophy]]",
+  "fr": "L'avez-vous pris par surprise ? Votre force et votre détermination ont suffi à faire fuir le loup, sans subir davantage que des égratignures superficielles.\n\n[[s:gain.bloodytrophy]]"
+ },
+ {
+  "idx": 480,
+  "key": "Action.DisplayText.Text_116",
+  "en": "This horse seems both friendly and cautious… It won't approach you, but it doesn't run far. Maybe you could try a different approach?\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]",
+  "fr": "Ce cheval semble à la fois amical et méfiant. Il ne s'approche pas de vous, mais il ne s'éloigne pas non plus. Peut-être devriez-vous adopter une approche différente ?\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 481,
+  "key": "Action.DisplayText.Text_117",
+  "en": "It's of no use when it comes to horse catching.",
+  "fr": "Cela ne sert à rien lorsqu'il s'agit d'apprivoiser un cheval."
+ },
+ {
+  "idx": 482,
+  "key": "Action.DisplayText.Text_123",
+  "en": "It's large and hungry, but it's no match against steel. Soon, the wolf lies dead.\n\n[[s:gain.bloodytrophy]]",
+  "fr": "Il est grand et affamé, mais n'est pas de taille face à l'acier. Rapidement, le loup est mort.\n\n[[s:gain.bloodytrophy]]"
+ },
+ {
+  "idx": 483,
+  "key": "Action.DisplayText.Text_118",
+  "en": "There's nothing one can't do with a bit of rope and a lot of patience… Soon, you're able to get on the Stallion's back.\n\n[[s:gain.stallion]]\n[[s:lose.last-scanned]]",
+  "fr": "Il n'y a rien qu'on ne puisse faire avec un morceau de corde et un peu de patience… Bientôt, vous parvenez à monter sur le dos de l'étalon.\n\n[[s:gain.stallion]]\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 484,
+  "key": "Action.DisplayText.Text_124",
+  "en": "You charge, but the wolf pounces upon you, knocking you off your feet with ease. It bites ferociously, and before you shake it off, you receive several painful wounds.\n\n[[s:lose.dice.1]]\n[[s:lose.power.2]]\n[[s:gain.exp.1]]",
+  "fr": "Vous chargez, mais le loup bondit sur vous, vous renversant sans difficulté. Il mord férocement, et le temps de vous dégager, vous avez déjà subi plusieurs blessures douloureuses.\n\n[[s:lose.dice.1]]\n[[s:lose.power.2]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 485,
+  "key": "poi.church.witch",
+  "en": "\"I can't believe I'm asking you about this, Witch, but I have a dilemma,\"",
+  "fr": "« Je n'arrive pas à croire que je vous demande ça, Sorcière, mais je fais face à un dilemme, »"
+ },
+ {
+  "idx": 486,
+  "key": "Action.DisplayText.Text_119",
+  "en": "Hungry and powerful, it's still just an animal, and fire drives it away in fear.\nThe horse is safe for now.",
+  "fr": "Aussi puissant et affamé soit-il, il n'en reste pas moins un animal, et le feu le fait fuir.\nLe cheval est sauf, pour le moment."
+ },
+ {
+  "idx": 487,
+  "key": "Action.DisplayText.Text_130",
+  "en": "\"You speak of noble things,\" says the Poor Farmer, as you explain your cause, \"and your deeds are also noble. I will help you.\"\n\n[[s:progress.Recruit]]",
+  "fr": "« Vos paroles sont nobles », dit le pauvre fermier alors que vous exposez votre cause, « et vos actes le sont tout autant. Je vous aiderai. »\n\n[[s:progress.Recruit]]"
+ },
+ {
+  "idx": 488,
+  "key": "Action.DisplayText.Text_125",
+  "en": "The wolf doesn't chase you for long, eager to return to more worthwhile prey, but still, you end up dead tired before you finally get away.\n\n[[s:lose.dice.all]]",
+  "fr": "Le loup ne vous pourchasse pas longtemps, préférant s'en retourner vers une proie plus intéressante, mais c'est exsangue que vous parvenez finalement à fuir.\n\n[[s:lose.dice.all]]"
+ },
+ {
+  "idx": 489,
+  "key": "Action.DisplayText.Text_131",
+  "en": "\"Good sir,\" he says, \"you've helped a poor man, it seems purely by the goodness of your heart. I shall stand with you when the time comes.\"\n\n[[s:progress.Recruit]]",
+  "fr": "« Mon bon monsieur, » dit-il, « vous avez aidé un pauvre homme par pure bonté d'âme. Je me tiendrai à vos côtés lorsque le temps sera venu. »\n\n[[s:progress.Recruit]]"
+ },
+ {
+  "idx": 490,
+  "key": "Action.DisplayText.Text_126",
+  "en": "The Stallion will have to fend for itself for now. You run before the wolf gives chase and, in hiding, rethink your plan.",
+  "fr": "L'étalon va devoir se débrouiller seul pour le moment. Vous courez avant que le loup ne vous prenne en chasse, et repensez votre plan une fois à l'abri."
+ },
+ {
+  "idx": 491,
+  "key": "Action.DisplayText.Text_127",
+  "en": "The wolf gives chase and, worse yet, quickly catches up! After a short desperate struggle, you manage to get away, with several bite marks.\n\n[[s:lose.dice.1]]\n[[s:lose.power.2]]\n[[s:gain.exp.1]]",
+  "fr": "Le loup vous prend en chasse et, pis encore, parvient à vous rattraper ! Après une courte lutte désespérée, vous parvenez à vous enfuir avec plusieurs marques de morsure.\n\n[[s:lose.dice.1]]\n[[s:lose.power.2]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 492,
+  "key": "Action.DisplayText.Text_132",
+  "en": "\"That might help against the fox! Will you be willing to help?\"",
+  "fr": "« Cela pourrait être utile contre le renard ! Apporterez-vous votre aide ? »"
+ },
+ {
+  "idx": 493,
+  "key": "Action.DisplayText.Text_128",
+  "en": "Nothing else worthwhile happens on the frozen field.",
+  "fr": "Rien d'autre ne suscite votre intérêt dans le champ gelé."
+ },
+ {
+  "idx": 494,
+  "key": "Action.DisplayText.Text_133",
+  "en": "\"By God, the fingers might be his!\" they exclaim. \"What terrible fate must have befallen him? He didn't deserve such a punishment!\"",
+  "fr": "« Mon Dieu, ce pourraient être ses doigts ! » s'exclament-ils. « Quel destin terrible a-t-il subi ? Il ne méritait pas un tel châtiment ! »"
+ },
+ {
+  "idx": 495,
+  "key": "Action.DisplayText.Text_129",
+  "en": "The Poor Farmer sighs. \"Listen, I have no love for the one you serve, but even in times like these, you helped a man in need. I won't let you go unrewarded.\"\n\n[[s:gain.coin.1]]\n[[s:gain.exp.2]]",
+  "fr": "Le pauvre fermier soupire. « Écoutez, je ne porte pas dans mon cœur la personne que vous servez, mais vous avez aidé un homme dans le besoin malgré les temps que nous vivons. Je ne vous laisserai pas partir sans récompense. »\n\n[[s:gain.coin.1]]\n[[s:gain.exp.2]]"
+ },
+ {
+  "idx": 496,
+  "key": "Action.DisplayText.Text_134",
+  "en": "You tell them of the dead boy you've found. You lead them to the place, and their fears are confirmed. Their grief is deep, but so is their gratitude. Somehow, the morbid discovery was better than the horror of not knowing.",
+  "fr": "Vous leur parlez du cadavre du jeune garçon que vous avez découvert. Vous les menez sur le lieu et leurs craintes se confirment. Leur chagrin est profond, tout comme leur gratitude. Quelque part, mieux valait cette macabre certitude que l'angoisse terrifiante de ne pas savoir."
+ },
+ {
+  "idx": 497,
+  "key": "Action.DisplayText.Text_135",
+  "en": "\"You might as well have this,\" says the Farmer, handing you some coins. \"Found it under the boy's bed. What trouble must he have gotten himself into…\"\n\n[[s:gain.coin.2]]",
+  "fr": "« Peut-être aurez-vous l'usage de ceci, » dit le fermier en vous tendant quelques pièces. « Je les ai trouvées sous le lit du garçon. Je me demande bien dans quel pétrin il s'était fourré… »\n\n[[s:gain.coin.2]]"
+ },
+ {
+  "idx": 498,
+  "key": "Action.DisplayText.Text_140",
+  "en": "You poison a piece of meat provided by the Poor Farmer and leave it near the chicken coop. In the morning, you check the result and find the fox's frozen carcass.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
+  "fr": "Vous empoisonnez un morceau de viande fourni par le pauvre fermier et le laissez à proximité du poulailler. Le lendemain matin, vous allez constater les résultats et découvrez la carcasse gelée du renard.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 499,
+  "key": "Action.DisplayText.Text_141",
+  "en": "Was your question too forward? They refuse to tell you anything. The woman sobs quietly, while the man keeps his eyes fixed on the fireplace.\n\n[[s:gain.exp.1]]\n[[s:lose.intelligence.1]]",
+  "fr": "Est-ce que votre question était trop directe ? Ils refusent de vous dire quoi que ce soit. La femme sanglote en silence pendant que l'homme a le regard rivé sur la cheminée.\n\n[[s:gain.exp.1]]\n[[s:lose.intelligence.1]]"
+ },
+ {
+  "idx": 500,
+  "key": "Action.DisplayText.Text_136",
+  "en": "…and you miss, scaring it off! You'll have to wait until it comes again.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
+  "fr": "… et vous ratez, ce qui l'effraie ! Vous allez devoir attendre qu'il revienne.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 501,
+  "key": "Action.DisplayText.Text_142",
+  "en": "This will not help you to trap or hunt the fox.",
+  "fr": "Cela ne vous aidera pas à piéger ou à chasser le renard."
+ },
+ {
+  "idx": 502,
+  "key": "Action.DisplayText.Text_137",
+  "en": "…and the pesky animal falls dead. The Poor Farmer rejoices.\n\n[[s:gain.bloodytrophy]]",
+  "fr": "… et le satané animal s'effondre, mort. Le pauvre fermier s'en réjouit.\n\n[[s:gain.bloodytrophy]]"
+ }
+]

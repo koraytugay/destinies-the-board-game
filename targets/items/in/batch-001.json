@@ -1,0 +1,458 @@
+[
+ {
+  "idx": 0,
+  "key": "DB.Item.InGameName_60",
+  "en": "Spade",
+  "fr": "Bêche"
+ },
+ {
+  "idx": 1,
+  "key": "DB.Item.InGameName_55",
+  "en": "Shield",
+  "fr": "Bouclier"
+ },
+ {
+  "idx": 2,
+  "key": "DB.Item.InGameName_61",
+  "en": "Stallion",
+  "fr": "Étalon"
+ },
+ {
+  "idx": 3,
+  "key": "DB.Item.InGameName_56",
+  "en": "Signet Ring",
+  "fr": "Anneau Sigillaire"
+ },
+ {
+  "idx": 4,
+  "key": "DB.Item.InGameName_57",
+  "en": "Silver Dagger",
+  "fr": "Dague en Argent"
+ },
+ {
+  "idx": 5,
+  "key": "DB.Item.InGameName_62",
+  "en": "Stone Idol",
+  "fr": "Idole de Pierre"
+ },
+ {
+  "idx": 6,
+  "key": "DB.Item.InGameName_58",
+  "en": "Silver Spear",
+  "fr": "Lance en Argent"
+ },
+ {
+  "idx": 7,
+  "key": "DB.Item.InGameName_63",
+  "en": "Sword",
+  "fr": "Épée"
+ },
+ {
+  "idx": 8,
+  "key": "DB.Item.InGameName_59",
+  "en": "Skull of Saint",
+  "fr": "Crâne de Saint"
+ },
+ {
+  "idx": 9,
+  "key": "DB.Item.InGameName_64",
+  "en": "Talisman",
+  "fr": "Talisman"
+ },
+ {
+  "idx": 10,
+  "key": "DB.Item.InGameName_70",
+  "en": "Tarot Card: World",
+  "fr": "Carte de Tarot : Le Monde"
+ },
+ {
+  "idx": 11,
+  "key": "DB.Item.InGameName_65",
+  "en": "Tarot Card: Death",
+  "fr": "Carte de Tarot : La Mort"
+ },
+ {
+  "idx": 12,
+  "key": "DB.Item.InGameName_71",
+  "en": "Toolbox",
+  "fr": "Boîte à Outils"
+ },
+ {
+  "idx": 13,
+  "key": "DB.Item.InGameName_66",
+  "en": "Tarot Card: Fool",
+  "fr": "Carte de Tarot : Le Fou"
+ },
+ {
+  "idx": 14,
+  "key": "DB.Item.InGameName_72",
+  "en": "Torch",
+  "fr": "Torche"
+ },
+ {
+  "idx": 15,
+  "key": "DB.Item.InGameName_67",
+  "en": "Tarot Card: Judgement",
+  "fr": "Carte de Tarot : Le Jugement"
+ },
+ {
+  "idx": 16,
+  "key": "DB.Item.InGameName_73",
+  "en": "Trap",
+  "fr": "Piège"
+ },
+ {
+  "idx": 17,
+  "key": "DB.Item.InGameName_68",
+  "en": "Tarot Card: Moon",
+  "fr": "Carte de Tarot : La Lune"
+ },
+ {
+  "idx": 18,
+  "key": "DB.Item.InGameName_74",
+  "en": "Votive Candle",
+  "fr": "Cierge Votif"
+ },
+ {
+  "idx": 19,
+  "key": "DB.Item.InGameName_69",
+  "en": "Tarot Card: Popess",
+  "fr": "Carte de Tarot : La Papesse"
+ },
+ {
+  "idx": 20,
+  "key": "DB.Item.InGameName_75",
+  "en": "Will-o'-Wisp",
+  "fr": "Feu Follet"
+ },
+ {
+  "idx": 21,
+  "key": "DB.Item.InGameName_76",
+  "en": "Wolf Den Trophy",
+  "fr": "Trophée de la Tanière des Loups"
+ },
+ {
+  "idx": 22,
+  "key": "DB.Item.InGameName_1",
+  "en": "Alcohol",
+  "fr": "Alcool"
+ },
+ {
+  "idx": 23,
+  "key": "DB.Item.InGameName_2",
+  "en": "Ashes of Saint",
+  "fr": "Cendres de Saint"
+ },
+ {
+  "idx": 24,
+  "key": "DB.Item.InGameName_3",
+  "en": "Bell",
+  "fr": "Cloche"
+ },
+ {
+  "idx": 25,
+  "key": "DB.Item.InGameName_4",
+  "en": "Blessed Soul",
+  "fr": "Âme Sacrée"
+ },
+ {
+  "idx": 26,
+  "key": "DB.Item.InGameName_5",
+  "en": "Bloody Trophy",
+  "fr": "Trophée Ensanglanté"
+ },
+ {
+  "idx": 27,
+  "key": "DB.Item.InGameName_6",
+  "en": "Bow",
+  "fr": "Arc"
+ },
+ {
+  "idx": 28,
+  "key": "DB.Item.InGameName_7",
+  "en": "Censer",
+  "fr": "Encensoir"
+ },
+ {
+  "idx": 29,
+  "key": "DB.Item.InGameName_8",
+  "en": "Chainmail",
+  "fr": "Cotte de Mailles"
+ },
+ {
+  "idx": 30,
+  "key": "DB.Item.InGameName_9",
+  "en": "Chalice",
+  "fr": "Calice"
+ },
+ {
+  "idx": 31,
+  "key": "DB.Item.InGameName_10",
+  "en": "Copper Sickle",
+  "fr": "Serpe en cuivre"
+ },
+ {
+  "idx": 32,
+  "key": "DB.Item.InGameName_11",
+  "en": "Corrupted Paw",
+  "fr": "Patte Corrompue"
+ },
+ {
+  "idx": 33,
+  "key": "DB.Item.InGameName_12",
+  "en": "Crosier",
+  "fr": "Crosse"
+ },
+ {
+  "idx": 34,
+  "key": "DB.Item.InGameName_13",
+  "en": "Crossbow",
+  "fr": "Arbalète"
+ },
+ {
+  "idx": 35,
+  "key": "DB.Item.InGameName_14",
+  "en": "Crow",
+  "fr": "Corbeau"
+ },
+ {
+  "idx": 36,
+  "key": "DB.Item.InGameName_15",
+  "en": "Crucifix",
+  "fr": "Crucifix"
+ },
+ {
+  "idx": 37,
+  "key": "DB.Item.InGameName_20",
+  "en": "Doctor's Mask",
+  "fr": "Masque de Médecin"
+ },
+ {
+  "idx": 38,
+  "key": "DB.Item.InGameName_16",
+  "en": "Cursed Soul",
+  "fr": "Âme Maudite"
+ },
+ {
+  "idx": 39,
+  "key": "DB.Item.InGameName_21",
+  "en": "Dog",
+  "fr": "Chien"
+ },
+ {
+  "idx": 40,
+  "key": "DB.Item.InGameName_17",
+  "en": "Devil's Horn",
+  "fr": "Corne de Démon"
+ },
+ {
+  "idx": 41,
+  "key": "DB.Item.InGameName_22",
+  "en": "Flail",
+  "fr": "Fléau d'Armes"
+ },
+ {
+  "idx": 42,
+  "key": "DB.Item.InGameName_18",
+  "en": "Dice",
+  "fr": "Dés"
+ },
+ {
+  "idx": 43,
+  "key": "DB.Item.InGameName_23",
+  "en": "Flute",
+  "fr": "Flûte"
+ },
+ {
+  "idx": 44,
+  "key": "DB.Item.InGameName_19",
+  "en": "Divine Sword",
+  "fr": "Épée Divine"
+ },
+ {
+  "idx": 45,
+  "key": "DB.Item.InGameName_24",
+  "en": "Food",
+  "fr": "Nourriture"
+ },
+ {
+  "idx": 46,
+  "key": "DB.Item.InGameName_30",
+  "en": "Heart of the Swarm",
+  "fr": "Cœur de la Nuée"
+ },
+ {
+  "idx": 47,
+  "key": "DB.Item.InGameName_25",
+  "en": "Garotte",
+  "fr": "Garrot"
+ },
+ {
+  "idx": 48,
+  "key": "DB.Item.InGameName_31",
+  "en": "Herbs",
+  "fr": "Herbes"
+ },
+ {
+  "idx": 49,
+  "key": "DB.Item.InGameName_26",
+  "en": "Hand Mirror",
+  "fr": "Miroir à Main"
+ },
+ {
+  "idx": 50,
+  "key": "DB.Item.InGameName_32",
+  "en": "Holy Water",
+  "fr": "Eau Bénite"
+ },
+ {
+  "idx": 51,
+  "key": "DB.Item.InGameName_27",
+  "en": "Harvest Wreath",
+  "fr": "Bouquet de Moisson"
+ },
+ {
+  "idx": 52,
+  "key": "DB.Item.InGameName_33",
+  "en": "Horned Mask",
+  "fr": "Masque Cornu"
+ },
+ {
+  "idx": 53,
+  "key": "DB.Item.InGameName_28",
+  "en": "Hatchet",
+  "fr": "Hachette"
+ },
+ {
+  "idx": 54,
+  "key": "DB.Item.InGameName_34",
+  "en": "Horse",
+  "fr": "Cheval"
+ },
+ {
+  "idx": 55,
+  "key": "DB.Item.InGameName_29",
+  "en": "Heart of Saint",
+  "fr": "Cœur de Saint"
+ },
+ {
+  "idx": 56,
+  "key": "DB.Item.InGameName_40",
+  "en": "Lyre",
+  "fr": "Lyre"
+ },
+ {
+  "idx": 57,
+  "key": "DB.Item.InGameName_35",
+  "en": "Innocent Blood",
+  "fr": "Sang des Innocents"
+ },
+ {
+  "idx": 58,
+  "key": "DB.Item.InGameName_41",
+  "en": "Magic Flower",
+  "fr": "Fleur Magique"
+ },
+ {
+  "idx": 59,
+  "key": "DB.Item.InGameName_36",
+  "en": "Ladder",
+  "fr": "Échelle"
+ },
+ {
+  "idx": 60,
+  "key": "DB.Item.InGameName_42",
+  "en": "Medicine",
+  "fr": "Médicament"
+ },
+ {
+  "idx": 61,
+  "key": "DB.Item.InGameName_37",
+  "en": "Lantern",
+  "fr": "Lanterne"
+ },
+ {
+  "idx": 62,
+  "key": "DB.Item.InGameName_43",
+  "en": "Net",
+  "fr": "Filet"
+ },
+ {
+  "idx": 63,
+  "key": "DB.Item.InGameName_38",
+  "en": "Legal Document",
+  "fr": "Document officiel"
+ },
+ {
+  "idx": 64,
+  "key": "DB.Item.InGameName_44",
+  "en": "Obsidian Knife",
+  "fr": "Couteau d'Obsidienne"
+ },
+ {
+  "idx": 65,
+  "key": "DB.Item.InGameName_39",
+  "en": "Lockpick",
+  "fr": "Outils de Voleur"
+ },
+ {
+  "idx": 66,
+  "key": "DB.Item.InGameName_45",
+  "en": "Occult Folio",
+  "fr": "Folio Occulte"
+ },
+ {
+  "idx": 67,
+  "key": "DB.Item.InGameName_50",
+  "en": "Rope",
+  "fr": "Corde"
+ },
+ {
+  "idx": 68,
+  "key": "DB.Item.InGameName_51",
+  "en": "Rosary",
+  "fr": "Chapelet"
+ },
+ {
+  "idx": 69,
+  "key": "DB.Item.InGameName_46",
+  "en": "Ornamented Key",
+  "fr": "Clef Ouvragée"
+ },
+ {
+  "idx": 70,
+  "key": "DB.Item.InGameName_52",
+  "en": "Sacred Banner",
+  "fr": "Bannière Sacrée"
+ },
+ {
+  "idx": 71,
+  "key": "DB.Item.InGameName_47",
+  "en": "Parchments",
+  "fr": "Parchemins"
+ },
+ {
+  "idx": 72,
+  "key": "DB.Item.InGameName_53",
+  "en": "Salt",
+  "fr": "Sel"
+ },
+ {
+  "idx": 73,
+  "key": "DB.Item.InGameName_48",
+  "en": "Poison",
+  "fr": "Poison"
+ },
+ {
+  "idx": 74,
+  "key": "DB.Item.InGameName_54",
+  "en": "Sheep",
+  "fr": "Mouton"
+ },
+ {
+  "idx": 75,
+  "key": "DB.Item.InGameName_49",
+  "en": "Reaper's Blade",
+  "fr": "Lame de la Faucheuse"
+ }
+]

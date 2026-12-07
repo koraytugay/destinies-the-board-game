@@ -1,0 +1,68 @@
+[
+ {
+  "idx": 161,
+  "key": "Label.EnterCommunityScenarioCodeDescription",
+  "en": "Enter private scenario Sharing Key.",
+  "fr": "Entrez la clé de partage du scénario privé."
+ },
+ {
+  "idx": 162,
+  "key": "StartTurn.Label.YourTurn",
+  "en": "It's your turn,",
+  "fr": "C'est votre tour,"
+ },
+ {
+  "idx": 163,
+  "key": "Scenario.Error.OnlineAvailability",
+  "en": "Network error. Failed getting scenario download manifest.",
+  "fr": "Erreur de réseau."
+ },
+ {
+  "idx": 164,
+  "key": "Camera.Permission.OpenSettings.Rationale",
+  "en": "It looks like you denied the app permission to access your camera. Therefore, the game cannot work properly, and you can't play! \n \nTo fix it, please go to your device settings, find the \"Destinies\" app, and change its permission. Or reinstall the app to be prompted with the permission message again.",
+  "fr": "Il semblerait que vous ayez refusé l'accès à la caméra. De sorte que la caméra ne fonctionne pas... et que vous ne pouvez pas jouer !\n \nPour résoudre le problème, rendez-vous dans les paramètres de votre appareil, cherchez l'application Destinies, et modifiez ses permissions. Ou réinstallez l'application pour vous voir proposer la demande de permission à nouveau."
+ },
+ {
+  "idx": 165,
+  "key": "EndScenario.Label.YouWin",
+  "en": "You Win",
+  "fr": "Vous avez gagné"
+ },
+ {
+  "idx": 166,
+  "key": "Box.SoS.Scenario.TheSiegeOfMahdia.Description",
+  "en": "The vast crusader army and fleet lays siege to the pirate fortress of Mahdia, which stands on an inaccessible sea peninsula. Will your actions lead the city to fall, or does your Destiny lead elsewhere?",
+  "fr": "L'immense armée et la vaste flotte des croisés assiègent la forteresse pirate de Mahdia, qui s'élève au-dessus d'une péninsule inaccessible. Vos actes provoqueront-ils la chute de la cité... ou votre Destinée conduira-t-elle vos pas ailleurs ?"
+ },
+ {
+  "idx": 167,
+  "key": "SelectGameMode.Button.Challenge",
+  "en": "Challenger\n[small]Solo[/small]",
+  "fr": "Challenger\n[small]Solo[/small]"
+ },
+ {
+  "idx": 168,
+  "key": "Profiles.Button.CreateNewProfile",
+  "en": "New profile",
+  "fr": "Nouveau profil"
+ },
+ {
+  "idx": 169,
+  "key": "StartTurn.Label.RefreshDie",
+  "en": "Refresh an effort die [[i:effort_die]]",
+  "fr": "Régénérez un dé Effort [[i:effort_die]]"
+ },
+ {
+  "idx": 170,
+  "key": "CharacterSelection.Challenge.Error.CharacterCount",
+  "en": "Select your character.",
+  "fr": "Sélectionnez votre personnage."
+ },
+ {
+  "idx": 171,
+  "key": "Summon.Teammate.RetrieveActionMarker",
+  "en": "Retrieve your Action Marker.",
+  "fr": "Récupérez votre pion Action."
+ }
+]

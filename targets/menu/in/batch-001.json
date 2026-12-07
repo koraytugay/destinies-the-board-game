@@ -1,0 +1,482 @@
+[
+ {
+  "idx": 0,
+  "key": "Box.CoreBox.Scenario.AllShallBurn.Description",
+  "en": "Death walks the earth. The hungry void consumes what little light remains. As was foretold, the End of Days has come. Surely, the world is beyond saving. And yet, a few, marked by fate, persevere. The ancient powers are watching; can they still be swayed in their judgement?",
+  "fr": "La Mort visite la Terre. Le vide affamé consume le peu de lumière qui reste. Comme cela avait été prédit, la Fin des Jours est là. Il ne fait aucun doute que plus rien ne pourra sauver le monde. Pourtant, une poignée d'individus marqués par le destin persévèrent. Les anciennes puissances observent : leur jugement pourra-t-il encore être altéré ?"
+ },
+ {
+  "idx": 1,
+  "key": "AskAboutSharingEnjoyment.Prompt",
+  "en": "Did you enjoy playing Destinies?",
+  "fr": "Avez-vous aimé jouer à Destinies ?"
+ },
+ {
+  "idx": 2,
+  "key": "Url.Buy.AtG",
+  "en": "https://quack.at/destinies-app-get-the-board-game-atg",
+  "fr": "https://quack.at/destinies-app-get-the-board-game-atg"
+ },
+ {
+  "idx": 3,
+  "key": "Settings.Label.Sounds",
+  "en": "Sound & Music",
+  "fr": "Son & Musique"
+ },
+ {
+  "idx": 4,
+  "key": "CharacterSetup.TopMenu.Button.Back.Prompt",
+  "en": "Return to character selection?",
+  "fr": "Revenir au choix des personnages ?"
+ },
+ {
+  "idx": 5,
+  "key": "Profiles.Error.EmptyName",
+  "en": "Profile needs a name.",
+  "fr": "Le profil doit être nommé."
+ },
+ {
+  "idx": 6,
+  "key": "Url.Buy.Destinies",
+  "en": "https://links.luckyduckgames.com/dl/destinies-app-get-the-board-game",
+  "fr": "https://links.luckyduckgames.com/dl/destinies-app-get-the-board-game"
+ },
+ {
+  "idx": 7,
+  "key": "Box.SoS.Scenario.TheFateOfSahara.Description",
+  "en": "The powerful Ifrit has returned to its ancient kingdom in the Saharan desert. What changes will be brought to this land by its destructive rage? Will it be your Destiny to shape the fate of this land and its people?",
+  "fr": "Le puissant Éfrit est retourné dans son ancien Royaume du désert saharien. Comment ces terres seront-elles transformées par sa rage destructrice ? Votre destinée consistera-t-elle à modeler celle de ce pays et de son peuple ?"
+ },
+ {
+  "idx": 8,
+  "key": "SelectGameMode.Label.Continue",
+  "en": "Continue",
+  "fr": "Continuer"
+ },
+ {
+  "idx": 9,
+  "key": "CharacterSelection.TopMenu.Button.Back.Prompt",
+  "en": "Return to the introduction?",
+  "fr": "Revenir à l'introduction ?"
+ },
+ {
+  "idx": 10,
+  "key": "MapSetup.Label.ReplaceMapTile",
+  "en": "Replace tile [[mt:{0}]] as indicated.",
+  "fr": "Replacez la tuile [[mt:{0}]] comme indiqué."
+ },
+ {
+  "idx": 11,
+  "key": "Box.WW.Scenario.SomethingWicked.Description",
+  "en": "An ancient power stirs in its sleep. Shadows grow darker. Monsters prowl the once safe paths.",
+  "fr": "Un être ancien, d'une puissance redoutable, s'agite dans son sommeil. Les ténèbres s'étendent et des monstres rôdent sur les sentiers, qui n'offrent désormais plus la moindre sécurité."
+ },
+ {
+  "idx": 12,
+  "key": "Label.AppRequiresBoardGameSoSExpansion",
+  "en": "You need the Sea of Sand expansion to play these scenarios.",
+  "fr": "Vous avez besoin de l'extension Mer de Sable pour jouer ces scénarios."
+ },
+ {
+  "idx": 13,
+  "key": "Scenario.Description.Campaign",
+  "en": "Campaign: {0}/{1}",
+  "fr": "Campagne : {0}/{1}"
+ },
+ {
+  "idx": 14,
+  "key": "EndScenario.Label.YouLost",
+  "en": "You Lose",
+  "fr": "Vous avez perdu"
+ },
+ {
+  "idx": 15,
+  "key": "Button.NotNow",
+  "en": "Not Now",
+  "fr": "Pas maintenant"
+ },
+ {
+  "idx": 16,
+  "key": "Button.Scenario.Update",
+  "en": "Update",
+  "fr": "Mettre à jour"
+ },
+ {
+  "idx": 17,
+  "key": "ScenarioIntro.TopMenu.Button.Back.Prompt",
+  "en": "Return to the game mode selection?",
+  "fr": "Revenir à la sélection du mode de jeu ?"
+ },
+ {
+  "idx": 18,
+  "key": "Button.SummonTeammate",
+  "en": "Summon\n[small]Teammate[/small]",
+  "fr": "Invoquez\n[small]Teammate[/small]"
+ },
+ {
+  "idx": 19,
+  "key": "Label.ReportReason.Bug",
+  "en": "Bug",
+  "fr": "Bug"
+ },
+ {
+  "idx": 20,
+  "key": "MapSetup.Label.PlaceMapTile.FaceDown",
+  "en": "Place tile [[mt:{0}]] face down as indicated.",
+  "fr": "Placez la tuile [[mt:{0}]] face cachée comme indiqué."
+ },
+ {
+  "idx": 21,
+  "key": "MapSetup.Label.RemovePoI",
+  "en": "Remove [[i:poi]] {0}.",
+  "fr": "Retirez [[i:poi]] {0}."
+ },
+ {
+  "idx": 22,
+  "key": "AppLoading.Label.MissingFilesError",
+  "en": "Essential files are missing. Enable the Internet and restart the app.",
+  "fr": "Il manque des fichiers essentiels. Connectez-vous à internet et relancez l'application."
+ },
+ {
+  "idx": 23,
+  "key": "Box.CoreBox.Title",
+  "en": "Destinies",
+  "fr": "Destinies"
+ },
+ {
+  "idx": 24,
+  "key": "Label.AppRequiresBoardGameMaFExpansion",
+  "en": "You need the Myth and Folklore expansion to play these scenarios.",
+  "fr": "L'extension Mythes et Folklores est requise pour jouer ces scénarios."
+ },
+ {
+  "idx": 25,
+  "key": "Box.CoreBox.Scenario.FeastOfFamine.Title",
+  "en": "Feast of Famine",
+  "fr": "Les Agapes de la Disette"
+ },
+ {
+  "idx": 26,
+  "key": "Box.CoreBox.Scenario.SuchIsHerConquest.Title",
+  "en": "Such is Her Conquest",
+  "fr": "Telle est Sa Conquête"
+ },
+ {
+  "idx": 27,
+  "key": "Label.CommunityScenarios.WarningText",
+  "en": "[[s:Box.CS.Description]]\n\nDo you want to continue?",
+  "fr": "[[s:Box.CS.Description]]\n\nSouhaitez-vous continuer ?"
+ },
+ {
+  "idx": 28,
+  "key": "Box.CS.Title",
+  "en": "Community Scenarios",
+  "fr": "Scénarios de la communauté"
+ },
+ {
+  "idx": 29,
+  "key": "CharacterSelection.Label.Title",
+  "en": "Choose your characters",
+  "fr": "Choisissez vos personnages"
+ },
+ {
+  "idx": 30,
+  "key": "Settings.Label.VoiceOther",
+  "en": "Intro voice-over",
+  "fr": "Introduction en voix off"
+ },
+ {
+  "idx": 31,
+  "key": "Box.AtG.Scenario.AtG.Title",
+  "en": "All That Glitters",
+  "fr": "Tout ce qui Brille"
+ },
+ {
+  "idx": 32,
+  "key": "CharacterSetup.Label.Power",
+  "en": "Power",
+  "fr": "Puissance"
+ },
+ {
+  "idx": 33,
+  "key": "Box.CoreBox.Scenario.TheBridesOfBloodAndIron.Title",
+  "en": "The Brides of Blood and Iron",
+  "fr": "Les Fiancées de Sang et d'Acier"
+ },
+ {
+  "idx": 34,
+  "key": "YoutTurnEnds.Prompt",
+  "en": "Your turn ends.",
+  "fr": "Fin du tour."
+ },
+ {
+  "idx": 35,
+  "key": "AskAboutSharingToBGG.Prompt",
+  "en": "Please consider rating Destinies on BoardGameGeek.\nRatings help us massively and we always want your feedback!",
+  "fr": "Pensez à noter Destinies sur BoardGameGeek.\nVos notes et retours nous aident énormément !"
+ },
+ {
+  "idx": 36,
+  "key": "Label.DownloadingPdf",
+  "en": "Downloading PDF please wait…",
+  "fr": "Pdf en cours de téléchargement. Veuillez patienter…"
+ },
+ {
+  "idx": 37,
+  "key": "MapSetup.Button.ShowMiniature",
+  "en": "Show the miniature",
+  "fr": "Révélez la figurine"
+ },
+ {
+  "idx": 38,
+  "key": "CharacterSelection.NormalMode.Error.CharacterCount",
+  "en": "Select at least two characters.",
+  "fr": "Sélectionnez au moins deux personnages."
+ },
+ {
+  "idx": 39,
+  "key": "Box.AtG.Description",
+  "en": "They say something lurks in the mine, carrying a ghostly lantern. Some say it’s the Treasurer, a protector spirit of the mines, but many fear something more sinister has taken its guise to prey on human greed.",
+  "fr": "Les mineurs affirment qu’une créature munie d’une lanterne fantomatique rôde dans les tunnels. Certains pensent qu’il s’agit du Trésorier, un esprit tutélaire des mines, mais la plupart craignent qu’une chose bien plus sinistre ait pris son apparence pour tirer profit de l’avidité humaine."
+ },
+ {
+  "idx": 40,
+  "key": "Box.WW.Scenario.SomethingWicked.Title",
+  "en": "Something Wicked",
+  "fr": "L'Éveil du mal"
+ },
+ {
+  "idx": 41,
+  "key": "MapSetup.Label.PlacePoI",
+  "en": "Place [[i:poi]] {0} as indicated.",
+  "fr": "Placez [[i:poi]] {0} comme indiqué."
+ },
+ {
+  "idx": 42,
+  "key": "Box.MaF.Scenario.TheEnemyWithin.Description",
+  "en": "The island of Mont-Saint-Michel has always been an extraordinary place, but the number of miraculous events occurring here in recent days exceeds anything in the history of Christendom. What force really lies behind these events?",
+  "fr": "L'île du Mont-Saint-Michel a toujours été un lieu extraordinaire, mais le nombre d'événements extraordinaires dont elle a été le cadre ces derniers jours dépasse tout ce que l'histoire de la chrétienté a connu. Quelle force est réellement à l'œuvre derrière ces mystères suspects ?"
+ },
+ {
+  "idx": 43,
+  "key": "VisitPoI.Prompt",
+  "en": "Visit the {0}?",
+  "fr": "Visiter {0} ?"
+ },
+ {
+  "idx": 44,
+  "key": "Profiles.Error.AlreadyExists",
+  "en": "A profile with this name already exists.",
+  "fr": "Un profil porte déjà ce nom."
+ },
+ {
+  "idx": 45,
+  "key": "Box.WW.Scenario.MidsummerRites.Title",
+  "en": "Midsummer Rites",
+  "fr": "Les Rites du solstice"
+ },
+ {
+  "idx": 46,
+  "key": "CharacterSetup.Label.Dexterity",
+  "en": "Dexterity",
+  "fr": "Dextérité"
+ },
+ {
+  "idx": 47,
+  "key": "Credits.Text.LDG",
+  "en": "[header]Game Design[/header]\nMichał Gołębiowski\nFilip Miłuński\n\n[header]Writing[/header]\nKarol Górniak\nRafał Wojda-Wołkowycki\nRafał Sadowski\nMichał Gołębiowski\n\n[header]Art Direction[/header]\nMateusz Komada\n\n[header]Illustrations[/header]\nMagdalena Leszczyńska\nKarolina Higa Nakazato\nJoanna Kozioł\nPiotr Arendzikowski\nMateusz Komada\nMatijos Gebreselassie\nKatarzyna Kosobucka\nDa Yu\nMythic Games team\n\n[header]Graphic Design[/header]\nKatarzyna Kosobucka\nMateusz Komada\n\n[header]Game Development[/header]\nMichał Gołębiowski\n\n[header]Game Direction[/header]\nMichał Gołębiowski\n\n[header]Creative Direction[/header]\nFilip Miłuński\n\n[header]Lead Programming[/header]\nMarcin Musiał\n\n[header]Additional Programming[/header]\nKrzysztof Szymanowski\n\n[header]Sculpts[/header]\nIreneusz Zieliński\nHexy Studio team\nMythic Games team\n\n[header]Technical 3D Arts[/header]\nMarcin Musiał\n\n[header]Producer[/header]\nVincent Vergonjeanne\n\n[header]Project Management[/header]\nHubert Czerski\nPrzemek Dołęgowski\n\n[header]Playtest Management[/header]\nTomasz Napierała\n\n[header]Playtesting[/header]\nTomasz Napierała\nWojciech Giżyński\n\n[header]Sound Effects[/header]\nBarry Doublet & The Balance Of Power",
+  "fr": "[header]Conception du jeu[/header]\nMichał Gołębiowski\nFilip Miłuński\n\n[header]Écriture[/header]\nKarol Górniak\nRafał Wojda-Wołkowycki\nRafał Sadowski\nMichał Gołębiowski\n\n[header]Direction artistique[/header]\nMateusz Komada\n\n[header]Illustrations[/header]\nMagdalena Leszczyńska\nKarolina Higa Nakazato\nJoanna Kozioł\nPiotr Arendzikowski\nMateusz Komada\nMatijos Gebreselassie\nKatarzyna Kosobucka\nDa Yu\nL'équipe de Mythic Games\n\n[header]Conception graphique[/header]\nKatarzyna Kosobucka\nMateusz Komada\n\n[header]Développement[/header]\nMichał Gołębiowski\n\n[header]Direction du jeu[/header]\nMichał Gołębiowski\n\n[header]Direction créative[/header]\nFilip Miłuński\n\n[header]Programmation[/header]\nMarcin Musiał\n\n[header]Programmation additionnelle[/header]\nKrzysztof Szymanowski\n\n[header]Sculptures[/header]\nIreneusz Zieliński\nL'équipe de Xehy Studio\nL'équipe de Mythic Games\n\n[header]Technical 3D Arts[/header]\nMarcin Musiał\n\n[header]Producteur[/header]\nVincent Vergonjeanne\n\n[header]Directeurs de projet[/header]\nHubert Czerski\nPrzemek Dołęgowski\n\n[header]Gestion des playtests[/header]\nTomasz Napierała\n\n[header]Playtests[/header]\nTomasz Napierała\nWojciech Giżyński\n\n[header]Effets sonores[/header]\nBarry Doublet & The Balance Of Power"
+ },
+ {
+  "idx": 48,
+  "key": "Box.MaF.Scenario.TheLostCathedral.Title",
+  "en": "The Lost Cathedral",
+  "fr": "La Cathédrale perdue"
+ },
+ {
+  "idx": 49,
+  "key": "ExploreMapTile.Prompt",
+  "en": "Explore tile [[mt:{0}]]?",
+  "fr": "Explorer la tuile [[mt:{0}]] ?"
+ },
+ {
+  "idx": 50,
+  "key": "Url.Buy.WW",
+  "en": "https://quack.at/destinies-app-get-the-board-game-ww",
+  "fr": "https://quack.at/destinies-app-get-the-board-game-ww"
+ },
+ {
+  "idx": 51,
+  "key": "Button.Scenario.Play",
+  "en": "Play",
+  "fr": "Jouer"
+ },
+ {
+  "idx": 52,
+  "key": "Box.CoreBox.Description",
+  "en": "Take part in the stories of the fated few, chosen to shape the events leading to the Final Judgement. Embrace your destiny and, maybe, find salvation.",
+  "fr": "Prenez part à l'histoire des quelques élus, marqués par le sort pour influer sur le cours des événements menant au Jugement Final. Embrassez votre destinée, et peut-être trouverez-vous le Salut."
+ },
+ {
+  "idx": 53,
+  "key": "Label.ReportReason.Abuse",
+  "en": "Abuse",
+  "fr": "Abus"
+ },
+ {
+  "idx": 54,
+  "key": "Box.CoreBox.Scenario.AllShallBurn.Title",
+  "en": "All Shall Burn",
+  "fr": "Tout doit brûler"
+ },
+ {
+  "idx": 55,
+  "key": "Label.Scenario.Rating",
+  "en": "Ratings: {0}",
+  "fr": "Évaluations : {0}"
+ },
+ {
+  "idx": 56,
+  "key": "Box.MaF.Scenario.ThePassionOfThorns.Description",
+  "en": "Melusine and Bittergale - two creatures of myth hold their sway over the beautiful land of Occitania. How will the humans' Destinies entwine with the ancient magical order?",
+  "fr": "Mélusine et Âprevent, deux créatures de contes de fée, maintiennent l'équilibre de la belle Occitanie. Quelle influence les Destinées humaines exerceront-elles sur cet ordre ancien et magique ?"
+ },
+ {
+  "idx": 57,
+  "key": "Box.SoS.Scenario.TheFateOfSahara.Title",
+  "en": "The Fate of the Sahara",
+  "fr": "Le Sort du Sahara"
+ },
+ {
+  "idx": 58,
+  "key": "CharacterSetup.Label.Intelligence",
+  "en": "Intelligence",
+  "fr": "Intelligence"
+ },
+ {
+  "idx": 59,
+  "key": "Box.AtG.Title",
+  "en": "All That Glitters",
+  "fr": "Tout ce qui Brille"
+ },
+ {
+  "idx": 60,
+  "key": "Profiles.Button.DeleteProfile",
+  "en": "Delete current profile",
+  "fr": "Supprimer le profil actuel"
+ },
+ {
+  "idx": 61,
+  "key": "Button.Credits",
+  "en": "Credits",
+  "fr": "Crédits"
+ },
+ {
+  "idx": 62,
+  "key": "SummonTeammate.Prompt",
+  "en": "Summon your teammate?\nThey must be within travel distance from you.",
+  "fr": "Invoquer votre coéquipier ?\nIl doit être à l'intérieur de la distance de déplacement normale."
+ },
+ {
+  "idx": 63,
+  "key": "Box.WW.Scenario.MidsummerRites.Description",
+  "en": "Fires burn bright. The Fern Flower has bloomed. In the darkness of the Forest, your destiny awaits.",
+  "fr": "Les feux de joie brûlent haut et clair. La fleur de fougère a éclos. Votre destinée vous attend dans l'obscurité de la forêt."
+ },
+ {
+  "idx": 64,
+  "key": "CharacterSetup.Label.Team",
+  "en": "Team: {0}",
+  "fr": "Équipe : {0}"
+ },
+ {
+  "idx": 65,
+  "key": "SelectGameMode.Button.Normal",
+  "en": "Normal\n[small]2-3 players[/small]",
+  "fr": "Normal\n[small]2-3 joueurs[/small]"
+ },
+ {
+  "idx": 66,
+  "key": "Label.AppRequiresBoardGameWWExpansion",
+  "en": "You need the Witchwood expansion to play these scenarios.",
+  "fr": "L'extension Sorcebois est nécessaire pour jouer à ces scénarios."
+ },
+ {
+  "idx": 67,
+  "key": "Label.Day",
+  "en": "Day {0}",
+  "fr": "Jour {0}"
+ },
+ {
+  "idx": 68,
+  "key": "Label.EnterReportDescriptionPlaceholder",
+  "en": "Enter report description…",
+  "fr": "Décrivez le problème…"
+ },
+ {
+  "idx": 69,
+  "key": "Profiles.Create.NamePlaceholder",
+  "en": "Enter profile name",
+  "fr": "Entrez le nom du profil"
+ },
+ {
+  "idx": 70,
+  "key": "SaveGame.GeneralInfo",
+  "en": "Game progress is saved automatically at the start of each in game day.\nSaved games can be loaded by selecting a previously played scenario and pressing \"[[s:SelectGameMode.Button.ResumeLastGame]]\".",
+  "fr": "Votre progression est sauvegardée automatiquement au début de chaque jour (dans l'histoire).\nVous pouvez charger une partie sauvegardée en sélectionnant un scénario que vous aviez déjà commencé et en choisissant « [[s:SelectGameMode.Button.ResumeLastGame]] »."
+ },
+ {
+  "idx": 71,
+  "key": "SelectGameMode.Button.2v2",
+  "en": "Bound by Fate\n[small]2 vs 2[/small]",
+  "fr": "Liés par le Destin\n[small]2 vs 2[/small]"
+ },
+ {
+  "idx": 72,
+  "key": "Profiles.Error.DeletingLastProfile",
+  "en": "At least one profile must remain.",
+  "fr": "Il doit rester au moins un profil."
+ },
+ {
+  "idx": 73,
+  "key": "Box.SoS.Scenario.TheSiegeOfMahdia.Title",
+  "en": "The Siege of Mahdia",
+  "fr": "Le Siège de Mahdia"
+ },
+ {
+  "idx": 74,
+  "key": "SelectGameMode.Label.NewGame",
+  "en": "Choose game mode",
+  "fr": "Choisissez le mode de jeu"
+ },
+ {
+  "idx": 75,
+  "key": "MapSetup.Label.FlipMapTile.FaceDown",
+  "en": "Flip tile [[mt:{0}]] face down as indicated.",
+  "fr": "Retournez la tuile [[mt:{0}]] face cachée comme indiqué."
+ },
+ {
+  "idx": 76,
+  "key": "Button.EndTurn",
+  "en": "End\n[small]Turn[/small]",
+  "fr": "Fin\n[small]du tour[/small]"
+ },
+ {
+  "idx": 77,
+  "key": "AppLoading.Label.Initializing",
+  "en": "Initializing…",
+  "fr": "Lancement…"
+ },
+ {
+  "idx": 78,
+  "key": "Box.CoreBox.Scenario.FeastOfFamine.Description",
+  "en": "The rats have arrived in vast numbers, devouring all in their path. Unless they can be stopped, starvation looms as the food stores dwindle under the swarm's relentless assault. What dark force brought the vermin to the land? What mortal can stand against such an enemy?",
+  "fr": "Les rats sont arrivés en nuées, dévorant tout sur leur passage. S'ils ne sont pas arrêtés, ce sera la famine, les assauts incessants de l'essaim menaçant les ultimes réserves de nourriture. Quelle force obscure a amené la vermine sur les terres ? Quel mortel pourrait lutter contre un tel adversaire ?"
+ },
+ {
+  "idx": 79,
+  "key": "Box.CoreBox.Scenario.SuchIsHerConquest.Description",
+  "en": "The walls, once a guarantee of safety, become a cage when the city is beset by the plague. No one will be spared from her touch, and prophets of doom spread the word of divine punishment. Maybe they're right? Or maybe there's still hope?",
+  "fr": "Les murailles étaient un gage de sécurité, elles sont désormais une cage quand la cité se débat avec la peste. Nul ne sera épargné par son fatal contact, et les prophètes du désastre parlent de punition divine. Et s'ils avaient raison ? Ou reste-t-il de l'espoir ?"
+ }
+]

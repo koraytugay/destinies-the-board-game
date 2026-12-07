@@ -1,0 +1,278 @@
+[
+ {
+  "idx": 1432,
+  "key": "finale.W.Ritual.3.pray.fail",
+  "en": "You speak the old words, but they feel dishonest… this is not a time for reciting a prayer. Instead, you speak from your heart. You tell of the curse, of the Beast and its pain, of your pain. You beg the old powers for help.",
+  "fr": "Vous prononcez les paroles anciennes, mais elles manquent de sincérité… Ce n'est pas le moment de réciter une prière. Vous décidez donc de parler avec votre cœur. Vous parlez de la malédiction, de la Bête et de sa douleur, de votre douleur. Vous implorez l'aide des anciens dieux."
+ },
+ {
+  "idx": 1433,
+  "key": "poi.spring.desc.body.yes",
+  "en": "The boy's body lies nearby, cold and frozen.",
+  "fr": "Le corps du garçon est juste à côté, froid et gelé."
+ },
+ {
+  "idx": 1434,
+  "key": "finale.W.Ritual.1.desc.1",
+  "en": "Power flows through you. No longer dark, but not entirely pure. Blood rings in your ears as your sharpened senses notice every imperfection in the crumbling Stones. Ghostly whispers call out to you, urging you to release the magic you've brought. Guiding you through the ancient rites.",
+  "fr": "Le pouvoir s'écoule en vous. Il n'est plus noir, mais pas encore absolument pur. Le sang pulse à vos oreilles lorsque vos sens aiguisés remarquent chacune des imperfections des Pierres croulantes. Des murmures fantomatiques vous appellent, vous exhortant à utiliser votre magie. Ils vous guident pour l'accomplissement des anciens rites."
+ },
+ {
+  "idx": 1435,
+  "key": "finale.W.Ritual.1.desc.2",
+  "en": "The first step is behind you. The old Stones whisper forgotten truths. Are you ready to end this, or are there more preparations to be made?",
+  "fr": "La première étape est derrière vous. Les Pierres anciennes susurrent des vérités oubliées. Êtes-vous prête à mettre fin à tout cela ou vous reste-t-il certains préparatifs ?"
+ },
+ {
+  "idx": 1436,
+  "key": "finale.W.Ritual.1.desc.3",
+  "en": "No more preparations. It is time.",
+  "fr": "Plus de préparatifs. Il est l'heure."
+ },
+ {
+  "idx": 1437,
+  "key": "finale.N.Silver.4.lose",
+  "en": "Before you manage to gather what remains of your strength, it's gone behind a corner, but the trail of blood makes it easy to follow.",
+  "fr": "Avant que vous ayez pu rassembler ce qu'il reste de vos forces, elle a disparu à un coin de rue... mais le sentier de sang qu'elle laisse derrière elle la rend facile à pister."
+ },
+ {
+  "idx": 1438,
+  "key": "solo.extra.H.Ritual",
+  "en": "The Beast howls, held at bay by the dark magic.",
+  "fr": "La Bête hurle, tenue à distance par la magie noire."
+ },
+ {
+  "idx": 1439,
+  "key": "finale.H.Ritual.5.shakes",
+  "en": "Your hand shakes as you carve the dark mark into the ground at your feet.",
+  "fr": "Votre main tremble tandis que vous tracez la sombre marque dans le sol."
+ },
+ {
+  "idx": 1440,
+  "key": "finale.H.Silver.4.fail",
+  "en": "You both recoil in pain, and you see disturbingly human fear in the monster's eyes.\nIt takes a few unsteady steps back and then runs, disappearing among the huts. Damnation.\n\"After him!\" cries your mistress \"Before anyone sees!\" You follow.",
+  "fr": "Vous reculez ensemble de douleur, et remarquez la peur étrangement humaine qui a envahi les yeux du monstre.\nIl fait quelques pas en arrière avant de se mettre à courir et de disparaître au milieu des huttes. Damnation.\n« On le suit ! » crie votre patronne, « Avant que quiconque l'aperçoive ! » Vous suivez."
+ },
+ {
+  "idx": 1441,
+  "key": "finale.W.recruit.1.guide.path",
+  "en": "It takes time, guiding them along the hidden, rocky path.",
+  "fr": "Cela prend du temps de les guider sur ce chemin rocailleux dissimulé."
+ },
+ {
+  "idx": 1442,
+  "key": "finale.W.Ritual.1.prep",
+  "en": "There are preparations to be made for the sacrifice to be accepted.",
+  "fr": "Il faut faire certains préparatifs pour que le sacrifice soit accepté."
+ },
+ {
+  "idx": 1443,
+  "key": "finale.W.Ritual.3.craft.fail",
+  "en": "You weave a talisman of twigs and yarn, like many times before… But your fingers grow numb in the cold while time mercilessly passes. No. This is not the way. What else…?",
+  "fr": "Vous tissez un talisman fait de brindilles et de fils, comme vous l'avez tant fait par le passé… Mais vos doigts s'engourdissent dans le froid alors que le temps s'écoule sans merci. Non. Ce n'est pas la bonne manière de procéder. Quoi d'autre… ?"
+ },
+ {
+  "idx": 1444,
+  "key": "finale.N.Silver.3.blood",
+  "en": "Fresh blood paints the snow, its smell sharp in the winter air. You wait, knowing that the Beast will certainly react to the irresistible scent.",
+  "fr": "La neige est recouverte de sang frais, dont l'odeur est encore plus marquée dans l'air hivernal. Vous attendez, conscient que la Bête réagira sans doute à ce fumet irrésistible."
+ },
+ {
+  "idx": 1445,
+  "key": "gain.exp.1",
+  "en": "[tech]Gain 1 [[i:exp]].[/tech]",
+  "fr": "[tech]Gagnez 1 [[i:exp]].[/tech]"
+ },
+ {
+  "idx": 1446,
+  "key": "gain.exp.2",
+  "en": "[tech]Gain 2 [[i:exp]].[/tech]",
+  "fr": "[tech]Gagnez 2 [[i:exp]].[/tech]"
+ },
+ {
+  "idx": 1447,
+  "key": "finale.H.Silver.3.desc.nomob",
+  "en": "It's quiet now, but you fear you don't have much time left to end your bloody hunt.",
+  "fr": "Tout est calme pour l'heure, mais vous craignez de ne plus disposer de beaucoup de temps pour achever votre grande battue."
+ },
+ {
+  "idx": 1448,
+  "key": "finale.N.Recruit.1.pray.win",
+  "en": "In this fateful hour now before the battle, everyone, no matter their social class, is praying. Or, at the very least, holding a respectful silence.",
+  "fr": "En cette heure fatidique avant la bataille, chacun, quelle que soit sa classe sociale, est en prière. Ou se tient tout du moins dans un silence respectueux."
+ },
+ {
+  "idx": 1449,
+  "key": "finale.H.Ritual.4.card",
+  "en": "A card to divine fate, spent to fuel the curse.",
+  "fr": "Une carte pour deviner le destin, utilisée afin d'alimenter la malédiction."
+ },
+ {
+  "idx": 1450,
+  "key": "poi.fortuneteller.desc.priest",
+  "en": "She pauses. \"Unlike the Priest. He wants to talk to me, but doesn't know how to ask. The fool.\"",
+  "fr": "Elle marque une pause. « Pas comme le prêtre. Il veut me parler, mais ne sait pas comment demander. L'idiot. »"
+ },
+ {
+  "idx": 1451,
+  "key": "finale.N.Recruit.4.workfast",
+  "en": "Under your command, the militia works quickly and efficiently.",
+  "fr": "Sous vos ordres, la milice travaille vite et bien."
+ },
+ {
+  "idx": 1452,
+  "key": "progress.W.Recruit.1",
+  "en": "The first volunteer has agreed to join your ceremony. You will need more.",
+  "fr": "Le premier volontaire a accepté de participer à votre cérémonie. Il vous en faut plus."
+ },
+ {
+  "idx": 1453,
+  "key": "progress.W.Recruit.2",
+  "en": "Your second follower! One more, and the ceremony can commence!",
+  "fr": "Votre deuxième partisan ! Encore un et la cérémonie pourra commencer !"
+ },
+ {
+  "idx": 1454,
+  "key": "poi.monk.desc.inner.2",
+  "en": "The Monk smiles. \"Say, could you bring me a stick from that forest over there?\" The question comes out of nowhere, catching you by surprise. \"If I had a proper staff, I'd manage on my own from here.\"",
+  "fr": "Le moine sourit. « Écoutez, est-ce que vous pourriez me rapporter un bâton provenant de cette forêt, là ? » La question semble sortie de nulle part, et vous prend par surprise. « Avec un bâton adéquat, je pourrais m'en sortir seul. »"
+ },
+ {
+  "idx": 1455,
+  "key": "finale.W.recruit.5.confused.farmer",
+  "en": "The Farmer looks around, confused.",
+  "fr": "Le fermier regarde autour de lui, troublé."
+ },
+ {
+  "idx": 1456,
+  "key": "finale.H.Ritual.5.blood.own",
+  "en": "With no other blood to use, you must spill your own.",
+  "fr": "N'ayant pas d'autre sang à votre disposition, vous devez faire couler le vôtre."
+ },
+ {
+  "idx": 1457,
+  "key": "progress.W.Recruit.3",
+  "en": "That's everyone you needed. Let the ceremony begin at the Standing Stones.",
+  "fr": "Vous avez trouvé tous ceux dont vous aviez besoin. Il est temps de commencer la cérémonie aux Pierres dressées."
+ },
+ {
+  "idx": 1458,
+  "key": "progress.W.Recruit.4",
+  "en": "People are waiting for you out at the Standing Stones. Don't disappoint them!",
+  "fr": "Les gens vous attendent aux Pierres dressées. Ne les décevez pas !"
+ },
+ {
+  "idx": 1459,
+  "key": "solo.extratime.nothard.more",
+  "en": "[info]You gain 4 extra days.[/info]",
+  "fr": "[info]Vous gagnez 4 jours supplémentaires.[/info]"
+ },
+ {
+  "idx": 1460,
+  "key": "poi.abandoned.search.win",
+  "en": "At first, you find nothing out of the ordinary. But then… a rug, lying unevenly. A hollow sound as you knock on the floorboards beneath. The compartment hidden below is mostly empty, cleared out in a hurry, but the scraps of parchment and broken talismans of sticks and bone leave no room for doubt. This is where she used to hide the evidence of her sorceries. A silver key gleams in the dirt, evidently forgotten. What does it open?",
+  "fr": "Dans un premier temps, vous ne découvrez rien qui sorte de l'ordinaire. Puis… le tapis vous paraît curieusement posé au sol. Un son creux lorsque vous donnez un coup sur les planches en dessous. Le compartiment qu'il dissimule est presque vide, mais un morceau de parchemin et des talismans brisés faits de bâtonnets et d'os ne laissent place à aucun doute. C'est ici qu'elle cachait les preuves de sa pratique de la sorcellerie. Une clef en argent brille dans la poussière, de toute évidence oubliée. Qu'ouvre-t-elle ?"
+ },
+ {
+  "idx": 1461,
+  "key": "finale.W.Ritual.6.surrender",
+  "en": "Success or failure, you've done all you could. You scoured the land in search of power; you harnessed it with magic beyond your skill. Your strength is spent.",
+  "fr": "Succès ou échec, vous avez fait tout ce que vous pouviez. Vous avez ratissé les terres à la recherche de pouvoir, vous l'avez contrôlé grâce à une magie qui dépassait vos compétences. Vous êtes à bout de forces."
+ },
+ {
+  "idx": 1462,
+  "key": "finale.N.Recruit.1.pray.you",
+  "en": "You lead them in prayer.",
+  "fr": "Vous menez la prière."
+ },
+ {
+  "idx": 1463,
+  "key": "poi.abandoned.search.fail",
+  "en": "The chill inside the abandoned house makes you shiver. You rummage through the shelves and chests, but you find nothing of worth. You don't feel welcome here.",
+  "fr": "Le froid qui règne à l'intérieur de la maison vous fait frissonner. Vous fouillez dans les coffres et les étagères sans rien trouver de valeur. Vous avez le sentiment de ne pas être à votre place ici."
+ },
+ {
+  "idx": 1464,
+  "key": "finale.W.Ritual.2.blood",
+  "en": "A reminder of blood, so unlike the peaceful offerings of food and herb that were once sacrificed here, but maybe more fitting to these violent times. You feel a stab of pain as you sacrifice a gift so cruel that is, nonetheless, accepted.",
+  "fr": "Un rappel de sang, si différent des paisibles offrandes de nourriture et d'herbes qui étaient présentées auparavant, mais peut-être plus approprié dans cette époque pleine de violence. Vous sentez un élancement de douleur au moment où vous réalisez une offrande si cruelle, qui est cependant acceptée."
+ },
+ {
+  "idx": 1465,
+  "key": "finale.N.Recruit.2.encourage.fail",
+  "en": "\"Best get to it, men!\" you encourage them, but your confidence sounds false. Still, they move out to prepare the town square for the inevitable fight.",
+  "fr": "« Il est temps de s'y mettre, messieurs ! » les encouragez-vous, mais votre assurance ne sonne pas juste. Cependant, ils se mettent en marche pour préparer la place de la ville en vue de l'inévitable combat."
+ },
+ {
+  "idx": 1466,
+  "key": "finale.N.Recruit.2.win",
+  "en": "Encouraging battle cries resound as the militia leaves the Church and spills into the town square. Some openly taunt the monster they've set out to fight.",
+  "fr": "De galvanisants cris de guerre résonnent lorsque la milice quitte l'église et envahit la place de la ville. Certains vont même jusqu'à provoquer ouvertement le monstre qu'ils sont venus combattre."
+ },
+ {
+  "idx": 1467,
+  "key": "finale.N.Silver.4.silver",
+  "en": "You strike true, and the silver blade pierces the monster's chest. Blood flows as it falls to its knees with a cry of pain. Behind you, cheers begin to sound.",
+  "fr": "Vous portez un beau coup, et la lame en argent transperce la poitrine du monstre. Le sang coule lorsqu'il tombe à genoux dans un cri de douleur. Derrière vous, de premières acclamations se font entendre."
+ },
+ {
+  "idx": 1468,
+  "key": "poi.beast.desc.inner",
+  "en": "A mournful howl chills your soul before you even see the monster. And there it is, some distance away, turned away from you. It howls at the moon, and you can't help but feel the pain in its voice. Seeing it with your own eyes, you feel more pity than fear. Still, it's a mountain of rippling muscle, and its claws are long and bloody. You wouldn't dare approach it.",
+  "fr": "Un hurlement lugubre glace votre âme avant même de voir le monstre. Enfin le voilà, à quelque distance de vous, vous tournant le dos. Il hurle à la lune et vous ne pouvez pas vous empêcher de ressentir la douleur dans sa voix. Le voyant de vos propres yeux, vous ressentez plus de pitié que de peur. Cela n'en reste pas moins une montagne de muscles ondulants, et ses griffes sont aussi longues que mortelles. Vous ne devriez pas vous approcher."
+ },
+ {
+  "idx": 1471,
+  "key": "finale.W.recruit.2.Innkeeper",
+  "en": "The Innkeeper enters the Circle, known to all, a linchpin of the community.",
+  "fr": "L'aubergiste, pierre angulaire de la communauté et connu de tous, entre dans le Cercle."
+ },
+ {
+  "idx": 1472,
+  "key": "lose.dice.1",
+  "en": "[tech]Exhaust 1 of your [[i:effort_die]].[/tech]",
+  "fr": "[tech]Épuisez 1 de vos [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 1473,
+  "key": "finale.N.Silver.desc.1",
+  "en": "You find it fitting that your hunt should begin in the Church, as all righteous quests should. You look at the spear once more, its tip gleaming with a cold light. Saints watch you from the stained-glass windows.",
+  "fr": "Vous trouvez cohérent que votre traque commence à l'église, là où toute quête juste devrait débuter. Vous observez la lance une nouvelle fois, avec sa pointe luisant d'une lumière froide. Les saints vous observent depuis les vitraux."
+ },
+ {
+  "idx": 1474,
+  "key": "finale.N.Silver.desc.2",
+  "en": "You stare at the bloody tracks. You realize the Beast is growing bolder, wandering this close to the town again. Will it attack soon?",
+  "fr": "Vous observez les traces sanglantes. Vous réalisez que la Bête ne cesse de s'enhardir à oser s'approcher aussi près de la ville. Va-t-elle bientôt passer à l'attaque ?"
+ },
+ {
+  "idx": 1475,
+  "key": "finale.N.Silver.desc.3",
+  "en": "You stare into the forest from its edge. You are certain the Beast is nearby.",
+  "fr": "Vous observez la forêt depuis sa lisière. Vous êtes certain que la Bête est toute proche."
+ },
+ {
+  "idx": 1476,
+  "key": "finale.N.Silver.desc.4",
+  "en": "It's so close you can feel the warmth of its breath washing over you. A mountain of muscle and sinew, covered in matted fur. You grasp your weapon tighter.",
+  "fr": "Elle est si proche que vous pouvez sentir la chaleur de son souffle sur vous. Une montagne de muscles et de nerfs, recouverte de fourrure ternie. Vous resserrez votre prise sur votre arme."
+ },
+ {
+  "idx": 1477,
+  "key": "finale.N.Silver.desc.5",
+  "en": "The wounded monster staggers, then leans against a building with a disturbingly human grunt of pain.\nIt's trying to run away, you realize! Don't let it escape!",
+  "fr": "La monstre blessé titube avant de s'appuyer contre un bâtiment avec un grognement de douleur étrangement humain.\nVous réalisez qu'il tente de s'enfuir ! Ne le laissez pas s'échapper !"
+ },
+ {
+  "idx": 1478,
+  "key": "finale.N.Silver.desc.6",
+  "en": "The Beast lies before you, breathing heavily. Its eyes are full of human pain. All around you, the bravest of the townsfolk gather to witness your victory.",
+  "fr": "La Bête est étendue devant vous, respirant avec peine. Ses yeux sont remplis d'une douleur toute humaine. Autour de vous, les citoyens les plus braves se rassemblent afin d'être les témoins de votre victoire."
+ },
+ {
+  "idx": 1479,
+  "key": "finale.W.recruit.4.blood",
+  "en": "A gift of blood and strife, freely sacrificed. You wish no part in those.",
+  "fr": "Un don de sang et de lutte, sacrifié librement. Vous ne souhaitez pas y prendre part."
+ }
+]

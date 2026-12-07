@@ -1,0 +1,200 @@
+[
+ {
+  "idx": 723,
+  "key": "Action.DisplayText.Text_404",
+  "en": "With calm efficiency that no one, including yourself, would suspect of you, you craft order from the surrounding chaos. Men flank the monster while you, unwilling to put anyone else in such danger, take the central position. As expected, monstrous claws soon cut your skin, despite your best effort to dodge them.",
+  "fr": "Personne ne se serait attendu à ce que vous remettiez de l'ordre dans le chaos ambiant avec une telle efficacité et un tel calme – vous en êtes vous-même le premier surpris. Les hommes prennent le monstre sur les flancs pendant que vous lui faites directement face, afin de préserver les autres de la position la plus dangereuse. Comme prévu, les griffes monstrueuses lacèrent bientôt votre peau, malgré tous vos efforts pour les esquiver."
+ },
+ {
+  "idx": 730,
+  "key": "Action.DisplayText.Text_406",
+  "en": "[[s:finale.N.Recruit.5.youlie]] [[s:finale.N.Recruit.5.inspired]] It tries to run, scattering the opposing militiamen, but judging by the trail of blood, you will catch up to it soon enough.",
+  "fr": "[[s:finale.N.Recruit.5.youlie]] [[s:finale.N.Recruit.5.inspired]] Elle tente de fuir, dispersant les miliciens, mais à en juger par la piste ensanglantée qu'elle laisse derrière elle, vous ne devriez pas tarder à la rattraper."
+ },
+ {
+  "idx": 736,
+  "key": "Action.DisplayText.Text_407",
+  "en": "You do the best thing you can think of. You stand at the center of the surrounding chaos, making yourself a target that you hope the Beast will notice, giving your men time to regroup. [[s:finale.N.Recruit.5.graze]]",
+  "fr": "Vous tentez de faire au mieux. Vous vous placez au centre du chaos ambiant, essayant de vous faire remarquer par la Bête en plaçant une cible sur votre front, ce qui permettrait à vos hommes de se regrouper.[[s:finale.N.Recruit.5.graze]]"
+ },
+ {
+  "idx": 786,
+  "key": "Action.DisplayText.Text_390",
+  "en": "[[s:finale.N.Recruit.5.youlie]] [[s:finale.N.Recruit.5.inspired]] It tries to run, scattering the opposing militiamen, but judging by the trail of blood, you will catch up to it soon enough.",
+  "fr": "[[s:finale.N.Recruit.5.youlie]] [[s:finale.N.Recruit.5.inspired]] Elle tente de fuir, dispersant les miliciens, mais à en juger par la piste ensanglantée qu'elle laisse derrière elle, vous ne devriez pas tarder à la rattraper."
+ },
+ {
+  "idx": 802,
+  "key": "Action.DisplayText.Text_395",
+  "en": "[[s:finale.N.Recruit.4.howl]] The Beast moves in the darkness, straight through the path you've set. Get ready![[s:finale.N.Recruit.4.workfast]] [[s:finale.N.Recruit.4.settrap]] [[s:finale.N.Recruit.4.bait]]",
+  "fr": "[[s:finale.N.Recruit.4.howl]] La Bête se déplace dans les ténèbres, droit dans le chemin que vous avez tracé. Préparez-vous ![[s:finale.N.Recruit.4.workfast]] [[s:finale.N.Recruit.4.settrap]] [[s:finale.N.Recruit.4.bait]]"
+ },
+ {
+  "idx": 806,
+  "key": "Action.DisplayText.Text_501",
+  "en": "The Stones, bathed in the pale moonlight, are silent. You know the path leading here well, but few venture onto this rocky hill, especially in the winter.",
+  "fr": "Noyées dans la pâle lumière de la lune, les Pierres sont silencieuses. Vous connaissez parfaitement le chemin qui mène jusqu'ici, mais peu s'aventurent sur la colline rocailleuse, surtout en hiver."
+ },
+ {
+  "idx": 809,
+  "key": "Action.DisplayText.Text_397",
+  "en": "[[s:finale.N.Recruit.4.workfast]] [[s:finale.N.Recruit.4.settrap]] [[s:finale.N.Recruit.4.bait]] [[s:finale.N.Recruit.4.howl]] And then the Beast comes.",
+  "fr": "[[s:finale.N.Recruit.4.workfast]] [[s:finale.N.Recruit.4.settrap]] [[s:finale.N.Recruit.4.bait]] [[s:finale.N.Recruit.4.howl]] C'est alors que la Bête arrive."
+ },
+ {
+  "idx": 813,
+  "key": "Action.DisplayText.Text_398",
+  "en": "[[s:finale.N.Recruit.4.beast.perish]] [[s:finale.N.Recruit.4.beast.trap]] It won't run far in this state.",
+  "fr": "[[s:finale.N.Recruit.4.beast.perish]] [[s:finale.N.Recruit.4.beast.trap]] Elle n'ira pas loin dans cet état."
+ },
+ {
+  "idx": 885,
+  "key": "finale.N.Recruit.4.fail",
+  "en": "As the men move out to prepare, someone screams in the dark! Blood splashes on the snow. Something huge moves just outside the circle of light… The militia huddles around you in the center of the square, desperately peering into the blackness. But the Beast is gone, again. How can something so large move so quietly? No time for any more preparations. It will soon return.",
+  "fr": "Alors que les hommes partent se préparer, vous entendez un cri dans l'obscurité ! Du sang éclabousse la neige. Quelque chose d'immense se déplace juste à la lisière du cercle de lumière… La milice se blottit autour de vous au centre de la place, scrutant désespérément les ténèbres. Mais la Bête est partie, une nouvelle fois. Comment une chose aussi grande peut-elle se déplacer aussi silencieusement ? Il n'est plus temps de se préparer. Elle va revenir bientôt."
+ },
+ {
+  "idx": 908,
+  "key": "Action.DisplayText.Text_601",
+  "en": "You wake up the next morning with vague memories of drinking and gambling, but the details are hazy. After a quick check, you notice that your coin purse feels noticeably heavier.\n\n[[s:gain.coin.1]]",
+  "fr": "Vous vous réveillez le matin suivant avec de vagues souvenirs de boisson et de jeu, mais les détails échappent à votre esprit encore embrumé. Après un rapide contrôle, vous constatez que votre bourse à pièces est plus lourde.\n\n[[s:gain.coin.1]]"
+ },
+ {
+  "idx": 910,
+  "key": "Action.DisplayText.Text_602",
+  "en": "You wake up the next morning with no recollection of last night's events. Your coin purse feels lighter, and everyone is much friendlier.\n\n[[s:lose.coin.1]]",
+  "fr": "Vous vous réveillez le matin suivant sans aucun souvenir des événements de la nuit passée. Votre bourse à pièces est plus légère et tout le monde est plus amical.\n\n[[s:lose.coin.1]]"
+ },
+ {
+  "idx": 925,
+  "key": "Action.DisplayText.Text_605",
+  "en": "[[s:poi.fortuneteller.priest.followup]] \"Believe it or not, you were of much help to me.\"",
+  "fr": "[[s:poi.fortuneteller.priest.followup]] « Croyez-le ou non, vous m'avez été d'une grande aide. »"
+ },
+ {
+  "idx": 928,
+  "key": "Action.DisplayText.Text_606",
+  "en": "You walk into the blackness, doing your best not to lose your way. Unsure what you're searching for, you notice unknown sigils carved into the trees, marking a path! [[s:poi.woods.heart]]",
+  "fr": "Vous marchez dans l'obscurité en tentant de ne pas vous perdre. Ignorant ce que vous recherchez précisément, vous remarquez des symboles inconnus gravés dans les arbres et formant un chemin ! [[s:poi.woods.heart]]"
+ },
+ {
+  "idx": 931,
+  "key": "Action.DisplayText.Text_607",
+  "en": "You walk into the blackness, with no plan or preparation. Hours later, tired and cold, you count yourself lucky for even finding your way back…\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]",
+  "fr": "Vous avancez dans l'obscurité, sans plan ni la moindre préparation. Des heures plus tard et après que la fatigue et le froid se sont emparés de vous, vous pouvez vous au moins vous estimer chanceux de trouver le chemin du retour...\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 937,
+  "key": "Action.DisplayText.Text_613",
+  "en": "The Clever Girl walks South, toward the Romani Camp.",
+  "fr": "La fille futée marche vers le sud, en direction du Camp tzigane."
+ },
+ {
+  "idx": 938,
+  "key": "Action.DisplayText.Text_614",
+  "en": "The Lair is no more. Will the woods be safer now?",
+  "fr": "L'antre n'est plus. Les bois seront-ils plus sûrs désormais ?"
+ },
+ {
+  "idx": 943,
+  "key": "Action.DisplayText.Text_615",
+  "en": "The Mayor's House offers nothing more to find.",
+  "fr": "Il n'y a rien de plus à trouver dans la maison du maire."
+ },
+ {
+  "idx": 944,
+  "key": "Action.DisplayText.Text_620",
+  "en": "The prayer goes unanswered. The Stones are dead and silent. Sadness permeates this place.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "fr": "La prière reste sans réponse. Les Pierres sont mortes et silencieuses. La tristesse suinte de l'endroit.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 945,
+  "key": "Action.DisplayText.Text_570",
+  "en": "This is not a genuine ritual item. Your offer is rejected. \"Should you really be meddling in matters beyond your understanding?\" asks the Fortuneteller. The old women laugh.",
+  "fr": "Ce n'est pas un véritable objet de rituel. Votre offre est refusée. « Pensez-vous devoir vous mêler d'affaires qui vous dépassent ? » demande la diseuse de bonne aventure. Les vieilles femmes se mettent à rire."
+ },
+ {
+  "idx": 947,
+  "key": "Action.DisplayText.Text_621",
+  "en": "You pray to the gods long forgotten. Forgotten, but not dead. You feel a presence, ancient beyond measure, accompanying you among the old Stones.\nYou know, somehow, that it's neither the right time nor the place for it to awaken, but as it fades, it leaves something behind…\n\n[[s:gain.talisman]]",
+  "fr": "Vous priez des dieux oubliés depuis longtemps. Oubliés, mais pas morts. Vous ressentez qu'une présence ancienne au-delà du dicible vous accompagne au milieu des vieilles Pierres.\nVous savez confusément que ce n'est ni l'heure ni le lieu pour son réveil, mais au moment où elle disparait, elle laisse quelque chose derrière elle…\n\n[[s:gain.talisman]]"
+ },
+ {
+  "idx": 948,
+  "key": "Action.DisplayText.Text_616",
+  "en": "The woods are dangerous. There are no more reasons to risk approaching the cart.",
+  "fr": "Les bois sont dangereux. Vous n'avez plus aucune raison de courir le risque de vous approcher du chariot."
+ },
+ {
+  "idx": 951,
+  "key": "Action.DisplayText.Text_622",
+  "en": "The Stones have shown all there was to show. They are silent now, waiting.\n\n[[s:gain.dice.all]]",
+  "fr": "Les Pierres ont montré tout ce qu'il y avait à montrer. Elles sont désormais silencieuses, et attendent...\n\n[[s:gain.dice.all]]"
+ },
+ {
+  "idx": 952,
+  "key": "Action.DisplayText.Text_572",
+  "en": "[[s:poi.fortuneteller.trade]]\n\n[tech]Use the Romani Camp's Trade Stack.[/tech]",
+  "fr": "[[s:poi.fortuneteller.trade]]\n\n[tech]Utilisez la pile Commerce du Camp tzigane.[/tech]"
+ },
+ {
+  "idx": 953,
+  "key": "Action.DisplayText.Text_617",
+  "en": "You close your eyes, touching the icy rock, feeling the traces of ages on it. There's a darkness in this place, brought here by a vile ritual, disrupting your meditation. Glimpses of visions cross your mind. Rats feast, scythe and sword rise. Flames consume all. You understand nothing but the terror.\nYou leave in a hurry, with a lingering feeling there's more to be seen here.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]\n[[s:lose.dice.all]]",
+  "fr": "Vous fermez les yeux et touchez le rocher gelé, sentant sous vos doigts les traces du passage du temps. Une puissance occulte, issue de quelque rituel impie, hante ces lieux et vient perturber votre méditation. Des visions fragmentaires vous traversent l'esprit. Les rats festoient, la faux et l'épée se lèvent. Les flammes consument tout. Vous ne comprenez rien, sauf la terreur, encore et partout la terreur...\nVous parlez à la hâte, sans pouvoir vous défaire de l'impression qu'il y aurait encore des choses à voir ici.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]\n[[s:lose.dice.all]]"
+ },
+ {
+  "idx": 955,
+  "key": "Action.DisplayText.Text_623",
+  "en": "Many tracks - unusual for this place that's usually deserted. Drops of dried blood. Marks of flame on stone and earth. Remnants of a protective salt circle still remain, albeit broken. You manage to salvage some.\n\n[[s:gain.salt]]",
+  "fr": "De nombreuses traces – ce qui est inhabituel dans ces lieux généralement déserts. Des gouttes de sang séché. Des marques de flammes sur la terre et les pierres. Il reste des traces d'un cercle de protection dessiné avec du sel, même brisé. Vous parvenez cependant à en récupérer un peu.\n\n[[s:gain.salt]]"
+ },
+ {
+  "idx": 956,
+  "key": "Action.DisplayText.Text_618",
+  "en": "You close your eyes, touching the icy rock, feeling the traces of ages on it. Minutes pass, maybe hours, as disjointed visions assault your mind. You strain your will to remember what you've seen, but when you open your eyes, all that remains are cryptic glimpses.",
+  "fr": "Vous fermez les yeux et touchez le rocher gelé, sentant sous vos doigts les traces du passage du temps. Les minutes passent – les heures, peut-être, tandis que votre esprit est assailli de visions confuses. Vous luttez pour tenter de vous souvenir de ce que vous avez vu, mais quand vous ouvrez les yeux, rien ne reste que quelques images cryptiques."
+ },
+ {
+  "idx": 957,
+  "key": "event.road.feedback.2",
+  "en": "And another one. You feel buzzing in your ears as its power flows to you.",
+  "fr": "Et un autre. Vos oreilles bourdonnent lorsque son pouvoir s'écoule en vous."
+ },
+ {
+  "idx": 959,
+  "key": "Action.DisplayText.Text_619",
+  "en": "A life, both innocent and sinful, to be sacrificed. An error. A spell, half-cast. The sacrifice escapes, carrying the horned visage. Something comes from beyond, tearing through the tapestry of fate; the first seal is broken. She runs. A howl pierces the night, snapping you back to consciousness. Was it just another vision, or did you really hear it? You leave in a hurry.\n\n[[s:gain.exp.1]]",
+  "fr": "Une vie d'innocence et de péché à sacrifier. Une erreur. Un sort, à moitié lancé. Le sacrifice s'enfuit, portant le visage cornu. Quelque chose vient du dessous, déchirant la tapisserie du destin. Le premier sceau est brisé. Elle court. Un hurlement transperce la nuit, vous ramenant brutalement à la conscience. N'était-ce qu'une autre vision, ou l'avez-vous réellement entendu ? Vous partez à la hâte.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 960,
+  "key": "Action.DisplayText.Text_624",
+  "en": "There are human tracks here, unusual for this place, but you can't discern anything from them. Someone was here recently. What for?\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
+  "fr": "Il y a des traces humaines, ici, ce qui n'est pas courant vu l'endroit, mais vous ne parvenez pas à en tirer la moindre déduction. Sinon que quelqu'un était ici récemment. Mais dans quel but ?\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 961,
+  "key": "Action.DisplayText.Text_574",
+  "en": "\"Your time is running out, Witch,\" warns the Fortuneteller. \"I can help you, but only if you bring me a ritual item.\"",
+  "fr": "« Vous n'avez plus beaucoup de temps, Sorcière, » prévient la diseuse de bonne aventure. « Je peux vous aider, mais seulement si vous m'apportez un objet de rituel. »"
+ },
+ {
+  "idx": 962,
+  "key": "Action.DisplayText.Text_630",
+  "en": "The Priest was seen traveling East, toward the Crossroads, burdened by some troubling dilemma.",
+  "fr": "Le prêtre a été vu voyageant vers l'est, en direction de la Croisée des chemins, accablé d'un dilemme troublant."
+ },
+ {
+  "idx": 963,
+  "key": "event.road.feedback.3",
+  "en": "Enough! You feel like you are risking the dark magic overwhelming you!",
+  "fr": "Il suffit ! Vous avez le sentiment que la magie noire risque de vous submerger !"
+ },
+ {
+  "idx": 964,
+  "key": "Action.DisplayText.Text_625",
+  "en": "Walking back from the Abbey, you find a patch of fresh herbs growing from a sun-lit patch of ground. You take it as a good sign.\n\n[[s:gain.herbs]]",
+  "fr": "Revenant de l'abbaye, vous découvrez un carré de terre baigné par la lumière du soleil, sur lequel poussent des herbes. Vous l'interprétez comme un signe favorable.\n\n[[s:gain.herbs]]"
+ }
+]

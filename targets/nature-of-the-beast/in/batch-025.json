@@ -1,0 +1,482 @@
+[
+ {
+  "idx": 1630,
+  "key": "Dialog.Text_167",
+  "en": "Take a look at the Romani market.",
+  "fr": "Jeter un œil au marché des Tziganes."
+ },
+ {
+  "idx": 1631,
+  "key": "Action.DisplayText.CustomButton2Text_2",
+  "en": "Take the chalice, but leave an offering in return. (2 [[i:coin]].)",
+  "fr": "Prendre le calice, mais laisser une offrande en échange. (2 [[i:coin]].)"
+ },
+ {
+  "idx": 1632,
+  "key": "Dialog.Text_172",
+  "en": "Maybe he could use a hand with his work.",
+  "fr": "Il a peut-être besoin d'aide dans son travail."
+ },
+ {
+  "idx": 1633,
+  "key": "Dialog.Text_173",
+  "en": "Find your way through the Woods.",
+  "fr": "Trouver votre chemin dans les bois."
+ },
+ {
+  "idx": 1634,
+  "key": "Dialog.Text_168",
+  "en": "Ask the Romani King about an item.",
+  "fr": "Interroger le Roi tzigane sur un objet."
+ },
+ {
+  "idx": 1635,
+  "key": "Action.DisplayText.CustomButton2Text_3",
+  "en": "No.",
+  "fr": "Non."
+ },
+ {
+  "idx": 1636,
+  "key": "Action.DisplayText.CustomButton2Text_4",
+  "en": "Don't steal the coins.",
+  "fr": "Ne pas voler les pièces."
+ },
+ {
+  "idx": 1637,
+  "key": "Dialog.Text_174",
+  "en": "Search the hideout.",
+  "fr": "Fouiller la planque."
+ },
+ {
+  "idx": 1638,
+  "key": "Dialog.Text_169",
+  "en": "Ask the Romani King about the Fortuneteller.",
+  "fr": "Interroger le Roi tzigane sur la diseuse de bonne aventure."
+ },
+ {
+  "idx": 1639,
+  "key": "Dialog.Text_180",
+  "en": "Search the ruin.",
+  "fr": "Fouiller les ruines."
+ },
+ {
+  "idx": 1640,
+  "key": "Action.DisplayText.CustomButton2Text_5",
+  "en": "Retreat.",
+  "fr": "Se replier."
+ },
+ {
+  "idx": 1641,
+  "key": "Dialog.Text_175",
+  "en": "Is someone there? Call out.",
+  "fr": "Est-ce qu'il y a quelqu'un ? Appeler."
+ },
+ {
+  "idx": 1642,
+  "key": "poi.fortuneteller.reading.H",
+  "en": "\"Obedience,\" she whispers. \"This is what drives you, isn't it? You chose who to follow, and in the name of that loyalty, blood will be spilled. You may feel yourself free from this hunt soon, but there will come a time when the hunt is all that remains.\"",
+  "fr": "« Obéissance, » murmure-t-elle. « C'est ce qui vous guide, n'est-ce pas ? Vous choisissez qui vous suivez, et du sang sera répandu au nom de cette loyauté. Peut-être aurez-vous l'impression d'être bientôt libéré de cette traque, mais un temps viendra où elle sera tout ce qui reste. »"
+ },
+ {
+  "idx": 1643,
+  "key": "Dialog.Text_176",
+  "en": "Read her notes.",
+  "fr": "Lire ses notes."
+ },
+ {
+  "idx": 1644,
+  "key": "Dialog.Text_181",
+  "en": "Begin your rites.",
+  "fr": "Commencer vos rites."
+ },
+ {
+  "idx": 1645,
+  "key": "Action.DisplayText.CustomButton2Text_7",
+  "en": "No.",
+  "fr": "Non."
+ },
+ {
+  "idx": 1646,
+  "key": "Dialog.Text_177",
+  "en": "Steal the coins.",
+  "fr": "Voler les pièces."
+ },
+ {
+  "idx": 1647,
+  "key": "Dialog.Text_182",
+  "en": "You are ready. Wait for the townsmen.",
+  "fr": "Tout est prêt. Attendre les citadins."
+ },
+ {
+  "idx": 1648,
+  "key": "Action.DisplayText.CustomButton2Text_8",
+  "en": "Medium",
+  "fr": "Normal"
+ },
+ {
+  "idx": 1649,
+  "key": "Dialog.Text_178",
+  "en": "Pray.",
+  "fr": "Prier."
+ },
+ {
+  "idx": 1650,
+  "key": "Dialog.Text_183",
+  "en": "Let's kill the Beast.",
+  "fr": "Tuer la Bête."
+ },
+ {
+  "idx": 1651,
+  "key": "Dialog.Text_179",
+  "en": "Steal money from the offering box.",
+  "fr": "Voler de l'argent dans la boîte à offrandes."
+ },
+ {
+  "idx": 1652,
+  "key": "Dialog.Text_190",
+  "en": "Search the Circle.",
+  "fr": "Fouiller le Cercle."
+ },
+ {
+  "idx": 1653,
+  "key": "Dialog.Text_185",
+  "en": "It is time for dark magic.",
+  "fr": "Il est temps pour un peu de magie noire !"
+ },
+ {
+  "idx": 1654,
+  "key": "Dialog.Text_186",
+  "en": "Let the hunt begin.",
+  "fr": "Que la grand battue commence."
+ },
+ {
+  "idx": 1655,
+  "key": "poi.fortuneteller.reading.N",
+  "en": "\"Valor,\" she whispers. \"Others may doubt you, but you yourself do not. Good. When you are alone in the darkness and flames, with your prey ever elusive, you will need your courage.\"",
+  "fr": "« Valeur, » murmure-t-elle. « D'autres peuvent douter de vous, mais ce n'est pas votre cas. Bien. Lorsque vous serez seul dans l'obscurité et les flammes, et que votre proie persistera à vous échapper, vous aurez besoin de tout votre courage. »"
+ },
+ {
+  "idx": 1656,
+  "key": "Dialog.Text_191",
+  "en": "Meditate in the Circle.",
+  "fr": "Méditer dans le Cercle."
+ },
+ {
+  "idx": 1657,
+  "key": "Dialog.Text_192",
+  "en": "Gather some blood.",
+  "fr": "Collecter du sang."
+ },
+ {
+  "idx": 1658,
+  "key": "Dialog.Text_187",
+  "en": "Your men are waiting.",
+  "fr": "Vos hommes attendent."
+ },
+ {
+  "idx": 1659,
+  "key": "Dialog.Text_188",
+  "en": "Meditate in the Circle.",
+  "fr": "Méditer dans le Cercle."
+ },
+ {
+  "idx": 1660,
+  "key": "Dialog.Text_193",
+  "en": "Listen to his ramblings.",
+  "fr": "Prêter l'oreille à ses divagations."
+ },
+ {
+  "idx": 1661,
+  "key": "Dialog.Text_194",
+  "en": "Give him a card.",
+  "fr": "Lui donner une carte."
+ },
+ {
+  "idx": 1662,
+  "key": "Dialog.Text_189",
+  "en": "Pray to the old gods.",
+  "fr": "Prier les anciens dieux."
+ },
+ {
+  "idx": 1663,
+  "key": "Dialog.Text_195",
+  "en": "It's a dark spirit! Banish it!",
+  "fr": "C'est un esprit occulte ! Le bannir !"
+ },
+ {
+  "idx": 1664,
+  "key": "Dialog.Text_196",
+  "en": "Encourage him.",
+  "fr": "L'encourager."
+ },
+ {
+  "idx": 1665,
+  "key": "Dialog.Text_197",
+  "en": "Ask the Priest about your destiny.",
+  "fr": "Interroger le prêtre sur votre destinée."
+ },
+ {
+  "idx": 1666,
+  "key": "Dialog.Text_198",
+  "en": "Catch the horse.",
+  "fr": "Attraper le cheval."
+ },
+ {
+  "idx": 1667,
+  "key": "finale.H.Ritual.5.again",
+  "en": "You're now dabbling in things you have previously only barely witnessed. You know any error can put your own soul in peril. A pause. A deep breath. Another try.",
+  "fr": "Vous êtes aux prises avec des choses que vous n'aviez jusqu'alors qu'effleurées. Vous savez que la moindre erreur peut mettre votre âme en péril. Une pause. Une profonde inspiration. Un autre essai."
+ },
+ {
+  "idx": 1668,
+  "key": "Dialog.Text_199",
+  "en": "Follow the tracks.",
+  "fr": "Suivre les traces."
+ },
+ {
+  "idx": 1669,
+  "key": "poi.fortuneteller.reading.W",
+  "en": "\"Compassion,\" she whispers. \"Take heed, sister: your kind heart drives your spells and your charms, and you may yet do some good. But at the fiery shore, you will forget kindness. Pray someone will come to remind you.\"",
+  "fr": "« Compassion, » murmure-t-elle. « Soyez attentive, ma sœur : c'est la bonté de votre cœur qui dirige vos sorts et vos charmes, et vous pouvez toujours faire le bien. Mais sur le rivage en feu, vous oublierez la gentillesse. Priez pour que quelqu'un en réveille le souvenir en vous. »"
+ },
+ {
+  "idx": 1670,
+  "key": "finale.H.Silver.5.provoke.win",
+  "en": "It was a man, once. It deserves some measure of honor. You call out as you run toward your enemy, demanding a fight. Some spark of humanity must remain inside, as your challenge elicits a reaction. The Beast turns on the spot and pounces at you, its fangs bared.",
+  "fr": "C'était autrefois un homme. Aussi mérite-t-elle une certaine forme d'honneur. Vous appelez votre adversaire en vous ruant vers lui, tentant de provoquer un combat presque loyal. Elle doit encore posséder une once d'humanité, parce que votre défi le fait réagir. La Bête fait immédiatement demi-tour et bondit sur vous, crocs en avant."
+ },
+ {
+  "idx": 1671,
+  "key": "poi.inn.desc.inner",
+  "en": "The Inn is warm and welcoming, despite the air of anxiety caused by the monster's arrival. Hunting trophies cover the walls, mementos of the Innkeeper's past. Townsfolk exchange rumors in hushed voices.",
+  "fr": "L'auberge est chaleureuse et accueillante malgré l'anxiété ambiante causée par l'arrivée du monstre. Des trophées de chasse recouvrent les murs, souvenirs du passé de l'aubergiste. Les citadins échangent des rumeurs à voix basse."
+ },
+ {
+  "idx": 1672,
+  "key": "poi.abandoned.money",
+  "en": "The money is out in the open. Your mission is of great importance, and you need all the help you can get. Should you take it?",
+  "fr": "L'argent est à portée de main. Votre mission est de la plus haute importance et vous avez besoin de tout ce qui pourrait vous aider. Allez-vous le prendre ?"
+ },
+ {
+  "idx": 1673,
+  "key": "Dialog.Text_10",
+  "en": "Fight the wolf!",
+  "fr": "Combattre le loup !"
+ },
+ {
+  "idx": 1674,
+  "key": "Dialog.Text_11",
+  "en": "Drive the wolf off.",
+  "fr": "Éloigner le loup."
+ },
+ {
+  "idx": 1675,
+  "key": "Dialog.Text_12",
+  "en": "Tame the Stallion.",
+  "fr": "Dompter l'étalon."
+ },
+ {
+  "idx": 1676,
+  "key": "Dialog.Text_13",
+  "en": "Run!",
+  "fr": "Courir !"
+ },
+ {
+  "idx": 1677,
+  "key": "Dialog.Text_14",
+  "en": "Hunt the fox.",
+  "fr": "Chasser le renard."
+ },
+ {
+  "idx": 1678,
+  "key": "Dialog.Text_20",
+  "en": "Steal from the patients.",
+  "fr": "Voler les patients."
+ },
+ {
+  "idx": 1679,
+  "key": "Dialog.Text_15",
+  "en": "Tell them about the dead boy by the Spring.",
+  "fr": "Leur parler du garçon mort près de la source."
+ },
+ {
+  "idx": 1680,
+  "key": "Dialog.Text_16",
+  "en": "Ask about their son.",
+  "fr": "Les interroger sur leur fils."
+ },
+ {
+  "idx": 1681,
+  "key": "Dialog.Text_21",
+  "en": "Assist the Doctor in his work.",
+  "fr": "Assister le médecin dans son travail."
+ },
+ {
+  "idx": 1682,
+  "key": "Dialog.Text_17",
+  "en": "Search the ravaged Stable.",
+  "fr": "Fouiller l'étable ravagée."
+ },
+ {
+  "idx": 1683,
+  "key": "Dialog.Text_22",
+  "en": "Give the Doctor the supplies he needs.",
+  "fr": "Donner au médecin les fournitures dont il a besoin."
+ },
+ {
+  "idx": 1684,
+  "key": "finale.W.recruit.5.king",
+  "en": "The Romani King steps forth.",
+  "fr": "Le Roi tzigane fait un pas en avant."
+ },
+ {
+  "idx": 1685,
+  "key": "Dialog.Text_23",
+  "en": "Ask the Doctor about your destiny.",
+  "fr": "Interroger le médecin sur votre destinée."
+ },
+ {
+  "idx": 1686,
+  "key": "Dialog.Text_18",
+  "en": "Give the Stableman a horse.",
+  "fr": "Donner un cheval au valet d'écurie."
+ },
+ {
+  "idx": 1687,
+  "key": "Dialog.Text_24",
+  "en": "Buy yourself a meal for 1 [[i:coin]].",
+  "fr": "Vous acheter un repas pour 1 [[i:coin]]."
+ },
+ {
+  "idx": 1688,
+  "key": "Dialog.Text_19",
+  "en": "Ask him about your destiny.",
+  "fr": "L'interroger sur votre destinée."
+ },
+ {
+  "idx": 1689,
+  "key": "finale.W.Ritual.3.2.listen.1",
+  "en": "Something stirs in the Stones. Something listens.",
+  "fr": "Quelque chose bouge dans les Pierres. Quelque chose écoute."
+ },
+ {
+  "idx": 1690,
+  "key": "Dialog.Text_30",
+  "en": "Steal something.",
+  "fr": "Voler quelque chose."
+ },
+ {
+  "idx": 1691,
+  "key": "Dialog.Text_25",
+  "en": "Give the Innkeeper his 5 [[i:coin]].",
+  "fr": "Donner à l'aubergiste ses 5 [[i:coin]]."
+ },
+ {
+  "idx": 1692,
+  "key": "finale.W.Ritual.3.2.listen.2",
+  "en": "The Stones and the entities bound to them grow calmer, more helpful, as the stain of the dark curse is washed away. You can feel their power seeping into you.",
+  "fr": "Les Pierres et les entités qui leurs sont liées se calment, plus secourables, maintenant que les traces de la sombre malédiction sont lavées. Vous ressentez leur pouvoir s'insinuer en vous."
+ },
+ {
+  "idx": 1693,
+  "key": "Dialog.Text_31",
+  "en": "Ask him about your destiny.",
+  "fr": "L'interroger sur votre destinée."
+ },
+ {
+  "idx": 1694,
+  "key": "Dialog.Text_32",
+  "en": "Ask him about an item.",
+  "fr": "L'interroger sur un objet."
+ },
+ {
+  "idx": 1695,
+  "key": "Dialog.Text_27",
+  "en": "Ask the Innkeeper about an item.",
+  "fr": "Interroger l'aubergiste sur un objet."
+ },
+ {
+  "idx": 1696,
+  "key": "Dialog.Text_28",
+  "en": "Ask the Innkeeper about your destiny.",
+  "fr": "Interroger l'aubergiste sur votre destinée."
+ },
+ {
+  "idx": 1697,
+  "key": "Dialog.Text_33",
+  "en": "Take a look at his wares.",
+  "fr": "Jeter un œil à ses marchandises."
+ },
+ {
+  "idx": 1698,
+  "key": "Dialog.Text_29",
+  "en": "Give him a silver item.",
+  "fr": "Lui donner un objet en argent."
+ },
+ {
+  "idx": 1699,
+  "key": "Dialog.Text_34",
+  "en": "Bury a Ritual item at the Crossroads.",
+  "fr": "Enfouir un objet de rituel à la Croisée des chemins."
+ },
+ {
+  "idx": 1700,
+  "key": "Dialog.Text_40",
+  "en": "Take a closer look at the tree.",
+  "fr": "Observer l'arbre de plus près."
+ },
+ {
+  "idx": 1701,
+  "key": "Dialog.Text_35",
+  "en": "Follow the howls.",
+  "fr": "Suivre les hurlements."
+ },
+ {
+  "idx": 1702,
+  "key": "finale.H.Silver.5.claws",
+  "en": "The claws rake at your flesh, and you retaliate through a haze of pain. You stab blindly, over and over again, hoping to reach its vital organs. Someone screams.",
+  "fr": "Les griffes fouillent votre chair, et vous ripostez au travers d'un voile de douleur. Vous frappez à l'aveugle, encore et encore, espérant toucher ses organes vitaux. Quelqu'un crie."
+ },
+ {
+  "idx": 1703,
+  "key": "Dialog.Text_36",
+  "en": "Look at the sign.",
+  "fr": "Regarder le panneau."
+ },
+ {
+  "idx": 1704,
+  "key": "Dialog.Text_41",
+  "en": "Ask the Girl about an item.",
+  "fr": "Interroger la fille sur un objet."
+ },
+ {
+  "idx": 1705,
+  "key": "Dialog.Text_42",
+  "en": "Return his animal companion.",
+  "fr": "Lui rendre son animal."
+ },
+ {
+  "idx": 1706,
+  "key": "Dialog.Text_37",
+  "en": "Ask the Girl about your destiny.",
+  "fr": "Interroger la fille sur votre destinée."
+ },
+ {
+  "idx": 1707,
+  "key": "Dialog.Text_43",
+  "en": "Ask him about your destiny.",
+  "fr": "L'interroger sur votre destinée."
+ },
+ {
+  "idx": 1708,
+  "key": "Dialog.Text_38",
+  "en": "Climb the tree.",
+  "fr": "Escalader l'arbre."
+ },
+ {
+  "idx": 1709,
+  "key": "Dialog.Text_39",
+  "en": "Give her back her crow.",
+  "fr": "Lui rendre son corbeau."
+ }
+]
