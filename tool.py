@@ -7,6 +7,7 @@ French is never a source. All binary work lives here; translators only write JSO
   python3 -I tool.py setup <target>         # start a target listed in targets.json: save original, build batches
   python3 -I tool.py check <target> <batch> # validate one out/ batch against its input
   python3 -I tool.py apply [--dry-run] [target ...]   # rebuild game files from originals + out/, verify, write
+  python3 -I tool.py fix <target> <review.json ...> [--skip idx,idx]  # write reviewers' {idx, old, new} into out/
   python3 -I tool.py lint <target>          # whole-target warnings: same English worded differently, words GLOSSARY.md says to avoid
   python3 -I tool.py screens <target> [file]  # every text as the player sees it: [[s:key]] pieces filled in (EN + TR)
   python3 -I tool.py changes <target> [rev]   # texts changed since git rev (default HEAD): EN, old, new on its full screen
@@ -14,8 +15,7 @@ French is never a source. All binary work lives here; translators only write JSO
 Per target (targets/<target>/):  original.bin  untouched French game file (never edit)
                                  in/batch-NNN.json   [{idx,key,en}]  input (never edit)
                                  out/batch-NNN.json  {idx: turkish}     translator output
-                                 seed.json           optional {idx: turkish} preferred earlier translations
-                                 game-before-apply.bin  game file as it was before the last apply
+                                 game-before-apply.<copy>.bin  game file as it was before the last apply
 Entries are addressed by idx (position in the file), not key: keys are not unique.
 """
 import json, os, re, shutil, subprocess, sys, glob
@@ -181,6 +181,37 @@ def check(t, name, quiet=False):
     if not quiet: print('\n'.join(errs) or f'{t}/{name}: OK ({len(inp)} entries)')
     return errs
 
+def fix(t, args):
+    """Write review findings into out/. A finding is written only if its `old` is exactly the current text and
+    `new` keeps the placeholders; the others are listed, and the exit status is 1."""
+    skip = set()
+    if '--skip' in args:
+        n = args.index('--skip'); skip = {int(x) for x in args[n+1].split(',')}; del args[n:n+2]
+    todo, bad = {}, []
+    for f in args:
+        for x in json.load(open(f)):
+            i = int(x['idx'])
+            if i in skip: continue
+            if i in todo and todo[i]['new'] != x['new']: bad.append(f'#{i}: two different fixes, merge them by hand')
+            todo[i] = x
+    done = 0
+    for name in batch_names(t):
+        p = f'{tdir(t)}/out/{name}'
+        if not os.path.exists(p): continue
+        s = open(p).read(); before = s
+        for k, cur in json.loads(s).items():
+            x = todo.pop(int(k), None)
+            if x is None or cur == x['new']: continue
+            if cur != x['old']: bad.append(f'#{k}: `old` is not the current text'); continue
+            if sorted(PH.findall(cur)) != sorted(PH.findall(x['new'])): bad.append(f'#{k}: placeholders differ'); continue
+            m = re.search(rf'"{k}"\s*:\s*("(?:[^"\\]|\\.)*")', s)  # replace only this value, keep the file's formatting
+            s = s[:m.start(1)] + json.dumps(x['new'], ensure_ascii=False) + s[m.end(1):]; done += 1
+        if s != before:
+            open(p, 'w').write(s); check(t, name)
+    bad += [f'#{i}: no such idx in {t}' for i in todo]
+    print('\n'.join(bad + [f'{t}: {done} fixes written, {len(bad)} not']))
+    if bad: sys.exit(1)
+
 def log(line):
     import datetime
     p = f'{HERE}/PROGRESS.md'
@@ -339,7 +370,8 @@ def apply(args):
             shutil.copy2(game_path(t, g), f'{tdir(t)}/game-before-apply.{g}.bin')
             open(game_path(t, g), 'wb').write(new)
         print(t, '->', ', '.join(installed(t)))
-    log(f'apply: {", ".join(ts)} written into game ({", ".join(GAMES)})')
+    where = [f'{t} ({"+".join(installed(t)) or "no copy"})' for t in ts]
+    log('apply: ' + ', '.join(where))
     print('written into game')
 
 if __name__ == '__main__':
@@ -349,6 +381,7 @@ if __name__ == '__main__':
     elif cmd == 'discover': discover()
     elif cmd == 'check': check(args[0], args[1])
     elif cmd == 'apply': apply(args)
+    elif cmd == 'fix': fix(args[0], args[1:])
     elif cmd == 'lint': lint(args[0])
     elif cmd == 'screens': screens(args[0], args[1] if len(args) > 1 else None)
     elif cmd == 'changes': changes(args[0], args[1] if len(args) > 1 else 'HEAD')

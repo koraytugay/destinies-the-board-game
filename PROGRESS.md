@@ -1,6 +1,6 @@
 # Progress
 
-Status is rewritten by `python3 -I tool.py status`; the log is appended by the tool and the translators. Keep the log short: once a target is finished, replace its lines with one summary line.
+Status is rewritten by `python3 -I tool.py status`. **Current run** is the checklist of the scenario in progress (CLAUDE.md → Translating a scenario). The log is appended by the tool and the translators; once a target is finished, replace its lines with one summary line.
 
 <!--status-->
 - **menu** (App menus, dialogs, box texts): 3/3 batches done
@@ -22,13 +22,8 @@ Status is rewritten by `python3 -I tool.py status`; the log is appended by the t
 - **Next batch:** none: every started target is fully translated (apply, or setup the next target)
 <!--/status-->
 
+## Current run
+None.
+
 ## Log
-- Done and applied (App Store + Steam): menus, core item names, Nature of the Beast (translated, then 5 review passes) (2026-12-06)
-- Trimmed the repo: removed review fix lists, apply backups, seed.json and the per-batch log; history is in git (2026-12-07)
-- apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-07 14:49)
-- apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-07 14:57)
-- apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-07 15:03)
-- apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-07 15:05)
-- apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-07 15:22)
-- apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-07 15:24)
-- apply: menu, items, nature-of-the-beast written into game (appstore, steam) (2026-12-07 18:40)
+- Done and applied (App Store + Steam): menus, core item names, Nature of the Beast (translated, reviewed, flow pass) (2026-12-07)

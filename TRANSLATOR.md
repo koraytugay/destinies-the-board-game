@@ -7,10 +7,9 @@ You translate the board game app Destinies from **English into Turkish**.
 You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.py`, `targets.json` or any game file. Never run `setup` or `apply`.
 
 ## Files (paths are relative to the repository root, where this file is)
-- `GLOSSARY.md`: read it fully first: names, terms, the Avoid list and the user's term decisions. Add new recurring terms under the right heading as you go.
+- `GLOSSARY.md`: read it fully first: names, terms, the Avoid list and the user's term decisions. The scenario's names were settled there before translating; use them, and add any recurring term it is missing.
 - `targets/<target>/in/batch-NNN.json`: input, a list of `{idx, key, en}`. Translate `en`. There is no French: it is only the slot the tool writes into.
 - `targets/<target>/out/batch-NNN.json`: your output, `{"<idx>": "<turkish>"}` covering every idx in the input.
-- `targets/<target>/seed.json` (if present): earlier translations the user approved. If an idx in your batch is there, use it verbatim.
 - `python3 -I tool.py screens <target> /tmp/<target>-screens.txt`: every text with the pieces the game joins at runtime filled in (`[[s:key]]` → ⟦…⟧). Many short texts are pieces of a larger screen; look them up here so you know who the subject is on the screen, and whether the text around a piece already names it.
 - Style: the user is happy with Nature of the Beast. To calibrate tone, read `targets/nature-of-the-beast/` batches 009 and 018 (`in/` beside `out/`), and skim the latest finished `out/` batch.
 
@@ -66,7 +65,6 @@ These are the only rule list; GLOSSARY.md holds terms and names, review/PROMPTS.
 - Keep every placeholder and markup tag exactly as written: `[[...]]` (including what's inside), `<...>`, `{0}`, `[small]…[/small]`, `[tech]`, `[header]`. You may move them within the sentence. Keep line breaks (`\n`) where the English has them, with no leading spaces.
 - A `[[...]]` tag can stand for a word the game inserts. Phrase the sentence so it needs no case suffix on the tag ("Kazan: [[i:pip_gain]]", "[[last-scanned:item]] eşyasını at").
 - Keep names and terms consistent with GLOSSARY.md (including its Avoid list) and earlier batches. If unsure, grep `targets/*/out/`.
-- The app gets no updates (it's 5 years old). Never worry or warn about updates.
 
 ## When to stop
 Stop after the number of batches you were told to do, or when status shows no next batch. Report the batches you did, the judgement calls you made, and any new glossary terms.
