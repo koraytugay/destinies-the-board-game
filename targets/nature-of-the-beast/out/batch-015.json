@@ -23,7 +23,7 @@
  "1047": "Bir süre sonra teselli edici sözlerin onu kendine getiriyor.\n\n[[s:poi.manor.story.1]]",
  "1048": "Kutsama duasını Piskopos bizzat okuyor; o dua ederken senin mızrağının ucunun ışıldamaya başladığına yemin edebilirsin. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]",
  "1049": "Sağlam bir ip ve biraz isabetle atı yakalamayı başarıyorsun. [[s:poi.manor.horse]]\n\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]",
- "1051": "Yaralarını elinden geldiğince sarıyorsun. Yardımına duygulanan adam kendine geliyor.\n\n[[s:poi.manor.story.1]]",
+ "1051": "Onun yaralarını elinden geldiğince sarıyorsun. Yardımına duygulanan adam kendine geliyor.\n\n[[s:poi.manor.story.1]]",
  "1052": "Eyerin üstüne çıkıp ayağa kalkıyorsun, ama dengeni koruyamıyorsun. Neyse ki aşağıdaki kar düşüşünü yumuşatıyor. Kız kahkahayı basıyor.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]",
  "1053": "Dengeni korumaya çalışarak atın sırtında ayağa kalkıyorsun. İlmik tam tepende; uzanıp kavrıyorsun. Sen kendini yukarı çekerken at dörtnala uzaklaşıyor, Kız da gülmeye başlıyor. « Gördün mü? Kargalar. Çok daha güvenilir. » Biraz uğraştırıyor, ama sonunda yuvaya ulaşıyorsun.\n\n[tech][[itm:Horse]] eşyasını at.[/tech]",
  "1054": "Otla ve tahılla cezbedilen at kendi isteğiyle yaklaşıyor.\n[[s:poi.manor.horse]]\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]",
@@ -33,8 +33,8 @@
  "1062": "« Bir canavarı durdurmaya yetmeyebilir... ama kurtlara karşı epey işine yarar! »",
  "1064": "Asırlık ağaca vuruyorsun, ama tek başardığın baltanı gövdeye derin derin saplamak oluyor… Belki tırmanmak için onu basamak olarak kullanabilirsin…",
  "1065": "Demirci'nin çırağı sana bir armağan bırakmış. Kumaş örtüsünü açtığında gümüş ucu mum ışığında parıl parıl parlıyor. İşte gerçek bir canavar avcısının silahı.\n\n[[s:gain.silverspear]]",
- "1066": "Köpeğin cesaretlendirilmeye ihtiyacı yok: Avının üstüne atılıp işini çabucak bitiriyor, geriye kanlı birkaç parçadan başka bir şey bırakmıyor. Sonra seslenişlerine aldırmadan, yeni avların hevesiyle karanlığa dalıp kayboluyor... Ama tilki artık yok, Yoksul Çiftçi de sevinçten havalara uçuyor.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
+ "1066": "Köpeğin cesaretlendirilmeye ihtiyacı yok: Avının üstüne atılıp işini çabucak bitiriyor, geriye kanlı birkaç parçadan başka bir şey bırakmıyor. Sonra senin seslenişlerine aldırmadan, yeni avların hevesiyle karanlığa dalıp kayboluyor... Ama tilki artık yok, Yoksul Çiftçi de sevinçten havalara uçuyor.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
  "1067": "Tuhaf sözler, tuhaf mühürler. Hiçbir şey anlamıyorsun, ama korku yine de içine işliyor. Evden aceleyle çıkıyorsun.\n\n[[s:lose.intelligence.1]]\n[[s:lose.dice.1]]",
  "1068": "« Akıllıca! » diye gülüyor Sabancı. « Çok akıllıca! Önünde ilginç bir gelecek olabilir! Ama benim demek istediğim bu değildi! »\n\n[[s:gain.exp.1]]",
- "1069": "Baltayla tırmanmak, fikir olarak ne kadar yenilikçi görünse de sanıldığından çok daha zor çıkıyor. Kız senin bu saçma fikrine gülüyor."
+ "1069": "Baltayla tırmanmak, kâğıt üstünde ne kadar yenilikçi görünse de sanıldığından çok daha zor çıkıyor. Kız senin bu saçma fikrine gülüyor."
 }

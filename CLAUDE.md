@@ -12,10 +12,10 @@ Credits, legal or marketing text and similar details don't matter; leave them as
 
 **Quality process per scenario:** translate (Opus) → meaning check against the English, ~6 batches per agent (prompt 1) → blind back-translation + compare (prompt 2) → Turkish-only proofread and flow (prompt 3) → story read-through, twice, read-only (prompt 4) → apply. Reviewers report every difference; Claude filters against the rules and the user's decisions. The review prompts are in `review/PROMPTS.md`; all translation rules are in TRANSLATOR.md (meaning first).
 
-## Where we left off (2026-12-06)
+## Where we left off (2026-12-07)
 **Done and in both games (App Store + Steam):** menus, core item names and **Nature of the Beast**. The user plays it and is happy with it.
 - Translated by Opus (from the French, before the English-source decision), then 5 review passes (proofread, second proofread, fidelity vs English, long-text fidelity, spot check). The last passes found only small slips, so it has reached diminishing returns. Fix anything the user reports from play directly in `out/`, then apply.
-- **Pending, when the user asks:** "run the flow pass on Nature of the Beast": prompt 3 with Opus (rules 21–23: old words, commas, word order), filter, fix, apply. Estimated ~15% of the 5-hour limit.
+- The flow pass (prompt 3, Opus) was run on it too (2026-12-07).
 
 **Next, when the user returns:** translate the next scenario, from the English, using the full process (see **Quality process per scenario**). Suggested order: smallest first.
 
