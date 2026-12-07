@@ -22,6 +22,7 @@ One line per variant that must not appear, as `` - `avoid` → `use` `` (matched
 - `sadaka kutu` → `bağış kutusu`
 - `eski tanrı` → `kadim tanrılar` (*the old gods*)
 - `pişkin savaşçı` → `savaşta pişmiş savaşçı` (*hardened warriors*; `pişkin` reads as brazen)
+- `abanmış` → `tepende yükseliyor` / `tepesine dikilmiş` (*towering over*; `abanmak` = pressing down on)
 
 ## Rule text ([tech]…[/tech])
 - Gagnez X → "Kazan: X" ("[tech]Kazan: [[i:pip_gain]] [[i:pip_pow]].[/tech]", "[tech]Kazan: 1 [[i:exp]].[/tech]")
