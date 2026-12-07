@@ -15,7 +15,7 @@ Show the user the counts and the main findings. Once they approve, write each `n
 >
 > Look for:
 > 1. Errors: spelling, suffixes and vowel harmony, case, agreement, and wrong verb person, especially "-yor, … -yorsun" chains where the player's own action ends up in third person.
-> 2. Unnatural, translated-sounding Turkish: calques, stiff or ambiguous sentences, pronouns pointing to the wrong person, and ambiguous "who/whose": dropped pronouns or possessives that could refer to either person ("gözlerinde" = your eyes or its eyes?) and active/passive forms that flip the role (bağışlama vs bağışlanma). The user wants these made explicit ("senin gözlerinde").
+> 2. Unnatural, translated-sounding Turkish: calques, stiff or ambiguous sentences, pronouns pointing to the wrong person, and ambiguous "who/whose": dropped pronouns or possessives that could refer to either person ("gözlerinde" = your eyes or its eyes?) and active/passive forms that flip the role (bağışlama vs bağışlanma). The user wants these made explicit ("senin gözlerinde"). Any sentence starting with a bare third-person verb (e.g. `Birkaç adım geriliyor…`, `Dişlerini gösteriyor…`) or bare possessive (`Gözlerinde…`, `Elini omzuna…`) in a scene with the player (`sen`) or multiple characters: name the subject or owner explicitly (GLOSSARY.md → User decisions).
 > 3. Inconsistencies across the whole text: names, places, items and terms, plus accidental tense or register shifts.
 > 4. Game issues: buttons that are too long, confusing rule text.
 >
@@ -77,6 +77,7 @@ label like "FRENCH ERRATA TEXT…": there the French is the real source.
       ("gözlerinde" = in your eyes, or in its eyes?). When a sentence has two people or
       creatures, it must be explicit ("senin gözlerinde"). Also active/passive pairs that flip
       the role (bağışlama = forgiving, bağışlanma = being forgiven).
+   b2. Any sentence starting with a bare third-person verb (e.g. `Birkaç adım geriliyor…`, `Dişlerini gösteriyor…`) or bare possessive (`Gözlerinde…`, `Elini omzuna…`) in a scene with the player (`sen`) or multiple characters: name the subject or owner explicitly (GLOSSARY.md → User decisions).
    c. Wrong person: the player is always "sen". Flag the player's own action written in third
       person (e.g. "-yor … -yorsun" chains) and pronouns pointing to the wrong person.
    d. Sequence and logic: a line that contradicts what came just before or after it (something
