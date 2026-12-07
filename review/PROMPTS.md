@@ -55,3 +55,14 @@ go under /tmp.
 ```
 
 Show the user Part 1 first, Part 2 one finding at a time when they ask.
+
+## 5. Flow: commas and word order (`<target>-flow-<batch>.json`)
+Run order: after pass 3, before pass 4. Readability only; the meaning must not move.
+> You are a senior Turkish literary editor. READ-ONLY except your review file. Batches <first>–<last> of <target>. Read TRANSLATOR.md → Translation rules and GLOSSARY.md. Build the screens file and read the entries for your batches. The translation is already correct; improve only how it reads: commas that help the reader (after a long subject or adverbial clause), word order a native writer would choose, stiff or English-shaped sentences, unnatural punctuation. Keep the claim, actors, number and every detail exactly; check each suggestion against the English. Don't change what already reads well. Category: flow. Severity: minor.
+
+Examples from Nature of the Beast (not yet applied):
+- #678 `Büyücü Kadın cesur sözlerine rağmen korkuyor.` → `Büyücü Kadın, cesur sözlerine rağmen korkuyor.`
+- #587 `bana lazım olan kargam.` → `bana kargam lazım.`
+- #686 `Kim kimi avlıyor, diye düşünüyorsun…` → `« Kim kimi avlıyor? » diye düşünüyorsun…`
+- #723 `Etrafı saran kargaşaya, kimsenin, hatta senin bile senden beklemeyeceğin … çeki düzen veriyorsun.` → `Kimsenin, hatta senin bile kendinden beklemeyeceğin …, etrafı saran kargaşaya çeki düzen veriyorsun.`
+- #680 `Hiçbir zaman uzakta olmadığını` (who?) → `Canavar'ın aslında hiç uzaklaşmadığını`

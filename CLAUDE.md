@@ -10,13 +10,14 @@ This is for personal use only: the user wants to play in their native language, 
 
 Credits, legal or marketing text and similar details don't matter; leave them as they are.
 
-**Quality process per scenario:** translate (Opus) → meaning check against the English, ~6 batches per agent (prompt 1) → blind back-translation + compare (prompt 2) → Turkish-only proofread (prompt 3) → story read-through, twice, read-only (prompt 4) → user approves → apply. Reviewers report every difference; Claude filters against the rules and the user's decisions. The review prompts are in `review/PROMPTS.md`; all translation rules are in TRANSLATOR.md (meaning first).
+**Quality process per scenario:** translate (Opus) → meaning check against the English, ~6 batches per agent (prompt 1) → blind back-translation + compare (prompt 2) → Turkish-only proofread (prompt 3) → flow: commas and word order (prompt 5) → story read-through, twice, read-only (prompt 4) → user approves → apply. Reviewers report every difference; Claude filters against the rules and the user's decisions. The review prompts are in `review/PROMPTS.md`; all translation rules are in TRANSLATOR.md (meaning first).
 
 ## Where we left off (2026-12-06)
 **Done and in both games (App Store + Steam):** menus, core item names and **Nature of the Beast**. The user plays it and is happy with it.
 - Translated by Opus (from the French, before the English-source decision), then 5 review passes (proofread, second proofread, fidelity vs English, long-text fidelity, spot check). The last passes found only small slips, so it has reached diminishing returns. Fix anything the user reports from play directly in `out/`, then apply.
+- **Pending, when the user asks:** the flow pass (prompt 5) on Nature of the Beast, with Opus. Estimated ~15% of the 5-hour limit.
 
-**Next, when the user returns:** translate the next scenario, from the English, using the full process (translate → proofread → fidelity → long-text fidelity → story read-through → user approves → apply). Suggested order: smallest first.
+**Next, when the user returns:** translate the next scenario, from the English, using the full process (see **Quality process per scenario**). Suggested order: smallest first.
 
 | Scenario | English words | Est. usage* | Est. time |
 |---|---|---|---|
