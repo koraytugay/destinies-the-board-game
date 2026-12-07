@@ -8,6 +8,7 @@
   python3 -I tool.py apply [--dry-run] [target ...]   # rebuild game files from originals + out/, verify, write
   python3 -I tool.py lint <target>          # whole-target warnings: same English worded differently, words GLOSSARY.md says to avoid
   python3 -I tool.py screens <target> [file]  # every text as the player sees it: [[s:key]] pieces filled in (EN + TR)
+  python3 -I tool.py changes <target> [rev]   # texts changed since git rev (default HEAD): EN, old, new on its full screen
 
 Per target (targets/<target>/):  original.bin  untouched French game file (never edit)
                                  in/batch-NNN.json   [{idx,key,en[,fr]}]  input (never edit); fr only for French-only entries
@@ -218,10 +219,9 @@ def load(t):
 
 REF = re.compile(r'\[\[(c?s):([^\]]+)\]\]')
 
-def screens(t, dest=None):
-    """The game joins texts at runtime: [[s:key]] inserts another text, [[cs:key]] inserts it only under a
-    condition. Print each text with those pieces filled in, so a sentence is judged as the player reads it."""
-    rows = load(t); bykey = {}
+def expander(rows):
+    """expand(text, lang) fills in [[s:key]] / [[cs:key]] pieces; lang 0 = English, 1 = Turkish."""
+    bykey = {}
     for i, k, en, tr in rows: bykey.setdefault(k, (en, tr))
     def expand(s, lang, depth=0):
         if s is None: return '(not translated)'
@@ -231,12 +231,37 @@ def screens(t, dest=None):
             inner = expand(bykey[key][lang], lang, depth + 1)
             return f'⟦{inner}⟧' if kind == 's' else f'⟦if: {inner}⟧'
         return REF.sub(one, s)
+    return expand
+
+def screens(t, dest=None):
+    """The game joins texts at runtime: [[s:key]] inserts another text, [[cs:key]] inserts it only under a
+    condition. Print each text with those pieces filled in, so a sentence is judged as the player reads it."""
+    rows = load(t); expand = expander(rows)
     lines = []
     for i, k, en, tr in sorted(rows, key=lambda r: r[1]):
         lines += [f'#{i} {k}', 'EN: ' + expand(en, 0), 'TR: ' + expand(tr, 1), '']
     txt = '\n'.join(lines)
     if dest: open(dest, 'w').write(txt); print(f'{t}: {len(rows)} texts written to {dest} (⟦…⟧ = inserted piece, ⟦if: …⟧ = conditional)')
     else: print(txt)
+
+def changes(t, rev='HEAD'):
+    """Every text whose Turkish differs from git <rev> (default: the last commit), shown as the player sees it:
+    English, old Turkish, new Turkish on its full screen, and every screen that inserts it. Reread each one
+    against TRANSLATOR.md before committing: a fix can add a new error."""
+    rows = load(t); expand = expander(rows); old = {}
+    for n in batch_names(t):
+        r = subprocess.run(['git', 'show', f'{rev}:targets/{t}/out/{n}'], cwd=HERE, capture_output=True, text=True)
+        if r.returncode == 0: old.update(json.loads(r.stdout))
+    keys = {i: k for i, k, en, tr in rows}; n = 0
+    for i, k, en, tr in rows:
+        if tr is None or old.get(str(i)) == tr: continue
+        n += 1
+        print(f'#{i} {k}\nEN:  {expand(en, 0)}\nOLD: {old.get(str(i))}\nNEW: {expand(tr, 1)}')
+        for j, k2, en2, tr2 in rows:  # screens this text is inserted into
+            if k and (f'[[s:{k}]]' in (tr2 or '') or f'[[cs:{k}]]' in (tr2 or '')):
+                print(f'  inside #{j} {k2}: {expand(tr2, 1)}')
+        print()
+    print(f'{t}: {n} changed texts since {rev}')
 
 def lint(t):
     """Warnings only (nothing blocks apply): consistency problems a reader would notice."""
@@ -309,4 +334,5 @@ if __name__ == '__main__':
     elif cmd == 'apply': apply(args)
     elif cmd == 'lint': lint(args[0])
     elif cmd == 'screens': screens(args[0], args[1] if len(args) > 1 else None)
+    elif cmd == 'changes': changes(args[0], args[1] if len(args) > 1 else 'HEAD')
     else: sys.exit(__doc__)

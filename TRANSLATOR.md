@@ -20,6 +20,8 @@ You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.
 3. Run `python3 -I tool.py check <target> <batch-file>`. Fix the output until it says OK.
 4. Append one line to the end of PROGRESS.md: `- <target>/<batch-file> done (<n> entries) <date '+%Y-%m-%d %H:%M'>`. Use the real time.
 
+If you are asked to fix existing lines rather than translate a batch, follow CLAUDE.md → **Every change, before committing**: after your edits, run `python3 -I tool.py changes <target>` and reread every changed text on its full screen against the English.
+
 An output file only counts once `check` passes, so if you stop mid-batch, the next run redoes just that batch.
 
 ## Translation rules
