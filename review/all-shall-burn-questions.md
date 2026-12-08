@@ -25,7 +25,7 @@ Now: … Bu iş içini sevinçle dolduruyor ve söz verildiği gibi, birlikte e�
 Why: the work becomes the subject; in English you are.
 Options: a) Bu işten sevinç duyuyorsun ve …  b) keep
 My pick: a
-Answer:
+Answer: a
 
 ## 4. #1256 "you have lost much of yourself"
 EN: Finally, as you hold the promised blade like no other, you have lost much of yourself.
