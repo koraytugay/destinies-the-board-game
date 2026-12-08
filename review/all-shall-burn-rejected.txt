@@ -11,3 +11,6 @@
 #1297: senin kanını kept (as #226)
 #379: her günkü is correct Turkish; reads fine
 #821: user's wording (Kadının kaderi yeniden yazılırken, alev alev yanıyorlar.)
+#1250: senin kept: bare ruhuna after Usta can read as his own soul
+#967: açlıktan kıvranmak is the Turkish idiom for famished
+#697: kendi kendine is the natural rendering of asking no one
