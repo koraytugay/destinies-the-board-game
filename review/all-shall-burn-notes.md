@@ -2,7 +2,7 @@
 #257: button "Sacrifice" (no dot) has no context; taken as the act (`Feda et`), not the judge's name `Kurban`.
 #455, #462: "Keep." (against Sacrifice) = `Elinde tut.` (`Sakla` also reads as hide).
 #1199: "Like the one She bears" (capital She, likely the One Foretold's chalice) = `Tıpkı O'nun taşıdığı gibi`, left open as in English.
-#1201, #1215: "silver blade" = `gümüş silah` (1201 is a dagger, 1215's item unknown; same line in both).
+#1201, #1215: "silver blade" = `gümüş bıçak` (as in Nature of the Beast; GLOSSARY).
 #1240: the English quote never closes; closed after `Abaddon.`
 #1235: run-together HECOMES… = GELİYOR… cut at the same relative points (GEL | İYORGELİYORGELİ | YORGELİYOR).
 #1267: "Northeast to the circle of stone" read as northeast of the Circle (`Taş Çemberi'nin kuzeydoğusunda`).
@@ -21,6 +21,6 @@
 #1593: "A familiar" (a witch's spirit-companion) = `yardımcı ruh`.
 #1082, #642: "Cut yourself out." / "Force its hand open." = `Keserek kendine yol aç.` / `Elini zorla aç.` (context not visible).
 #522, #525: "Cut it down" = `Onu kılıçtan geçir`; #506 "Strike her down!" = `Onu yere ser!`.
-#515: "silver blade" = `gümüş bir silah` (as #1201/#1215).
+#515: "silver blade" = `gümüş bir bıçak`.
 #557: "You have been judged favorably." = `Yargı senin lehine sonuçlandı.`
 #541: "Interrupt her meditation." = `Onu derin düşüncelerinden kopar.` (meditate = `derin düşünce`).

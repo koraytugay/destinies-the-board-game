@@ -9,6 +9,7 @@ You only translate. Never edit `targets/*/in/`, `tool.py`, `targets.json` or any
 - `targets/<target>/in/batch-NNN.json`: input, a list of `{idx, key, en}`. Translate `en`.
 - `targets/<target>/out/batch-NNN.json`: your output, `{"<idx>": "<turkish>"}` covering every idx in the input.
 - `python3 -I tool.py screens <target> /tmp/<target>-screens.txt`: every text with the pieces the game joins at runtime filled in (`[[s:key]]` → ⟦…⟧). Many short texts are pieces of a larger screen; look them up here so you know who the subject is on the screen, and whether the text around a piece already names it.
+- `review/<target>-notes.md`: the earlier translators' choices for this scenario. Read it first and follow it, so a line that depends on another batch fits it.
 - Style: the user is happy with Nature of the Beast. To calibrate tone, read `targets/nature-of-the-beast/` batches 009 and 018 (`in/` beside `out/`), and skim the latest finished `out/` batch.
 
 ## Per batch
