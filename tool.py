@@ -21,8 +21,7 @@ Entries are addressed by idx (position in the file), not key: keys are not uniqu
 import json, os, re, shutil, subprocess, sys, glob
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-GAMES = {  # every installed copy of the game; same file names and contents in both
-    'appstore': os.path.expanduser('~/Library/Containers/4D9171DC-2E80-45B6-A313-22B422D72658/Data/Documents/cas/cache/data'),
+GAMES = {  # the user plays only the Steam version
     'steam': os.path.expanduser('~/Library/Application Support/com.luckyduckgames.destinies.steam/cas/cache/data'),
 }
 TARGETS = json.load(open(f'{HERE}/targets.json'))  # name: {title, hash, layout}; listed in work order
@@ -32,7 +31,7 @@ if os.environ.get('FOLD_TR') == '1': FOLD = str.maketrans('ıİşŞğĞ', 'iIsSg
 PH = re.compile(r'\[\[.*?\]\]|<[^>]*>|\{\d+\}|\[/?[a-zA-Z_]+\]')
 
 def tdir(t): return f'{HERE}/targets/{t}'
-def game_path(t, g='appstore'): h = TARGETS[t]['hash']; return f'{GAMES[g]}/{h[:2]}/{h[2:4]}/{h}'
+def game_path(t, g='steam'): h = TARGETS[t]['hash']; return f'{GAMES[g]}/{h[:2]}/{h[2:4]}/{h}'
 def installed(t): return [g for g in GAMES if os.path.exists(game_path(t, g))]
 def started(t): return os.path.exists(f'{tdir(t)}/original.bin')
 

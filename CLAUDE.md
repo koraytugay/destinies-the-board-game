@@ -18,12 +18,14 @@ The user wants the whole process to run without them (they will play the story, 
 ## Start here
 Run `python3 -I tool.py status` and read `PROGRESS.md`. If **Current run** has unticked steps, continue from the first one ("continue"). Otherwise do what the user asks, usually "translate the next scenario".
 
-**Done and in both games:** menus, core item names, Nature of the Beast (the user plays it and is happy with it). **Next:** All Shall Burn unless the user names another, then the order in `targets.json`.
+The user plays **only the Steam version**: ignore the App Store copy.
+
+**Done and in the game:** menus, core item names, Nature of the Beast (the user plays it and is happy with it). **Next:** All Shall Burn unless the user names another, then the order in `targets.json`.
 
 ## Translating a scenario
 Copy these steps into PROGRESS.md → **Current run** as a checklist. Tick each step (for a review, note each chunk) and **commit and push after every step and every review chunk**: the user may run out of usage at any time, and `changes` compares with the last commit.
 
-1. **Downloaded?** Ask the user to open or download the scenario in **both** apps (App Store and Steam), then close the game. If `targets.json` doesn't list it: `python3 -I tool.py discover`.
+1. **Downloaded?** Ask the user to open or download the scenario in the Steam version, then close the game. If `targets.json` doesn't list it: `python3 -I tool.py discover`.
 2. **Setup:** `python3 -I tool.py setup <target>`. For an expansion's first scenario, also set up and translate its `items-…` target first (one agent).
 3. **Names:** one agent, review/PROMPTS.md prompt 0.
 4. **Translate:** Opus subagents (`model: opus`; Sonnet's Turkish was too weak), one after another, never in parallel, so terms stay consistent. Prompt: *"Read TRANSLATOR.md in the repository root and follow it exactly. Do the next 6 batches that `python3 -I tool.py status` gives you, one after another without pausing, then stop and report."* After each, run status and settle the judgement calls it reported.
@@ -47,7 +49,7 @@ Change a term by searching the **English**, never the Turkish (searching the Tur
 
 ## Fixing and applying
 - **A line the user reports:** edit `targets/<t>/out/batch-NNN.json` (only the words on that idx's line; keep the formatting), follow the section above, then apply. Record user term decisions in GLOSSARY.md.
-- **Apply:** `python3 -I tool.py apply` (the game must be closed; the tool refuses otherwise). It rebuilds every started target from `original.bin` plus `out/`, verifies the structure, backs up each game file as `game-before-apply.<copy>.bin` and writes to every copy that has the file. Applying again is always safe. If a scenario is missing in one copy, ask the user to download it there and re-apply.
+- **Apply:** `python3 -I tool.py apply` (the game must be closed; the tool refuses otherwise). It rebuilds every started target from `original.bin` plus `out/`, verifies the structure, backs up each game file as `game-before-apply.steam.bin` and writes the new one. Applying again is always safe.
 - **Revert a target:** copy `targets/<t>/original.bin` over the game file (path: `game_path` in tool.py).
 
 ## Facts and rules
