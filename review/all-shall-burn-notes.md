@@ -79,3 +79,6 @@ Hiçlik takes suffixes without an apostrophe (`Hiçlikte`, `Hiçlikten`, `Hiçli
 #796: "help me with their funeral" = `Cenazelerini kaldırmama yardım eder misin?`
 #1635: "Death brings no release" = `Ölüm onu serbest bırakmıyor.` (`kurtuluş` is kept for redemption).
 #1710: "No innocence. Here. Take this." = `Masumiyet yok. İşte. Al bunu.` ("Here" as handing over).
+#777, #956, #229, #287: "[info]You gain N extra days.[/info]" = `N ek gün kazanıyorsun.`
+#702: "a better champion" = `daha iyi bir kahraman`.
+#349: "All is claimed by the Void." = `Her şey Hiçliğin oluyor.`
