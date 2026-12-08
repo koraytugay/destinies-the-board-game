@@ -53,3 +53,9 @@ Hiçlik takes suffixes without an apostrophe (`Hiçlikte`, `Hiçlikten`, `Hiçli
 #529: "the land of the Divine" = `Tanrısal diyar`.
 #1689–#1691: "venomous stinger / poisoned barb" = `zehirli iğne / zehirli diken`; "Its venom" = `Zehir` (owner left out).
 #942–#949: "knowledge of destinies" = `kaderler hakkında`.
+#247, #248: MESHECOMES…HECO = `YOR` + GELİYOR×3 + `GELİ`; #454 ECOMES…HECOM = `ELİYORGELİYORGELİY`.
+#682: button "End its torment." = `Onun azabına son ver.` (bare `Azabına` reads as yours).
+#621: "Fight it!" (the Beast) = `Onunla savaş!`.
+#999: "what a man turned to a beast began" = `canavara dönüşmüş bir adamın başlattığını`.
+#157: "crosier" = `piskopos asası`.
+#775: "broken and weeping" = `yıkılmış hâldesin, ağlıyorsun` (`paramparça` reads as in pieces).
