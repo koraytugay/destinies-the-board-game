@@ -1,0 +1,471 @@
+[
+ {
+  "idx": 11,
+  "severity": "minor",
+  "category": "error: addition",
+  "new": "Dikili Taşlar'a giden yol, en güzel havada bile dik ve tehlikelidir; aşina olmayanlar için yolu bulmak zordur.",
+  "why": "'daha da zordur' (even harder) adds a comparison the English lacks: 'is difficult to navigate for the uninitiated'."
+ },
+ {
+  "idx": 23,
+  "severity": "minor",
+  "category": "doubt: meaning",
+  "new": "İzleri takip ederek ormanın soğuk kalbi olsa gerek bir yere varıyorsun.",
+  "why": "'follow' (the sigils) is dropped, and 'dediğin yere' (the place you call) adds speech; reads twice."
+ },
+ {
+  "idx": 92,
+  "severity": "minor",
+  "category": "doubt: meaning",
+  "new": "Oğlun sana geri döndü.",
+  "why": "'has returned to you' became passive 'geri verildi' (was given back), adding an unnamed giver; twin 323 uses 'sana geri döndü'."
+ },
+ {
+  "idx": 98,
+  "severity": "minor",
+  "category": "style: homograph",
+  "new": "Kaybedecek vakit yok! Milislerin hiç oyalanmadan yola koyulup kasaba meydanında toplanıyor.",
+  "why": "Sentence-initial 'Milisin' reads first as genitive 'the militia's', a stumble; also elsewhere militia is mostly 'Milis' bare. Consider 'Senin milislerin' or 'Milisler'."
+ },
+ {
+  "idx": 173,
+  "severity": "major",
+  "category": "error: consistency",
+  "new": "Gücü yavaş yavaş hedefine yönlendirirken ayinlerin, iblislerin ve farelerin parça parça görüntüleri zihnine saldırıyor.",
+  "why": "rats = fareler (user decision); this scenario mixes 'sıçan' (173, and Plowman lines 3074/3096/3869 of work file) with 'fareler' (2538, 2730, 4328). Unify on fareler."
+ },
+ {
+  "idx": 165,
+  "severity": "minor",
+  "category": "doubt: meaning",
+  "new": "Ta ki bir insan elinin şefkatli dokunuşu, kâbusun nihayet sona erdiğini sana anlatana dek.",
+  "why": "'assures you' became 'fısıldayana dek' (whispers): a touch that whispers is an added image."
+ },
+ {
+  "idx": 6,
+  "severity": "minor",
+  "category": "style: twin",
+  "new": "…Böğrüne bir mızrak saplanmış. Ardından bir kez daha, bu kez sırtına bir balta iniyor!",
+  "why": "Twin of 452 'And again, from behind, an axe falls!', which keeps 'bir kez daha'; here 'again' is dropped."
+ },
+ {
+  "idx": 290,
+  "severity": "minor",
+  "category": "doubt: meaning",
+  "new": "Kana bulanmış alanda canavarla yüz yüzesin.",
+  "why": "'bloodied field' rendered 'meydanda' (town square); fine only if this route's fight is in the square; otherwise an added place."
+ },
+ {
+  "idx": 293,
+  "severity": "minor",
+  "category": "error: addition",
+  "new": "Canavar yeniden mi saldırmak istiyor? İşte buradasın, onu bekliyorsun!",
+  "why": "'Gelsin bakalım' is not in this English (it belongs to 360 'Let it come'); adds attitude."
+ },
+ {
+  "idx": 297,
+  "severity": "minor",
+  "category": "doubt: word",
+  "new": "Canavar'ın şeytani gücüne karşı dikildi…",
+  "why": "'unholy might' → 'uğursuz' (ominous/unlucky) misses 'unholy'; 237 has 'o lanet Canavar', 376 'uğursuz bir güç'. Pick one word for unholy. Also 'meaningless' → 'Sonuç vermemiş' (fruitless) shifts slightly."
+ },
+ {
+  "idx": 310,
+  "severity": "minor",
+  "category": "error: drop",
+  "new": "Burada neler oluyor? Tuhaf bir adam karakışın ortasında tarlayı sürüyor gibi!",
+  "why": "'seems to be plowing' – 'seems' dropped (rule: keep seems)."
+ },
+ {
+  "idx": 313,
+  "severity": "minor",
+  "category": "doubt: word",
+  "new": "Konak çevredeki toprakların üstünde yükseliyor; duvarları canavarın yıkımından korunmuş.",
+  "why": "'tepeden bakmak' first means to look down on someone (condescend); 'towers over' is physical."
+ },
+ {
+  "idx": 336,
+  "severity": "minor",
+  "category": "doubt: meaning",
+  "new": "…lanetli ruha bir anıyı zorla hatırlatıyor.",
+  "why": "'forcing a memory into the cursed soul' softened to 'uyandırıyor' (wakes); the force is lost."
+ },
+ {
+  "idx": 346,
+  "severity": "minor",
+  "category": "error: addition",
+  "new": "Dua etmeye cesaret edemiyorsun, şimdi olmaz; ama bilmeden fazlasını vermemiş olmayı umuyorsun.",
+  "why": "'yalnızca' (only) added; English 'but you hope'."
+ },
+ {
+  "idx": 385,
+  "severity": "minor",
+  "category": "doubt: whose",
+  "new": "Maskeyi ölünün parmaklarının arasından çekip al.",
+  "why": "Button's bare possessive 'parmaklarının' reads as yours (rule 6, like 'Adamın yaralarını sar')."
+ },
+ {
+  "idx": 407,
+  "severity": "minor",
+  "category": "doubt: addition",
+  "new": "Panik çığlıkları arasında biçimi değişip başkalaşıyor.",
+  "why": "'bulanıp' (blurring) is an added image; English 'shifts and changes'."
+ },
+ {
+  "idx": 443,
+  "severity": "minor",
+  "category": "doubt: word",
+  "new": "Başkan, yakınlarını canavarın insafına mı bırakmıştı?",
+  "why": "'kin' = his relatives/family; 'hemşehrilerini' = fellow townsmen. If the English means his people, it's fine."
+ },
+ {
+  "idx": 447,
+  "severity": "minor",
+  "category": "style: twin",
+  "new": "Yiyecekle kandırıp yanına çek.",
+  "why": "Same button 'Lure it with food.' is 'Yiyecekle kandırıp yanına çek.' at 68; here 'Onu yiyecekle cezbet.'"
+ },
+ {
+  "idx": 460,
+  "severity": "minor",
+  "category": "doubt: word",
+  "new": "Eski tahta sağlam çıkıyor, ama sen ondan da güçlüsün.",
+  "why": "'sağlam' for a person reads as sturdy/healthy; English 'you prove stronger'."
+ },
+ {
+  "idx": 467,
+  "severity": "minor",
+  "category": "doubt: word",
+  "new": "Elindeki silaha bütün gücünü veriyorsun.",
+  "why": "'çeliğe' for the steel you hold reads odd (user rejected 'çelikler' for blades); a weapon/axe is meant."
+ },
+ {
+  "idx": 497,
+  "severity": "minor",
+  "category": "error: false meaning",
+  "new": "« Bunu sen al bari, » diyor Çiftçi…",
+  "why": "'You might as well have this' ≠ 'işine yarayabilir' (it may be useful to you); rule 5 lists işine yarar as a false friend."
+ },
+ {
+  "idx": 503,
+  "severity": "minor",
+  "category": "style: twin",
+  "new": "…Yoksul Çiftçi sevinçten havalara uçuyor.",
+  "why": "'The Poor Farmer rejoices.' is 'sevinçten havalara uçuyor' in 502 but weaker 'memnun' (pleased) here."
+ },
+ {
+  "idx": 518,
+  "severity": "minor",
+  "category": "error: addition",
+  "new": "Canavar dizlerinin üstüne çöküyor ve lanetli doğasına daha fazla dayanamayarak kederli bir uluma koyuveriyor.",
+  "why": "'-mışçasına' adds 'as if'; the English says it is unable to bear it."
+ },
+ {
+  "idx": 547,
+  "severity": "minor",
+  "category": "doubt: meaning",
+  "new": "Ona bir yol açmaya çalışıyorsun, ama çok yavaş ilerliyorsunuz.",
+  "why": "'progress is very slow' became 'iş uzun ve yorucu' (long and tiring)."
+ },
+ {
+  "idx": 548,
+  "severity": "minor",
+  "category": "style: twin",
+  "new": "« Şimdi düşünüyorum da, cesur bir adama benziyorsun, efendim. »",
+  "why": "'good sir' is 'efendim' in 489 and 510; 'beyim' here."
+ },
+ {
+  "idx": 556,
+  "severity": "minor",
+  "category": "doubt: meaning",
+  "new": "…sekerek birkaç adım geri çekiliyor; korkmuş değil, ama temkinli.",
+  "why": "'not afraid, but cautious' became 'korkudan çok ihtiyattan' (more from caution than fear), which admits some fear."
+ },
+ {
+  "idx": 534,
+  "severity": "minor",
+  "category": "doubt: meaning",
+  "new": "« Buraya yabancıyım, » diyor Doktor, « ama senin de tıpkı benim gibi muhtaçlara yardım eden biri olduğunu görüyorum. Sana yardım edeceğim. »",
+  "why": "'I can see you're someone who helps' became a general 'I recognize such a person when I see one', which never says you are one."
+ },
+ {
+  "idx": 624,
+  "severity": "major",
+  "category": "error: meaning",
+  "new": "Canavar, bu sesin kaynağını arayarak havayı kokluyor.",
+  "why": "'disturbance' is the snapping twig, a sound; 'kıpırtı' = a movement/stir. Same in twin 630. Also 624 has 'olabildiğince çabuk mesafe' and 630 'olabildiğince mesafe': make the twins identical."
+ },
+ {
+  "idx": 630,
+  "severity": "major",
+  "category": "error: meaning",
+  "new": "Canavar, bu sesin kaynağını arayarak havayı kokluyor.",
+  "why": "Same as 624: the disturbance is the twig's sound, not 'kıpırtı' (movement)."
+ },
+ {
+  "idx": 648,
+  "severity": "minor",
+  "category": "style: calque",
+  "new": "İnancın sağlam, vicdanın rahat. Dua sana yeni bir kararlılık veriyor.",
+  "why": "'vicdanın berrak' is a calque of 'conscience is clear'; Turkish says 'vicdanın rahat' (as in 273)."
+ },
+ {
+  "idx": 651,
+  "severity": "minor",
+  "category": "doubt: twin",
+  "new": "Sevinç çığlıkları yankılanıp düşüncelerini bölüyor.",
+  "why": "'Cheers resound' is 'Sevinç çığlıkları' in 7 and 95 but 'Alkışlar' (applause) here and in 660/647; cheers are shouts, not applause."
+ },
+ {
+  "idx": 660,
+  "severity": "minor",
+  "category": "doubt: twin",
+  "new": "Sevinç çığlıkları yükseliyor ve kalabalık seni alıp götürüyor.",
+  "why": "Twin of 7 'Cheers resound' = 'Sevinç çığlıkları yükseliyor'; 'Alkışlar' is applause."
+ },
+ {
+  "idx": 665,
+  "severity": "minor",
+  "category": "error: word",
+  "new": "…Kurtlar geceleri hâlâ uluyor, din adamları hâlâ korku içinde yaşıyor.",
+  "why": "'men of God' = clergy; 'Tanrı'nın kulları' = all believers/everyone."
+ },
+ {
+  "idx": 659,
+  "severity": "minor",
+  "category": "style: twin",
+  "new": "Paralar ağır. Suçluluğun da öyle.",
+  "why": "Coins are 'paralar' elsewhere (108, 188, 335); 'Suçluluğun gibi' (like your guilt) is weaker than 'So is your guilt'."
+ },
+ {
+  "idx": 931,
+  "severity": "minor",
+  "category": "style: modality",
+  "new": "…dönüş yolunu bulabildiğin için bile kendini şanslı sayıyorsun...",
+  "why": "'you count yourself lucky' (you do) became 'sayabilirsin' (you may)."
+ },
+ {
+  "idx": 945,
+  "severity": "minor",
+  "category": "style: addition",
+  "new": "…diye soruyor Falcı. Yaşlı kadınlar gülüyor.",
+  "why": "'The old women laugh.' – 'gülmeye başlıyor' adds 'start to'."
+ },
+ {
+  "idx": 971,
+  "severity": "minor",
+  "category": "style: tense",
+  "new": "Canavar küçük kardeşlerinin öcünü mü alıyor, yoksa bu korkunç bir tesadüf mü?",
+  "why": "Present-tense narration, but the question switches to past 'alıyordu / müydü'; 'kurtların' also spells out what the English leaves implied."
+ },
+ {
+  "idx": 974,
+  "severity": "minor",
+  "category": "doubt: word",
+  "new": "Şimdilik saldırganından kaçmayı başarıyor…",
+  "why": "'avcısından' (its hunter) can be read as the character Avcı (Huntsman); 217 uses 'saldırganını' for the same wolf."
+ },
+ {
+  "idx": 1000,
+  "severity": "minor",
+  "category": "style: twin",
+  "new": "(use the same Turkish as 525)",
+  "why": "Same English as 525 but a different Turkish ('sevincini gizleyemiyor… ne kadar zor, bir bilsen… kırmak istemedim… Bugün iyi bir iş yaptın' vs 525). Pick one wording for both."
+ },
+ {
+  "idx": 1055,
+  "severity": "major",
+  "category": "error: false meaning",
+  "new": "…ama onları tekrarlama sırası ona geldiğinde, çevresinde dönüp duran büyüden tedirgin olup dili dolaşıyor.",
+  "why": "'stumbles' (over words) became 'tökezliyor' = trips physically; 171 has the right 'kekeliyor'."
+ },
+ {
+  "idx": 1047,
+  "severity": "minor",
+  "category": "doubt: twin",
+  "new": "Bir süre sonra tatlı sözlerin onu kendine getiriyor.",
+  "why": "This is the outcome of button 51 'Speak kind words' = 'Tatlı sözler söyle'; 'teselli edici sözlerin' names the same words differently."
+ },
+ {
+  "idx": 1120,
+  "severity": "minor",
+  "category": "style: reads twice",
+  "new": "Karanlık Orman'ın boğucu havasında her gölgeden irkiliyorsun.",
+  "why": "'gölgelerde kıpırdadığını sandığın her şeyde yerinden sıçratıyor seni' is a tangled construction that has to be read twice."
+ },
+ {
+  "idx": 1053,
+  "severity": "minor",
+  "category": "style: addition",
+  "new": "…at dörtnala uzaklaşıyor, Kız da gülüyor.",
+  "why": "'the Girl laughs' – 'gülmeye başlıyor' adds 'start to' (same in 1083 'Gülmeye başlıyor' for 'He laughs')."
+ },
+ {
+  "idx": 1134,
+  "severity": "minor",
+  "category": "error: drop",
+  "new": "Zamanına, canına ve gücüne mal oluyor, ama sayısız denemenin ardından kilit sonunda pes ediyor.",
+  "why": "'time, pain, and energy': the pain is dropped."
+ },
+ {
+  "idx": 1149,
+  "severity": "minor",
+  "category": "doubt: meaning",
+  "new": "Ama Canavar gelmiyor. Bütün hazırlıkların boşa gidecek gibi görünüyor…",
+  "why": "'may go to waste' (future) became 'boşa gitmiş gibi' (seem to have gone to waste)."
+ },
+ {
+  "idx": 1179,
+  "severity": "minor",
+  "category": "style: twin",
+  "new": "…lahdin kapağı kırılmış, bir kenara itilmiş. Ama kemiklerin arasında unutulmuş birkaç para parıldıyor.",
+  "why": "The sarcophagus is 'lahit' in 282 of the same place; 'taş mezar' here. Coins are 'para' elsewhere, 'sikke' here and in 659."
+ },
+ {
+  "idx": 1193,
+  "severity": "minor",
+  "category": "doubt: word",
+  "new": "Hem bedene hem ruha birden atılmış bir lanet. İşin sonuna yaklaşıyor.",
+  "why": "'Your work' → 'Eserin' reads as 'your creation/artwork'; idx 1 has 'İşin henüz bitmedi'."
+ },
+ {
+  "idx": 1265,
+  "severity": "minor",
+  "category": "style: twin",
+  "new": "Bir başkası daha öne çıkmalı, diye fısıldıyor Taşlar.",
+  "why": "'come forth' – the Stones' previous line (1264) has 'Biri öne çıkmalı'; 'yaklaşmalı' = approach."
+ },
+ {
+  "idx": 1270,
+  "severity": "minor",
+  "category": "style: addition",
+  "new": "Ölü tanrılar kulağına fısıldarken, öne çıkma sırasının üçüncüye geldiğini anlıyorsun.",
+  "why": "'as the dead gods whisper' – 'fısıldamaya başladığında' adds 'start to'."
+ },
+ {
+  "idx": 1253,
+  "severity": "minor",
+  "category": "style: twin",
+  "new": "« Öldür onu! Hemen öldür! » diye fısıldıyor Hanımın.",
+  "why": "'your mistress' is 'Hanımın' elsewhere (113, 513, 1140, 1245); bare 'Hanım' here."
+ },
+ {
+  "idx": 1279,
+  "severity": "major",
+  "category": "error: avoid list",
+  "new": "…Bütün hünerinle izlerini gizleyip seni kovalayanları atlatıyorsun… Şafak, seni bu ürkütücü işi bitirirken yakaladığında, Büyücü Kadın'la birbirinize bakıp ürkütücü bir kahkaha atıyorsunuz.",
+  "why": "'peşindekileri' matches the Avoid entry 'peşindekiler' (lint will flag it), and reads first as 'followers'. Also 'morbid laugh' → 'uğursuz' (ominous) misses the grim humor; 'morbid' = macabre, grim."
+ },
+ {
+  "idx": 1411,
+  "severity": "minor",
+  "category": "error: addition",
+  "new": "Ormanın karanlık patikalarında dolaşırken alevin ışığı ve sıcaklığı sana eşlik ediyor. Ateşin ışığında, birinin ağaçları tanımadığın mühürlerle süslediğini fark ediyorsun; bir yön gösteriyorlar.",
+  "why": "'marking the way' → 'gibiler' adds doubt (rule A2 verdict: 'bir yön gösteriyorlar', as in twin 79); 'tek yoldaşın' adds 'only'."
+ },
+ {
+  "idx": 1432,
+  "severity": "minor",
+  "category": "error: addition",
+  "new": "Bunun yerine yüreğinden konuşuyorsun.",
+  "why": "'Instead, you speak from your heart' – 'konuşmaya karar veriyorsun' adds 'decide to'."
+ },
+ {
+  "idx": 1316,
+  "severity": "minor",
+  "category": "doubt: word",
+  "new": "KADER hakkında soru sor.",
+  "why": "'KADERİN hakkında' = about YOUR destiny; the hint twin 3 'Bir EŞYA hakkında' is generic. Check the screen."
+ },
+ {
+  "idx": 1488,
+  "severity": "minor",
+  "category": "error: form",
+  "new": "Şimdi, bu çaresiz zamanda eli boş geliyorsun, ama her zaman böyle değildi. Taşlar seni tanıyor. Buraya barıştan ve saygıdan başka bir şey getirmedin. Bu unutulmadı.",
+  "why": "Two line breaks added that the English lacks (rule D: keep line breaks only where the English has them)."
+ },
+ {
+  "idx": 1449,
+  "severity": "minor",
+  "category": "style: twin",
+  "new": "Laneti beslemek için harcanan, kaderi okumaya yarayan bir kart.",
+  "why": "Same pattern as 1312 'A talisman of protection, spent to fuel the curse' = 'Lanete güç vermek için harcanan bir koruma tılsımı' (noun phrase); here a finished-verb sentence 'harcandı'."
+ },
+ {
+  "idx": 1344,
+  "severity": "minor",
+  "category": "style: twin",
+  "new": "Dallardan ve iplikten tılsım yapmak…",
+  "why": "'twigs and yarn' is 'dallardan ve iplikten' in 1443 and 1594; 'yünden' here."
+ },
+ {
+  "idx": 1599,
+  "severity": "minor",
+  "category": "doubt: word",
+  "new": "Gücü adama yönelt.",
+  "why": "'the man' (the cursed man, paired with 'the wolf' in 1595) → 'insana' reads as 'to a human / to people'."
+ },
+ {
+  "idx": 1440,
+  "severity": "minor",
+  "category": "style: twin",
+  "new": "« Peşine düş! » diye bağırıyor Hanımın, « Kimse görmeden! »",
+  "why": "'After him!' is 'Peşine düş!' in 672; 'your mistress' is 'Hanımın' elsewhere, bare 'Hanım' here."
+ },
+ {
+  "idx": 1761,
+  "severity": "major",
+  "category": "error: honor word",
+  "new": "Galip geleceksin; buna şerefin üzerine yemin ediyorsun.",
+  "why": "'on your honor' = 'şerefin üzerine'; 'namus' first means sexual honor/chastity (or plain integrity), an odd oath for a hunter."
+ },
+ {
+  "idx": 476,
+  "severity": "minor",
+  "category": "error: form",
+  "new": "…Aygır'a sabırla yaklaşıp…",
+  "why": "Capitalised 'Aygıra' without an apostrophe. Also the Stallion is capitalised in 16, 391, 490, 1675 but lowercase in 483, 509, 512, 515, 520, 524, 528: pick one (glossary allows both, but not within one scenario's twins)."
+ },
+ {
+  "idx": 1078,
+  "severity": "major",
+  "category": "error: consistency",
+  "new": "Sabancı tuhaf olaylardan, farelerden, salgınlardan ve savaşlardan söz ediyor…",
+  "why": "rats = fareler (user decision; 953, 1006, 1522 use fareler)."
+ },
+ {
+  "idx": 1083,
+  "severity": "major",
+  "category": "error: consistency",
+  "new": "Sabancı'nın fareler, salgınlar ve savaşlar üzerine anlattıkları…",
+  "why": "rats = fareler (twin of 1078)."
+ },
+ {
+  "idx": 1330,
+  "severity": "major",
+  "category": "error: consistency",
+  "new": "Durduğu yerde yalnızca birkaç fare kalıyor; onlar da dört bir yana dağılıyor.",
+  "why": "rats = fareler (1522 has the same rats on his shoulders as 'fareler')."
+ },
+ {
+  "idx": 1682,
+  "severity": "minor",
+  "category": "doubt: word",
+  "new": "Harap olmuş ahırı ara.",
+  "why": "'ravaged' (by the Beast) → 'Talan edilmiş' = looted/plundered, which no one did."
+ },
+ {
+  "idx": 1733,
+  "severity": "minor",
+  "category": "doubt: word",
+  "new": "Onu koruyacağına söz ver.",
+  "why": "'Promise' = söz vermek; 'yemin et' = swear an oath, stronger."
+ },
+ {
+  "idx": 1773,
+  "severity": "minor",
+  "category": "style: addition",
+  "new": "…Öfkeden kudurmuş Canavar doğruca senin tuzağına dalıyor.",
+  "why": "'In its frenzy' → '-mışçasına' adds 'as if'."
+ }
+]
