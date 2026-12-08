@@ -9,3 +9,7 @@
 #1249, #1254: "This path is lost" = `Bu yol artık kapandı`.
 #1278, #1281, #1284: the unnamed "he" (Abaddon arriving) = `O` / `O'nu` / `O'nun`, per glossary.
 #1288–#1299: "Move all player miniatures from X to Y" = `Tüm oyuncu minyatürlerini X karosundan Y karosuna taşı` (no suffix on the tile tags).
+#1501: "He looks at you, judging" has no named speaker on the screen (likely the Martyr); left unnamed: `Seni yargılarcasına süzüyor.`
+#1492: "Where he goes, blood is spilled" taken as Abaddon (`O'nun gittiği yerde`).
+#1458, #1463: the unnamed "it" at the feast = `İblis` (Demon of Hunger).
+#1358, #1359, #1431, #1417: "Discard all your WEAPONS / SILVER items" = `Bütün SİLAH / GÜMÜŞ eşyalarını at.`; coins = `Bütün [[i:coin]] paralarını at.`
