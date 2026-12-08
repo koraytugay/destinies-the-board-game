@@ -157,7 +157,6 @@ def setup(t):
     for n, b in enumerate(batches, 1):
         json.dump(b, open(f'{tdir(t)}/in/batch-{n:03}.json', 'w'), ensure_ascii=False, indent=1)
     print(f'{t}: {len(todo)} entries, {sum(len(e["en"]) for e in todo)} English chars, {len(batches)} batches')
-    log(f'{t}: setup, {len(batches)} batches')
 
 def check(t, name, quiet=False):
     inp = json.load(open(f'{tdir(t)}/in/{name}'))
@@ -210,11 +209,6 @@ def fix(t, args):
     bad += [f'#{i}: no such idx in {t}' for i in todo]
     print('\n'.join(bad + [f'{t}: {done} fixes written, {len(bad)} not']))
     if bad: sys.exit(1)
-
-def log(line):
-    import datetime
-    p = f'{HERE}/PROGRESS.md'
-    open(p, 'a').write(f'- {line} ({datetime.datetime.now():%Y-%m-%d %H:%M})\n')
 
 def status():
     lines, nxt = [], None
@@ -369,8 +363,6 @@ def apply(args):
             shutil.copy2(game_path(t, g), f'{tdir(t)}/game-before-apply.{g}.bin')
             open(game_path(t, g), 'wb').write(new)
         print(t, '->', ', '.join(installed(t)))
-    where = [f'{t} ({"+".join(installed(t)) or "no copy"})' for t in ts]
-    log('apply: ' + ', '.join(where))
     print('written into game')
 
 if __name__ == '__main__':

@@ -2,13 +2,11 @@
 
 You translate the board game app Destinies from **English into Turkish**.
 
-**Source = English. Target = the French slot.** Every text in the game is a key with one value per language. The game has no Turkish, so the tool writes your Turkish into the *French* value, and Turkish players set the game's language to French. French is only where the result is stored. It is not a source: don't translate from it.
-
 You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.py`, `targets.json` or any game file. Never run `setup` or `apply`.
 
 ## Files (paths are relative to the repository root, where this file is)
 - `GLOSSARY.md`: read it fully first: names, terms, the Avoid list and the user's term decisions. The scenario's names were settled there before translating; use them, and add any recurring term it is missing.
-- `targets/<target>/in/batch-NNN.json`: input, a list of `{idx, key, en}`. Translate `en`. There is no French: it is only the slot the tool writes into.
+- `targets/<target>/in/batch-NNN.json`: input, a list of `{idx, key, en}`. Translate `en`.
 - `targets/<target>/out/batch-NNN.json`: your output, `{"<idx>": "<turkish>"}` covering every idx in the input.
 - `python3 -I tool.py screens <target> /tmp/<target>-screens.txt`: every text with the pieces the game joins at runtime filled in (`[[s:key]]` → ⟦…⟧). Many short texts are pieces of a larger screen; look them up here so you know who the subject is on the screen, and whether the text around a piece already names it.
 - Style: the user is happy with Nature of the Beast. To calibrate tone, read `targets/nature-of-the-beast/` batches 009 and 018 (`in/` beside `out/`), and skim the latest finished `out/` batch.
@@ -17,10 +15,7 @@ You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.
 1. Run `python3 -I tool.py status`. The "Next batch" line gives `<target> <batch-file>`. Do batches in that order.
 2. Read the input file and write the output file. Use the Write tool to write the whole JSON at once.
 3. Run `python3 -I tool.py check <target> <batch-file>`. Fix the output until it says OK.
-4. Append one line to the end of PROGRESS.md: `- <target>/<batch-file> done (<n> entries) <date '+%Y-%m-%d %H:%M'>`. Use the real time.
-5. Save it at once: `git add targets/<target>/out PROGRESS.md GLOSSARY.md && git commit -m "<target>: <batch-file>" && git push`. The user's usage can run out at any moment.
-
-If you are asked to fix existing lines rather than translate a batch, follow CLAUDE.md → **Every change, before committing**: after your edits, run `python3 -I tool.py changes <target>` and reread every changed text on its full screen against the English.
+4. Save it at once: `git add targets/<target>/out GLOSSARY.md && git commit -m "<target>: <batch-file>" && git push`. The user's usage can run out at any moment.
 
 An output file only counts once `check` passes, so if you stop mid-batch, the next run redoes just that batch.
 
@@ -68,9 +63,8 @@ Change a line only if it is **wrong** (meaning, who/whose, grammar, punctuation,
 23. **The word order a Turkish writer would choose.** *It's my crow that I need* → `bana kargam lazım` (not `bana lazım olan kargam`). Don't leave a long modifier chain that has to be read twice (`senin bile senden beklemeyeceğin` → `senin bile kendinden beklemeyeceğin`).
 
 ### D. Form
-- Spoken lines always use « … », never straight "…" (`check` rejects them). Address the player as `sen`. Story text in literary present tense; endings (`ending.*`) in past tense.
+- Spoken lines always use « … », never straight "…" (`check` rejects them). Address the player as `sen` even where the English is formal (yes/no system questions may be impersonal: `Ana menüye dönülsün mü?`). Story text in literary present tense; endings (`ending.*`) in past tense. Choices and buttons are short imperatives. Debug labels (`n recruit`, `.SOLO MANAGER`) never show: leave them or translate them plainly.
 - Translate the **English**, always. The game must behave as the English version does. If `en` is a label for a screen that only another language shows (e.g. "FRENCH ERRATA TEXT FOR…", a correction for the French printed cards; the English game never shows it), write exactly `[[empty]]`, the game's own blank text. Report any such entry.
-- Write correct Turkish with all its letters (ı İ ş ğ ç ö ü). The game renders them.
 - Keep every placeholder and markup tag exactly as written: `[[...]]` (including what's inside), `<...>`, `{0}`, `[small]…[/small]`, `[tech]`, `[header]`. You may move them within the sentence. Keep line breaks (`\n`) where the English has them, with no leading spaces.
 - A `[[...]]` tag can stand for a word the game inserts. Phrase the sentence so it needs no case suffix on the tag ("Kazan: [[i:pip_gain]]", "[[last-scanned:item]] eşyasını at").
 - Keep names and terms consistent with GLOSSARY.md (including its Avoid list) and earlier batches. If unsure, grep `targets/*/out/`.

@@ -9,14 +9,6 @@ The user's rules for meaning, who/whose and natural Turkish live in **TRANSLATOR
 - *Your conscience weighs heavy* = `Vicdanın sana ağır geliyor` (judged fine; don't re-raise).
 - *occult symbols / sigils* = `gizemli simgeler / mühürler` (judged fine; the item *Occult Folio* stays `Gizli İlimler Kitabı`).
 
-## Style
-- Address the player as "sen" (singular), in menus, narration and NPC lines alike, even where the source is formal. Yes/no system questions may be impersonal ("Ana menüye dönülsün mü?").
-- Story text: literary present tense. Endings (`ending.*`): past tense (-di).
-- Choices and buttons: short imperatives ("Ona yaklaş.", "Koş.", "Hancı'yı seç.").
-- Quotes: always « … » with a space inside, never straight "…" (`tool.py check` rejects straight quotes; only a quoted placeholder like "{0}" in menus is allowed).
-- Leave debug or internal labels ("n recruit", "w ritual", ".SOLO MANAGER") as they are, or translate them plainly. They don't show on screen.
-- Screens only the French edition shows ("FRENCH ERRATA TEXT…"): `[[empty]]` (the English game never shows them).
-
 ## Avoid (checked by `tool.py lint`)
 One line per variant that must not appear, as `` - `avoid` → `use` `` (matched case-insensitively, anywhere in the Turkish). Add one whenever the user settles between two wordings.
 - `sadaka kutu` → `bağış kutusu`

@@ -1,24 +1,20 @@
-# Review prompts (reuse for every scenario)
+# Review prompts
 
-The rules live in **TRANSLATOR.md → Translation rules** (one list, meaning first) and the names and terms in **GLOSSARY.md**. The prompts below point there; don't copy rules into them.
+Rules: TRANSLATOR.md → Translation rules. Names and terms: GLOSSARY.md. The prompts point there; don't copy rules into them. Scan questions are asked in CLAUDE.md step 2.
 
-Run order: **0 scan** (before translating) → translate → **1 proofread** → **2 meaning** → **3 back-translation** → **4 read-through**. The style pass comes first, so that its rewordings are checked for meaning.
-
-## How to run a review
-- **Model:** Opus, except the second read-through.
-- **Chunks:** one agent per ~6 batches (`targets/<target>/in/batch-NNN.json`), one after another. A single agent on a whole scenario skims.
-- **Text to read:** `python3 -I tool.py screens <target> <scratch>/<target>-screens.txt` shows every text as the player sees it, with inserted pieces filled in (⟦…⟧, ⟦if: …⟧). Rebuild it before each pass. Reviewers judge each sentence on its full screen, and each text together with the one that follows it. `<scratch>` is the session's scratchpad directory: give agents the full path.
-- **What to report:** meaning passes (2, 3) report every difference in meaning, however small. Style findings (any pass) must clear TRANSLATOR.md → **The bar for changing existing text**: no matters of taste. Each finding's `category` starts with `error:` or `style:`.
-- **Suggestions must follow the rules themselves** (TRANSLATOR.md, GLOSSARY.md → Avoid). Earlier passes proposed fixes that broke a rule, and the next pass had to undo them. Don't re-raise a user decision recorded in either file.
-- **Saving:** a reviewer writes its file after the first batch and rewrites it after each further one, so a cut-off run keeps what it found; its last words state which batches it finished. Claude commits the file before judging it.
-- **Output:** each agent writes only `review/<target>-<pass>-<first batch>.json`, a list of `{idx, severity, category, en, old, new, why}`. `old` must equal the current `out/` text exactly (the raw text with its `[[…]]` tags, not the expanded screen); `new` keeps every placeholder and tag.
-- **Rejected findings:** write each one you reject as a line `#idx: reason` in `review/<target>-rejected.txt`. Tell every later reviewer to read it and not raise those again (the back-translator only in the compare step).
-- **Applying:** Claude decides; don't ask the user. Take a `style:` finding only if you can say what a reader would trip on. Judge each finding yourself; reviewers' fixes (and your own) can add errors. Edit a `new` in the review file where you want a different wording, then `python3 -I tool.py fix <target> review/<target>-<pass>-*.json --skip <rejected idx>`. Then follow CLAUDE.md → **Every change, before committing**.
+## Running a review (prompts 1–4)
+- **Opus**, except the second read-through. One agent per ~6 batches, one after another (a single agent on a whole scenario skims); the read-through reads it all.
+- **Screens file:** `python3 -I tool.py screens <target> <scratch>/<target>-screens.txt`, rebuilt before each pass: every text as the player sees it (⟦…⟧ inserted, ⟦if: …⟧ conditional). Give agents the full path.
+- **File:** `review/<target>-<pass>-<first batch>.json`, a list of `{idx, severity, category, en, old, new, why}`. `old` equals the current `out/` text exactly (raw, with `[[…]]` tags); `new` keeps every tag. `category` starts with `error:` or `style:`.
+- **Saving:** the reviewer writes the file after the first batch and again after each further one, and ends by saying which batches it finished. Commit the file before judging it.
+- **What to report:** meaning differences, however small. Style only if it clears TRANSLATOR.md → **The bar for changing existing text**.
+- **Judging** (Claude decides): take a `style:` finding only if you can say what a reader would trip on. Edit a `new` where you want other wording, then `python3 -I tool.py fix <target> review/<target>-<pass>-*.json --skip <rejected idx>`, then CLAUDE.md → **Every change, before committing**.
+- **Rejected findings:** add `#idx: reason` to `review/<target>-rejected.txt`, and tell later reviewers not to raise them again (the back-translator only when comparing).
 
 ## 0. Scan (one agent, before translating)
 > Read GLOSSARY.md, TRANSLATOR.md and all of `targets/<target>/in/`. Do not translate. (1) Settle in GLOSSARY.md, under a heading for <title>, the Turkish for every recurring person, place, item and term, keyed by the English; reuse existing entries and the translated item names in `targets/items*/out/`; note who is who where two could be confused. (2) Write `review/<target>-questions.md`: only what a Turkish player might reasonably decide differently from you: names and titles with more than one good Turkish form, one English word used for two things (or two words for one thing), idioms or old-fashioned phrases with no obvious equivalent, ambiguous English. Each with the English sentence, 2–3 options and your pick. No questions from `ending.*` texts, and no question may give away an ending. Edit only GLOSSARY.md and that file. Report only the counts.
 
-## 1. Proofread and flow, Turkish only (`<target>-proofread-<batch>.json`)
+## 1. Proofread, Turkish only (`<target>-proofread-<batch>.json`)
 > You are a senior Turkish literary editor. READ-ONLY except your review file. Proofread the Turkish of batches <first>–<last> of <target> as a native reader, without the English: read only the TR lines of the screens file. Read TRANSLATOR.md → Translation rules (parts B and C) and GLOSSARY.md first. Report: spelling, suffixes, case, agreement; the player's action in third person ("-yor, … -yorsun"); who/whose that a reader of the whole screen would really get wrong; jarring repeats within a sentence; broken or translated-sounding phrases; missing or misplaced commas, unnatural word order, old or bookish words (rules 21–23); inconsistent names and terms; tense slips; buttons that are too long. Report only what is wrong or would make a reader stumble (TRANSLATOR.md → The bar for changing existing text, and rule 20's examples). If both wordings read fine, report nothing.
 
 ## 2. Meaning, sentence by sentence (`<target>-meaning-<batch>.json`)
@@ -32,7 +28,7 @@ Run order: **0 scan** (before translating) → translate → **1 proofread** →
 > READ-ONLY except your review file. For batches <first>–<last> of <target>, compare the back-translation `review/<target>-literal-<first>.json` with the original English (`targets/<target>/in/`). Wherever they differ in meaning (claim, actor, roles, number, added or dropped content, a word sense), look at the Turkish (`out/`) and decide whether the Turkish is wrong or only the back-translation is loose. The back-translator saw lines without their screens, so an ambiguity it flags counts only if a reader of the whole screen (build the screens file) could take the wrong reading. Report only Turkish problems, in the review-file format, with `why` saying what the back-translation revealed. Read TRANSLATOR.md → Translation rules first.
 
 ## 4. Story read-through (whole scenario, twice)
-Checks that the story makes sense as a Turkish reader follows it, above all who does what to whom. Run it with Opus, apply, then with Sonnet (a second model finds slips the first missed; filter its wording strictly). This is the one pass that reads the whole scenario at once, because it follows the plot.
+Run it with Opus, apply, then with Sonnet (a second model finds slips the first missed; filter its wording strictly).
 
 > You are reviewing the Turkish translation of the scenario <title> (target <target>) of the board game app Destinies. READ-ONLY except your review file `review/<target>-story-<model>.json`. Read TRANSLATOR.md → Translation rules and GLOSSARY.md, then the ENTIRE screens file <scratch>/<target>-screens.txt, every entry, in parts. Don't sample. Follow the story as a Turkish reader: places, dialogue, each character's path, each finale from step 1 to the last, every ending. Use the English to settle any doubt. Look for, in this order: (a) role reversals, who does what to whom (killer/victim, speaker/listener, you turned into the object): the error that matters most; (b) every point of TRANSLATOR.md parts A and B, on the full screen; (c) sequence and logic: a line that contradicts the one before or after it, tense slips that change the order of events, a character knowing something too early; (d) consistency of names, places, items and relationships across all paths and endings. Write the file as a list of {idx, severity, category, en, old, new, why}; `old` equals the current out/ text exactly, `new` keeps every tag. Report back only the counts, with no plot.
 
