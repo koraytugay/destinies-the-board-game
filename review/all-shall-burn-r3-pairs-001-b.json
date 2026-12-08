@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 1130,
+  "label": "polish",
+  "category": "word",
+  "new": "[[s:poi.beast.thanks]] Teşekkür görmeye alışık değilsin; kendine bir gülümseme izni veriyorsun.",
+  "why": "`Minnet görmek` is not an idiom (minnet = obligation/indebtedness); the scenario uses minnettarlık for gratitude elsewhere (#1676). `Minnettarlık görmeye` would be natural.",
+  "old": "[[s:poi.beast.thanks]] Minnet görmeye alışık değilsin; kendine bir gülümseme izni veriyorsun.\n\n[[s:progress.feedback.monsters]]\n\n[[s:gain.food]]",
+  "en": "[[s:poi.beast.thanks]] Unused to gratitude, you allow yourself a smile.\n\n[[s:progress.feedback.monsters]]\n\n[[s:gain.food]]"
+ },
+ {
+  "idx": 1463,
+  "label": "mistake",
+  "category": "who",
+  "new": "İblis kararına şaşırmış görünüyor, ama yine de çenesini akıl almaz bir genişlikte açıp hediyeni yutuyor. İblis tahtından kalkarken kurbanları ağlıyor. Meydan okuma kabul edildi.\n\n[[s:lose.last-scanned]]",
+  "why": "Sentence-initial capital `O tahtından` reads either as `that throne` (rule 14) or as `O` = Abaddon (glossary: He/Him meaning Abaddon = O). The actor changes to the Demon's victims in the same sentence; name the Demon (rule 11).",
+  "old": "İblis kararına şaşırmış görünüyor, ama yine de çenesini akıl almaz bir genişlikte açıp hediyeni yutuyor. O tahtından kalkarken kurbanları ağlıyor. Meydan okuma kabul edildi.\n\n[[s:lose.last-scanned]]",
+  "en": "It seems surprised by your decision, but still devours your gift, its jaws unhinged impossibly wide. Its victims weep as it rises from its throne. The challenge is accepted.\n\n[[s:lose.last-scanned]]"
+ }
+]
