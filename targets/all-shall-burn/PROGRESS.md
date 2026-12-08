@@ -5,6 +5,6 @@
 - [x] 3 round 1: side-by-side: 7 mistakes, 27 polish taken, 8 rejected; change check found 1 slip in a fix (fixed)
 - [x] 4 round 2: Turkish only (one whole-scenario reader): 1 mistake taken, 1 polish rejected
 - [x] 5 questions (2/2 answered: Hiçlik'e; Görüler, #821 in the user's words)
-- [ ] 6 apply the answers
+- [x] 6 apply the answers (17 Void forms with an apostrophe; #821)
 - [ ] 7 loop rounds (clean = two in a row with no mistake; safety stops: two rounds without fewer mistakes, or 6 rounds)
 - [ ] 8 finish
