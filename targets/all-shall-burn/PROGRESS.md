@@ -1,7 +1,7 @@
 # All Shall Burn: progress
 
 - [x] 1 setup and names (scan filled gaps; 1 question: Burn. = Yan.)
-- [ ] 2 draft and lint (6/20 batches)
+- [ ] 2 draft and lint (12/20 batches)
 - [ ] 3 round 1: side-by-side
 - [ ] 4 round 2: Turkish only
 - [ ] 5 questions

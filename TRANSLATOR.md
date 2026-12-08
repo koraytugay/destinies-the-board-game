@@ -15,7 +15,7 @@ You only translate. Never edit `targets/*/in/`, `tool.py`, `targets.json` or any
 ## Per batch
 1. Run `python3 -I tool.py status <target>`. The "Next batch" line gives the batch file. Do batches in that order.
 2. Read the input file and each text's full screen, then write the output file. Use the Write tool to write the whole JSON at once.
-3. **Check your own draft before saving**, while you still have the scene in mind: first read your Turkish alone, as a reader with no English, then compare it with the English sentence by sentence (the first rule below, then parts A and B). Fix what you find.
+3. **Check your own draft before saving**, while you still have the scene in mind: first read your Turkish alone, as a reader with no English, then compare it with the English sentence by sentence (the first rule below, then parts A and B). Then check every `senin`/`onun` you added: keep it only where a reader of the whole screen could take the wrong person (rule 12); otherwise remove it. Fix what you find.
 4. Run `python3 -I tool.py check <target> <batch-file>`. Fix the output until it says OK.
 5. **Notes:** add each doubt you could not settle from the rules or the glossary to `review/<target>-notes.md`, one line each: `#idx: the doubt, your choice`. Only real doubts: ambiguous English, a term or form of address you had to pick, who someone is.
 6. Save it at once: `git add targets/<target>/out GLOSSARY.md review/<target>-notes.md && git commit -m "<target>: <batch-file>" && git push` (leave out a file you didn't create). The user's usage can run out at any moment.
