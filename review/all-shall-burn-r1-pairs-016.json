@@ -1,0 +1,56 @@
+[
+ {
+  "idx": 1674,
+  "label": "polish",
+  "category": "phrase",
+  "en": "The circle of swords weightlessly floats in the hot breeze.\nBehind her walks a procession of flagellants, blindly following their failed prophet. Their moves are forced, as if they were stripped of their will. Their eyes are full of pain.",
+  "old": "Kılıç çemberi sıcak meltemde ağırlıksızca süzülüyor.\nArkasında, başarısızlığa uğramış peygamberlerini körü körüne izleyen kendini kırbaçlayanlardan oluşan bir alay yürüyor. Hareketleri zoraki, sanki iradeleri ellerinden alınmış gibi. Gözleri acıyla dolu.",
+  "new": "Kılıç çemberi sıcak meltemde ağırlıksızca süzülüyor.\nArkasında, başarısızlığa uğramış peygamberlerinin peşinden körü körüne giden, kendini kırbaçlayanlardan oluşan bir alay yürüyor. Hareketleri zoraki, sanki iradeleri ellerinden alınmış gibi. Gözleri acıyla dolu.",
+  "why": "Two participles stack (`izleyen kendini kırbaçlayanlardan oluşan`), so the line has to be read twice; (peygamber kept, it is used for false prophets elsewhere)."
+ },
+ {
+  "idx": 1039,
+  "label": "polish",
+  "category": "grammar",
+  "en": "Hunger overtakes you as you wolf down strange victuals. With savage ferocity, you swallow as much as you can, before succumbing to unnatural sleep.",
+  "old": "Tuhaf yiyecekleri gözün dönmüşçesine mideye indirirken açlık seni ele geçiriyor. Vahşi bir hırsla yutabildiğin kadarını yutuyorsun; sonra doğal olmayan bir uykuya yenik düşüyorsun.",
+  "new": "Tuhaf yiyecekleri gözün dönmüş gibi mideye indirirken açlık seni ele geçiriyor. Vahşi bir hırsla yutabildiğin kadarını yutuyorsun; sonra doğal olmayan bir uykuya yenik düşüyorsun.",
+  "why": "`gözün dönmüşçesine` mixes the third-person idiom with `sen`; `gözün dönmüş gibi` is the natural form."
+ },
+ {
+  "idx": 698,
+  "label": "polish",
+  "category": "word",
+  "en": "He responds with grim laughter. \"I remember besting a knight better armed!\"",
+  "old": "Sert bir kahkahayla karşılık veriyor. « Daha iyi silahlanmış bir şövalyeyi yendiğimi hatırlıyorum! »",
+  "new": "Acı bir kahkahayla karşılık veriyor. « Daha iyi silahlanmış bir şövalyeyi yendiğimi hatırlıyorum! »",
+  "why": "`Sert kahkaha` is not a set phrase and loses `grim` (joyless, bitter); `Kasvetli/acı bir kahkaha` reads as intended."
+ },
+ {
+  "idx": 5,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "Your words are ignored. Your hand passes through her as if she were but a gust of cold wind. It chills your very soul.",
+  "old": "Sözlerin duymazdan geliniyor. Elin, sanki soğuk bir rüzgâr esintisinden ibaretmiş gibi onun içinden geçiyor. Ruhunun ta derinine kadar ürperiyorsun.",
+  "new": "Sözlerine kulak asılmıyor. Elin, sanki soğuk bir rüzgâr esintisinden ibaretmiş gibi onun içinden geçiyor. Ruhunun ta derinine kadar ürperiyorsun.",
+  "why": "`Sözlerin duymazdan geliniyor` is ungrammatical: the idiom `duymazdan gelmek` takes the object in the accusative and cannot be made impersonal with the object as subject."
+ },
+ {
+  "idx": 669,
+  "label": "polish",
+  "category": "phrase",
+  "en": "You try, but find nothing but ash. Whatever hope you might have given him fades again.",
+  "old": "Deniyorsun, ama külden başka bir şey bulamıyorsun. Ona verdiğin umut ne olursa olsun, yeniden sönüyor.",
+  "new": "Deniyorsun, ama külden başka bir şey bulamıyorsun. Ona verebildiğin umut ne kadarsa, o da yeniden sönüyor.",
+  "why": "`ne olursa olsun` reads as `regardless of which hope`, not `whatever (little) hope you may have given`."
+ },
+ {
+  "idx": 16,
+  "label": "polish",
+  "category": "meaning",
+  "en": "Even as she speaks, she starts fading away. \"Oh, I understand now!\" There's joy in her voice. \"Thank you!\" You are alone.",
+  "old": "Daha sözlerini bitirmeden silikleşmeye başlıyor. « Ah, şimdi anlıyorum! » Sesinde bir sevinç var. « Teşekkür ederim! » Yalnız kalıyorsun.",
+  "new": "Konuşurken bile silikleşmeye başlıyor. « Ah, şimdi anlıyorum! » Sesinde bir sevinç var. « Teşekkür ederim! » Yalnız kalıyorsun.",
+  "why": "`Daha sözlerini bitirmeden` = before she finishes; the English is while she speaks."
+ }
+]

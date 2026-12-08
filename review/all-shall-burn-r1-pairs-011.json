@@ -1,0 +1,164 @@
+[
+ {
+  "idx": 133,
+  "label": "polish",
+  "category": "grammar",
+  "en": "The rats are everywhere. The screams from inside the inn stopped moments after you got here. You're exhausted after running under the late summer sun. It may be too late to save anyone, but there are still supplies inside. Lives may depend on them!",
+  "old": "Fareler her yerde. Hanın içinden gelen çığlıklar, sen buraya vardıktan hemen sonra kesildi. Geç yaz güneşinin altında koştuktan sonra bitkin düşmüşsün. Kimseyi kurtarmak için çok geç olabilir, ama içeride hâlâ erzak var. Canlar onlara bağlı olabilir!",
+  "new": "Fareler her yerde. Hanın içinden gelen çığlıklar, sen buraya vardıktan hemen sonra kesildi. Geç yaz güneşinin altında koştuktan sonra bitkinsin. Kimseyi kurtarmak için çok geç olabilir, ama içeride hâlâ erzak var. Canlar onlara bağlı olabilir!",
+  "why": "English states it (\"You're exhausted\"); the -mişsin adds a realization the English lacks."
+ },
+ {
+  "idx": 730,
+  "label": "polish",
+  "category": "phrase",
+  "en": "You charge! All the force you put into your attack is for nothing, as it effortlessly swats away your blade. The jagged edge of its sword leaves a burning brand on your flesh. More carefully this time, you circle around it, waiting for another opportunity to strike. After an eternity of waiting, your blades meet again.",
+  "old": "Saldırıyorsun! Saldırına kattığın bütün güç boşa gidiyor; yaratık senin kılıcını zahmetsizce savuşturuyor. Onun kılıcının tırtıklı ağzı etine yanık bir damga vuruyor. Bu kez daha dikkatle etrafında dönüyor, saldırmak için yeni bir fırsat kolluyorsun. Bir sonsuzluk kadar bekledikten sonra kılıçlarınız yeniden buluşuyor.",
+  "new": "Saldırıyorsun! Saldırına kattığın bütün güç boşa gidiyor; yaratık senin kılıcını zahmetsizce savuşturuyor. Onun kılıcının tırtıklı ağzı etine yanık bir damga vuruyor. Bu kez daha dikkatle onun etrafında dönüyor, saldırmak için yeni bir fırsat kolluyorsun. Bir sonsuzluk kadar bekledikten sonra kılıçlarınız yeniden buluşuyor.",
+  "why": "Bare \"etrafında\" after the creature's sword reads as around yourself; the English says around it."
+ },
+ {
+  "idx": 226,
+  "label": "polish",
+  "category": "phrase",
+  "en": "You won't be defeated so close to the end! You strike, but it moves out of the way like a wisp of smoke. It retaliates with its burning blade and draws blood, too fast for you to react. You stumble backwards.",
+  "old": "Sona bu kadar yaklaşmışken yenilmeyeceksin! Vuruyorsun, ama yaratık bir duman tülü gibi kenara kayıveriyor. Yanan kılıcıyla karşılık verip senin kanını akıtıyor; tepki veremeyeceğin kadar hızlı. Sendeleyerek geri çekiliyorsun.",
+  "new": "Sona bu kadar yaklaşmışken yenilmeyeceksin! Vuruyorsun, ama yaratık bir duman tülü gibi kenara kayıveriyor. Yanan kılıcıyla karşılık verip kanını akıtıyor; tepki veremeyeceğin kadar hızlı. Sendeleyerek geri çekiliyorsun.",
+  "why": "Added senin stresses WHO; the screen (it strikes you) already settles whose blood. Same in #1297."
+ },
+ {
+  "idx": 1297,
+  "label": "polish",
+  "category": "phrase",
+  "en": "You won't be defeated so close to the end! You strike, and it buckles under your blow. Did you do any real harm? Impossible to tell under the cloak of darkness. It retaliates with its burning blade and draws blood, too fast for you to react.",
+  "old": "Sona bu kadar yaklaşmışken yenilmeyeceksin! Vuruyorsun ve yaratık darbenin altında eğiliyor. Gerçekten bir zarar verebildin mi? Karanlığın örtüsü altında bunu anlamak imkânsız. Yanan kılıcıyla karşılık verip senin kanını akıtıyor; tepki veremeyeceğin kadar hızlı.",
+  "new": "Sona bu kadar yaklaşmışken yenilmeyeceksin! Vuruyorsun ve yaratık darbenin altında eğiliyor. Gerçekten bir zarar verebildin mi? Karanlığın örtüsü altında bunu anlamak imkânsız. Yanan kılıcıyla karşılık verip kanını akıtıyor; tepki veremeyeceğin kadar hızlı.",
+  "why": "Added senin stresses WHO (rule 12); same as #226."
+ },
+ {
+  "idx": 1245,
+  "label": "polish",
+  "category": "phrase",
+  "en": "You charge again, and it responds with a quick stab. There's only one thing you can do. You don't move out of the way; you let the burning blade impale you. Then, as it tries to liberate its weapon, sending spasms of pain through your body, you strike. Your blade cleaves the spectral flesh.",
+  "old": "Yeniden saldırıyorsun; yaratık da hızla kılıcını sana saplamaya davranıyor. Yapabileceğin tek bir şey var. Kenara çekilmiyorsun; yanan kılıcın seni delip geçmesine izin veriyorsun. Sonra, yaratık silahını kurtarmaya çalışıp bedeninde acı dalgaları dolaştırırken, vuruyorsun. Kılıcın hayaletimsi eti yarıp geçiyor.",
+  "new": "Yeniden saldırıyorsun; yaratık da hızla kılıcını sana saplamaya davranıyor. Yapabileceğin tek bir şey var. Kenara çekilmiyorsun; yanan kılıcın seni delip geçmesine izin veriyorsun. Sonra, yaratık silahını kurtarmaya çalışıp senin bedeninde acı dalgaları dolaştırırken, vuruyorsun. Kılıcın hayaletimsi eti yarıp geçiyor.",
+  "why": "The converb clause has the creature as subject, so bare \"bedeninde\" can read as the creature's body; the English is your body. (A rare place where senin is justified.)"
+ },
+ {
+  "idx": 326,
+  "label": "polish",
+  "category": "phrase",
+  "en": "It utters no words, but points its pale finger toward you and beckons you to approach. Is it mocking you?",
+  "old": "Tek kelime etmiyor, ama solgun parmağıyla seni gösterip yaklaşmanı işaret ediyor. Seninle alay mı ediyor?",
+  "new": "Tek kelime etmiyor, ama solgun parmağıyla seni gösterip yaklaşman için işaret ediyor. Seninle alay mı ediyor?",
+  "why": "\"yaklaşmanı işaret etmek\" is a calque of \"beckons you to approach\"; reads twice."
+ },
+ {
+  "idx": 267,
+  "label": "polish",
+  "category": "phrase",
+  "en": "You wait for a sign, any sign, that it will accept your surrender. There is none, as you stand unmoving for eons. You're painfully aware you will not survive the duel much longer, so what other choice is there?",
+  "old": "Teslim oluşunu kabul edeceğine dair bir işaret, herhangi bir işaret bekliyorsun. Çağlar boyunca kıpırdamadan dursan da hiçbir işaret gelmiyor. Bu düelloya daha fazla dayanamayacağının acı bir şekilde farkındasın; başka ne seçeneğin var ki?",
+  "new": "Teslim oluşunu kabul edeceğine dair bir işaret, herhangi bir işaret bekliyorsun. Çağlar boyunca kıpırdamadan dursan da hiçbir işaret gelmiyor. Bu düelloya daha fazla dayanamayacağının çok iyi farkındasın; başka ne seçeneğin var ki?",
+  "why": "\"acı bir şekilde farkında\" is a calque of \"painfully aware\"."
+ },
+ {
+  "idx": 688,
+  "label": "polish",
+  "category": "added",
+  "en": "There was so much joy; with that she can agree. As she remembers her carefree days, she's at peace with her fate.",
+  "old": "Hayatında öyle çok neşe vardı ki; en azından buna katılabiliyor. Kaygısız günlerini hatırlarken yazgısıyla barışıyor.",
+  "new": "Hayatında öyle çok neşe vardı ki; buna katılabiliyor. Kaygısız günlerini hatırlarken yazgısıyla barışıyor.",
+  "why": "\"en azından\" (at least) is not in the English and adds an attitude (rule 2)."
+ },
+ {
+  "idx": 584,
+  "label": "polish",
+  "category": "added",
+  "en": "No, this won't do. Unable to produce a meaningful gift, you speak.",
+  "old": "Hayır, bu olmaz. Anlamlı bir hediye sunamadığın için konuşmaya başlıyorsun.",
+  "new": "Hayır, bu olmaz. Anlamlı bir hediye sunamayınca konuşuyorsun.",
+  "why": "English \"you speak\"; \"başlıyorsun\" adds \"start to\". Same pattern in #296."
+ },
+ {
+  "idx": 296,
+  "label": "polish",
+  "category": "added",
+  "en": "No, this holds no value to her. As she rejects the gift, you speak.",
+  "old": "Hayır, bunun onun için bir değeri yok. O hediyeyi geri çevirince konuşmaya başlıyorsun.",
+  "new": "Hayır, bunun onun için bir değeri yok. O hediyeyi geri çevirince konuşuyorsun.",
+  "why": "English \"you speak\"; \"başlıyorsun\" adds \"start to\"."
+ },
+ {
+  "idx": 821,
+  "label": "mistake",
+  "category": "word",
+  "en": "She returns from the riverbank, hauling heavy buckets, like so many times before. The fields are golden, the harvest bountiful. She doesn't have much, but it seems like she will survive the winter again. \"But is this all there is to life?\" she wonders, just as the monotony of her day is disturbed. Soldiers on the march. Leading them, a woman under a sacred banner. Visions. They burn as her destiny is rewritten. Blessed and cursed, great things shall happen.",
+  "old": "Daha önce defalarca yaptığı gibi, ağır kovaları taşıyarak nehir kıyısından dönüyor. Tarlalar altın sarısı, hasat bereketli. Pek bir şeyi yok, ama bu kışı da atlatacak gibi görünüyor. « Ama hayat bundan mı ibaret? » diye kendine soruyor; tam o anda gününün tekdüzeliği bozuluyor. Yürüyüş hâlinde askerler. Başlarında, kutsal bir sancağın altında bir kadın. Görüler. Kaderi yeniden yazılırken yanıp tutuşuyorlar. Kutsanmış ve lanetli; büyük şeyler olacak.",
+  "new": "Daha önce defalarca yaptığı gibi, ağır kovaları taşıyarak nehir kıyısından dönüyor. Tarlalar altın sarısı, hasat bereketli. Pek bir şeyi yok, ama bu kışı da atlatacak gibi görünüyor. « Ama hayat bundan mı ibaret? » diye kendine soruyor; tam o anda gününün tekdüzeliği bozuluyor. Yürüyüş hâlinde askerler. Başlarında, kutsal bir sancağın altında bir kadın. Görüler. Kaderi yeniden yazılırken alev alev yanıyorlar. Kutsanmış ve lanetli; büyük şeyler olacak.",
+  "why": "\"yanıp tutuşmak\" is the idiom for burning with longing/eagerness; the Visions simply burn (fire imagery, as elsewhere in the scenario)."
+ },
+ {
+  "idx": 823,
+  "label": "polish",
+  "category": "phrase",
+  "en": "A great hall, a feast most grand. The knights drink to her health, and she smiles. Oh, what a life she's had, free from worry and sorrow, even in this dreadful time of war. But there she sees this strange woman, her visage somber and disapproving of the merriment, her eyes impossibly bright. Visions rewrite destiny's cards in burning letters. A life lost, exchanged for hardships and trials.",
+  "old": "Büyük bir salon, görkemli mi görkemli bir ziyafet. Şövalyeler onun sağlığına kadeh kaldırıyor, o da gülümsüyor. Ah, ne hayattı ama; bu korkunç savaş zamanında bile kaygıdan, kederden uzak. Ama orada o tuhaf kadını görüyor: yüzü asık, eğlenceyi hoş karşılamıyor, gözleri akıl almaz derecede parlak. Görüler, kader kartlarını yanan harflerle yeniden yazıyor. Zorluklara ve sınavlara değişilen, yitip giden bir hayat.",
+  "new": "Büyük bir salon, görkemli mi görkemli bir ziyafet. Şövalyeler onun sağlığına kadeh kaldırıyor, o da gülümsüyor. Ah, ne hayattı ama; bu korkunç savaş zamanında bile kaygıdan, kederden uzak. Ama orada o tuhaf kadını görüyor: yüzü asık, eğlenceyi hoş karşılamıyor, gözleri akıl almaz derecede parlak. Görüler, kader kartlarını yanan harflerle yeniden yazıyor. Yerini zorluklara ve sınavlara bırakan, yitip giden bir hayat.",
+  "why": "\"değişilen\" (impersonal passive of değişmek) is awkward and can read as \"changed\"; the English is a life exchanged for hardships."
+ },
+ {
+  "idx": 1109,
+  "label": "polish",
+  "category": "phrase",
+  "en": "The mirror is heavy. Your reflection, captivating. Beautiful. Your mind screams and thrashes against the silver cage of the mirror's frame; you know it traps you, but your will struggles to take control. You stand there, frozen in time. What of the Judge? What of the burning world? These dark thoughts give you a moment of clarity.",
+  "old": "Ayna ağır. Yansıman büyüleyici. Güzel. Zihnin, aynanın çerçevesinden örülmüş gümüş kafese karşı çığlıklar atarak çırpınıyor; seni hapsettiğini biliyorsun, ama iraden kontrolü ele almakta zorlanıyor. Orada, zamanın içinde donup kalmış gibi duruyorsun. Ya Yargıç? Ya yanan dünya? Bu karanlık düşünceler zihnini bir anlığına berraklaştırıyor.",
+  "new": "Ayna ağır. Yansıman büyüleyici. Güzel. Zihnin, aynanın çerçevesi olan gümüş kafese karşı çığlıklar atarak çırpınıyor; seni hapsettiğini biliyorsun, ama iraden kontrolü ele almakta zorlanıyor. Orada, zamanın içinde donup kalmış gibi duruyorsun. Ya Yargıç? Ya yanan dünya? Bu karanlık düşünceler zihnini bir anlığına berraklaştırıyor.",
+  "why": "\"çerçevesinden örülmüş\" (woven out of the frame) adds an image; English: the silver cage that is the frame."
+ },
+ {
+  "idx": 944,
+  "label": "polish",
+  "category": "phrase",
+  "en": "\"If you find the Doomsayer, he will have the wisdom you seek.\"",
+  "old": "« Kıyamet Tellalı'nı bulursan, aradığın bilgeliği onda bulursun. »",
+  "new": "« Kıyamet Tellalı'nı bulursan, aradığın bilgelik onda var. »",
+  "why": "\"bulursan … bulursun\" is a jarring echo within one sentence (rule 17)."
+ },
+ {
+  "idx": 332,
+  "label": "polish",
+  "category": "added",
+  "en": "Is this how it ends?",
+  "old": "Her şey böyle mi bitiyor?",
+  "new": "Böyle mi bitiyor?",
+  "why": "\"Her şey\" (everything) is not in the English \"Is this how it ends?\"."
+ },
+ {
+  "idx": 1357,
+  "label": "polish",
+  "category": "phrase",
+  "en": "Before you stands the Judge, no longer cowled, but beautiful and radiant. Golden tears flow down your face as your glow pierces the Void, driving the darkness away, illuminating the world.\n\nYou speak the Judge's name again. \"Abaddon.\" Your voice is no longer human. \"It's over.\" He nods and turns, beckoning you to follow. You step into the light.",
+  "old": "Karşında Yargıç duruyor; artık kukuletasız, güzel ve ışıl ışıl. Senin ışıltın Hiçliği delip geçiyor, karanlığı kovuyor, dünyayı aydınlatıyor; yüzünden altın gözyaşları akıyor.\n\nYargıç'ın adını bir kez daha söylüyorsun. « Abaddon. » Sesin artık bir insan sesi değil. « Bitti. » O, başını sallayıp dönüyor ve peşinden gelmeni işaret ediyor. Işığa adım atıyorsun.",
+  "new": "Karşında Yargıç duruyor; artık kukuletasız, güzel ve ışıl ışıl. Senin ışıltın Hiçliği delip geçiyor, karanlığı kovuyor, dünyayı aydınlatıyor; yüzünden altın gözyaşları akıyor.\n\nYargıç'ın adını bir kez daha söylüyorsun. « Abaddon. » Sesin artık bir insan sesi değil. « Bitti. » O, başını sallayıp dönüyor ve peşinden gelmen için işaret ediyor. Işığa adım atıyorsun.",
+  "why": "Same calque as #326 (\"beckoning you to follow\")."
+ },
+ {
+  "idx": 724,
+  "label": "polish",
+  "category": "consistency",
+  "en": "You dodge its pounce and strike it as it passes you. Your blade glows with unearthly light as the beast stumbles off balance, exposing its neck.",
+  "old": "Atılışından sıyrılıyor, o yanından geçerken vuruyorsun. Canavar dengesini kaybedip sendelerken kılıcın doğaüstü bir ışıkla parlıyor; yaratığın boynu açıkta kalıyor.",
+  "new": "Atılışından sıyrılıyor, o yanından geçerken vuruyorsun. Canavar dengesini kaybedip sendelerken kılıcın doğaüstü bir ışıkla parlıyor; canavarın boynu açıkta kalıyor.",
+  "why": "The same creature is Canavar in the previous clause; rule 16 says never switch to yaratık just to avoid a repeat (English says \"the beast\" both times)."
+ },
+ {
+  "idx": 115,
+  "label": "question",
+  "category": "word",
+  "en": "Ask about DESTINY.",
+  "old": "KADERİN hakkında soru sor.",
+  "new": "KADER hakkında soru sor.",
+  "why": "English \"DESTINY\" is generic, like the sibling button \"Bir EŞYA hakkında\"; \"KADERİN\" reads as YOUR destiny. Only the user can say whether the button means the player's own destiny (then KADERİN is right)."
+ }
+]
