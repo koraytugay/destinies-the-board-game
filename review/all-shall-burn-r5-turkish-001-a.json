@@ -1,0 +1,38 @@
+[
+ {
+  "idx": 1273,
+  "label": "mistake",
+  "category": "who",
+  "en": "As you share a simple meal with him, he tells you of the wandering souls. \"[[s:poi.doomsayer.help.destined]]\n[[cs:poi.doomsayer.destined]]\"\n\n[[s:gain.food]]",
+  "old": "Kıyamet Tellalı'yla sade bir yemek paylaşırken, sana dolaşan ruhları anlatıyor. « [[s:poi.doomsayer.help.destined]]\n[[cs:poi.doomsayer.destined]] »\n\n[[s:gain.food]]",
+  "new": "Kıyamet Tellalı'yla sade bir yemek paylaşıyorsun; sana dolaşan ruhları anlatıyor. « [[s:poi.doomsayer.help.destined]]\n[[cs:poi.doomsayer.destined]] »\n\n[[s:gain.food]]",
+  "why": "`Kıyamet Tellalı'yla … paylaşırken, sana … anlatıyor`: the -ken clause belongs to the sentence subject (the Doomsayer), so it reads as him sharing a meal; English has you sharing it."
+ },
+ {
+  "idx": 1256,
+  "label": "polish",
+  "category": "phrase",
+  "en": "Soulfire washes over the blade and over your body, taking more than you gave before. Finally, as you hold the promised blade like no other, you have lost much of yourself.\n\n[[s:gain.divinesword]]",
+  "old": "Ruh ateşi kılıcın ve bedeninin üzerinden dalga dalga geçiyor; daha önce verdiğinden fazlasını alıyor. Sonunda, vaat edilen eşi benzeri olmayan kılıç elindeyken, kendinden çok şey kaybetmiş olduğunu anlıyorsun.\n\n[[s:gain.divinesword]]",
+  "new": "Ruh ateşi kılıcın üzerinden ve senin bedeninin üzerinden dalga dalga geçiyor; daha önce verdiğinden fazlasını alıyor. Sonunda, vaat edilen eşi benzeri olmayan kılıç elindeyken, kendinden çok şey kaybetmiş olduğunu anlıyorsun.\n\n[[s:gain.divinesword]]",
+  "why": "`kılıcın ve bedeninin üzerinden` reads as 'the sword's and its body'; English: over the blade and over your body."
+ },
+ {
+  "idx": 1184,
+  "label": "polish",
+  "category": "word",
+  "en": "[[cs:ask.who]]\n\"A light in the darkness. A fire to burn away damnation.\"",
+  "old": "[[cs:ask.who]]\n« Karanlıkta bir ışık. Lanetlenmişliği yakıp yok edecek bir ateş. »",
+  "new": "[[cs:ask.who]]\n« Karanlıkta bir ışık. Lanetli oluşu yakıp yok edecek bir ateş. »",
+  "why": "`Lanetlenmişliği` is a stiff abstract noun for 'damnation'."
+ },
+ {
+  "idx": 1473,
+  "label": "polish",
+  "category": "word",
+  "en": "She has gathered many trinkets she's willing to part with.\n\n[info]Use the Fortuneteller's Trade Stack.[/info]",
+  "old": "Falcı, elden çıkarmaya razı olduğu pek çok ıvır zıvır biriktirmiş.\n\n[info]Falcı'nın Ticaret destesini kullan.[/info]",
+  "new": "Falcı, elden çıkarmaya razı olduğu pek çok ufak tefek eşya biriktirmiş.\n\n[info]Falcı'nın Ticaret destesini kullan.[/info]",
+  "why": "`ıvır zıvır` is junk, a derogatory tone English 'trinkets' lacks."
+ }
+]
