@@ -17,7 +17,7 @@ Round 5 settled the rats' line (#980) as `savaş alanında`. Three more lines us
 - #1009 EN: The clashing of steel echoes over the field. Now: Alanın üzerinde kılıç şakırtıları yankılanıyor. → Savaş alanının üzerinde …
 - #851 EN: Wounded men left on the field pray for you as you help with their injuries. Now: … alanda bırakılmış yaralı adamlar … → … savaş alanında bırakılmış …
 My pick: take all three
-Answer:
+Answer: take all three
 
 ## 3. #1252 "You rejoice in this work"
 EN: … You rejoice in this work, and, as promised, together you make a blade like no other.
