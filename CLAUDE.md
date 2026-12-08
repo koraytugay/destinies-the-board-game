@@ -30,7 +30,7 @@ Copy the steps into PROGRESS.md → **Current run** as a checklist.
 8. **Story read-through** (prompt 4), Opus then Sonnet.
 9. **Finish.** `lint` and settle every warning, `apply`, empty `review/` of the target, clear **Current run**, update **Done** above, commit, push.
 
-**One round of reviews.** Another full sweep mostly repeats itself or reopens decisions.
+**Review until only nit picks are left** (steps 5–8, and the taste-check batch). After a round's fixes are checked, review again with fresh reviewers. Stop only when a round brings nothing but nit picks or rewordings that don't improve the meaning or readability. Record rejected findings so they aren't raised again.
 
 **"Do a full review"** (the user asks after a scenario is translated): run steps 5–8 again with fresh reviewers, but **change nothing until the user has judged**. Give the counts, then show the findings you would take (endings last, ask before showing them). Apply what is accepted; verdicts become rules.
 
