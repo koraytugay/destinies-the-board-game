@@ -24,3 +24,8 @@
 #515: "silver blade" = `gümüş bir bıçak`.
 #557: "You have been judged favorably." = `Yargı senin lehine sonuçlandı.`
 #541: "Interrupt her meditation." = `Onu derin düşüncelerinden kopar.` (meditate = `derin düşünce`).
+#471: "They were wrong to mock you." = `Seninle alay etmekte haksızdılar.`; the reply #1019 "But were they, coward?" should match: `Ama haksız mıydılar, korkak?`
+#437: "Trust in the judgement you've passed" read as the judgement you went through (FA.judgments.5.trust) = `Yargıdan geçtiğine güven.`
+#399: "Convince him you've changed your ways!" = `Artık değiştin; onu buna ikna et!` (`değiştiğine` could read as his).
+#410: "Dodge and strike as it passes you" = `Yana sıçra, o yanından geçerken vur.` (`o` keeps the converb on the Dragon).
+#419: "Help the victim" (the wounded cart owner) = `Kurbana yardım et.` (lowercase; not the judge `Kurban`).
