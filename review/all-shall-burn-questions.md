@@ -41,7 +41,7 @@ Now: Ama sonunda işte geliyor. Dingin ve sessiz.
 Why: "geliyor" (it is coming) adds an approach; the calm is already there.
 Options: a) Ama sonunda işte orada. Dingin ve sessiz.  b) keep
 My pick: a
-Answer:
+Answer: a
 
 ## 6. #1659 an added "onun"
 EN: She falls silent. Maybe you're not ready for her revelations just yet.
