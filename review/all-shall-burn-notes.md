@@ -13,3 +13,7 @@
 #1492: "Where he goes, blood is spilled" taken as Abaddon (`O'nun gittiği yerde`).
 #1458, #1463: the unnamed "it" at the feast = `İblis` (Demon of Hunger).
 #1358, #1359, #1431, #1417: "Discard all your WEAPONS / SILVER items" = `Bütün SİLAH / GÜMÜŞ eşyalarını at.`; coins = `Bütün [[i:coin]] paralarını at.`
+#1511, #1580: "But not anymore." follows "You truly were unworthy back then." = `Ama artık değilsin.` (the piece before must end on `layık değildin`).
+#1456: "Before you're judged by… Him" split around the shudder as `Seni yargılayacak olan… » Falcı ürperiyor. « …O'nunla yüzleşmeden önce`.
+#1620, #1533: "End my torment" = `Azabıma son ver`.
+#1547: "She touches the white fabric": which judge is not on the screen; left unnamed.
