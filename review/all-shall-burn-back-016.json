@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 812,
+  "severity": "minor",
+  "category": "error: who",
+  "en": "He gazes at your dark gift in astonishment. \"How terrible it is,\" he whispers. \"I can hardly bear its corruption…\" A realization dawns on his face, as his form begins to fade. \"There's yet light in me…\"",
+  "old": "Getirdiğin karanlık armağana hayretle bakıyor. « Ne korkunç, » diye fısıldıyor. « Yozluğuna zar zor dayanıyorum… » Bedeni silinmeye başlarken yüzüne bir farkındalık yayılıyor. « İçimde hâlâ ışık var… »",
+  "new": "Getirdiğin karanlık armağana hayretle bakıyor. « Ne korkunç, » diye fısıldıyor. « Bu yozluğa zar zor dayanıyorum… » Bedeni silinmeye başlarken yüzüne bir farkındalık yayılıyor. « İçimde hâlâ ışık var… »",
+  "why": "Back-translation read Yozluğuna as \"your corruption\": spoken to the player, yozluğun-a (your) is the natural reading, not yozluğu-na (its, the gift). English means the gift's corruption; Bu yozluğa points to the gift."
+ }
+]

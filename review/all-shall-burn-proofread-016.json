@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 278,
+  "severity": "minor",
+  "category": "style: misread",
+  "en": "\"Feast! Sate the hunger!\" it cackles. As you pass the sacrifice onto its clawed hand, the deed weighs heavily upon your soul. But after a moment of grisly chewing, the Demon steps down from its throne. Prisoners weep. The challenge is accepted.",
+  "old": "« Şölen! Açlığı doyur! » diye cırlak bir sesle gülüyor. Kurbanı onun pençeli eline bırakırken bu iş ruhuna ağır geliyor. Ama bir süre tüyler ürpertici biçimde çiğnedikten sonra İblis tahtından iniyor. Tutsaklar ağlıyor. Meydan okuman kabul edildi.",
+  "new": "« Şölen! Açlığı doyur! » diye cırlak bir sesle gülüyor. Onun pençeli eline kurbanı bırakırken bu iş ruhuna ağır geliyor. Ama bir süre tüyler ürpertici biçimde çiğnedikten sonra İblis tahtından iniyor. Tutsaklar ağlıyor. Meydan okuman kabul edildi.",
+  "why": "Sentence-initial capitalised 'Kurbanı' reads as the judge Kurban (whose name is capitalised in this scenario); moving it inside the sentence leaves the lowercase common noun 'kurban'."
+ },
+ {
+  "idx": 1692,
+  "severity": "minor",
+  "category": "style: homograph",
+  "en": "With a holy aura protecting you from the worst of her power, you are able to approach the Plague Maiden.",
+  "old": "Kutsal bir hâle seni Veba Bakiresi'nin gücünün en kötüsünden koruyor; böylece ona yaklaşabiliyorsun.",
+  "new": "Kutsal bir hâle, seni Veba Bakiresi'nin gücünün en kötüsünden koruyor; böylece ona yaklaşabiliyorsun.",
+  "why": "'Kutsal bir hâle seni…' can first be read as dative of hâl ('into a holy state'); a comma after the subject makes 'hâle' (halo) the subject at once."
+ }
+]
