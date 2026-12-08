@@ -1,0 +1,47 @@
+[
+ {
+  "idx": 271,
+  "label": "mistake",
+  "category": "who",
+  "en": "Sigils of blood, now dry, drawn with a still bloody claw. She doesn't even notice you taking it.",
+  "old": "Kanla çizilmiş mühürler, artık kurumuş; onları çizen pençe ise hâlâ kanlı. Pençeyi alman dikkatini bile çekmiyor.",
+  "new": "Kanla çizilmiş mühürler, artık kurumuş; onları çizen pençe ise hâlâ kanlı. Pençeyi aldığını fark bile etmiyor.",
+  "why": "Back-translation read \"taking the claw does not even catch YOUR attention\": dikkatini is second person, but English says she (the witch) does not notice you taking it."
+ },
+ {
+  "idx": 934,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "\"My old comrade, ready to be judged for the sake of us all… Oh, how you've changed!\" She smiles as the flames rise higher. \"Listen, then. You will burn in the end, and I offer but a taste of these flames. But before that, a weapon of war must be sacrificed, as I was sacrificed. A powerful one, no mere sword will do… But beware!\" She looks you dead in the eye. \"The cost shall be great!\"",
+  "old": "« Eski silah arkadaşım, hepimiz uğruna yargılanmaya hazır… Ah, nasıl da değişmişsin! » Alevler daha da yükselirken gülümsüyor. « O hâlde dinle. Sonunda sen de yanacaksın; benim sunduğum ise bu alevlerin yalnızca bir tadımlığı. Ama ondan önce, tıpkı benim kurban edildiğim gibi, bir savaş silahı kurban edilmeli. Güçlü bir silah; sıradan bir kılıç yetmez… Ama dikkat et! » Dosdoğru gözlerinin içine bakıyor. « Bedeli ağır olacak! »",
+  "new": "« Eski silah arkadaşım, hepimizin uğruna yargılanmaya hazır… Ah, nasıl da değişmişsin! » Alevler daha da yükselirken gülümsüyor. « O hâlde dinle. Sonunda sen de yanacaksın; benim sunduğum ise bu alevlerin yalnızca bir tadımlığı. Ama ondan önce, tıpkı benim kurban edildiğim gibi, bir savaş silahı kurban edilmeli. Güçlü bir silah; sıradan bir kılıç yetmez… Ama dikkat et! » Dosdoğru gözlerinin içine bakıyor. « Bedeli ağır olacak! »",
+  "why": "Back-translation: \"everyone ready to be judged for the sake of…\" - the phrase broke off and lost \"us all\"; hepimiz uğruna is ungrammatical, needs hepimizin uğruna."
+ },
+ {
+  "idx": 1348,
+  "label": "polish",
+  "category": "grammar",
+  "en": "A ghost of hope he may be, but if even his hope is broken, how can you have any? Your prayers bring no solace.",
+  "old": "Umudun bir hayaleti olabilir, ama onun umudu bile kırılmışsa, sen nasıl umut besleyebilirsin? Duaların hiçbir teselli getirmiyor.",
+  "new": "Bir umut hayaleti olabilir, ama onun umudu bile kırılmışsa, sen nasıl umut besleyebilirsin? Duaların hiçbir teselli getirmiyor.",
+  "why": "Back-translation read \"Hope may have a ghost\": with the subject dropped, Umudun bir hayaleti reads as hope possessing a ghost instead of he being a ghost of hope."
+ },
+ {
+  "idx": 733,
+  "label": "polish",
+  "category": "order",
+  "en": "He fights with the desperation of a man who has lost all. You must retreat, chased by his curses.",
+  "old": "Her şeyini kaybetmiş bir adamın çaresizliğiyle dövüşüyor. Ardından yağdırdığı lanetler eşliğinde geri çekilmek zorunda kalıyorsun.",
+  "new": "Her şeyini kaybetmiş bir adamın çaresizliğiyle dövüşüyor. Arkandan yağdırdığı lanetler eşliğinde geri çekilmek zorunda kalıyorsun.",
+  "why": "Back-translation rendered \"Then, to the accompaniment of curses he hurls behind you\": sentence-initial Ardından reads as \"afterwards\", adding a sequence the English (chased by his curses) lacks."
+ },
+ {
+  "idx": 208,
+  "label": "polish",
+  "category": "added",
+  "en": "He eagerly grabs the weapon. \"Finally! I can face…\" – understanding dawns on his face as you watch with compassion – \"…the end.\" With a peaceful smile, he disappears like a wisp of smoke.",
+  "old": "Silahı hevesle kapıyor. « Nihayet! Artık yüzleşebilirim… » – sen onu merhametle izlerken adamın yüzünde bir anlayış beliriyor – « …ve bu, son. » Huzurlu bir gülümsemeyle, bir duman tutamı gibi yok oluyor.",
+  "new": "Silahı hevesle kapıyor. « Nihayet! Artık yüzleşebilirim… » – sen onu merhametle izlerken adamın yüzünde bir anlayış beliriyor – « …sonla. » Huzurlu bir gülümsemeyle, bir duman tutamı gibi yok oluyor.",
+  "why": "Back-translation: \"…and this is the end.\" Added \"ve bu\" turns the unfinished \"I can face… the end\" into a separate statement."
+ }
+]
