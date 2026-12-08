@@ -49,4 +49,4 @@ Now: Susuyor. Belki de henüz onun açığa vuracağı gerçeklere hazır değil
 Why: "açığa vuracağı" already marks her; rule 12.
 Options: a) Susuyor. Belki de henüz açığa vuracağı gerçeklere hazır değilsin.  b) keep
 My pick: a
-Answer:
+Answer: a
