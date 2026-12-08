@@ -20,6 +20,7 @@ The user's rules for meaning, who/whose and natural Turkish live in **TRANSLATOR
 ## Avoid (checked by `tool.py lint`)
 One line per variant that must not appear, as `` - `avoid` → `use` `` (matched case-insensitively, anywhere in the Turkish). Add one whenever the user settles between two wordings.
 - `sadaka kutu` → `bağış kutusu`
+- `peşindekiler` → `müritler` (*followers*)
 - `eski tanrı` → `kadim tanrılar` (*the old gods*)
 - `pişkin savaşçı` → `savaşta pişmiş savaşçı` (*hardened warriors*; `pişkin` reads as brazen)
 - `tefekkür` → `derin düşünce` (*meditate*: `derin düşüncelere dal`)
@@ -120,7 +121,7 @@ One line per variant that must not appear, as `` - `avoid` → `use` `` (matched
   - seals (that were broken) = `mühürler`; sigils (of blood, on the shore) = `mühürler` too (see Shared terms): the context keeps them apart.
   - sin / sinner = `günah / günahkâr`; atonement = `kefaret`; redemption, salvation = `kurtuluş` (*redeem yourself* = `kendini kurtar`); repent = `tövbe et`; damned = `lanetli`; *the gods of old* = `kadim tanrılar` (Avoid: `eski tanrı`); *ancient powers* = `kadim güçler`.
   - destiny = `kader`; fate = `yazgı` (or `kader` where only one of the two appears); *Destiny's cards* = `kader kartları`.
-  - plague = `veba`; miasma = `zehirli buğu`; dirges = `ağıtlar`; hymns = `ilahiler`; flagellants = `kendini kırbaçlayanlar`; procession = `alay`; followers (of a Bride or the Maiden) = `peşindekiler`; thrall / prisoner = `tutsak`; scythe = `tırpan`.
+  - plague = `veba`; miasma = `zehirli buğu`; dirges = `ağıtlar`; hymns = `ilahiler`; flagellants = `kendini kırbaçlayanlar`; procession = `alay`; followers (of a Bride or the Maiden) = `müritler` (her followers = `müritleri`; user decision, never `peşindekiler`); thrall / prisoner = `tutsak`; scythe = `tırpan`.
   - pyre = `odun yığını` (as in Nature of the Beast); torch = `meşale`; lamb = `kuzu` (the item is still `Koyun`); wreath = `çelenk` (item `Hasat Çelengi`); knight = `şövalye`.
   - Item names in this scenario (from items): El Aynası (Hand Mirror), İlahi Kılıç (Divine Sword), Sürünün Kalbi (Heart of the Swarm), Boynuzlu Maske (Horned Mask), Azrail'in Tırpanı (Reaper's Blade), Lanetli Pençe (Corrupted Paw; *the Paw* = `Pençe`), Masumların Kanı (Innocent Blood), Obsidyen Bıçak, Adak Mumu (Votive Candle), Zincir Zırh, Tespih, Meşale, Cin Feneri, Lanetli Ruh / Kutsanmış Ruh, Kutsal Sancak, Aziz Kalbi, Aziz Külleri, Aziz Kafatası. Uppercase classes: *WEAPONS* = `SİLAH`, *SILVER items* = `GÜMÜŞ eşyalar`.
   - Trade stacks: `Falcı'nın / Kutsanmış Usta'nın / Tüccar'ın Ticaret destesi`. Rules: *Adversity Mode* = `Felaket Modu`; *Character Trait Module* = `Karakter Özellikleri modülü`; *Days remaining* = `Kalan gün`; *FINALE* = `FİNAL`; difficulty *Easy / Medium / Hard* = `Kolay / Normal / Zor`.
