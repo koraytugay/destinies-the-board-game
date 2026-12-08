@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1659,
+  "label": "polish",
+  "category": "who",
+  "en": "She falls silent. Maybe you're not ready for her revelations just yet.",
+  "old": "Susuyor. Belki de henüz onun açığa vuracağı gerçeklere hazır değilsin.",
+  "new": "Susuyor. Belki de henüz açığa vuracağı gerçeklere hazır değilsin.",
+  "why": "Added 'onun' only stresses whose revelations; 'açığa vuracağı' already marks her and the sentence subject is she (rule 12)."
+ }
+]
