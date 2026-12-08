@@ -13,7 +13,7 @@ The user's rules for meaning, who/whose and natural Turkish live in **TRANSLATOR
 One line per variant that must not appear, as `` - `avoid` → `use` `` (matched case-insensitively, anywhere in the Turkish). Add one whenever the user settles between two wordings.
 - `sadaka kutu` → `bağış kutusu`
 - `peşindekiler` → `müritler` (*followers*)
-- `Bakire` → `Veba Kadını` (*Plague Maiden*, *the Maiden*; user decision)
+- `Bakire` → `Veba Kadını` (**important, user decision, all scenarios:** never render *maiden* as `bakire`. The name *Plague Maiden* / *the Maiden* = `Veba Kadını`; ordinary *maiden(s)* = `kadın(lar)`)
 - `kılıç halka` → `kılıç çemberi` (*ring / circle of swords or blades*: always `çember`)
 - `eski tanrı` → `kadim tanrılar` (*the old gods*)
 - `pişkin savaşçı` → `savaşta pişmiş savaşçı` (*hardened warriors*; `pişkin` reads as brazen)
