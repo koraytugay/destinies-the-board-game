@@ -47,3 +47,9 @@ Hiçlik takes suffixes without an apostrophe (`Hiçlikte`, `Hiçlikten`, `Hiçli
 #821, #822, #823: "Visions" = `Görüler`; #823 generic "feast" = `ziyafet` (not `Şölen`, the Demon's Feast).
 #1111, #184: "coins" in the gold-vision = `sikke(ler)`.
 #1120: lowercase "the surrounding void" = `etrafını saran hiçlik`.
+#645: "Your convictions" = `ilkelerin` (`inançların` would blur with faith).
+#1001, #607: "regal" (reflection) = `krallara yaraşır`.
+#938: "I have" (answer to "Haven't you changed?") = `« Değiştim, »`.
+#529: "the land of the Divine" = `Tanrısal diyar`.
+#1689–#1691: "venomous stinger / poisoned barb" = `zehirli iğne / zehirli diken`; "Its venom" = `Zehir` (owner left out).
+#942–#949: "knowledge of destinies" = `kaderler hakkında`.
