@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 967,
+  "label": "polish",
+  "category": "added",
+  "en": "A famished looking Demon towers over a group of bound victims.",
+  "old": "Açlıktan kıvranır görünen bir İblis, bağlanmış bir grup kurbanın tepesinde yükseliyor.",
+  "new": "Aç görünüşlü bir İblis, bağlanmış bir grup kurbanın tepesinde yükseliyor.",
+  "why": "'kıvranır' (writhing) adds an action the English lacks; 'famished looking' only describes the look."
+ }
+]
