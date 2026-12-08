@@ -129,7 +129,7 @@ One line per English word that always has the same Turkish: `` - `english` → `
   - judge(s) = `yargıç(lar)`; judgement = `yargı`; to be judged = `yargılanmak`; *pass judgement* = `yargı / hüküm vermek`; trial = `sınav` (*trials and tribulations* = `sınavlar ve çileler`).
 - The Judge (capitalised) = `Yargıç` = Abaddon (keep `Abaddon`) = *the Angel of the Abyss* = `Uçurumun Meleği`. *He / Him* meaning Abaddon = `O / O'nu / O'nunla` (*face Him* = `O'nunla yüzleş`). *he comes / HE COMES* = `geliyor / GELİYOR`; the run-together strings (HECOMESHECOMES…, ECOMESHECOM…) = the same run-together `GELİYORGELİYOR…`, cut at the same relative point. *THE END* = `SON`; *the End* = `Son`; *End of Days* = `Kıyamet Günleri`; *days of Judgement* = `Yargı Günleri`.
 - Angel (PoI name *Messenger* = `Ulak`) = `Melek`; *an Angel of the Lord* = `Rab'bin bir meleği`. Herald is a different word (`Haberci`, below).
-- Void = `Hiçlik` (*into the Void* = `Hiçliğe`); the Dragon = `Ejderha`; hood / cowl = `kukuleta`; ichor = `kara kan`.
+- Void = `Hiçlik`, a proper name with an apostrophe (*into the Void* = `Hiçlik'e`, `Hiçlik'te`, `Hiçlik'in`; user decision); lowercase *void* = `hiçlik`; the Dragon = `Ejderha`; hood / cowl = `kukuleta`; ichor = `kara kan`.
 - Other characters:
   - Doomsayer = `Kıyamet Tellalı` (the old storyteller, `poi.beggar`).
   - Blessed Craftsman = `Kutsanmış Usta`, short *the Craftsman* = `Usta` (a heavenly smith; not the village `Demirci`); workshop = `atölye`.
