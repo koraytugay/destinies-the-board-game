@@ -35,3 +35,6 @@
 #264: "Maybe you do even now" follows #165 (deserved the mockery) = `Belki de onca şeyden sonra, şimdi bile hak ediyorsun.`
 #1633: "But there was another one." left open = `Ama başka biri daha vardı.`
 #690: "She responds" after the swords = `Demirin Gelini cevap veriyor.` (named, actor changes).
+#483: "it's time to meet him" (the Judge) = `O'nunla` (capital, as for Abaddon).
+#283: "it speaks with the voice of your fear" = `diye konuşuyor Ejderha, senin korkunun sesiyle` (`korkunun` alone also reads "of fear").
+Hiçlik takes suffixes without an apostrophe (`Hiçlikte`, `Hiçlikten`, `Hiçliğe`), as in earlier batches.
