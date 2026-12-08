@@ -43,3 +43,7 @@ Hiçlik takes suffixes without an apostrophe (`Hiçlikte`, `Hiçlikten`, `Hiçli
 #791: "right before meeting… Her." (capital, the One Foretold) = `Hemen ardından karşılaştığın… O'nu.`
 #177, #605, #862: "Her form fades" = `Silueti silikleşiyor` (not `soluyor`, which also reads "pants").
 #431, #298: "And so you burn…" = `Ve böylece yanıyorsun. Alevler bedenini kavuruyor…` ; "No fear / cruelty remains" = `Geriye hiç korku / zalimlik kalmıyor`.
+#826: "you can see it with full clarity" (it = the truth or the Judge) left open: `her şeyi tüm açıklığıyla görebiliyorsun`.
+#821, #822, #823: "Visions" = `Görüler`; #823 generic "feast" = `ziyafet` (not `Şölen`, the Demon's Feast).
+#1111, #184: "coins" in the gold-vision = `sikke(ler)`.
+#1120: lowercase "the surrounding void" = `etrafını saran hiçlik`.
