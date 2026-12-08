@@ -16,5 +16,23 @@
   "old": "Ruh ateşi kılıcın üzerinden ve senin bedeninin üzerinden dalga dalga geçiyor; daha önce verdiğinden fazlasını alıyor. Sonunda, vaat edilen eşi benzeri olmayan kılıç elindeyken, kendinden çok şey kaybetmiş olduğunu anlıyorsun.\n\n[[s:gain.divinesword]]",
   "new": "Ruh ateşi kılıcın üzerinden ve senin bedeninin üzerinden dalga dalga geçiyor; daha önce verdiğinden fazlasını alıyor. Sonunda, vaat edilen eşi benzeri olmayan kılıç elindeyken, kendinden çok şey kaybetmiş oluyorsun.\n\n[[s:gain.divinesword]]",
   "why": "\"anlıyorsun\" (you realize) is added; English only states you have lost much of yourself"
+ },
+ {
+  "idx": 1492,
+  "label": "polish",
+  "category": "phrase",
+  "en": "Foolishly, you persist. Why? It is not yet your time. Where he goes, blood is spilled, not only from the guilty.\n\n[[s:gain.innocentblood]]",
+  "old": "Aptalca da olsa vazgeçmiyorsun. Neden? Henüz senin vaktin gelmedi. O'nun gittiği yerde kan dökülür, yalnızca suçluların kanı değil.\n\n[[s:gain.innocentblood]]",
+  "new": "Aptalca bir inatla vazgeçmiyorsun. Neden? Henüz senin vaktin gelmedi. O'nun gittiği yerde kan dökülür, yalnızca suçluların kanı değil.\n\n[[s:gain.innocentblood]]",
+  "why": "\"da olsa\" turns the adverb into a concession (even if foolish); English: foolishly, you persist"
+ },
+ {
+  "idx": 1614,
+  "label": "polish",
+  "category": "phrase",
+  "en": "Foolishly, you persist. Why? It is not your time yet.\n\n[[s:lose.dice.1]]",
+  "old": "Aptalca da olsa vazgeçmiyorsun. Neden? Henüz senin vaktin gelmedi.\n\n[[s:lose.dice.1]]",
+  "new": "Aptalca bir inatla vazgeçmiyorsun. Neden? Henüz senin vaktin gelmedi.\n\n[[s:lose.dice.1]]",
+  "why": "\"da olsa\" turns the adverb into a concession (even if foolish); English: foolishly, you persist (same as #1492)"
  }
 ]
