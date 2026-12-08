@@ -12,10 +12,12 @@ You only translate. Never edit `targets/*/in/`, `tool.py`, `targets.json` or any
 - Style: the user is happy with Nature of the Beast. To calibrate tone, read `targets/nature-of-the-beast/` batches 009 and 018 (`in/` beside `out/`), and skim the latest finished `out/` batch.
 
 ## Per batch
-1. Run `python3 -I tool.py status`. The "Next batch" line gives `<target> <batch-file>`. Do batches in that order.
-2. Read the input file and write the output file. Use the Write tool to write the whole JSON at once.
-3. Run `python3 -I tool.py check <target> <batch-file>`. Fix the output until it says OK.
-4. Save it at once: `git add targets/<target>/out GLOSSARY.md && git commit -m "<target>: <batch-file>" && git push`. The user's usage can run out at any moment.
+1. Run `python3 -I tool.py status <target>`. The "Next batch" line gives the batch file. Do batches in that order.
+2. Read the input file and each text's full screen, then write the output file. Use the Write tool to write the whole JSON at once.
+3. **Check your own draft before saving**, while you still have the scene in mind: first read your Turkish alone, as a reader with no English, then compare it with the English sentence by sentence (the first rule below, then parts A and B). Fix what you find.
+4. Run `python3 -I tool.py check <target> <batch-file>`. Fix the output until it says OK.
+5. **Notes:** add each doubt you could not settle from the rules or the glossary to `review/<target>-notes.md`, one line each: `#idx: the doubt, your choice`. Only real doubts: ambiguous English, a term or form of address you had to pick, who someone is.
+6. Save it at once: `git add targets/<target>/out GLOSSARY.md review/<target>-notes.md && git commit -m "<target>: <batch-file>" && git push` (leave out a file you didn't create). The user's usage can run out at any moment.
 
 An output file only counts once `check` passes, so if you stop mid-batch, the next run redoes just that batch.
 
@@ -68,4 +70,4 @@ Change a line only if it is **wrong** (meaning, who/whose, grammar, punctuation,
 - Keep names and terms consistent with GLOSSARY.md (including its Avoid list) and earlier batches. If unsure, grep `targets/*/out/`.
 
 ## When to stop
-Stop after the number of batches you were told to do, or when status shows no next batch. Report the batches you did, the judgement calls you made, and any new glossary terms.
+Stop after the number of batches you were told to do, or when status shows no next batch for your target. Report the batches you did, the judgement calls you made, and any new glossary terms.

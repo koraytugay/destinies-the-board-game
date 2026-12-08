@@ -2,7 +2,7 @@
 """Destinies EN->TR translation tool. The Turkish is written into the French slot (the game has no Turkish);
 French is never a source. All binary work lives here; translators only write JSON.
 
-  python3 -I tool.py status                 # every target: batches done/total, next batch
+  python3 -I tool.py status [target]        # batches done/total, next step (from PROGRESS.md), next batch
   python3 -I tool.py discover               # add newly downloaded scenarios/item tables to targets.json
   python3 -I tool.py setup <target>         # start a target listed in targets.json: build batches from the game file
   python3 -I tool.py check <target> <batch> # validate one out/ batch against its input
@@ -12,7 +12,8 @@ French is never a source. All binary work lives here; translators only write JSO
   python3 -I tool.py screens <target> [file]  # every text as the player sees it: [[s:key]] pieces filled in (EN + TR)
   python3 -I tool.py changes <target> [rev]   # texts changed since git rev (default HEAD): EN, old, new on its full screen
 
-Per target (targets/<target>/):  in/batch-NNN.json   [{idx,key,en}]  input (never edit)
+Per target (targets/<target>/):  PROGRESS.md  the run's checklist (CLAUDE.md), deleted when the target is done
+                                 in/batch-NNN.json   [{idx,key,en}]  input (never edit)
                                  out/batch-NNN.json  {idx: turkish}     translator output
                                  game-before-apply.bin  game file as it was before the last apply (not in git)
 Entries are addressed by idx (position in the file), not key: keys are not unique.
@@ -185,7 +186,7 @@ def fix(t, args):
     for f in args:
         for x in json.load(open(f)):
             i = int(x['idx'])
-            if i in skip: continue
+            if i in skip or x.get('label') == 'question': continue  # questions are settled by the user, not written
             if i in todo and todo[i]['new'] != x['new']: bad.append(f'#{i}: two different fixes, merge them by hand')
             todo[i] = x
     done = 0
@@ -206,15 +207,18 @@ def fix(t, args):
     print('\n'.join(bad + [f'{t}: {done} fixes written, {len(bad)} not']))
     if bad: sys.exit(1)
 
-def status():
+def status(only=None):
     lines, nxt = [], None
     for t, cfg in TARGETS.items():
+        if only and t != only: continue
         if not started(t): lines.append(f'- **{t}** ({cfg["title"]}): not started'); continue
         names = batch_names(t); done = [n for n in names if not check(t, n, quiet=True)]
-        lines.append(f'- **{t}** ({cfg["title"]}): {len(done)}/{len(names)} batches done')
+        p = f'{tdir(t)}/PROGRESS.md'
+        step = next((l.strip()[6:] for l in open(p) if l.strip().startswith('- [ ]')), None) if os.path.exists(p) else None
+        lines.append(f'- **{t}** ({cfg["title"]}): {len(done)}/{len(names)} batches done' + (f'; next step: {step}' if step else ''))
         left = [n for n in names if n not in done]
         if left and nxt is None: nxt = f'{t} {left[0]}'
-    lines.append(f'- **Next batch:** {nxt or "none: every started target is fully translated (apply, or setup the next target)"}')
+    lines.append(f'- **Next batch:** {nxt or "none"}')
     print('\n'.join(lines))
 
 def build(t, orig):
@@ -377,7 +381,7 @@ def apply(args):
 
 if __name__ == '__main__':
     cmd, args = (sys.argv[1] if len(sys.argv) > 1 else 'status'), sys.argv[2:]
-    if cmd == 'status': status()
+    if cmd == 'status': status(args[0] if args else None)
     elif cmd == 'setup': setup(args[0])
     elif cmd == 'discover': discover()
     elif cmd == 'check': check(args[0], args[1])

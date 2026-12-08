@@ -3,7 +3,7 @@
 The user is translating the Destinies board game app into Turkish, eventually all scenarios (about 15 to go), and wants them right. Personal use, played in the **Steam version** only. Priorities, in order:
 1. **Correct meaning**, faithful to the English.
 2. **Consistency**: characters, places, items and terms named the same everywhere (GLOSSARY.md).
-3. **Few mistakes**: natural, error-free Turkish.
+3. **No mistakes**: natural, error-free Turkish. The user wants to play without meeting a single one; play is not a review pass.
 
 The game has no Turkish, so the Turkish overwrites each text's French value and the game is played set to French. **French is never a source.** The user's game and physical cards are English.
 
@@ -11,46 +11,48 @@ The game has no Turkish, so the Turkish overwrites each text's French value and 
 
 ## Working with the user
 - **Don't push to translate.** While the user is working on the process, answer that; don't end replies by offering to start or continue.
-- **One command, one run.** "Translate <scenario>" means all the steps below to the end. The user is there for the first 10–20 minutes only: every question comes in step 3. After it, never stop to ask or wait; Claude decides. Report briefly, without plot.
+- **One command, one run.** "Translate <scenario>" runs all the steps below to the end. The user is needed only for the names (step 1, about 5 minutes) and the questions (step 5); the run waits for those and for nothing else: otherwise Claude decides. Report briefly, without plot.
+- **Where are we.** "Where are we with <scenario>": read `targets/<target>/PROGRESS.md` and answer in a few lines: the current step and round, mistakes and polish per round so far, whether it waits for the user, what comes next. The user may stop at any time. "Continue <scenario>" resumes at its first unticked line; plain "continue" resumes the scenario worked on last.
 - **Spoilers:** story lines may be shown, but never endings (`ending.*`); avoid finales where possible.
 - Ask or show **one item at a time**, with the full English and full Turkish.
-- **Quality over usage.** The user wants to play immersed, not catch mistakes at the table. Aim to finish in one 5-hour window, but never drop a review to fit; "continue" resumes in the next.
+- **Quality over usage.** Never drop or shorten a review to save usage; a run takes as many sessions as it needs.
 - A new word choice also updates finished scenarios.
 
 ## Translating a scenario
-Copy the steps into PROGRESS.md → **Current run** as a checklist. The user has the scenario downloaded in Steam and the game closed. Steps 1–3 must fit in the first 20 minutes.
+After setup, write the steps below as a checklist into `targets/<target>/PROGRESS.md`. Tick each line when it is done, with its counts, and add a line per loop round. The user has the scenario downloaded in Steam and the game closed.
 
-1. **Setup.** `python3 -I tool.py setup <target>` (not in `targets.json`? run `discover` first). For an expansion's first scenario, translate its `items-…` target first (no questions needed beyond step 3).
-2. **Scan** (prompt 0). Settle names and terms in GLOSSARY.md, including **Checked terms**.
-3. **Ask.** All questions now, one at a time, then say it was the last one.
-   - Ask only what keeps agents consistent or removes real doubt: a name or title with two good forms, a recurring term or phrase, one English word used for two things, who someone is or how they address you, ambiguous English that affects several lines.
+1. **Setup and names** (with the user). `python3 -I tool.py setup <target>` (not in `targets.json`? run `discover` first; for an expansion's first scenario, translate its `items-…` target first). Scan (prompt 0) settles the names, titles, places and recurring terms in GLOSSARY.md, **Checked terms** included. Then ask only about names: a name, title or place with two good Turkish forms, who someone is, how they address the player. Names come first because a later rename changes the suffixes in every line that uses it. One at a time, each with the English, 2–3 full Turkish options and your pick; record each answer in GLOSSARY.md and commit.
+2. **Draft** with Opus agents, one after another (never in parallel, so terms stay consistent): *"Read TRANSLATOR.md in the repository root and follow it exactly. Do the next 6 batches of <target>, then stop and report."* Settle the judgement calls each reports. Then `lint` and settle every warning, so reviewers don't spend effort on what the tool finds.
+3. **Round 1: side-by-side** (prompt 1), one reviewer per chunk. Judge, apply, check (below).
+4. **Round 2: Turkish only** (prompt 2), one reviewer. Judge, apply, check.
+5. **Questions.** Gather the doubts in `review/<target>-notes.md` and the `question` findings of rounds 1–2 into `review/<target>-questions.md`, then ask them one at a time. Write each answer into that file and commit it at once, so the user can stop and go on another day. **The run waits here** until every question is answered; then say it was the last one.
+   - Ask only what keeps agents consistent or removes real doubt: a recurring term or phrase, one English word used for two things, who someone is or how they address you, ambiguous English that affects several lines.
    - Don't ask what the rules or glossary already settle, or about one line's wording.
    - At most 15, the ones touching most lines first. Each with the English sentence, 2–3 full Turkish options and your pick. No endings.
-   - No answer: take your pick and go on.
-   - Record answers in GLOSSARY.md or TRANSLATOR.md, commit.
-4. **Translate** with Opus subagents, one after another (never in parallel, so terms stay consistent): *"Read TRANSLATOR.md in the repository root and follow it exactly. Do the next 6 batches that `python3 -I tool.py status` gives you, then stop and report."* Settle the judgement calls each reports. (Sonnet's Turkish was too weak for translating.)
-5. **Lint** and settle every warning, so reviewers don't spend effort on what the tool finds.
-6. **Round 1,** applying and checking each pass's fixes before the next: proofread (prompt 1), meaning (2), back-translation (3), story read-through (4), side-by-side read (5).
-7. **Further rounds** (see below) until clean.
-8. **Finish.** `lint` clean, `apply` (game running: tell the user to close it), empty `review/` of the target except the rejected list, clear **Current run**, update **Done** above, commit, push. Report: rounds, findings taken per round, and whether the last round was clean.
+   - Record each answer in GLOSSARY.md (a word) or TRANSLATOR.md (a rule).
+6. **Apply the answers** to every line they touch (prompt 4). Judge, apply, check.
+7. **Loop rounds** (below) until clean or a safety stop.
+8. **Finish.** `lint` clean, `apply` (game running: tell the user to close it), empty `review/` of the target except the rejected list, delete `targets/<target>/PROGRESS.md`, update **Done** above, commit, push. Report: mistakes per round, and whether it ended clean or at a safety stop.
 
 ## Review rounds
-- From round 2, each round is **two independent side-by-side reads** (prompt 5) with fresh agents of different models (Opus and Sonnet), in parallel, neither seeing the other's file.
-- Judge both, apply, check the changes (prompt 6), record rejected findings.
-- **Clean** = a round with no wrong meaning and nothing a reader would stumble on. Only then stop.
-- **Overlap is the gauge:** mostly the same lines found = little left; mostly different lines = much more left.
-- A round that finds no fewer real problems than the one before: change the question or the model (back-translation again, read-through, another model). If two changes don't bring the count down, finish and tell the user it is not clean.
+- **Kinds of read:** side-by-side (prompt 1), Turkish only (2), blind back-translation (3). The loop rotates through them: each round a different kind from the round before. Reviewers share blind spots; a new kind of read finds what they all missed.
+- **Reviewers:** Sonnet (its fixes were taken far more often than Opus's or Fable's). Rounds 1–2: one per chunk. Loop rounds: **two independent reviewers** per chunk, in parallel, neither seeing the other's file.
+- **Labels:** each finding is a `mistake` (wrong meaning, wrong person or owner, added or dropped content, grammar, a broken or calqued phrase, anything a reader would stumble on), `polish` (correct and readable, but could be better) or `question` (a doubt only the user can settle). Good polish is applied too, but **only mistakes count**: polish never runs out, mistakes do.
+- **Judge** (Claude, main session): take, edit or reject each finding against TRANSLATOR.md, relabelling where needed. `python3 -I tool.py fix <target> review/<files> --skip <rejected idx>`, then **Every change, before committing** below. Rejected findings go to `review/<target>-rejected.txt` as `#idx: reason`. A `question` in a loop round: settle it yourself unless it touches several lines and no rule decides it; then ask the user.
+- **Record** in PROGRESS.md, counts after judging: `round N: <kind>, M mistakes, P polish`. With two reviewers, also how many lines both found: mostly the same = little left; mostly different = much more left.
+- **Clean:** two loop rounds in a row with no mistake taken. Then stop.
+- **Safety stops:** two rounds in a row without fewer mistakes than the round before them, or 6 loop rounds. Then stop, tell the user the last count, and let them decide whether to go on.
 
-**"Do a full review"** (the user asks after a scenario is translated): run steps 6–7 with fresh reviewers, but **change nothing until the user has judged**. Give the counts, then show the findings you would take, one at a time with a suggested fix (endings last, ask before showing them or finale lines). Apply, commit and push once, at the end, if the user says so; verdicts become rules.
+**"Do a full review"** (the user asks after a scenario is finished): run loop rounds with fresh reviewers, but **change nothing until the user has judged**. Give the counts, then show the findings you would take, one at a time with a suggested fix (endings last, ask before showing them or finale lines). Apply, commit and push once, at the end, if the user says so; verdicts become rules.
 
 ## Never lose progress
-Usage can run out in the middle of anything. **Commit and push after every small unit:** each translated batch (the translator does this), each answer from the user, each review file as soon as it returns, each set of fixes. Tick **Current run** per step and per review chunk. Nothing needed to resume may live only in the scratchpad or the chat.
+Usage can run out in the middle of anything. **Commit and push after every small unit:** each translated batch (the translator does this), each answer from the user, each review file as soon as it returns, each set of fixes, each ticked line of PROGRESS.md. Nothing needed to resume may live only in the scratchpad or the chat.
 
-**Resuming** ("continue"): check `git status`, `tool.py status` and **Current run**. Uncommitted `out/` changes are unverified: check them and commit. A `review/<target>-*.json` still there is not yet applied; delete it in the commit that applies it.
+**Resuming:** check `git status`, `python3 -I tool.py status <target>` and `targets/<target>/PROGRESS.md`. Uncommitted `out/` changes are unverified: check them and commit. A `review/<target>-r*.json` still there is not yet applied; delete it in the commit that applies it.
 
 ## Every change, before committing
 1. `python3 -I tool.py lint <target>`.
-2. **Check what changed**, because fixes add errors. After review findings: a fresh agent (prompt 6). After a single fix: run `python3 -I tool.py changes <target>` and reread it yourself against the English.
+2. **Check what changed**, because fixes add errors. After review findings: a fresh agent (prompt 5). After a single fix: run `python3 -I tool.py changes <target>` and reread it yourself against the English.
 
 Change a term by searching the **English**, never the Turkish (a Turkish search for *old gods* also hit *old powers*).
 
