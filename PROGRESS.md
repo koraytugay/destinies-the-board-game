@@ -6,7 +6,7 @@ Status is rewritten by `python3 -I tool.py status`. **Current run** is the check
 - **menu** (App menus, dialogs, box texts): 3/3 batches done
 - **items** (Core box item names): 1/1 batches done
 - **nature-of-the-beast** (Nature of the Beast): 26/26 batches done
-- **all-shall-burn** (All Shall Burn): 1/20 batches done
+- **all-shall-burn** (All Shall Burn): 2/20 batches done
 - **feast-of-famine** (Feast of Famine): not started
 - **such-is-her-conquest** (Such is Her Conquest): not started
 - **brides-of-blood-and-iron** (The Brides of Blood and Iron): not started
