@@ -1,2 +1,23 @@
 #1279 lint: peşindekiler is "pursuers" here, not followers
 #1140 lint: "seem familiar" = Tanıdık geliyorlar
+#665: Tanrı'nın kulları kept (user: either is fine, original probably better)
+#1134: current line kept (user: original is better than naming the pain)
+#447: not worth changing; the two 'Lure it with food' buttons (#68, #447) may differ (user)
+#30: current wording judged as good as the proposal
+#165: current wording judged as good as the proposal
+#290: current wording judged as good as the proposal
+#297: current wording judged as good as the proposal
+#402: current wording judged as good as the proposal
+#407: current wording judged as good as the proposal
+#443: current wording judged as good as the proposal
+#476: current wording judged as good as the proposal
+#548: current wording judged as good as the proposal
+#679: current wording judged as good as the proposal
+#682: current wording judged as good as the proposal
+#953: current wording judged as good as the proposal
+#1016: current wording judged as good as the proposal
+#1033: current wording judged as good as the proposal
+#1092: current wording judged as good as the proposal
+#1316: current wording judged as good as the proposal
+#1409: current wording judged as good as the proposal
+#1613: current wording judged as good as the proposal
