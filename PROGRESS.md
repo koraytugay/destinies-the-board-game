@@ -6,7 +6,7 @@ Status is rewritten by `python3 -I tool.py status`. **Current run** is the check
 - **menu** (App menus, dialogs, box texts): 3/3 batches done
 - **items** (Core box item names): 1/1 batches done
 - **nature-of-the-beast** (Nature of the Beast): 26/26 batches done
-- **all-shall-burn** (All Shall Burn): not started
+- **all-shall-burn** (All Shall Burn): 0/20 batches done
 - **feast-of-famine** (Feast of Famine): not started
 - **such-is-her-conquest** (Such is Her Conquest): not started
 - **brides-of-blood-and-iron** (The Brides of Blood and Iron): not started
@@ -19,7 +19,7 @@ Status is rewritten by `python3 -I tool.py status`. **Current run** is the check
 - **the-siege-of-mahdia** (The Siege of Mahdia): not started
 - **the-city-of-secrets** (The City of Secrets): not started
 - **items-myths-and-folklore** (Myths & Folklore item names): not started
-- **Next batch:** none: every started target is fully translated (apply, or setup the next target)
+- **Next batch:** all-shall-burn batch-001.json
 <!--/status-->
 
 ## Current run
@@ -37,3 +37,4 @@ all-shall-burn
 ## Log
 - Done and in the game (Steam): menus, core item names, Nature of the Beast (translated, reviewed, two flow passes) (2026-12-07)
 - all-shall-burn: setup, 20 batches (2026-12-07 19:43)
+- all-shall-burn/batch-016.json done (48 entries) 2026-12-07 19:49
