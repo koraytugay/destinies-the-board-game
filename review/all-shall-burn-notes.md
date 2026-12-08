@@ -17,3 +17,8 @@
 #1456: "Before you're judged by… Him" split around the shudder as `Seni yargılayacak olan… » Falcı ürperiyor. « …O'nunla yüzleşmeden önce`.
 #1620, #1533: "End my torment" = `Azabıma son ver`.
 #1547: "She touches the white fabric": which judge is not on the screen; left unnamed.
+#653: "Present arms!" (paired with "Fight him!") = the drill command `Selam dur!`.
+#1593: "A familiar" (a witch's spirit-companion) = `yardımcı ruh`.
+#1082, #642: "Cut yourself out." / "Force its hand open." = `Keserek kendine yol aç.` / `Elini zorla aç.` (context not visible).
+#522, #525: "Cut it down" = `Onu kılıçtan geçir`; #506 "Strike her down!" = `Onu yere ser!`.
+#515: "silver blade" = `gümüş bir silah` (as #1201/#1215).
