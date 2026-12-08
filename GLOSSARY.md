@@ -99,7 +99,7 @@ One line per variant that must not appear, as `` - `avoid` → `use` `` (matched
   - Blessed Craftsman = `Kutsanmış Usta`, short *the Craftsman* = `Usta` (a heavenly smith; not the village `Demirci`); workshop = `atölye`.
   - Merchant of Fates = `Kader Tüccarı`, short *the Merchant / the Trader* = `Tüccar`.
   - Demon of Hunger = `Açlık İblisi` (*Demon* = `İblis`). *The Devil* = `Şeytan`: the English uses it for the Demon of Hunger (`poi.devil`, the feast, the wine) **and** for the Merchant (*devilish trader*, *valued customer*, the chains); translate *Devil* as `Şeytan` either way, don't swap in the other's name.
-  - Plague Maiden = `Veba Bakiresi`, short *the Maiden* = `Bakire`.
+  - Plague Maiden and short *the Maiden* = `Veba Kadını` (user decision; never `Bakire`).
   - Beast (PoI, the cursed wolf-man at the Romani camp) = `Canavar`; generic *beast / monster* = `canavar`, *creature* = `yaratık`; *wolf-beast* = `kurt canavarı`.
   - Devouring Swarm = `Yutan Sürü`; swarm = `sürü`; rats = `fareler`; vermin = `haşarat`.
   - Bride of Blood = `Kanın Gelini`; Bride of Iron = `Demirin Gelini`; *the Brides of Blood and Iron* = `Kan ve Demirin Gelinleri` (menu title). *her sisters* = these two and the One Foretold.
