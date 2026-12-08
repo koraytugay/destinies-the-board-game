@@ -1,9 +1,9 @@
 # Review prompts
 
-Rules: TRANSLATOR.md → Translation rules. Names and terms: GLOSSARY.md. The prompts point there; don't copy rules into them. Scan questions are asked in CLAUDE.md step 2.
+Rules: TRANSLATOR.md → Translation rules. Names and terms: GLOSSARY.md. The prompts point there; don't copy rules into them. Scan questions are asked in CLAUDE.md step 3.
 
-## Running a review (prompts 1–4)
-- **Opus**, except the second read-through. One agent per ~6 batches, one after another (a single agent on a whole scenario skims); the read-through reads it all.
+## Running a review (prompts 1–5)
+- **Opus**, except the second read-through and one reader of each side-by-side round. Prompts 1–3: one agent per ~6 batches (a single agent on a whole scenario skims); 4 and 5 read it all. Reviewers may run in parallel: they only write their own files.
 - **Screens file:** `python3 -I tool.py screens <target> <scratch>/<target>-screens.txt`, rebuilt before each pass: every text as the player sees it (⟦…⟧ inserted, ⟦if: …⟧ conditional). Give agents the full path.
 - **File:** `review/<target>-<pass>-<first batch>.json`, a list of `{idx, severity, category, en, old, new, why}`. `old` equals the current `out/` text exactly (raw, with `[[…]]` tags); `new` keeps every tag. `category` starts with `error:` or `style:`.
 - **Saving:** the reviewer writes the file after the first batch and again after each further one, and ends by saying which batches it finished. Commit the file before judging it.
@@ -32,5 +32,13 @@ Run it with Opus, apply, then with Sonnet (a second model finds slips the first 
 
 > You are reviewing the Turkish translation of the scenario <title> (target <target>) of the board game app Destinies. READ-ONLY except your review file `review/<target>-story-<model>.json`. Read TRANSLATOR.md → Translation rules and GLOSSARY.md, then the ENTIRE screens file <scratch>/<target>-screens.txt, every entry, in parts. Don't sample. Follow the story as a Turkish reader: places, dialogue, each character's path, each finale from step 1 to the last, every ending. Use the English to settle any doubt. Look for, in this order: (a) role reversals, who does what to whom (killer/victim, speaker/listener, you turned into the object): the error that matters most; (b) every point of TRANSLATOR.md parts A and B, on the full screen; (c) sequence and logic: a line that contradicts the one before or after it, tense slips that change the order of events, a character knowing something too early; (d) consistency of names, places, items and relationships across all paths and endings. Write the file as a list of {idx, severity, category, en, old, new, why}; `old` equals the current out/ text exactly, `new` keeps every tag. Report back only the counts, with no plot.
 
-## 5. Changed-line check (after every round of fixes)
+## 5. Side-by-side read (`<target>-pairs-<model>-<round>.json`)
+> READ-ONLY except your review file. You check the Turkish of <title> (target <target>) against the English. Read TRANSLATOR.md → Translation rules and GLOSSARY.md, then EVERY entry of `targets/<target>/in/` and `out/` together, in order, in parts (write yourself a file of idx / English / Turkish if it helps). Don't sample or skim, and keep the whole scenario in mind. For each entry:
+> 1. **Each content word:** what does this Turkish word first mean to a native speaker, and is that what happens here? Check hard the words for honor, sound and movement, people's roles, ownership, and anything chosen to render a figurative or abstract English word.
+> 2. **Without the English:** is there anything you read twice, a phrase built like English, or an image that doesn't work in Turkish (idioms stretched or half-changed)?
+> 3. **Small additions and drops:** words like *only*, *decide to*, *as if*, *start to*; *seems*, *perhaps*, *some*, *finally*.
+> 4. **Twins:** a sentence, phrase, name or creature you met before: is it worded the same way now? Follow a recurring thing through all its lines.
+> Report what is wrong or would make a reader stumble. When unsure, report it anyway with category `doubt:`; the judge decides. A wording that is merely not your own is not a finding. Skip lines in `review/<target>-rejected.txt`.
+
+## 6. Changed-line check (after every round of fixes)
 > READ-ONLY except your review file. Run `python3 -I tool.py changes <target>`: each text changed since the last commit, with English, old and new Turkish on its full screen. Read TRANSLATOR.md → Translation rules and GLOSSARY.md. For each NEW text only: does it say what the English says, with nothing added or dropped, no grammar slip, nothing newly unclear? Report only problems the change introduced or left unfixed, in the review-file format, to `review/<target>-changed.json`.

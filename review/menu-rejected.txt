@@ -1,0 +1,2 @@
+#79 lint: the question itself carries the maybe (Ya haklılarsa?)
+#125 lint: the question itself carries the perhaps (Yoksa …?)

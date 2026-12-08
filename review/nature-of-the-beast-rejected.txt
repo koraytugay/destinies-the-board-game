@@ -1,0 +1,2 @@
+#1279 lint: peşindekiler is "pursuers" here, not followers
+#1140 lint: "seem familiar" = Tanıdık geliyorlar

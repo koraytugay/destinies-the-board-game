@@ -8,7 +8,7 @@ French is never a source. All binary work lives here; translators only write JSO
   python3 -I tool.py check <target> <batch> # validate one out/ batch against its input
   python3 -I tool.py apply [--dry-run] [target ...]   # rebuild game files from originals + out/, verify, write
   python3 -I tool.py fix <target> <review.json ...> [--skip idx,idx]  # write reviewers' {idx, old, new} into out/
-  python3 -I tool.py lint <target>          # whole-target warnings: same English worded differently, words GLOSSARY.md says to avoid
+  python3 -I tool.py lint <target>          # whole-target warnings: same English worded differently, GLOSSARY avoid words and checked terms, dropped hedges
   python3 -I tool.py screens <target> [file]  # every text as the player sees it: [[s:key]] pieces filled in (EN + TR)
   python3 -I tool.py changes <target> [rev]   # texts changed since git rev (default HEAD): EN, old, new on its full screen
 
@@ -304,6 +304,10 @@ def changes(t, rev='HEAD'):
         print()
     print(f'{t}: {n} changed texts since {rev}')
 
+HEDGE_EN = re.compile(r'\b(seem(s|ed|ingly)?|perhaps|maybe|likely|apparently)\b', re.I)
+HEDGE_TR = re.compile(r'gibi|belki|galiba|görün|benzi|muhtemel|herhalde|olabil|[ae]bilir|sanki|anlaşıl|belli ki|bakılırsa|pekâlâ|ihtimal|olsa gerek')
+def lower_tr(s): return s.replace('İ', 'i').replace('I', 'ı').lower()
+
 def lint(t):
     """Warnings only (nothing blocks apply): consistency problems a reader would notice."""
     rows = [r for r in load(t) if r[3] is not None]; warn = []
@@ -314,12 +318,26 @@ def lint(t):
     for en, xs in by_en.items():
         if len({tr for i, tr in xs}) > 1:
             warn.append(f'same English, different Turkish: {", ".join("#%d" % i for i, tr in xs)}: {en[:70]}…')
-    # 2. words GLOSSARY.md says to avoid: lines "- `avoid` → `use`" under "## Avoid"
+    # A warning judged fine is silenced by a "#idx lint: reason" line in review/<target>-rejected.txt
+    p = f'{HERE}/review/{t}-rejected.txt'
+    ok = {int(i) for i in re.findall(r'^#(\d+) lint:', open(p).read(), re.M)} if os.path.exists(p) else set()
     g = open(f'{HERE}/GLOSSARY.md').read()
+    # 2. words GLOSSARY.md says to avoid: lines "- `avoid` → `use`" under "## Avoid"
     sec = re.search(r'^## Avoid.*?(?=^## |\Z)', g, re.S | re.M)
     for bad, good in re.findall(r'^- `([^`]+)` → `([^`]+)`', sec.group(0) if sec else '', re.M):
         for i, k, en, tr in rows:
-            if bad.lower() in tr.lower(): warn.append(f'#{i}: "{bad}" → use "{good}"')
+            if i not in ok and bad.lower() in tr.lower(): warn.append(f'#{i}: "{bad}" → use "{good}"')
+    # 3. terms with one agreed word ("## Checked terms": `english` -> `stem|stem`), 4. dropped hedges
+    sec = re.search(r'^## Checked terms.*?(?=^## |\Z)', g, re.S | re.M)
+    terms = re.findall(r'^- `([^`]+)` → `([^`]+)`', sec.group(0) if sec else '', re.M)
+    for i, k, en, tr in rows:
+        if i in ok or tr == '[[empty]]': continue
+        e, low = PH.sub(' ', en), lower_tr(tr)
+        for word, stems in terms:
+            if re.search(rf'\b{word}s?\b', e, re.I) and not any(lower_tr(x) in low for x in stems.split('|')):
+                warn.append(f'#{i}: English has "{word}", Turkish lacks "{stems}"')
+        if HEDGE_EN.search(e) and not HEDGE_TR.search(low):
+            warn.append(f'#{i}: English hedges ("{HEDGE_EN.search(e).group(0)}"), Turkish may state it as fact')
     print('\n'.join(warn) or f'{t}: no warnings')
     return warn
 

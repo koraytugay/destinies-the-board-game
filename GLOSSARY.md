@@ -34,6 +34,17 @@ One line per variant that must not appear, as `` - `avoid` → `use` `` (matched
 - `tabernakül` → `kutsal dolap` (old word)
 - `abanmış` → `tepende yükseliyor` / `tepesine dikilmiş` (*towering over*; `abanmak` = pressing down on)
 
+## Checked terms (checked by `tool.py lint`)
+One line per English word that always has the same Turkish: `` - `english` → `stem` `` (`a|b` = either is fine; use the shortest stem that survives suffixes). Add each recurring name and term here when it is settled.
+- `rat` → `fare`
+- `sigil` → `mühür|mühr`
+- `Priest` → `Rahip`
+- `Bishop` → `Piskopos`
+- `Innkeeper` → `Hancı`
+- `Fortuneteller` → `Falcı`
+- `Plowman` → `Sabancı`
+- `Mayor` → `Başkan`
+
 ## Rule text ([tech]…[/tech])
 - Gain X → "Kazan: X" ("[tech]Kazan: [[i:pip_gain]] [[i:pip_pow]].[/tech]", "[tech]Kazan: 1 [[i:exp]].[/tech]")
 - Lose X → "Kaybet: X" ("[tech]Kaybet: [[i:pip_int]] [[i:pip_lose]].[/tech]")

@@ -25,11 +25,10 @@ Status is rewritten by `python3 -I tool.py status`. **Current run** is the check
 ## Current run
 all-shall-burn
 - [x] 1 setup (20 batches)
-- [ ] 2 scan and ask (names settled; questions not yet listed)
-- [ ] 3 taste check (batches 016, 017 reviewed until clean; user judged 016-017 lines, satisfied; no go-ahead for step 4 yet)
+- [x] 2 scan (names settled)
+- [ ] 3 ask (batches 016, 017 translated, reviewed until clean and judged by the user, satisfied; open questions not yet asked)
 - [ ] 4 translate
-- [ ] 5 proofread
-- [ ] 6 meaning
-- [ ] 7 back-translation
-- [ ] 8 read-through (Opus, Sonnet)
-- [ ] 9 finish
+- [ ] 5 lint
+- [ ] 6 round 1 (proofread, meaning, back-translation, story Opus and Sonnet, side-by-side)
+- [ ] 7 further rounds until clean
+- [ ] 8 finish
