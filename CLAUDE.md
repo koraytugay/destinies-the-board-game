@@ -17,7 +17,7 @@ Credits, legal or marketing text and similar details don't matter; leave them as
 - **Don't push to translate.** When the user is working on the process, answer that; don't end replies by offering to start or continue a translation.
 - **Quality over usage:** take as many 5-hour windows as a scenario needs. Never drop a review to save usage.
 - A new word choice also updates finished scenarios.
-- After the run, the user does their own full review of the scenario; what they find becomes rules.
+- **"Do a full review"** (the user asks for it after a scenario is translated): run steps 7–10 again on the whole scenario with fresh reviewers. This time **change nothing until the user has judged**: give the counts, then show the findings you would take, one at a time (endings last, and ask before showing them). Apply only what the user accepts; verdicts become rules.
 - **After the go-ahead, run to the end** without stopping.
 
 ## Start here
