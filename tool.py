@@ -4,19 +4,20 @@ French is never a source. All binary work lives here; translators only write JSO
 
   python3 -I tool.py status                 # every target: batches done/total, next batch (refreshes PROGRESS.md)
   python3 -I tool.py discover               # add newly downloaded scenarios/item tables to targets.json
-  python3 -I tool.py setup <target>         # start a target listed in targets.json: save original, build batches
+  python3 -I tool.py setup <target>         # start a target listed in targets.json: build batches from the game file
   python3 -I tool.py check <target> <batch> # validate one out/ batch against its input
-  python3 -I tool.py apply [--dry-run] [target ...]   # rebuild game files from originals + out/, verify, write
+  python3 -I tool.py apply [--dry-run] [target ...]   # write out/ into the game files' French field, verify
   python3 -I tool.py fix <target> <review.json ...> [--skip idx,idx]  # write reviewers' {idx, old, new} into out/
   python3 -I tool.py lint <target>          # whole-target warnings: same English worded differently, GLOSSARY avoid words and checked terms, dropped hedges
   python3 -I tool.py screens <target> [file]  # every text as the player sees it: [[s:key]] pieces filled in (EN + TR)
   python3 -I tool.py changes <target> [rev]   # texts changed since git rev (default HEAD): EN, old, new on its full screen
 
-Per target (targets/<target>/):  original.bin  untouched French game file (never edit)
-                                 in/batch-NNN.json   [{idx,key,en}]  input (never edit)
+Per target (targets/<target>/):  in/batch-NNN.json   [{idx,key,en}]  input (never edit)
                                  out/batch-NNN.json  {idx: turkish}     translator output
-                                 game-before-apply.<copy>.bin  game file as it was before the last apply
+                                 game-before-apply.<copy>.bin  game file as it was before the last apply (not in git)
 Entries are addressed by idx (position in the file), not key: keys are not unique.
+No copy of the original is kept: apply only replaces French fields, so it works on an already translated file;
+to revert, re-download the scenario in the game.
 """
 import json, os, re, shutil, subprocess, sys, glob
 
@@ -33,7 +34,7 @@ PH = re.compile(r'\[\[.*?\]\]|<[^>]*>|\{\d+\}|\[/?[a-zA-Z_]+\]')
 def tdir(t): return f'{HERE}/targets/{t}'
 def game_path(t, g='steam'): h = TARGETS[t]['hash']; return f'{GAMES[g]}/{h[:2]}/{h[2:4]}/{h}'
 def installed(t): return [g for g in GAMES if os.path.exists(game_path(t, g))]
-def started(t): return os.path.exists(f'{tdir(t)}/original.bin')
+def started(t): return os.path.isdir(f'{tdir(t)}/in')
 
 # ---- minimal protobuf ----
 def varint(b, i):
@@ -143,7 +144,6 @@ def setup(t):
     # translators see only the English. French is never a source: it is only the field we overwrite.
     for e in todo: del e['fr']
     os.makedirs(f'{tdir(t)}/in'); os.makedirs(f'{tdir(t)}/out')
-    open(f'{tdir(t)}/original.bin', 'wb').write(blob)
     # batch by key (natural number order), so a scene's texts reach the translator together, not in file order
     nat = lambda k: [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', k or '')]
     todo.sort(key=lambda e: (nat(e['key']), e['idx']))
@@ -224,8 +224,9 @@ def status():
     txt = open(p).read()
     open(p, 'w').write(re.sub(r'<!--status-->.*?<!--/status-->', f'<!--status-->\n{block}\n<!--/status-->', txt, flags=re.S))
 
-def build(t):
-    orig = open(f'{tdir(t)}/original.bin', 'rb').read(); layout = TARGETS[t]['layout']
+def build(t, orig):
+    """The game file `orig` (untouched or already translated) with out/ written into its French fields."""
+    layout = TARGETS[t]['layout']
     ents, rebuild = entries(orig, layout)
     tr = {}
     for n in batch_names(t):
@@ -371,16 +372,15 @@ def apply(args):
     ts = [a for a in args if a != '--dry-run'] or [t for t in TARGETS if started(t)]
     if not dry and subprocess.run(['pgrep', '-il', 'destinies'], capture_output=True).stdout.strip():
         sys.exit('Destinies is running: quit it first. Nothing written.')
-    built = {t: build(t) for t in ts}
-    if dry:
-        for t, new in built.items():
-            for g in installed(t): print(t, g, 'same as game file' if open(game_path(t, g), 'rb').read() == new else 'differs from game file')
-        return
-    for t, new in built.items():
+    for t in ts:
+        if not installed(t): print(f'{t}: not downloaded in the game, skipped'); continue
         for g in installed(t):
+            old = open(game_path(t, g), 'rb').read(); new = build(t, old)
+            if dry: print(t, g, 'same as game file' if old == new else 'differs from game file'); continue
             shutil.copy2(game_path(t, g), f'{tdir(t)}/game-before-apply.{g}.bin')
             open(game_path(t, g), 'wb').write(new)
-        print(t, '->', ', '.join(installed(t)))
+            print(t, '->', g)
+    if dry: return
     print('written into game')
 
 if __name__ == '__main__':

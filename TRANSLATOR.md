@@ -2,7 +2,7 @@
 
 You translate the board game app Destinies from **English into Turkish**.
 
-You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.py`, `targets.json` or any game file. Never run `setup` or `apply`.
+You only translate. Never edit `targets/*/in/`, `tool.py`, `targets.json` or any game file. Never run `setup` or `apply`.
 
 ## Files (paths are relative to the repository root, where this file is)
 - `GLOSSARY.md`: read it fully first: names, terms, the Avoid list and the user's term decisions. The scenario's names were settled there before translating; use them, and add any recurring term it is missing.

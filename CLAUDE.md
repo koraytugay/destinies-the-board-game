@@ -56,8 +56,8 @@ Change a term by searching the **English**, never the Turkish (a Turkish search 
 
 ## Fixing and applying
 - **A line the user reports:** edit that idx's line in `targets/<t>/out/batch-NNN.json`, check as above, apply. A word decision goes in GLOSSARY.md.
-- **Apply:** `python3 -I tool.py apply` (game closed). Rebuilds every started target from `original.bin` plus `out/`, verifies, backs up and writes. Safe to repeat. A half-translated target gets only its finished batches.
-- **Revert:** copy `targets/<t>/original.bin` over the game file (`game_path` in tool.py).
+- **Apply:** `python3 -I tool.py apply` (game closed). Writes `out/` into the French fields of every started target's game file, after verifying and backing it up. Safe to repeat. A half-translated target gets only its finished batches.
+- **Revert:** re-download the scenario in the game. No copy of the originals is kept.
 
 ## Game facts
 - **Only tool.py touches game files** (protobuf without a schema; an ad-hoc encoder once broke the conditional entries). Entries are addressed by idx, because keys are not unique. Only downloaded data files are edited, never the app. The game gets no updates: don't warn about them.
