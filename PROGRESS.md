@@ -29,3 +29,4 @@ None.
 - Done and applied (App Store + Steam): menus, core item names, Nature of the Beast (translated, reviewed, flow pass) (2026-12-07)
 - apply: menu (appstore+steam), items (appstore+steam), nature-of-the-beast (appstore+steam) (2026-12-07 19:05)
 - apply: menu (appstore+steam), items (appstore+steam), nature-of-the-beast (appstore+steam) (2026-12-07 19:08)
+- apply: menu (appstore+steam), items (appstore+steam), nature-of-the-beast (appstore+steam) (2026-12-07 19:35)
