@@ -38,3 +38,5 @@
 #483: "it's time to meet him" (the Judge) = `O'nunla` (capital, as for Abaddon).
 #283: "it speaks with the voice of your fear" = `diye konuşuyor Ejderha, senin korkunun sesiyle` (`korkunun` alone also reads "of fear").
 Hiçlik takes suffixes without an apostrophe (`Hiçlikte`, `Hiçlikten`, `Hiçliğe`), as in earlier batches.
+#700, #1017: "your subjects" = `halkın` (`tebaa` is on the Avoid list).
+#730, #1648: "your blades meet again" (yours and the creature's) = `kılıçlarınız yeniden buluşuyor`.
