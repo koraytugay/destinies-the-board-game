@@ -11,6 +11,7 @@ The user's rules for meaning, who/whose and natural Turkish live in **TRANSLATOR
 
 ## Avoid (checked by `tool.py lint`)
 One line per variant that must not appear, as `` - `avoid` → `use` `` (matched case-insensitively, anywhere in the Turkish). Add one whenever the user settles between two wordings.
+- `sıçan` → `fare` (*rat*)
 - `sadaka kutu` → `bağış kutusu`
 - `peşindekiler` → `müritler` (*followers*)
 - `Bakire` → `Veba Kadını` (**important, user decision, all scenarios:** never render *maiden* as `bakire`. The name *Plague Maiden* / *the Maiden* = `Veba Kadını`; ordinary *maiden(s)* = `kadın(lar)`)
@@ -45,6 +46,7 @@ One line per variant that must not appear, as `` - `avoid` → `use` `` (matched
 ## Shared game terms (menus, rules, all scenarios)
 - *sigil* = `mühür` (never `işaret` or `simge`, which are *sign/symbol*).
 - *the old gods* = `kadim tanrılar`.
+- *rats* = `fareler`.
 - Game terms:
   - effort die = Efor zarı
   - tile = karo
@@ -102,7 +104,7 @@ One line per variant that must not appear, as `` - `avoid` → `use` `` (matched
   - Demon of Hunger = `Açlık İblisi` (*Demon* = `İblis`). *The Devil* = `Şeytan`: the English uses it for the Demon of Hunger (`poi.devil`, the feast, the wine) **and** for the Merchant (*devilish trader*, *valued customer*, the chains); translate *Devil* as `Şeytan` either way, don't swap in the other's name.
   - Plague Maiden and short *the Maiden* = `Veba Kadını` (user decision; never `Bakire`).
   - Beast (PoI, the cursed wolf-man at the Romani camp) = `Canavar`; generic *beast / monster* = `canavar`, *creature* = `yaratık`; *wolf-beast* = `kurt canavarı`.
-  - Devouring Swarm = `Yutan Sürü`; swarm = `sürü`; rats = `fareler`; vermin = `haşarat`.
+  - Devouring Swarm = `Yutan Sürü`; swarm = `sürü`; vermin = `haşarat`.
   - Bride of Blood = `Kanın Gelini`; Bride of Iron = `Demirin Gelini`; *the Brides of Blood and Iron* = `Kan ve Demirin Gelinleri` (menu title). *her sisters* = these two and the One Foretold.
   - Buttons *The Righteous / The Humble / The Wise* (which of the three women the One Foretold was) = `Erdemli / Alçakgönüllü / Bilge`. *righteous* elsewhere = `erdemli` (person) / `adil` (judgement).
 - The souls of the Destined: *the Destined (Ones)* = `Kaderi Yazılanlar`; *Destined Soul* = `Kaderi Yazılan ruh`. Their titles (*Hearts, Voices, Heralds* = `Yürekler, Sesler, Haberciler`):
