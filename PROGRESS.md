@@ -26,7 +26,4 @@ Status is rewritten by `python3 -I tool.py status`. **Current run** is the check
 None.
 
 ## Log
-- Done and applied (App Store + Steam): menus, core item names, Nature of the Beast (translated, reviewed, flow pass) (2026-12-07)
-- apply: menu (appstore+steam), items (appstore+steam), nature-of-the-beast (appstore+steam) (2026-12-07 19:05)
-- apply: menu (appstore+steam), items (appstore+steam), nature-of-the-beast (appstore+steam) (2026-12-07 19:08)
-- apply: menu (appstore+steam), items (appstore+steam), nature-of-the-beast (appstore+steam) (2026-12-07 19:35)
+- Done and in the game (Steam): menus, core item names, Nature of the Beast (translated, reviewed, two flow passes) (2026-12-07)

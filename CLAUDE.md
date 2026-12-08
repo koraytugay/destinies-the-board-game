@@ -10,8 +10,6 @@ This is for personal use only: the user wants to play in their native language, 
 
 Credits, legal or marketing text and similar details don't matter; leave them as they are.
 
-**Quality process per scenario:** translate (Opus) → meaning check against the English, ~6 batches per agent (prompt 1) → blind back-translation + compare (prompt 2) → Turkish-only proofread and flow (prompt 3) → story read-through, twice, read-only (prompt 4) → apply. Reviewers report every difference; Claude filters against the rules and the user's decisions. The review prompts are in `review/PROMPTS.md`; all translation rules are in TRANSLATOR.md (meaning first).
-
 ## Fully automated
 The user wants the whole process to run without them (they will play the story, so **no spoilers**). Don't show lines to judge, don't ask for approval, don't stop between steps: translate, review, filter and fix with your own judgment, apply, commit, push. Report briefly at the end, without plot. Interrupt only for what only the user can do: download a scenario, close the game.
 
@@ -57,7 +55,7 @@ Change a term by searching the **English**, never the Turkish (searching the Tur
 - The game data is protobuf without a schema. **Never patch the game files by hand or with new scripts; always use tool.py** (an ad-hoc encoder once broke the conditional entries). Entries are addressed by position (idx), because keys are not unique.
 - Real Turkish letters render fine. Headings and buttons use a small-caps font that drops the dot of `i`; `apply` fixes it for the keys in `SMALLCAPS` (tool.py). If the user shows another heading without dots, add its key there. `FOLD_TR=1` is a fallback only.
 - Only the downloaded data files are edited (`GAMES` in tool.py), never the app bundles. The app gets no updates: don't warn about them.
-- Text that isn't in these tables (labels baked into the app's layout) can't be translated. Credits use the English version's credits.
+- Text that isn't in these tables (labels baked into the app's layout) can't be translated.
 
 ## Keep the repo lean
 Keep the translations (`out/`), what rebuilds them (`original.bin`, `in/`, `tool.py`, `targets.json`) and what guides future work (this file, TRANSLATOR.md, GLOSSARY.md, review/PROMPTS.md). No history in files; git has it. A lesson belongs here only as a rule or a step.
