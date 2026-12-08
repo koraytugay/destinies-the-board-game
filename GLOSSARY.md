@@ -42,6 +42,30 @@ One line per English word that always has the same Turkish: `` - `english` → `
 - `Fortuneteller` → `Falcı`
 - `Plowman` → `Sabancı`
 - `Mayor` → `Başkan`
+- `Martyr` → `Şehit`
+- `One Foretold` → `Kehanetteki`
+- `Doomsayer` → `Tellal`
+- `Blessed Craftsman` → `Kutsanmış Usta`
+- `Merchant of Fates` → `Kader Tüccar`
+- `Plague Maiden` → `Veba Kadını`
+- `Bride of Blood` → `Kanın Gelin`
+- `Bride of Iron` → `Demirin Gelin`
+- `Demon of Hunger` → `Açlık İblis`
+- `Devouring Swarm` → `Yutan Sürü`
+- `Heart of Valor` → `Yiğitlik Yür`
+- `Heart of Obedience` → `İtaat Yür`
+- `Heart of Compassion` → `Merhamet Yür`
+- `Voice of the Holy` → `Kutsalın Ses`
+- `Voice of the Mortal` → `Ölümlünün Ses`
+- `Voice of the Ancient` → `Kadim Olanın Ses`
+- `Herald of Hope` → `Umudun Haberci`
+- `Herald of Despair` → `Umutsuzluğun Haberci`
+- `Herald of Resolve` → `Kararlılığın Haberci`
+- `Cruel One` → `Zalim`
+- `Faithless One` → `İnançsız`
+- `Cowardly One` → `Korkak`
+- `Abaddon` → `Abaddon`
+- `City of Lilies` → `Zambaklar Şehri`
 
 ## Rule text ([tech]…[/tech])
 - Gain X → "Kazan: X" ("[tech]Kazan: [[i:pip_gain]] [[i:pip_pow]].[/tech]", "[tech]Kazan: 1 [[i:exp]].[/tech]")
@@ -130,3 +154,9 @@ One line per English word that always has the same Turkish: `` - `english` → `
   - pyre = `odun yığını`; torch = `meşale`; lamb = `kuzu` (the item is still `Koyun`); wreath = `çelenk` (item `Hasat Çelengi`); knight = `şövalye`.
   - Item names are in `targets/items/out/`; *the Paw* (Corrupted Paw) = `Pençe`. Uppercase classes: *WEAPONS* = `SİLAH`, *SILVER items* = `GÜMÜŞ eşyalar`.
   - Trade stacks: `Falcı'nın / Kutsanmış Usta'nın / Tüccar'ın Ticaret destesi`. Rules: *Adversity Mode* = `Felaket Modu`; *Character Trait Module* = `Karakter Özellikleri modülü`; *Days remaining* = `Kalan gün`; *FINALE* = `FİNAL`; difficulty *Easy / Medium / Hard* = `Kolay / Normal / Zor`.
+- Which Destined soul is which (`poi.*`): noble = Heart of Valor; hunter = Heart of Obedience; witch = Heart of Compassion; nun = Voice of the Holy; soldier = Voice of the Mortal; woodsman = Voice of the Ancient; savior (fought the plague) = Herald of Hope; corruptor (thinks himself cursed) = Herald of Despair; guardian = Herald of Resolve. Player-facing mentions use the title, never a made-up name. *his god* (Voice of the Ancient) = `tanrısı`.
+- Hell = `Cehennem` (*Demon of Hell* = `Cehennem İblisi`, the same Demon of Hunger: translate each as written; *beasts of Hell and Earth* = `Cehennem ve dünya canavarları`); heaven = `cennet`; God = `Tanrı` (*God's Light* = `Tanrı'nın Işığı`, *By God* = `Tanrım`); the Lord = `Rab`; the Abyss = `Uçurum`; the Earth (world) = `dünya`; oblivion = `yokluk`.
+- Compass: north / northeast / west / south = `kuzey / kuzeydoğu / batı / güney`; *the burning spires* and *the circle of stone* are the landmarks the hints use.
+- Setup text: *Standard setup* = `Standart kurulum`, *Character bonus* = `Karakter bonusu`, *Take X as your starting item* = `Başlangıç eşyası olarak X al`.
+- Items used here (from `targets/items/out/`): Hand Mirror = `El Aynası`, Spade = `Kürek`, Alcohol = `Alkol`, Medicine = `İlaç`, Doctor's Mask = `Doktor Maskesi`, Rosary = `Tespih`, Crucifix = `Haç`, Lantern = `Fener`, Flute = `Flüt`, Lyre = `Lir`, Shield = `Kalkan`, Sword = `Kılıç`, Sacred Banner = `Kutsal Sancak`, Skull / Heart / Ashes of Saint = `Aziz Kafatası / Kalbi / Külleri`, Divine Sword = `İlahi Kılıç`, Corrupted Paw = `Lanetli Pençe`. Lowercase *mirror* = `ayna`, *candle* = `mum`, *spade* = `kürek`.
+- Feelings: fear = `korku`; shame = `utanç`; hope = `umut`; solace = `teselli`; innocent(s) = `masum(lar)`; innocence = `masumiyet`; purity = `saflık`.
