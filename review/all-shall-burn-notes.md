@@ -73,3 +73,9 @@ Hiçlik takes suffixes without an apostrophe (`Hiçlikte`, `Hiçlikten`, `Hiçli
 #1631: "Who is she?" (before the Righteous/Humble/Wise buttons) = `Peki, kim o?`.
 #227: "ghostly figures" = `hayalet figürler` (`suret` is on the Avoid list).
 #776: the command "Drown" = `« Boğulun »` (plural, to the swarm).
+#941: "It holds sway over your mortal soul" opens its screen (#1125); "It" named `Tüccar`.
+#118: "As the monster lies dead" = `Yerde ölü yatan canavarın…` (a sentence-initial `Canavar` would read as the Beast); "Only pity." = `Yalnızca acıyorsun.` (`acıma` also reads "don't hurt").
+#271: "She doesn't even notice you taking it" (the claw) = `Pençeyi alman dikkatini bile çekmiyor.`
+#796: "help me with their funeral" = `Cenazelerini kaldırmama yardım eder misin?`
+#1635: "Death brings no release" = `Ölüm onu serbest bırakmıyor.` (`kurtuluş` is kept for redemption).
+#1710: "No innocence. Here. Take this." = `Masumiyet yok. İşte. Al bunu.` ("Here" as handing over).
