@@ -14,7 +14,7 @@ French is never a source. All binary work lives here; translators only write JSO
 
 Per target (targets/<target>/):  in/batch-NNN.json   [{idx,key,en}]  input (never edit)
                                  out/batch-NNN.json  {idx: turkish}     translator output
-                                 game-before-apply.<copy>.bin  game file as it was before the last apply (not in git)
+                                 game-before-apply.bin  game file as it was before the last apply (not in git)
 Entries are addressed by idx (position in the file), not key: keys are not unique.
 No copy of the original is kept: apply only replaces French fields, so it works on an already translated file;
 to revert, re-download the scenario in the game.
@@ -22,18 +22,14 @@ to revert, re-download the scenario in the game.
 import json, os, re, shutil, subprocess, sys, glob
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-GAMES = {  # the user plays only the Steam version
-    'steam': os.path.expanduser('~/Library/Application Support/com.luckyduckgames.destinies.steam/cas/cache/data'),
-}
+GAME = os.path.expanduser('~/Library/Application Support/com.luckyduckgames.destinies.steam/cas/cache/data')  # Steam only
 TARGETS = json.load(open(f'{HERE}/targets.json'))  # name: {title, hash, layout}; listed in work order
 MAX_CHARS, MAX_ENTRIES = 7000, 80
-FOLD = {}  # real Turkish letters render fine in-game (tested 2026-12-06); FOLD_TR=1 converts ı İ ş ğ to i I s g
-if os.environ.get('FOLD_TR') == '1': FOLD = str.maketrans('ıİşŞğĞ', 'iIsSgG')
 PH = re.compile(r'\[\[.*?\]\]|<[^>]*>|\{\d+\}|\[/?[a-zA-Z_]+\]')
 
 def tdir(t): return f'{HERE}/targets/{t}'
-def game_path(t, g='steam'): h = TARGETS[t]['hash']; return f'{GAMES[g]}/{h[:2]}/{h[2:4]}/{h}'
-def installed(t): return [g for g in GAMES if os.path.exists(game_path(t, g))]
+def game_path(t): h = TARGETS[t]['hash']; return f'{GAME}/{h[:2]}/{h[2:4]}/{h}'
+def installed(t): return os.path.exists(game_path(t))
 def started(t): return os.path.isdir(f'{tdir(t)}/in')
 
 # ---- minimal protobuf ----
@@ -129,8 +125,8 @@ def batch_names(t):
 def setup(t):
     if t not in TARGETS: sys.exit(f'unknown target {t}; see targets.json')
     if started(t): sys.exit(f'{t} already set up')
-    if not installed(t): sys.exit(f'{t}: not downloaded in any game copy')
-    blob = open(game_path(t, installed(t)[0]), 'rb').read()
+    if not installed(t): sys.exit(f'{t}: not downloaded in the game')
+    blob = open(game_path(t), 'rb').read()
     ents, rebuild = entries(blob, TARGETS[t]['layout'])
     assert rebuild([v for f, w, v in ents]) == blob, 'round trip not byte-identical'
     todo = []
@@ -228,7 +224,7 @@ def build(t, orig):
     tr = {}
     for n in batch_names(t):
         if not check(t, n, quiet=True): tr.update({int(k): v for k, v in json.load(open(f'{tdir(t)}/out/{n}')).items()})
-    tr = {i: dotted((langs(ents[i][2]) or [None])[0], s.translate(FOLD)) for i, s in tr.items()}
+    tr = {i: dotted((langs(ents[i][2]) or [None])[0], s) for i, s in tr.items()}
     vals = [set_fr(v, tr[i]) if i in tr else v for i, (f, w, v) in enumerate(ents)]
     new = rebuild(vals)
     # verify: same entry tags, untouched entries identical, only fr changed in touched ones
@@ -342,7 +338,7 @@ def lint(t):
 def discover():
     """Add game text files not yet in targets.json (scenarios and item tables of newly downloaded boxes)."""
     known = {c['hash'] for c in TARGETS.values()}; added = []
-    for p in sorted(p for d in GAMES.values() for p in glob.glob(f'{d}/*/*/*')):
+    for p in sorted(glob.glob(f'{GAME}/*/*/*')):
         h = os.path.basename(p)
         if h in known or h in {c['hash'] for c in TARGETS.values()} or os.path.getsize(p) > 20_000_000: continue
         blob = open(p, 'rb').read()
@@ -371,12 +367,11 @@ def apply(args):
         sys.exit('Destinies is running: quit it first. Nothing written.')
     for t in ts:
         if not installed(t): print(f'{t}: not downloaded in the game, skipped'); continue
-        for g in installed(t):
-            old = open(game_path(t, g), 'rb').read(); new = build(t, old)
-            if dry: print(t, g, 'same as game file' if old == new else 'differs from game file'); continue
-            shutil.copy2(game_path(t, g), f'{tdir(t)}/game-before-apply.{g}.bin')
-            open(game_path(t, g), 'wb').write(new)
-            print(t, '->', g)
+        old = open(game_path(t), 'rb').read(); new = build(t, old)
+        if dry: print(t, 'same as game file' if old == new else 'differs from game file'); continue
+        shutil.copy2(game_path(t), f'{tdir(t)}/game-before-apply.bin')
+        open(game_path(t), 'wb').write(new)
+        print(t, '-> game')
     if dry: return
     print('written into game')
 
