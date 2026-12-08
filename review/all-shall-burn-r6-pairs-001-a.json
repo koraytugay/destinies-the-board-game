@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 1492,
+  "label": "polish",
+  "category": "phrase",
+  "en": "Foolishly, you persist. Why? It is not yet your time. Where he goes, blood is spilled, not only from the guilty.\n\n[[s:gain.innocentblood]]",
+  "old": "Aptalca da olsa vazgeçmiyorsun. Neden? Henüz senin vaktin gelmedi. O'nun gittiği yerde kan dökülür, yalnızca suçluların kanı değil.\n\n[[s:gain.innocentblood]]",
+  "new": "Aptalca, vazgeçmiyorsun. Neden? Henüz senin vaktin gelmedi. O'nun gittiği yerde kan dökülür, yalnızca suçluların kanı değil.\n\n[[s:gain.innocentblood]]",
+  "why": "\"da olsa\" adds a concession (even if foolish); English says you persist foolishly"
+ },
+ {
+  "idx": 1614,
+  "label": "polish",
+  "category": "phrase",
+  "en": "Foolishly, you persist. Why? It is not your time yet.\n\n[[s:lose.dice.1]]",
+  "old": "Aptalca da olsa vazgeçmiyorsun. Neden? Henüz senin vaktin gelmedi.\n\n[[s:lose.dice.1]]",
+  "new": "Aptalca, vazgeçmiyorsun. Neden? Henüz senin vaktin gelmedi.\n\n[[s:lose.dice.1]]",
+  "why": "\"da olsa\" adds a concession (even if foolish); English says you persist foolishly"
+ }
+]
