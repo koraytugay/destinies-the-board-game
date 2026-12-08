@@ -26,7 +26,7 @@ Status is rewritten by `python3 -I tool.py status`. **Current run** is the check
 all-shall-burn
 - [x] 1 setup (20 batches)
 - [ ] 2 scan and ask (names settled; questions not yet listed)
-- [ ] 3 taste check (batch-016 translated, partly judged)
+- [ ] 3 taste check (batches 016, 017 reviewed until clean; user judging 017, next #609)
 - [ ] 4 translate
 - [ ] 5 proofread
 - [ ] 6 meaning
