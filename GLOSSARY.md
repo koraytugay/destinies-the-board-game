@@ -115,7 +115,7 @@ One line per English word that always has the same Turkish: `` - `english` → `
 - Things: kadeh (chalice), tabernakül, aygır / Aygır (stallion), ilmik (noose), yuva (nest), karga (crow), tören (ceremony), ayin (rite), şan şeref (glory), yol tabelası (signpost).
 
 ## All Shall Burn (Her Şey Yanacak)
-*All shall burn.* = `Her şey yanacak.`
+*All shall burn.* = `Her şey yanacak.` The button *Burn.* = `Yan.` (you burn; user decision)
 - Player characters (who the player is; `Player.Name` / `AlternativeName`):
   - The Cruel / the Cruel One = `Zalim` (also as address: « Zalim »). Alternative name The Wicked = `Kötü Kalpli`.
   - The Faithless / the Faithless One = `İnançsız` (faith = `inanç`). Alternative name The Profane = `Dinsiz`.

@@ -1,6 +1,6 @@
 # All Shall Burn: progress
 
-- [ ] 1 setup and names (setup done; names already in GLOSSARY.md: scan for gaps, then name questions)
+- [x] 1 setup and names (scan filled gaps; 1 question: Burn. = Yan.)
 - [ ] 2 draft and lint
 - [ ] 3 round 1: side-by-side
 - [ ] 4 round 2: Turkish only
