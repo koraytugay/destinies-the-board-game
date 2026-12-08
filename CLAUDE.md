@@ -17,6 +17,8 @@ Credits, legal or marketing text and similar details don't matter; leave them as
 - **Don't push to translate.** When the user is working on the process, answer that; don't end replies by offering to start or continue a translation.
 - **Quality over usage:** take as many 5-hour windows as a scenario needs. Never drop a review to save usage.
 - A new word choice also updates finished scenarios.
+- After the run, the user does their own full review of the scenario; what they find becomes rules.
+- **After the go-ahead, run to the end** without stopping.
 
 ## Start here
 Run `python3 -I tool.py status` and read `PROGRESS.md`. If the user says "continue" and **Current run** has unticked steps, go on from the first one. Otherwise do what the user asks.
@@ -26,7 +28,11 @@ The user plays **only the Steam version**: ignore the App Store copy.
 **Done and in the game:** menus, core item names, Nature of the Beast (the user plays it and is happy with it). **The user names each next scenario.**
 
 ## Translating a scenario
-Copy these steps into PROGRESS.md → **Current run** as a checklist. Tick each step (for a review, note each chunk) and **commit and push after every step and every review chunk**: the user may run out of usage at any time, and `changes` compares with the last commit.
+Copy these steps into PROGRESS.md → **Current run** as a checklist.
+
+**Never lose progress: usage can run out in the middle of anything.** Commit and push after every small unit: each translated batch (the translator does this), each answer from the user, each review file as soon as an agent returns, each chunk of fixes. Tick the checklist in the same commit, per chunk. Everything needed to resume lives in the repo, never only in the scratchpad or in chat.
+
+**Resuming:** run `git status`, `tool.py status` and read **Current run**. Uncommitted `out/` changes are unchecked work: verify them (below) and commit. A `review/<target>-*.json` still present is a review not yet applied; delete it in the same commit that applies it.
 
 1. **Downloaded?** Ask the user to open or download the scenario in the Steam version, then close the game. If `targets.json` doesn't list it: `python3 -I tool.py discover`.
 2. **Setup:** `python3 -I tool.py setup <target>`. For an expansion's first scenario, also set up and translate its `items-…` target first (one agent).
@@ -38,7 +44,7 @@ Copy these steps into PROGRESS.md → **Current run** as a checklist. Tick each 
 8. **Meaning** against the English (prompt 2), all chunks.
 9. **Blind back-translation + compare** (prompt 3), all chunks. It finds much that other passes miss; never skip it.
 10. **Story read-through** (prompt 4): Opus, apply its fixes, then Sonnet.
-11. **Finish:** `lint` and settle every warning, then `apply`. Delete the review files, collapse this run to one log line, update **Done** above, commit, push.
+11. **Finish:** `lint` and settle every warning, then `apply`. Delete what is left in `review/` for the target, collapse this run to one log line, update **Done** above, commit, push.
 
 **One round of reviews, each followed by a changed-line check** (below). A second full sweep mostly repeats itself or undoes decisions. Repeat prompt 2 only on chunks where it or prompt 3 found a major error.
 

@@ -18,6 +18,7 @@ You only translate. Never edit `targets/*/in/`, `targets/*/original.bin`, `tool.
 2. Read the input file and write the output file. Use the Write tool to write the whole JSON at once.
 3. Run `python3 -I tool.py check <target> <batch-file>`. Fix the output until it says OK.
 4. Append one line to the end of PROGRESS.md: `- <target>/<batch-file> done (<n> entries) <date '+%Y-%m-%d %H:%M'>`. Use the real time.
+5. Save it at once: `git add targets/<target>/out PROGRESS.md GLOSSARY.md && git commit -m "<target>: <batch-file>" && git push`. The user's usage can run out at any moment.
 
 If you are asked to fix existing lines rather than translate a batch, follow CLAUDE.md → **Every change, before committing**: after your edits, run `python3 -I tool.py changes <target>` and reread every changed text on its full screen against the English.
 
