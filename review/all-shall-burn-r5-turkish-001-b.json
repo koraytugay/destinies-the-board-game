@@ -1,0 +1,38 @@
+[
+ {
+  "idx": 1585,
+  "label": "polish",
+  "category": "word",
+  "en": "A sliver of newfound faith helps to hold the world together, if only a little.",
+  "old": "Yeni filizlenen inancın küçük bir kırıntısı, azıcık da olsa, dünyayı bir arada tutmaya yardım ediyor.\n\n[[s:solo.extratime.2]]",
+  "new": "Yeni bulunan inancın küçük bir kırıntısı, azıcık da olsa, dünyayı bir arada tutmaya yardım ediyor.\n\n[[s:solo.extratime.2]]",
+  "why": "`filizlenen` (sprouting) beside `kırıntı` (crumb) mixes two images; `newfound` is `yeni bulunan`."
+ },
+ {
+  "idx": 1473,
+  "label": "polish",
+  "category": "word",
+  "en": "She has gathered many trinkets she's willing to part with.",
+  "old": "Falcı, elden çıkarmaya razı olduğu pek çok ıvır zıvır biriktirmiş.\n\n[info]Falcı'nın Ticaret destesini kullan.[/info]",
+  "new": "Falcı, elden çıkarmaya razı olduğu pek çok ufak tefek eşya biriktirmiş.\n\n[info]Falcı'nın Ticaret destesini kullan.[/info]",
+  "why": "`ıvır zıvır` = junk, adds contempt the English lacks (trinkets are small valued objects)."
+ },
+ {
+  "idx": 1184,
+  "label": "polish",
+  "category": "word",
+  "en": "A light in the darkness. A fire to burn away damnation.",
+  "old": "[[cs:ask.who]]\n« Karanlıkta bir ışık. Lanetlenmişliği yakıp yok edecek bir ateş. »",
+  "new": "[[cs:ask.who]]\n« Karanlıkta bir ışık. Laneti yakıp yok edecek bir ateş. »",
+  "why": "`Lanetlenmişliği` is a heavy abstract coinage; `laneti` reads at once."
+ },
+ {
+  "idx": 1300,
+  "label": "question",
+  "category": "consistency",
+  "en": "There's one speaking the Voice of the Ancient in the woods north of the circle of stone.",
+  "old": "[[cs:ask.who]]\n« Taş Çemberi'nin kuzeyindeki ormanda, Kadim Olanın Sesi'yle konuşan biri var. »",
+  "new": "[[cs:ask.who]]\n« Taş Çemberi'nin kuzeyindeki ormanda, Kadim Olanın Sesi denen biri var. »",
+  "why": "Sibling lines (#1295 Kutsalın Sesi, #1291, #1298) say `denen biri`; here `-yle konuşan` could read as someone talking in the ancient's voice. The English is odd; pick follows the siblings."
+ }
+]

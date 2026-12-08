@@ -1,0 +1,47 @@
+[
+ {
+  "idx": 585,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "Learn about the End of Days.",
+  "old": "Kıyamet Günleri hakkında bilgi edin.",
+  "new": "Kıyamet Günleri hakkında bilgi al.",
+  "why": "'bilgi edin' is the plural/formal imperative; the game addresses the player as sen, all other buttons use the singular imperative."
+ },
+ {
+  "idx": 1632,
+  "label": "mistake",
+  "category": "dropped",
+  "en": "You approach her through the flames as she laughs. Memories return. Her valiant efforts, the battle you feared, her doubts in your ability… She must have been desperate to even accept your loyalty back then. How did the battle end? You can't remember. Why can't you remember?",
+  "old": "Sen alevlerin arasından ona yaklaşırken o gülüyor. Anılar geri dönüyor. Onun yiğitçe çabaları, senin korktuğun savaş, onun senin yeteneğine duyduğu şüpheler… O zamanlar senin sadakatini kabul edecek kadar çaresiz kalmış olmalı. Savaş nasıl bitti? Hatırlayamıyorsun. Neden hatırlayamıyorsun?",
+  "new": "Sen alevlerin arasından ona yaklaşırken o gülüyor. Anılar geri dönüyor. Onun yiğitçe çabaları, senin korktuğun savaş, onun senin yeteneğine duyduğu şüpheler… O zamanlar senin sadakatini bile kabul edecek kadar çaresiz kalmış olmalı. Savaş nasıl bitti? Hatırlayamıyorsun. Neden hatırlayamıyorsun?",
+  "why": "English 'to even accept your loyalty': the 'even' (she was so desperate she took even your loyalty) is dropped; 'bile' restores it."
+ },
+ {
+  "idx": 399,
+  "label": "polish",
+  "category": "phrase",
+  "en": "Convince him you've changed your ways!",
+  "old": "Artık değiştin; onu buna ikna et!",
+  "new": "Değiştiğine onu ikna et!",
+  "why": "'Artık değiştin; onu buna ikna et!' is built like two English clauses with a stranded 'buna' and an added 'artık'; 'Değiştiğine onu ikna et!' is the natural single-clause button."
+ },
+ {
+  "idx": 986,
+  "label": "polish",
+  "category": "word",
+  "en": "The Angel's light shines in contrast to the dark world.",
+  "old": "Melek'in ışığı, karanlık dünyaya inat parlıyor.",
+  "new": "Melek'in ışığı, karanlık dünyayla tezat oluşturarak parlıyor.",
+  "why": "'inat' means in defiance of; the English says only 'in contrast to', so 'inat' adds an attitude."
+ },
+ {
+  "idx": 963,
+  "label": "polish",
+  "category": "grammar",
+  "en": "A ghostly hunter stalks some invisible prey.",
+  "old": "Hayalet bir avcı, görünmez bir avın sinsice peşine düşmüş.",
+  "new": "Hayalet bir avcı, görünmez bir avın peşinde sinsice dolaşıyor.",
+  "why": "'peşine düşmüş' is a -miş perfect in a present-tense description screen where every neighbour uses the present; reads as a tense slip."
+ }
+]
