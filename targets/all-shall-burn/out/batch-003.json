@@ -44,7 +44,7 @@
  "1473": "Falcı, elden çıkarmaya razı olduğu pek çok ufak tefek eşya biriktirmiş.\n\n[info]Falcı'nın Ticaret destesini kullan.[/info]",
  "1499": "Ölümlünün Sesi gitti; sonunda öbür tarafa geçti.\n\n[[s:progress.feedback.souls]]",
  "1501": "Seni yargılarcasına süzüyor. « Henüz değil. Günahların hâlâ sana hükmediyor. »\n\n[[s:gain.dice.1]]",
- "1492": "Aptalca da olsa vazgeçmiyorsun. Neden? Henüz senin vaktin gelmedi. O'nun gittiği yerde kan dökülür, yalnızca suçluların kanı değil.\n\n[[s:gain.innocentblood]]",
+ "1492": "Aptalca bir inatla vazgeçmiyorsun. Neden? Henüz senin vaktin gelmedi. O'nun gittiği yerde kan dökülür, yalnızca suçluların kanı değil.\n\n[[s:gain.innocentblood]]",
  "1495": "Melek bir çığlık atıp karanlığın içinde kayboluyor. Araya girmesi gözden kaçmadı.",
  "1505": "Sürü artık yok; kalbi sökülüp alındı.",
  "1520": "Adakların arasından biraz meyve ve tahıl alıyorsun. Ruh fark etmiyor, ama yine de suçluluk duyuyorsun. Ormanda bir şey uluyor.\n\n[[s:gain.food]]\n[[s:lose.dice.1]]"
