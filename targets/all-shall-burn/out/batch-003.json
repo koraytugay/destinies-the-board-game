@@ -16,7 +16,7 @@
  "1417": "[[s:finale.FA.judgments.4.walk.fail]] [[s:finale.FA.judgments.4.walk.flames]] [[s:finale.FA.judgments.4.walk.win.followup]]\n[[s:finale.FA.judgments.4.blood]]\n\n[tech]Bütün [[i:coin]] paralarını at.\nBütün GÜMÜŞ eşyalarını at.[/tech]\n[[s:lose.power.1]]",
  "1358": "[[s:finale.CR.monsters.3.giveup.win]] [[s:finale.CR.monsters.3.drop]]\n\n[[s:gain.dice.1]]\n[tech]Bütün SİLAH eşyalarını at.[/tech]",
  "1359": "[[s:finale.CR.monsters.3.giveup.fail]] [[s:finale.CR.monsters.3.drop]]\n\n[tech]Bütün SİLAH eşyalarını at.[/tech]",
- "1430": "[[cs:finale.FA.Souls.1.BoB]] Ona doğru attığın her adım acı, her saniye bir sonsuzluk. Ama iradeni çelikleştirip ilerlemeye devam ediyorsun.\n[[cs:finale.FA.Souls.1.which]]\n\n[[s:lose.intelligence.1]]",
+ "1430": "[[cs:finale.FA.Souls.1.BoB]] Ona doğru attığın her adım acı, her saniye bir sonsuzluk. Ama dişini sıkıp ilerlemeye devam ediyorsun.\n[[cs:finale.FA.Souls.1.which]]\n\n[[s:lose.intelligence.1]]",
  "1418": "[[cs:finale.FA.Souls.1.BoI]] Hâlâ onun etrafındaki karanlıkta görünmez kılıçlar dans ediyormuş gibi geliyor. Aralarından geçmeye çalışıyorsun, ama bu yavaş yürüyüş bir sonsuzluk kadar uzun geliyor.\n[[cs:finale.FA.Souls.1.which]]\n\n[[s:lose.dexterity.1]]",
  "1426": "[[cs:finale.FA.Souls.1.Herald]] Ona yaklaşmak ruhunu yakıyor. Yeterince sınanmadın mı? Her adım bir sonsuzluk sürüyor. [[cs:finale.FA.Souls.1.which]]\n\n[[s:lose.power.1]]",
  "1432": "Falcı'nın Ticaret destesini şunlarla hazırla:\n\n[[itm:Medicine]]\n[[itm:Alcohol]]\n[[itm:DoctorsMask]] × 2\n[[itm:Flail]]",
@@ -44,7 +44,7 @@
  "1473": "Falcı, elden çıkarmaya razı olduğu pek çok ıvır zıvır biriktirmiş.\n\n[info]Falcı'nın Ticaret destesini kullan.[/info]",
  "1499": "Ölümlünün Sesi gitti; sonunda öbür tarafa geçti.\n\n[[s:progress.feedback.souls]]",
  "1501": "Seni yargılarcasına süzüyor. « Henüz değil. Günahların hâlâ sana hükmediyor. »\n\n[[s:gain.dice.1]]",
- "1492": "Aptalca bir inatla vazgeçmiyorsun. Neden? Henüz senin vaktin gelmedi. O'nun gittiği yerde kan dökülür, yalnızca suçluların kanı değil.\n\n[[s:gain.innocentblood]]",
+ "1492": "Aptalca da olsa vazgeçmiyorsun. Neden? Henüz senin vaktin gelmedi. O'nun gittiği yerde kan dökülür, yalnızca suçluların kanı değil.\n\n[[s:gain.innocentblood]]",
  "1495": "Melek bir çığlık atıp karanlığın içinde kayboluyor. Araya girmesi gözden kaçmadı.",
  "1505": "Sürü artık yok; kalbi sökülüp alındı.",
  "1520": "Adakların arasından biraz meyve ve tahıl alıyorsun. Ruh fark etmiyor, ama yine de suçluluk duyuyorsun. Ormanda bir şey uluyor.\n\n[[s:gain.food]]\n[[s:lose.dice.1]]"

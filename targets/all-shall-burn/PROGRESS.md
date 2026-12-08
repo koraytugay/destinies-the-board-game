@@ -2,7 +2,7 @@
 
 - [x] 1 setup and names (scan filled gaps; 1 question: Burn. = Yan.)
 - [x] 2 draft and lint (20/20 batches, lint clean)
-- [ ] 3 round 1: side-by-side (4 chunks: 001, 006, 011, 016)
+- [x] 3 round 1: side-by-side: 7 mistakes, 27 polish taken, 8 rejected; change check found 1 slip in a fix (fixed)
 - [ ] 4 round 2: Turkish only
 - [ ] 5 questions
 - [ ] 6 apply the answers
