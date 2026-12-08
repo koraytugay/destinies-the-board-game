@@ -10,3 +10,4 @@
 #226: senin kanını kept (reviewers split; bar: when in doubt, don't change)
 #1297: senin kanını kept (as #226)
 #379: her günkü is correct Turkish; reads fine
+#821: user's wording (Kadının kaderi yeniden yazılırken, alev alev yanıyorlar.)
