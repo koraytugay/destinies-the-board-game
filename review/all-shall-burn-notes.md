@@ -40,3 +40,6 @@
 Hiçlik takes suffixes without an apostrophe (`Hiçlikte`, `Hiçlikten`, `Hiçliğe`), as in earlier batches.
 #700, #1017: "your subjects" = `halkın` (`tebaa` is on the Avoid list).
 #730, #1648: "your blades meet again" (yours and the creature's) = `kılıçlarınız yeniden buluşuyor`.
+#791: "right before meeting… Her." (capital, the One Foretold) = `Hemen ardından karşılaştığın… O'nu.`
+#177, #605, #862: "Her form fades" = `Silueti silikleşiyor` (not `soluyor`, which also reads "pants").
+#431, #298: "And so you burn…" = `Ve böylece yanıyorsun. Alevler bedenini kavuruyor…` ; "No fear / cruelty remains" = `Geriye hiç korku / zalimlik kalmıyor`.
