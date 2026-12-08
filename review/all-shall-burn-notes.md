@@ -59,3 +59,8 @@ Hiçlik takes suffixes without an apostrophe (`Hiçlikte`, `Hiçlikten`, `Hiçli
 #999: "what a man turned to a beast began" = `canavara dönüşmüş bir adamın başlattığını`.
 #157: "crosier" = `piskopos asası`.
 #775: "broken and weeping" = `yıkılmış hâldesin, ağlıyorsun` (`paramparça` reads as in pieces).
+#662: "I thought myself his herald" (Bride of Iron) read as Abaddon = `O'nun habercisi`.
+#601: "her retinue of damned souls" = `Yanındaki lanetli ruhlar` (`maiyet` is on the Avoid list); "cut me down" = `canımı al`.
+#794, #1649, #738 + #709 "Not anymore.": `Belki bir zamanlar … -dı.` / `Bir zamanlar … aranırdı.` + `Artık değil.`
+#1666, #683: the Demon's broken speech kept fragmentary: `kan-ruh-can`, `Kafiye, alındı!`.
+#1675: "Its prisoners" = `İblis'in tutsakları` (bare `Tutsakların` would read as yours).
