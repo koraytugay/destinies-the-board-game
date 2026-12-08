@@ -69,3 +69,7 @@ Hiçlik takes suffixes without an apostrophe (`Hiçlikte`, `Hiçlikten`, `Hiçli
 #609: "The wall of…" (name forgotten) = `Bunlar, şeyin surları…`.
 #1692, #615: the Maiden's / holy "aura" = `aura`.
 #1: "your gift" = `getirdiğin armağan` (bare `armağanına` after `Eli` reads as hers).
+#263: "Two were cursed to harrow and to cull" = `kasıp kavurmak ve can biçmekle`; "cut down" = `kılıçtan geçirilmek`.
+#1631: "Who is she?" (before the Righteous/Humble/Wise buttons) = `Peki, kim o?`.
+#227: "ghostly figures" = `hayalet figürler` (`suret` is on the Avoid list).
+#776: the command "Drown" = `« Boğulun »` (plural, to the swarm).
