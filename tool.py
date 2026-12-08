@@ -2,7 +2,7 @@
 """Destinies EN->TR translation tool. The Turkish is written into the French slot (the game has no Turkish);
 French is never a source. All binary work lives here; translators only write JSON.
 
-  python3 -I tool.py status                 # every target: batches done/total, next batch (refreshes PROGRESS.md)
+  python3 -I tool.py status                 # every target: batches done/total, next batch
   python3 -I tool.py discover               # add newly downloaded scenarios/item tables to targets.json
   python3 -I tool.py setup <target>         # start a target listed in targets.json: build batches from the game file
   python3 -I tool.py check <target> <batch> # validate one out/ batch against its input
@@ -219,10 +219,7 @@ def status():
         left = [n for n in names if n not in done]
         if left and nxt is None: nxt = f'{t} {left[0]}'
     lines.append(f'- **Next batch:** {nxt or "none: every started target is fully translated (apply, or setup the next target)"}')
-    block = '\n'.join(lines); print(block)
-    p = f'{HERE}/PROGRESS.md'
-    txt = open(p).read()
-    open(p, 'w').write(re.sub(r'<!--status-->.*?<!--/status-->', f'<!--status-->\n{block}\n<!--/status-->', txt, flags=re.S))
+    print('\n'.join(lines))
 
 def build(t, orig):
     """The game file `orig` (untouched or already translated) with out/ written into its French fields."""
