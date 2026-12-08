@@ -1,0 +1,162 @@
+[
+ {
+  "idx": 110,
+  "key": "finale.FA.Souls.4.future.win",
+  "en": "She accepts the praise with no false modesty. Truly, who sacrificed more than she did? As she accepts her fate, her form fades."
+ },
+ {
+  "idx": 633,
+  "key": "finale.FA.Souls.4.gift.win",
+  "en": "A faithful blade, a family heirloom. Its story long since intertwined with the fates of the Destined… She's not a warrior, but still, she wields it bravely. Slowly, she fades from existence."
+ },
+ {
+  "idx": 688,
+  "key": "finale.FA.Souls.4.past.win",
+  "en": "There was so much joy; with that she can agree. As she remembers her carefree days, she's at peace with her fate."
+ },
+ {
+  "idx": 48,
+  "key": "finale.FA.Souls.4.shefades",
+  "en": "Her form fades."
+ },
+ {
+  "idx": 998,
+  "key": "finale.FA.Souls.4.struggles",
+  "en": "She struggles to reconcile her old joys and later trials, but as you speak of your own path, she slowly accepts hers."
+ },
+ {
+  "idx": 101,
+  "key": "finale.FA.Souls.5.pray.fail",
+  "en": "Blackness surrounds you. An eternity passes. You are alone, with nothing left. Nothing? No; there's still faith."
+ },
+ {
+  "idx": 244,
+  "key": "finale.FA.Souls.5.pray.win",
+  "en": "What else is left? You pray, with honesty like never before. In the sea of blackness, your soul shines. One, lonely ember."
+ },
+ {
+  "idx": 723,
+  "key": "finale.FA.Souls.5.relic.fail",
+  "en": "You don't have it. Lost, one way or another…"
+ },
+ {
+  "idx": 152,
+  "key": "finale.FA.Souls.5.relic.win",
+  "en": "You still have it, after all this… Despite so many trials, you've held onto it. Some said it was bound to your soul, and in this cold blackness it radiates a comforting warmth. One ember in the sea of black."
+ },
+ {
+  "idx": 243,
+  "key": "finale.FA.Souls.6.candle",
+  "en": "Before you, the candle burns bright, a small flame rising tall, growing until the darkness is gone, and only flames remain. Flames, and you in the middle."
+ },
+ {
+  "idx": 97,
+  "key": "finale.FA.Souls.6.flame",
+  "en": "\"All faith can be renewed,\" you hear. \"Even yours. You've changed, Faithless One. We'll need a new name for you.\""
+ },
+ {
+  "idx": 266,
+  "key": "finale.FA.Souls.6.pray.fail",
+  "en": "You pray, but the words ring hollow. The darkness drowns them out, so you just watch the little flame in silence. An eternity passes."
+ },
+ {
+  "idx": 96,
+  "key": "finale.FA.Souls.6.pray.win",
+  "en": "You pray, with all your newfound faith, and as you do, the flame grows stronger."
+ },
+ {
+  "idx": 511,
+  "key": "finale.FA.Souls.6.wait",
+  "en": "You're uncertain what to do. The flame flickers, but it stubbornly refuses to go out. You look upon it, trusting that destiny, providence, God… something… will keep it… your faith… alive. An eternity passes. The flame still lingers. \"You've kept your faith. You trusted it. Oh, how you've changed.\""
+ },
+ {
+  "idx": 787,
+  "key": "finale.FA.Souls.7.burn",
+  "en": "And so you burn. Flames scorch your body. Cleanse your soul until every impurity is burned away. Nothing but faith remains."
+ },
+ {
+  "idx": 857,
+  "key": "finale.FA.Souls.desc.1.first",
+  "en": "Silhouettes move through the darkness. You recognize the shadows of the Destined, all the poor souls you've helped in this dark time. But there are two more, you realize. You've seen them, both recently, transformed into monsters, and earlier. It feels like years ago, when they were working their miracles. They too were once destined souls. Their echoes require your help moving on."
+ },
+ {
+  "idx": 735,
+  "key": "finale.FA.Souls.desc.1.last",
+  "en": "And again. Both spirits have moved on to the life beyond… But there, at the edge of sight, another one awaits. The echo of the One Foretold, as lost as the others. Is she to be the last soul you'll guide?"
+ },
+ {
+  "idx": 818,
+  "key": "finale.FA.Souls.desc.1.next",
+  "en": "And again you're in the darkness. One spirit still lingers, waiting for you to approach."
+ },
+ {
+  "idx": 821,
+  "key": "finale.FA.Souls.desc.2",
+  "en": "She returns from the riverbank, hauling heavy buckets, like so many times before. The fields are golden, the harvest bountiful. She doesn't have much, but it seems like she will survive the winter again. \"But is this all there is to life?\" she wonders, just as the monotony of her day is disturbed. Soldiers on the march. Leading them, a woman under a sacred banner. Visions. They burn as her destiny is rewritten. Blessed and cursed, great things shall happen."
+ },
+ {
+  "idx": 822,
+  "key": "finale.FA.Souls.desc.3",
+  "en": "She walks through the woods, gathering herbs for her remedies and potions. And just to be alone. She never craved human company. Quiet woods always brought her comfort… But this time is different. A burned patch of trees. An army marching, soldiers shooting her distrustful glances. A woman leading them, her soul burning so bright… The pain of the vision, the dark days of prophecy. Destiny written. Life shattered."
+ },
+ {
+  "idx": 823,
+  "key": "finale.FA.Souls.desc.4",
+  "en": "A great hall, a feast most grand. The knights drink to her health, and she smiles. Oh, what a life she's had, free from worry and sorrow, even in this dreadful time of war. But there she sees this strange woman, her visage somber and disapproving of the merriment, her eyes impossibly bright. Visions rewrite destiny's cards in burning letters. A life lost, exchanged for hardships and trials."
+ },
+ {
+  "idx": 824,
+  "key": "finale.FA.Souls.desc.5",
+  "en": "They are at peace now. Why were they chosen? Why were you? It strikes you now. There's one last Destined soul trapped in the Void, reliving its past… Yours. You look into yourself."
+ },
+ {
+  "idx": 825,
+  "key": "finale.FA.Souls.desc.6",
+  "en": "You float in darkness. An endless sea of black. Before you, a single candle, its flame flickering and weak. \"Faith is like a flame,\" says someone unseen. \"And you have ignited yours. But look how weak it can be. Only a gentle wind away from dying again.\""
+ },
+ {
+  "idx": 826,
+  "key": "finale.FA.Souls.desc.7",
+  "en": "Surrounded by roaring flames, you can see it with full clarity. The Judge stands before you, beautiful and terrible under its cowl. You understand now. Everything has led you to this moment, ever since the sky rained fire. You were without faith… but what else could have driven you to such sacrifices? The flames are closing in, but there's not a single doubt in your heart. So be it. All shall burn."
+ },
+ {
+  "idx": 1105,
+  "key": "finale.FA.judgment.desc.1",
+  "en": "Darkness surrounds you. The sting of venom feels distant now, like an old memory. You call out, but there's no answer. Something is gleaming before you, right within your arm's reach. A mirror? You grab it and look at your reflection, face tarnished by the hardships you've endured. There's a glint of pride in your eyes. The mirror seems impossibly heavy, and yet, too beautiful to put down."
+ },
+ {
+  "idx": 1109,
+  "key": "finale.FA.judgment.desc.2",
+  "en": "The mirror is heavy. Your reflection, captivating. Beautiful. Your mind screams and thrashes against the silver cage of the mirror's frame; you know it traps you, but your will struggles to take control. You stand there, frozen in time. What of the Judge? What of the burning world? These dark thoughts give you a moment of clarity."
+ },
+ {
+  "idx": 1111,
+  "key": "finale.FA.judgment.desc.3",
+  "en": "\"No longer looking only to yourself,\" speaks the voice of the One Foretold, but not as she is now. It is the voice of the woman you met when still dealing in stolen relics. \"You deserve a reward! Isn't it always about the reward?\" Heaps of gold surround you as the darkness parts. Coins, jewels, as far as the eye can see."
+ },
+ {
+  "idx": 1114,
+  "key": "finale.FA.judgment.desc.4",
+  "en": "Heat. The first thing that you feel as you regain your senses. You realize you're in your tower, like back when you first met her, but everything is filled with golden light. Outside, a lake of fire… no. Of molten gold. You're surrounded by the relics and holy items you once stole."
+ },
+ {
+  "idx": 102,
+  "key": "finale.FA.judgment.desc.4.all",
+  "en": "You feel the weight of the gold you've taken."
+ },
+ {
+  "idx": 184,
+  "key": "finale.FA.judgment.desc.4.one",
+  "en": "The coin you've taken is impossibly heavy."
+ },
+ {
+  "idx": 1118,
+  "key": "finale.FA.judgment.desc.5",
+  "en": "You look at your bloodied hands. You've spilled so much blood in your life. Was the cause ever worth it? Or did you exchange lives for riches and stolen trinkets? Blood flows under the touch of iron. Spires topple, raging water consumes the stones as so many lives are taken… You remember. It was then your remorse caught up to you. Or was it only the fear of divine punishment?"
+ },
+ {
+  "idx": 1120,
+  "key": "finale.FA.judgment.desc.6",
+  "en": "The flame is warm and bright, in stark contrast to the surrounding void. You stare into its heart, and it floods your senses. There's nothing but fire around you. But through the flames, the Judge watches you, terrible and beautiful underneath its cowl. You are now free of doubts. Only one thing to do. All shall burn."
+ }
+]

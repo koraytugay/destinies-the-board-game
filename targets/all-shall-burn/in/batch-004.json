@@ -1,0 +1,247 @@
+[
+ {
+  "idx": 1522,
+  "key": "Action.DisplayText.Text_488",
+  "en": "Will the Voice of the Ancient reunite with his god?\nYou are alone at the edge of the wood. Eyes glow in the darkness. You quickly gather what the spirit left behind.\n\n[[s:gain.obsidianknife]]\n[[cs:poi.woodsman.food]]\n[[s:progress.feedback.souls]]"
+ },
+ {
+  "idx": 1528,
+  "key": "Action.DisplayText.Text_489",
+  "en": "Will the Voice of the Ancient reunite with his god? \nYou are alone at the edge of the wood. Eyes glow in the darkness. You quickly gather what the spirit left behind.\n\n[[s:gain.obsidianknife]]\n[[cs:poi.woodsman.food]]\n[[s:progress.feedback.souls]]"
+ },
+ {
+  "idx": 1512,
+  "key": "Action.DisplayText.Text_490",
+  "en": "Will the Voice of the Ancient reunite with his god? \nYou are alone at the edge of the wood. Eyes glow in the darkness. You quickly gather what the spirit left behind.\n\n[[s:gain.obsidianknife]]\n[[cs:poi.woodsman.food]]\n[[s:gain.coin.2]]"
+ },
+ {
+  "idx": 1517,
+  "key": "Action.DisplayText.Text_491",
+  "en": "The Herald of Hope had his own hope restored. He is no longer bound to this world.\n\n[[s:gain.votivecandle]]\n[[s:progress.feedback.souls]]"
+ },
+ {
+  "idx": 1518,
+  "key": "Action.DisplayText.Text_492",
+  "en": "The Herald of Hope had his own hope restored. He is no longer bound to this world.\n\n[[s:gain.votivecandle]]\n[[s:progress.feedback.souls]]"
+ },
+ {
+  "idx": 1524,
+  "key": "Action.DisplayText.Text_493",
+  "en": "The Herald of Hope had his own hope restored. He is no longer bound to this world.\n\n[[s:gain.votivecandle]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1529,
+  "key": "Action.DisplayText.Text_494",
+  "en": "Even for the Herald of Despair, there's salvation. Even in you, there's good.\n\n[[s:progress.feedback.souls]]"
+ },
+ {
+  "idx": 1532,
+  "key": "Action.DisplayText.Text_495",
+  "en": "Even for the Herald of Despair, there's salvation. And for you?\n\n[[s:progress.feedback.souls]]"
+ },
+ {
+  "idx": 1537,
+  "key": "Action.DisplayText.Text_496",
+  "en": "Even for the Herald of Despair, there's salvation.\n\n[[s:progress.feedback.souls]]\n[[s:gain.exp.1]]\n[[s:gain.coin.1]]"
+ },
+ {
+  "idx": 1541,
+  "key": "Action.DisplayText.Text_497",
+  "en": "His task finally over, the Herald of Resolve can rest.\n\n[[s:progress.feedback.souls]]\n[[s:gain.chainmail]]"
+ },
+ {
+  "idx": 1545,
+  "key": "Action.DisplayText.Text_498",
+  "en": "His task finally over, the Herald of Resolve can rest.\n\n[[s:progress.feedback.souls]]\n[[s:gain.chainmail]]"
+ },
+ {
+  "idx": 1548,
+  "key": "Action.DisplayText.Text_499",
+  "en": "His task finally over, the Herald of Resolve can rest.\n\n[[s:gain.chainmail]]\n[[s:gain.coin.1]]"
+ },
+ {
+  "idx": 1433,
+  "key": "Action.DisplayText.Text_500",
+  "en": "[[s:poi.joan.trial.win]]\n\n[info]It burns.[/info]\n\n[[s:lose.power.2]]\n[[s:lose.intelligence.1]]\n[[s:lose.dexterity.1]]"
+ },
+ {
+  "idx": 1440,
+  "key": "Action.DisplayText.Text_501",
+  "en": "\"It is made of curses, darkness and blood,\" she warns you. \"Of the flesh damned, and the flesh innocent. By taking it, you will give of yourself.\""
+ },
+ {
+  "idx": 1443,
+  "key": "Action.DisplayText.Text_502",
+  "en": "You take the cursed thing, and you can clearly feel just how… vile it is. \"The Void calls out to it,\" says the Fortuneteller. \"Perhaps it would be best if the Void consumed it.\"\n\n[[s:gain.corruptedpaw]]\n[[s:lose.dice.1]]\n[[s:lose.intelligence.1]]"
+ },
+ {
+  "idx": 1445,
+  "key": "Action.DisplayText.Text_503",
+  "en": "\"Maybe it is for the best,\" she says.\n\n[[s:gain.dice.all]]"
+ },
+ {
+  "idx": 1449,
+  "key": "Action.DisplayText.Text_504",
+  "en": "\"The souls of the Destined! Once chosen to take part in the events that brought us here, now wandering, waiting to be set free! Heralds, Voices, Hearts, they have many names, but each one of them wants something. Listen to them, and the answers will come.\"\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1453,
+  "key": "Action.DisplayText.Text_505",
+  "en": "\"Many hellish beasts have revealed themselves. Eager to torment the innocent. Beware, not all of them are mere mindless monsters! Some may only be defeated by guile. Others still, by means more esoteric.\"\n\n[[s:gain.dexterity.1]]"
+ },
+ {
+  "idx": 1456,
+  "key": "Action.DisplayText.Text_506",
+  "en": "\"We've been blessed by the presence of the three judges. Before you're judged by…\" She shudders. \"…Him, you must pass through them. But beware; you will be forced to give much of yourself! Do not undertake the trials lightly!\"\n\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 1459,
+  "key": "Action.DisplayText.Text_507",
+  "en": "The Blessed Craftsman's workshop reappears elsewhere. His work is never done."
+ },
+ {
+  "idx": 1464,
+  "key": "Action.DisplayText.Text_508",
+  "en": "The Blessed Craftsman's workshop reappears elsewhere. His work is never done."
+ },
+ {
+  "idx": 1468,
+  "key": "Action.DisplayText.Text_509",
+  "en": "You step into the apocalyptic hellscape. Lost souls and monsters wander the land. The wind smells of sulfur and sears the skin. You breathe in the stench of death.\n\n[[s:lose.dexterity.1]]\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 1451,
+  "key": "Action.DisplayText.Text_510",
+  "en": "A terrible gale tears at you as you walk toward the sea. There she is, the Bride of Iron walking the fiery shore. The water is dark.\n\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 1454,
+  "key": "Action.DisplayText.Text_511",
+  "en": "Debris litters the ground. The sea was not kind in the days following the rain of fire. Many tried to escape to other lands, only to end up crushed against the rocks. Are there any other lands left, anyway?\n\n[[s:gain.coin.2]]\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 1457,
+  "key": "Action.DisplayText.Text_512",
+  "en": "No, this is not it. Nothing else carries so much darkness inside.\n\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 1461,
+  "key": "Action.DisplayText.Text_513",
+  "en": "A fruit of rituals most foul, twisted beyond measure. What mind devised it? What punishment did it beget? No matter. You cast the accursed item into the darkness and feel as if the world has been rid of a terrible darkness.\nThe Paw is no more, lost in the darkest Void where it belongs.\n\n[tech]Gain 3 [[i:exp]].[/tech]\n[[s:gain.coin.2]]\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1503,
+  "key": "Action.DisplayText.Text_533",
+  "en": "Trembling, you walk into the Void. For a moment, a flame flickers in the dark, but in a flash, it's gone. Nothing but endless Void surrounds you. What does it mean?\n\n[[s:lose.power.1]]\n[[s:lose.intelligence.1]]\n[[s:lose.dexterity.1]]"
+ },
+ {
+  "idx": 1511,
+  "key": "Action.DisplayText.Text_535",
+  "en": "[[s:finale.CO.judgment.3.fail]] But not anymore. [[s:finale.CO.judgment.3.nowyouare]]\n\n[[s:lose.intelligence.1]]"
+ },
+ {
+  "idx": 1540,
+  "key": "Action.DisplayText.Text_552",
+  "en": "[[s:finale.CO.judgment.1.martyr]] Burdened with shame, you take an eternity to approach him."
+ },
+ {
+  "idx": 1546,
+  "key": "Action.DisplayText.Text_554",
+  "en": "[[s:finale.CO.judgment.1.sacrifice]] Burdened with shame, you take an eternity to approach her."
+ },
+ {
+  "idx": 1553,
+  "key": "Action.DisplayText.Text_556",
+  "en": "[[s:finale.CO.judgment.1.foretold]] Burdened with shame, you take an eternity to approach her."
+ },
+ {
+  "idx": 1580,
+  "key": "Action.DisplayText.Text_567",
+  "en": "[[s:finale.CO.judgment.3.fail]] But not anymore! [[s:finale.CO.judgment.3.nowyouare]]\n\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 1576,
+  "key": "Action.DisplayText.Text_571",
+  "en": "A measure of peace. Reality holds together a little bit stronger.\n\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 1582,
+  "key": "Action.DisplayText.Text_572",
+  "en": "A fear conquered. Reality reknits itself, if only a little.\n\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 1585,
+  "key": "Action.DisplayText.Text_573",
+  "en": "A sliver of newfound faith helps to hold the world together, if only a little.\n\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 1591,
+  "key": "Action.DisplayText.Text_574",
+  "en": "A sliver of compassion in the dying world. The fires weaken a little.\n\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 1594,
+  "key": "Action.DisplayText.Text_575",
+  "en": "The world grows a little safer. A measure of hope is restored.\n\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 1595,
+  "key": "Action.DisplayText.Text_576",
+  "en": "Heaven is given its due. The fires fade, if only slightly.\n\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 1614,
+  "key": "Action.DisplayText.Text_589",
+  "en": "Foolishly, you persist. Why? It is not your time yet.\n\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 1620,
+  "key": "Action.DisplayText.Text_599",
+  "en": "\"End my torment,\" she says. \"Fulfill your destiny.\""
+ },
+ {
+  "idx": 1533,
+  "key": "Action.DisplayText.Text_600",
+  "en": "\"I am the one you seek,\" she says. \"End my torment, and let your destiny unfold.\""
+ },
+ {
+  "idx": 1535,
+  "key": "Action.DisplayText.Text_601",
+  "en": "\"It is my judgement you seek,\" she says, her tone full of pity. \"Are you ready for this sacrifice?\""
+ },
+ {
+  "idx": 1538,
+  "key": "Action.DisplayText.Text_602",
+  "en": "\"All shall burn in the end,\" she responds. \"But first, you must pass my trial.\""
+ },
+ {
+  "idx": 1543,
+  "key": "Action.DisplayText.Text_603",
+  "en": "\"You must pass through our judgement to fulfill your destiny,\" speaks the Martyr, with an ever-shifting voice. \"Are you ready for the pain?\""
+ },
+ {
+  "idx": 1547,
+  "key": "Action.DisplayText.Text_604",
+  "en": "She touches the white fabric, leaving burned marks with her fingers. \"I remember it. It's yours now, bound to your soul. Put it to good use.\""
+ },
+ {
+  "idx": 1555,
+  "key": "Action.DisplayText.Text_606",
+  "en": "[[cs:ask.who]]\n\"Just a small ember of faith… Be wary; it might not be enough!\""
+ },
+ {
+  "idx": 1560,
+  "key": "Action.DisplayText.Text_607",
+  "en": "\"No. Only a powerful holy object will do here. And those are increasingly scarce…\""
+ },
+ {
+  "idx": 1562,
+  "key": "Action.DisplayText.Text_608",
+  "en": "And as her identity is revealed, you feel others being called. New places materialize as her sisters, once chosen for greatness, now merely monsters to be slain, arrive. The Brides of Blood and Iron have returned."
+ },
+ {
+  "idx": 1584,
+  "key": "Action.DisplayText.Text_618",
+  "en": "They listen. They obey. What strange magic has been given to you in this moment, you wonder as the channeled power blackens and burns your talisman. [[s:poi.rats.charm.win]]\n\n[[s:lose.last-scanned]]"
+ }
+]

@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 392,
+  "key": "Dialog.Text_129",
+  "en": "Pray."
+ },
+ {
+  "idx": 383,
+  "key": "Dialog.Text_130",
+  "en": "Wait."
+ },
+ {
+  "idx": 385,
+  "key": "Dialog.Text_131",
+  "en": "Renew the flame."
+ },
+ {
+  "idx": 387,
+  "key": "Dialog.Text_132",
+  "en": "Burn."
+ },
+ {
+  "idx": 390,
+  "key": "Dialog.Text_133",
+  "en": "Take the mirror."
+ },
+ {
+  "idx": 391,
+  "key": "Dialog.Text_134",
+  "en": "Drop the mirror."
+ },
+ {
+  "idx": 394,
+  "key": "Dialog.Text_135",
+  "en": "Burn."
+ },
+ {
+  "idx": 396,
+  "key": "Dialog.Text_136",
+  "en": "Burn."
+ },
+ {
+  "idx": 397,
+  "key": "Dialog.Text_137",
+  "en": "Back away."
+ },
+ {
+  "idx": 400,
+  "key": "Dialog.Text_138",
+  "en": "Attack again!"
+ },
+ {
+  "idx": 402,
+  "key": "Dialog.Text_139",
+  "en": "Go for the kill."
+ },
+ {
+  "idx": 393,
+  "key": "Dialog.Text_140",
+  "en": "Overcome your pride. Drop your weapon."
+ },
+ {
+  "idx": 395,
+  "key": "Dialog.Text_141",
+  "en": "Extend your hand."
+ },
+ {
+  "idx": 398,
+  "key": "Dialog.Text_142",
+  "en": "Ask for forgiveness."
+ },
+ {
+  "idx": 399,
+  "key": "Dialog.Text_143",
+  "en": "Convince him you've changed your ways!"
+ },
+ {
+  "idx": 401,
+  "key": "Dialog.Text_144",
+  "en": "Accept your fate."
+ },
+ {
+  "idx": 404,
+  "key": "Dialog.Text_145",
+  "en": "Burn."
+ },
+ {
+  "idx": 409,
+  "key": "Dialog.Text_146",
+  "en": "Cut it down!"
+ },
+ {
+  "idx": 411,
+  "key": "Dialog.Text_147",
+  "en": "Wait."
+ },
+ {
+  "idx": 413,
+  "key": "Dialog.Text_148",
+  "en": "Nothing to lose. Attack!"
+ },
+ {
+  "idx": 415,
+  "key": "Dialog.Text_149",
+  "en": "Be careful! Wait for it to strike!"
+ },
+ {
+  "idx": 406,
+  "key": "Dialog.Text_150",
+  "en": "Break free!"
+ },
+ {
+  "idx": 407,
+  "key": "Dialog.Text_151",
+  "en": "Conquer your fear."
+ },
+ {
+  "idx": 410,
+  "key": "Dialog.Text_152",
+  "en": "Dodge and strike as it passes you."
+ },
+ {
+  "idx": 412,
+  "key": "Dialog.Text_153",
+  "en": "You can take it. Endure and retaliate."
+ },
+ {
+  "idx": 416,
+  "key": "Dialog.Text_154",
+  "en": "Time to end this! Attack!"
+ },
+ {
+  "idx": 418,
+  "key": "Dialog.Text_155",
+  "en": "Hide in the dark."
+ },
+ {
+  "idx": 424,
+  "key": "Dialog.Text_156",
+  "en": "Seek out the Dragon."
+ },
+ {
+  "idx": 427,
+  "key": "Dialog.Text_157",
+  "en": "Scream your challenge into the darkness."
+ },
+ {
+  "idx": 428,
+  "key": "Dialog.Text_158",
+  "en": "Burn."
+ },
+ {
+  "idx": 432,
+  "key": "Dialog.Text_159",
+  "en": "Shatter the mirror."
+ },
+ {
+  "idx": 420,
+  "key": "Dialog.Text_160",
+  "en": "See your real reflection."
+ },
+ {
+  "idx": 423,
+  "key": "Dialog.Text_161",
+  "en": "Take as much as you can."
+ },
+ {
+  "idx": 425,
+  "key": "Dialog.Text_162",
+  "en": "Take a single coin."
+ },
+ {
+  "idx": 430,
+  "key": "Dialog.Text_163",
+  "en": "Resist. Take nothing."
+ },
+ {
+  "idx": 434,
+  "key": "Dialog.Text_164",
+  "en": "Throw all your riches into the fire."
+ },
+ {
+  "idx": 435,
+  "key": "Dialog.Text_165",
+  "en": "Walk out of the tower. Ignore the heat."
+ },
+ {
+  "idx": 437,
+  "key": "Dialog.Text_166",
+  "en": "Trust in the judgement you've passed."
+ },
+ {
+  "idx": 442,
+  "key": "Dialog.Text_167",
+  "en": "Relive that fateful moment."
+ },
+ {
+  "idx": 444,
+  "key": "Dialog.Text_168",
+  "en": "You had a relic back then. Do you have it still?"
+ },
+ {
+  "idx": 451,
+  "key": "Dialog.Text_169",
+  "en": "Desire riches."
+ },
+ {
+  "idx": 436,
+  "key": "Dialog.Text_170",
+  "en": "Cast your sins into darkness."
+ },
+ {
+  "idx": 438,
+  "key": "Dialog.Text_171",
+  "en": "Seek escape."
+ },
+ {
+  "idx": 447,
+  "key": "Dialog.Text_173",
+  "en": "Look around the camp."
+ },
+ {
+  "idx": 450,
+  "key": "Dialog.Text_174",
+  "en": "Offer to aid him in his toil."
+ },
+ {
+  "idx": 452,
+  "key": "Dialog.Text_175",
+  "en": "Ask for its help."
+ },
+ {
+  "idx": 457,
+  "key": "Dialog.Text_176",
+  "en": "Take from the offerings."
+ },
+ {
+  "idx": 461,
+  "key": "Dialog.Text_177",
+  "en": "Look at what she prepared."
+ },
+ {
+  "idx": 466,
+  "key": "Dialog.Text_178",
+  "en": "Ask her about the wandering spirits."
+ },
+ {
+  "idx": 467,
+  "key": "Dialog.Text_179",
+  "en": "Ask her about the heavenly judgements."
+ },
+ {
+  "idx": 453,
+  "key": "Dialog.Text_180",
+  "en": "Ask her about the monsters."
+ },
+ {
+  "idx": 459,
+  "key": "Dialog.Text_181",
+  "en": "Face the Martyr."
+ },
+ {
+  "idx": 460,
+  "key": "Dialog.Text_182",
+  "en": "Face the Sacrifice."
+ },
+ {
+  "idx": 465,
+  "key": "Dialog.Text_183",
+  "en": "Face the One Foretold."
+ },
+ {
+  "idx": 468,
+  "key": "Dialog.Text_184",
+  "en": "Face the darkness."
+ },
+ {
+  "idx": 469,
+  "key": "Dialog.Text_185",
+  "en": "You've risked your life many times."
+ },
+ {
+  "idx": 472,
+  "key": "Dialog.Text_186",
+  "en": "You honor his sacrifice."
+ },
+ {
+  "idx": 475,
+  "key": "Dialog.Text_187",
+  "en": "Remember your past."
+ },
+ {
+  "idx": 476,
+  "key": "Dialog.Text_188",
+  "en": "You carry a relic now!"
+ },
+ {
+  "idx": 481,
+  "key": "Dialog.Text_189",
+  "en": "You've conquered your fear."
+ },
+ {
+  "idx": 471,
+  "key": "Dialog.Text_190",
+  "en": "They were wrong to mock you."
+ },
+ {
+  "idx": 473,
+  "key": "Dialog.Text_191",
+  "en": "Close your eyes. Endure."
+ },
+ {
+  "idx": 474,
+  "key": "Dialog.Text_192",
+  "en": "Burn."
+ },
+ {
+  "idx": 478,
+  "key": "Dialog.Text_193",
+  "en": "Accept your fate."
+ },
+ {
+  "idx": 480,
+  "key": "Dialog.Text_194",
+  "en": "The path to winter's snow."
+ },
+ {
+  "idx": 482,
+  "key": "Dialog.Text_195",
+  "en": "The path to summer sun."
+ },
+ {
+  "idx": 484,
+  "key": "Dialog.Text_196",
+  "en": "The path to the rains of autumn."
+ },
+ {
+  "idx": 485,
+  "key": "Dialog.Text_198",
+  "en": "The final path to the darkness and flame."
+ },
+ {
+  "idx": 486,
+  "key": "Dialog.Text_199",
+  "en": "The path to the bloom of spring."
+ },
+ {
+  "idx": 405,
+  "key": "Dialog.Text_200",
+  "en": "Burn."
+ },
+ {
+  "idx": 408,
+  "key": "Dialog.Text_201",
+  "en": "Cast the Corrupted Paw into the Void."
+ },
+ {
+  "idx": 414,
+  "key": "Dialog.Text_203",
+  "en": "Seek out the lair. Kill the wolves."
+ },
+ {
+  "idx": 417,
+  "key": "Dialog.Text_204",
+  "en": "Save as much food as you can."
+ },
+ {
+  "idx": 421,
+  "key": "Dialog.Text_205",
+  "en": "Take revenge on the rats."
+ },
+ {
+  "idx": 422,
+  "key": "Dialog.Text_206",
+  "en": "Spend these last moments helping the sick."
+ },
+ {
+  "idx": 426,
+  "key": "Dialog.Text_207",
+  "en": "Prepare to die fighting."
+ },
+ {
+  "idx": 429,
+  "key": "Dialog.Text_208",
+  "en": "He deserves a holy relic more than you ever did."
+ },
+ {
+  "idx": 433,
+  "key": "Dialog.Text_209",
+  "en": "Ask for his forgiveness."
+ },
+ {
+  "idx": 419,
+  "key": "Dialog.Text_210",
+  "en": "Help the victim."
+ },
+ {
+  "idx": 1650,
+  "key": "Event.1st",
+  "en": "Draw two Adversity Cards,\nas detailed in the Adversity Mode rules."
+ }
+]

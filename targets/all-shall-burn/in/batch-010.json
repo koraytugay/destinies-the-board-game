@@ -1,0 +1,262 @@
+[
+ {
+  "idx": 1019,
+  "key": "finale.CO.judgment.4.werethey",
+  "en": "\"But were they, coward?\""
+ },
+ {
+  "idx": 1140,
+  "key": "finale.CO.judgment.5.close",
+  "en": "You close your eyes and wait."
+ },
+ {
+  "idx": 331,
+  "key": "finale.CO.judgment.5.coward",
+  "en": "No longer a coward."
+ },
+ {
+  "idx": 808,
+  "key": "finale.CO.judgment.5.finally",
+  "en": "But finally, there it is. Calm and quiet."
+ },
+ {
+  "idx": 725,
+  "key": "finale.CO.judgment.5.long",
+  "en": "It lasts impossibly long as the fear gnaws at your soul, screaming at you to open your eyes and run. An eternity passes."
+ },
+ {
+  "idx": 802,
+  "key": "finale.CO.judgment.5.open",
+  "en": "You open your eyes."
+ },
+ {
+  "idx": 687,
+  "key": "finale.CO.judgment.5.peace",
+  "en": "You seek out the inner peace you've learned to feel in recent days."
+ },
+ {
+  "idx": 99,
+  "key": "finale.CO.judgment.5.shape",
+  "en": "And there it is… a shape in the flames, the darkness under the hood watching you."
+ },
+ {
+  "idx": 1069,
+  "key": "finale.CO.judgment.5.wait",
+  "en": "As the heat grows unbearable, you wait. As the roar of the flames drowns out all, you wait."
+ },
+ {
+  "idx": 1694,
+  "key": "finale.CO.judgment.5.whatever",
+  "en": "Then you know. Whatever may come, you are ready. And you are not afraid."
+ },
+ {
+  "idx": 1316,
+  "key": "finale.CO.judgment.desc.1",
+  "en": "It is just as you feared! They all stand here – the Martyr, the Sacrifice and the One Foretold – laughing! They tricked you! Surely, they simply wanted to send you to your death, facing Abaddon unprepared. They stand before you in the darkness, mocking you."
+ },
+ {
+  "idx": 477,
+  "key": "finale.CO.judgment.desc.1.b",
+  "en": "And here they are again, still laughing, still mocking!"
+ },
+ {
+  "idx": 479,
+  "key": "finale.CO.judgment.desc.1.c",
+  "en": "The last one. Still here. Still ready to laugh at you. It's either that, or facing the darkness."
+ },
+ {
+  "idx": 483,
+  "key": "finale.CO.judgment.desc.1.d",
+  "en": "You are alone. There was no trick, just your own fears. You feel the presence of the Judge. He's waiting in the darkness, and it's time to meet him."
+ },
+ {
+  "idx": 1318,
+  "key": "finale.CO.judgment.desc.2",
+  "en": "\"I've died many times, coward!\" laughs the Martyr with many voices. \"What have you done? Did you really think yourself redeemed? Deep down, you are still a coward!\""
+ },
+ {
+  "idx": 1321,
+  "key": "finale.CO.judgment.desc.3",
+  "en": "\"Never worthy of my company,\" laughs the Sacrifice, \"neither in life nor in death! What makes you think you are ready now? How are you better than when I led my army?\""
+ },
+ {
+  "idx": 1326,
+  "key": "finale.CO.judgment.desc.4",
+  "en": "\"Do you remember how we met?\" she asks, seeming much more human now… like back then. \"They were mocking you, the common folk! And I never suspected that among the decisions I'd have to make on my way to ascension would be whether to join them!\" Shame cuts deep. Why were you chosen? Weren't there any knights more worthy?"
+ },
+ {
+  "idx": 1328,
+  "key": "finale.CO.judgment.desc.5",
+  "en": "And then the fire returns! It consumes the Void until there's only fire left. Waves of heat attack you, threatening to burn away all that's left of you. Another doubt sets in. What if you failed your test? What if this is your punishment? Panic slowly claws its way back to the surface."
+ },
+ {
+  "idx": 1333,
+  "key": "finale.CO.judgment.desc.6",
+  "en": "You are no longer alone. There he stands, in the flames, his wings unfurled and his blade afire. Despite his monstrous form, he no longer strikes terror into your heart. You look straight into the darkness beneath the hood. You are not afraid and never will be again. The flames rise. Only one thing left to do. All shall burn."
+ },
+ {
+  "idx": 92,
+  "key": "finale.CO.monsters.1.charge",
+  "en": "You charge, and your blade cuts deep. Burning ichor flows."
+ },
+ {
+  "idx": 961,
+  "key": "finale.CO.monsters.1.coward",
+  "en": "They called you a coward. Mocked and derided. Not anymore!"
+ },
+ {
+  "idx": 283,
+  "key": "finale.CO.monsters.1.dragon",
+  "en": "\"You thought yourself brave, coward?\" it speaks with the voice of your fear."
+ },
+ {
+  "idx": 1092,
+  "key": "finale.CO.monsters.1.grasp",
+  "en": "The Dragon's claws grasp your body. Its eyes reflect nothing."
+ },
+ {
+  "idx": 72,
+  "key": "finale.CO.monsters.1.wait",
+  "en": "Against both fear and reason, you stand and wait. Come whatever may, you are ready."
+ },
+ {
+  "idx": 819,
+  "key": "finale.CO.monsters.2.andyet",
+  "en": "\"And yet, it fights,\" speaks the voice. Somewhere, the darkness under the tattered hood turns toward you."
+ },
+ {
+  "idx": 636,
+  "key": "finale.CO.monsters.2.break.win",
+  "en": "Blood flows as the Dragon recoils, dropping you."
+ },
+ {
+  "idx": 737,
+  "key": "finale.CO.monsters.2.conquer",
+  "en": "You've fought beasts of Hell and Earth. You've suffered and persevered. Oh, there's so much fear in you, but you will no longer let it rule you. The grip loosens. The claw retracts."
+ },
+ {
+  "idx": 233,
+  "key": "finale.CO.monsters.2.followup",
+  "en": "In the darkness, the scaled terror coils around you, ready to strike again."
+ },
+ {
+  "idx": 171,
+  "key": "finale.CO.monsters.2.ittries",
+  "en": "\"It tries,\" remarks the voice, as somewhere the darkness under the tattered hood turns toward you. \"Despite its fear, there's fight in it. A chance will be given.\" Despite the claw marks on your soul, you are free."
+ },
+ {
+  "idx": 755,
+  "key": "finale.CO.monsters.2.peace",
+  "en": "You are at peace. An eternity passes."
+ },
+ {
+  "idx": 646,
+  "key": "finale.CO.monsters.2.str",
+  "en": "With desperate fury, you strike the monstrous hand."
+ },
+ {
+  "idx": 1213,
+  "key": "finale.CO.monsters.2.struggle",
+  "en": "You struggle, half-paralyzed from terror. Its grip is like iron that burns and freezes your soul. But you struggle. An eternity passes."
+ },
+ {
+  "idx": 1652,
+  "key": "finale.CO.monsters.2.weapon",
+  "en": "A powerful weapon wielded by a determined hand."
+ },
+ {
+  "idx": 1656,
+  "key": "finale.CO.monsters.3.dodge.fail",
+  "en": "Too slow!"
+ },
+ {
+  "idx": 1738,
+  "key": "finale.CO.monsters.3.dodge.win",
+  "en": "You step aside as its serpentine body rushes past you, and you slash. The blade cuts deep, drawing fiery blood. The beast thrashes, its roar deafening. You try to dodge another strike from its clawed limb, but it tears through your shoulder."
+ },
+ {
+  "idx": 950,
+  "key": "finale.CO.monsters.3.endure.fail",
+  "en": "It's too much for you!"
+ },
+ {
+  "idx": 721,
+  "key": "finale.CO.monsters.3.endure.win",
+  "en": "You stab at it just as it attacks you, and its own bulk drives the blade deep. Blood flows, both the beast's and yours, as it rakes you with its claws, howling in pain."
+ },
+ {
+  "idx": 94,
+  "key": "finale.CO.monsters.3.fail",
+  "en": "Its huge bulk knocks you off your feet; its claws rake your flesh."
+ },
+ {
+  "idx": 91,
+  "key": "finale.CO.monsters.3.followup",
+  "en": "And then it retreats back into the shadow, coiling around you… why? You breathe heavily, and every breath is pain."
+ },
+ {
+  "idx": 1091,
+  "key": "finale.CO.monsters.4.fail",
+  "en": "The monster's eyes gaze deep into yours. You really thought yourself ready? Your weapon falls from your hand. Fear takes over. You run into the darkness."
+ },
+ {
+  "idx": 1693,
+  "key": "finale.CO.monsters.4.fight.win",
+  "en": "Did you take it by surprise? You hack and slash at its scaly hide. It hisses and roars and bleeds. Its head rises high above you and a great rumbling resounds. The air ripples as fire spews from the Dragon's gaping maw."
+ },
+ {
+  "idx": 1708,
+  "key": "finale.CO.monsters.4.hide.win",
+  "en": "Was it expecting a fight? It lets you back off into the dark without interruption. Somewhere, the Judge watches. It has no face to show its contempt."
+ },
+ {
+  "idx": 749,
+  "key": "finale.CO.monsters.5.fail",
+  "en": "Aren't you afraid, coward? But no… you recall all the beasts you've slain. All the innocents you've saved. An eternity passes. Your fear rules you no more."
+ },
+ {
+  "idx": 1672,
+  "key": "finale.CO.monsters.5.found",
+  "en": "And there it is. Cold eyes lit by the flames. You are not afraid."
+ },
+ {
+  "idx": 329,
+  "key": "finale.CO.monsters.5.scream.win",
+  "en": "For a long time, nothing happens. But then you can feel it approaching. It has heard you. It's drawing nearer."
+ },
+ {
+  "idx": 47,
+  "key": "finale.CO.monsters.5.seek.win",
+  "en": "You retrace your steps as precisely as you can in this featureless Void. The closer you get, the stronger the hold you have on your instincts."
+ },
+ {
+  "idx": 431,
+  "key": "finale.CO.monsters.6.burn",
+  "en": "And so you burn. Flames scorch your body, cleansing your soul until every impurity is burned away. No fear remains."
+ },
+ {
+  "idx": 180,
+  "key": "finale.CO.monsters.desc.1",
+  "en": "Eyes glow in the darkness, and beneath them a maw opens, filled with hellfire. The barbed tail rips back out from your chest, and something serpentine stirs in the blackness. Your old terror is back as the Dragon unfolds its wings and stretches its reptilian body to its full enormous length. Its scales glitter in the firelight. There's nowhere to run. The Dragon sees all."
+ },
+ {
+  "idx": 181,
+  "key": "finale.CO.monsters.desc.2",
+  "en": "Its clawed hand closes around you. Nothing else exists, only you, the Dragon, and the all-encompassing Void. And fear, of course. How could you think it was gone?"
+ },
+ {
+  "idx": 182,
+  "key": "finale.CO.monsters.desc.3",
+  "en": "And again it attacks. Its tail is like a whip lined with razors. Fire drips from its maw, only to be swallowed by the Void. Whispers. You hear whispers from the darkness, strangely familiar. Strangely encouraging. The Dragon lunges at you with its monstrous bulk."
+ },
+ {
+  "idx": 183,
+  "key": "finale.CO.monsters.desc.4",
+  "en": "It's watching from the Void. Why does it hesitate? Is it toying with you? You're bleeding profusely and grow weaker with every heartbeat. How much time do you have left? You look around. Only darkness."
+ },
+ {
+  "idx": 185,
+  "key": "finale.CO.monsters.desc.5",
+  "en": "It's dark. It's quiet. Have you evaded the Dragon's pursuit? Has it chased you at all? Was it, you dare to think, ever there? Your wounds are painfully real, as is the sheer terror you feel at the mere thought of facing it again. Is this how your quest ends? Alone, trembling in the dark? Somewhere, the Judge is watching you, eager to proceed with its dark work. Will you die a coward? Will you prove it right? No."
+ }
+]

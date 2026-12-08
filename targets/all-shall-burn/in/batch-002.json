@@ -1,0 +1,322 @@
+[
+ {
+  "idx": 1233,
+  "key": "Action.DisplayText.Text_237",
+  "en": "[[cs:ask.who]]\n\"Cursed beyond belief when first created… like the whole world now. Cast it into the Void where it belongs.\""
+ },
+ {
+  "idx": 1238,
+  "key": "Action.DisplayText.Text_238",
+  "en": "[[cs:ask.who]]\n\"A powerful blade, cursed though it may be.\""
+ },
+ {
+  "idx": 1244,
+  "key": "Action.DisplayText.Text_239",
+  "en": "[[cs:ask.who]]\n\"A weapon like no other. Wielding it, you will best every foe.\""
+ },
+ {
+  "idx": 1226,
+  "key": "Action.DisplayText.Text_240",
+  "en": "[[cs:ask.who]]\n\"It's bound to your soul now. Treasure it. You may need it before the end.\""
+ },
+ {
+  "idx": 1230,
+  "key": "Action.DisplayText.Text_241",
+  "en": "[[cs:ask.who]]\n\"Still wriggling with life, despite the blood spilled. The curse it carries is strong.\""
+ },
+ {
+  "idx": 1232,
+  "key": "Action.DisplayText.Text_242",
+  "en": "[[cs:ask.who]]\n\"A relic from brighter times, hopeful and innocent. Just like the one she used to wear.\""
+ },
+ {
+  "idx": 1236,
+  "key": "Action.DisplayText.Text_243",
+  "en": "[[cs:ask.who]]\n\"Blood spilled. Innocence lingers still, in a strange semblance of life.\""
+ },
+ {
+  "idx": 1242,
+  "key": "Action.DisplayText.Text_244",
+  "en": "[[cs:ask.who]]\n\"You have been judged. You have found faith. Go forth; face the End.\""
+ },
+ {
+  "idx": 1246,
+  "key": "Action.DisplayText.Text_245",
+  "en": "[[cs:ask.who]]\n\"You have been judged, and you've been found brave. Go forth; the End awaits.\""
+ },
+ {
+  "idx": 1249,
+  "key": "Action.DisplayText.Text_246",
+  "en": "[[cs:ask.who]]\n\"This path is lost. You must prove your faith elsewhere.\""
+ },
+ {
+  "idx": 1254,
+  "key": "Action.DisplayText.Text_247",
+  "en": "[[cs:ask.who]]\n\"This path is lost. You must prove your courage elsewhere.\""
+ },
+ {
+  "idx": 1258,
+  "key": "Action.DisplayText.Text_248",
+  "en": "[[cs:ask.who]]\n\"The Sacrifice, the one they once called Joan, awaits you under the burning spires.\""
+ },
+ {
+  "idx": 1260,
+  "key": "Action.DisplayText.Text_249",
+  "en": "[[cs:ask.who]]\n\"Head west, as far as west goes. There you will meet the Martyr.\""
+ },
+ {
+  "idx": 1248,
+  "key": "Action.DisplayText.Text_250",
+  "en": "[[cs:ask.who]]\n\"The One Foretold awaits you in the circle of stone.\""
+ },
+ {
+  "idx": 1251,
+  "key": "Action.DisplayText.Text_251",
+  "en": "[[cs:ask.who]]\n\"Speak to the One Foretold, so she can summon her monstrous sisters. They will fulfill their roles well.\""
+ },
+ {
+  "idx": 1253,
+  "key": "Action.DisplayText.Text_252",
+  "en": "[[cs:ask.who]]\n\"You've proven your courage. Go; the End awaits.\""
+ },
+ {
+  "idx": 1255,
+  "key": "Action.DisplayText.Text_253",
+  "en": "[[cs:ask.who]]\n\"You've proven yourself defending the innocent. Go; the End awaits.\""
+ },
+ {
+  "idx": 1259,
+  "key": "Action.DisplayText.Text_254",
+  "en": "[[cs:ask.who]]\n\"No more beasts roam the land. You must prove your courage elsewhere.\""
+ },
+ {
+  "idx": 1266,
+  "key": "Action.DisplayText.Text_255",
+  "en": "[[cs:ask.who]]\n\"No more beasts roam the land. You must bring help to others who need it.\""
+ },
+ {
+  "idx": 1270,
+  "key": "Action.DisplayText.Text_256",
+  "en": "[[cs:ask.who]]\n\"North of the burning spires, a devil roams, seeking innocents to devour.\""
+ },
+ {
+  "idx": 1271,
+  "key": "Action.DisplayText.Text_257",
+  "en": "[[cs:ask.who]]\n\"A cursed wolf-beast to the east, in the camp. Maybe there's still time to save those who live there.\""
+ },
+ {
+  "idx": 1279,
+  "key": "Action.DisplayText.Text_258",
+  "en": "[[cs:ask.who]]\n\"A swarm of rats ravages the battlefield, devouring the living and dead alike.\""
+ },
+ {
+  "idx": 1282,
+  "key": "Action.DisplayText.Text_259",
+  "en": "[[cs:ask.who]]\n\"The Plague Maiden walks again, and innocents are forced to follow. Seek her out in the south.\""
+ },
+ {
+  "idx": 1264,
+  "key": "Action.DisplayText.Text_260",
+  "en": "[[cs:ask.who]]\n\"There's a devil north of the circle of stone. He may look human, but he tricks innocents into selling their souls!\""
+ },
+ {
+  "idx": 1267,
+  "key": "Action.DisplayText.Text_261",
+  "en": "[[cs:ask.who]]\n\"The Bride of Blood, cursed to a monstrous fate. Northeast to the circle of stone.\""
+ },
+ {
+  "idx": 1274,
+  "key": "Action.DisplayText.Text_262",
+  "en": "[[cs:ask.who]]\n\"The Bride of Iron, now turned into a monster, northeast, by the sea shore.\""
+ },
+ {
+  "idx": 1276,
+  "key": "Action.DisplayText.Text_263",
+  "en": "[[cs:ask.who]]\n\"You've helped so many. Enough – you must face the End.\""
+ },
+ {
+  "idx": 1280,
+  "key": "Action.DisplayText.Text_264",
+  "en": "[[cs:ask.who]]\n\"Many souls have moved on; your task is done. You must face the End.\""
+ },
+ {
+  "idx": 1287,
+  "key": "Action.DisplayText.Text_265",
+  "en": "[[cs:ask.who]]\n\"No more lost souls wander the land. You must seek your destiny elsewhere.\""
+ },
+ {
+  "idx": 1291,
+  "key": "Action.DisplayText.Text_266",
+  "en": "[[cs:ask.who]]\n\"Seek out the one called the Heart of Valor and aid him in his hunt.\""
+ },
+ {
+  "idx": 1295,
+  "key": "Action.DisplayText.Text_267",
+  "en": "[[cs:ask.who]]\n\"There's one called the Voice of the Holy, south of the burning spires.\""
+ },
+ {
+  "idx": 1298,
+  "key": "Action.DisplayText.Text_268",
+  "en": "[[cs:ask.who]]\n\"The Herald of Despair, west of the circle of stone. You must help him.\""
+ },
+ {
+  "idx": 1303,
+  "key": "Action.DisplayText.Text_269",
+  "en": "[[cs:ask.who]]\n\"The Heart of Compassion wanders in the west, seeking innocence.\""
+ },
+ {
+  "idx": 1285,
+  "key": "Action.DisplayText.Text_270",
+  "en": "[[cs:ask.who]]\n\"The Voice of the Mortal on the battlefield; he mourns his comrades.\""
+ },
+ {
+  "idx": 1290,
+  "key": "Action.DisplayText.Text_271",
+  "en": "[[cs:ask.who]]\n\"There's the Herald of Hope by the circle of stone. He stands for hope, but has lost his own.\""
+ },
+ {
+  "idx": 1292,
+  "key": "Action.DisplayText.Text_272",
+  "en": "[[cs:ask.who]]\n\"A Heart of Obedience, where it all began. Arm him so he can remember his hunt.\""
+ },
+ {
+  "idx": 1300,
+  "key": "Action.DisplayText.Text_273",
+  "en": "[[cs:ask.who]]\n\"There's one speaking the Voice of the Ancient in the woods north of the circle of stone.\""
+ },
+ {
+  "idx": 1302,
+  "key": "Action.DisplayText.Text_274",
+  "en": "[[cs:ask.who]]\n\"The Herald of Resolve persists in his mission north of the burning spires.\""
+ },
+ {
+  "idx": 1325,
+  "key": "Action.DisplayText.Text_292",
+  "en": "[[cs:ask.who]] \"A lost soul, alive somehow. Oddly pure and hopeful.\""
+ },
+ {
+  "idx": 1272,
+  "key": "Action.DisplayText.Text_307",
+  "en": "The workshop is bright, warm and welcoming. You spend hours there, enjoying watching the Craftsman work. \"Don't you have a destiny to find?\" he asks finally.\n\n[[s:gain.dice.1]]\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 1277,
+  "key": "Action.DisplayText.Text_308",
+  "en": "The workshop is a strangely bright and clean place. It feels like it doesn't belong in this dark world. \"If you need a light,\" says the Craftsman, noticing your awe, \"I'll gladly share some!\"\n\n[[s:gain.torch]]"
+ },
+ {
+  "idx": 1283,
+  "key": "Action.DisplayText.Text_309",
+  "en": "His wares are as strange as he is, but everything is crafted perfectly."
+ },
+ {
+  "idx": 1265,
+  "key": "Action.DisplayText.Text_310",
+  "en": "You take a step forward as the Doomsayer laughs. It is as if you were walking on an invisible bridge, untouched by the fiery river! Forsaken souls flow with its current.\n\n[[s:gain.willowisp]]"
+ },
+ {
+  "idx": 1269,
+  "key": "Action.DisplayText.Text_311",
+  "en": "You dread taking another step. The Doomsayer laughs. \"Just step forward! No harm will come to you!\" Still, you hesitate.\n\n[[s:lose.intelligence.2]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1273,
+  "key": "Action.DisplayText.Text_312",
+  "en": "As you share a simple meal with him, he tells you of the wandering souls. \"[[s:poi.doomsayer.help.destined]]\n[[cs:poi.doomsayer.destined]]\"\n\n[[s:gain.food]]"
+ },
+ {
+  "idx": 1278,
+  "key": "Action.DisplayText.Text_313",
+  "en": "He moves forth, flames rising to greet him. The earth cries out in pain.\n\n[[s:lose.stats.all]]"
+ },
+ {
+  "idx": 1281,
+  "key": "Action.DisplayText.Text_314",
+  "en": "He strides on, toppling towers like children's toys. The world weeps. Reality bears the scars of his arrival.\n\n[[s:lose.stats.all]]"
+ },
+ {
+  "idx": 1284,
+  "key": "Action.DisplayText.Text_315",
+  "en": "And so he stands and waits, passing his judgement. The world crumbles. Time loses its meaning.\n\n[[s:lose.stats.all]]"
+ },
+ {
+  "idx": 1288,
+  "key": "Action.DisplayText.Text_316",
+  "en": "[[sg:tile.destroy]]\n\n[tech]Move all player miniatures from [[mt:Camp]] to [[mt:Field]][/tech]\n\n[[s:lose.stats.all]]"
+ },
+ {
+  "idx": 1293,
+  "key": "Action.DisplayText.Text_317",
+  "en": "[[sg:tile.destroy]]\n\n[tech]Move all player miniatures from [[mt:Shore]] to [[mt:Wreck]][/tech]\n\n[[s:lose.stats.all]]"
+ },
+ {
+  "idx": 1296,
+  "key": "Action.DisplayText.Text_318",
+  "en": "[[sg:tile.destroy]]\n\n[tech]Move all player miniatures from [[mt:Wreck]] to [[mt:Field]][/tech]\n\n[[s:lose.stats.all]]"
+ },
+ {
+  "idx": 1301,
+  "key": "Action.DisplayText.Text_319",
+  "en": "[[sg:tile.destroy]]\n\n[tech]Move all player miniatures from [[mt:Field]] to [[mt:Ring]][/tech]\n\n[[s:lose.stats.all]]"
+ },
+ {
+  "idx": 1286,
+  "key": "Action.DisplayText.Text_320",
+  "en": "[[sg:tile.destroy]]\n\n[tech]Move all player miniatures from [[mt:Woods]] to [[mt:Ring]][/tech]\n\n[[s:lose.stats.all]]"
+ },
+ {
+  "idx": 1289,
+  "key": "Action.DisplayText.Text_321",
+  "en": "[[sg:tile.destroy]]\n\n[tech]Move all player miniatures from [[mt:Feast]] to [[mt:Pyre]][/tech]\n\n[[s:lose.stats.all]]"
+ },
+ {
+  "idx": 1294,
+  "key": "Action.DisplayText.Text_322",
+  "en": "[[sg:tile.destroy]]\n\n[tech]Move all player miniatures from [[mt:City]] to [[mt:Pyre]][/tech]\n\n[[s:lose.stats.all]]"
+ },
+ {
+  "idx": 1299,
+  "key": "Action.DisplayText.Text_323",
+  "en": "[[sg:tile.destroy]]\n\n[tech]Move all player miniatures from [[mt:Descent]] to [[mt:River]][/tech]\n\n[[s:lose.stats.all]]"
+ },
+ {
+  "idx": 1304,
+  "key": "Action.DisplayText.Text_324",
+  "en": "The Voice of the Mortal is gone, finally moving on.\n\n[[s:progress.feedback.souls]]"
+ },
+ {
+  "idx": 1306,
+  "key": "Action.DisplayText.Text_325",
+  "en": "The Voice of the Mortal is gone, finally moving on.\n\n[[s:gain.exp.1]]\n[[s:gain.coin.1]]"
+ },
+ {
+  "idx": 1312,
+  "key": "Action.DisplayText.Text_327",
+  "en": "Another beast ravages the land. A wolf-like beast, reminiscent of the old tales of the cursed winter. The camp lies in ruins as the chilling howl resounds.\n\n[tech]All players[/tech]\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 1314,
+  "key": "Action.DisplayText.Text_328",
+  "en": "[[s:poi.beast.thanks]] You had nothing to gain, and yet you helped them. It will not be forgotten.\n\n[[s:gain.food]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1317,
+  "key": "Action.DisplayText.Text_329",
+  "en": "The Plague Maiden is gone. Will she return again? [[s:poi.maiden.winner]] You're still unused to praise.\n\n[[s:progress.feedback.monsters]]\n[[s:gain.reapersblade]]"
+ },
+ {
+  "idx": 1305,
+  "key": "Action.DisplayText.Text_330",
+  "en": "The Plague Maiden is gone. Will she return again? [[s:poi.maiden.winner]] Your deed was selfless, but you are rewarded.\n\n[[s:gain.reapersblade]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1308,
+  "key": "Action.DisplayText.Text_331",
+  "en": "The Plague Maiden is gone. Will she return again? [[s:poi.maiden.winner]] You feel triumphant at this enemy defeated: another fear conquered.\n\n[[s:progress.feedback.monsters]]\n[[s:gain.reapersblade]]"
+ },
+ {
+  "idx": 1331,
+  "key": "Action.DisplayText.Text_339",
+  "en": "The Fortuneteller has performed some strange rituals over the Beast's corpse. The word is, she is willing to share the results.\nDark magic is in the air.\n\n[[s:lose.stats.all]]"
+ }
+]

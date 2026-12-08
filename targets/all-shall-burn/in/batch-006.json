@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 538,
+  "key": "Dialog.Text_49",
+  "en": "Ask her about your destiny."
+ },
+ {
+  "idx": 527,
+  "key": "Dialog.Text_50",
+  "en": "Maybe he knows who can help you with your destiny."
+ },
+ {
+  "idx": 531,
+  "key": "Dialog.Text_51",
+  "en": "Help him bury the dead."
+ },
+ {
+  "idx": 533,
+  "key": "Dialog.Text_52",
+  "en": "Scatter the scavengers."
+ },
+ {
+  "idx": 534,
+  "key": "Dialog.Text_53",
+  "en": "Plunder the field."
+ },
+ {
+  "idx": 539,
+  "key": "Dialog.Text_54",
+  "en": "Look into the woods."
+ },
+ {
+  "idx": 540,
+  "key": "Dialog.Text_55",
+  "en": "Let him break a holy item."
+ },
+ {
+  "idx": 544,
+  "key": "Dialog.Text_56",
+  "en": "Does he know who can help you?"
+ },
+ {
+  "idx": 545,
+  "key": "Dialog.Text_57",
+  "en": "Does she know who speaks of destinies?"
+ },
+ {
+  "idx": 548,
+  "key": "Dialog.Text_58",
+  "en": "Examine the altar."
+ },
+ {
+  "idx": 550,
+  "key": "Dialog.Text_59",
+  "en": "…A powerful holy item…"
+ },
+ {
+  "idx": 541,
+  "key": "Dialog.Text_60",
+  "en": "Interrupt her meditation."
+ },
+ {
+  "idx": 543,
+  "key": "Dialog.Text_61",
+  "en": "…Something truly dark…"
+ },
+ {
+  "idx": 546,
+  "key": "Dialog.Text_62",
+  "en": "Hear him out."
+ },
+ {
+  "idx": 547,
+  "key": "Dialog.Text_63",
+  "en": "Maybe he knows who can assist you?"
+ },
+ {
+  "idx": 549,
+  "key": "Dialog.Text_64",
+  "en": "Can anyone help you on your quest?"
+ },
+ {
+  "idx": 552,
+  "key": "Dialog.Text_65",
+  "en": "Look at the ruin."
+ },
+ {
+  "idx": 555,
+  "key": "Dialog.Text_66",
+  "en": "Challenge him."
+ },
+ {
+  "idx": 558,
+  "key": "Dialog.Text_67",
+  "en": "Declare his duty fulfilled."
+ },
+ {
+  "idx": 560,
+  "key": "Dialog.Text_68",
+  "en": "Remind him of hope."
+ },
+ {
+  "idx": 561,
+  "key": "Dialog.Text_69",
+  "en": "Join him in hopeless prayer."
+ },
+ {
+  "idx": 551,
+  "key": "Dialog.Text_70",
+  "en": "Listen to him."
+ },
+ {
+  "idx": 554,
+  "key": "Dialog.Text_71",
+  "en": "Could he know who can help you?"
+ },
+ {
+  "idx": 557,
+  "key": "Dialog.Text_72",
+  "en": "You have been judged favorably."
+ },
+ {
+  "idx": 559,
+  "key": "Dialog.Text_73",
+  "en": "You have proved your courage."
+ },
+ {
+  "idx": 562,
+  "key": "Dialog.Text_74",
+  "en": "Beasts lie slain. The weak are safe."
+ },
+ {
+  "idx": 563,
+  "key": "Dialog.Text_75",
+  "en": "The souls are all at peace."
+ },
+ {
+  "idx": 566,
+  "key": "Dialog.Text_76",
+  "en": "You've led them to heaven."
+ },
+ {
+  "idx": 568,
+  "key": "Dialog.Text_77",
+  "en": "You've endured the trials."
+ },
+ {
+  "idx": 569,
+  "key": "Dialog.Text_78",
+  "en": "For the love of all that's holy, run!"
+ },
+ {
+  "idx": 571,
+  "key": "Dialog.Text_79",
+  "en": "Demand to be heard!"
+ },
+ {
+  "idx": 564,
+  "key": "Dialog.Text_80",
+  "en": "Offer to aid him in his toil."
+ },
+ {
+  "idx": 565,
+  "key": "Dialog.Text_81",
+  "en": "Wonder at his workshop."
+ },
+ {
+  "idx": 567,
+  "key": "Dialog.Text_82",
+  "en": "Look at the fruits of his labor."
+ },
+ {
+  "idx": 570,
+  "key": "Dialog.Text_83",
+  "en": "Ask her about your Destiny."
+ },
+ {
+  "idx": 572,
+  "key": "Dialog.Text_84",
+  "en": "Ask her about an item you carry."
+ },
+ {
+  "idx": 574,
+  "key": "Dialog.Text_85",
+  "en": "Ask her about the Judgement."
+ },
+ {
+  "idx": 576,
+  "key": "Dialog.Text_86",
+  "en": "Sacrifice a powerful weapon."
+ },
+ {
+  "idx": 578,
+  "key": "Dialog.Text_87",
+  "en": "Stand trial."
+ },
+ {
+  "idx": 579,
+  "key": "Dialog.Text_88",
+  "en": "Touch the flames."
+ },
+ {
+  "idx": 582,
+  "key": "Dialog.Text_89",
+  "en": "Ask him about an item you carry."
+ },
+ {
+  "idx": 573,
+  "key": "Dialog.Text_90",
+  "en": "Ask him about your destiny."
+ },
+ {
+  "idx": 575,
+  "key": "Dialog.Text_91",
+  "en": "Take one of her swords."
+ },
+ {
+  "idx": 577,
+  "key": "Dialog.Text_92",
+  "en": "Challenge her with a powerful weapon."
+ },
+ {
+  "idx": 580,
+  "key": "Dialog.Text_93",
+  "en": "End her torment."
+ },
+ {
+  "idx": 581,
+  "key": "Dialog.Text_94",
+  "en": "Listen to her words."
+ },
+ {
+  "idx": 583,
+  "key": "Dialog.Text_95",
+  "en": "Maybe he knows who can help you."
+ },
+ {
+  "idx": 585,
+  "key": "Dialog.Text_96",
+  "en": "Learn about the End of Days."
+ },
+ {
+  "idx": 586,
+  "key": "Dialog.Text_97",
+  "en": "Ask for its help."
+ },
+ {
+  "idx": 587,
+  "key": "Dialog.Text_98",
+  "en": "Ask it about your destiny."
+ },
+ {
+  "idx": 588,
+  "key": "Dialog.Text_99",
+  "en": "Ask it about an item."
+ },
+ {
+  "idx": 358,
+  "key": "Dialog.Text_100",
+  "en": "Let her divine your destiny."
+ },
+ {
+  "idx": 359,
+  "key": "Dialog.Text_101",
+  "en": "Ask her about an item."
+ },
+ {
+  "idx": 360,
+  "key": "Dialog.Text_102",
+  "en": "Look at her collection."
+ },
+ {
+  "idx": 361,
+  "key": "Dialog.Text_103",
+  "en": "Walk on the fiery river."
+ },
+ {
+  "idx": 362,
+  "key": "Dialog.Text_104",
+  "en": "Ask him about your destiny."
+ },
+ {
+  "idx": 364,
+  "key": "Dialog.Text_105",
+  "en": "Ask him about an item."
+ },
+ {
+  "idx": 366,
+  "key": "Dialog.Text_106",
+  "en": "Let him speak of the Destined."
+ },
+ {
+  "idx": 368,
+  "key": "Dialog.Text_107",
+  "en": "Challenge it to single combat!"
+ },
+ {
+  "idx": 369,
+  "key": "Dialog.Text_108",
+  "en": "Offer it something to devour."
+ },
+ {
+  "idx": 371,
+  "key": "Dialog.Text_109",
+  "en": "Don't touch the food; only drink."
+ },
+ {
+  "idx": 363,
+  "key": "Dialog.Text_110",
+  "en": "Join the Feast."
+ },
+ {
+  "idx": 365,
+  "key": "Dialog.Text_111",
+  "en": "Kill it!"
+ },
+ {
+  "idx": 367,
+  "key": "Dialog.Text_112",
+  "en": "Trick the monster! Get it drunk!"
+ },
+ {
+  "idx": 370,
+  "key": "Dialog.Text_113",
+  "en": "Kill it now."
+ },
+ {
+  "idx": 372,
+  "key": "Dialog.Text_114",
+  "en": "Approach the Bride of Blood."
+ },
+ {
+  "idx": 373,
+  "key": "Dialog.Text_115",
+  "en": "Approach the Bride of Iron."
+ },
+ {
+  "idx": 375,
+  "key": "Dialog.Text_116",
+  "en": "Approach the One Foretold."
+ },
+ {
+  "idx": 377,
+  "key": "Dialog.Text_117",
+  "en": "Hesitate."
+ },
+ {
+  "idx": 379,
+  "key": "Dialog.Text_118",
+  "en": "Remind her of her daily toil."
+ },
+ {
+  "idx": 381,
+  "key": "Dialog.Text_119",
+  "en": "Speak of her fate, grand and terrible."
+ },
+ {
+  "idx": 374,
+  "key": "Dialog.Text_120",
+  "en": "Give her something of hers."
+ },
+ {
+  "idx": 376,
+  "key": "Dialog.Text_121",
+  "en": "Give her something of hers."
+ },
+ {
+  "idx": 378,
+  "key": "Dialog.Text_122",
+  "en": "Remind her of her past."
+ },
+ {
+  "idx": 380,
+  "key": "Dialog.Text_123",
+  "en": "Prove her fate had meaning."
+ },
+ {
+  "idx": 382,
+  "key": "Dialog.Text_124",
+  "en": "Praise her sacrifices."
+ },
+ {
+  "idx": 384,
+  "key": "Dialog.Text_125",
+  "en": "Remind her of the joys of her past."
+ },
+ {
+  "idx": 386,
+  "key": "Dialog.Text_126",
+  "en": "Give her something of hers."
+ },
+ {
+  "idx": 388,
+  "key": "Dialog.Text_127",
+  "en": "You're close to the end."
+ },
+ {
+  "idx": 389,
+  "key": "Dialog.Text_128",
+  "en": "The relic was bound to your soul."
+ }
+]

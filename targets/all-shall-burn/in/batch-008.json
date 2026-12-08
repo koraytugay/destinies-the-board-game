@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 1671,
+  "key": "Event.next",
+  "en": "Discard any Adversity Cards currently in play. \nDraw two new Adversity Cards."
+ },
+ {
+  "idx": 742,
+  "key": "MapTile.Description_1",
+  "en": "Lights from the Romani camp barely pierce the endless night."
+ },
+ {
+  "idx": 743,
+  "key": "MapTile.Description_2",
+  "en": "The sea is wracked by storms. Waves attack the shore as if with hatred."
+ },
+ {
+  "idx": 744,
+  "key": "MapTile.Description_3",
+  "en": "Fallen trees litter the ground, devastated by the same gale that has thrown the shipwreck this far aground."
+ },
+ {
+  "idx": 745,
+  "key": "MapTile.Description_4",
+  "en": "The damned feast upon the rot. A defiled throne stands atop a hill of bone."
+ },
+ {
+  "idx": 746,
+  "key": "MapTile.Description_5",
+  "en": "Shadows wage their war on the bloodied field in a mockery of battles past. Scavengers feast upon the dying."
+ },
+ {
+  "idx": 747,
+  "key": "MapTile.Description_6",
+  "en": "The earth itself was split in two, and a river of fire flows beneath it. Is hell already upon us?"
+ },
+ {
+  "idx": 748,
+  "key": "MapTile.Description_7",
+  "en": "Talismans and charms hang from the trees marking the wood's edge. Eyes flash in the darkness."
+ },
+ {
+  "idx": 750,
+  "key": "MapTile.Description_9",
+  "en": "Chants and whispered prayers resound. Columns loom in the distance."
+ },
+ {
+  "idx": 622,
+  "key": "MapTile.Description_10",
+  "en": "The Cathedral is burning. So are the pyres beside it. Shadowy figures dance around the flames."
+ },
+ {
+  "idx": 623,
+  "key": "MapTile.Description_11",
+  "en": "The rocks form huge stairs, leading high up. There's only darkness at the top. A bell is ringing in what remains of the church."
+ },
+ {
+  "idx": 624,
+  "key": "MapTile.Description_12",
+  "en": "The air is heavy with pestilence. Dirges to the plague resound. Madmen roam the streets."
+ },
+ {
+  "idx": 1006,
+  "key": "MapTile.UnexploredDescription_2",
+  "en": "The roar of the raging sea mixes with the wails of the damned."
+ },
+ {
+  "idx": 1007,
+  "key": "MapTile.UnexploredDescription_3",
+  "en": "Broken masts peek from behind the treeline."
+ },
+ {
+  "idx": 1008,
+  "key": "MapTile.UnexploredDescription_4",
+  "en": "The air reeks of decay. An echo carries the sounds of celebration."
+ },
+ {
+  "idx": 1009,
+  "key": "MapTile.UnexploredDescription_5",
+  "en": "The clashing of steel echoes over the field."
+ },
+ {
+  "idx": 1010,
+  "key": "MapTile.UnexploredDescription_6",
+  "en": "The wind is hot and reeks of tar."
+ },
+ {
+  "idx": 1011,
+  "key": "MapTile.UnexploredDescription_7",
+  "en": "Beastly howls emanate from the woods."
+ },
+ {
+  "idx": 1012,
+  "key": "MapTile.UnexploredDescription_8",
+  "en": "Despite the heat of the flames, a path to the west chills your soul. A bell tolls."
+ },
+ {
+  "idx": 1014,
+  "key": "MapTile.UnexploredDescription_9",
+  "en": "A stone circle marked by columns and statues, oddly silent. Whispering shades lurk around the edge."
+ },
+ {
+  "idx": 218,
+  "key": "MapTile.UnexploredDescription_11",
+  "en": "Hymns of despair are sung in the ruined homes."
+ },
+ {
+  "idx": 219,
+  "key": "MapTile.UnexploredDescription_12",
+  "en": "The spires burn. Nothing is sacred."
+ },
+ {
+  "idx": 199,
+  "key": "Player.AlternativeName_1",
+  "en": "The Wicked"
+ },
+ {
+  "idx": 200,
+  "key": "Player.AlternativeName_2",
+  "en": "The Profane"
+ },
+ {
+  "idx": 201,
+  "key": "Player.AlternativeName_3",
+  "en": "The Disgraced"
+ },
+ {
+  "idx": 1646,
+  "key": "Player.AlternativeSetupText_2",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:SkullofSaint]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 953,
+  "key": "Player.Name_1",
+  "en": "The Cruel"
+ },
+ {
+  "idx": 954,
+  "key": "Player.Name_2",
+  "en": "The Faithless"
+ },
+ {
+  "idx": 955,
+  "key": "Player.Name_3",
+  "en": "The Coward"
+ },
+ {
+  "idx": 1668,
+  "key": "Player.SetupText_1",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:SacredBanner]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 1669,
+  "key": "Player.SetupText_2",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:HeartofSaint]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 1670,
+  "key": "Player.SetupText_3",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take [[itm:AshesofSaint]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 806,
+  "key": "PoI.Description_9",
+  "en": "A colorful camp, incongruous in this land of ash. A Fortuneteller's wagon beckons."
+ },
+ {
+  "idx": 962,
+  "key": "PoI.Description_10",
+  "en": "The Beast! It feasts upon the ruined camp. Survivors cower."
+ },
+ {
+  "idx": 963,
+  "key": "PoI.Description_11",
+  "en": "A ghostly hunter stalks some invisible prey."
+ },
+ {
+  "idx": 964,
+  "key": "PoI.Description_12",
+  "en": "A spectral woman wanders the fiery shore, performing some strange magic."
+ },
+ {
+  "idx": 965,
+  "key": "PoI.Description_13",
+  "en": "A shadow of a nobleman is tracking some unseen foe."
+ },
+ {
+  "idx": 966,
+  "key": "PoI.Description_14",
+  "en": "A man in doctor's garb walks, consumed by despair. Firelight shines through him."
+ },
+ {
+  "idx": 969,
+  "key": "PoI.Description_15",
+  "en": "A priest speaks words of consolation to some unseen audience, but there's no conviction in his words."
+ },
+ {
+  "idx": 973,
+  "key": "PoI.Description_16",
+  "en": "The tattered form of a nun leads spirits in prayer."
+ },
+ {
+  "idx": 975,
+  "key": "PoI.Description_17",
+  "en": "A soldier, faithful even in death, mourns on the battlefield."
+ },
+ {
+  "idx": 979,
+  "key": "PoI.Description_18",
+  "en": "A shadow of a woodsman sings praises to ancient powers."
+ },
+ {
+  "idx": 980,
+  "key": "PoI.Description_19",
+  "en": "A voracious rat swarm skitters through the field, eager to devour all."
+ },
+ {
+  "idx": 967,
+  "key": "PoI.Description_20",
+  "en": "A famished looking Demon towers over a group of bound victims."
+ },
+ {
+  "idx": 971,
+  "key": "PoI.Description_21",
+  "en": "The Plague Maiden walks again. Men wail as they follow."
+ },
+ {
+  "idx": 976,
+  "key": "PoI.Description_22",
+  "en": "A devilish trader laughs as the innocent sign away their souls."
+ },
+ {
+  "idx": 978,
+  "key": "PoI.Description_23",
+  "en": "A silhouette of a man in bishop's robes flickers in and out of reality."
+ },
+ {
+  "idx": 982,
+  "key": "PoI.Description_24",
+  "en": "Flames surround the one once called Joan, but dare not touch her."
+ },
+ {
+  "idx": 983,
+  "key": "PoI.Description_25",
+  "en": "The One Foretold raises a flaming chalice. Stones crumble where she steps."
+ },
+ {
+  "idx": 986,
+  "key": "PoI.Description_26",
+  "en": "The Angel's light shines in contrast to the dark world."
+ },
+ {
+  "idx": 987,
+  "key": "PoI.Description_27",
+  "en": "A strange blacksmith tirelessly creates true marvels."
+ },
+ {
+  "idx": 990,
+  "key": "PoI.Description_28",
+  "en": "An old storyteller speaks only tales of the End."
+ },
+ {
+  "idx": 985,
+  "key": "PoI.Description_31",
+  "en": "A mail-clad revenant stands guard over a ruined gate."
+ },
+ {
+  "idx": 991,
+  "key": "PoI.Description_33",
+  "en": "ECOMESHECOMESHECOMESHECOMESHECOMESHECOMESHECOMESHECOMESHECOMESHECOM"
+ },
+ {
+  "idx": 322,
+  "key": "PoI.DialogDescription_32",
+  "en": "[[s:poi.void.desc.inner]] Or is there? \"What do you desire?\" whispers the Void."
+ },
+ {
+  "idx": 120,
+  "key": "PoI.Name_2",
+  "en": "Sacrifice"
+ },
+ {
+  "idx": 121,
+  "key": "PoI.Name_3",
+  "en": "Messenger"
+ },
+ {
+  "idx": 122,
+  "key": "PoI.Name_4",
+  "en": "Plague Maiden"
+ },
+ {
+  "idx": 123,
+  "key": "PoI.Name_5",
+  "en": "Doomsayer"
+ },
+ {
+  "idx": 124,
+  "key": "PoI.Name_6",
+  "en": "Devouring Swarm"
+ },
+ {
+  "idx": 125,
+  "key": "PoI.Name_7",
+  "en": "Beast"
+ },
+ {
+  "idx": 126,
+  "key": "PoI.Name_8",
+  "en": "Bride of Iron"
+ },
+ {
+  "idx": 127,
+  "key": "PoI.Name_9",
+  "en": "Bride of Blood"
+ },
+ {
+  "idx": 17,
+  "key": "PoI.Name_10",
+  "en": "Merchant of Fates"
+ },
+ {
+  "idx": 18,
+  "key": "PoI.Name_11",
+  "en": "Demon of Hunger"
+ },
+ {
+  "idx": 19,
+  "key": "PoI.Name_12",
+  "en": "Fortuneteller"
+ },
+ {
+  "idx": 20,
+  "key": "PoI.Name_13",
+  "en": "Blessed Craftsman"
+ },
+ {
+  "idx": 21,
+  "key": "PoI.Name_14",
+  "en": "Martyr"
+ },
+ {
+  "idx": 24,
+  "key": "PoI.Name_15",
+  "en": "One Foretold"
+ },
+ {
+  "idx": 25,
+  "key": "PoI.Name_16",
+  "en": "Heart of Valor"
+ },
+ {
+  "idx": 27,
+  "key": "PoI.Name_17",
+  "en": "Heart of Obedience"
+ },
+ {
+  "idx": 29,
+  "key": "PoI.Name_18",
+  "en": "Heart of Compassion"
+ },
+ {
+  "idx": 31,
+  "key": "PoI.Name_19",
+  "en": "Voice of the Ancient"
+ },
+ {
+  "idx": 23,
+  "key": "PoI.Name_20",
+  "en": "Voice of the Holy"
+ },
+ {
+  "idx": 26,
+  "key": "PoI.Name_21",
+  "en": "Voice of the Mortal"
+ },
+ {
+  "idx": 28,
+  "key": "PoI.Name_22",
+  "en": "Herald of Hope"
+ },
+ {
+  "idx": 30,
+  "key": "PoI.Name_23",
+  "en": "Herald of Resolve"
+ },
+ {
+  "idx": 32,
+  "key": "PoI.Name_24",
+  "en": "Herald of Despair"
+ },
+ {
+  "idx": 35,
+  "key": "PoI.Name_26",
+  "en": "FINALE"
+ },
+ {
+  "idx": 37,
+  "key": "PoI.Name_27",
+  "en": "FINALE"
+ }
+]

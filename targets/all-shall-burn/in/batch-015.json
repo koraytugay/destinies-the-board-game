@@ -1,0 +1,312 @@
+[
+ {
+  "idx": 291,
+  "key": "lose.intelligence.2",
+  "en": "[tech]Lose [[i:pip_int]] [[i:pip_lose]], [[i:pip_int]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 661,
+  "key": "lose.last-scanned",
+  "en": "[tech]Discard the [[last-scanned:item]].[/tech]"
+ },
+ {
+  "idx": 1054,
+  "key": "lose.power.1",
+  "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 1055,
+  "key": "lose.power.2",
+  "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 1716,
+  "key": "lose.stats.all",
+  "en": "[tech]All players lose \n[[i:pip_pow]] [[i:pip_lose]], \n[[i:pip_dex]] [[i:pip_lose]], \n[[i:pip_int]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 675,
+  "key": "poi.abaddon.demand.fail",
+  "en": "You scream your demands, but you are beneath the Judge's attention. As voices claw at your mind, you consider it a blessing. You were not prepared."
+ },
+ {
+  "idx": 128,
+  "key": "poi.abaddon.demand.win",
+  "en": "Whatever madness drives you, your demand reaches the blackness under the tattered hood. Soon, the blackness envelops you. The Void awaits."
+ },
+ {
+  "idx": 247,
+  "key": "poi.abaddon.desc.inner.1",
+  "en": "MESHECOMESHECOMESHECOMESHECO"
+ },
+ {
+  "idx": 248,
+  "key": "poi.abaddon.desc.inner.2",
+  "en": "MESHECOMESHECOMESHECOMESHECO You silence the voice screaming in your head. The time has come. You are ready now."
+ },
+ {
+  "idx": 443,
+  "key": "poi.abaddon.name.0",
+  "en": "Abaddon"
+ },
+ {
+  "idx": 445,
+  "key": "poi.abaddon.name.1",
+  "en": "he comes"
+ },
+ {
+  "idx": 449,
+  "key": "poi.abaddon.name.2",
+  "en": "HE COMES"
+ },
+ {
+  "idx": 454,
+  "key": "poi.abaddon.name.3",
+  "en": "ECOMESHECOMESHECOM"
+ },
+ {
+  "idx": 458,
+  "key": "poi.abaddon.name.4",
+  "en": "THE END"
+ },
+ {
+  "idx": 463,
+  "key": "poi.abaddon.name.5",
+  "en": "ABADDON"
+ },
+ {
+  "idx": 45,
+  "key": "poi.abaddon.run",
+  "en": "You turn and run as voices claw at your mind. Soon, you collapse into a sobbing heap. Finally, away from his dreadful, eyeless gaze."
+ },
+ {
+  "idx": 162,
+  "key": "poi.abaddon.run.fail",
+  "en": "You turn and run. Too late."
+ },
+ {
+  "idx": 816,
+  "key": "poi.angel.desc.inner",
+  "en": "Oh, how it shines! It does little against the overwhelming darkness, but its glow still comforts. \"I am prohibited from interfering in the Judge's work. But perhaps I can still assist you.\""
+ },
+ {
+  "idx": 751,
+  "key": "poi.angel.end.fail",
+  "en": "\"No!\" cries the Angel, as if in pain. Above, you see the Judge, towering over the walls and spires, its eyeless gaze turned toward you. \"Forgive me,\" whispers the Angel, \"I've overstepped my bounds.\""
+ },
+ {
+  "idx": 999,
+  "key": "poi.angel.end.win",
+  "en": "\"Long has the coming of the Judge been foretold. Some mortals were allowed glimpses of this prophecy, but none fully comprehended it. One by one, the seals were broken, until finally, what a man turned to a beast began, the Angel of the Abyss will end.\""
+ },
+ {
+  "idx": 336,
+  "key": "poi.angel.help.fail",
+  "en": "\"I risk much by helping you,\" confesses the Angel, \"and I'm not yet truly certain whether you're the one I was awaiting.\" You feel it staring deep into your soul. \"Sin is still strong within you.\""
+ },
+ {
+  "idx": 109,
+  "key": "poi.angel.help.win",
+  "en": "\"Be warned: I take a great risk helping you.\" The Angel reaches into itself, gathering a handful of light. \"It's a matter between the Judge and the Destined at this point. I hope I'm not wrong about you.\" Its gift radiates warmth and hope."
+ },
+ {
+  "idx": 333,
+  "key": "poi.beast.attention.fail",
+  "en": "You want to show yourself and call out, you truly do! Yet, hidden in the shadows, you're paralyzed with fear. Survivors weep as the beast sniffs the air."
+ },
+ {
+  "idx": 108,
+  "key": "poi.beast.attention.win",
+  "en": "Swallowing your fear, you call out to it before it notices the survivors. Its bloodshot eyes turn toward you, and the beast rushes in your direction. Defend yourself!"
+ },
+ {
+  "idx": 210,
+  "key": "poi.beast.desc.inner.1",
+  "en": "A cursed creature, both a beast and a man, howls its pain to the hidden moon. Horse carcasses surround it, while survivors cower under overturned wagons. Soon, it'll find them."
+ },
+ {
+  "idx": 959,
+  "key": "poi.beast.fight.fail",
+  "en": "It pounces upon you, too quick for you to react."
+ },
+ {
+  "idx": 724,
+  "key": "poi.beast.fight.win",
+  "en": "You dodge its pounce and strike it as it passes you. Your blade glows with unearthly light as the beast stumbles off balance, exposing its neck."
+ },
+ {
+  "idx": 1095,
+  "key": "poi.beast.forgive.fail",
+  "en": "Staring into its tormented eyes, you're unable to utter a word."
+ },
+ {
+  "idx": 553,
+  "key": "poi.beast.forgive.win",
+  "en": "You raise your blade and beg the monster to forgive you. It stops in its tracks and kneels before you, strangely human."
+ },
+ {
+  "idx": 613,
+  "key": "poi.beast.kill",
+  "en": "Its death is quick and painless, and you feel no fear as you deliver the final blow. Its spirit lingers still, clinging to you."
+ },
+ {
+  "idx": 621,
+  "key": "poi.beast.killit",
+  "en": "Fight it!"
+ },
+ {
+  "idx": 935,
+  "key": "poi.beast.retreat",
+  "en": "You barely make it out alive, bearing the claw marks of the Beast."
+ },
+ {
+  "idx": 1059,
+  "key": "poi.beast.sheep.followup",
+  "en": "Such innocence and purity in the dying world. Is this a sign?"
+ },
+ {
+  "idx": 594,
+  "key": "poi.beast.sheep.safe.fail",
+  "en": "The camp is devastated. You find nothing of value."
+ },
+ {
+  "idx": 940,
+  "key": "poi.beast.sheep.safe.win",
+  "en": "You find an unattended white lamb wandering the camp."
+ },
+ {
+  "idx": 357,
+  "key": "poi.beast.sheep.unsafe.fail",
+  "en": "You find nothing as the beast draws closer to the survivors."
+ },
+ {
+  "idx": 936,
+  "key": "poi.beast.sheep.unsafe.win",
+  "en": "You find a lone, white lamb hiding between the wagons. The monster must have missed it!"
+ },
+ {
+  "idx": 1090,
+  "key": "poi.beast.thanks",
+  "en": "The surviving Romani can't thank you enough for your heroic assistance. They immediately prepare to move their camp, unwilling to linger where the cursed beast attacked."
+ },
+ {
+  "idx": 682,
+  "key": "poi.beast.torment",
+  "en": "End its torment."
+ },
+ {
+  "idx": 685,
+  "key": "poi.beggar.desc.inner",
+  "en": "An old man, clearly alive, despite wandering among spirits and revenants. \"I know who you are!\" he says. \"And I have no help for you, aside from my stories. May you find them useful on your path!\""
+ },
+ {
+  "idx": 970,
+  "key": "poi.bishop.ask.judgement.fail",
+  "en": "\"No.\" The Martyr shakes his head as his face shifts again. \"We're not certain you're ready yet. The judgement is dangerous.\""
+ },
+ {
+  "idx": 993,
+  "key": "poi.bishop.desc.inner",
+  "en": "\"Oh, a wayward child!\" say many voices in unison. A revenant adorned in bishop's robes, his visage flickering and shifting, greets you. \"Have you come to atone? We have a judgement prepared!\""
+ },
+ {
+  "idx": 334,
+  "key": "poi.bishop.holy.decline",
+  "en": "\"It might be wise to be careful,\" he says, \"but it might be wise to hurry.\""
+ },
+ {
+  "idx": 175,
+  "key": "poi.bishop.holy.fail",
+  "en": "\"No,\" responds the Martyr, as his voice and face change again. \"A rare and powerful holy object is needed.\""
+ },
+ {
+  "idx": 253,
+  "key": "poi.bishop.holy.relic",
+  "en": "\"Are you sure?\" asks the Martyr. \"This one is bound to your soul. You may yet find it helpful.\""
+ },
+ {
+  "idx": 1138,
+  "key": "poi.bishop.holy.win",
+  "en": "\"Yes!\" Several voices cry out as one. Several faces watch as your sacrifice crumbles to dust. Painful visions strike you. Visions of sickness, claws and fangs. \"You've made a first step. Will you proceed with the judgement?\" The Martyr extends his hand. It shifts and flickers."
+ },
+ {
+  "idx": 772,
+  "key": "poi.bishop.trial.CO",
+  "en": "And yet, in each of those moments of death, you accept the end, again and again."
+ },
+ {
+  "idx": 775,
+  "key": "poi.bishop.trial.CR",
+  "en": "You come to your senses broken and weeping. The Martyr watches in silence."
+ },
+ {
+  "idx": 774,
+  "key": "poi.bishop.trial.FA",
+  "en": "And in each of those final moments that are and aren't your own… there is solace in prayer."
+ },
+ {
+  "idx": 684,
+  "key": "poi.bishop.trial.fail",
+  "en": "\"Feel our pain,\" says the Martyr, and a white hot flash of suffering pierces you, stronger than you can bear. You stumble back. \"Maybe you are not yet ready,\" the Martyr suggests. \"Come back soon.\""
+ },
+ {
+  "idx": 1638,
+  "key": "poi.bishop.trial.win",
+  "en": "\"Feel our pain,\" says the Martyr, and so you do. A village church. Winter. You cry out as your blood paints the snow. The Beast howls. The silence of the chapel shattered by your scream as the swarm devours you alive. Pain. Lungs filling with bile as the plague claims you. Bells are ringing. A cold wind washes over you as you fall, collapsing on the stones below."
+ },
+ {
+  "idx": 674,
+  "key": "poi.blacksmith.desc.inner",
+  "en": "Clang! The hammer falls again. Clang! Endless rhythm, endless work. The Craftsman's eyes burn with the light of Heaven. His human form feels… off, somehow. \"Fear not,\" rings his voice, \"I've been sent to assist you.\""
+ },
+ {
+  "idx": 726,
+  "key": "poi.bob.blood.fail",
+  "en": "\"A blood sacrifice for the Bride of Blood!\" she laughs. \"Nothing else!\""
+ },
+ {
+  "idx": 1703,
+  "key": "poi.bob.blood.followup",
+  "en": "\"And more will flow!\" Her voice is a hissing whisper, no longer human. Her face is withered and gaunt. Her eyes are pits of darkness. Her claws are razor sharp."
+ },
+ {
+  "idx": 112,
+  "key": "poi.bob.blood.item.win",
+  "en": "\"Yes, the blood once spilled; hear how it sings!\" Her glee is unnerving."
+ },
+ {
+  "idx": 790,
+  "key": "poi.bob.blood.wound.win",
+  "en": "You cut yourself deep, letting the blood flow. She inhales sharply."
+ },
+ {
+  "idx": 656,
+  "key": "poi.bob.desc.outer",
+  "en": "The earth around her bleeds."
+ },
+ {
+  "idx": 815,
+  "key": "poi.bob.ending.desc.inner",
+  "en": "Where she steps, the earth bleeds. Her mere presence is pain.\nBehind her, a column of unfortunates drag their feet, following against their will. They cry out to heaven, bemoaning their fates."
+ },
+ {
+  "idx": 752,
+  "key": "poi.bob.free.fail",
+  "en": "You grab one of the poor souls she is dragging behind her, doing your best to shake some reason into him. He cries and begs for salvation, but won't leave her side."
+ },
+ {
+  "idx": 157,
+  "key": "poi.bob.free.win",
+  "en": "The poor man cries and begs for mercy, but he won't leave her side. A battered crosier falls from his hands. Who was he, before all this?"
+ },
+ {
+  "idx": 116,
+  "key": "poi.bob.opening.desc.inner",
+  "en": "\"Much blood has been spilled,\" she says, \"and more will follow.\" She gestures toward you, and you feel a pull on your very soul. \"Come, fight me, as I was cursed to do. Lest the innocents suffer.\""
+ },
+ {
+  "idx": 1644,
+  "key": "poi.bob.remove",
+  "en": "The Bride of Blood bears her curse no longer. Is she free, or will her spirit linger?"
+ }
+]

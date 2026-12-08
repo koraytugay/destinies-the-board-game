@@ -1,0 +1,242 @@
+[
+ {
+  "idx": 230,
+  "key": "poi.bob.silence.fail",
+  "en": "She has become something else. Something fast and dangerous. Her claws cut into your body and soul as you run in terror, leaving her poor thralls to their fates."
+ },
+ {
+  "idx": 56,
+  "key": "poi.bob.silence.win",
+  "en": "She hisses and spits burning ichor, but you gracefully dodge out of the way. She slashes, but her claws cut only air. As you strike her down, she becomes a mere human again. \"Thank you…\" she whispers. The strange spell breaks. Her followers cheer."
+ },
+ {
+  "idx": 1733,
+  "key": "poi.bob.torment",
+  "en": "\"No,\" she says, her smile inhumanly wide. \"Their torment ends with mine.\""
+ },
+ {
+  "idx": 1659,
+  "key": "poi.bob.words.fail",
+  "en": "She falls silent. Maybe you're not ready for her revelations just yet."
+ },
+ {
+  "idx": 601,
+  "key": "poi.bob.words.win",
+  "en": "\"Not for me the chalice of flame.\" She bows her head, bloody tears flowing from her eyes. \"Not for me the prophecy. Only this monstrous curse.\" She gestures toward her retinue of damned souls. \"End my torment to end theirs. Bring me the blood I so crave and awaken my monstrous form. Then… cut me down. Please.\""
+ },
+ {
+  "idx": 1731,
+  "key": "poi.boi.challenge.fail",
+  "en": "Without a weapon to challenge her, you are ignored as her followers cry out in pain."
+ },
+ {
+  "idx": 217,
+  "key": "poi.boi.challenge.sword",
+  "en": "\"Don't I have enough swords?\" she asks, gesturing at the ring of blades surrounding her."
+ },
+ {
+  "idx": 285,
+  "key": "poi.boi.challenge.weapon",
+  "en": "\"Finally!\" she exclaims, relieved as the crowd bound to her gazes at you with hope. \"Are you the one to finally end it?\" The circle of swords whirls ever faster. Her eyes are pits of darkness, and her visage is that of a desiccated corpse. \"Come!\" shrieks a voice no longer human. \"Destroy the monster you have sought!\""
+ },
+ {
+  "idx": 1688,
+  "key": "poi.boi.desc.outer",
+  "en": "A circle of swords surrounds her."
+ },
+ {
+  "idx": 105,
+  "key": "poi.boi.end.fail",
+  "en": "The swords rise; the swords fall. As your blood flows, you are forced back. You see hope fading from the tormented followers' eyes."
+ },
+ {
+  "idx": 785,
+  "key": "poi.boi.end.win",
+  "en": "Her swords swirl around you as you weave through the dancing blades. As your weapon strikes the Bride of Iron, she's human again. \"Thank you…\" she whispers. Her followers stare incredulously, eternally grateful for breaking the spell that held them in thrall. The aura of terror is gone. You are at peace."
+ },
+ {
+  "idx": 1674,
+  "key": "poi.boi.ending.desc.inner",
+  "en": "The circle of swords weightlessly floats in the hot breeze.\nBehind her walks a procession of flagellants, blindly following their failed prophet. Their moves are forced, as if they were stripped of their will. Their eyes are full of pain."
+ },
+ {
+  "idx": 330,
+  "key": "poi.boi.hear.fail",
+  "en": "She speaks dark truths that wither your memory. You struggle to concentrate on her revelations."
+ },
+ {
+  "idx": 662,
+  "key": "poi.boi.hear.win",
+  "en": "\"I thought myself his herald,\" she sighs. \"Oh, how wrong I was, cursed to bring torment, as everything burns. If you challenge me as the monster I've become,\" she says, over the wails of her followers, \"I will be free, and they will no longer suffer. But be warned! No ordinary sword can harm me anymore!\""
+ },
+ {
+  "idx": 795,
+  "key": "poi.boi.opening.desc.inner",
+  "en": "\"Have you come to kill me?\" she asks. \"Such is my curse and my final role. Come, let me revel in my monstrous form. Or will you flee, letting these innocents suffer?\""
+ },
+ {
+  "idx": 627,
+  "key": "poi.boi.remove",
+  "en": "The Bride of Iron is no more; is she free at last, or will her soul wander, still?"
+ },
+ {
+  "idx": 1048,
+  "key": "poi.boi.sword.fail",
+  "en": "The blade escapes your fingers, cutting them deep. \"As iron does,\" she says. Her followers cry for salvation."
+ },
+ {
+  "idx": 1033,
+  "key": "poi.boi.sword.win",
+  "en": "You take one of the floating swords, as the flagellants beg to be saved."
+ },
+ {
+  "idx": 660,
+  "key": "poi.bride.H.desc.inner",
+  "en": "Despite her kind looks and humble attire, dread rises inside you as you approach her."
+ },
+ {
+  "idx": 794,
+  "key": "poi.bride.H.desc.outer",
+  "en": "She might have been a simple woman once."
+ },
+ {
+  "idx": 1031,
+  "key": "poi.bride.R.desc.inner",
+  "en": "Despite her regal looks and noble dress, an air of terror surrounds her."
+ },
+ {
+  "idx": 1649,
+  "key": "poi.bride.R.desc.outer",
+  "en": "Once, she might have been a noble."
+ },
+ {
+  "idx": 610,
+  "key": "poi.bride.W.desc.inner",
+  "en": "Despite the air of wisdom surrounding her, there's something terrifying in her presence."
+ },
+ {
+  "idx": 738,
+  "key": "poi.bride.W.desc.outer",
+  "en": "Once, her wisdom was much sought after."
+ },
+ {
+  "idx": 709,
+  "key": "poi.bride.no.desc.outer",
+  "en": "Not anymore."
+ },
+ {
+  "idx": 206,
+  "key": "poi.corruptor.dark.fail",
+  "en": "\"What are you trying to prove? Clearly, my soul is darker!\""
+ },
+ {
+  "idx": 327,
+  "key": "poi.corruptor.dark.holy",
+  "en": "\"I'm not worthy to stand in the presence of the sacred! May I be damned forever!\""
+ },
+ {
+  "idx": 812,
+  "key": "poi.corruptor.dark.win",
+  "en": "He gazes at your dark gift in astonishment. \"How terrible it is,\" he whispers. \"I can hardly bear its corruption…\" A realization dawns on his face, as his form begins to fade. \"There's yet light in me…\""
+ },
+ {
+  "idx": 269,
+  "key": "poi.corruptor.desc.inner",
+  "en": "Out of all the Destined Ones, it was he who caused the most pain and misery. Now he bemoans his curse, believing himself to be beyond redemption… But is he really cursed? Was it not his fated task that brought him to his current state?"
+ },
+ {
+  "idx": 619,
+  "key": "poi.corruptor.hear.fail",
+  "en": "His words are the ramblings of a madman, concerning events and places you don't know. Curses, plagues and maidens – what is the meaning of this?"
+ },
+ {
+  "idx": 284,
+  "key": "poi.corruptor.hear.win",
+  "en": "\"A curse lies upon me!\" he exclaims, tearing his mask off. No. His soul still shines bright. Maybe if you brought him something truly dark and devilish, he'd realize this."
+ },
+ {
+  "idx": 1673,
+  "key": "poi.devil.CO",
+  "en": "Again, you have conquered your fear."
+ },
+ {
+  "idx": 1676,
+  "key": "poi.devil.CR",
+  "en": "You enjoy the prisoners' gratitude, still unused to it."
+ },
+ {
+  "idx": 1675,
+  "key": "poi.devil.FA",
+  "en": "Its prisoners don't have much to give, but sometimes gratitude is its own reward."
+ },
+ {
+  "idx": 1666,
+  "key": "poi.devil.challenge",
+  "en": "The Devil struggles to speak, its words coming out as disjointed barely coherent shrieks. \"Failed, cursed! Rhyme, taken! Only hunger left! All to devour!\" It extends its hand toward you. You try to approach, but the pile of bone shifts, forcing you back down. \"No! Sate the hunger with blood-soul-life! Only then fight!\" The meaning is clear. Offer it a sacrifice worth devouring, and it will accept your challenge."
+ },
+ {
+  "idx": 611,
+  "key": "poi.devil.challenge.fail",
+  "en": "Bones piled on the ground overtake you in a great wave. How dare you disrespect a Demon of Hell! It requires a sacrifice it can eat. Be it blood, or a soul, or a life, you must slake its hunger."
+ },
+ {
+  "idx": 683,
+  "key": "poi.devil.challenge.food",
+  "en": "You really believed it would be swayed to fight you by something so readily available at its own feast? It demands something of greater worth. \"Blood-life-soul,\" it shrieks, barely coherent. \"All to devour!\""
+ },
+ {
+  "idx": 278,
+  "key": "poi.devil.challenge.win",
+  "en": "\"Feast! Sate the hunger!\" it cackles. As you pass the sacrifice onto its clawed hand, the deed weighs heavily upon your soul. But after a moment of grisly chewing, the Demon steps down from its throne. Prisoners weep. The challenge is accepted."
+ },
+ {
+  "idx": 288,
+  "key": "poi.devil.desc.inner",
+  "en": "Unearthly music resounds. Tables buckle under the weight of food. Innocents cry, bound and chained, as the Demon laughs on its throne of skulls. Soon, you know, they'll all be devoured to sate its appetite."
+ },
+ {
+  "idx": 692,
+  "key": "poi.devil.drink.fail",
+  "en": "The wine is intoxicating. Shapes twist in the darkness, calling you to taste the other offerings. Despite yourself, you listen."
+ },
+ {
+  "idx": 297,
+  "key": "poi.devil.drink.win",
+  "en": "An uneasy feeling seizes you as you reach the tables. You dare not try the food, only taking a sip of wine. It's intoxicating. You grab a bottle, but don't drink any more."
+ },
+ {
+  "idx": 706,
+  "key": "poi.devil.end",
+  "en": "The Devil is sent back to hell. The Feast ends at last."
+ },
+ {
+  "idx": 1039,
+  "key": "poi.devil.feast.fail",
+  "en": "Hunger overtakes you as you wolf down strange victuals. With savage ferocity, you swallow as much as you can, before succumbing to unnatural sleep."
+ },
+ {
+  "idx": 1022,
+  "key": "poi.devil.feast.opening",
+  "en": "The tables are mercifully shrouded in darkness, so you can't be certain exactly what you are eating."
+ },
+ {
+  "idx": 1032,
+  "key": "poi.devil.feast.win",
+  "en": "You eat, more and more, and your hunger only grows. Forcing yourself to stop, you leave with your belly full and your conscience heavy."
+ },
+ {
+  "idx": 996,
+  "key": "poi.devil.fight.fail",
+  "en": "You quickly realize why it accepted your challenge. Your strength and speed are no match for the Demon, and, barely avoiding death in its maw, you must retreat."
+ },
+ {
+  "idx": 727,
+  "key": "poi.devil.fight.win",
+  "en": "Clearly, it accepted your challenge believing you to be easy prey. The look of panic in its eyes, as it stumbles and falls under your blows, shows how much it was mistaken. There's no fear in your heart as you cut it down.\nIts blood burns your hands, leaving painful marks. Its innocent victims praise your might as you free them from their chains."
+ },
+ {
+  "idx": 1680,
+  "key": "poi.devil.trophy",
+  "en": "You take a grisly trophy from the fallen beast."
+ }
+]

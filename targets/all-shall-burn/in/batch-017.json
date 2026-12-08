@@ -1,0 +1,287 @@
+[
+ {
+  "idx": 337,
+  "key": "poi.doomsayer.help.destined",
+  "en": "They were all chosen once, in the near or far past, for things greater than they could comprehend. Now, in their final task, they wander the Earth, unaware of their death. Trapped in the consequences of their actions.\nSeek out what they want to send them to rest."
+ },
+ {
+  "idx": 1717,
+  "key": "poi.doomsayer.help.notyours",
+  "en": "If you wish, of course. They might not take part in your destiny, but they might still prove helpful."
+ },
+ {
+  "idx": 286,
+  "key": "poi.doomsayer.help.yours",
+  "en": "It is your destiny to do so, after all, and they will prove helpful."
+ },
+ {
+  "idx": 733,
+  "key": "poi.guardian.challenge.fail",
+  "en": "He fights with the desperation of a man who has lost all. You must retreat, chased by his curses."
+ },
+ {
+  "idx": 698,
+  "key": "poi.guardian.challenge.noweapon",
+  "en": "He responds with grim laughter. \"I remember besting a knight better armed!\""
+ },
+ {
+  "idx": 997,
+  "key": "poi.guardian.challenge.win",
+  "en": "Steel clashes, warriors test their skill, but determined as the guardian might be, he is no match for you. He falls to his knees, awaiting the killing blow."
+ },
+ {
+  "idx": 666,
+  "key": "poi.guardian.desc.inner",
+  "en": "As men succumbed to the plague, he stood guard. As a crazed horde assailed him, he stood guard. Even now, under the rain of fire, he still guards the dust and ruin that surrounds him. What else does he have left?"
+ },
+ {
+  "idx": 256,
+  "key": "poi.guardian.fulfilled.fail",
+  "en": "He doesn't listen, kneeling, unmoving like a statue."
+ },
+ {
+  "idx": 1403,
+  "key": "poi.guardian.fulfilled.win",
+  "en": "He weeps at your words, but these are tears of joy. He gives you silent thanks as he fades away."
+ },
+ {
+  "idx": 1704,
+  "key": "poi.guardian.ruin.fail",
+  "en": "The ruined walls look… wrong. What is this city? Is this place even real, or is it torn from your cursed memories?"
+ },
+ {
+  "idx": 609,
+  "key": "poi.guardian.ruin.win",
+  "en": "The wall of… you realize you don't even know in what cursed place you've found yourself. You do, however, find something of value among the debris."
+ },
+ {
+  "idx": 1071,
+  "key": "poi.hunter.arm.fail",
+  "en": "\"Do you mock me, good knight?\" he asks. \"I have a monster to hunt, and my mistress is impatient!\""
+ },
+ {
+  "idx": 208,
+  "key": "poi.hunter.arm.win",
+  "en": "He eagerly grabs the weapon. \"Finally! I can face…\" – understanding dawns on his face as you watch with compassion – \"…the end.\" With a peaceful smile, he disappears like a wisp of smoke."
+ },
+ {
+  "idx": 272,
+  "key": "poi.hunter.desc.inner",
+  "en": "He was a hunter in life, and he still stalks a terrible beast. Malice drove him, but not his own, but that of his cruel mistress. Now, trapped in an endless hunt, he wanders, searching for his prey and the weapon to slay it."
+ },
+ {
+  "idx": 958,
+  "key": "poi.hunter.fight.fail",
+  "en": "In life, he must have been quite a warrior! You retreat, bleeding, as he resumes his hunt, showing no sign of remembering your encounter."
+ },
+ {
+  "idx": 1023,
+  "key": "poi.hunter.fight.win",
+  "en": "He is no match for you. You take what you can from his corpse, but soon it fades. And there he is again, in his endless hunt. He doesn't seem to remember you."
+ },
+ {
+  "idx": 294,
+  "key": "poi.hunter.remove",
+  "en": "The Heart of Obedience is no longer bound by his mission."
+ },
+ {
+  "idx": 352,
+  "key": "poi.joan.ask.judgement.fail",
+  "en": "\"Oh, my old comrade,\" she smiles, \"I burned for all this to happen, and my pain shall be yours, too. But I'm uncertain whether you're ready yet.\""
+ },
+ {
+  "idx": 934,
+  "key": "poi.joan.ask.judgement.win",
+  "en": "\"My old comrade, ready to be judged for the sake of us all… Oh, how you've changed!\" She smiles as the flames rise higher. \"Listen, then. You will burn in the end, and I offer but a taste of these flames. But before that, a weapon of war must be sacrificed, as I was sacrificed. A powerful one, no mere sword will do… But beware!\" She looks you dead in the eye. \"The cost shall be great!\""
+ },
+ {
+  "idx": 542,
+  "key": "poi.joan.desc.inner",
+  "en": "She stands amidst the flames, her armor blackened, but she suffers no burns. \"I burned once, before the darkness came,\" she explains, as if it were the most mundane of things. \"You've changed since we last met. Did you come to be judged?\""
+ },
+ {
+  "idx": 172,
+  "key": "poi.joan.flames.fail",
+  "en": "It burns. What did you expect? You recoil in pain \"It is not your time to burn,\" she laughs. \"Not yet.\""
+ },
+ {
+  "idx": 42,
+  "key": "poi.joan.flames.win",
+  "en": "It burns, and in the pain you find a cleansing power. The Sacrifice watches with interest as you reach into the flames and retrieve a burning torch in your blackened hand."
+ },
+ {
+  "idx": 1682,
+  "key": "poi.joan.trial.fail.CO",
+  "en": "In fear, you recoil."
+ },
+ {
+  "idx": 1684,
+  "key": "poi.joan.trial.fail.CR",
+  "en": "Why do you subject yourself to this? You recoil."
+ },
+ {
+  "idx": 1683,
+  "key": "poi.joan.trial.fail.FA",
+  "en": "Some would find solace in faith. Not you. You recoil."
+ },
+ {
+  "idx": 341,
+  "key": "poi.joan.trial.fail.followup",
+  "en": "The Sacrifice sighs. \"Maybe you're not ready after all.\""
+ },
+ {
+  "idx": 1026,
+  "key": "poi.joan.trial.fail.open",
+  "en": "Fire burns in the darkness. It scorches your soul, blackens your mind. The pain is too much to bear."
+ },
+ {
+  "idx": 811,
+  "key": "poi.joan.trial.win",
+  "en": "Darkness and flames surround you. It burns, oh, how it burns to be touched by the red fingers of the pyre. It scars your body, and it scorches your soul. It blackens your mind. And yet, you endure."
+ },
+ {
+  "idx": 710,
+  "key": "poi.joan.trial.win.followup",
+  "en": "The Sacrifice looks at you as you step out of the flames. She smiles. You can still smell smoke."
+ },
+ {
+  "idx": 1735,
+  "key": "poi.joan.weapon.fail",
+  "en": "\"This will not do,\" she responds. \"A powerful weapon must be sacrificed for the judgement to commence.\""
+ },
+ {
+  "idx": 224,
+  "key": "poi.joan.weapon.sword",
+  "en": "\"No mere sword will suffice,\" she shakes her head as firelight dances in her eyes. \"A more unique offering is required.\""
+ },
+ {
+  "idx": 1,
+  "key": "poi.joan.weapon.win",
+  "en": "Her hand touches your gift, and under this touch it blackens and burns to ash. \"So be it,\" intones the Sacrifice, the one they once called Joan. \"Let there be a judgement.\""
+ },
+ {
+  "idx": 663,
+  "key": "poi.judgement.reaction.CO.1",
+  "en": "Just this once, you feel no fear."
+ },
+ {
+  "idx": 664,
+  "key": "poi.judgement.reaction.CO.2",
+  "en": "And again, in this fateful moment, you feel no fear."
+ },
+ {
+  "idx": 665,
+  "key": "poi.judgement.reaction.CO.3",
+  "en": "And at last, you are certain. Like dry weeds, all your fear is burned away."
+ },
+ {
+  "idx": 679,
+  "key": "poi.judgement.reaction.CR.1",
+  "en": "Why? Why do you subject yourself to such tortures when it's not your fate to do so?"
+ },
+ {
+  "idx": 680,
+  "key": "poi.judgement.reaction.CR.2",
+  "en": "Why. Why do you torture yourself so?"
+ },
+ {
+  "idx": 681,
+  "key": "poi.judgement.reaction.CR.3",
+  "en": "All this torture, these trials, for what? Are you cruel to yourself as well?"
+ },
+ {
+  "idx": 670,
+  "key": "poi.judgement.reaction.FA.1",
+  "en": "Is this how it is to have faith?"
+ },
+ {
+  "idx": 671,
+  "key": "poi.judgement.reaction.FA.2",
+  "en": "And again, you find solace. Faith?"
+ },
+ {
+  "idx": 673,
+  "key": "poi.judgement.reaction.FA.3",
+  "en": "And at last, you are certain. What has driven you on this quest is faith, and it burns strong."
+ },
+ {
+  "idx": 537,
+  "key": "poi.maiden.desc.inner",
+  "en": "The Plague Maiden leads her grim procession forward. Men and women, unwilling and terrified, follow her as if dragged by invisible chains. Her virulent miasma is overwhelming."
+ },
+ {
+  "idx": 1641,
+  "key": "poi.maiden.hymns.fail",
+  "en": "As the plague overtakes your body, so does your mind buckle against the dark dirges you hear. You're uncertain how you get away, but you still feel the dark things clawing at your soul."
+ },
+ {
+  "idx": 599,
+  "key": "poi.maiden.hymns.win",
+  "en": "Dark and terrible truths are being sung, ancient beyond measure. You steel your will, careful not to lose yourself in the dark melodies. You will not speak of what was revealed to you."
+ },
+ {
+  "idx": 268,
+  "key": "poi.maiden.retreat",
+  "en": "You are forced to retreat before her miasma overtakes you."
+ },
+ {
+  "idx": 1087,
+  "key": "poi.maiden.shield.fail",
+  "en": "Without protection, neither holy nor mundane, you choke and retch as she comes near."
+ },
+ {
+  "idx": 1736,
+  "key": "poi.maiden.shield.followup",
+  "en": "She turns her head, as if surprised, and raises her scythe in a silent challenge. Her victims wail, with nowhere to hide."
+ },
+ {
+  "idx": 1692,
+  "key": "poi.maiden.shield.holy",
+  "en": "With a holy aura protecting you from the worst of her power, you are able to approach the Plague Maiden."
+ },
+ {
+  "idx": 340,
+  "key": "poi.maiden.shield.medicine",
+  "en": "Fortified against the plague, you manage to avoid the worst of its effects. Fighting for breath, you approach the Plague Maiden."
+ },
+ {
+  "idx": 615,
+  "key": "poi.maiden.strike.fail",
+  "en": "Her scythe looks corroded and weak, but still it stops your blow with no difficulty. As the Maiden's aura saps your strength, you can't fight for long."
+ },
+ {
+  "idx": 282,
+  "key": "poi.maiden.strike.win",
+  "en": "She tries to block your strike, but too slowly! Her skull rolls on the scorched ground, and as you look into her empty eyes one last time, you feel no fear."
+ },
+ {
+  "idx": 1702,
+  "key": "poi.maiden.talk.fail",
+  "en": "Without thinking, you approach the procession. Questions you wanted to ask won't leave your mouth. Instead, you join them in their song. Fog starts to cloud your mind, before sheer terror forces you to break away and flee."
+ },
+ {
+  "idx": 0,
+  "key": "poi.maiden.talk.win",
+  "en": "You offer help. Their tortured eyes beg for it, but they say nothing. One tormented victim slips something into your hand."
+ },
+ {
+  "idx": 1037,
+  "key": "poi.maiden.winner",
+  "en": "Her grim procession, free from their bonds, praises their savior."
+ },
+ {
+  "idx": 618,
+  "key": "poi.noble.desc.inner",
+  "en": "He dreamed of heroic deeds. He dreamed of respect and admiration. Did he slay the monster he set out to hunt? He sits here, consumed with despair, longing after the hunt long forgotten."
+ },
+ {
+  "idx": 773,
+  "key": "poi.noble.raise.fail",
+  "en": "He just shakes his head. \"No rest until I finish the hunt.\""
+ },
+ {
+  "idx": 163,
+  "key": "poi.noble.raise.win",
+  "en": "\"Thank you, kind knight,\" he says, still despondent. \"There's no hope for me until I finish my hunt, but a sympathetic soul always helps! Here, take this. May it help you on your quest!\""
+ }
+]

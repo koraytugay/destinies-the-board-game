@@ -1,0 +1,232 @@
+[
+ {
+  "idx": 632,
+  "key": "finale.CR.monsters.1.wait.base",
+  "en": "You're patient. You wait for its move. The thing takes a step forward, but does not attack."
+ },
+ {
+  "idx": 728,
+  "key": "finale.CR.monsters.1.wait.fail",
+  "en": "The wait is unnerving. The eyeless gaze from under the hood meets yours, and you feel cold sweat running down your back. Immobile, you stand for what feels like ages. An eternity passes."
+ },
+ {
+  "idx": 326,
+  "key": "finale.CR.monsters.1.wait.win",
+  "en": "It utters no words, but points its pale finger toward you and beckons you to approach. Is it mocking you?"
+ },
+ {
+  "idx": 226,
+  "key": "finale.CR.monsters.2.attack.fail",
+  "en": "You won't be defeated so close to the end! You strike, but it moves out of the way like a wisp of smoke. It retaliates with its burning blade and draws blood, too fast for you to react. You stumble backwards."
+ },
+ {
+  "idx": 1297,
+  "key": "finale.CR.monsters.2.attack.win",
+  "en": "You won't be defeated so close to the end! You strike, and it buckles under your blow. Did you do any real harm? Impossible to tell under the cloak of darkness. It retaliates with its burning blade and draws blood, too fast for you to react."
+ },
+ {
+  "idx": 335,
+  "key": "finale.CR.monsters.2.itwaits",
+  "en": "It stands, unnervingly motionless. You await the attack, but it doesn't come."
+ },
+ {
+  "idx": 1020,
+  "key": "finale.CR.monsters.2.retreat.fail",
+  "en": "Fear overtakes you, and you stumble backwards, nearly dropping your weapon. It watches and waits, motionless."
+ },
+ {
+  "idx": 186,
+  "key": "finale.CR.monsters.2.retreat.win",
+  "en": "You take a few steps backwards. It doesn't follow, but you observe it carefully. What does it want from you?"
+ },
+ {
+  "idx": 1013,
+  "key": "finale.CR.monsters.3.attack.base",
+  "en": "If you want to win, you must do it fast. Your opponent feels neither fear nor exhaustion, while you grow weaker by the minute…"
+ },
+ {
+  "idx": 1245,
+  "key": "finale.CR.monsters.3.attack.fail",
+  "en": "You charge again, and it responds with a quick stab. There's only one thing you can do. You don't move out of the way; you let the burning blade impale you. Then, as it tries to liberate its weapon, sending spasms of pain through your body, you strike. Your blade cleaves the spectral flesh."
+ },
+ {
+  "idx": 1058,
+  "key": "finale.CR.monsters.3.attack.win",
+  "en": "You charge again, and attack, over and over. It blocks the first few blows, inflicts several grazes upon your flesh, but finally its defense breaks. Another strike sends it reeling backwards, your blade cutting deep into its spectral flesh."
+ },
+ {
+  "idx": 98,
+  "key": "finale.CR.monsters.3.drop",
+  "en": "Your weapon drops into the Void."
+ },
+ {
+  "idx": 267,
+  "key": "finale.CR.monsters.3.giveup.fail",
+  "en": "You wait for a sign, any sign, that it will accept your surrender. There is none, as you stand unmoving for eons. You're painfully aware you will not survive the duel much longer, so what other choice is there?"
+ },
+ {
+  "idx": 827,
+  "key": "finale.CR.monsters.3.giveup.win",
+  "en": "You won't fight any longer. There's no winning here, and you're just so very tired… If it doesn't accept your surrender… well, looking back at your life, maybe that's what you deserve."
+ },
+ {
+  "idx": 1035,
+  "key": "finale.CR.monsters.4.face",
+  "en": "Its face is human, dirty and beaten… You know that face."
+ },
+ {
+  "idx": 732,
+  "key": "finale.CR.monsters.4.freezes",
+  "en": "Its touch freezes and burns, and as it takes your hand, you can't force yourself to make a move. Guilt races through your mind."
+ },
+ {
+  "idx": 753,
+  "key": "finale.CR.monsters.4.itrises",
+  "en": "But finally it rises and removes its hood."
+ },
+ {
+  "idx": 696,
+  "key": "finale.CR.monsters.4.kneel",
+  "en": "You fall to your knees, unable to utter a word. An eternity passes."
+ },
+ {
+  "idx": 703,
+  "key": "finale.CR.monsters.4.knees",
+  "en": "He looks at you, and you fall to your knees."
+ },
+ {
+  "idx": 791,
+  "key": "finale.CR.monsters.4.memories",
+  "en": "Memories strike you as you remember the man you punished so cruelly on the walls of the City of Lilies, right before meeting… Her."
+ },
+ {
+  "idx": 1643,
+  "key": "finale.CR.monsters.4.removes",
+  "en": "The creature rises and removes its hood."
+ },
+ {
+  "idx": 951,
+  "key": "finale.CR.monsters.5.accept.win",
+  "en": "Why did you think yourself redeemed? You are the Cruel One. You deserve this end. Maybe this is the price that must be paid for the world."
+ },
+ {
+  "idx": 693,
+  "key": "finale.CR.monsters.5.convince.win",
+  "en": "You tell of your meeting with the One Foretold, of all your deeds that followed. Of the innocents you saved, risking your life over and over again… He listens. He nods. Finally, he drops the burning blade. The flames spread."
+ },
+ {
+  "idx": 707,
+  "key": "finale.CR.monsters.5.fail",
+  "en": "You try to speak, but can only sob. What is there to talk about? You've always been an evil man, and if this is the price of justice for the world, then you deserve punishment. You close your eyes and wait."
+ },
+ {
+  "idx": 95,
+  "key": "finale.CR.monsters.5.wait",
+  "en": "You bow your head, but the blow doesn't come. \"Truly, you have changed,\" you hear as he drops the burning blade. The flames spread."
+ },
+ {
+  "idx": 298,
+  "key": "finale.CR.monsters.6.burn",
+  "en": "And so you burn. Flames scorch your body. Cleanse your soul until every impurity is burned away. No cruelty remains."
+ },
+ {
+  "idx": 144,
+  "key": "finale.CR.monsters.desc.1",
+  "en": "Darkness surrounds you. A boundless ocean of Void. You draw your weapon, ready for whatever may come. The wound in your chest burns.\nThere, a movement! A robed silhouette, darkness beneath its hood, a burning blade in its hand… Somehow, no longer a towering giant. You may yet stand a chance!"
+ },
+ {
+  "idx": 145,
+  "key": "finale.CR.monsters.desc.2",
+  "en": "It shrieks, taking another wide swing with its blade. You dodge out of the way as rage blurs your senses. You've proven yourself! You saved all those people! What else does it want?! It raises its blade again, never tiring. Unlike you."
+ },
+ {
+  "idx": 146,
+  "key": "finale.CR.monsters.desc.3",
+  "en": "It waits, silent and unmoving. There's a sense of expectation in its eyeless gaze, but what does it want? Why doesn't it attack? You're tired now, unsure how much longer you can fight it."
+ },
+ {
+  "idx": 147,
+  "key": "finale.CR.monsters.desc.4",
+  "en": "It wants to test you? You will show it a test! It lies before you, broken and squealing, as you stand over it, triumphant, relishing its pain… No. No, what has gotten into you? Panic floods you, as you realize you're slipping back into your old ways. You look at it again, not as an enemy, but as what it really is. A suffering creature, deserving only pity. It reaches toward you."
+ },
+ {
+  "idx": 148,
+  "key": "finale.CR.monsters.desc.5",
+  "en": "The man stands before you with the burning blade. You have neither the strength nor the will to stand up, but you raise your head to look into his eyes. He bears a pained expression, not enjoying what he's about to do. \"You, who hurt so many,\" he says. \"Give me a reason to spare you.\""
+ },
+ {
+  "idx": 149,
+  "key": "finale.CR.monsters.desc.6",
+  "en": "The blade burns bright, the flames quickly consuming the darkness around you. You feel the heat, but it is strangely welcoming. The man is no more. In his place, the Judge, terrible and beautiful under its cowl. Ever since the sky rained fire, you've been led to this moment. Surrounded by the flames, you know there's only one thing left. All shall burn."
+ },
+ {
+  "idx": 2,
+  "key": "finale.FA.Souls.1.first",
+  "en": "As you approach her, you see her for what she is, a soul lost in the darkness, surrounded by memories of her past life. You take in those memories, and the world changes."
+ },
+ {
+  "idx": 937,
+  "key": "finale.FA.Souls.1.humble",
+  "en": "You see her as she was before. A humble woman, caught up in events vastly beyond her understanding."
+ },
+ {
+  "idx": 103,
+  "key": "finale.FA.Souls.1.righteous",
+  "en": "You see her in life. A noble and righteous woman who threw her life away in the name of a prophecy."
+ },
+ {
+  "idx": 612,
+  "key": "finale.FA.Souls.1.second",
+  "en": "Again, memories swirl around her, and you take her in, hoping to help her lost soul. The world changes again."
+ },
+ {
+  "idx": 93,
+  "key": "finale.FA.Souls.1.third",
+  "en": "One last time you look into the lost soul's past, reliving her memories… Again, a false world surrounds you."
+ },
+ {
+  "idx": 729,
+  "key": "finale.FA.Souls.1.wait",
+  "en": "You must rest before facing the end. You take a moment… or is it another eternity?"
+ },
+ {
+  "idx": 779,
+  "key": "finale.FA.Souls.1.wise",
+  "en": "You see her in life. A wise one, who followed destiny's path."
+ },
+ {
+  "idx": 957,
+  "key": "finale.FA.Souls.3.future.fail",
+  "en": "She's done terrible things to find her destiny, and terrible things were done to her. But you speak of deeper meaning, and she's wise enough to understand."
+ },
+ {
+  "idx": 177,
+  "key": "finale.FA.Souls.3.future.win",
+  "en": "You speak, and she listens. Grand was her fate. Terrible the wisdom that was revealed to her. Why, if not for that, did she study the arcane? With that, she accepts her fate. Her form fades."
+ },
+ {
+  "idx": 584,
+  "key": "finale.FA.Souls.3.item.fail",
+  "en": "No, this won't do. Unable to produce a meaningful gift, you speak."
+ },
+ {
+  "idx": 1626,
+  "key": "finale.FA.Souls.3.item.win",
+  "en": "Her loyal companion in solitude! Such a clever creature, so many joyful memories… With a smile, she fades, no longer alone."
+ },
+ {
+  "idx": 289,
+  "key": "finale.FA.Souls.3.past.fail",
+  "en": "As you remind her of her life, other darker memories come to light. A witch, they called her. Shunned and mocked, unless they had need of her gifts."
+ },
+ {
+  "idx": 862,
+  "key": "finale.FA.Souls.3.past.win",
+  "en": "She loved her books and learning. She loved her solitude. Despite destiny's cruel hand, she relishes those memories, and as she smiles remembering her past, her form slowly fades."
+ },
+ {
+  "idx": 605,
+  "key": "finale.FA.Souls.3.struggle",
+  "en": "She struggles to find peace, but the longer you talk, the more she accepts her fate. Her form fades."
+ }
+]

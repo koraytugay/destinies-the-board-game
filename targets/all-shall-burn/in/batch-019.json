@@ -1,0 +1,322 @@
+[
+ {
+  "idx": 1685,
+  "key": "poi.savior.listen.win",
+  "en": "\"Yet again, men have lost their hope. I fought to restore it once, but now?\" he gestures around. \"Now I'm afraid there's no more hope left. Nothing innocent. Nothing pure. The plague will remain unopposed.\""
+ },
+ {
+  "idx": 1348,
+  "key": "poi.savior.prayer.fail",
+  "en": "A ghost of hope he may be, but if even his hope is broken, how can you have any? Your prayers bring no solace."
+ },
+ {
+  "idx": 1705,
+  "key": "poi.savior.prayer.win",
+  "en": "No matter how much the ghost grieves for hope lost, you still find some solace in his presence. Maybe you can yet help him. He longs for innocence and purity, for his times fighting the plague."
+ },
+ {
+  "idx": 246,
+  "key": "poi.savior.remind.fail",
+  "en": "\"No,\" he weeps, \"only darkness remains. Nothing pure. Nothing innocent. Nothing against the sickness!\""
+ },
+ {
+  "idx": 590,
+  "key": "poi.savior.remind.holy",
+  "en": "\"Seek repentance in the holy, but now it is of no help.\""
+ },
+ {
+  "idx": 644,
+  "key": "poi.savior.remind.win",
+  "en": "\"Is it…?\" His voice is calm now, his ghostly visage blissful. \"There is hope after all. It wasn't all in vain…\" And just like that, he's gone. A ray of sunshine briefly pierces the darkness."
+ },
+ {
+  "idx": 1072,
+  "key": "poi.soldier.bury.fail",
+  "en": "\"By earth or by fire, they must find their rest,\" he says. This is of no help."
+ },
+ {
+  "idx": 1502,
+  "key": "poi.soldier.bury.fire",
+  "en": "\"Thank you.\" He accepts the gift of fire and sets the bodies alight. Flames shine through his fading form until he finally disappears for good."
+ },
+ {
+  "idx": 1679,
+  "key": "poi.soldier.bury.holy",
+  "en": "\"The callous gods only enjoy our suffering.\""
+ },
+ {
+  "idx": 1653,
+  "key": "poi.soldier.bury.spade",
+  "en": "\"Thank you.\" He accepts the spade and gets to work. As he buries each body, his form grows less corporeal. Soon, he's gone."
+ },
+ {
+  "idx": 556,
+  "key": "poi.soldier.desc.inner",
+  "en": "Death surrounds him, as it did many times before. He swore to leave his battles behind, and yet death always followed. Now, surrounded by his dead comrades once again, he's powerless to help them as carrion birds devour their remains. Even now, he won't pray for salvation."
+ },
+ {
+  "idx": 173,
+  "key": "poi.soldier.scavenger.fail",
+  "en": "The carrion eaters evade you, feasting where you can't intervene. The spirit watches, helplessly."
+ },
+ {
+  "idx": 796,
+  "key": "poi.soldier.scavenger.win",
+  "en": "You quickly dispatch the beasts eager to feast upon the dead. The spirit gives you his thanks and one more request: \"More will come. Will you help me with their funeral? The dead must be respected.\""
+ },
+ {
+  "idx": 51,
+  "key": "poi.soldier.search.fail",
+  "en": "You wander amidst the dead, like in wars past. You find nothing, least of all redemption."
+ },
+ {
+  "idx": 232,
+  "key": "poi.soldier.search.win",
+  "en": "\"You will need it more than they do,\" agrees the spirit as you take your spoils. \"Am I wrong to protect them? Maybe the vermin deserve their share as well…\""
+ },
+ {
+  "idx": 1075,
+  "key": "poi.trader.buy.win",
+  "en": "\"Oh, what a shame, for I'm not allowed to reject a good offer!\" cries the devilish creature. \"So be it! You are all free to go!\" The crowd looks like they just awakened from a nightmare. The Merchant seems strangely weak, drained by the operation. As if those souls were giving it strength."
+ },
+ {
+  "idx": 22,
+  "key": "poi.trader.client.fail",
+  "en": "Their smiles are too bright. Their words too joyful. As they speak of the freedom they achieved by ridding themselves of their souls, you only feel terror."
+ },
+ {
+  "idx": 616,
+  "key": "poi.trader.client.win",
+  "en": "Oh, how happy they are, free of the burden of their souls. Free of fear and pain in these final fleeting moments before everything ends. Terror seeps from under their joyous smiles. You feel something pushed into your hand."
+ },
+ {
+  "idx": 211,
+  "key": "poi.trader.desc.inner",
+  "en": "Another contract signed, another innocent condemned to hell. The Merchant looks at you with burning, inhuman eyes, waiting, as the desperate exchange their souls for a promise of peace."
+ },
+ {
+  "idx": 786,
+  "key": "poi.trader.desc.inner.trapped",
+  "en": "You cannot leave, as the honored guest of the Merchant of Fates, forever bound to him. Is this how your tale ends?"
+ },
+ {
+  "idx": 111,
+  "key": "poi.trader.end",
+  "en": "The Merchant of Fates is bound for hell, where he belongs."
+ },
+ {
+  "idx": 1625,
+  "key": "poi.trader.exchange.win",
+  "en": "You, though, feel as if invisible burning chains were binding you… but the Merchant… seems weak, no longer able to feed on so many souls! There's a chance!"
+ },
+ {
+  "idx": 118,
+  "key": "poi.trader.kill",
+  "en": "\"No!\" it cries out, \"you can't!\" But you can. As the monster lies dead, its former clients thank you for freeing them from its lies. You don't feel any fear as you look at its severed head. Only pity."
+ },
+ {
+  "idx": 596,
+  "key": "poi.trader.overcome.fail",
+  "en": "The pain is unbearable and leaves scars that will haunt you for a long time. Straining as if you were breaking chains, you raise your blade. No. Your hand falls limp. You are too weak. The Merchant laughs and laughs."
+ },
+ {
+  "idx": 941,
+  "key": "poi.trader.overcome.win",
+  "en": "It holds sway over your mortal soul, but in this time of ending you are no mere mortal, and your soul is destined for greater things."
+ },
+ {
+  "idx": 756,
+  "key": "poi.trader.trade",
+  "en": "Its wares are as strange as the Trader itself. Perhaps there's something of use?"
+ },
+ {
+  "idx": 922,
+  "key": "poi.void.desc.inner",
+  "en": "Cold darkness. Nothing more."
+ },
+ {
+  "idx": 343,
+  "key": "poi.witch.blood.fail",
+  "en": "Your head spins as you try to focus on the bloody sigils. What ritual were they meant for?"
+ },
+ {
+  "idx": 271,
+  "key": "poi.witch.blood.win",
+  "en": "Sigils of blood, now dry, drawn with a still bloody claw. She doesn't even notice you taking it."
+ },
+ {
+  "idx": 1604,
+  "key": "poi.witch.carvings.fail",
+  "en": "The symbols hold no meaning for you. Maybe they have no meaning at all."
+ },
+ {
+  "idx": 1710,
+  "key": "poi.witch.carvings.win",
+  "en": "\"To break the curse,\" she says, absentmindedly. \"To heal the one they called a monster. No innocence. Here. Take this.\""
+ },
+ {
+  "idx": 113,
+  "key": "poi.witch.desc.inner",
+  "en": "Even faced with a monster, she still saw its human heart. Where others set out armed with fire and silver, she sought to bring peace to the cursed soul. Was it all for nothing? She wanders this dark world, seeking innocence. Is there still any left to be found?"
+ },
+ {
+  "idx": 353,
+  "key": "poi.witch.innocent.blood",
+  "en": "\"Such a pure creature, free of human sin…\" she smiles."
+ },
+ {
+  "idx": 1080,
+  "key": "poi.witch.innocent.fail",
+  "en": "\"No!\" she cries, \"there's no innocence! No hope!\""
+ },
+ {
+  "idx": 16,
+  "key": "poi.witch.innocent.followup",
+  "en": "Even as she speaks, she starts fading away. \"Oh, I understand now!\" There's joy in her voice. \"Thank you!\" You are alone."
+ },
+ {
+  "idx": 293,
+  "key": "poi.witch.innocent.soul",
+  "en": "\"No longer living,\" she smiles, \"but still pure!\""
+ },
+ {
+  "idx": 1043,
+  "key": "poi.witch.innocent.win",
+  "en": "\"Such a pure creature, free of human sin…\" she smiles."
+ },
+ {
+  "idx": 1060,
+  "key": "poi.witch.onentry",
+  "en": "On the fiery shore, she's attempting some strange ritual. Sigils are carved into stones, and other stranger symbols are painted with blood on the ground around her. She mutters spells and prayers."
+ },
+ {
+  "idx": 734,
+  "key": "poi.woodsman.break.fail",
+  "en": "He curses you in an ancient tongue. This is not what he seeks."
+ },
+ {
+  "idx": 995,
+  "key": "poi.woodsman.break.holy",
+  "en": "He grasps the gift, and it turns into ash. With a relieved sigh, the spirit crumbles as well, leaving you alone."
+ },
+ {
+  "idx": 1635,
+  "key": "poi.woodsman.desc.inner",
+  "en": "Fires and drums, hidden somewhere among the ancient trees, and there he wanders, searching in vain. A life spent seeking the ancient power. Death brings no release. Charms hang from the trees. Offerings litter the ground."
+ },
+ {
+  "idx": 328,
+  "key": "poi.woodsman.woods.fail",
+  "en": "Darkness amid the trees. Something howls. You dare not enter."
+ },
+ {
+  "idx": 106,
+  "key": "poi.woodsman.woods.win",
+  "en": "Charms and amulets line the forest's border. The spirit gives you a silent nod as you take one. You know better than to step into the trees."
+ },
+ {
+  "idx": 676,
+  "key": "progress.CO.judgement.1",
+  "en": "You've passed the first judgement. More await."
+ },
+ {
+  "idx": 677,
+  "key": "progress.CO.judgement.2",
+  "en": "The second judgement is behind you. Fear's hold recedes."
+ },
+ {
+  "idx": 678,
+  "key": "progress.CO.judgement.3",
+  "en": "The third judgement. No fear remains. You are now ready to face Him."
+ },
+ {
+  "idx": 589,
+  "key": "progress.CO.monsters.1",
+  "en": "You've done it! The first monster is slain. You must seek out more."
+ },
+ {
+  "idx": 591,
+  "key": "progress.CO.monsters.2",
+  "en": "Another monster slain! One more to overcome your fear!"
+ },
+ {
+  "idx": 592,
+  "key": "progress.CO.monsters.3",
+  "en": "Your courage is beyond doubt. Have no fear and face Him."
+ },
+ {
+  "idx": 593,
+  "key": "progress.CO.monsters.4",
+  "en": "What are you waiting for? Go, face Him! Or are you afraid after all?"
+ },
+ {
+  "idx": 202,
+  "key": "progress.CR.monsters.1",
+  "en": "The first monster slain. The weak have a small measure of safety."
+ },
+ {
+  "idx": 203,
+  "key": "progress.CR.monsters.2",
+  "en": "Another monster lies dead. One more fight, and you can end this."
+ },
+ {
+  "idx": 204,
+  "key": "progress.CR.monsters.3",
+  "en": "The third monster is dead. Your selfless acts are drawing attention. It's time to face Him."
+ },
+ {
+  "idx": 205,
+  "key": "progress.CR.monsters.4",
+  "en": "Enough! As you hesitate, the world is burning! Go and face Him!"
+ },
+ {
+  "idx": 968,
+  "key": "progress.CR.souls.1",
+  "en": "The first spirit brought to rest. The first step toward redemption."
+ },
+ {
+  "idx": 972,
+  "key": "progress.CR.souls.2",
+  "en": "The second soul, selflessly helped. Is there hope for you after all?"
+ },
+ {
+  "idx": 974,
+  "key": "progress.CR.souls.3",
+  "en": "The third wandering spirit delivered to the light. Have you truly changed?"
+ },
+ {
+  "idx": 977,
+  "key": "progress.CR.souls.4",
+  "en": "The fourth Destined Soul is saved. Enough. Time to face Him."
+ },
+ {
+  "idx": 981,
+  "key": "progress.CR.souls.5",
+  "en": "Enough! Do not linger! Your final trial awaits!"
+ },
+ {
+  "idx": 167,
+  "key": "progress.FA.judgement.1",
+  "en": "The first judgement passed. There might be hope for your soul."
+ },
+ {
+  "idx": 168,
+  "key": "progress.FA.judgement.2",
+  "en": "The second judgement passed. The time of atonement draws near."
+ },
+ {
+  "idx": 169,
+  "key": "progress.FA.judgement.3",
+  "en": "The third judgement; you are pure. Come, it's time to face Him!"
+ },
+ {
+  "idx": 1695,
+  "key": "progress.FA.souls.1",
+  "en": "The first spirit has found peace. Is there hope for all?"
+ },
+ {
+  "idx": 1697,
+  "key": "progress.FA.souls.2",
+  "en": "The second spirit ascends to heaven. Redemption may yet be possible."
+ }
+]

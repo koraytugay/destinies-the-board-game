@@ -1,0 +1,397 @@
+[
+ {
+  "idx": 39,
+  "key": "PoI.Name_28",
+  "en": "FINALE"
+ },
+ {
+  "idx": 41,
+  "key": "PoI.Name_29",
+  "en": "FINALE"
+ },
+ {
+  "idx": 33,
+  "key": "PoI.Name_30",
+  "en": "FINALE"
+ },
+ {
+  "idx": 34,
+  "key": "PoI.Name_31",
+  "en": "FINALE"
+ },
+ {
+  "idx": 38,
+  "key": "PoI.Name_33",
+  "en": "Void"
+ },
+ {
+  "idx": 731,
+  "key": "Scenario.Name_1",
+  "en": "All Shall Burn"
+ },
+ {
+  "idx": 1084,
+  "key": "ScenarioDetails.Description_1",
+  "en": "And as was foretold, the skies rained fire. The symphony of plagues, cruelty and malice is rising to a dreadful crescendo as the days of Judgement have finally come.\nUnder the cover of storm clouds and ash, day and night are no more, only the red glow of all consuming flames. The souls of those whose fates were once written on Destiny's cards wander the land, and vile monsters hunt down the innocents.\nBut amid the doom and despair, another prophecy rings. A sinner touched by a saint, carrying a relic most sacred, might yet find atonement… And as the damned one strives for salvation, the world may yet be redeemed."
+ },
+ {
+  "idx": 792,
+  "key": "Trait.setup",
+  "en": "[tech] Choose your Trait card, as detailed in the Character Trait Module rules. [/tech]"
+ },
+ {
+  "idx": 43,
+  "key": "a.basic.setup",
+  "en": "[tech]Standard setup:\nTake 1 [[i:coin]], exhaust all your [[i:effort_die]].\n\n\nCharacter bonus:[/tech]"
+ },
+ {
+  "idx": 784,
+  "key": "a.disgraced.setup",
+  "en": "[tech]Take a [[itm:SacredBanner]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 854,
+  "key": "a.disgraced.setup.2",
+  "en": "[tech]Take a [[itm:SkullofSaint]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 260,
+  "key": "a.wicked.setup",
+  "en": "[tech]Take a [[itm:HeartofSaint]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 179,
+  "key": "a.wicked.setup.2",
+  "en": "[tech]Take [[itm:AshesofSaint]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 1711,
+  "key": "ask.destiny.souls.1",
+  "en": "\"…I feel lost. Will you help me?\""
+ },
+ {
+  "idx": 1712,
+  "key": "ask.destiny.souls.2",
+  "en": "\"…help me find my way.\""
+ },
+ {
+  "idx": 1713,
+  "key": "ask.destiny.souls.3",
+  "en": "\"…this world seems so strange. Can you help me find my way?\""
+ },
+ {
+  "idx": 1714,
+  "key": "ask.destiny.souls.4",
+  "en": "\"…I feel like I should be moving on, but what does it mean?\""
+ },
+ {
+  "idx": 1719,
+  "key": "ask.who.angel.1",
+  "en": "The Angel's voice is hushed. The Judge is watching."
+ },
+ {
+  "idx": 1722,
+  "key": "ask.who.angel.2",
+  "en": "The Judge's gaze is elsewhere; the Angel answers with no hesitation."
+ },
+ {
+  "idx": 1723,
+  "key": "ask.who.angel.3",
+  "en": "The Angel's voice is uncertain. Does it fear punishment?"
+ },
+ {
+  "idx": 689,
+  "key": "ask.who.bob",
+  "en": "Blood drips from her eyes. She struggles to concentrate."
+ },
+ {
+  "idx": 690,
+  "key": "ask.who.boi",
+  "en": "The circle of swords sings in the wind. She responds."
+ },
+ {
+  "idx": 158,
+  "key": "ask.who.craftsman.1",
+  "en": "The Craftsman answers between the strikes of the hammer."
+ },
+ {
+  "idx": 159,
+  "key": "ask.who.craftsman.2",
+  "en": "The Craftsman seems consumed by his work, but he answers."
+ },
+ {
+  "idx": 160,
+  "key": "ask.who.craftsman.3",
+  "en": "The Craftsman pauses to listen to you."
+ },
+ {
+  "idx": 1627,
+  "key": "ask.who.doomsayer.1",
+  "en": "You ask, and the Doomsayer gleefully answers."
+ },
+ {
+  "idx": 1628,
+  "key": "ask.who.doomsayer.2",
+  "en": "The Doomsayer looks at the fiery river and answers."
+ },
+ {
+  "idx": 1629,
+  "key": "ask.who.doomsayer.3",
+  "en": "The Doomsayer answers over the roar of flames."
+ },
+ {
+  "idx": 1564,
+  "key": "ask.who.foretold.1",
+  "en": "When the One Foretold answers, she almost seems like her old self again."
+ },
+ {
+  "idx": 1570,
+  "key": "ask.who.foretold.2",
+  "en": "The One Foretold thinks for a short while before answering."
+ },
+ {
+  "idx": 1571,
+  "key": "ask.who.foretold.3",
+  "en": "You wait in the circle of stone until the One Foretold answers."
+ },
+ {
+  "idx": 1002,
+  "key": "ask.who.fortuneteller.1",
+  "en": "The Fortuneteller gazes at her cards."
+ },
+ {
+  "idx": 1003,
+  "key": "ask.who.fortuneteller.2",
+  "en": "The Fortuneteller smiles in the candlelight."
+ },
+ {
+  "idx": 1004,
+  "key": "ask.who.fortuneteller.3",
+  "en": "The Fortuneteller closes her eyes as she divines the answer."
+ },
+ {
+  "idx": 250,
+  "key": "ask.who.martyr.1",
+  "en": "The Martyr's face shifts again as he answers."
+ },
+ {
+  "idx": 251,
+  "key": "ask.who.martyr.2",
+  "en": "The Martyr's voice changes midway through the answer."
+ },
+ {
+  "idx": 252,
+  "key": "ask.who.martyr.3",
+  "en": "The Martyr's voice is distorted as he blinks between realities."
+ },
+ {
+  "idx": 1741,
+  "key": "ask.who.sacrifice.1",
+  "en": "The Sacrifice looks at you through the flames."
+ },
+ {
+  "idx": 1742,
+  "key": "ask.who.sacrifice.2",
+  "en": "The Sacrifice ponders your words and answers."
+ },
+ {
+  "idx": 1743,
+  "key": "ask.who.sacrifice.3",
+  "en": "The Sacrifice smiles as she answers."
+ },
+ {
+  "idx": 1630,
+  "key": "bug",
+  "en": "If you see this, please tell us. You shouldn't see this. Get yourself 1 [[i:exp]] as a compensation prize. Get 2 [[i:exp]] more if you actually report this bug to us -> info@luckyduckgames.com."
+ },
+ {
+  "idx": 150,
+  "key": "ending.CO.fail",
+  "en": "The Cowardly One failed to find his courage, and, cowering in the dark, he too found no escape from the hungry Void."
+ },
+ {
+  "idx": 1096,
+  "key": "ending.CO.win",
+  "en": "The Cowardly One, faced with the world of claws and terror, finally found his courage."
+ },
+ {
+  "idx": 606,
+  "key": "ending.CR.fail",
+  "en": "The Cruel One failed to find compassion when darkness enveloped the earth, and so the Void claimed him."
+ },
+ {
+  "idx": 276,
+  "key": "ending.CR.win",
+  "en": "The Cruel One, faced with the world of rage and violence, finally found his compassion."
+ },
+ {
+  "idx": 1623,
+  "key": "ending.FA.fail",
+  "en": "The Faithless One still strayed far from God's light when fire rained from the sky, and so in the darkness, the Void claimed her."
+ },
+ {
+  "idx": 1715,
+  "key": "ending.FA.win",
+  "en": "The Faithless One, faced with the world of despair and damnation, finally found her devotion."
+ },
+ {
+  "idx": 8,
+  "key": "ending.close",
+  "en": "And through this transformation, hope was reborn. Somehow, the acts of one mortal proved that even the damned are not beyond redemption and stirred something in the blackness that was Abaddon's heart. Through this final trial, he has given the world another chance, and thus the sacrifices of the Destined were not in vain. As ages passed, those days of flame and darkness faded from memory, giving way to other stories. Other destinies. But maybe, just maybe, something was learned."
+ },
+ {
+  "idx": 1622,
+  "key": "ending.open",
+  "en": "It would seem hope has burned in the fires of the dying world."
+ },
+ {
+  "idx": 1633,
+  "key": "ending.solo.win",
+  "en": "But there was another one."
+ },
+ {
+  "idx": 994,
+  "key": "ending.standard.win",
+  "en": "But still, there was one who resurrected it from the ashes."
+ },
+ {
+  "idx": 793,
+  "key": "event.reminder.foretold",
+  "en": "The One Foretold has judged one, but there are still other sinners in need of her trial. She awaits them, still."
+ },
+ {
+  "idx": 225,
+  "key": "event.reminder.martyr",
+  "en": "The Martyr cannot rest yet. There are still more awaiting his judgement."
+ },
+ {
+  "idx": 214,
+  "key": "event.reminder.sacrifice",
+  "en": "The Sacrifice's purpose is not yet over. She stands ready to pass her judgement on others."
+ },
+ {
+  "idx": 1063,
+  "key": "event.search",
+  "en": "You take a quick look around to make sure you haven't missed anything important."
+ },
+ {
+  "idx": 220,
+  "key": "finale.CO.judgment.1.foretold",
+  "en": "You approach her, and she laughs again. A shameful memory of mocking laughter returns, cleaving through all your newfound courage. You remember the laughter in the cathedral's shadow."
+ },
+ {
+  "idx": 686,
+  "key": "finale.CO.judgment.1.martyr",
+  "en": "Faces change and shift, but they all laugh at you. He, who has died many deaths, surely finds your cowardice amusing. He made you live through them, but clearly it was just an illusion. He still has only contempt for you."
+ },
+ {
+  "idx": 1658,
+  "key": "finale.CO.judgment.1.onward.win",
+  "en": "You march into the endless nothing. But is that…? Yes! A fire is flickering in the darkness! As you get closer, you can see it more clearly… These are the flames of the burning blade. The wings unfurl. Darkness under the hood is watching. You are not afraid."
+ },
+ {
+  "idx": 1632,
+  "key": "finale.CO.judgment.1.sacrifice",
+  "en": "You approach her through the flames as she laughs. Memories return. Her valiant efforts, the battle you feared, her doubts in your ability… She must have been desperate to even accept your loyalty back then. How did the battle end? You can't remember. Why can't you remember?"
+ },
+ {
+  "idx": 1732,
+  "key": "finale.CO.judgment.2.accept.fail",
+  "en": "You know your experiences can't compare with the cycle of death. Still, the mockery hurts."
+ },
+ {
+  "idx": 1074,
+  "key": "finale.CO.judgment.2.accept.win",
+  "en": "You know your experiences can't compare with the cycle of death. You accept it. The Martyr disappears like the mirage he was."
+ },
+ {
+  "idx": 1046,
+  "key": "finale.CO.judgment.2.compare.fail",
+  "en": "The words ring hollow as he laughs and laughs. You close your eyes and accept the humiliation. An eternity passes. When you open your eyes, he's gone."
+ },
+ {
+  "idx": 1686,
+  "key": "finale.CO.judgment.2.compare.win",
+  "en": "You compare your life-threatening experiences to his martyrdom. The words ring hollow as you realize self-aggrandizement will not help you."
+ },
+ {
+  "idx": 629,
+  "key": "finale.CO.judgment.2.fades",
+  "en": "The Martyr laughs one last time, before fading into darkness."
+ },
+ {
+  "idx": 783,
+  "key": "finale.CO.judgment.2.shaken",
+  "en": "It might have been just a mirage, but it still leaves you shaken and full of doubt."
+ },
+ {
+  "idx": 1030,
+  "key": "finale.CO.judgment.2.waitfade",
+  "en": "You close your eyes and accept the humiliation. An eternity passes. When you open your eyes, he's gone."
+ },
+ {
+  "idx": 1016,
+  "key": "finale.CO.judgment.3.accept.win",
+  "en": "She's right. You were a despicable, miserable man back then. Truly unworthy."
+ },
+ {
+  "idx": 1024,
+  "key": "finale.CO.judgment.3.fail",
+  "en": "Without a response or focus, you endure her painful mockery. An eternity passes before you accept that she is right. You truly were unworthy back then."
+ },
+ {
+  "idx": 628,
+  "key": "finale.CO.judgment.3.nowyouare",
+  "en": "Now you are. The mirage wearing the face of the one once called Joan disappears into darkness."
+ },
+ {
+  "idx": 161,
+  "key": "finale.CO.judgment.3.relic.win",
+  "en": "You concentrate on the relic. This is not the siege. That time has passed, and you have changed. You weren't worthy to have it back then."
+ },
+ {
+  "idx": 1734,
+  "key": "finale.CO.judgment.4.bow",
+  "en": "You bow your head in shame."
+ },
+ {
+  "idx": 165,
+  "key": "finale.CO.judgment.4.deserved",
+  "en": "Deep inside, you know you deserved the mockery."
+ },
+ {
+  "idx": 209,
+  "key": "finale.CO.judgment.4.endure",
+  "en": "She laughs and laughs, and you endure it without even flinching."
+ },
+ {
+  "idx": 736,
+  "key": "finale.CO.judgment.4.gaze",
+  "en": "Her gaze pierces your soul, and your confidence burns away, layer by layer."
+ },
+ {
+  "idx": 264,
+  "key": "finale.CO.judgment.4.maybe",
+  "en": "Maybe you do even now, after everything."
+ },
+ {
+  "idx": 595,
+  "key": "finale.CO.judgment.4.miragefades",
+  "en": "The mirage in the shape of the One Foretold disappears into nothing."
+ },
+ {
+  "idx": 1667,
+  "key": "finale.CO.judgment.4.raise",
+  "en": "When you raise your head, the mirage in the shape of the One Foretold is gone."
+ },
+ {
+  "idx": 339,
+  "key": "finale.CO.judgment.4.realise",
+  "en": "But, you realize, it only makes your path more righteous! From such a low start, through great trials and tribulations, you've come so far!"
+ },
+ {
+  "idx": 1038,
+  "key": "finale.CO.judgment.4.sheasks",
+  "en": "She asks before the words even leave your mouth."
+ }
+]

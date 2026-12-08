@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 166,
+  "key": "finale.FA.judgments.1.drop.win",
+  "en": "So beautiful it is, and so majestic the face it reflects. It takes a great strain of willpower to let it go. It shatters at your feet, splintering into embers of light."
+ },
+ {
+  "idx": 607,
+  "key": "finale.FA.judgments.1.mirror.fail",
+  "en": "How enticing it is. So beautiful. And how regal your reflection! Oh, how much value it must hold. You stand, mesmerized. An eternity passes."
+ },
+ {
+  "idx": 1001,
+  "key": "finale.FA.judgments.1.take.win",
+  "en": "As you claim it as your own, you feel a change inside. Noble and proud you are. Your reflection looks so regal."
+ },
+ {
+  "idx": 1636,
+  "key": "finale.FA.judgments.2.breaks",
+  "en": "The mirror falls and shatters into embers of light. You are free."
+ },
+ {
+  "idx": 403,
+  "key": "finale.FA.judgments.2.see.fail",
+  "en": "One by one, as your will claws at its cage. An eternity passes."
+ },
+ {
+  "idx": 489,
+  "key": "finale.FA.judgments.2.see.followup",
+  "en": "Finally, your face, exhausted but determined, looks back at you."
+ },
+ {
+  "idx": 667,
+  "key": "finale.FA.judgments.2.see.win",
+  "en": "You force yourself to see every scar, every imperfection."
+ },
+ {
+  "idx": 1612,
+  "key": "finale.FA.judgments.2.shatter.fail",
+  "en": "Your will claws against its cage. An eternity passes. Finally, your fingers let go."
+ },
+ {
+  "idx": 221,
+  "key": "finale.FA.judgments.2.shatter.win",
+  "en": "You open your hand."
+ },
+ {
+  "idx": 153,
+  "key": "finale.FA.judgments.3.one.base",
+  "en": "The coin is hot to your touch. You feel a sting of pain. Have you made a mistake?"
+ },
+ {
+  "idx": 254,
+  "key": "finale.FA.judgments.3.one.fail",
+  "en": "You've struggled to do what's right… Despite your righteous path, sin still ruled you. There's a flash of golden light."
+ },
+ {
+  "idx": 645,
+  "key": "finale.FA.judgments.3.one.win",
+  "en": "No. Your convictions are strong now, no longer ruled by greed. The darkness falls again."
+ },
+ {
+  "idx": 1034,
+  "key": "finale.FA.judgments.3.resist.fail",
+  "en": "Your greed takes over."
+ },
+ {
+  "idx": 470,
+  "key": "finale.FA.judgments.3.resist.win",
+  "en": "You close your eyes and walk. Straight into the darkness. Your days of greed are behind you. No longer will you stray from faith. As you open your eyes, the treasures are no more."
+ },
+ {
+  "idx": 1701,
+  "key": "finale.FA.judgments.3.take.fail",
+  "en": "You take and take. Gold spills from your hands, weighs you down, and yet you keep taking more. Lost in your greed, you don't notice another eternity passing. There's a flash of golden light."
+ },
+ {
+  "idx": 608,
+  "key": "finale.FA.judgments.3.take.win",
+  "en": "You take armfuls of gold, as much as you can carry. If only you can get it all out of here… But where is \"here\"? Too late, you realize the folly of your actions. Golden light overwhelms your senses."
+ },
+ {
+  "idx": 1739,
+  "key": "finale.FA.judgments.4.blood",
+  "en": "You notice there's blood on your hands."
+ },
+ {
+  "idx": 708,
+  "key": "finale.FA.judgments.4.generic.win",
+  "en": "Finally, it's over. No more riches. No more greed. You've learned your lesson."
+ },
+ {
+  "idx": 1094,
+  "key": "finale.FA.judgments.4.throw.fail",
+  "en": "Did the gold grow even heavier? The process is grueling. The coins have sharp edges that lacerate your skin. It takes ages of hellish torture to get rid of it all."
+ },
+ {
+  "idx": 740,
+  "key": "finale.FA.judgments.4.throw.win",
+  "en": "You realize the folly of your deeds. You take a deep breath and throw all your riches into the fire, where they belong."
+ },
+ {
+  "idx": 820,
+  "key": "finale.FA.judgments.4.walk.fail",
+  "en": "You walk through the fire, which burns away whatever greed you still have. The painful march lasts for an eternity."
+ },
+ {
+  "idx": 46,
+  "key": "finale.FA.judgments.4.walk.flames",
+  "en": "Flames dance around you, and the gold and silver you still hold starts to melt, flowing from your hands in glittering rivers."
+ },
+ {
+  "idx": 170,
+  "key": "finale.FA.judgments.4.walk.win",
+  "en": "You walk without fear, your greed conquered."
+ },
+ {
+  "idx": 488,
+  "key": "finale.FA.judgments.4.walk.win.followup",
+  "en": "It doesn't hurt nearly as much as it should, you think, reaching the safety of the cold darkness."
+ },
+ {
+  "idx": 107,
+  "key": "finale.FA.judgments.5.changed",
+  "en": "Haven't you changed, Faithless One?"
+ },
+ {
+  "idx": 4,
+  "key": "finale.FA.judgments.5.darkness",
+  "en": "Darkness falls. Is this the end? You have nothing left now. Nothing but faith. Before you, a pyre springs to life."
+ },
+ {
+  "idx": 1018,
+  "key": "finale.FA.judgments.5.eternity",
+  "en": "An eternity passes."
+ },
+ {
+  "idx": 938,
+  "key": "finale.FA.judgments.5.ihave",
+  "en": "\"I have,\" you speak into the Void. You did what was necessary to come this far. For the world's sake, for humanity's. No sacrifice was too great."
+ },
+ {
+  "idx": 672,
+  "key": "finale.FA.judgments.5.newperson",
+  "en": "You are not the person you were back then. Now you are ready."
+ },
+ {
+  "idx": 600,
+  "key": "finale.FA.judgments.5.relic.fail",
+  "en": "What have you exchanged it for? Gold? Victory?"
+ },
+ {
+  "idx": 274,
+  "key": "finale.FA.judgments.5.relic.win",
+  "en": "You weren't worthy of it back then. Not really. Only its price mattered. Now, soul-bonded to the holy, tried and tested…"
+ },
+ {
+  "idx": 668,
+  "key": "finale.FA.judgments.5.relive.fail",
+  "en": "The lure of the riches and joys of your previous life is still there. It takes time to forget it. An eternity passes. You open your eyes."
+ },
+ {
+  "idx": 960,
+  "key": "finale.FA.judgments.5.relive.win",
+  "en": "Spires fall, water rises, war cries resound… Have you changed at all since then?"
+ },
+ {
+  "idx": 781,
+  "key": "finale.FA.judgments.5.trust.fail",
+  "en": "Memories of pain and sacrifice. Riches given away. Strength lost. It hurts to remember. You lose yourself in the pain. \"Haven't you changed, Faithless One?\" asks a disembodied voice after an eternity."
+ },
+ {
+  "idx": 697,
+  "key": "finale.FA.judgments.5.trust.win",
+  "en": "You allow yourself a smile. \"If I haven't, how could I sacrifice so much before the judges?\" you ask no one."
+ },
+ {
+  "idx": 1624,
+  "key": "finale.FA.judgments.6.burn",
+  "en": "And so you burn. Flames scorch your body. Cleanse your soul until every impurity is burned away. Nothing but faith remains."
+ },
+ {
+  "idx": 1025,
+  "key": "finale.FA.souls.2.future.fail",
+  "en": "Her nature rebels against having a hand in the world's suffering, but as you speak, she slowly accepts her fate. The idyllic vision fades, and so does her form."
+ },
+ {
+  "idx": 1029,
+  "key": "finale.FA.souls.2.future.win",
+  "en": "From such a humble beginning, she rose to shape the fate of the world. Whatever pain she must have endured, it was for things more magnificent than most mortals can comprehend. With pride in her deeds, she reminisces about her past life. Her form fades."
+ },
+ {
+  "idx": 296,
+  "key": "finale.FA.souls.2.gift.fail",
+  "en": "No, this holds no value to her. As she rejects the gift, you speak."
+ },
+ {
+  "idx": 1621,
+  "key": "finale.FA.souls.2.gift.win",
+  "en": "The wreath! Oh, how happy was the harvest. How simple was her life…"
+ },
+ {
+  "idx": 782,
+  "key": "finale.FA.souls.2.past.fail",
+  "en": "You speak, but she finds it hard to think of her past life. When destiny's call came, she gladly accepted, eager to escape from her daily hardships."
+ },
+ {
+  "idx": 1654,
+  "key": "finale.FA.souls.2.past.win",
+  "en": "She has no love lost for her past life, but after all she's been through, its simplicity has its allure."
+ },
+ {
+  "idx": 1677,
+  "key": "finale.FA.souls.2.talk",
+  "en": "You talk for a long time, reminding her of how you met her and of the simpler times before that. It takes some time, but finally she accepts both her past and her future."
+ },
+ {
+  "idx": 1073,
+  "key": "finale.FA.souls.darknessfalls",
+  "en": "Darkness falls."
+ },
+ {
+  "idx": 694,
+  "key": "finale.FA.souls.nomore",
+  "en": "As she reminisces, her form begins to fade. Soon, she is no more."
+ },
+ {
+  "idx": 1357,
+  "key": "finale.all.end",
+  "en": "Before you stands the Judge, no longer cowled, but beautiful and radiant. Golden tears flow down your face as your glow pierces the Void, driving the darkness away, illuminating the world.\n\nYou speak the Judge's name again. \"Abaddon.\" Your voice is no longer human. \"It's over.\" He nods and turns, beckoning you to follow. You step into the light."
+ },
+ {
+  "idx": 1689,
+  "key": "finale.entry.1",
+  "en": "You barely feel the venomous stinger piercing your heart. Darkness envelops you."
+ },
+ {
+  "idx": 1690,
+  "key": "finale.entry.2",
+  "en": "The poisoned barb strikes you as well, and darkness soon follows."
+ },
+ {
+  "idx": 1691,
+  "key": "finale.entry.3",
+  "en": "Its venom burns, leaving only darkness."
+ },
+ {
+  "idx": 528,
+  "key": "finale.entry.CO",
+  "en": "You thought your fear was conquered, but in the shadow of the Judge's wings, it grips your heart again."
+ },
+ {
+  "idx": 535,
+  "key": "finale.entry.CR",
+  "en": "You sacrificed so much. Saved so many. Is it pride you feel? Was it all for glory? Gazing into the Void under the Judge's hood, you are uncertain."
+ },
+ {
+  "idx": 529,
+  "key": "finale.entry.FA",
+  "en": "You walked your way through the land of the Divine. It changed you. Now, as you face the Judge, you feel strong enough to prevail… Are you still so arrogant? Where's your newfound humility?"
+ },
+ {
+  "idx": 626,
+  "key": "finale.entry.no",
+  "en": "Not yet."
+ },
+ {
+  "idx": 332,
+  "key": "finale.entry.question",
+  "en": "Is this how it ends?"
+ },
+ {
+  "idx": 1021,
+  "key": "finale.entry.yes",
+  "en": "Yes."
+ },
+ {
+  "idx": 6,
+  "key": "gain.coin.1",
+  "en": "[tech]Gain 1 [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 7,
+  "key": "gain.coin.2",
+  "en": "[tech]Gain 2 [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 1000,
+  "key": "gain.dexterity.1",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_dex]].[/tech]"
+ },
+ {
+  "idx": 789,
+  "key": "gain.dice.1",
+  "en": "[tech]Refresh 1 of your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 164,
+  "key": "gain.dice.all",
+  "en": "[tech]Refresh all your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 262,
+  "key": "gain.exp.1",
+  "en": "[tech]Gain 1 [[i:exp]].[/tech]"
+ },
+ {
+  "idx": 1093,
+  "key": "gain.intelligence.1",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_int]].[/tech]"
+ },
+ {
+  "idx": 817,
+  "key": "gain.item",
+  "en": "Gain"
+ },
+ {
+  "idx": 657,
+  "key": "gain.power.1",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_pow]].[/tech]"
+ },
+ {
+  "idx": 658,
+  "key": "gain.power.2",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_pow]], [[i:pip_gain]] [[i:pip_pow]].[/tech]"
+ },
+ {
+  "idx": 115,
+  "key": "hint.notdestiny",
+  "en": "Ask about DESTINY."
+ },
+ {
+  "idx": 1243,
+  "key": "hint.nothanks",
+  "en": "Not now."
+ },
+ {
+  "idx": 604,
+  "key": "hint.notitem",
+  "en": "Ask about an ITEM."
+ },
+ {
+  "idx": 942,
+  "key": "hint.vague.judgments.1",
+  "en": "\"Seek out the Blessed Craftsman; he has knowledge of destinies.\""
+ },
+ {
+  "idx": 943,
+  "key": "hint.vague.judgments.2",
+  "en": "\"You must find the Fortuneteller; she will help you.\""
+ },
+ {
+  "idx": 944,
+  "key": "hint.vague.judgments.3",
+  "en": "\"If you find the Doomsayer, he will have the wisdom you seek.\""
+ },
+ {
+  "idx": 945,
+  "key": "hint.vague.judgments.4",
+  "en": "\"The One Foretold awaits you, to teach you about your destiny.\""
+ },
+ {
+  "idx": 946,
+  "key": "hint.vague.judgments.5",
+  "en": "\"The Martyr has much knowledge of destinies.\""
+ },
+ {
+  "idx": 948,
+  "key": "hint.vague.judgments.6",
+  "en": "\"The Sacrifice, the one once called Joan, is eager to speak to you about destinies.\""
+ },
+ {
+  "idx": 949,
+  "key": "hint.vague.judgments.7",
+  "en": "\"An Angel of the Lord will help you find the answers you seek.\""
+ },
+ {
+  "idx": 1088,
+  "key": "lose.dexterity.1",
+  "en": "[tech]Lose [[i:pip_dex]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 1089,
+  "key": "lose.dexterity.2",
+  "en": "[tech]Lose [[i:pip_dex]] [[i:pip_lose]], [[i:pip_dex]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 275,
+  "key": "lose.dice.1",
+  "en": "[tech]Exhaust 1 of your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 939,
+  "key": "lose.dice.all",
+  "en": "[tech]Exhaust all your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 290,
+  "key": "lose.intelligence.1",
+  "en": "[tech]Lose [[i:pip_int]] [[i:pip_lose]].[/tech]"
+ }
+]

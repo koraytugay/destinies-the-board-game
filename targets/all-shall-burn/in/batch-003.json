@@ -1,0 +1,247 @@
+[
+ {
+  "idx": 1320,
+  "key": "Action.DisplayText.Text_340",
+  "en": "One called the Martyr arrives to pass his judgement. Is it his presence that attracts even more lost souls? Who will bring them salvation?"
+ },
+ {
+  "idx": 1391,
+  "key": "Action.DisplayText.Text_374",
+  "en": "[[s:finale.FA.judgments.1.take.win]]\n\n[[s:gain.handmirror]]\n[tech]If you have no place in your inventory, discard 1 other item.[/tech]"
+ },
+ {
+  "idx": 1392,
+  "key": "Action.DisplayText.Text_375",
+  "en": "[[s:finale.FA.judgments.1.mirror.fail]]\n\n[[s:gain.handmirror]]\n[tech]If you have no place in your inventory, discard 1 other item.[/tech]"
+ },
+ {
+  "idx": 1404,
+  "key": "Action.DisplayText.Text_377",
+  "en": "[[s:finale.FA.judgments.1.mirror.fail]]\n\n[[s:gain.handmirror]]\n[tech]If you have no place in your inventory, discard 1 other item.[/tech]"
+ },
+ {
+  "idx": 1407,
+  "key": "Action.DisplayText.Text_378",
+  "en": "[[s:finale.FA.judgments.2.shatter.win]] [[s:finale.FA.judgments.2.breaks]]\n\n[tech]Discard the [[itm:HandMirror]].[/tech]"
+ },
+ {
+  "idx": 1411,
+  "key": "Action.DisplayText.Text_379",
+  "en": "[[s:finale.FA.judgments.2.shatter.fail]] [[s:finale.FA.judgments.2.breaks]]\n\n[tech]Discard the [[itm:HandMirror]].[/tech]\n[[s:lose.intelligence.1]]"
+ },
+ {
+  "idx": 1394,
+  "key": "Action.DisplayText.Text_380",
+  "en": "[[s:finale.FA.judgments.2.see.win]] [[s:finale.FA.judgments.2.see.followup]] [[s:finale.FA.judgments.2.breaks]]\n\n[tech]Discard the [[itm:HandMirror]].[/tech]"
+ },
+ {
+  "idx": 1397,
+  "key": "Action.DisplayText.Text_381",
+  "en": "[[s:finale.FA.judgments.2.see.win]] [[s:finale.FA.judgments.2.see.fail]] [[s:finale.FA.judgments.2.see.followup]] [[s:finale.FA.judgments.2.breaks]]\n\n[tech]Discard the [[itm:HandMirror]].[/tech]\n[[s:lose.intelligence.1]]"
+ },
+ {
+  "idx": 1401,
+  "key": "Action.DisplayText.Text_382",
+  "en": "[[s:finale.FA.judgments.3.take.win]]\n\n[tech]Gain 8 [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 1408,
+  "key": "Action.DisplayText.Text_383",
+  "en": "[[s:finale.FA.judgments.3.take.fail]]\n\n[tech]Gain 6 [[i:coin]].[/tech]\n[[s:lose.power.2]]"
+ },
+ {
+  "idx": 1415,
+  "key": "Action.DisplayText.Text_385",
+  "en": "[[s:finale.FA.judgments.3.resist.fail]] [[s:finale.FA.judgments.3.take.fail]]\n\n[tech]Gain 6 [[i:coin]].[/tech]\n[[s:lose.power.2]]"
+ },
+ {
+  "idx": 1427,
+  "key": "Action.DisplayText.Text_388",
+  "en": "[[s:finale.FA.judgments.4.throw.win]] [[s:finale.FA.judgments.4.generic.win]] [[s:finale.FA.judgments.4.blood]]\n\n[tech]Discard all your [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 1431,
+  "key": "Action.DisplayText.Text_389",
+  "en": "[[s:finale.FA.judgments.4.throw.fail]] [[s:finale.FA.judgments.4.blood]]\n\n[tech] Discard all your [[i:coin]].\nDiscard all your SILVER items.[/tech]"
+ },
+ {
+  "idx": 1413,
+  "key": "Action.DisplayText.Text_390",
+  "en": "[[s:finale.FA.judgments.4.walk.win]] [[s:finale.FA.judgments.4.walk.flames]][[s:finale.FA.judgments.4.walk.win.followup]] [[s:finale.FA.judgments.4.blood]]\n\n[tech]Discard all your [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 1417,
+  "key": "Action.DisplayText.Text_391",
+  "en": "[[s:finale.FA.judgments.4.walk.fail]] [[s:finale.FA.judgments.4.walk.flames]] [[s:finale.FA.judgments.4.walk.win.followup]]\n[[s:finale.FA.judgments.4.blood]]\n\n[tech]Discard all your [[i:coin]].\nDiscard all your SILVER items.[/tech]\n[[s:lose.power.1]]"
+ },
+ {
+  "idx": 1358,
+  "key": "Action.DisplayText.Text_406",
+  "en": "[[s:finale.CR.monsters.3.giveup.win]] [[s:finale.CR.monsters.3.drop]]\n\n[[s:gain.dice.1]]\n[tech]Discard all your WEAPONS.[/tech]"
+ },
+ {
+  "idx": 1359,
+  "key": "Action.DisplayText.Text_407",
+  "en": "[[s:finale.CR.monsters.3.giveup.fail]] [[s:finale.CR.monsters.3.drop]]\n\n[tech]Discard all your WEAPONS.[/tech]"
+ },
+ {
+  "idx": 1430,
+  "key": "Action.DisplayText.Text_439",
+  "en": "[[cs:finale.FA.Souls.1.BoB]] Each step toward her is pain, each second an eternity. But you steel your will and press on.\n[[cs:finale.FA.Souls.1.which]]\n\n[[s:lose.intelligence.1]]"
+ },
+ {
+  "idx": 1418,
+  "key": "Action.DisplayText.Text_441",
+  "en": "[[cs:finale.FA.Souls.1.BoI]] It still feels as if invisible blades are dancing in the darkness around her. You try to move between them, but the slow march feels like an eternity.\n[[cs:finale.FA.Souls.1.which]]\n\n[[s:lose.dexterity.1]]"
+ },
+ {
+  "idx": 1426,
+  "key": "Action.DisplayText.Text_443",
+  "en": "[[cs:finale.FA.Souls.1.Herald]] It burns your soul to move near her. Have you not been tested enough? Each step takes an eternity. [[cs:finale.FA.Souls.1.which]]\n\n[[s:lose.power.1]]"
+ },
+ {
+  "idx": 1432,
+  "key": "Action.DisplayText.Text_444",
+  "en": "Set up the Fortuneteller's Trade Stack with:\n\n[[itm:Medicine]]\n[[itm:Alcohol]]\n[[itm:DoctorsMask]] x2\n[[itm:Flail]]"
+ },
+ {
+  "idx": 1435,
+  "key": "Action.DisplayText.Text_445",
+  "en": "Set up the Blessed Craftsman's Trade Stack with:\n\n[[itm:Shield]]\n[[itm:Rosary]]\n[[itm:Sword]]\n[[itm:Spade]]\n[[itm:Crucifix]]\n[[itm:Lantern]]"
+ },
+ {
+  "idx": 1438,
+  "key": "Action.DisplayText.Text_446",
+  "en": "Set up the Merchant's Trade Stack with:\n\n[[itm:Alcohol]]\n[[itm:Spade]]\n[[itm:Flute]]\n[[itm:Lyre]]"
+ },
+ {
+  "idx": 1441,
+  "key": "Action.DisplayText.Text_447",
+  "en": "The Void is cold. As the riches are given to you, you're painfully aware of the inadequacy of your desire. Guilt burns.\n\n[[s:gain.coin.1]]\n[[s:lose.intelligence.1]]\n[[s:lose.power.1]]"
+ },
+ {
+  "idx": 1446,
+  "key": "Action.DisplayText.Text_448",
+  "en": "The Void hungers. It won't release its prisoners easily. It hurts so much to seek the exit… the way out is bright, but it's the light of flames consuming the world.\n\n[[s:lose.intelligence.1]]\n[[s:lose.power.1]]\n[[s:lose.dexterity.1]]"
+ },
+ {
+  "idx": 1450,
+  "key": "Action.DisplayText.Text_449",
+  "en": "You struggle against the darkness that holds you. With a strain of will, you force yourself to conjure the escape… the way out is bright, but it's the light of flames consuming the world.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1434,
+  "key": "Action.DisplayText.Text_450",
+  "en": "The Void hungers, taking more than you willingly give. But after it's done… the burden of guilt weighs less. Tendrils of darkness chill your soul.\n\n[[s:lose.intelligence.1]]\n[[s:lose.power.1]]"
+ },
+ {
+  "idx": 1439,
+  "key": "Action.DisplayText.Text_451",
+  "en": "You let go of your lesser sins, and the Void eagerly consumes them. Although you feel relieved, it will take more to redeem yourself.\nThe darkness tugs at your soul.\n\n[[s:lose.intelligence.1]]\n[[s:lose.power.1]]\n[[s:gain.dice.all]]"
+ },
+ {
+  "idx": 1442,
+  "key": "Action.DisplayText.Text_452",
+  "en": "Riches come to you, so cold it burns. You feel the Void dragging at your soul.\n\n[[s:gain.coin.2]]\n[[s:lose.intelligence.1]]\n[[s:lose.power.1]]"
+ },
+ {
+  "idx": 1458,
+  "key": "Action.DisplayText.Text_457",
+  "en": "It laughs at your hesitation. You run."
+ },
+ {
+  "idx": 1463,
+  "key": "Action.DisplayText.Text_458",
+  "en": "It seems surprised by your decision, but still devours your gift, its jaws unhinged impossibly wide. Its victims weep as it rises from its throne. The challenge is accepted.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1467,
+  "key": "Action.DisplayText.Text_459",
+  "en": "It is said to be bound to your soul. The Devil looks upon it greedily… will you really sacrifice it?"
+ },
+ {
+  "idx": 1455,
+  "key": "Action.DisplayText.Text_461",
+  "en": "\"I have no need for it,\" the Devil smiles. \"But if you wish to sell it, you're always a valued customer!\" The chains are heavy."
+ },
+ {
+  "idx": 1460,
+  "key": "Action.DisplayText.Text_462",
+  "en": "\"A gift? For me?\" laughs the Devil. \"You shouldn't have!\" The bottle is soon empty. Your captor is fast asleep.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1462,
+  "key": "Action.DisplayText.Text_463",
+  "en": "[[s:poi.trader.end]] You take what you can from its stall before the strange wares vanish as well.\n\n[tech]Gain 1 item from the Merchant's Trade Stack.[/tech]\n[[s:gain.coin.2]]"
+ },
+ {
+  "idx": 1466,
+  "key": "Action.DisplayText.Text_464",
+  "en": "It opens its eyes right before you deliver the blow. [[s:poi.trader.kill]] As it dies, its human face drops, only an accursed mask to lead innocents astray.\n\n[[s:gain.hornedmask]]"
+ },
+ {
+  "idx": 1470,
+  "key": "Action.DisplayText.Text_465",
+  "en": "The Heart of Compassion can rest now.\n[[cs:witch.search]]\n\n[[cs:witch.gain.trophy]]\n\n[[s:progress.feedback.souls]]"
+ },
+ {
+  "idx": 1476,
+  "key": "Action.DisplayText.Text_466",
+  "en": "The Heart of Compassion can rest now.\n[[cs:witch.search]]\n\n[[cs:witch.gain.trophy]]\n\n[[s:progress.feedback.souls]]"
+ },
+ {
+  "idx": 1480,
+  "key": "Action.DisplayText.Text_467",
+  "en": "The Heart of Compassion can rest now.\n[[cs:witch.search]]\n\n[[cs:witch.gain.trophy]]\n[[s:gain.exp.1]]\n[[s:gain.coin.2]]"
+ },
+ {
+  "idx": 1483,
+  "key": "Action.DisplayText.Text_468",
+  "en": "The Voice of the Holy is no more, reunited with God.\n[[cs:nun.search]]\n\n[[cs:nun.gain.candle]]\n\n[[s:progress.feedback.souls]]"
+ },
+ {
+  "idx": 1486,
+  "key": "Action.DisplayText.Text_469",
+  "en": "The Voice of the Holy is no more, reunited with God.\n[[cs:nun.search]]\n\n[[cs:nun.gain.candle]]\n\n[[s:progress.feedback.souls]]"
+ },
+ {
+  "idx": 1471,
+  "key": "Action.DisplayText.Text_470",
+  "en": "The Voice of the Holy is no more, reunited with God.\n[[cs:nun.search]]\n\n[[cs:nun.gain.candle]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1473,
+  "key": "Action.DisplayText.Text_471",
+  "en": "She has gathered many trinkets she's willing to part with.\n\n[info]Use the Fortuneteller's Trade Stack.[/info]"
+ },
+ {
+  "idx": 1499,
+  "key": "Action.DisplayText.Text_477",
+  "en": "The Voice of the Mortal is gone, finally moving on.\n\n[[s:progress.feedback.souls]]"
+ },
+ {
+  "idx": 1501,
+  "key": "Action.DisplayText.Text_478",
+  "en": "He looks at you, judging. \"Not yet. Your sins still rule you.\"\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 1492,
+  "key": "Action.DisplayText.Text_480",
+  "en": "Foolishly, you persist. Why? It is not yet your time. Where he goes, blood is spilled, not only from the guilty.\n\n[[s:gain.innocentblood]]"
+ },
+ {
+  "idx": 1495,
+  "key": "Action.DisplayText.Text_481",
+  "en": "The Angel cries out and disappears into blackness. Its interference has not gone unnoticed."
+ },
+ {
+  "idx": 1505,
+  "key": "Action.DisplayText.Text_483",
+  "en": "The swarm is no more, its heart torn out."
+ },
+ {
+  "idx": 1520,
+  "key": "Action.DisplayText.Text_487",
+  "en": "You take some fruit and grain from among the offerings. The spirit doesn't notice, but you still feel guilty. Something howls in the woods.\n\n[[s:gain.food]]\n[[s:lose.dice.1]]"
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "idx": 187,
+  "key": "finale.CO.monsters.desc.6",
+  "en": "Ever since the sky rained fire, you've been led to this very moment. Finally without fear, faced with an enemy mightier and more terrible than a mortal can match. The Dragon has its eyes fixed on you. The Judge watches. They are one. Beyond the darkness, the world burns. Fire rumbles within the Dragon as it prepares its fiery breath."
+ },
+ {
+  "idx": 154,
+  "key": "finale.CR.Souls.1.draws",
+  "en": "It draws you in, and you can only obey."
+ },
+ {
+  "idx": 931,
+  "key": "finale.CR.Souls.1.entry.a",
+  "en": "\"You were a stranger to sacrifice,\" whispers a voice in the darkness. \"You think yourself exceptional? Your tale is but one of many. You must learn.\""
+ },
+ {
+  "idx": 932,
+  "key": "finale.CR.Souls.1.entry.b",
+  "en": "\"More. You must learn what it means to sacrifice. Relive the pain.\" You are more prepared now."
+ },
+ {
+  "idx": 933,
+  "key": "finale.CR.Souls.1.entry.c",
+  "en": "\"Have you learned compassion, Cruel One?\" More is needed? So be it. You know your path now. No sacrifice is too great."
+ },
+ {
+  "idx": 625,
+  "key": "finale.CR.Souls.1.final.door.desc",
+  "en": "Half hidden in the darkness is a small portal that you'll have to crawl through. The breeze from the other side smells of spring, and blood, and iron. Why do you feel so much guilt, Cruel One? You bow to get through."
+ },
+ {
+  "idx": 1637,
+  "key": "finale.CR.Souls.1.final.fail",
+  "en": "The final door… No! There's another one!"
+ },
+ {
+  "idx": 952,
+  "key": "finale.CR.Souls.1.final.manifests",
+  "en": "Another entrance appears!"
+ },
+ {
+  "idx": 598,
+  "key": "finale.CR.Souls.1.final.win",
+  "en": "The final door. Fire burns on the other side, and as you pass, fire surrounds you."
+ },
+ {
+  "idx": 117,
+  "key": "finale.CR.Souls.2.bad.fail",
+  "en": "You ignore the wounded man, drawing your weapon and chasing the running beasts. Running? Or just leading you into a trap? You never see the attack coming, and you don't even understand what's happening until the jaws close on your throat."
+ },
+ {
+  "idx": 249,
+  "key": "finale.CR.Souls.2.bad.win",
+  "en": "You catch them, one by one, as they run. They fight, of course, and soon you bear marks of their fangs. Only after reaching the lair and looking into many, many eyes shining in the darkness do you realize how tired you are."
+ },
+ {
+  "idx": 768,
+  "key": "finale.CR.Souls.2.good.fail",
+  "en": "His wounds are severe. Too severe for you to do much, apart from bringing him a measure of comfort in his last moments. It's not much, but at least he won't die alone. As he passes, a growl makes you look up. The wolves are back, surrounding you."
+ },
+ {
+  "idx": 1651,
+  "key": "finale.CR.Souls.2.good.win",
+  "en": "His wounds are severe, but you skillfully bandage them before blood loss kills him. Knowing that the wolves might still return, you lift him up. Later, he will return home alone, praising your bravery in the face of the pack's pursuit."
+ },
+ {
+  "idx": 920,
+  "key": "finale.CR.Souls.2.weapon",
+  "en": "You drop your weapon and run toward the poor man."
+ },
+ {
+  "idx": 1657,
+  "key": "finale.CR.Souls.3.bad.fail",
+  "en": "The rats are voracious and driven by demonic power. You stomp, slash and burn, but you succumb."
+ },
+ {
+  "idx": 758,
+  "key": "finale.CR.Souls.3.bad.win",
+  "en": "At first, the rats only half-notice you, too busy devouring the supplies and the remains of the inn's owners. But they soon claw and bite with unmatched ferocity. You are bleeding from many wounds after your bloody work is done. There's not much left to be saved now, and you feel your strength leaving you."
+ },
+ {
+  "idx": 255,
+  "key": "finale.CR.Souls.3.blade",
+  "en": "Armed with blade and fire, you throw yourself into the swarm."
+ },
+ {
+  "idx": 1061,
+  "key": "finale.CR.Souls.3.good.fail",
+  "en": "You run inside and grab the first heavy sack of grain. The rats swarm all over you, biting, tearing at your skin. You manage to get out and pass your burden to the waiting villagers. And then you return inside, bleeding. You don't come out a second time."
+ },
+ {
+  "idx": 1036,
+  "key": "finale.CR.Souls.3.good.win",
+  "en": "The vermin may go unpunished, but lives are still at stake. You ignore the rats crawling all over you as you return over and over, carrying the heavy sacks of grain until you are too weak to go on. People cheer, but you feel your strength leaving you as you bleed from many bite wounds. Still, you are at peace."
+ },
+ {
+  "idx": 1053,
+  "key": "finale.CR.Souls.4.bad.fail",
+  "en": "You panic, desperately looking for a weapon. Ignoring the pleas of the sick, you seek anything that could help you survive. You find nothing. When the door breaks, you stand no chance."
+ },
+ {
+  "idx": 1687,
+  "key": "finale.CR.Souls.4.bad.win",
+  "en": "Ignoring the pleas of the dying, you kick over a table, forming a makeshift barricade. You grab a heavy staff, the best weapon you can find. When the door breaks, you are ready, and you sell your life dearly."
+ },
+ {
+  "idx": 1696,
+  "key": "finale.CR.Souls.4.good.fail",
+  "en": "You know you have but a few moments left. Your hands shake as you administer the ointments and potions. If only you had more time… The mob breaks down the door, and the shrieking madmen overwhelm you. Despite everything, in your last moment you chose to help others."
+ },
+ {
+  "idx": 769,
+  "key": "finale.CR.Souls.4.good.win",
+  "en": "There's no cure for the plague. All you can do is relieve their pain. With what supplies you still have, this is what you're doing when the mob spills into the hospital. You are at peace when darkness falls."
+ },
+ {
+  "idx": 700,
+  "key": "finale.CR.Souls.5.fail",
+  "en": "You remember all too well the contempt you had for your subjects. The words won't leave your throat, but the tears flowing down your face are enough of a plea. He looks at you."
+ },
+ {
+  "idx": 754,
+  "key": "finale.CR.Souls.5.fire",
+  "en": "His eyes are like fire. All is like fire."
+ },
+ {
+  "idx": 355,
+  "key": "finale.CR.Souls.5.relic.win",
+  "en": "Once, you robbed him of all he had, craving something holy for yourself. Too pure for you to deserve. You place the relic in his hands, and he looks at you."
+ },
+ {
+  "idx": 1017,
+  "key": "finale.CR.Souls.5.test.win",
+  "en": "You fall to your knees and beg. All the cruel contempt you had for your subjects and enemies feels so impossibly heavy. The man silences you."
+ },
+ {
+  "idx": 338,
+  "key": "finale.CR.Souls.darkness",
+  "en": "Darkness falls."
+ },
+ {
+  "idx": 130,
+  "key": "finale.CR.Souls.desc.1",
+  "en": "You find yourself in the dark, the wound in your chest aching… There's nothing around you. You call out, but there's no response. Somewhere, the world is burning as the Judge watches, but here… Wait; you notice, at the edge of sight… Are those passages? Paths? You can feel the wind, smell the strangely normal mundane smells. They all seem inviting, but somehow, you know they all promise pain. Which one will you choose?"
+ },
+ {
+  "idx": 1056,
+  "key": "finale.CR.Souls.desc.1.b",
+  "en": "Again, the darkness. The other paths remain open."
+ },
+ {
+  "idx": 1057,
+  "key": "finale.CR.Souls.desc.1.c",
+  "en": "Another path opens. A dark final path, where – you know for certain – your story will end. Is it time already? Or are there still matters left unfinished?"
+ },
+ {
+  "idx": 132,
+  "key": "finale.CR.Souls.desc.2",
+  "en": "You run, knee-deep in the snow, toward the howls and screams. There it is! An overturned cart, horses torn apart. The unfortunate owner tries to crawl away, bleeding profusely, as the wolves feast. Your sudden arrival startles the beasts, and they disappear into the night. You know they'll be back."
+ },
+ {
+  "idx": 133,
+  "key": "finale.CR.Souls.desc.3",
+  "en": "The rats are everywhere. The screams from inside the inn stopped moments after you got here. You're exhausted after running under the late summer sun. It may be too late to save anyone, but there are still supplies inside. Lives may depend on them!"
+ },
+ {
+  "idx": 135,
+  "key": "finale.CR.Souls.desc.4",
+  "en": "You shut the door behind you, shaking off the rain and mud. The hospital reeks of decay, as it always does these days. Outside, torchlight and inhuman screams. The crazed mob's wrath has finally reached this place of healing. Still, there are patients to comfort, and you've sworn to do so as long as you live. The door shakes and splinters under axe blows."
+ },
+ {
+  "idx": 138,
+  "key": "finale.CR.Souls.desc.5",
+  "en": "You are… yourself? You stand atop the wall of the City of Lilies. A poor man, ragged and beaten, kneels before you, and the memories of your old life cut you like knives. Truly, you deserve your name, Cruel One. Can you ever be forgiven?"
+ },
+ {
+  "idx": 139,
+  "key": "finale.CR.Souls.desc.6",
+  "en": "The flame of the pyre burns before you. Behind it, the wings unfold, and the darkness under the hood watches you. Waits. Only one thing left to do. All shall burn."
+ },
+ {
+  "idx": 730,
+  "key": "finale.CR.monsters.1.attack.fail",
+  "en": "You charge! All the force you put into your attack is for nothing, as it effortlessly swats away your blade. The jagged edge of its sword leaves a burning brand on your flesh. More carefully this time, you circle around it, waiting for another opportunity to strike. After an eternity of waiting, your blades meet again."
+ },
+ {
+  "idx": 1648,
+  "key": "finale.CR.monsters.1.attack.win",
+  "en": "You charge, putting all your power into the blow. The jagged edge of the creature's burning blade barely blocks your strike, and you gain some ground. With an inhuman wail, your opponent lunges at you, and your blades meet again."
+ }
+]

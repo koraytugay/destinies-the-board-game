@@ -1,0 +1,397 @@
+[
+ {
+  "idx": 104,
+  "key": "Action.DisplaySkillTest.Text_1",
+  "en": "Work on the blade."
+ },
+ {
+  "idx": 713,
+  "key": "Action.DisplayText.CustomButton1Text_1",
+  "en": "The Righteous"
+ },
+ {
+  "idx": 714,
+  "key": "Action.DisplayText.CustomButton1Text_2",
+  "en": "HE COMES"
+ },
+ {
+  "idx": 715,
+  "key": "Action.DisplayText.CustomButton1Text_3",
+  "en": "HE COMES"
+ },
+ {
+  "idx": 716,
+  "key": "Action.DisplayText.CustomButton1Text_4",
+  "en": "Hear."
+ },
+ {
+  "idx": 717,
+  "key": "Action.DisplayText.CustomButton1Text_5",
+  "en": "Persist."
+ },
+ {
+  "idx": 718,
+  "key": "Action.DisplayText.CustomButton1Text_6",
+  "en": "Agree."
+ },
+ {
+  "idx": 719,
+  "key": "Action.DisplayText.CustomButton1Text_7",
+  "en": "Yes."
+ },
+ {
+  "idx": 720,
+  "key": "Action.DisplayText.CustomButton1Text_8",
+  "en": "Sacrifice."
+ },
+ {
+  "idx": 722,
+  "key": "Action.DisplayText.CustomButton1Text_9",
+  "en": "Take it."
+ },
+ {
+  "idx": 257,
+  "key": "Action.DisplayText.CustomButton1Text_10",
+  "en": "Sacrifice"
+ },
+ {
+  "idx": 258,
+  "key": "Action.DisplayText.CustomButton1Text_11",
+  "en": "Easy"
+ },
+ {
+  "idx": 439,
+  "key": "Action.DisplayText.CustomButton2Text_1",
+  "en": "The Humble"
+ },
+ {
+  "idx": 441,
+  "key": "Action.DisplayText.CustomButton2Text_2",
+  "en": "Run."
+ },
+ {
+  "idx": 446,
+  "key": "Action.DisplayText.CustomButton2Text_3",
+  "en": "Decline."
+ },
+ {
+  "idx": 448,
+  "key": "Action.DisplayText.CustomButton2Text_4",
+  "en": "No."
+ },
+ {
+  "idx": 455,
+  "key": "Action.DisplayText.CustomButton2Text_5",
+  "en": "Keep."
+ },
+ {
+  "idx": 456,
+  "key": "Action.DisplayText.CustomButton2Text_6",
+  "en": "Refuse."
+ },
+ {
+  "idx": 462,
+  "key": "Action.DisplayText.CustomButton2Text_7",
+  "en": "Keep."
+ },
+ {
+  "idx": 464,
+  "key": "Action.DisplayText.CustomButton2Text_8",
+  "en": "Medium"
+ },
+ {
+  "idx": 212,
+  "key": "Action.DisplayText.CustomButton3Text_1",
+  "en": "The Wise"
+ },
+ {
+  "idx": 213,
+  "key": "Action.DisplayText.CustomButton3Text_2",
+  "en": "Hard"
+ },
+ {
+  "idx": 828,
+  "key": "Action.DisplayText.Text_10",
+  "en": "It is too late. All shall burn."
+ },
+ {
+  "idx": 842,
+  "key": "Action.DisplayText.Text_28",
+  "en": "[[s:poi.oneforetold.sacrifice.opening]] [[cs:poi.oneforetold.sacrifice.identity]]\n\n[info]It burns.[/info]\n\n[[s:lose.power.1]]\n[[s:lose.intelligence.1]]\n[[s:lose.dexterity.2]]"
+ },
+ {
+  "idx": 878,
+  "key": "Action.DisplayText.Text_59",
+  "en": "[[s:poi.bishop.trial.win]]\n\n[info]Death. Over and over.[/info]\n\n[[s:lose.power.1]]\n[[s:lose.intelligence.2]]\n[[s:lose.dexterity.1]]"
+ },
+ {
+  "idx": 908,
+  "key": "Action.DisplayText.Text_86",
+  "en": "You play the first tones, and the rats stop in their tracks. They listen. They obey. What strange magic has been given to you in this moment, you wonder. [[s:poi.rats.charm.win]]"
+ },
+ {
+  "idx": 905,
+  "key": "Action.DisplayText.Text_90",
+  "en": "[[s:poi.rats.innocents]] You've seen many battlefields in the past, but this might be the first time no one seems afraid of you. A strange feeling.\n\n[[s:progress.feedback.monsters]]\n[[s:gain.heartoftheswarm]]"
+ },
+ {
+  "idx": 910,
+  "key": "Action.DisplayText.Text_91",
+  "en": "[[s:poi.rats.innocents]] You weren't expecting a reward, but it turns out they know of a treasure hidden nearby.\n\n[[s:gain.heartoftheswarm]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 912,
+  "key": "Action.DisplayText.Text_92",
+  "en": "[[s:poi.rats.innocents]] In this rare moment, you feel truly brave.\n\n[[s:progress.feedback.monsters]]\n[[s:gain.heartoftheswarm]]"
+ },
+ {
+  "idx": 1104,
+  "key": "Action.DisplayText.Text_105",
+  "en": "[[s:poi.beast.kill]] \nEven a mundane blade is sufficient against a beast that yearns for death.\n\n[[s:gain.cursedsoul]]"
+ },
+ {
+  "idx": 1119,
+  "key": "Action.DisplayText.Text_115",
+  "en": "You came prepared. [[s:poi.beast.kill]]"
+ },
+ {
+  "idx": 1121,
+  "key": "Action.DisplayText.Text_121",
+  "en": "[[s:poi.trader.kill]] As it dies, its human face drops, only an accursed mask to lead innocents astray.\n\n[[s:gain.hornedmask]]"
+ },
+ {
+  "idx": 1123,
+  "key": "Action.DisplayText.Text_122",
+  "en": "It might be weak, but it's fast and slippery. Your blow misses, while the shrieking creature tries to run.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1125,
+  "key": "Action.DisplayText.Text_123",
+  "en": "[[s:poi.trader.overcome.win]]\n[[s:poi.trader.kill]]As it dies, its human face drops, only an accursed mask to lead innocents astray.\n\n[[s:gain.hornedmask]]"
+ },
+ {
+  "idx": 1130,
+  "key": "Action.DisplayText.Text_125",
+  "en": "[[s:poi.beast.thanks]] Unused to gratitude, you allow yourself a smile.\n\n[[s:progress.feedback.monsters]]\n\n[[s:gain.food]]"
+ },
+ {
+  "idx": 1132,
+  "key": "Action.DisplayText.Text_126",
+  "en": "[[s:poi.beast.thanks]] Your fear fades as you stand triumphant.\n\n[[s:progress.feedback.monsters]]\n\n[[s:gain.food]]"
+ },
+ {
+  "idx": 1134,
+  "key": "Action.DisplayText.Text_127",
+  "en": "[[s:poi.trader.end]] You take what you can from its stall before the strange wares vanish as well.\n\n[[s:progress.feedback.monsters]]\n\n[tech]Gain 1 item from the Merchant's Trade Stack.[/tech]"
+ },
+ {
+  "idx": 1136,
+  "key": "Action.DisplayText.Text_128",
+  "en": "[[s:poi.trader.end]] You take what you can from its stall before the strange wares vanish as well.\n\n[[s:progress.feedback.monsters]]\n\n[tech]Gain 1 item from the Merchant's Trade Stack.[/tech]"
+ },
+ {
+  "idx": 1131,
+  "key": "Action.DisplayText.Text_131",
+  "en": "Many lost souls wander this wasteland. Voices. Heralds. Hearts. Their names are many, now, but they're all ghosts of the Destined. As you look upon this spirit, images flood your mind by a power you don't understand, leaving you with insight and understanding of the poor soul's nature."
+ },
+ {
+  "idx": 1165,
+  "key": "Action.DisplayText.Text_154",
+  "en": "You find a rosary trampled into the bloody mud. [[s:poi.soldier.search.win]]\n\n[[s:gain.rosary]]"
+ },
+ {
+  "idx": 1240,
+  "key": "Action.DisplayText.Text_189",
+  "en": "\"When a man turned into a beast, the seals were ready to be broken. Now, it's time for Death itself to arrive, and the one who, through his judgement, shall bring it. He's already coming. All that is left is to say his name.\n \nAbaddon.\n\n[tech]he comes[/tech]\n[info]HE COMES[/info]"
+ },
+ {
+  "idx": 1228,
+  "key": "Action.DisplayText.Text_190",
+  "en": "You see her in the distance. The One Foretold, much changed since your previous encounter. A whirlwind of rubble flies around her, as her mere presence brings destruction. She holds a chalice of flame in her hands. When she speaks, you hear her clearly."
+ },
+ {
+  "idx": 1231,
+  "key": "Action.DisplayText.Text_191",
+  "en": "[info]he comes[/info]\nWith a shriek of tormented realities, he descends upon the burning earth. As it was foretold, he stands ready to pass judgement. \n[info]he comes[/info]\nAnd as he spreads his wings over the land of wrath and ruin, no words are spoken, apart from the voices screaming in the mortal minds.\n[tech]HE COMES[/tech]"
+ },
+ {
+  "idx": 1235,
+  "key": "Action.DisplayText.Text_192",
+  "en": "HECOMESHECOMESHECOMESHECOMESHEC\n\n[info]OMESHECOMESHECO[/info]\n[tech]MESHECOMES[/tech]"
+ },
+ {
+  "idx": 1239,
+  "key": "Action.DisplayText.Text_193",
+  "en": "You are not prepared. And you have made a mistake."
+ },
+ {
+  "idx": 1241,
+  "key": "Action.DisplayText.Text_194",
+  "en": "He smiles. \"You wish to help me? Despite the burden you must carry? Very well, then! Harnessing the power of your fate, we'll create a weapon like no other!\"\n\nYou must give a part of yourself and will find yourself weakened. Are you sure you want this?"
+ },
+ {
+  "idx": 1247,
+  "key": "Action.DisplayText.Text_195",
+  "en": "\"Come back to me if you ever change your mind,\" laughs the Craftsman. \"I'd take delight in the challenge!\""
+ },
+ {
+  "idx": 1250,
+  "key": "Action.DisplayText.Text_196",
+  "en": "\"Come then!\" he says, reaching into your soul, taking from the light inside you. \"Let us get to work!\""
+ },
+ {
+  "idx": 1252,
+  "key": "Action.DisplayText.Text_197",
+  "en": "Soulfire forges the blade as the Craftsman's tools give it shape and edge. You rejoice in this work, and, as promised, together you make a blade like no other.\n\n[[s:gain.divinesword]]"
+ },
+ {
+  "idx": 1256,
+  "key": "Action.DisplayText.Text_198",
+  "en": "Soulfire washes over the blade and over your body, taking more than you gave before. Finally, as you hold the promised blade like no other, you have lost much of yourself.\n\n[[s:gain.divinesword]]"
+ },
+ {
+  "idx": 1176,
+  "key": "Action.DisplayText.Text_207",
+  "en": "[[cs:ask.who]]\n\"Oh, just like the one that accompanied her once. Animals' lives are innocent. Innocence is a rare thing these days.\""
+ },
+ {
+  "idx": 1181,
+  "key": "Action.DisplayText.Text_208",
+  "en": "[[cs:ask.who]]\n\"Music brings solace to the soul and, as the legend goes, controls the minds of vermin.\""
+ },
+ {
+  "idx": 1182,
+  "key": "Action.DisplayText.Text_209",
+  "en": "[[cs:ask.who]]\n\"A holy symbol of great power. Needed more than ever.\""
+ },
+ {
+  "idx": 1166,
+  "key": "Action.DisplayText.Text_210",
+  "en": "[[cs:ask.who]]\n\"Keep it. Protect yourself, so you can live to save others.\""
+ },
+ {
+  "idx": 1172,
+  "key": "Action.DisplayText.Text_211",
+  "en": "[[cs:ask.who]]\n\"A script of blood, a soul forsaken. It is cursed.\""
+ },
+ {
+  "idx": 1175,
+  "key": "Action.DisplayText.Text_212",
+  "en": "[[cs:ask.who]]\n\"Some hungers know no bounds. Sometimes, the Devil needs gifts.\""
+ },
+ {
+  "idx": 1179,
+  "key": "Action.DisplayText.Text_213",
+  "en": "[[cs:ask.who]]\n\"A powerful weapon to smite any enemy.\""
+ },
+ {
+  "idx": 1184,
+  "key": "Action.DisplayText.Text_214",
+  "en": "[[cs:ask.who]]\n\"A light in the darkness. A fire to burn away damnation.\""
+ },
+ {
+  "idx": 1186,
+  "key": "Action.DisplayText.Text_215",
+  "en": "[[cs:ask.who]]\n\"Beware the plague; use this to protect against it. Give it to those who have lost hope.\""
+ },
+ {
+  "idx": 1192,
+  "key": "Action.DisplayText.Text_216",
+  "en": "[[cs:ask.who]]\n\"Animals' lives are innocent. Innocence is a rare thing these days.\""
+ },
+ {
+  "idx": 1194,
+  "key": "Action.DisplayText.Text_217",
+  "en": "[[cs:ask.who]]\n\"Music brings solace to the soul and, as the legend goes, controls the minds of vermin.\""
+ },
+ {
+  "idx": 1201,
+  "key": "Action.DisplayText.Text_218",
+  "en": "[[cs:ask.who]]\n\"Oh, the dagger of the Righteous, still holding her memories. A powerful silver blade to slay an accursed beast.\""
+ },
+ {
+  "idx": 1203,
+  "key": "Action.DisplayText.Text_219",
+  "en": "[[cs:ask.who]]\n\"The holy power it bears might be weak in this dark time, but its fire still burns.\""
+ },
+ {
+  "idx": 1188,
+  "key": "Action.DisplayText.Text_220",
+  "en": "[[cs:ask.who]]\n\"Beware; a common blade may be too weak for some of the beasts you'll encounter.\""
+ },
+ {
+  "idx": 1191,
+  "key": "Action.DisplayText.Text_221",
+  "en": "[[cs:ask.who]]\n\"Fog your mind. Sway your enemies.\""
+ },
+ {
+  "idx": 1195,
+  "key": "Action.DisplayText.Text_222",
+  "en": "[[cs:ask.who]]\n\"Holy hands have touched it through the ages. It will serve you well whenever you need sacred power.\""
+ },
+ {
+  "idx": 1199,
+  "key": "Action.DisplayText.Text_223",
+  "en": "[[cs:ask.who]]\n\"Like the one She bears, truly. It radiates holy power.\""
+ },
+ {
+  "idx": 1202,
+  "key": "Action.DisplayText.Text_224",
+  "en": "[[cs:ask.who]]\n\"Some cards hold the key to destinies. Some are just cards.\""
+ },
+ {
+  "idx": 1210,
+  "key": "Action.DisplayText.Text_226",
+  "en": "[[cs:ask.who]]\n\"A powerful weapon, sure to fell the mightiest enemy.\""
+ },
+ {
+  "idx": 1215,
+  "key": "Action.DisplayText.Text_227",
+  "en": "[[cs:ask.who]]\n\"A powerful silver blade to slay an accursed beast.\""
+ },
+ {
+  "idx": 1218,
+  "key": "Action.DisplayText.Text_228",
+  "en": "[[cs:ask.who]]\n\"Blessed by the gods of old, cursed when the new God came.\""
+ },
+ {
+  "idx": 1222,
+  "key": "Action.DisplayText.Text_229",
+  "en": "[[cs:ask.who]]\n\"Powerful and holy, the sacred smoke will counter any plague.\""
+ },
+ {
+  "idx": 1208,
+  "key": "Action.DisplayText.Text_230",
+  "en": "[[cs:ask.who]]\n\"So innocent. So radiant. Somehow alive.\""
+ },
+ {
+  "idx": 1209,
+  "key": "Action.DisplayText.Text_231",
+  "en": "[[cs:ask.who]]\n\"Somehow alive, it still bears the curse.\""
+ },
+ {
+  "idx": 1214,
+  "key": "Action.DisplayText.Text_232",
+  "en": "[[cs:ask.who]]\n\"Blood holds power. A memory of the monster's strength.\""
+ },
+ {
+  "idx": 1220,
+  "key": "Action.DisplayText.Text_233",
+  "en": "[[cs:ask.who]]\n\"Dead to bury; living to console; riches to unearth.\""
+ },
+ {
+  "idx": 1224,
+  "key": "Action.DisplayText.Text_234",
+  "en": "[[cs:ask.who]]\n\"Don't show the Maiden your face, lest she remember you. In times of the plague, a man wearing one was often a sign of hope.\""
+ },
+ {
+  "idx": 1227,
+  "key": "Action.DisplayText.Text_235",
+  "en": "[[cs:ask.who]]\n\"Ah, a hellish beast's bloody remains. A curse still lingers.\""
+ },
+ {
+  "idx": 1229,
+  "key": "Action.DisplayText.Text_236",
+  "en": "[[cs:ask.who]]\n\"All shall burn.\""
+ }
+]

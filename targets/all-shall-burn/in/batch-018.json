@@ -1,0 +1,257 @@
+[
+ {
+  "idx": 597,
+  "key": "poi.noble.remove",
+  "en": "The Heart of Valor moves on, no longer bound to his fate."
+ },
+ {
+  "idx": 669,
+  "key": "poi.noble.track.fail",
+  "en": "You try, but find nothing but ash. Whatever hope you might have given him fades again."
+ },
+ {
+  "idx": 292,
+  "key": "poi.noble.track.win",
+  "en": "He agrees, without much hope. And yet, you find some ghostly tracks, as of a great wolf, nearby. The specter follows you until you reach a blood spattered clearing. \"Now I remember,\" he realizes, \"my task was done. My life was done.\" He fades away into the darkness. \"Thank you!\""
+ },
+ {
+  "idx": 228,
+  "key": "poi.noble.weapon.fail",
+  "en": "\"Alas, I need everything I have. Until the hunt is over.\""
+ },
+ {
+  "idx": 50,
+  "key": "poi.noble.weapon.win",
+  "en": "\"Until my hunt ends, this is a dangerous place. Here, take this. Watch out for the beast.\""
+ },
+ {
+  "idx": 176,
+  "key": "poi.nun.altar",
+  "en": "A candle is burning on the desecrated altar. \"Take it,\" says the nun. \"Something much less common, more holy, is required here.\""
+ },
+ {
+  "idx": 1740,
+  "key": "poi.nun.desc.inner",
+  "en": "She spent her life bringing others to God's light, and now, in the ruined temple, she's surrounded by darkness. She gathers whatever shreds of holiness she can find, but none of the common trinkets prove powerful enough to overcome the evil that defiled the church."
+ },
+ {
+  "idx": 770,
+  "key": "poi.nun.holy.fail",
+  "en": "\"Oh, this will not do!\" cries the spectral nun. \"Nothing this common can sanctify a place so defiled!\""
+ },
+ {
+  "idx": 261,
+  "key": "poi.nun.holy.followup",
+  "en": "\"Oh, I remember now. Is it time, then?\" You nod. She gives you a smile and fades away."
+ },
+ {
+  "idx": 695,
+  "key": "poi.nun.holy.win",
+  "en": "\"Such light,\" she sighs. \"Such purity. Like the light of heaven.\" She pauses."
+ },
+ {
+  "idx": 5,
+  "key": "poi.nun.meditation.fail",
+  "en": "Your words are ignored. Your hand passes through her as if she were but a gust of cold wind. It chills your very soul."
+ },
+ {
+  "idx": 778,
+  "key": "poi.nun.meditation.win",
+  "en": "The ghostly nun looks at you with hollow eyes. \"Neither my prayers, nor rosaries nor candles can undo the damage done to this place. A more powerful holy object is needed, but I know not where to search for it. It's all so dark…\""
+ },
+ {
+  "idx": 925,
+  "key": "poi.oneforetold.approach.fail",
+  "en": "A whirlwind of rubble surrounds her, and spectral hands claw at you with every step. Her hand reaches out to you, and her smile is welcoming, but you can't reach her."
+ },
+ {
+  "idx": 712,
+  "key": "poi.oneforetold.approach.win",
+  "en": "With all your martial skill, you dance through the whirlwind of rubble that surrounds her. You outrun the shades wandering the plaza, eager to stop you. Her hand reaches out to you. You touch it. \"Is this the time for your judgement?\""
+ },
+ {
+  "idx": 691,
+  "key": "poi.oneforetold.desc.inner",
+  "en": "Where she sets her foot, stones crack and grass withers. Where she goes, shadows follow. The light of her flame brings no solace. \"Have you come to be judged?\" You hear her voice, not entirely human."
+ },
+ {
+  "idx": 631,
+  "key": "poi.oneforetold.event.H",
+  "en": "Yes. Despite everything, traces of her humility still remain. You find yourself holding the wreath she used to wear."
+ },
+ {
+  "idx": 634,
+  "key": "poi.oneforetold.event.R",
+  "en": "Yes. Unsure how much of her humanity remains, you're still certain her judgement shall be a righteous one. The blade she used to carry rests in your hand."
+ },
+ {
+  "idx": 635,
+  "key": "poi.oneforetold.event.W",
+  "en": "Yes. The wisdom she speaks is ancient and terrible, now that she's become something more. A crow perches on your shoulder."
+ },
+ {
+  "idx": 1631,
+  "key": "poi.oneforetold.event.enter",
+  "en": "You enter the circle, and there she stands, surrounded by ruin, holding fire in her hands. You were there when she ascended, though it now feels like another life.\nYou see her face, lit by the flames, and it is still familiar. Human. She's the one who triumphed in the time of blood and iron. Who is she?"
+ },
+ {
+  "idx": 277,
+  "key": "poi.oneforetold.judge.1",
+  "en": "But know this: if there is hope, it is in you."
+ },
+ {
+  "idx": 279,
+  "key": "poi.oneforetold.judge.2",
+  "en": "But know this: if there is hope, it is in the two of you."
+ },
+ {
+  "idx": 280,
+  "key": "poi.oneforetold.judge.3",
+  "en": "But know this: if there is hope, it is in the three of you."
+ },
+ {
+  "idx": 1097,
+  "key": "poi.oneforetold.judge.opening",
+  "en": "\"He is the end. He is the abyss that's left after all else is consumed. I herald his arrival, with the chalice, justice and flame, but his judgements are his and his alone.\""
+ },
+ {
+  "idx": 1718,
+  "key": "poi.oneforetold.judgement.fail",
+  "en": "\"I, too, was not found worthy in the beginning,\" she answers. \"Maybe more trials await you. Maybe you're fated to enter judgement blindly.\""
+ },
+ {
+  "idx": 227,
+  "key": "poi.oneforetold.judgement.win",
+  "en": "\"Here,\" she extends her hand, \"the first thing you must do is approach me, and then, in sacrifice, pass on to me great earthly riches so the Void can claim them.\" The swirling vortex of debris surrounding her and the ghostly figures wandering the plaza will likely make the first part easier said than done."
+ },
+ {
+  "idx": 814,
+  "key": "poi.oneforetold.nomore",
+  "en": "\"Your thirst for knowledge is admirable,\" she says, \"but I will answer no more of your questions today.\""
+ },
+ {
+  "idx": 348,
+  "key": "poi.oneforetold.sacrifice.R",
+  "en": "\"As is right, as is noble, accept this judgement,\" she says."
+ },
+ {
+  "idx": 351,
+  "key": "poi.oneforetold.sacrifice.W",
+  "en": "\"By the wisdom revealed and the wisdom hidden, accept this judgement,\" she says."
+ },
+ {
+  "idx": 215,
+  "key": "poi.oneforetold.sacrifice.followup",
+  "en": "The revelations shine bright, searing marks into your soul in the moment of illumination."
+ },
+ {
+  "idx": 487,
+  "key": "poi.oneforetold.sacrifice.opening",
+  "en": "Gold flows like water under her scorching touch. It flows in a glistening river, burning. Burning your mind and your spirit."
+ },
+ {
+  "idx": 882,
+  "key": "poi.oneforetold.sarifice.H",
+  "en": "\"With humility, accept this judgement and serve your purpose,\" she says."
+ },
+ {
+  "idx": 263,
+  "key": "poi.oneforetold.sisters",
+  "en": "\"Many were chosen,\" she says, \"but only three were given the honor of competing in the shadow of the Lily-walls…\" She seems distant as she reminisces about events long past. \"One ascended. Two were cursed to harrow and to cull. If you seek monsters, seek no further, for it is their damned fate to be cut down in the time of judgement.\""
+ },
+ {
+  "idx": 1640,
+  "key": "poi.rats.block.fail",
+  "en": "The swarm's path is erratic and unpredictable. Again and again you try to block its way, to no avail."
+ },
+ {
+  "idx": 223,
+  "key": "poi.rats.block.win",
+  "en": "You place yourself between the ravening horde and a group of wounded soldiers. You take a deep breath as the swarm draws nearer. In seconds, the wave crashes upon you."
+ },
+ {
+  "idx": 1678,
+  "key": "poi.rats.burn.fail",
+  "en": "No. This will not help you stop the swarm."
+ },
+ {
+  "idx": 3,
+  "key": "poi.rats.burn.fire",
+  "en": "The fire spreads fast."
+ },
+ {
+  "idx": 440,
+  "key": "poi.rats.burn.followup",
+  "en": "Rats burn. Some die, some scatter, and soon whatever dark power drove them is gone, leaving only panicked animals. Without fear, you clean out the stragglers."
+ },
+ {
+  "idx": 141,
+  "key": "poi.rats.burn.holy",
+  "en": "The holy light shines bright."
+ },
+ {
+  "idx": 1737,
+  "key": "poi.rats.charm.fail",
+  "en": "No, that's not how the legends go… Only a sweet sound of music can grant one control over the vermin. The swarm overwhelms you, and you must retreat, bearing painful wounds."
+ },
+ {
+  "idx": 776,
+  "key": "poi.rats.charm.win",
+  "en": "You have only one command. \"Drown\" is clear enough that the swarm has no difficulty understanding. The shore is not that far. Soon, it's over. The rats are no more."
+ },
+ {
+  "idx": 114,
+  "key": "poi.rats.desc.inner",
+  "en": "The rats feast upon the fallen. Their numbers – uncountable. Their hunger – boundless. The wounded left on the field can not defend themselves; they must be saved!"
+ },
+ {
+  "idx": 851,
+  "key": "poi.rats.innocents",
+  "en": "Wounded men left on the field pray for you as you help with their injuries."
+ },
+ {
+  "idx": 1068,
+  "key": "poi.rats.reminder",
+  "en": "Seeing the monstrous rats up close, you realize you'll need either fire or holy power to destroy them for good."
+ },
+ {
+  "idx": 705,
+  "key": "poi.rats.search.calm",
+  "en": "The field is calm now. You wander for a while, looking for anything to help you in your quest. Your persistence is rewarded."
+ },
+ {
+  "idx": 788,
+  "key": "poi.rats.search.fail",
+  "en": "Another bloody hand grabs you as you try to search the field. Another broken voice begs for mercy. What possessed you to do this while the swarm is still around?"
+ },
+ {
+  "idx": 1655,
+  "key": "poi.rats.search.win",
+  "en": "You ignore cries for help and search among the bloody bones left by the swarm. You were right. They couldn't have eaten everything."
+ },
+ {
+  "idx": 875,
+  "key": "poi.rats.violence.fail",
+  "en": "There are too many! Bleeding from many wounds, you must retreat!"
+ },
+ {
+  "idx": 711,
+  "key": "poi.rats.violence.win",
+  "en": "It's long and bloody work. After you're done, you're covered in blood. Yours and rats' alike. The pain of many wounds will torment you for days, but despite that, you stand victorious."
+ },
+ {
+  "idx": 281,
+  "key": "poi.sabina.desc.inner",
+  "en": "The Fortuneteller sits in the shadows, only half revealed by candle light. Calmly, she performs her rites and spells, as if unaware of the devastation outside her wagon. \"What wisdom do you seek?\" she asks."
+ },
+ {
+  "idx": 151,
+  "key": "poi.savior.desc.inner",
+  "en": "How much he sacrificed to try and save others. How bright his light shone, as despair ruled… But was it all for naught? The world is burning, and the darkness closes in. Is there any hope left?"
+ },
+ {
+  "idx": 1040,
+  "key": "poi.savior.listen.fail",
+  "en": "He speaks of plagues and corruption. He yearns for a reminder of purity."
+ }
+]

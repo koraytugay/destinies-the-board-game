@@ -1,0 +1,142 @@
+[
+ {
+  "idx": 1698,
+  "key": "progress.FA.souls.3",
+  "en": "The third soul is in God's embrace. Repent, and there might be hope for you."
+ },
+ {
+  "idx": 1699,
+  "key": "progress.FA.souls.4",
+  "en": "The final Destined Soul is saved. Come, face Him. Redemption awaits."
+ },
+ {
+  "idx": 1700,
+  "key": "progress.FA.souls.5",
+  "en": "Why do you hesitate? Is your faith not strong enough? You must face Him!"
+ },
+ {
+  "idx": 603,
+  "key": "solo.daysremain",
+  "en": "Days remaining: [[wv:SOLODaysRemaining]]"
+ },
+ {
+  "idx": 64,
+  "key": "solo.daysremain.1",
+  "en": "Only 1 day remains."
+ },
+ {
+  "idx": 1706,
+  "key": "solo.ending.CO",
+  "en": "When the days of judgement were upon him, the Cowardly One was given one last chance to find his courage and redeem mankind. He failed. Was he weak, or did he know, deep inside, that he was unworthy of redemption?"
+ },
+ {
+  "idx": 1709,
+  "key": "solo.ending.CR",
+  "en": "As the final judgement was to be passed, the Cruel One was given a chance to redeem himself and mankind. Was it due to his weakness or his evil nature that he failed?"
+ },
+ {
+  "idx": 1707,
+  "key": "solo.ending.FA",
+  "en": "When the time of judgement came, the Faithless One was given a chance to change her wicked ways and redeem mankind. But she lived far from God's Light, and she couldn't find it in her final days. She tried, and she struggled in vain."
+ },
+ {
+  "idx": 1642,
+  "key": "solo.ending.close",
+  "en": "It didn't matter. In the end, nothing mattered, for when Abaddon's work was done, only oblivion remained."
+ },
+ {
+  "idx": 189,
+  "key": "solo.ending.opening",
+  "en": "All the trials, plagues and disasters, for naught. All the struggles of the Destined Ones, for naught. All the sacrifices, the quest of the One Foretold, for naught."
+ },
+ {
+  "idx": 777,
+  "key": "solo.extradays.hard.less",
+  "en": "[info]You gain 2 extra days.[/info]"
+ },
+ {
+  "idx": 956,
+  "key": "solo.extradays.hard.more",
+  "en": "[info]You gain 3 extra days.[/info]"
+ },
+ {
+  "idx": 229,
+  "key": "solo.extradays.nothard.less",
+  "en": "[info]You gain 3 extra days.[/info]"
+ },
+ {
+  "idx": 287,
+  "key": "solo.extradays.nothard.more",
+  "en": "[info]You gain 4 extra days.[/info]"
+ },
+ {
+  "idx": 701,
+  "key": "solo.opening.CO",
+  "en": "Are you the best mankind has to offer, Coward? Truly, a miserable place this world must be. Come then, prove yourself before the Void consumes all!"
+ },
+ {
+  "idx": 704,
+  "key": "solo.opening.CR",
+  "en": "It's all in your hands, Cruel One. Will you bring more suffering to mankind, just as you've always made others suffer? Or will you prove yourself, before everything burns?"
+ },
+ {
+  "idx": 702,
+  "key": "solo.opening.FA",
+  "en": "Are you their only hope, Faithless One? Did mankind fail to find a better champion? Come then; prove yourself before everything turns to ashes!"
+ },
+ {
+  "idx": 1275,
+  "key": "solo.statupgrade",
+  "en": "Your experience grows. [[i:pip_gain]][[i:pip]]."
+ },
+ {
+  "idx": 924,
+  "key": "solo.warning.CO",
+  "en": "What is slowing you down? Is it fear? Hurry, lest the world burn!"
+ },
+ {
+  "idx": 930,
+  "key": "solo.warning.CR",
+  "en": "Do you enjoy watching the world suffer? Hurry, lest the world burn!"
+ },
+ {
+  "idx": 927,
+  "key": "solo.warning.FA",
+  "en": "Does faith elude you? Hurry, lest the world burn!"
+ },
+ {
+  "idx": 342,
+  "key": "tile.destroy.1",
+  "en": "The flames consume all. Innocents flee."
+ },
+ {
+  "idx": 344,
+  "key": "tile.destroy.2",
+  "en": "The world burns. Nowhere is safe."
+ },
+ {
+  "idx": 345,
+  "key": "tile.destroy.3",
+  "en": "The darkness claims what remains."
+ },
+ {
+  "idx": 346,
+  "key": "tile.destroy.4",
+  "en": "The darkness hungers."
+ },
+ {
+  "idx": 347,
+  "key": "tile.destroy.5",
+  "en": "The Void devours what is left of the land."
+ },
+ {
+  "idx": 349,
+  "key": "tile.destroy.6",
+  "en": "All is claimed by the Void."
+ },
+ {
+  "idx": 350,
+  "key": "tile.destroy.7",
+  "en": "Reality unravels. Time runs out."
+ }
+]
