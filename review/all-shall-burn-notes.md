@@ -29,3 +29,5 @@
 #399: "Convince him you've changed your ways!" = `Artık değiştin; onu buna ikna et!` (`değiştiğine` could read as his).
 #410: "Dodge and strike as it passes you" = `Yana sıçra, o yanından geçerken vur.` (`o` keeps the converb on the Dragon).
 #419: "Help the victim" (the wounded cart owner) = `Kurbana yardım et.` (lowercase; not the judge `Kurban`).
+#322: "Or is there?" after the piece #922 "Cold darkness. Nothing more." = `Yoksa var mı?`; #922 should end on "there is nothing": `Soğuk karanlık. Başka hiçbir şey yok.`
+#991: ECOMES…HECOM = `ELİYOR` + GELİYOR×8 + `GELİY` (same cut as the English).
