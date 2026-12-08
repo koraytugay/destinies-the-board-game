@@ -33,7 +33,7 @@ Now: Sonunda, vaat edilen eşi benzeri olmayan kılıç elindeyken, kendinden ç
 Why: "anlıyorsun" (you realise) is added.
 Options: a) … kılıç elindeyken, kendinden çok şey kaybetmişsin.  b) keep
 My pick: a
-Answer:
+Answer: user's own: Sonunda, vaat edilen eşi benzeri olmayan kılıç elindeyken, kendinden çok şey kaybetmiş durumdasın.
 
 ## 5. #808 "there it is"
 EN: But finally, there it is. Calm and quiet.
