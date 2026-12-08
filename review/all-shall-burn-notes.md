@@ -64,3 +64,8 @@ Hiçlik takes suffixes without an apostrophe (`Hiçlikte`, `Hiçlikten`, `Hiçli
 #794, #1649, #738 + #709 "Not anymore.": `Belki bir zamanlar … -dı.` / `Bir zamanlar … aranırdı.` + `Artık değil.`
 #1666, #683: the Demon's broken speech kept fragmentary: `kan-ruh-can`, `Kafiye, alındı!`.
 #1675: "Its prisoners" = `İblis'in tutsakları` (bare `Tutsakların` would read as yours).
+#934, #352: Joan's "my old comrade" = `eski silah arkadaşım`; "a weapon of war must be sacrificed, as I was sacrificed" = `tıpkı benim kurban edildiğim gibi, bir savaş silahı kurban edilmeli`.
+#666: "a crazed horde" = `çılgına dönmüş bir güruh` (`sürü` is the swarm).
+#609: "The wall of…" (name forgotten) = `Bunlar, şeyin surları…`.
+#1692, #615: the Maiden's / holy "aura" = `aura`.
+#1: "your gift" = `getirdiğin armağan` (bare `armağanına` after `Eli` reads as hers).
