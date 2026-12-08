@@ -3,9 +3,7 @@
 Read this before translating. Add new recurring terms to the right section. Scenario-specific names go under that scenario's heading. Create a heading for a new scenario.
 
 ## User decisions (override everything below)
-The user's rules for meaning, who/whose and natural Turkish live in **TRANSLATOR.md → Translation rules** (one list, with the user's examples). This file holds names, terms and style basics. When the user settles a new rule, add it there; when they settle a word, add it here (and to Avoid if a variant must not appear).
-- Plowman = **Sabancı** (capitalised; suffixes with an apostrophe: Sabancı'nın, Sabancı'ya). The Farmer stays **Çiftçi**, a different character.
-- Use natural Turkish words, not literal calques: Çiftçi, not "çift süren adam".
+A settled word goes here (and in Avoid if a variant must not appear); a settled rule goes in TRANSLATOR.md.
 - *Your conscience weighs heavy* = `Vicdanın sana ağır geliyor` (judged fine; don't re-raise).
 - *occult symbols / sigils* = `gizemli simgeler / mühürler` (judged fine; the item *Occult Folio* stays `Gizli İlimler Kitabı`).
 
@@ -55,9 +53,7 @@ One line per English word that always has the same Turkish: `` - `english` → `
 - Trade stack: "X'in Ticaret destesini şunlarla hazırla:", "…Ticaret destesinden istediğin bir eşyayı al.", "Kâşif'in Ticaret destesini kullan."
 
 ## Shared game terms (menus, rules, all scenarios)
-- *sigil* = `mühür` (never `işaret` or `simge`, which are *sign/symbol*).
-- *the old gods* = `kadim tanrılar`.
-- *rats* = `fareler`.
+- Names and titles are capitalised and take an apostrophe before suffixes (Sabancı'nın, Şehit'in, Kehanetteki Kadın'ı).
 - Game terms:
   - effort die = Efor zarı
   - tile = karo
@@ -84,6 +80,7 @@ One line per English word that always has the same Turkish: `` - `english` → `
   - Büyücü Kadın (Sorceress, the Mayor's wife)
   - Cadı (Witch; also how others address the player-Witch), Asil (Noble), Avcı (Huntsman), Hanım (the Huntsman's Mistress)
   - Roman Kralı (Tzigane King), Roman Kız (Romani Girl), Akıllı Kız (Clever Girl)
+  - Sabancı (Plowman; not the Farmer, `Çiftçi`)
   - Kâşif / Yaşlı Kâşif (Pathfinder; the English once says *Old Hunter* for him: also `Yaşlı Kâşif`, since `Avcı` is the Huntsman), neşeli keşiş (Jolly Monk), Taş bekçileri (stone keepers), yandaş (follower)
 - Places:
   - Konak (Manor), Belediye Başkanı'nın Evi
@@ -94,7 +91,7 @@ One line per English word that always has the same Turkish: `` - `english` → `
 - Things: kadeh (chalice), tabernakül, aygır / Aygır (stallion), ilmik (noose), yuva (nest), karga (crow), tören (ceremony), ayin (rite), şan şeref (glory), yol tabelası (signpost).
 
 ## All Shall Burn (Her Şey Yanacak)
-*All shall burn.* = `Her şey yanacak.` Names are capitalised and take an apostrophe (Şehit'in, Kurban'a, Kehanetteki Kadın'ı).
+*All shall burn.* = `Her şey yanacak.`
 - Player characters (who the player is; `Player.Name` / `AlternativeName`):
   - The Cruel / the Cruel One = `Zalim` (also as address: « Zalim »). Alternative name The Wicked = `Kötü Kalpli`.
   - The Faithless / the Faithless One = `İnançsız` (faith = `inanç`). Alternative name The Profane = `Dinsiz`.
@@ -109,11 +106,11 @@ One line per English word that always has the same Turkish: `` - `english` → `
 - Angel (PoI name *Messenger* = `Ulak`) = `Melek`; *an Angel of the Lord* = `Rab'bin bir meleği`. Herald is a different word (`Haberci`, below).
 - Void = `Hiçlik` (*into the Void* = `Hiçliğe`); the Dragon = `Ejderha`; hood / cowl = `kukuleta`; ichor = `kara kan`.
 - Other characters:
-  - Fortuneteller = `Falcı` (same as Nature of the Beast); Doomsayer = `Kıyamet Tellalı` (the old storyteller, `poi.beggar`).
+  - Doomsayer = `Kıyamet Tellalı` (the old storyteller, `poi.beggar`).
   - Blessed Craftsman = `Kutsanmış Usta`, short *the Craftsman* = `Usta` (a heavenly smith; not the village `Demirci`); workshop = `atölye`.
   - Merchant of Fates = `Kader Tüccarı`, short *the Merchant / the Trader* = `Tüccar`.
   - Demon of Hunger = `Açlık İblisi` (*Demon* = `İblis`). *The Devil* = `Şeytan`: the English uses it for the Demon of Hunger (`poi.devil`, the feast, the wine) **and** for the Merchant (*devilish trader*, *valued customer*, the chains); translate *Devil* as `Şeytan` either way, don't swap in the other's name.
-  - Plague Maiden and short *the Maiden* = `Veba Kadını` (user decision; never `Bakire`).
+  - Plague Maiden and short *the Maiden* = `Veba Kadını`.
   - Beast (PoI, the cursed wolf-man at the Romani camp) = `Canavar`; generic *beast / monster* = `canavar`, *creature* = `yaratık`; *wolf-beast* = `kurt canavarı`.
   - Devouring Swarm = `Yutan Sürü`; swarm = `sürü`; vermin = `haşarat`.
   - Bride of Blood = `Kanın Gelini`; Bride of Iron = `Demirin Gelini`; *the Brides of Blood and Iron* = `Kan ve Demirin Gelinleri` (menu title). *her sisters* = these two and the One Foretold.
@@ -122,14 +119,14 @@ One line per English word that always has the same Turkish: `` - `english` → `
   - Heart of Valor = `Yiğitlik Yüreği` (a nobleman's ghost); Heart of Obedience = `İtaat Yüreği` (a hunter's ghost; *his mistress* = `Hanımı`); Heart of Compassion = `Merhamet Yüreği` (a woman on the fiery shore, `poi.witch`).
   - Voice of the Holy = `Kutsalın Sesi` (a nun); Voice of the Mortal = `Ölümlünün Sesi` (a soldier); Voice of the Ancient = `Kadim Olanın Sesi` (a woodsman).
   - Herald of Hope = `Umudun Habercisi`; Herald of Despair = `Umutsuzluğun Habercisi`; Herald of Resolve = `Kararlılığın Habercisi` (the mail-clad guardian; *the guardian* = `muhafız`). *herald* as a verb = `haber vermek` (*I herald his arrival* = `gelişini haber veriyorum`).
-- Places: Cathedral = `Katedral`; *the burning spires* = `yanan kuleler`; *the circle of stone / stone circle* = `Taş Çemberi` (as in Nature of the Beast); *the Romani camp* = `Roman kampı`; battlefield = `savaş alanı`; *the fiery river* = `ateş nehri`; *the fiery shore* = `alevli kıyı`; shipwreck / wreck = `gemi enkazı`; *the Feast* = `Şölen`; *throne of skulls* = `kafataslarından taht`; *the City of Lilies* = `Zambaklar Şehri`, *the Lily-walls* = `Zambak Surları`; hospital = `hastane`; plaza = `meydan`. `[[mt:…]]` tile names are placeholders: copy them unchanged.
+- Places: Cathedral = `Katedral`; *the burning spires* = `yanan kuleler`; *the circle of stone / stone circle* = `Taş Çemberi`; *the Romani camp* = `Roman kampı`; battlefield = `savaş alanı`; *the fiery river* = `ateş nehri`; *the fiery shore* = `alevli kıyı`; shipwreck / wreck = `gemi enkazı`; *the Feast* = `Şölen`; *throne of skulls* = `kafataslarından taht`; *the City of Lilies* = `Zambaklar Şehri`, *the Lily-walls* = `Zambak Surları`; hospital = `hastane`; plaza = `meydan`. `[[mt:…]]` tile names are placeholders: copy them unchanged.
 - Things and terms:
   - soul = `ruh`; spirit = `ruh`; ghost / spectre / spectral = `hayalet`; revenant = `hortlak`; shade = `gölge`; *lost souls* = `kayıp ruhlar`.
   - relic = `kutsal emanet` (short `emanet`); *holy item / holy object* = `kutsal eşya`; *bound to your soul / soulbound* = `ruhuna bağlı`.
-  - seals (that were broken) = `mühürler`; sigils (of blood, on the shore) = `mühürler` too (see Shared terms): the context keeps them apart.
-  - sin / sinner = `günah / günahkâr`; atonement = `kefaret`; redemption, salvation = `kurtuluş` (*redeem yourself* = `kendini kurtar`); repent = `tövbe et`; damned = `lanetli`; *the gods of old* = `kadim tanrılar` (Avoid: `eski tanrı`); *ancient powers* = `kadim güçler`.
+  - seals (that were broken) = `mühürler`; sigils (of blood, on the shore) = `mühürler` too: the context keeps them apart.
+  - sin / sinner = `günah / günahkâr`; atonement = `kefaret`; redemption, salvation = `kurtuluş` (*redeem yourself* = `kendini kurtar`); repent = `tövbe et`; damned = `lanetli`; *the gods of old* = `kadim tanrılar`; *ancient powers* = `kadim güçler`.
   - destiny = `kader`; fate = `yazgı` (or `kader` where only one of the two appears); *Destiny's cards* = `kader kartları`.
-  - plague = `veba`; miasma = `zehirli buğu`; dirges = `ağıtlar`; hymns = `ilahiler`; flagellants = `kendini kırbaçlayanlar`; procession = `alay`; followers (of a Bride or the Maiden) = `müritler` (her followers = `müritleri`; user decision, never `peşindekiler`); thrall / prisoner = `tutsak`; scythe = `tırpan`.
-  - pyre = `odun yığını` (as in Nature of the Beast); torch = `meşale`; lamb = `kuzu` (the item is still `Koyun`); wreath = `çelenk` (item `Hasat Çelengi`); knight = `şövalye`.
-  - Item names in this scenario (from items): El Aynası (Hand Mirror), İlahi Kılıç (Divine Sword), Sürünün Kalbi (Heart of the Swarm), Boynuzlu Maske (Horned Mask), Azrail'in Tırpanı (Reaper's Blade), Lanetli Pençe (Corrupted Paw; *the Paw* = `Pençe`), Masumların Kanı (Innocent Blood), Obsidyen Bıçak, Adak Mumu (Votive Candle), Zincir Zırh, Tespih, Meşale, Cin Feneri, Lanetli Ruh / Kutsanmış Ruh, Kutsal Sancak, Aziz Kalbi, Aziz Külleri, Aziz Kafatası. Uppercase classes: *WEAPONS* = `SİLAH`, *SILVER items* = `GÜMÜŞ eşyalar`.
+  - plague = `veba`; miasma = `zehirli buğu`; dirges = `ağıtlar`; hymns = `ilahiler`; flagellants = `kendini kırbaçlayanlar`; procession = `alay`; followers (of a Bride or the Maiden) = `müritler` (her followers = `müritleri`); thrall / prisoner = `tutsak`; scythe = `tırpan`.
+  - pyre = `odun yığını`; torch = `meşale`; lamb = `kuzu` (the item is still `Koyun`); wreath = `çelenk` (item `Hasat Çelengi`); knight = `şövalye`.
+  - Item names are in `targets/items/out/`; *the Paw* (Corrupted Paw) = `Pençe`. Uppercase classes: *WEAPONS* = `SİLAH`, *SILVER items* = `GÜMÜŞ eşyalar`.
   - Trade stacks: `Falcı'nın / Kutsanmış Usta'nın / Tüccar'ın Ticaret destesi`. Rules: *Adversity Mode* = `Felaket Modu`; *Character Trait Module* = `Karakter Özellikleri modülü`; *Days remaining* = `Kalan gün`; *FINALE* = `FİNAL`; difficulty *Easy / Medium / Hard* = `Kolay / Normal / Zor`.
