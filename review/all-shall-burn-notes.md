@@ -22,3 +22,5 @@
 #1082, #642: "Cut yourself out." / "Force its hand open." = `Keserek kendine yol aç.` / `Elini zorla aç.` (context not visible).
 #522, #525: "Cut it down" = `Onu kılıçtan geçir`; #506 "Strike her down!" = `Onu yere ser!`.
 #515: "silver blade" = `gümüş bir silah` (as #1201/#1215).
+#557: "You have been judged favorably." = `Yargı senin lehine sonuçlandı.`
+#541: "Interrupt her meditation." = `Onu derin düşüncelerinden kopar.` (meditate = `derin düşünce`).
