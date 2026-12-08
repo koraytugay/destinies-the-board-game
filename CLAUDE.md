@@ -22,7 +22,7 @@ Copy the steps into PROGRESS.md → **Current run** as a checklist.
 
 1. **Setup.** The user opens or downloads the scenario in Steam and closes the game. `python3 -I tool.py setup <target>` (not in `targets.json`? run `discover` first). For an expansion's first scenario, translate its `items-…` target first.
 2. **Scan and ask** (prompt 0). Settle names, then ask the user the scan's questions. Record answers in GLOSSARY.md or TRANSLATOR.md.
-3. **Taste check.** Translate one batch of location texts (`poi.*`) and show **20** lines. Turn verdicts into rules. Go on only when the user agrees.
+3. **Taste check.** Translate one batch of location texts (`poi.*`), run prompts 1–3 on it, apply the fixes and check them, **then** show **20** lines: the doubtful ones first. Never show the user an unreviewed draft. Turn verdicts into rules. Go on only when the user agrees.
 4. **Translate** with Opus subagents, one after another (never in parallel, so terms stay consistent): *"Read TRANSLATOR.md in the repository root and follow it exactly. Do the next 6 batches that `python3 -I tool.py status` gives you, then stop and report."* Settle the judgement calls each reports. (Sonnet's Turkish was too weak.)
 5. **Proofread** (prompt 1).
 6. **Meaning** (prompt 2).
