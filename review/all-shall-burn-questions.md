@@ -9,7 +9,7 @@ Now: Aptalca da olsa vazgeçmiyorsun. Neden? Henüz senin vaktin gelmedi.
 Why: "da olsa" makes it a concession (even if it is foolish); the English only says you persist foolishly.
 Options: a) Aptalca bir inatla vazgeçmiyorsun.  b) Aptalca, vazgeçmiyorsun.  c) keep
 My pick: a
-Answer:
+Answer: a
 
 ## 2. "the field" = the battlefield (#746, #1009, #851 shared piece `poi.rats.innocents` shown on #905, #910, #912)
 Round 5 settled the rats' line (#980) as `savaş alanında`. Three more lines use bare `alan`:
