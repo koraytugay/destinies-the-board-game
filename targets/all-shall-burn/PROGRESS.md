@@ -8,5 +8,6 @@
 - [x] 6 apply the answers (17 Void forms with an apostrophe; #821)
 - [ ] 7 loop rounds (clean = two in a row with no mistake; safety stops: two rounds without fewer mistakes, or 6 rounds)
   - [x] round 3: side-by-side, two reviewers: 3 mistakes, 2 polish taken, 3 rejected; lines found by both: 0 (much left, or skimming)
-  - [ ] round 4: back-translation, two per chunk (literal a/b, then compare a/b; chunks 001, 006, 011, 016)
+  - [x] round 4: back-translation, two per chunk: 6 mistakes, 5 polish taken, 2 rejected; lines found by both: 5; change check: 1 fix reworded. Count rose from 3: next round must find fewer, else safety stop
+  - [ ] round 5: Turkish only, two reviewers per chunk (chunks 001, 006, 011, 016 × a, b)
 - [ ] 8 finish
