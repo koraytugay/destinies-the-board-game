@@ -10,38 +10,44 @@ This is for personal use only: the user wants to play in their native language, 
 
 Credits, legal or marketing text and similar details don't matter; leave them as they are.
 
-## Fully automated
-The user wants the whole process to run without them (they will play the story, so **no spoilers**). Don't show lines to judge, don't ask for approval, don't stop between steps: translate, review, filter and fix with your own judgment, apply, commit, push. Report briefly at the end, without plot. Interrupt only for what only the user can do: download a scenario, close the game.
+## Working with the user
+- **The user decides before a scenario is translated** (the scan questions and the taste check, steps 3–5). After that Claude works alone: reviews, deciding which findings to take, fixes, apply, commit, push. Report briefly at the end, without plot.
+- **Spoilers:** story lines may be shown, but never endings (`ending.*`); avoid finales where possible.
+- **Judging:** one question or line at a time, each with the full English and full Turkish.
+- **Don't push to translate.** When the user is working on the process, answer that; don't end replies by offering to start or continue a translation.
+- **Quality over usage:** take as many 5-hour windows as a scenario needs. Never drop a review to save usage.
+- A new word choice also updates finished scenarios.
 
 ## Start here
-Run `python3 -I tool.py status` and read `PROGRESS.md`. If **Current run** has unticked steps, continue from the first one ("continue"). Otherwise do what the user asks, usually "translate the next scenario".
+Run `python3 -I tool.py status` and read `PROGRESS.md`. If the user says "continue" and **Current run** has unticked steps, go on from the first one. Otherwise do what the user asks.
 
 The user plays **only the Steam version**: ignore the App Store copy.
 
-**Done and in the game:** menus, core item names, Nature of the Beast (the user plays it and is happy with it). **Next:** All Shall Burn unless the user names another, then the order in `targets.json`.
+**Done and in the game:** menus, core item names, Nature of the Beast (the user plays it and is happy with it). **The user names each next scenario.**
 
 ## Translating a scenario
 Copy these steps into PROGRESS.md → **Current run** as a checklist. Tick each step (for a review, note each chunk) and **commit and push after every step and every review chunk**: the user may run out of usage at any time, and `changes` compares with the last commit.
 
 1. **Downloaded?** Ask the user to open or download the scenario in the Steam version, then close the game. If `targets.json` doesn't list it: `python3 -I tool.py discover`.
 2. **Setup:** `python3 -I tool.py setup <target>`. For an expansion's first scenario, also set up and translate its `items-…` target first (one agent).
-3. **Names:** one agent, review/PROMPTS.md prompt 0.
-4. **Translate:** Opus subagents (`model: opus`; Sonnet's Turkish was too weak), one after another, never in parallel, so terms stay consistent. Prompt: *"Read TRANSLATOR.md in the repository root and follow it exactly. Do the next 6 batches that `python3 -I tool.py status` gives you, one after another without pausing, then stop and report."* After each, run status and settle the judgement calls it reported.
-5. **Proofread and flow** (prompt 1), all chunks.
-6. **Meaning** against the English (prompt 2), all chunks.
-7. **Blind back-translation + compare** (prompt 3), all chunks. It finds much that other passes miss; never skip it.
-8. **Story read-through** (prompt 4): Opus, apply its fixes, then Sonnet.
-9. **Finish:** `lint` and settle every warning, then `apply`. Delete the review files, collapse this run to one log line, update **Done / Next** above, commit, push.
+3. **Scan** (one agent, prompt 0): reads the whole English, settles names in GLOSSARY.md and lists the questions only the user can answer.
+4. **Ask the user** those questions, one at a time. Record each answer in GLOSSARY.md or TRANSLATOR.md.
+5. **Taste check:** translate one batch of location texts (`poi.*`), show **20** of them one at a time, and turn the verdicts into rules. **Don't translate further until the user has judged them and agrees to go on.**
+6. **Translate:** Opus subagents (`model: opus`; Sonnet's Turkish was too weak), one after another, never in parallel, so terms stay consistent. Prompt: *"Read TRANSLATOR.md in the repository root and follow it exactly. Do the next 6 batches that `python3 -I tool.py status` gives you, one after another without pausing, then stop and report."* After each, run status and settle the judgement calls it reported.
+7. **Proofread and flow** (prompt 1), all chunks.
+8. **Meaning** against the English (prompt 2), all chunks.
+9. **Blind back-translation + compare** (prompt 3), all chunks. It finds much that other passes miss; never skip it.
+10. **Story read-through** (prompt 4): Opus, apply its fixes, then Sonnet.
+11. **Finish:** `lint` and settle every warning, then `apply`. Delete the review files, collapse this run to one log line, update **Done** above, commit, push.
 
-**One round of reviews.** Repeat prompt 2 only on chunks where it or prompt 3 found a major error. A pass that finds mostly polish still counts as a normal pass.
-
-**Usage:** not measured for this process. A scenario (23k–33k English words) may well need more than one 5-hour window, hence the checklist. After the first full run, write here what it took.
+**One round of reviews, each followed by a changed-line check** (below). A second full sweep mostly repeats itself or undoes decisions. Repeat prompt 2 only on chunks where it or prompt 3 found a major error.
 
 ## Every change, before committing
 For any source of fixes (user, reviewer, yourself):
 1. `python3 -I tool.py check <target> <batch>` for each changed batch, and `python3 -I tool.py lint <target>`.
 2. `python3 -I tool.py changes <target>`: every text changed since the last commit, on its full screen. Reread **each** against the English and TRANSLATOR.md → Translation rules: same meaning, nothing newly misattached, echoed or doubled? Don't skip "small" fixes: fixes add errors.
-3. `python3 -I tool.py apply --dry-run`, commit, push.
+3. After applying review findings, one **fresh agent** runs the changed-line check (review/PROMPTS.md prompt 5) before the commit: fixes have added grammar slips and words the English lacks.
+4. `python3 -I tool.py apply --dry-run`, commit, push.
 
 Change a term by searching the **English**, never the Turkish (searching the Turkish for *old gods* also hit *old powers*).
 

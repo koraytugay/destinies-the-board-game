@@ -26,13 +26,15 @@ Status is rewritten by `python3 -I tool.py status`. **Current run** is the check
 all-shall-burn
 - [x] 1 downloaded
 - [x] 2 setup (20 batches)
-- [x] 3 names
-- [ ] 4 translate (sample first: batch-016, for the user to look at before the rest)
-- [ ] 5 proofread
-- [ ] 6 meaning
-- [ ] 7 back-translation
-- [ ] 8 read-through (Opus, Sonnet)
-- [ ] 9 finish
+- [ ] 3 scan (names settled; questions not yet listed)
+- [ ] 4 ask the user
+- [ ] 5 taste check (batch-016 translated, partly judged)
+- [ ] 6 translate
+- [ ] 7 proofread
+- [ ] 8 meaning
+- [ ] 9 back-translation
+- [ ] 10 read-through (Opus, Sonnet)
+- [ ] 11 finish
 
 ## Log
 - Done and in the game (Steam): menus, core item names, Nature of the Beast (translated, reviewed, two flow passes) (2026-12-07)
