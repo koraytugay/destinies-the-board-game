@@ -31,3 +31,7 @@
 #419: "Help the victim" (the wounded cart owner) = `Kurbana yardım et.` (lowercase; not the judge `Kurban`).
 #322: "Or is there?" after the piece #922 "Cold darkness. Nothing more." = `Yoksa var mı?`; #922 should end on "there is nothing": `Soğuk karanlık. Başka hiçbir şey yok.`
 #991: ECOMES…HECOM = `ELİYOR` + GELİYOR×8 + `GELİY` (same cut as the English).
+#628: "Now you are." (after "But not anymore." = `Ama artık değilsin.`) = `Artık layıksın.`; #1024 ends on `layık değildin`.
+#264: "Maybe you do even now" follows #165 (deserved the mockery) = `Belki de onca şeyden sonra, şimdi bile hak ediyorsun.`
+#1633: "But there was another one." left open = `Ama başka biri daha vardı.`
+#690: "She responds" after the swords = `Demirin Gelini cevap veriyor.` (named, actor changes).
