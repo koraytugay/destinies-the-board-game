@@ -135,7 +135,7 @@ One line per English word that always has the same Turkish: `` - `english` → `
   - Doomsayer = `Kıyamet Tellalı` (the old storyteller, `poi.beggar`).
   - Blessed Craftsman = `Kutsanmış Usta`, short *the Craftsman* = `Usta` (a heavenly smith; not the village `Demirci`); workshop = `atölye`.
   - Merchant of Fates = `Kader Tüccarı`, short *the Merchant / the Trader* = `Tüccar`.
-  - Demon of Hunger = `Açlık İblisi` (*Demon* = `İblis`). *The Devil* = `Şeytan`: the English uses it for the Demon of Hunger (`poi.devil`, the feast, the wine) **and** for the Merchant (*devilish trader*, *valued customer*, the chains); translate *Devil* as `Şeytan` either way, don't swap in the other's name.
+  - Demon of Hunger = `Açlık İblisi` (*Demon* = `İblis`). The Demon of Hunger has one Turkish name, `İblis`, even where the English calls it *the Devil* or *a devil* (`poi.devil`, its hunger, gifts and sacrifice; *it* lines that need a name; user decision). *Devil* meaning the Merchant (*valued customer*, the chains, the captor, *he may look human*) stays `Şeytan`; *devilish* = `şeytani`.
   - Plague Maiden and short *the Maiden* = `Veba Kadını`.
   - Beast (PoI, the cursed wolf-man at the Romani camp) = `Canavar`; generic *beast / monster* = `canavar`, *creature* = `yaratık`; *wolf-beast* = `kurt canavarı`.
   - Devouring Swarm = `Yutan Sürü`; swarm = `sürü`; vermin = `haşarat`.
