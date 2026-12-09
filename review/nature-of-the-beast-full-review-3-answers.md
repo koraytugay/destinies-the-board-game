@@ -5,3 +5,4 @@
 3. #373 "alayları arasında" -> keep as is (reject).
 4. #374 add "quickly" -> option 1: "barikatları hızla kurmak için" (take).
 5. #375 "kaçıyor" -> option 1: "kaçınıyor" (take).
+6. #513 "Canını ... alıyorsun" -> option 2: "Adamın canını ... alıyorsun" (take). Check same pattern in #1315.
