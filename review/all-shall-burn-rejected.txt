@@ -24,3 +24,4 @@
 #980: field = savaş alanı (the rats feast on the fallen; the wounded are left on the field)
 #1300: original kept (Sesi'yle konuşan); both readings defensible
 #1269: 'ileri adım at' vs 'bir adım ileri at': user says both are fine, keep
+#697: 'Gülümsemekten kendini alıkoymuyorsun' kept; user: don't copy #1130's 'kendine bir gülümseme izni veriyorsun'
