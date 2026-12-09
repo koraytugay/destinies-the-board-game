@@ -13,3 +13,4 @@
 10. #959 "Bir kadın koşuyor." -> option 2: "Kadın koşuyor." (take).
 11. #1083 "Gülmeye başlıyor" -> option 1: "Gülüyor" (take).
 12. #1209 "gülmeye başlıyor" -> keep as is (reject).
+13. #1210 "insanlık dışı" -> option 2: "Maske; insana hiç benzemeyen bir yüz." (take).
