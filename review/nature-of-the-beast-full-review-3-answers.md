@@ -4,3 +4,4 @@
 2. #465 "karın içinde yatıyor" -> keep as is (reject).
 3. #373 "alayları arasında" -> keep as is (reject).
 4. #374 add "quickly" -> option 1: "barikatları hızla kurmak için" (take).
+5. #375 "kaçıyor" -> option 1: "kaçınıyor" (take).
