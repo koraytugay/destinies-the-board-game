@@ -73,3 +73,4 @@ Answers:
 237+238 -> keep "o lanet Canavar" (reject)
 636 -> keep (reject)
 1053 -> option 1, all three: "Sen kendini yukarı çeker çekmez at uzaklaşıyor," and "Biraz uğraşıyorsun, ama sonunda yuvaya ulaşıyorsun." (take; keep the rest of the text and the [tech] line)
+1344 -> option 1, both: "Basit bir tapınma biçimiydi;" and "birçok sunuyla" (take)
