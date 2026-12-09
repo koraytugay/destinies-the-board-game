@@ -1,0 +1,182 @@
+[
+ {
+  "idx": 373,
+  "label": "mistake",
+  "category": "phrase",
+  "batch": 6,
+  "en": "The Noble, having lost his one chance of earning glory, left in shame, mocked by the villagers. It's said that he soon perished in some other misguided heroic endeavor.",
+  "old": "Şan şeref kazanmak için tek fırsatını yitiren Asil, kasabalıların alayları arasında utanç içinde çekip gitti. Söylenene göre çok geçmeden yine akılsızca giriştiği başka bir kahramanlık sevdasında can verdi.",
+  "new": "Şan şeref kazanmak için tek fırsatını yitiren Asil, kasabalılarca alaya alınarak utanç içinde çekip gitti. Söylenene göre çok geçmeden yine akılsızca giriştiği başka bir kahramanlık sevdasında can verdi.",
+  "why": "batch 6: \"alayları arasında\" (among their mockeries) is an odd, calqued rendering of \"mocked by the villagers\"; alay also means procession"
+ },
+ {
+  "idx": 374,
+  "label": "mistake",
+  "category": "dropped",
+  "batch": 6,
+  "en": "Everything from sharpened stakes to overturned carts is used as material to quickly form barricades that will funnel the Beast right here, to your defensive position in the square. Then comes the wait… dreadfully short.",
+  "old": "Sivriltilmiş kazıklardan devrilmiş arabalara kadar ne varsa, Canavar'ı doğruca buraya, meydandaki savunma mevzine yönlendirecek barikatları kurmak için kullanılıyor. Ardından bekleyiş başlıyor… korkunç derecede kısa.",
+  "new": "Sivriltilmiş kazıklardan devrilmiş arabalara kadar ne varsa, Canavar'ı doğruca buraya, meydandaki savunma mevzine yönlendirecek barikatları hızla kurmak için kullanılıyor. Ardından bekleyiş başlıyor… korkunç derecede kısa.",
+  "why": "batch 6: \"quickly\" dropped"
+ },
+ {
+  "idx": 375,
+  "label": "mistake",
+  "category": "word",
+  "batch": 6,
+  "en": "Is the Beast avoiding you? Your preparations have made it hesitant.",
+  "old": "Canavar senden mi kaçıyor? Hazırlıkların onu tereddüde düşürdü.",
+  "new": "Canavar senden mi kaçınıyor? Hazırlıkların onu tereddüde düşürdü.",
+  "why": "batch 6: avoiding = kaçınmak; kaçıyor means fleeing, which the next sentence (hesitant) does not say"
+ },
+ {
+  "idx": 396,
+  "label": "mistake",
+  "category": "word",
+  "batch": 6,
+  "en": "It utterly ignores you, towering over its cornered victim. You curse and stumble through the snow, unsure whether you'll reach it in time. The Beast itself gives you a chance! Instead of killing the woman instantly, it howls once again, in cruel triumph. How… human of it, you think.",
+  "old": "Canavar, köşeye sıkıştırdığı kurbanın tepesine dikilmiş, seni hiç umursamıyor. Küfrederek karın içinde tökezliyorsun; ona zamanında yetişip yetişemeyeceğini bilmiyorsun. Fırsatı sana Canavar'ın kendisi veriyor! Kadını hemen öldürmek yerine zalim zaferini ilan edercesine bir kez daha uluyor. « Ne kadar da… insanca, » diye düşünüyorsun.",
+  "new": "Canavar, köşeye sıkıştırdığı kurbanın tepesine dikilmiş, seni hiç umursamıyor. Küfrederek karların arasında tökezliyorsun; ona zamanında yetişip yetişemeyeceğini bilmiyorsun. Fırsatı sana Canavar'ın kendisi veriyor! Kadını hemen öldürmek yerine zalim zaferini ilan edercesine bir kez daha uluyor. « Ne kadar da… insanca, » diye düşünüyorsun.",
+  "why": "batch 6: \"karın içinde\" reads as \"in the belly\" (homograph); TRANSLATOR rule 20 already prefers \"karların arasında\""
+ },
+ {
+  "idx": 382,
+  "label": "polish",
+  "category": "word",
+  "batch": 6,
+  "en": "Its fur is matted with blood.",
+  "old": "Kürkü kana bulanmış.",
+  "new": "Kürkü kandan keçeleşmiş.",
+  "why": "batch 6: matted dropped; \"kana bulanmış\" = smeared with blood"
+ },
+ {
+  "idx": 401,
+  "label": "polish",
+  "category": "word",
+  "batch": 6,
+  "en": "The wounds remain, you notice with pity, but they're not beyond your skill.",
+  "old": "Onun yaralarının hâlâ yerinde durduğunu üzüntüyle fark ediyorsun, ama bunlar iyileştiremeyeceğin yaralar değil.",
+  "new": "Onun yaralarının hâlâ yerinde durduğunu acıyarak fark ediyorsun, ama bunlar iyileştiremeyeceğin yaralar değil.",
+  "why": "batch 6: \"with pity\" = acıyarak/merhametle, not sadness"
+ },
+ {
+  "idx": 465,
+  "label": "mistake",
+  "category": "word",
+  "batch": 7,
+  "en": "The devilish mask lies in the snow, left here by the Farmer who wouldn't dare take it with him. It's warm to the touch, like fresh blood. Dark power hangs over it.\n\n[[s:gain.hornedmask]]",
+  "old": "Şeytani maske karın içinde yatıyor; onu yanına almaya cesaret edemeyen Çiftçi burada bırakmış. Dokununca taze kan gibi ılık. Üstünde karanlık bir güç dolaşıyor.\n\n[[s:gain.hornedmask]]",
+  "new": "Şeytani maske karda yatıyor; onu yanına almaya cesaret edemeyen Çiftçi burada bırakmış. Dokununca taze kan gibi ılık. Üstünde karanlık bir güç dolaşıyor.\n\n[[s:gain.hornedmask]]",
+  "why": "batch 7: \"karın içinde\" reads as \"in the belly\" (homograph kar/karın)"
+ },
+ {
+  "idx": 462,
+  "label": "polish",
+  "category": "added",
+  "batch": 7,
+  "en": "The key fits! The door opens smoothly; it's clearly been used recently.\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]",
+  "old": "Anahtar kilide tam oturuyor! Kapı kolayca açılıyor... belli ki yakın zamanda kullanılmış.\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]",
+  "new": "Anahtar kilide tam oturuyor! Kapı kolayca açılıyor; belli ki yakın zamanda kullanılmış.\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]",
+  "why": "batch 7: English has a semicolon; the ellipsis adds a dramatic pause"
+ },
+ {
+  "idx": 473,
+  "label": "polish",
+  "category": "added",
+  "batch": 7,
+  "en": "A boy in peasant's garb lies dead in the snow. Cold and almost blue, there is no question that he froze to death. In his hand, he clutches a devilish, horned mask. His other hand is bloody and mutilated, missing its fingers.\n[[cs:poi.spring.body]]\n\n[[s:gain.exp.1]]",
+  "old": "Köylü giysileri içinde bir oğlan karda ölü yatıyor. Donmuş, neredeyse morarmış; soğuktan öldüğüne hiç şüphe yok. Bir elinde şeytani, boynuzlu bir maskeyi sımsıkı tutuyor. Öbür eli kanlar içinde, parçalanmış... parmakları yok.\n[[cs:poi.spring.body]]\n\n[[s:gain.exp.1]]",
+  "new": "Köylü giysileri içinde bir oğlan karda ölü yatıyor. Donmuş, neredeyse morarmış; soğuktan öldüğüne hiç şüphe yok. Bir elinde şeytani, boynuzlu bir maskeyi sımsıkı tutuyor. Öbür eli kanlar içinde, parçalanmış, parmakları yok.\n[[cs:poi.spring.body]]\n\n[[s:gain.exp.1]]",
+  "why": "batch 7: English has a comma; ellipsis adds a pause"
+ },
+ {
+  "idx": 471,
+  "label": "polish",
+  "category": "word",
+  "batch": 7,
+  "en": "You feel uneasy touching it, even more so taking it from the dead. His fingers are like stone. You must relent.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]",
+  "old": "Ona dokunmak bile içini huzursuz ediyor; bir ölüden almak ise büsbütün. Ölünün parmakları taş kesilmiş. Vazgeçmek zorundasın.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]",
+  "new": "Ona dokunmak bile içini huzursuz ediyor; bir ölüden almak ise hele. Ölünün parmakları taş kesilmiş. Vazgeçmek zorundasın.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]",
+  "why": "batch 7: \"büsbütün\" = completely; English is \"even more so\" (hele/daha da)"
+ },
+ {
+  "idx": 513,
+  "label": "mistake",
+  "category": "who",
+  "batch": 8,
+  "en": "You will not judge the man who became the Beast. But as she commands, so you will do. You take his life with no sense of triumph, driven only by duty to the one you serve. This is what must be done.",
+  "old": "Canavar'a dönüşen adamı yargılamayacaksın. Ama Hanımın ne buyurursa onu yapacaksın. Canını hiçbir zafer duygusu taşımadan alıyorsun; sana yol gösteren tek şey, hizmet ettiğin kadına karşı görevin. Yapılması gereken bu.",
+  "new": "Canavar'a dönüşen adamı yargılamayacaksın. Ama Hanımın ne buyurursa onu yapacaksın. Onun canını hiçbir zafer duygusu taşımadan alıyorsun; sana yol gösteren tek şey, hizmet ettiğin kadına karşı görevin. Yapılması gereken bu.",
+  "why": "batch 8: \"Canını ... alıyorsun\" with sen as subject reads as \"you take YOUR OWN life\" (possessive refers to the subject); the English is the Beast-man's life. Same pattern in #1315 (batch 20, outside my range)"
+ },
+ {
+  "idx": 512,
+  "label": "polish",
+  "category": "added",
+  "batch": 8,
+  "en": "\"This might be one of our lost horses,\" he says uncertainly, \"but that's not our prized Stallion. I'm not sure if it really helps me.\"",
+  "old": "« Bu kayıp atlarımızdan biri olabilir, » diyor emin olamadan, « ama gözümüz gibi baktığımız aygır bu değil. Bunun bana pek yardımı dokunur mu, bilemiyorum... »",
+  "new": "« Bu kayıp atlarımızdan biri olabilir, » diyor emin olamadan, « ama gözümüz gibi baktığımız aygır bu değil. Bunun bana pek yardımı dokunur mu, bilemiyorum. »",
+  "why": "batch 8: English has no ellipsis; and \"pek\" weakens \"really\""
+ },
+ {
+  "idx": 526,
+  "label": "polish",
+  "category": "word",
+  "batch": 8,
+  "en": "\"Sometimes, one's purpose is just to be a stranger in need!\" he answers cryptically, then smiles and reaches into his bag. \"Would you care for a bite?\" He offers some bread and smoked fish.\n\n[[s:gain.food]]\n[[s:gain.dice.1]]",
+  "old": "« Bazen insanın tek görevi, yardıma muhtaç bir yabancı olmaktır! » diye esrarengiz bir karşılık veriyor, sonra gülümseyip çantasına uzanıyor. « Bir lokma ister misin? » Sana biraz ekmekle tütsülenmiş balık uzatıyor.\n\n[[s:gain.food]]\n[[s:gain.dice.1]]",
+  "new": "« Bazen insanın tek amacı, yardıma muhtaç bir yabancı olmaktır! » diye esrarengiz bir karşılık veriyor, sonra gülümseyip çantasına uzanıyor. « Bir lokma ister misin? » Sana biraz ekmekle tütsülenmiş balık uzatıyor.\n\n[[s:gain.food]]\n[[s:gain.dice.1]]",
+  "why": "batch 8: \"purpose\" = amaç; görev = duty"
+ },
+ {
+  "idx": 538,
+  "label": "mistake",
+  "category": "meaning",
+  "batch": 9,
+  "en": "\"What you speak of is dangerous,\" he says, \"but I'm no stranger to blood, and you've gone out of your way to help others. I'm with you.\"\n\n[[s:progress.Recruit]]",
+  "old": "« Söylediğin şey tehlikeli, » diyor, « ama ben kandan korkmam; sen de başkalarına yardım etmek için zahmetten kaçınmadın. Seninleyim. »\n\n[[s:progress.Recruit]]",
+  "new": "« Söylediğin şey tehlikeli, » diyor, « ama ben kana yabancı değilim; sen de başkalarına yardım etmek için zahmetten kaçınmadın. Seninleyim. »\n\n[[s:progress.Recruit]]",
+  "why": "batch 9: \"no stranger to blood\" = familiar with it (kana yabancı değilim), not \"I do not fear blood\""
+ },
+ {
+  "idx": 539,
+  "label": "polish",
+  "category": "word",
+  "batch": 9,
+  "en": "The blood, the pus, the viscera and screams… Oh, those screams. It's too much for you. You run out of the Town Hall in horror.\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]",
+  "old": "Kan, irin, bağırsaklar ve çığlıklar… Ah, o çığlıklar... Bu kadarı sana fazla. Dehşet içinde Belediye Binası'ndan koşarak çıkıyorsun.\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]",
+  "new": "Kan, irin, iç organlar ve çığlıklar… Ah, o çığlıklar... Bu kadarı sana fazla. Dehşet içinde Belediye Binası'ndan koşarak çıkıyorsun.\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]",
+  "why": "batch 9: viscera = iç organlar; bağırsak = intestines only"
+ },
+ {
+  "idx": 536,
+  "label": "polish",
+  "category": "word",
+  "batch": 9,
+  "en": "\"Ha! I used to be quite a good shot back in my day!\" he laughs, seeing your offering, \"but now my sight is not what it used to be…\" He sighs.",
+  "old": "« Ha! Zamanında epey iyi bir nişancıydım! » diyor, teklifine bakıp gülerek, « ama artık gözlerim eskisi gibi görmüyor… » İç çekiyor.",
+  "new": "« Ha! Zamanında epey iyi bir nişancıydım! » diyor, sunduğun şeye bakıp gülerek, « ama artık gözlerim eskisi gibi görmüyor… » İç çekiyor.",
+  "why": "batch 9: \"offering\" is the thing offered (a bow), not a proposal/offer (teklif)"
+ },
+ {
+  "idx": 580,
+  "label": "polish",
+  "category": "word",
+  "batch": 10,
+  "en": "You take a step back, and the frozen snow creaks under your foot. A wolf howls. [[s:poi.lair.run]]\n\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
+  "old": "Bir adım geri atıyorsun; donmuş kar ayağının altında çatırdıyor. Bir kurt uluyor. [[s:poi.lair.run]]\n\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
+  "new": "Bir adım geri atıyorsun; donmuş kar ayağının altında gıcırdıyor. Bir kurt uluyor. [[s:poi.lair.run]]\n\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
+  "why": "batch 10: frozen snow \"creaks\" = gıcırdamak; çatırdamak = crack/snap (a different sound, and Turkish says kar gıcırdar)"
+ },
+ {
+  "idx": 615,
+  "label": "polish",
+  "category": "added",
+  "batch": 10,
+  "en": "[[cs:poi.king.quest]] \"But first you must prove yourself.\" He smiles again. \"If it is as you say, you must have both strength and courage to face the Beast. Find it. Look it in the eye. Tell me what you saw. Then you will have my help.\"",
+  "old": "[[cs:poi.king.quest]] « Ama önce kendini kanıtlaman gerekecek! » diyor, yine gülümseyerek. « Dediğin gibiyse, Canavar'ın karşısına çıkacak hem güce hem yürekliliğe sahip olmalısın. Onu bul. Gözlerinin içine bak. Ve orada ne gördüğünü bana anlat. O zaman sana yardım ederim. »",
+  "new": "[[cs:poi.king.quest]] « Ama önce kendini kanıtlaman gerekecek. » diyor, yine gülümseyerek. « Dediğin gibiyse, Canavar'ın karşısına çıkacak hem güce hem yürekliliğe sahip olmalısın. Onu bul. Gözlerinin içine bak. Ve orada ne gördüğünü bana anlat. O zaman sana yardım ederim. »",
+  "why": "batch 10: English has a full stop; the exclamation mark adds emphasis (the King is calm and smiling)"
+ }
+]

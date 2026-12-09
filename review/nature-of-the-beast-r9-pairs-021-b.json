@@ -1,0 +1,92 @@
+[
+ {
+  "idx": 1522,
+  "batch": 23,
+  "label": "mistake",
+  "category": "added",
+  "en": "He pushes his plow, yet no oxen pull it. Rats sit on his shoulders and skitter through his clothes. What is this strange scene? The Plowman greets you with a smile and a wink. \"You are not like the others,\" he notes. \"The others are unaware of fate.\"",
+  "old": "Bir adam sabanını itiyor, ama onu çeken bir öküz yok. Omuzlarına fareler tünemiş, giysilerinin arasında koşuşturuyor. Nedir bu tuhaf manzara? Sabancı seni bir gülümseme ve muzip bir göz kırpışla karşılıyor. « Sen ötekilere benzemiyorsun, » diyor. « Ötekilerin kaderden haberi yok. »",
+  "new": "Bir adam sabanını itiyor, ama onu çeken öküzler yok. Omuzlarında fareler oturuyor, giysilerinin arasında koşuşturuyor.",
+  "why": "batch 23: 'muzip' is added (English: a smile and a wink; twin #1085 plain 'göz kırparak'); 'oxen' is plural, 'bir öküz' singular; 'tünemiş' is a bird verb, and tense mixes with 'koşuşturuyor'."
+ },
+ {
+  "idx": 1414,
+  "batch": 21,
+  "label": "polish",
+  "category": "word",
+  "en": "Is the Beast afraid? You feel like you have delayed its attack.",
+  "old": "Canavar korkuyor mu? Saldırısını geciktirmişsin gibi görünüyor.",
+  "new": "Canavar korkuyor mu? Saldırısını geciktirmişsin gibi geliyor.",
+  "why": "batch 21: 'You feel like' is the player's impression; 'gibi görünüyor' reads as an outside appearance."
+ },
+ {
+  "idx": 1473,
+  "batch": 22,
+  "label": "polish",
+  "category": "word",
+  "en": "You find it fitting that your hunt should begin in the Church, as all righteous quests should. You look at the spear once more, its tip gleaming with a cold light. Saints watch you from the stained-glass windows.",
+  "old": "Her hayırlı arayış gibi avının da Kilise'de başlamasını yerinde buluyorsun. Mızrağa bir kez daha bakıyorsun; ucu soğuk bir ışıkla parlıyor. Azizler vitrayların içinden seni izliyor.",
+  "new": "Her erdemli arayış gibi avının da Kilise'de başlamasını yerinde buluyorsun.",
+  "why": "batch 22: 'righteous quests': 'hayırlı' first means auspicious/beneficial; 'erdemli' (GLOSSARY: righteous) fits."
+ },
+ {
+  "idx": 1398,
+  "batch": 21,
+  "label": "polish",
+  "category": "meaning",
+  "en": "The Smith should know about such matters.",
+  "old": "Demirci bu işlerden anlar.",
+  "new": "Demirci bu işlerden anlıyor olmalı.",
+  "why": "batch 21: 'should know' is an expectation; 'anlar' states a fact."
+ },
+ {
+  "idx": 1391,
+  "batch": 21,
+  "label": "polish",
+  "category": "added",
+  "en": "Wolves howl. The forest does not welcome you.",
+  "old": "Kurtlar uluyor. Orman pek de konuksever değil.",
+  "new": "Kurtlar uluyor. Orman seni hoş karşılamıyor.",
+  "why": "batch 21: 'does not welcome you' softened by 'pek de' and turned into a general trait."
+ },
+ {
+  "idx": 1536,
+  "batch": 23,
+  "label": "polish",
+  "category": "added",
+  "en": "It is too late! With nothing more you can offer, your own body and soul feed the ravenous curse.",
+  "old": "Artık çok geç! Sunacak başka bir şeyin kalmadığından, o doymak bilmez laneti artık kendi bedenin ve ruhun besliyor.",
+  "new": "Çok geç! Sunacak başka bir şeyin kalmadığından, o doymak bilmez laneti kendi bedenin ve ruhun besliyor.",
+  "why": "batch 23: Two added 'artık' in one short passage; English has none."
+ },
+ {
+  "idx": 1570,
+  "batch": 24,
+  "label": "polish",
+  "category": "comma",
+  "en": "You've performed many such ceremonies in your lifetime, but never with stakes as high as now. You stumble, you forget, you second-guess your actions… before the Standing Stones are restored, you waste so much time…",
+  "old": "Ömrün boyunca böyle pek çok tören yaptın... ama hiçbirinde bu kadar çok şey tehlikede değildi. Tökezliyorsun, unutuyorsun, yaptığın her şeyden şüpheye düşüyorsun… Dikili Taşlar eski hâline gelene dek ne çok vakit kaybediyorsun…",
+  "new": "Ömrün boyunca böyle pek çok tören yaptın, ama hiçbirinde bu kadar çok şey tehlikede değildi. Tökezliyorsun, unutuyorsun, yaptığın her şeyden şüpheye düşüyorsun… Dikili Taşlar eski hâline gelene dek ne çok vakit kaybediyorsun…",
+  "why": "batch 24: English has a comma, TR has an ASCII '...' mid-sentence, unlike the '…' used elsewhere."
+ },
+ {
+  "idx": 1660,
+  "batch": 25,
+  "label": "polish",
+  "category": "word",
+  "en": "Listen to his ramblings.",
+  "old": "Onun saçmalıklarına kulak ver.",
+  "new": "Onun gevezeliklerine kulak ver.",
+  "why": "batch 25: 'ramblings' = talk that wanders; 'saçmalık' = nonsense adds contempt."
+ },
+ {
+  "idx": 1757,
+  "batch": 26,
+  "label": "polish",
+  "category": "word",
+  "en": "The silver blade sinks into the Beast's heart. With an unnervingly human gasp, the monster falls to its knees, baring its fangs in a last desperate attempt, but too weak to attack again.",
+  "old": "Gümüş bıçak Canavar'ın kalbine gömülüyor. Canavar, tüyler ürpertici ölçüde insana benzer bir soluk vererek dizlerinin üstüne çöküyor; son bir çaresiz hamleyle dişlerini gösteriyor, ama yeniden saldıramayacak kadar güçsüz.",
+  "new": "Gümüş bıçak Canavar'ın kalbine gömülüyor. Canavar, tüyler ürpertici ölçüde insana benzer bir hırıltıyla dizlerinin üstüne çöküyor; son bir çaresiz hamleyle dişlerini gösteriyor, ama yeniden saldıramayacak kadar güçsüz.",
+  "why": "batch 26: 'gasp' is a sharp breath in; 'soluk vermek' means breathe out/exhale."
+ }
+]

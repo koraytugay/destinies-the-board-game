@@ -1,0 +1,132 @@
+[
+ {
+  "idx": 1070,
+  "batch": 16,
+  "label": "polish",
+  "category": "consistency",
+  "en": "\"If you want answers, you must wait, or give the card that holds your fate!\" He frowns. \"I should have gone with this. Everything sounds better when it rhymes. Thank you kindly for your help, stranger! I would love to stay and chat, but I seem to have festivities to prepare.\" The Plowman turns and runs with strange inhuman leaps, quickly disappearing from sight. You shiver.\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]",
+  "old": "« Cevap istersen ya sabredeceksin, ya da kaderini saklayan kartı vereceksin! » Kaşlarını çatıyor. « Baştan böyle demeliydim. Kafiyeli olunca her şey kulağa daha hoş geliyor. Yardımın için çok sağ ol, yabancı! Kalıp çene çalmayı çok isterdim, ama görünen o ki hazırlamam gereken şenlikler var. » Sabancı arkasını dönüp tuhaf, insana hiç benzemeyen sıçrayışlarla koşmaya başlıyor ve kısa sürede gözden kayboluyor. Ürperiyorsun.\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]",
+  "new": "« Cevap istersen ya sabredeceksin, ya da kaderini saklayan kartı vereceksin! » Kaşlarını çatıyor. « Baştan böyle demeliydim. Kafiyeli olunca her şey kulağa daha hoş geliyor. Yardımın için çok sağ ol, yabancı! Kalıp çene çalmayı çok isterdim, ama görünen o ki hazırlamam gereken şenlikler var. » Sabancı arkasını dönüp tuhaf, insana hiç benzemeyen sıçrayışlarla koşuyor ve kısa sürede gözden kayboluyor. Ürperiyorsun.\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]",
+  "why": "batch 16: 'runs with strange inhuman leaps' is worded differently in #1330; 'koşmaya başlıyor' adds 'starts' (English: runs). Unify."
+ },
+ {
+  "idx": 1076,
+  "batch": 16,
+  "label": "polish",
+  "category": "who",
+  "en": "You have lingered for too long! A snarling pack of wolves is on your trail! This is not a moment for valor - you must run!",
+  "old": "Fazla oyalandın. Hırlayan bir kurt sürüsü senin peşinde! Kahramanlığın sırası değil; koş!",
+  "new": "Fazla oyalandın. Hırlayan bir kurt sürüsü peşinde! Kahramanlığın sırası değil; koş!",
+  "why": "batch 16: 'senin peşinde': only you are on the scene; senin adds stress on who."
+ },
+ {
+  "idx": 1083,
+  "batch": 16,
+  "label": "mistake",
+  "category": "added",
+  "en": "His words of rats, plagues and wars may be confusing, but as he notices your attention, he turns to you. \"You! Your sins are delightful, I must admit. And like all good sins, they must be rewarded!\" He laughs, and you find yourself holding a gift.\n\n[[s:gain.coin.1]]",
+  "old": "Sabancı'nın fareler, salgınlar ve savaşlar üzerine anlattıkları kafa karıştırıcı, ama ilgini sezince sana dönüyor. « Sen! Günahların nefis, itiraf etmeliyim. Her iyi günah gibi onlar da ödüllendirilmeli! » Gülmeye başlıyor ve kendini elinde bir armağanla buluyorsun.\n\n[[s:gain.coin.1]]",
+  "new": "Sabancı'nın fareler, salgınlar ve savaşlar üzerine anlattıkları kafa karıştırıcı, ama ilgini sezince sana dönüyor. « Sen! Günahların nefis, itiraf etmeliyim. Her iyi günah gibi onlar da ödüllendirilmeli! » Gülüyor ve kendini elinde bir armağanla buluyorsun.\n\n[[s:gain.coin.1]]",
+  "why": "batch 16: 'Gülmeye başlıyor' adds 'starts to'; English: He laughs."
+ },
+ {
+  "idx": 1103,
+  "batch": 16,
+  "label": "polish",
+  "category": "who",
+  "en": "The Smith can now finish your weapon. It will be waiting for you at the edge of the Dark Woods. He dares not accompany you.",
+  "old": "Demirci artık senin silahını bitirebilir. Silahın seni Karanlık Orman'ın kıyısında bekliyor olacak. Demirci seninle gelmeye cesaret edemiyor.",
+  "new": "Demirci artık silahını bitirebilir. Silahın seni Karanlık Orman'ın kıyısında bekliyor olacak. Demirci seninle gelmeye cesaret edemiyor.",
+  "why": "batch 16: 'senin silahını' stresses who; twin #1102 says 'silahın' and no reader could think otherwise."
+ },
+ {
+  "idx": 1108,
+  "batch": 16,
+  "label": "polish",
+  "category": "number",
+  "en": "It's injured, bleeding from many wounds.",
+  "old": "Yaralı; sayısız yarasından kan boşanıyor.",
+  "new": "Yaralı; birçok yarasından kan boşanıyor.",
+  "why": "batch 16: 'sayısız' = countless; English 'many wounds'."
+ },
+ {
+  "idx": 1143,
+  "batch": 17,
+  "label": "polish",
+  "category": "added",
+  "en": "You don't recognize them, but looking at them feels unsettling.",
+  "old": "Onları tanımıyorsun, ama yalnızca bakmak bile içini huzursuz ediyor.",
+  "new": "Onları tanımıyorsun, ama bakmak içini huzursuz ediyor.",
+  "why": "batch 17: 'yalnızca ... bile' adds emphasis the English lacks."
+ },
+ {
+  "idx": 1177,
+  "batch": 18,
+  "label": "mistake",
+  "category": "dropped",
+  "en": "He finds himself, much to his own surprise, speaking words of forgiveness. The Stones echo his words as he presents the Beast as a victim to be pitied, not an enemy. The townsfolk, despite being visibly unnerved by the strange happenings, nod in agreement.",
+  "old": "Adam, kendisi de şaşırarak, bağışlama sözlerini söylemeye başlıyor. Canavar'ı bir düşman olarak değil, acınması gereken bir kurban olarak anlatırken Taşlar sözlerini yankılıyor. Bütün bu tuhaflıklar karşısında gözle görülür biçimde tedirgin olan kasabalılar yine de sessizce başlarını sallıyor.",
+  "new": "Adam, kendisi de şaşırarak, kendini bağışlama sözleri söylerken buluyor. Canavar'ı bir düşman olarak değil, acınması gereken bir kurban olarak anlatırken Taşlar sözlerini yankılıyor. Bütün bu tuhaflıklar karşısında gözle görülür biçimde tedirgin olan kasabalılar yine de başlarını onaylarcasına sallıyor.",
+  "why": "batch 18: 'nod in agreement' lost (and 'sessizce' added); 'finds himself ... speaking' became 'starts to speak'."
+ },
+ {
+  "idx": 1209,
+  "batch": 18,
+  "label": "mistake",
+  "category": "added",
+  "en": "Bonfires illuminate the meadow. Music and laughter is heard in the cold wind. Sitting on a heavy chair, surrounded by dancers and musicians, you notice a handsome man with long dark hair. He claps and laughs as you come closer. It must be the Romani King!",
+  "old": "Şenlik ateşleri çayırı aydınlatıyor. Buz gibi rüzgâr müzik ve kahkaha sesleri taşıyor. Dansçılar ve çalgıcılarla çevrili, ağır bir sandalyede oturan, uzun kara saçlı, yakışıklı bir adam gözüne çarpıyor. Sen yaklaşınca adam el çırpıp gülmeye başlıyor. Bu Roman Kralı olmalı!",
+  "new": "Şenlik ateşleri çayırı aydınlatıyor. Buz gibi rüzgâr müzik ve kahkaha sesleri taşıyor. Dansçılar ve çalgıcılarla çevrili, ağır bir sandalyede oturan, uzun kara saçlı, yakışıklı bir adam gözüne çarpıyor. Sen yaklaşırken adam el çırpıp gülüyor. Bu Roman Kralı olmalı!",
+  "why": "batch 18: 'gülmeye başlıyor' adds 'starts to'; English: He claps and laughs as you come closer."
+ },
+ {
+  "idx": 1252,
+  "batch": 19,
+  "label": "polish",
+  "category": "phrase",
+  "en": "The Beast reappears suddenly, out of nowhere. Where did it come from?! How can a monster this large hide itself so well? It's behind you now, charging at your companion with a frenzied roar.",
+  "old": "Canavar birden, hiç yoktan yeniden beliriyor. Nereden çıktı bu?! Bu kadar iri bir canavar kendini nasıl böylesine iyi saklayabilir? Artık arkanda; çılgınca bir kükremeyle yoldaşının üstüne saldırıyor.",
+  "new": "Canavar birden, nereden çıktığı belli olmadan yeniden beliriyor. Nereden çıktı bu?! Bu kadar iri bir canavar kendini nasıl böylesine iyi saklayabilir? Artık arkanda; çılgınca bir kükremeyle yoldaşının üstüne saldırıyor.",
+  "why": "batch 19: 'hiç yoktan' usually means 'for no reason' / 'from nothing'; 'out of nowhere' is 'nereden çıktığı belli olmadan'."
+ },
+ {
+  "idx": 1276,
+  "batch": 19,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "Spasms run through your body as the arcane imbalance threatens to tear you apart… But, you notice through the pain, there's a link between the two forces. They demand to be guided. Let them find their way to the cursed Beast.",
+  "old": "Büyünün dengesizliği seni paramparça etmekle tehdit ederken bedenini kasılmalar sarıyor… Ama acının içinden, iki güç arasında bir bağ olduğunu fark ediyorsun. Yönlendirilmeyi istiyorlar. Lanetli Canavar'a giden yolu bulmalarına yardım et.",
+  "new": "Büyünün dengesizliği seni paramparça etmekle tehdit ederken bedenini kasılmalar sarıyor… Ama acının içinden, iki güç arasında bir bağ olduğunu fark ediyorsun. Yönlendirilmeyi istiyorlar. Bırak, Lanetli Canavar'a giden yolu bulsunlar.",
+  "why": "batch 19: 'Let them find their way' (let the forces) became 'help them find' (you act); twin #1300 uses 'Bırak ...'."
+ },
+ {
+  "idx": 1330,
+  "batch": 20,
+  "label": "polish",
+  "category": "consistency",
+  "en": "The Plowman shrieks, a piercing inhuman sound, and runs, moving in strange inhuman leaps, quickly disappearing from sight. Where he was, a few rats remain, but they, too, scatter. The grisly trophy he was holding lies in the snow. You shudder as you touch it.",
+  "old": "Sabancı tiz, insanlıkla hiç ilgisi olmayan bir çığlık atıyor, sonra yine hiçbir insani yanı olmayan tuhaf sıçrayışlarla koşmaya başlıyor ve kısa sürede gözden kayboluyor. Durduğu yerde yalnızca birkaç fare kalıyor; onlar da dört bir yana dağılıyor. Elinde tuttuğu o tüyler ürpertici ganimet karın üstüne düşmüş. Ona dokunurken ürperiyorsun.",
+  "new": "Sabancı tiz, insanlıkla hiç ilgisi olmayan bir çığlık atıyor, sonra tuhaf, insana hiç benzemeyen sıçrayışlarla koşuyor ve kısa sürede gözden kayboluyor. Durduğu yerde birkaç fare kalıyor; onlar da dört bir yana dağılıyor. Elinde tuttuğu o tüyler ürpertici ganimet karın üstüne düşmüş. Ona dokunurken ürperiyorsun.",
+  "why": "batch 20: Twin of #1070: 'strange inhuman leaps' worded differently; 'koşmaya başlıyor', 'yine' and 'yalnızca' are added."
+ },
+ {
+  "idx": 1344,
+  "batch": 20,
+  "label": "polish",
+  "category": "number",
+  "en": "It was once a common skill, crafting charms of twigs and yarn. A simple form of worship it was, and in the days past, the Stones were adorned with many such gifts.",
+  "old": "Dallardan ve iplikten tılsım yapmak bir zamanlar herkesin bildiği bir hünerdi. En basit tapınma biçimlerinden biriydi; o eski günlerde Taşlar bu türden sayısız sunuyla süslenirdi.",
+  "new": "Dallardan ve iplikten tılsım yapmak bir zamanlar herkesin bildiği bir hünerdi. Basit bir tapınma biçimiydi; o eski günlerde Taşlar bu türden birçok sunuyla süslenirdi.",
+  "why": "batch 20: 'A simple form of worship' became superlative 'en basit ... biriydi'; 'many' became 'sayısız'."
+ },
+ {
+  "idx": 1345,
+  "batch": 20,
+  "label": "polish",
+  "category": "number",
+  "en": "She inhales the smoke, whispering her spells, searching. \"It's headed for the town!\" Her eyes snap open, and you both run where the spell has guided you.",
+  "old": "Dumanı içine çekiyor, büyüsünü mırıldanarak arıyor. « Kasabaya doğru gidiyor! » Kadının gözleri birden açılıyor ve ikiniz birlikte büyünün gösterdiği yöne koşuyorsunuz.",
+  "new": "Dumanı içine çekiyor, büyülerini mırıldanarak arıyor. « Kasabaya doğru gidiyor! » Kadının gözleri birden açılıyor ve ikiniz birlikte büyünün gösterdiği yöne koşuyorsunuz.",
+  "why": "batch 20: 'her spells' is plural; 'büyüsünü' singular."
+ }
+]
