@@ -66,7 +66,7 @@ One line per English word that always has the same Turkish: `` - `english` → `
 - `Cowardly One` → `Korkak`
 - `Abaddon` → `Abaddon`
 - `City of Lilies` → `Zambaklar Şehri`
-- `silver blade` → `gümüş bıçak|gümüş bir bıçak`
+- `silver blade` → `gümüş bıça|gümüş bir bıça`
 
 ## Rule text ([tech]…[/tech])
 - Gain X → "Kazan: X" ("[tech]Kazan: [[i:pip_gain]] [[i:pip_pow]].[/tech]", "[tech]Kazan: 1 [[i:exp]].[/tech]")

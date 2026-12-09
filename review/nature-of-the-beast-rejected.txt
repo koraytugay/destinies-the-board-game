@@ -21,3 +21,14 @@
 #1316: current wording judged as good as the proposal
 #1409: current wording judged as good as the proposal
 #1613: current wording judged as good as the proposal
+#293: 'herkese duyuruyorsun' kept (make your presence known; villagers gather)
+#606: 'Ancak gerektiği kadarını' already means just enough
+#1026: 'Beni öldürsen bile hiçbir şey değişmez' renders 'in any way that matters'
+#1742: 'uzun zamandır bekliyordun' natural for 'Long have you waited'
+#1667: 'ancak uzaktan tanık olduğun' natural for 'only barely witnessed'
+#1176: 'Hem anlatacak öyle bir hikâyesi var ki!' natural spoken Turkish
+#1495: no comma needed in 'kasabalılara sana güvenmeleri için'
+#408: 'duruyordu' kept (user: either is fine)
+#1358: 'toplantınızda' kept (user)
+#1352: word order kept (user: original is better)
+#1167: 'parçalanmış' kept (user)
