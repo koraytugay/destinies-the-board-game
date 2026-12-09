@@ -35,3 +35,4 @@ Answers:
 646 -> option 1: "ama çok yavaş." (take)
 658 -> option 1: "bir ödül bekleyemezsin herhalde." (take)
 715 -> option 1: "Seninle avlanmaya söz verenlerin hepsi" (take)
+963 -> user wording: "Yeter! Kara büyünün seni bütünüyle ele geçirmesi riskini göze alıyormuşsun gibi hissediyorsun!" (take; "Kara büyü" like the rest of the scenario)
