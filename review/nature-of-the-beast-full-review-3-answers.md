@@ -40,3 +40,4 @@ Answers:
 1112 -> option 1: "Falcı sana bu konuda kesin çok şey anlatabilir!" (take)
 1398 -> keep "anlar" (reject)
 1473 -> keep "hayırlı" (reject)
+1533 -> option 2: "Özgür bırakılmış bir yaşam armağanı. Masum." (take)
