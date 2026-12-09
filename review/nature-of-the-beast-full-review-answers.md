@@ -3,3 +3,4 @@ Source: review/nature-of-the-beast-full-review.json. Apply once at the end.
 Claude rejects (show the user? no, judged): #293 #606 #1026 #1742 #1667 #1176 #1495
 
 - #285: take
+- #588: user wording: « İşte burada! » diyor gülerek, « hem de seni sevmiş gibi! … (lowercase: the quote continues)
