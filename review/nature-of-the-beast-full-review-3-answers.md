@@ -27,3 +27,4 @@
 Queue, in order: 102 159 336 344 480 509 646 658 715 963 1028 1112 1398 1473 1533 1569 1702 1757 1670 1356 123 660 974 975 127 1345 157 1108 969 1487 1023 981 1536 1460 1252
 Answers:
 102 -> option 1: "işlemin kusursuz olmasını" (take)
+159 -> option 1: "Bir yerde hata yapmış olmalısın; korku seni sarıyor!" (take)
