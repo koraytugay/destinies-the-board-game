@@ -31,3 +31,4 @@ Answers:
 336 -> user wording: "lanetli ruha bir anıyı zorla yerleştiriyor" (take; verb yerleştiriyor, not hatırlatıyor)
 344 -> keep "ılık" (reject; consistent with #465 ılık)
 480 -> option 1: "Belki başka bir yol deneyebilirsin?" (take)
+509 -> option 1: "Sana yardım edebilirdim," (take)
