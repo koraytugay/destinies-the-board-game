@@ -14,3 +14,4 @@
 11. #1083 "Gülmeye başlıyor" -> option 1: "Gülüyor" (take).
 12. #1209 "gülmeye başlıyor" -> keep as is (reject).
 13. #1210 "insanlık dışı" -> option 2: "Maske; insana hiç benzemeyen bir yüz." (take).
+14. #1276 "yardım et" -> option 1: "Bırak, Lanetli Canavar'a giden yolu bulsunlar." (take).
