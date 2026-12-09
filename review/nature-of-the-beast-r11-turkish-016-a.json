@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 1177,
+  "label": "mistake",
+  "category": "who",
+  "en": "He finds himself, much to his own surprise, speaking words of forgiveness. The Stones echo his words as he presents the Beast as a victim to be pitied, not an enemy. The townsfolk, despite being visibly unnerved by the strange happenings, nod in agreement.",
+  "old": "Adam, kendisi de şaşırarak, bağışlama sözleri söylerken kendini buluyor. Canavar'ı bir düşman olarak değil, acınması gereken bir kurban olarak anlatırken Taşlar sözlerini yankılıyor. Bütün bu tuhaflıklar karşısında gözle görülür biçimde tedirgin olan kasabalılar yine de başlarını onaylarcasına sallıyor.",
+  "new": "Adam, kendisi de şaşırarak, bağışlama sözleri söylerken kendini buluyor. Canavar'ı bir düşman olarak değil, acınması gereken bir kurban olarak anlattığı sırada Taşlar onun sözlerini yankılıyor. Bütün bu tuhaflıklar karşısında gözle görülür biçimde tedirgin olan kasabalılar yine de başlarını onaylarcasına sallıyor.",
+  "why": "A -ken converb belongs to the sentence subject: 'anlatırken Taşlar sözlerini yankılıyor' reads as the Stones presenting the Beast as a victim, and 'sözlerini' as the Stones' own words. English: he presents the Beast, the Stones echo his words."
+ },
+ {
+  "idx": 1276,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Spasms run through your body as the arcane imbalance threatens to tear you apart… But, you notice through the pain, there's a link between the two forces. They demand to be guided. Let them find their way to the cursed Beast.",
+  "old": "Büyünün dengesizliği seni paramparça etmekle tehdit ederken bedenini kasılmalar sarıyor… Ama acının içinden, iki güç arasında bir bağ olduğunu fark ediyorsun. Yönlendirilmeyi istiyorlar. Bırak, Lanetli Canavar'a giden yolu bulsunlar.",
+  "new": "Büyünün dengesizliği seni paramparça edecek gibi olurken bedenini kasılmalar sarıyor… Ama acının içinden, iki güç arasında bir bağ olduğunu fark ediyorsun. Yönlendirilmeyi istiyorlar. Bırak, lanetli Canavar'a giden yolu bulsunlar.",
+  "why": "'paramparça etmekle tehdit ederken' is a calque of 'threatens to tear you apart'; and 'Lanetli' is capitalised mid-sentence like a title, while the English has 'the cursed Beast' (cf. #1278 'Lanetli adama')."
+ }
+]

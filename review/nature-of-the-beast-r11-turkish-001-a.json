@@ -1,0 +1,29 @@
+[
+ {
+  "idx": 53,
+  "label": "polish",
+  "category": "meaning",
+  "en": "All cheer at the sight of the shining gold, ready for great feats of valor.",
+  "old": "Parıldayan altını görünce herkes coşkuyla bağırıyor; en yiğitçe işlere hazırlar artık.",
+  "new": "Parıldayan altını görünce herkes coşkuyla bağırıyor; büyük yiğitlik işlerine hazırlar artık.",
+  "why": "\"great feats of valor\" became a superlative (\"the most valorous deeds\"); \"great\" is not \"en\"."
+ },
+ {
+  "idx": 175,
+  "label": "polish",
+  "category": "phrase",
+  "en": "You watch its gruesome feast, wide-eyed and unable to avert your gaze. It is over in mere moments. With a growl, the monster turns and runs, taking long, bounding leaps through the snow. You are free to collect your due.",
+  "old": "Bu iğrenç ziyafeti gözlerin faltaşı gibi açılmış, bakışlarını kaçıramadan izliyorsun. Hepsi birkaç an sürüyor. Canavar bir hırlamayla dönüp kaçıyor, karın içinde uzun sıçrayışlarla uzaklaşıyor. Artık gidip hakkını alabilirsin.",
+  "new": "Bu iğrenç ziyafeti gözlerin faltaşı gibi açılmış, bakışlarını kaçıramadan izliyorsun. Hepsi birkaç an sürüyor. Canavar bir hırlamayla dönüp kaçıyor, karların arasında uzun sıçrayışlarla uzaklaşıyor. Artık gidip hakkını alabilirsin.",
+  "why": "\"karın içinde\" can be read as \"in the belly\" (homograph) and is the kind of phrase TRANSLATOR.md rule 20 fixes (kalın karın içinde -> karların arasında)."
+ },
+ {
+  "idx": 61,
+  "label": "polish",
+  "category": "order",
+  "en": "A red-headed Girl in Romani clothes stands beneath the dead tree, looking at something high up. \"See that?\" She points at a gnarled branch high up, right next to the old hangman's noose. She doesn't even turn toward you. You realize she's showing you a bird's nest. \"I had a crow,\" she explains, \"and she found all sorts of treasures for me. She stashed some real valuable things up there and left.\" Finally, the Girl looks at you. \"Maybe you could help me?\"",
+  "old": "Roman giysileri içinde kızıl saçlı bir Kız, kurumuş ağacın dibinde durmuş, yukarılarda bir şeye bakıyor. « Görüyor musun? » Yukarıdaki boğumlu bir dalı, eski darağacı ilmiğinin hemen yanını gösteriyor. Dönüp sana bakmıyor bile. Sana bir kuş yuvasını gösterdiğini anlıyorsun. « Bir kargam vardı, » diye anlatıyor, « bana türlü türlü hazine bulurdu. Oraya epey değerli şeyler istifledi, sonra da çekip gitti. » Sonunda Kız sana dönüyor. « Belki sen bana yardım edersin? »",
+  "new": "Roman giysileri içinde kızıl saçlı bir Kız, kurumuş ağacın dibinde durmuş, yukarılarda bir şeye bakıyor. « Görüyor musun? » Yukarıda, eski darağacı ilmiğinin hemen yanındaki boğumlu bir dalı gösteriyor. Dönüp sana bakmıyor bile. Sana bir kuş yuvasını gösterdiğini anlıyorsun. « Bir kargam vardı, » diye anlatıyor, « bana türlü türlü hazine bulurdu. Oraya epey değerli şeyler istifledi, sonra da çekip gitti. » Sonunda Kız sana dönüyor. « Belki sen bana yardım edersin? »",
+  "why": "Two accusative objects (\"dalı ... yanını\") read as pointing at two things; the English has one branch located next to the noose."
+ }
+]

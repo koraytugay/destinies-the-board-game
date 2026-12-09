@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1570,
+  "label": "polish",
+  "category": "comma",
+  "en": "You've performed many such ceremonies in your lifetime, but never with stakes as high as now. You stumble, you forget, you second-guess your actions… before the Standing Stones are restored, you waste so much time…",
+  "old": "Ömrün boyunca böyle pek çok tören yaptın... ama hiçbirinde bu kadar çok şey tehlikede değildi. Tökezliyorsun, unutuyorsun, yaptığın her şeyden şüpheye düşüyorsun… Dikili Taşlar eski hâline gelene dek ne çok vakit kaybediyorsun…",
+  "new": "Ömrün boyunca böyle pek çok tören yaptın, ama hiçbirinde bu kadar çok şey tehlikede değildi. Tökezliyorsun, unutuyorsun, yaptığın her şeyden şüpheye düşüyorsun… Dikili Taşlar eski hâline gelene dek ne çok vakit kaybediyorsun…",
+  "why": "English has a comma after 'lifetime'; the Turkish has ASCII three dots '...' (the only one in the text, the rest use the ellipsis character) and turns a plain 'but' into a trailing-off pause."
+ }
+]

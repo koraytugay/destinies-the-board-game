@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 536,
+  "label": "mistake",
+  "category": "word",
+  "en": "\"Ha! I used to be quite a good shot back in my day!\" he laughs, seeing your offering, \"but now my sight is not what it used to be…\" He sighs.",
+  "old": "« Ha! Zamanında epey iyi bir nişancıydım! » diyor, teklifine bakıp gülerek, « ama artık gözlerim eskisi gibi görmüyor… » İç çekiyor.",
+  "new": "« Ha! Zamanında epey iyi bir nişancıydım! » diyor, sunduğun şeye bakıp gülerek, « ama artık gözlerim eskisi gibi görmüyor… » İç çekiyor.",
+  "why": "\"offering\" is the thing the player holds out; `teklif` means a proposal, and one does not look at a proposal."
+ },
+ {
+  "idx": 578,
+  "label": "polish",
+  "category": "comma",
+  "en": "The man is busy, but he keeps a close watch on his wares. You linger for a moment but fail to find an opening. Is that suspicion in his eyes?\n\n[[s:lose.dexterity.1]]\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
+  "old": "Demirci meşgul, ama bu, mallarına dikkatle göz kulak olmasına engel değil. Bir süre oyalanıyorsun ama bir fırsat bulamıyorsun. Demirci'nin gözlerinde beliren şey kuşku mu yoksa?\n\n[[s:lose.dexterity.1]]\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
+  "new": "Demirci meşgul, ama bu, mallarına dikkatle göz kulak olmasına engel değil. Bir süre oyalanıyorsun, ama bir fırsat bulamıyorsun. Demirci'nin gözlerinde beliren şey kuşku mu yoksa?\n\n[[s:lose.dexterity.1]]\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
+  "why": "Missing comma before `ama` joining two full clauses."
+ }
+]

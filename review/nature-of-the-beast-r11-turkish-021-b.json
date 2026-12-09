@@ -1,0 +1,38 @@
+[
+ {
+  "idx": 1543,
+  "label": "polish",
+  "category": "word",
+  "en": "Quiet darkness. A faint smell of herbs and dust. Neither the Mayor nor his wife, the Sorceress, are here. Books and ledgers lie on the table, along with some coins. The walls and the floor are decorated with animal hides.",
+  "old": "Sessiz bir karanlık. Belli belirsiz bir ot ve toz kokusu. Ne Belediye Başkanı ne de karısı Büyücü Kadın burada. Masanın üstünde kitaplar, defterler ve birkaç para duruyor. Duvarlar ve zemin hayvan postlarıyla süslenmiş.",
+  "new": "Sessiz bir karanlık. Belli belirsiz bir ot ve toz kokusu. Ne Belediye Başkanı ne de karısı Büyücü Kadın burada. Masanın üstünde kitaplar, defterler ve birkaç madeni para duruyor. Duvarlar ve zemin hayvan postlarıyla süslenmiş.",
+  "why": "'birkaç para' is not how Turkish counts coins; 'birkaç madeni para' reads naturally."
+ },
+ {
+  "idx": 1569,
+  "label": "polish",
+  "category": "comma",
+  "en": "Break the final sigil, with devotion.",
+  "old": "Son mührü, adanmışlıkla kır.",
+  "new": "Son mührü adanmışlıkla kır.",
+  "why": "Stray comma between object and adverbial; twin button #1571 ('Son mührü sevinçle kır.') has none."
+ },
+ {
+  "idx": 1570,
+  "label": "mistake",
+  "category": "comma",
+  "en": "You've performed many such ceremonies in your lifetime, but never with stakes as high as now. You stumble, you forget, you second-guess your actions… before the Standing Stones are restored, you waste so much time…",
+  "old": "Ömrün boyunca böyle pek çok tören yaptın... ama hiçbirinde bu kadar çok şey tehlikede değildi. Tökezliyorsun, unutuyorsun, yaptığın her şeyden şüpheye düşüyorsun… Dikili Taşlar eski hâline gelene dek ne çok vakit kaybediyorsun…",
+  "new": "Ömrün boyunca böyle pek çok tören yaptın, ama hiçbirinde bu kadar çok şey tehlikede değildi. Tökezliyorsun, unutuyorsun, yaptığın her şeyden şüpheye düşüyorsun… Dikili Taşlar eski hâline gelene dek ne çok vakit kaybediyorsun…",
+  "why": "The English has a plain comma there; the Turkish adds a hesitation pause as three typed dots (not the … used elsewhere in the same text)."
+ },
+ {
+  "idx": 1609,
+  "label": "polish",
+  "category": "comma",
+  "en": "Speak to the man inside. He must take control.",
+  "old": "Canavar'ın içindeki adamla konuş. Kontrolü o ele almalı!",
+  "new": "Canavar'ın içindeki adamla konuş. Kontrolü o ele almalı.",
+  "why": "English ends with a full stop; the exclamation mark adds stress."
+ }
+]

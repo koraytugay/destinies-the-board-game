@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 1116,
+  "label": "polish",
+  "category": "phrase",
+  "en": "The moment you take the Folio, the ground starts to shake. You escape in panic! As you clamber up the stairs, an avalanche of stones tumbles down, nearly crushing you. As soon as you are out and stop to take a calming breath, the Mausoleum collapses.",
+  "old": "Kitabı aldığın anda yer sarsılmaya başlıyor. Paniğe kapılıp kaçıyorsun! Basamakları tırmanırken üstüne bir taş çığı boşalıyor, az kalsın altında ezileceksin. Dışarı çıkıp tam soluklanmaya başlamışken Türbe çöküyor.",
+  "new": "Kitabı aldığın anda yer sarsılmaya başlıyor. Paniğe kapılıp kaçıyorsun! Basamakları tırmanırken üstüne bir taş çığı boşalıyor, seni neredeyse eziyor. Dışarı çıkıp tam soluklanmaya başlamışken Türbe çöküyor.",
+  "why": "Present-tense narration; \"az kalsın ezileceksin\" reads as a future warning, while the English is \"nearly crushing you\" (a participle)."
+ },
+ {
+  "idx": 1276,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "Spasms run through your body as the arcane imbalance threatens to tear you apart… But, you notice through the pain, there's a link between the two forces. They demand to be guided. Let them find their way to the cursed Beast.",
+  "old": "Büyünün dengesizliği seni paramparça etmekle tehdit ederken bedenini kasılmalar sarıyor… Ama acının içinden, iki güç arasında bir bağ olduğunu fark ediyorsun. Yönlendirilmeyi istiyorlar. Bırak, Lanetli Canavar'a giden yolu bulsunlar.",
+  "new": "Büyünün dengesizliği seni paramparça etmekle tehdit ederken bedenini kasılmalar sarıyor… Ama acının içinden, iki güç arasında bir bağ olduğunu fark ediyorsun. Yönlendirilmeyi istiyorlar. Bırak, lanetli Canavar'a giden yolu bulsunlar.",
+  "why": "\"Lanetli\" is a mid-sentence adjective (cursed), not part of the name; lowercase it. No other \"Lanetli Canavar\" in out/."
+ }
+]
