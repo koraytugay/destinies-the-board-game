@@ -88,3 +88,7 @@ Answers:
 959 (round 3) -> option 1: "İlk mühür kırılıyor." (take)
 536 (round 3) -> keep "teklifine" (reject)
 1570 (round 3) -> option 1: comma instead of "..." (take)
+
+## Round 4 (side-by-side, files review/nature-of-the-beast-r12-pairs-*.json): the two mistake candidates
+Queue: 908 76
+Answers:
