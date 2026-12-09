@@ -51,3 +51,4 @@ Also deferred (finale tag inside text): 660
 127 -> keep "sokaklar" (reject)
 157 -> keep "bakışlarını" (reject)
 969 -> option 1: "bir katliam yerine dönüyor" (take)
+1023 -> option 1: "Büyük olasılıkla bunu da kabul eder." (take)
