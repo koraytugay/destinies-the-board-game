@@ -11,3 +11,4 @@
 8. #601 "Ne ... ne de ... yardım ediyor" -> keep as is (reject).
 9. #643 "Canavar ağzı kan içinde başını kaldırıyor" -> option 1: "Canavar, ağzı kan içinde, başını kaldırıyor" (take).
 10. #959 "Bir kadın koşuyor." -> option 2: "Kadın koşuyor." (take).
+11. #1083 "Gülmeye başlıyor" -> option 1: "Gülüyor" (take).
