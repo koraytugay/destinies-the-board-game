@@ -8,3 +8,4 @@
 6. #513 "Canını ... alıyorsun" -> option 2: "Adamın canını ... alıyorsun" (take). Check same pattern in #1315.
 7. #538 "kandan korkmam" -> option 1: "kana yabancı değilim" (take).
 (#1315 same "Canını" pattern, finale line: ask with the endings, last.)
+8. #601 "Ne ... ne de ... yardım ediyor" -> keep as is (reject).
