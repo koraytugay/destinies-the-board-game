@@ -62,3 +62,4 @@ Also deferred (finale tag inside text): 660
 1487 -> keep "savrulduğunda" (reject)
 1536 -> keep as is (reject)
 1670 -> keep "insandı" (reject)
+1757 -> keep "soluk vererek" (reject)
