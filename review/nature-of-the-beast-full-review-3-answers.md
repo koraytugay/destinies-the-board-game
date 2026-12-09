@@ -87,3 +87,4 @@ Answers:
 1276 (round 3) -> option 1, both: "seni paramparça edecek gibi olurken" and "lanetli Canavar'a" (take)
 959 (round 3) -> option 1: "İlk mühür kırılıyor." (take)
 536 (round 3) -> keep "teklifine" (reject)
+1570 (round 3) -> option 1: comma instead of "..." (take)
