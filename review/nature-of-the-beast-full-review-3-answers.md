@@ -108,3 +108,10 @@ Answers:
 1467 -> "Arkanda tezahüratlar" (take)
 1539 (ending) -> option 1: "Cadı'yı" and "Cadı ise" (take)
 Round 5 result: 9 candidate mistakes, 7 taken. Polish not shown.
+
+## Round 6 (Turkish-only, files review/nature-of-the-beast-r14-turkish-*.json): candidate mistakes
+345 -> keep (reject)
+551 -> keep (reject)
+963 -> keep (reject)
+1306 -> keep (reject)
+Round 6 result: 4 candidate mistakes, 0 taken. Polish not shown.

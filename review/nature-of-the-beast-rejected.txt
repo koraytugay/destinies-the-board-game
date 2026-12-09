@@ -66,3 +66,7 @@
 #536: 'teklifine bakıp' kept for 'seeing your offering' (user, full review 3 round 3)
 #248: user kept "onu" (round 5, back-translation)
 #1540: user kept "Kilise'den tedirgin ... değildi" (round 5)
+#345: user kept "lanet pençesini tümüyle geçirecek" (round 6)
+#551: user kept "donup kalarak ... ilerliyorsun" (round 6)
+#963: user kept "göze alıyormuşsun gibi hissediyorsun" (round 6)
+#1306: user kept "yakında bulduğun" (round 6)
