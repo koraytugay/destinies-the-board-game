@@ -22,3 +22,4 @@ Claude rejects (show the user? no, judged): #293 #606 #1026 #1742 #1667 #1176 #1
 - #1352: keep (user: original is better)
 - #1105: take, only müjdeleyen → ilan eden (keep gelişini)
 - #113: user wording: Acele etmezsen Canavar onu ele geçirecek.
+- #1239: take
