@@ -92,3 +92,4 @@ Answers:
 ## Round 4 (side-by-side, files review/nature-of-the-beast-r12-pairs-*.json): the two mistake candidates
 Queue: 908 76
 Answers:
+908 -> option 1, both: "ama ayrıntılar bulanık." and "kesenin belirgin biçimde ağırlaşmış olduğunu" (take)
