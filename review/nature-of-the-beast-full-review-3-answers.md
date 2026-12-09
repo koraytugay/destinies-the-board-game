@@ -67,3 +67,4 @@ Also deferred (finale tag inside text): 660
 ## Second pass over the unshown polish (user asked for all 9 one by one)
 Queue: 1413 484 1669 237+238 636 1053 1344 1039 989
 Answers:
+1413 -> keep "birbirinden karanlık" (reject)

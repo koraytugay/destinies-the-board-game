@@ -56,3 +56,4 @@
 #1536: 'o doymak bilmez' and the two 'artık' kept (user, full review 3)
 #1670: 'bir insandı' kept for 'a man' (user, full review 3)
 #1757: 'bir soluk vererek' kept for 'gasp' (user, full review 3)
+#1413: 'birbirinden karanlık patikalar' kept for 'pitch black paths' (user, full review 3)
