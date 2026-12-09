@@ -47,3 +47,4 @@ Deferred, finale lines (avoid until the end, ask before showing): 1757 1670 1356
 123 -> option 1: "yama yama bir örtü" (take)
 Also deferred (finale tag inside text): 660
 974 -> option 1: "aç bir kurdun saldırısına uğruyor!" (take)
+975 -> keep "diyor" (reject)
