@@ -93,3 +93,4 @@ Answers:
 Queue: 908 76
 Answers:
 908 -> option 1, both: "ama ayrıntılar bulanık." and "kesenin belirgin biçimde ağırlaşmış olduğunu" (take)
+76 -> option 1: "Eli boş geliyorsun." (take)
