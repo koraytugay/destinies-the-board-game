@@ -60,3 +60,4 @@ Also deferred (finale tag inside text): 660
 1345 -> user wording: "Dumanı içine çekiyor, bir yandan da büyü sözlerini fısıldayarak bir şeyler arıyor." (take)
 1356 -> keep as is (reject)
 1487 -> keep "savrulduğunda" (reject)
+1536 -> keep as is (reject)

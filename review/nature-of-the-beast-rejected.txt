@@ -53,3 +53,4 @@
 #660: 'hak ettin' kept for 'you deserve' (user, full review 3)
 #1356: 'cesaretlendirip' and 'çok geçmeden' kept (user, full review 3)
 #1487: 'savrulduğunda' kept for 'was cast' (user, full review 3)
+#1536: 'o doymak bilmez' and the two 'artık' kept (user, full review 3)
