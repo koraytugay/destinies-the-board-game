@@ -2,3 +2,4 @@
 
 1. #396 "karın içinde" -> option 1: "karların arasında" (take).
 2. #465 "karın içinde yatıyor" -> keep as is (reject).
+3. #373 "alayları arasında" -> keep as is (reject).
