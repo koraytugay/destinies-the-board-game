@@ -11,3 +11,4 @@ Claude rejects (show the user? no, judged): #293 #606 #1026 #1742 #1667 #1176 #1
 - #982: take
 - #1084: take
 - #1098: take
+- #1048: take
