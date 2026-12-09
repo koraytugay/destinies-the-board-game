@@ -75,3 +75,4 @@ Answers:
 1053 -> option 1, all three: "Sen kendini yukarı çeker çekmez at uzaklaşıyor," and "Biraz uğraşıyorsun, ama sonunda yuvaya ulaşıyorsun." (take; keep the rest of the text and the [tech] line)
 1344 -> option 1, both: "Basit bir tapınma biçimiydi;" and "birçok sunuyla" (take)
 1039 -> option 1, both: "Canavar onu yakalamış" and "gümüş ve altın parıldıyor" (take)
+989 -> keep "Roman Kampı'nın" (reject; same stack as #952)
