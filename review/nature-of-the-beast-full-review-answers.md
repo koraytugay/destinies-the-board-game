@@ -17,3 +17,4 @@ Claude rejects (show the user? no, judged): #293 #606 #1026 #1742 #1667 #1176 #1
 - #350: take
 - #347: take (Manastır capitalised everywhere it names the place; #121 "bir manastır" stays)
 - #1517: take
+- #304: take
