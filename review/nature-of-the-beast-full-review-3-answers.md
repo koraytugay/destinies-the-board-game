@@ -85,3 +85,4 @@ Answers:
 1035 -> option 1: "onları hiçbir şeye ikna edebileceğimi sanmıyorum…" (take)
 1177 (round 3, anlatırken) -> keep (reject)
 1276 (round 3) -> option 1, both: "seni paramparça edecek gibi olurken" and "lanetli Canavar'a" (take)
+959 (round 3) -> option 1: "İlk mühür kırılıyor." (take)
