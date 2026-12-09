@@ -56,3 +56,4 @@ Also deferred (finale tag inside text): 660
 1460 -> keep comma (reject)
 1252 -> keep "hiç yoktan" (reject)
 660 -> keep "hak ettin" (reject)
+1108 -> option 1: "birçok yarasından" (take)
