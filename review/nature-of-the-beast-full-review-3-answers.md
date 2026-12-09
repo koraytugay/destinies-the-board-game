@@ -16,3 +16,5 @@
 13. #1210 "insanlık dışı" -> option 2: "Maske; insana hiç benzemeyen bir yüz." (take).
 14. #1276 "yardım et" -> option 1: "Bırak, Lanetli Canavar'a giden yolu bulsunlar." (take).
 15. #1177 -> option 1, both changes: "kendini bağışlama sözleri söylerken buluyor" + "başlarını onaylarcasına sallıyor" (take).
+16. #1360 "kaybolmasına" -> option 1: "lanete sonsuza dek yenik düşmesine" (take).
+(#1177 note: apply as "bağışlama sözleri söylerken kendini buluyor", not the reviewer's "kendini bağışlama sözleri", which can read as forgiving himself.)
