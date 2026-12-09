@@ -45,3 +45,4 @@ Answers:
 1702 -> option 1: "Hayati organlarına ulaşmayı umarak" (take)
 Deferred, finale lines (avoid until the end, ask before showing): 1757 1670 1356 1345 1108 1487 1536. Non-finale queue continues: 123 660 974 975 127 157 969 1023 981 1460 1252
 123 -> option 1: "yama yama bir örtü" (take)
+Also deferred (finale tag inside text): 660
