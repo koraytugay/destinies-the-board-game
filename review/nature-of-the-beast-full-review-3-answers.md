@@ -99,3 +99,12 @@ Answers:
 Queue: 283 248 526 1055 1391 1479 1540 1467 1539(finale, ask last)
 Answers:
 283 -> option 1: "« Zor zamanlardayız, » diyorsun kendi kendine, içini rahatlatmaya çalışıyorsun ama boşuna." (take)
+248 -> keep "onu" (reject)
+526 -> "amacı" (take)
+1055 -> drop "sessizce" (take)
+1391 -> "Orman seni hoş karşılamıyor." (take)
+1479 -> "kan ve çekişmeden oluşan bir armağan" (take)
+1540 -> keep as is (reject)
+1467 -> "Arkanda tezahüratlar" (take)
+1539 (ending) -> option 1: "Cadı'yı" and "Cadı ise" (take)
+Round 5 result: 9 candidate mistakes, 7 taken. Polish not shown.

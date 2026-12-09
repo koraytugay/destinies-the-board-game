@@ -64,3 +64,5 @@
 #989: 'Roman Kampı'nın Ticaret destesi' kept; same stack as #952 (user, full review 3)
 #1177: 'anlatırken Taşlar sözlerini yankılıyor' kept (user, full review 3 round 3)
 #536: 'teklifine bakıp' kept for 'seeing your offering' (user, full review 3 round 3)
+#248: user kept "onu" (round 5, back-translation)
+#1540: user kept "Kilise'den tedirgin ... değildi" (round 5)

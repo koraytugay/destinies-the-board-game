@@ -20,7 +20,7 @@
  "280": "Güneş ışınlarıyla canlanan figürler sanki yaşıyormuş gibi kıpırdıyor. Ağır zincirler taşıyan üç şövalye uzun, dolambaçlı bir yolda yürüyor; yolun sonunda bir melek bekliyor. Gözlerini ona dikmeye çalıştığın anda yıkıntının üzerine kısa bir gölge düşüyor. Meleğin yüzünün olması gereken yerde bir cam parçası eksik. Ürperip dizlerinin üstüne çöküyorsun; henüz kavrayamadığın bir bilginin ağırlığı altındasın.\n\n[[s:gain.exp.1]]",
  "281": "İçerideki hava soğuk, duyularını uyuşturuyor. Tuhaf bir hava akımı burada gizli bir geçit olduğunu düşündürüyor, ama şimdilik onu bulamıyorsun.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
  "282": "Senden önce gelen hırsızların gözünden kaçmış birkaç eski değerli eşya, molozların arasında hâlâ parıldıyor. Peki ya bu ne? Lahdin arkasında, dikenli çalılarla örtülmüş gizli bir geçit buluyorsun. Dar basamaklar aşağıya iniyor.\n\n[[s:gain.dice.1]]",
- "283": "Ölüleri soymakta rahatsız edici bir şey var. Zor zamanlardan geçildiğini kendine ne kadar tekrarlasan da içini rahatlatmıyor.\n\n[[s:gain.coin.2]]",
+ "283": "Ölüleri soymakta rahatsız edici bir şey var. « Zor zamanlardayız, » diyorsun kendi kendine, içini rahatlatmaya çalışıyorsun ama boşuna.\n\n[[s:gain.coin.2]]",
  "284": "Yaşlı Kâşif mızrağı kaldırarak Canavar'a yaklaşıyor.",
  "285": "[tech]Kaybet: 1 [[i:coin]].[/tech]\n[info]Hiç paran yoksa bir şey olmaz.[/info]",
  "286": "[tech]Kaybet: 2 [[i:coin]].[/tech]\n[info]Yeterince yoksa elindeki bütün [[i:coin]] paralarını kaybet.[/info]",
