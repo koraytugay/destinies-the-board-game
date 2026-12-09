@@ -1,0 +1,83 @@
+[
+ {
+  "idx": 551,
+  "label": "mistake",
+  "category": "order",
+  "en": "You move slowly and quietly, staying still when the bird raises its head. Soon, you're close enough to reach it, and you quickly grab it. It doesn't put up a fight.\n\n[[s:gain.crow]]",
+  "old": "Kuş başını kaldırdığında olduğun yerde donup kalarak yavaşça ve sessizce ilerliyorsun. Çok geçmeden uzanıp yakalayabileceğin kadar yaklaşıyorsun ve onu çevik bir hareketle kapıyorsun. Kuş hiç çırpınmıyor.\n\n[[s:gain.crow]]",
+  "new": "Yavaşça ve sessizce ilerliyorsun; kuş başını kaldırdığında olduğun yerde kıpırdamadan duruyorsun. Çok geçmeden uzanıp yakalayabileceğin kadar yaklaşıyorsun ve onu çevik bir hareketle kapıyorsun. Kuş hiç çırpınmıyor.\n\n[[s:gain.crow]]",
+  "why": "'donup kalarak ilerliyorsun' reads as moving by freezing; the English has two actions: move slowly and quietly, stay still when the bird raises its head."
+ },
+ {
+  "idx": 566,
+  "label": "polish",
+  "category": "word",
+  "en": "On your guard, you go where you think the animal is. Soon, you stumble upon a set of tracks, too small for a wolf. Fighting your way through the snow and bushes, you follow. A warm welcome awaits you as a hunting dog, clearly lost, jumps toward you, overjoyed to see a human. It doesn't take much to convince it to follow you.\n\n[[s:gain.dog]]",
+  "old": "Tetikte, hayvanı bulacağını düşündüğün yöne ilerliyorsun. Çok geçmeden bazı izlere rastlıyorsun, ama bunlar bir kurda ait olamayacak kadar küçük. Karda, çalıların arasında kendine yol açarak izleri takip ediyorsun. Belli ki yolunu kaybetmiş bir av köpeği, bir insanla karşılaştığına sevinerek seni coşkuyla karşılıyor. Onu peşinden gelmeye ikna etmekte hiç zorlanmıyorsun.\n\n[[s:gain.dog]]",
+  "new": "Tetikte, hayvanı bulacağını düşündüğün yöne ilerliyorsun. Çok geçmeden bazı izlere rastlıyorsun, ama bunlar bir kurda ait olamayacak kadar küçük. Karda, çalıların arasında kendine yol açarak izleri takip ediyorsun. Belli ki yolunu kaybetmiş bir av köpeği, bir insan gördüğüne sevinerek seni coşkuyla karşılıyor. Onu peşinden gelmeye ikna etmekte hiç zorlanmıyorsun.\n\n[[s:gain.dog]]",
+  "why": "karşılaştığına ... karşılıyor echoes within one sentence."
+ },
+ {
+  "idx": 578,
+  "label": "polish",
+  "category": "comma",
+  "en": "The man is busy, but he keeps a close watch on his wares. You linger for a moment but fail to find an opening. Is that suspicion in his eyes?\n\n[[s:lose.dexterity.1]]\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
+  "old": "Demirci meşgul, ama bu, mallarına dikkatle göz kulak olmasına engel değil. Bir süre oyalanıyorsun ama bir fırsat bulamıyorsun. Demirci'nin gözlerinde beliren şey kuşku mu yoksa?\n\n[[s:lose.dexterity.1]]\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
+  "new": "Demirci meşgul, ama bu, mallarına dikkatle göz kulak olmasına engel değil. Bir süre oyalanıyorsun, ama bir fırsat bulamıyorsun. Demirci'nin gözlerinde beliren şey kuşku mu yoksa?\n\n[[s:lose.dexterity.1]]\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
+  "why": "Comma before ama, as elsewhere in the scenario."
+ },
+ {
+  "idx": 583,
+  "label": "polish",
+  "category": "comma",
+  "en": "You try, and you miss. \"See,\" says the Girl, as if to a child, \"I told you a bird would be more useful.\"\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
+  "old": "Deniyorsun ama beceremiyorsun. « Gördün mü, » diyor Kız, sanki bir çocukla konuşuyormuş gibi, « sana bir kuşun daha çok işe yarayacağını söylemiştim. »\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
+  "new": "Deniyorsun, ama beceremiyorsun. « Gördün mü, » diyor Kız, sanki bir çocukla konuşuyormuş gibi, « sana bir kuşun daha çok işe yarayacağını söylemiştim. »\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
+  "why": "Comma before ama, as elsewhere in the scenario."
+ },
+ {
+  "idx": 462,
+  "label": "polish",
+  "category": "comma",
+  "en": "The key fits! The door opens smoothly; it's clearly been used recently.\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]",
+  "old": "Anahtar kilide tam oturuyor! Kapı kolayca açılıyor... belli ki yakın zamanda kullanılmış.\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]",
+  "new": "Anahtar kilide tam oturuyor! Kapı kolayca açılıyor; belli ki yakın zamanda kullanılmış.\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]",
+  "why": "The English has a semicolon; the Turkish added an ASCII three-dot ellipsis the rest of the file does not use (it uses …)."
+ },
+ {
+  "idx": 473,
+  "label": "polish",
+  "category": "comma",
+  "en": "A boy in peasant's garb lies dead in the snow. Cold and almost blue, there is no question that he froze to death. In his hand, he clutches a devilish, horned mask. His other hand is bloody and mutilated, missing its fingers.\n[[cs:poi.spring.body]]\n\n[[s:gain.exp.1]]",
+  "old": "Köylü giysileri içinde bir oğlan karda ölü yatıyor. Donmuş, neredeyse morarmış; soğuktan öldüğüne hiç şüphe yok. Bir elinde şeytani, boynuzlu bir maskeyi sımsıkı tutuyor. Öbür eli kanlar içinde, parçalanmış... parmakları yok.\n[[cs:poi.spring.body]]\n\n[[s:gain.exp.1]]",
+  "new": "Köylü giysileri içinde bir oğlan karda ölü yatıyor. Donmuş, neredeyse morarmış; soğuktan öldüğüne hiç şüphe yok. Bir elinde şeytani, boynuzlu bir maskeyi sımsıkı tutuyor. Öbür eli kanlar içinde, parçalanmış… parmakları yok.\n[[cs:poi.spring.body]]\n\n[[s:gain.exp.1]]",
+  "why": "ASCII '...' where the scenario uses the single ellipsis character …."
+ },
+ {
+  "idx": 512,
+  "label": "polish",
+  "category": "comma",
+  "en": "\"This might be one of our lost horses,\" he says uncertainly, \"but that's not our prized Stallion. I'm not sure if it really helps me.\"",
+  "old": "« Bu kayıp atlarımızdan biri olabilir, » diyor emin olamadan, « ama gözümüz gibi baktığımız aygır bu değil. Bunun bana pek yardımı dokunur mu, bilemiyorum... »",
+  "new": "« Bu kayıp atlarımızdan biri olabilir, » diyor emin olamadan, « ama gözümüz gibi baktığımız aygır bu değil. Bunun bana pek yardımı dokunur mu, bilemiyorum… »",
+  "why": "ASCII '...' instead of …, as in the rest of the scenario."
+ },
+ {
+  "idx": 550,
+  "label": "polish",
+  "category": "comma",
+  "en": "The snow is deep, and the Monk is short. After making slow progress for a while, you decide to clear the way for him, at least until you reach a proper path. You're both cold and tired as you reach friendlier terrain, but you succeed!",
+  "old": "Kar derin, Keşiş ise kısa boylu. Bir süre ağır ağır ilerledikten sonra, hiç değilse düzgün bir patikaya varana dek ona yol açmaya karar veriyorsun. Daha elverişli bir araziye vardığınızda ikiniz de soğuktan donmuş, bitap düşmüşsünüz... ama başardın!",
+  "new": "Kar derin, Keşiş ise kısa boylu. Bir süre ağır ağır ilerledikten sonra, hiç değilse düzgün bir patikaya varana dek ona yol açmaya karar veriyorsun. Daha elverişli bir araziye vardığınızda ikiniz de soğuktan donmuş, bitap düşmüşsünüz… ama başardın!",
+  "why": "ASCII '...' instead of …, as in the rest of the scenario."
+ },
+ {
+  "idx": 535,
+  "label": "polish",
+  "category": "comma",
+  "en": "The fat Miller with a badly wounded leg doesn't notice when you take his entire purse! He probably won't survive anyway, so he doesn't need the coins anymore, does he…? Still, your conscience weighs heavy.\n\n[[s:gain.coin.1]]",
+  "old": "Bacağı fena hâlde yaralı şişman Değirmenci, bütün kesesini aşırdığını fark etmiyor bile! Zaten yaşayacağa pek benzemiyor; artık paraya ihtiyacı olmaz... değil mi? Yine de vicdanın sana ağır geliyor.\n\n[[s:gain.coin.1]]",
+  "new": "Bacağı fena hâlde yaralı şişman Değirmenci, bütün kesesini aşırdığını fark etmiyor bile! Zaten yaşayacağa pek benzemiyor; artık paraya ihtiyacı olmaz… değil mi? Yine de vicdanın sana ağır geliyor.\n\n[[s:gain.coin.1]]",
+  "why": "The English has the single ellipsis character …; ASCII '...' used here."
+ }
+]

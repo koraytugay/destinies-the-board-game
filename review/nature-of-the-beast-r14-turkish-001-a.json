@@ -1,0 +1,47 @@
+[
+ {
+  "idx": 345,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Your experience grows. [[i:pip_gain]][[i:pip]].",
+  "old": "« İşte an geldi, » diye düşünüyorsun; bu işi bir kez ve sonsuza dek bitirmeye hazırsın. Karanlık güç çevrende toplanırken her şeyi tam da yapman gerektiği gibi yaptığını hissediyorsun. Çok geçmeden lanet pençesini tümüyle geçirecek.",
+  "new": "« İşte an geldi, » diye düşünüyorsun; bu işi bir kez ve sonsuza dek bitirmeye hazırsın. Karanlık güç çevrende toplanırken her şeyi tam da yapman gerektiği gibi yaptığını hissediyorsun. Çok geçmeden lanet tümüyle kök salacak.",
+  "why": "\"pençesini geçirecek\" has no object and is a broken idiom; EN: the curse will take its final hold."
+ },
+ {
+  "idx": 81,
+  "label": "polish",
+  "category": "comma",
+  "en": "Your experience grows. [[i:pip_gain]][[i:pip]].",
+  "old": "Bütün dikkati sende olduğundan Canavar senin tuzağını görmüyor ve şaşkın bir kükremeyle doğruca içine düşüyor. İşte fırsat!",
+  "new": "Bütün dikkati sende olduğundan, Canavar senin tuzağını görmüyor ve şaşkın bir kükremeyle doğruca içine düşüyor. İşte fırsat!",
+  "why": "Comma after the adverbial clause (rule 22)."
+ },
+ {
+  "idx": 217,
+  "label": "polish",
+  "category": "comma",
+  "en": "Your experience grows. [[i:pip_gain]][[i:pip]].",
+  "old": "Savunmasız bir yaratık tehlikede! Aç bir kurt, göz alıcı güzellikte bir aygırın peşini bırakmıyor. At şimdilik saldırganını uzakta tutmayı başarıyor, ama bitap düştüğü belli ve donmuş tarla ona hiçbir sığınak sunmuyor. Kurdun dikkati bir anlığına sana yönelince senin gelişin ata biraz soluk aldırıyor.",
+  "new": "Savunmasız bir yaratık tehlikede! Aç bir kurt, göz alıcı güzellikte bir aygırın peşini bırakmıyor. At şimdilik saldırganını uzakta tutmayı başarıyor, ama bitap düştüğü belli ve donmuş tarla ona hiçbir sığınak sunmuyor. Kurdun dikkati bir anlığına sana yönelince, senin gelişin ata biraz soluk aldırıyor.",
+  "why": "Comma after the adverbial clause (rule 22)."
+ },
+ {
+  "idx": 171,
+  "label": "polish",
+  "category": "meaning",
+  "en": "Your experience grows. [[i:pip_gain]][[i:pip]].",
+  "old": "Fısıltılar Taş Çemberi'nde yankılanıyor, seçilen kişiyi, bağışladığını yüksek sesle dile getirmeye çağırıyor. Büyüye ve eski ayinlere alışık olmayan kasabalılar ürperiyor. Adam kekeliyor, ama sen onu yatıştırınca kendini toparlıyor.",
+  "new": "Fısıltılar Taş Çemberi'nde yankılanıyor, seçilen kişiyi, bağışlamasını yüksek sesle dile getirmeye çağırıyor. Büyüye ve eski ayinlere alışık olmayan kasabalılar ürperiyor. Adam kekeliyor, ama sen onu yatıştırınca kendini toparlıyor.",
+  "why": "EN: voice his forgiveness (the act of forgiving), not a claim that he has forgiven."
+ },
+ {
+  "idx": 53,
+  "label": "polish",
+  "category": "phrase",
+  "en": "Your experience grows. [[i:pip_gain]][[i:pip]].",
+  "old": "Parıldayan altını görünce herkes coşkuyla bağırıyor; en yiğitçe işlere hazırlar artık.",
+  "new": "Parıldayan altını görünce herkes coşkuyla bağırıyor; büyük yiğitliklere hazırlar artık.",
+  "why": "\"en yiğitçe işlere\" adds a superlative and sounds odd; EN: great feats of valor."
+ }
+]

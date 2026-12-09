@@ -1,0 +1,29 @@
+[
+ {
+  "idx": 1440,
+  "label": "polish",
+  "category": "comma",
+  "en": "You both recoil in pain, and you see disturbingly human fear in the monster's eyes.\nIt takes a few unsteady steps back and then runs, disappearing among the huts. Damnation.\n\"After him!\" cries your mistress \"Before anyone sees!\" You follow.",
+  "old": "İkiniz de acıyla geri sendeliyorsunuz; canavarın gözlerini kaplayan, tüyler ürpertici ölçüde insana ait korkuyu görüyorsun.\nCanavar birkaç adım geriliyor, sonra koşmaya başlayıp kulübelerin arasında gözden kayboluyor. Lanet olsun.\n« Peşinden! » diye bağırıyor Hanımın, « Kimse görmeden! » Peşine düşüyorsun.",
+  "new": "İkiniz de acıyla geri sendeliyorsunuz; canavarın gözlerini kaplayan, tüyler ürpertici ölçüde insana ait korkuyu görüyorsun.\nCanavar birkaç adım geriliyor, sonra koşmaya başlayıp kulübelerin arasında gözden kayboluyor. Lanet olsun.\n« Peşinden! » diye bağırıyor Hanımın. « Kimse görmeden! » Peşine düşüyorsun.",
+  "why": "A comma joins the shout to the next quoted clause with a capital; two separate sentences read cleanly."
+ },
+ {
+  "idx": 1414,
+  "label": "polish",
+  "category": "meaning",
+  "en": "Is the Beast afraid? You feel like you have delayed its attack.",
+  "old": "Canavar korkuyor mu? Saldırısını geciktirmişsin gibi görünüyor.",
+  "new": "Canavar korkuyor mu? Saldırısını geciktirmiş gibi hissediyorsun.",
+  "why": "English: \"You feel like you have delayed its attack\"; \"feel\" was turned into an outside \"görünüyor\"."
+ },
+ {
+  "idx": 1534,
+  "label": "polish",
+  "category": "grammar",
+  "en": "Your body burns with fever. You're covered in cold sweat. You rise back to your feet, leaning against the stone.",
+  "old": "Ateşler içinde yanıyorsun. Soğuk tere batmışsın. Taşa yaslanarak yeniden ayağa kalkıyorsun.",
+  "new": "Ateşler içinde yanıyorsun. Soğuk ter içindesin. Taşa yaslanarak yeniden ayağa kalkıyorsun.",
+  "why": "Evidential -mışsın reads as a discovery/inference; the English states a present condition."
+ }
+]

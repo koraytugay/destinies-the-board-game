@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1306,
+  "label": "mistake",
+  "category": "word",
+  "en": "Knowing you don't have much time, you work quickly. Using branches and snow, you mask a natural pit you found nearby.",
+  "old": "Fazla vaktin olmadığını bildiğinden hızlı çalışıyorsun. Dallarla ve karla, yakında bulduğun doğal bir çukurun üstünü örtüyorsun.",
+  "new": "Fazla vaktin olmadığını bildiğinden hızlı çalışıyorsun. Dallarla ve karla, yakınlarda bulduğun doğal bir çukurun üstünü örtüyorsun.",
+  "why": "'yakında' means 'soon' (reads as 'a pit you will find soon'); English 'nearby' is 'yakınlarda'."
+ }
+]

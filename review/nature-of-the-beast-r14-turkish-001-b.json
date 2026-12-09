@@ -1,0 +1,29 @@
+[
+ {
+  "idx": 217,
+  "label": "polish",
+  "category": "who",
+  "en": "A defenseless creature is in peril! A Stallion of great beauty is being harassed by a hungry wolf. For now, the Horse is able to keep its attacker at bay, but it's clearly exhausted, and the frozen field offers no shelter. Your arrival buys it some time as the wolf's attention turns momentarily to you.",
+  "old": "Savunmasız bir yaratık tehlikede! Aç bir kurt, göz alıcı güzellikte bir aygırın peşini bırakmıyor. At şimdilik saldırganını uzakta tutmayı başarıyor, ama bitap düştüğü belli ve donmuş tarla ona hiçbir sığınak sunmuyor. Kurdun dikkati bir anlığına sana yönelince senin gelişin ata biraz soluk aldırıyor.",
+  "new": "Savunmasız bir yaratık tehlikede! Aç bir kurt, göz alıcı güzellikte bir aygırın peşini bırakmıyor. At şimdilik saldırganını uzakta tutmayı başarıyor, ama bitap düştüğü belli ve donmuş tarla ona hiçbir sığınak sunmuyor. Kurdun dikkati bir anlığına sana yönelince gelişin ata biraz soluk aldırıyor.",
+  "why": "\"senin\" adds stress on who; the wolf's attention turning to you already makes \"gelişin\" yours (rule 12)."
+ },
+ {
+  "idx": 277,
+  "label": "polish",
+  "category": "who",
+  "en": "You take the silver chalice. Who'd find a better use for it than you? And yet, you feel uneasy. Maybe the chalice was long since forgotten, but your conscience still gnaws at you.\n\n[[s:gain.chalice]]\n⟦[tech]Exhaust 1 of your [[i:effort_die]].[/tech]⟧",
+  "old": "Gümüş kadehi alıyorsun. Ondan senden daha iyi kim yararlanabilir ki? Yine de içinde bir huzursuzluk var. Kadeh çoktan unutulmuş olabilir, ama vicdanın seni kemirmeye devam ediyor.\n\n[[s:gain.chalice]]\n[[s:lose.dice.1]]",
+  "new": "Gümüş kadehi alıyorsun. Ondan senden daha iyi kim yararlanabilir ki? Yine de huzursuzsun. Kadeh çoktan unutulmuş olabilir, ama vicdanın seni kemirmeye devam ediyor.\n\n[[s:gain.chalice]]\n[[s:lose.dice.1]]",
+  "why": "\"içinde\" right after the chalice sentence can read as \"inside it\"; English says you feel uneasy."
+ },
+ {
+  "idx": 366,
+  "label": "polish",
+  "category": "word",
+  "en": "Your words of heroism don't go well with your dubious reputation. The men are willing to give you a chance to prove yourself, but you've overestimated their faith in you.",
+  "old": "Kahramanlık dolu sözlerin şüpheli ününle pek bağdaşmıyor. Adamlar kendini kanıtlaman için sana bir şans tanımaya razı, ama sana duydukları güveni gözünde büyütmüşsün.",
+  "new": "Kahramanlık dolu sözlerin şüpheli ününle pek bağdaşmıyor. Adamlar kendini kanıtlaman için sana bir şans tanımaya razı, ama sana duydukları güveni olduğundan büyük sanmışsın.",
+  "why": "\"gözünde büyütmek\" is for troubles made to look bigger; \"overestimated their faith\" is plainly \"olduğundan büyük sanmak\"."
+ }
+]

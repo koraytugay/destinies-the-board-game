@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1543,
+  "label": "polish",
+  "category": "word",
+  "en": "Quiet darkness. A faint smell of herbs and dust. Neither the Mayor nor his wife, the Sorceress, are here. Books and ledgers lie on the table, along with some coins. The walls and the floor are decorated with animal hides.",
+  "old": "Sessiz bir karanlık. Belli belirsiz bir ot ve toz kokusu. Ne Belediye Başkanı ne de karısı Büyücü Kadın burada. Masanın üstünde kitaplar, defterler ve birkaç para duruyor. Duvarlar ve zemin hayvan postlarıyla süslenmiş.",
+  "new": "Sessiz bir karanlık. Belli belirsiz bir ot ve toz kokusu. Ne Belediye Başkanı ne de karısı Büyücü Kadın burada. Masanın üstünde kitaplar, defterler ve birkaç sikke duruyor. Duvarlar ve zemin hayvan postlarıyla süslenmiş.",
+  "why": "'birkaç para' reads oddly for countable coins; 'sikke' names the coins on the table."
+ }
+]

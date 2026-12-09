@@ -1,0 +1,38 @@
+[
+ {
+  "idx": 654,
+  "label": "polish",
+  "category": "who",
+  "en": "\"You've struck a serious blow against those monsters!\" rejoices the Bishop. He orders his attendant to bring your reward.\nSilver shines as they unveil it.\n\n[[s:lose.last-scanned]]\n[[s:gain.censer]]",
+  "old": "« Bu canavarlara ağır bir darbe indirdin! » diye sevinçle bağırıyor Piskopos. Yardımcısına senin ödülünü getirmesini buyuruyor.\nÖrtüyü kaldırdıklarında gümüş ışıl ışıl parlıyor.\n\n[[s:lose.last-scanned]]\n[[s:gain.censer]]",
+  "new": "« Bu canavarlara ağır bir darbe indirdin! » diye sevinçle bağırıyor Piskopos. Yardımcısına ödülünü getirmesini buyuruyor.\nÖrtüyü kaldırdıklarında gümüş ışıl ışıl parlıyor.\n\n[[s:lose.last-scanned]]\n[[s:gain.censer]]",
+  "why": "\"your reward\" has no stress on who in the English; the Bishop's attendant fetching the reward for the player is clear from the screen (rule 12)."
+ },
+ {
+  "idx": 960,
+  "label": "polish",
+  "category": "added",
+  "en": "There are human tracks here, unusual for this place, but you can't discern anything from them. Someone was here recently. What for?\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
+  "old": "Burada insan izleri var; bu yer için hiç alışılmadık bir şey, ama onlardan bir sonuç çıkaramıyorsun. Tek bildiğin, yakın zamanda birinin buraya geldiği. Ama ne için?\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
+  "new": "Burada insan izleri var; bu yer için alışılmadık bir şey, ama onlardan bir sonuç çıkaramıyorsun. Tek bildiğin, yakın zamanda birinin buraya geldiği. Ama ne için?\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
+  "why": "English \"unusual\"; \"hiç\" adds emphasis (rule 2)."
+ },
+ {
+  "idx": 959,
+  "label": "polish",
+  "category": "word",
+  "en": "A life, both innocent and sinful, to be sacrificed. An error. A spell, half-cast. The sacrifice escapes, carrying the horned visage. Something comes from beyond, tearing through the tapestry of fate; the first seal is broken. She runs. A howl pierces the night, snapping you back to consciousness. Was it just another vision, or did you really hear it? You leave in a hurry.\n\n[[s:gain.exp.1]]",
+  "old": "Hem masum hem günahkâr bir can, kurban edilmek üzere. Bir hata. Yarım kalmış bir büyü. Kurban kaçıyor, boynuzlu çehreyi taşıyarak. Öteden bir şey geliyor, kaderin dokumasını yırtarak. İlk mühür kırılıyor. Kadın koşuyor. Bir uluma geceyi delip seni sertçe kendine getiriyor. Bu da başka bir görü müydü, yoksa gerçekten duydun mu? Aceleyle oradan ayrılıyorsun.\n\n[[s:gain.exp.1]]",
+  "new": "Hem masum hem günahkâr bir can, kurban edilmek üzere. Bir hata. Yarım kalmış bir büyü. Kurban kaçıyor, boynuzlu yüzü taşıyarak. Öteden bir şey geliyor, kaderin dokumasını yırtarak. İlk mühür kırılıyor. Kadın koşuyor. Bir uluma geceyi delip seni sertçe kendine getiriyor. Bu da başka bir görü müydü, yoksa gerçekten duydun mu? Aceleyle oradan ayrılıyorsun.\n\n[[s:gain.exp.1]]",
+  "why": "\"çehre\" is bookish (rule 21); \"yüz\" is the everyday word for visage here."
+ },
+ {
+  "idx": 694,
+  "label": "polish",
+  "category": "phrase",
+  "en": "Moving inhumanly quietly, you sneak up on the poor creature guarding a nearby home. [[s:finale.H.Silver.3.ablood]] [[s:finale.H.Silver.3.howl]]",
+  "old": "İnsanüstü bir sessizlikle ilerleyerek, yakındaki bir evi bekleyen zavallı yaratığı gafil avlıyorsun. [[s:finale.H.Silver.3.ablood]] [[s:finale.H.Silver.3.howl]]",
+  "new": "İnsanüstü bir sessizlikle ilerleyerek, yakındaki bir evi koruyan zavallı yaratığı gafil avlıyorsun. [[s:finale.H.Silver.3.ablood]] [[s:finale.H.Silver.3.howl]]",
+  "why": "English \"guarding a nearby home\"; \"evi bekleyen\" can read as waiting for the house."
+ }
+]
