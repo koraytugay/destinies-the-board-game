@@ -81,3 +81,4 @@ Answers:
 Queue: 207 971 1035 1177 1276 959 536 1570
 Answers:
 207 -> option 1: "« İster tırmanmak için ister bağlamak için, yanında bir ip bulunması iyidir. »" (take)
+971 -> option 1: "küçük kardeşleri olan kurtların öcünü" (take)
