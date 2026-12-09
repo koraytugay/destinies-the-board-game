@@ -35,3 +35,9 @@
 #1043: 'çabucak kendine getiriyor' kept; 'şaşırtıcı derecede etkili' is a calque
 #506: 'Canavar mı kaçırdı?' kept; kaçırmak fits a beast carrying off
 #35: 'Kararlılığın yeter.' kept; a No button: your resolve will do (user)
+#465: "karın içinde yatıyor" kept; user judged it fine (full review 3)
+#373: "kasabalıların alayları arasında" kept; user judged it fine (full review 3)
+#601: "Ne o tekinsiz hava ne de ... yardım ediyor" kept; user judged it fine (full review 3)
+#1209: "gülmeye başlıyor" kept; user judged it fine (full review 3)
+#1440: "gözlerini kaplayan" and missing "unsteady" kept; user judged it fine (full review 3)
+#1315: "Canını ... alıyorsun" kept; user judged it fine (full review 3)
