@@ -57,3 +57,4 @@ Also deferred (finale tag inside text): 660
 1252 -> keep "hiç yoktan" (reject)
 660 -> keep "hak ettin" (reject)
 1108 -> option 1: "birçok yarasından" (take)
+1345 -> user wording: "Dumanı içine çekiyor, bir yandan da büyü sözlerini fısıldayarak bir şeyler arıyor." (take)
