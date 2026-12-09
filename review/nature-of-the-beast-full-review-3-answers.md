@@ -33,3 +33,4 @@ Answers:
 480 -> option 1: "Belki başka bir yol deneyebilirsin?" (take)
 509 -> option 1: "Sana yardım edebilirdim," (take)
 646 -> option 1: "ama çok yavaş." (take)
+658 -> option 1: "bir ödül bekleyemezsin herhalde." (take)
