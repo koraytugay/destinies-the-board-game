@@ -54,3 +54,4 @@ Also deferred (finale tag inside text): 660
 1023 -> option 1: "Büyük olasılıkla bunu da kabul eder." (take)
 981 -> option 1: "Bir cadının kocası, bir cadının oğlu;" (take)
 1460 -> keep comma (reject)
+1252 -> keep "hiç yoktan" (reject)
