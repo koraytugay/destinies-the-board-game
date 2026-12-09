@@ -115,3 +115,8 @@ Round 5 result: 9 candidate mistakes, 7 taken. Polish not shown.
 963 -> keep (reject)
 1306 -> keep (reject)
 Round 6 result: 4 candidate mistakes, 0 taken. Polish not shown.
+
+## Round 7 (side-by-side, files review/nature-of-the-beast-r15-pairs-*.json): candidate mistakes
+11 -> keep (reject)
+1167 (ending) -> keep (reject)
+Round 7 result: 2 candidate mistakes, 0 taken. Polish not shown. Rounds 6 and 7: no mistake taken = clean.
