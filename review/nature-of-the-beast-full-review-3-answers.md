@@ -70,3 +70,4 @@ Answers:
 1413 -> keep "birbirinden karanlık" (reject)
 484 -> keep (reject)
 1669 -> option 2: "Kulak ver, kardeşim: büyülerine ve tılsımlarına yön veren iyi kalbindir; hâlâ biraz iyilik yapabilirsin." (take; keep the rest of the line)
+237+238 -> keep "o lanet Canavar" (reject)

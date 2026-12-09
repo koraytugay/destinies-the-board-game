@@ -58,3 +58,5 @@
 #1757: 'bir soluk vererek' kept for 'gasp' (user, full review 3)
 #1413: 'birbirinden karanlık patikalar' kept for 'pitch black paths' (user, full review 3)
 #484: 'atana dek ... almış oluyorsun bile' kept (user, full review 3)
+#237: 'o lanet Canavar'ı' kept for 'unholy Beast' (user, full review 3)
+#238: same as #237
