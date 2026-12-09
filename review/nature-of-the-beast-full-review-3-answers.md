@@ -50,3 +50,4 @@ Also deferred (finale tag inside text): 660
 975 -> keep "diyor" (reject)
 127 -> keep "sokaklar" (reject)
 157 -> keep "bakışlarını" (reject)
+969 -> option 1: "bir katliam yerine dönüyor" (take)
