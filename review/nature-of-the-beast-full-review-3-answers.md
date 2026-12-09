@@ -20,3 +20,4 @@
 (#1177 note: apply as "bağışlama sözleri söylerken kendini buluyor", not the reviewer's "kendini bağışlama sözleri", which can read as forgiving himself.)
 17. #1440 "unsteady" dropped / "gözlerini kaplayan" -> keep as is (reject).
 18. #1522 -> option 1, all three: "öküzler yok", "Omuzlarında fareler oturuyor", drop "muzip" (take). Keep every later sentence; the reviewer's `new` truncated the text, do not copy it.
+19. #1315 (finale line, not a reviewer finding) "Canını" -> keep as is (reject).
