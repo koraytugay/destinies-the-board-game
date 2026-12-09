@@ -60,3 +60,4 @@
 #484: 'atana dek ... almış oluyorsun bile' kept (user, full review 3)
 #237: 'o lanet Canavar'ı' kept for 'unholy Beast' (user, full review 3)
 #238: same as #237
+#636: 'Burada oyalanmamak gerektiğini bilecek kadar akıllısın' and 'ulumasının' kept (user, full review 3)
