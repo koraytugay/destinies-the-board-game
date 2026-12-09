@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1330,
+  "label": "polish",
+  "category": "consistency",
+  "en": "The Plowman shrieks, a piercing inhuman sound, and runs, moving in strange inhuman leaps, quickly disappearing from sight. Where he was, a few rats remain, but they, too, scatter. The grisly trophy he was holding lies in the snow. You shudder as you touch it.",
+  "old": "Sabancı tiz, insanlıkla hiç ilgisi olmayan bir çığlık atıyor, sonra yine hiçbir insani yanı olmayan tuhaf sıçrayışlarla koşmaya başlıyor ve kısa sürede gözden kayboluyor. Durduğu yerde yalnızca birkaç fare kalıyor; onlar da dört bir yana dağılıyor. Elinde tuttuğu o tüyler ürpertici ganimet karın üstüne düşmüş. Ona dokunurken ürperiyorsun.",
+  "new": "Sabancı tiz, insanlıkla hiç ilgisi olmayan bir çığlık atıyor, sonra tuhaf, insana hiç benzemeyen sıçrayışlarla koşmaya başlıyor ve kısa sürede gözden kayboluyor. Durduğu yerde yalnızca birkaç fare kalıyor; onlar da dört bir yana dağılıyor. Elinde tuttuğu o tüyler ürpertici ganimet karın üstüne düşmüş. Ona dokunurken ürperiyorsun.",
+  "why": "Twin of #1070 (same Plowman fleeing, 'strange inhuman leaps'): there worded 'tuhaf, insana hiç benzemeyen sıçrayışlarla'; here a different wording."
+ }
+]

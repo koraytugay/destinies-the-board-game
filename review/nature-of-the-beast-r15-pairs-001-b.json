@@ -1,0 +1,65 @@
+[
+ {
+  "idx": 11,
+  "label": "mistake",
+  "category": "word",
+  "en": "The way to the Standing Stones, steep and treacherous even in the best weather, is difficult to navigate for the uninitiated.",
+  "old": "Dikili Taşlar'a giden yol, en güzel havada bile dik ve tehlikelidir; aşina olmayanlar için bulması zordur.",
+  "new": "Dikili Taşlar'a giden yol, en güzel havada bile dik ve tehlikelidir; aşina olmayanların yolunu bulması zordur.",
+  "why": "'bulması zor' reads as the path is hard to find; the English says it is hard to navigate"
+ },
+ {
+  "idx": 98,
+  "label": "polish",
+  "category": "consistency",
+  "en": "There's no time to waste! Without further delay, your militia sets out and gathers in the town square. A Beastly howl resounds in the distance. The men's faces are pale in the moonlight as they await your command.",
+  "old": "Kaybedecek vakit yok! Senin milislerin hiç oyalanmadan yola koyulup kasaba meydanında toplanıyor. Uzaklarda canavarca bir uluma yankılanıyor. Emrini bekleyen adamların yüzleri ay ışığında bembeyaz...",
+  "new": "Kaybedecek vakit yok! Milisler hiç oyalanmadan yola koyulup kasaba meydanında toplanıyor. Uzaklarda canavarca bir uluma yankılanıyor. Emrini bekleyen adamların yüzleri ay ışığında bembeyaz...",
+  "why": "no one else's militia on this screen; 'senin' only adds stress on who (rule 12)"
+ },
+ {
+  "idx": 4,
+  "label": "polish",
+  "category": "added",
+  "en": "You remember how he was before the curse struck, letting the aimless power search for the shards of his spirit left within the Beast.",
+  "old": "Lanet onu vurmadan önce nasıl biri olduğunu hatırlıyorsun ve başıboş gücü, Canavar'ın içine gömülü ruh kırıntılarını aramaya salıyorsun.",
+  "new": "Lanet onu vurmadan önce nasıl biri olduğunu hatırlıyorsun ve başıboş gücü, Canavar'ın içinde kalmış ruh kırıntılarını aramaya salıyorsun.",
+  "why": "English 'left within the Beast'; 'gömülü' (buried) is added"
+ },
+ {
+  "idx": 53,
+  "label": "polish",
+  "category": "phrase",
+  "en": "All cheer at the sight of the shining gold, ready for great feats of valor.",
+  "old": "Parıldayan altını görünce herkes coşkuyla bağırıyor; en yiğitçe işlere hazırlar artık.",
+  "new": "Parıldayan altını görünce herkes coşkuyla bağırıyor; büyük yiğitlik işlerine hazırlar artık.",
+  "why": "'great feats of valor' has no superlative; 'en yiğitçe' overstates"
+ },
+ {
+  "idx": 165,
+  "label": "polish",
+  "category": "phrase",
+  "en": "As you bow your head, you hear footsteps approaching you. You dare not look. Not until the gentle touch of a human hand assures you that the nightmare is finally over.",
+  "old": "Başını eğdiğinde sana yaklaşan ayak sesleri duyuyorsun. Bakmaya cesaret edemiyorsun. Ta ki bir insan elinin şefkatli dokunuşu, kâbusun nihayet sona erdiğini sana fısıldayana dek.",
+  "new": "Başını eğdiğinde sana yaklaşan ayak sesleri duyuyorsun. Bakmaya cesaret edemiyorsun. Ta ki bir insan elinin şefkatli dokunuşu, kâbusun nihayet sona erdiğini sana güvence verene dek.",
+  "why": "'assures you' became 'whispers to you', which adds an image the English lacks"
+ },
+ {
+  "idx": 308,
+  "label": "polish",
+  "category": "word",
+  "en": "It sings to the cursed body, twisted to a beastly form.",
+  "old": "Hayvani bir biçime bürünmüş lanetli bedene ezgisini söylüyor.",
+  "new": "Hayvani bir biçime eğilip bükülmüş lanetli bedene ezgisini söylüyor.",
+  "why": "'bürünmüş' = took on; the English 'twisted to a beastly form' means warped by the curse"
+ },
+ {
+  "idx": 7,
+  "label": "polish",
+  "category": "dropped",
+  "en": "The Beast, struck with the deadly blade, gives out its last breath. Cheers resound.",
+  "old": "Ölümcül darbeyi alan Canavar son nefesini veriyor. Sevinç çığlıkları yükseliyor.",
+  "new": "Ölümcül bıçakla vurulan Canavar son nefesini veriyor. Sevinç çığlıkları yükseliyor.",
+  "why": "'the deadly blade' dropped; the blade is what kills it in this finale (see #137)"
+ }
+]
