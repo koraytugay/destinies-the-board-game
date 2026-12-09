@@ -9,3 +9,4 @@
 7. #538 "kandan korkmam" -> option 1: "kana yabancı değilim" (take).
 (#1315 same "Canını" pattern, finale line: ask with the endings, last.)
 8. #601 "Ne ... ne de ... yardım ediyor" -> keep as is (reject).
+9. #643 "Canavar ağzı kan içinde başını kaldırıyor" -> option 1: "Canavar, ağzı kan içinde, başını kaldırıyor" (take).
