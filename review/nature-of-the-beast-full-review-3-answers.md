@@ -1,3 +1,4 @@
 # Full review 3: answers to the mistakes (nothing applied yet)
 
 1. #396 "karın içinde" -> option 1: "karların arasında" (take).
+2. #465 "karın içinde yatıyor" -> keep as is (reject).
