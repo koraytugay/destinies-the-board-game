@@ -43,3 +43,4 @@
 #1315: "Canını ... alıyorsun" kept; user judged it fine (full review 3)
 #1170: 'biliyordur' kept; 'will know' can be a guess; user judged it fine (full review 3)
 #344: 'ılık' kept for 'warm to the touch'; consistent with #465 (user, full review 3)
+#1398: 'Demirci bu işlerden anlar.' kept for 'should know'; hint line (user, full review 3)

@@ -38,3 +38,4 @@ Answers:
 963 -> user wording: "Yeter! Kara büyünün seni bütünüyle ele geçirmesi riskini göze alıyormuşsun gibi hissediyorsun!" (take; "Kara büyü" like the rest of the scenario)
 1028 -> option 1: "Bir Doktor'un kasabadan geçiyor olması yaralılar için büyük şans!" (take)
 1112 -> option 1: "Falcı sana bu konuda kesin çok şey anlatabilir!" (take)
+1398 -> keep "anlar" (reject)
