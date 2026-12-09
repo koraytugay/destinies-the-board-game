@@ -83,3 +83,4 @@ Answers:
 207 -> option 1: "« İster tırmanmak için ister bağlamak için, yanında bir ip bulunması iyidir. »" (take)
 971 -> option 1: "küçük kardeşleri olan kurtların öcünü" (take)
 1035 -> option 1: "onları hiçbir şeye ikna edebileceğimi sanmıyorum…" (take)
+1177 (round 3, anlatırken) -> keep (reject)
