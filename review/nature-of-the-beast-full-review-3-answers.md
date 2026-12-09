@@ -21,3 +21,4 @@
 17. #1440 "unsteady" dropped / "gözlerini kaplayan" -> keep as is (reject).
 18. #1522 -> option 1, all three: "öküzler yok", "Omuzlarında fareler oturuyor", drop "muzip" (take). Keep every later sentence; the reviewer's `new` truncated the text, do not copy it.
 19. #1315 (finale line, not a reviewer finding) "Canını" -> keep as is (reject).
+20. #1170 (round 2, back-translation) "biliyordur" -> keep as is (reject).

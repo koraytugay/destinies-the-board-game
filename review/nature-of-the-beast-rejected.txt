@@ -41,3 +41,4 @@
 #1209: "gülmeye başlıyor" kept; user judged it fine (full review 3)
 #1440: "gözlerini kaplayan" and missing "unsteady" kept; user judged it fine (full review 3)
 #1315: "Canını ... alıyorsun" kept; user judged it fine (full review 3)
+#1170: 'biliyordur' kept; 'will know' can be a guess; user judged it fine (full review 3)
