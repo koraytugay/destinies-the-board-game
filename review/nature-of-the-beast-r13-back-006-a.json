@@ -1,0 +1,38 @@
+[
+ {
+  "idx": 526,
+  "label": "polish",
+  "category": "word",
+  "en": "\"Sometimes, one's purpose is just to be a stranger in need!\" he answers cryptically, then smiles and reaches into his bag. \"Would you care for a bite?\" He offers some bread and smoked fish.\n\n[[s:gain.food]]\n[[s:gain.dice.1]]",
+  "old": "« Bazen insanın tek görevi, yardıma muhtaç bir yabancı olmaktır! » diye esrarengiz bir karşılık veriyor, sonra gülümseyip çantasına uzanıyor. « Bir lokma ister misin? » Sana biraz ekmekle tütsülenmiş balık uzatıyor.\n\n[[s:gain.food]]\n[[s:gain.dice.1]]",
+  "new": "« Bazen insanın tek amacı, yardıma muhtaç bir yabancı olmaktır! » diye esrarengiz bir karşılık veriyor, sonra gülümseyip çantasına uzanıyor. « Bir lokma ister misin? » Sana biraz ekmekle tütsülenmiş balık uzatıyor.\n\n[[s:gain.food]]\n[[s:gain.dice.1]]",
+  "why": "Back-translation said \"only duty\", but the English is \"purpose\" (amaç); görev shifts the sense to duty."
+ },
+ {
+  "idx": 553,
+  "label": "polish",
+  "category": "added",
+  "en": "\"That will do it!\" he exclaims. \"How kind of you to pay another man's debt! I wonder what happened to that poor fellow…\" The Innkeeper sighs and looks at the many hunting trophies adorning the walls.",
+  "old": "« Bu kadarı yeterli! » diye haykırıyor. « Başka bir adamın borcunu ödemen ne büyük incelik! Zavallı adamcağıza ne oldu acaba… » Hancı iç çekip duvarları süsleyen sayısız av ganimetine bakıyor.",
+  "new": "« Bu kadarı yeterli! » diye haykırıyor. « Başka bir adamın borcunu ödemen ne büyük incelik! Zavallı adamcağıza ne oldu acaba… » Hancı iç çekip duvarları süsleyen birçok av ganimetine bakıyor.",
+  "why": "Back-translation said \"countless trophies\"; English only says \"many\"."
+ },
+ {
+  "idx": 607,
+  "label": "polish",
+  "category": "added",
+  "en": "\"Our pride and joy!\" he says with a smile. The King and his entourage tell you about many predictions of the Fortuneteller that proved true. They speak of her magic and wisdom, and of various curses she cast or dispelled.\n\n[[s:gain.exp.1]]",
+  "old": "« Gururumuz, gözümüzün nuru! » diyor gülümseyerek. Kral ve yanındakiler sana Falcı'nın doğru çıkan sayısız kehanetini anlatıyor. Büyüsünden, bilgeliğinden, savurduğu ya da bozduğu nice lanetten söz ediyorlar.\n\n[[s:gain.exp.1]]",
+  "new": "« Gururumuz, gözümüzün nuru! » diyor gülümseyerek. Kral ve yanındakiler sana Falcı'nın doğru çıkan birçok kehanetini anlatıyor. Büyüsünden, bilgeliğinden, savurduğu ya da bozduğu nice lanetten söz ediyorlar.\n\n[[s:gain.exp.1]]",
+  "why": "Back-translation said \"countless prophecies\"; English only says \"many\"."
+ },
+ {
+  "idx": 589,
+  "label": "polish",
+  "category": "consistency",
+  "en": "The trail is clear on the fresh snow. You follow, realizing it circles back to the town. Is it still there, or has it already found its way back to the woods? You hear a howl. Close. Is this your moment of glory?",
+  "old": "Taze karda iz apaçık seçiliyor. Peşine düşüyorsun ve izin dönüp kasabaya doğru kıvrıldığını fark ediyorsun. Canavar hâlâ orada mı, yoksa çoktan ormana mı dönmüş? Bir uluma duyuyorsun. Yakından. Şan şeref saatin geldi mi yoksa?",
+  "new": "Taze karda iz apaçık seçiliyor. Peşine düşüyorsun ve izin dönüp kasabaya doğru kıvrıldığını fark ediyorsun. Hâlâ orada mı, yoksa çoktan ormana mı dönmüş? Bir uluma duyuyorsun. Yakından. Şan şeref saatin geldi mi yoksa?",
+  "why": "Back-translation shows \"the Beast\" named; English leaves \"it\" open (rule 7)."
+ }
+]

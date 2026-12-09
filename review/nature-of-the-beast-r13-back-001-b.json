@@ -1,0 +1,29 @@
+[
+ {
+  "idx": 7,
+  "label": "polish",
+  "category": "word",
+  "en": "The Beast, struck with the deadly blade, gives out its last breath. Cheers resound.",
+  "old": "Ölümcül darbeyi alan Canavar son nefesini veriyor. Sevinç çığlıkları yükseliyor.",
+  "new": "Ölümcül bıçakla vurulan Canavar son nefesini veriyor. Sevinç çığlıkları yükseliyor.",
+  "why": "Back-translation reads \"having received the deadly blow\"; the English says blade (the weapon the militiaman was just given), so the Turkish changed bıçak to darbe."
+ },
+ {
+  "idx": 248,
+  "label": "mistake",
+  "category": "who",
+  "en": "\"The Smith's assistant was seen carrying your weapon toward the Dark Woods! Go meet him there!\"",
+  "old": "« Demirci'nin çırağı senin silahını Karanlık Orman'a doğru taşırken görülmüş! Git, onu orada bul! »",
+  "new": "« Demirci'nin çırağı senin silahını Karanlık Orman'a doğru taşırken görülmüş! Git, çırakla orada buluş! »",
+  "why": "Back-translation reads \"Go, find it there!\": onu comes right after \"senin silahını\" and is read as the weapon, not the apprentice. English: meet him."
+ },
+ {
+  "idx": 287,
+  "label": "polish",
+  "category": "meaning",
+  "en": "You worry that if you don't go now, you may be overcome by fear. You leave the Church behind and march through the town, each step straining your will. You can't help but feel that you might be walking to your death. The townsfolk watch in silence.",
+  "old": "Şimdi gitmezsen korkunun sana galip geleceğinden çekiniyorsun. Kilise'yi ardında bırakıp kasabanın içinden yürüyorsun; attığın her adım iradeni biraz daha zorluyor. Ölüme yürüyor olabileceğin düşüncesini aklından atamıyorsun. Kasabalılar sessizce seyrediyor.",
+  "new": "Şimdi gitmezsen korkunun sana galip gelebileceğinden çekiniyorsun. Kilise'yi ardında bırakıp kasabanın içinden yürüyorsun; attığın her adım iradeni biraz daha zorluyor. Ölüme yürüyor olabileceğin düşüncesini aklından atamıyorsun. Kasabalılar sessizce seyrediyor.",
+  "why": "Back-translation reads \"fear will overcome you\"; the English says \"may be overcome\", a possibility, which the Turkish turned into a certainty."
+ }
+]

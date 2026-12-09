@@ -1,0 +1,38 @@
+[
+ {
+  "idx": 526,
+  "label": "mistake",
+  "category": "word",
+  "en": "\"Sometimes, one's purpose is just to be a stranger in need!\" he answers cryptically, then smiles and reaches into his bag. \"Would you care for a bite?\" He offers some bread and smoked fish.\n\n[[s:gain.food]]\n[[s:gain.dice.1]]",
+  "old": "« Bazen insanın tek görevi, yardıma muhtaç bir yabancı olmaktır! » diye esrarengiz bir karşılık veriyor, sonra gülümseyip çantasına uzanıyor. « Bir lokma ister misin? » Sana biraz ekmekle tütsülenmiş balık uzatıyor.\n\n[[s:gain.food]]\n[[s:gain.dice.1]]",
+  "new": "« Bazen insanın tek amacı, yardıma muhtaç bir yabancı olmaktır! » diye esrarengiz bir karşılık veriyor, sonra gülümseyip çantasına uzanıyor. « Bir lokma ister misin? » Sana biraz ekmekle tütsülenmiş balık uzatıyor.\n\n[[s:gain.food]]\n[[s:gain.dice.1]]",
+  "why": "English 'purpose'; the back-translation came back as 'duty' (görev), a word-sense shift."
+ },
+ {
+  "idx": 499,
+  "label": "polish",
+  "category": "word",
+  "en": "Was your question too forward? They refuse to tell you anything. The woman sobs quietly, while the man keeps his eyes fixed on the fireplace.\n\n[[s:gain.exp.1]]\n[[s:lose.intelligence.1]]",
+  "old": "Sorduğun şey fazla mı pervasızdı? Sana hiçbir şey anlatmak istemiyorlar. Çiftçi'nin karısı sessizce hıçkırıyor, Çiftçi ise gözlerini ocağa dikmiş.\n\n[[s:gain.exp.1]]\n[[s:lose.intelligence.1]]",
+  "new": "Sorduğun şey fazla mı ileri gitmişti? Sana hiçbir şey anlatmak istemiyorlar. Çiftçi'nin karısı sessizce hıçkırıyor, Çiftçi ise gözlerini ocağa dikmiş.\n\n[[s:gain.exp.1]]\n[[s:lose.intelligence.1]]",
+  "why": "English 'too forward' (intrusive); back-translation gave 'reckless' (pervasız), which is a different sense (fearless/careless)."
+ },
+ {
+  "idx": 551,
+  "label": "polish",
+  "category": "order",
+  "en": "You move slowly and quietly, staying still when the bird raises its head. Soon, you're close enough to reach it, and you quickly grab it. It doesn't put up a fight.\n\n[[s:gain.crow]]",
+  "old": "Kuş başını kaldırdığında olduğun yerde donup kalarak yavaşça ve sessizce ilerliyorsun. Çok geçmeden uzanıp yakalayabileceğin kadar yaklaşıyorsun ve onu çevik bir hareketle kapıyorsun. Kuş hiç çırpınmıyor.\n\n[[s:gain.crow]]",
+  "new": "Yavaşça ve sessizce ilerliyorsun; kuş başını kaldırdığında olduğun yerde donup kalıyorsun. Çok geçmeden uzanıp yakalayabileceğin kadar yaklaşıyorsun ve onu çevik bir hareketle kapıyorsun. Kuş hiç çırpınmıyor.\n\n[[s:gain.crow]]",
+  "why": "Back-translation read it as freezing and then advancing: the converb chain blurs that you advance, and freeze only when the bird looks up."
+ },
+ {
+  "idx": 557,
+  "label": "polish",
+  "category": "added",
+  "en": "\"Wise!\" he laughs. \"Many threads of destiny are being spun right now, waiting to be entangled. Or woven into a new tapestry? Keep an eye on yours!\"",
+  "old": "« Akıllıca! » diye devam ediyor gülerek. « Şu anda kaderin pek çok ipliği eğiriliyor, birbirine dolanmayı bekliyor. Yoksa yepyeni bir dokumaya mı işlenecekler? Sen kendininkinden gözünü ayırma! »",
+  "new": "« Akıllıca! » diye gülüyor. « Şu anda kaderin pek çok ipliği eğiriliyor, birbirine dolanmayı bekliyor. Yoksa yepyeni bir dokumaya mı işlenecekler? Sen kendininkinden gözünü ayırma! »",
+  "why": "Back-translation shows 'continues laughing'; English only 'he laughs' (devam ediyor is added)."
+ }
+]
