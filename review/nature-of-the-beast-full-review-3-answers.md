@@ -28,3 +28,4 @@ Queue, in order: 102 159 336 344 480 509 646 658 715 963 1028 1112 1398 1473 153
 Answers:
 102 -> option 1: "işlemin kusursuz olmasını" (take)
 159 -> option 1: "Bir yerde hata yapmış olmalısın; korku seni sarıyor!" (take)
+336 -> user wording: "lanetli ruha bir anıyı zorla yerleştiriyor" (take; verb yerleştiriyor, not hatırlatıyor)
