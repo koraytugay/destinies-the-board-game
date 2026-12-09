@@ -48,3 +48,4 @@
 #975: 'Büyücü Kadın diyor' kept (present tense gossip) for 'some called her' (user, full review 3)
 #127: 'sokaklar' kept for 'the street' (user, full review 3)
 #157: 'bakışlarını' kept for 'gaze' (user, full review 3)
+#1460: 'parşömen parçaları, ... tılsımlar' kept (user, full review 3)
