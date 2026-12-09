@@ -55,3 +55,4 @@ Also deferred (finale tag inside text): 660
 981 -> option 1: "Bir cadının kocası, bir cadının oğlu;" (take)
 1460 -> keep comma (reject)
 1252 -> keep "hiç yoktan" (reject)
+660 -> keep "hak ettin" (reject)

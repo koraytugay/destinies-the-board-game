@@ -50,3 +50,4 @@
 #157: 'bakışlarını' kept for 'gaze' (user, full review 3)
 #1460: 'parşömen parçaları, ... tılsımlar' kept (user, full review 3)
 #1252: 'hiç yoktan' kept for 'out of nowhere' (user, full review 3)
+#660: 'hak ettin' kept for 'you deserve' (user, full review 3)
