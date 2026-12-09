@@ -68,3 +68,4 @@ Also deferred (finale tag inside text): 660
 Queue: 1413 484 1669 237+238 636 1053 1344 1039 989
 Answers:
 1413 -> keep "birbirinden karanlık" (reject)
+484 -> keep (reject)
