@@ -1,0 +1,47 @@
+[
+ {
+  "idx": 963,
+  "label": "polish",
+  "category": "meaning",
+  "en": "Enough! You feel like you are risking the dark magic overwhelming you!",
+  "old": "Yeter! Kara büyünün seni yutmak üzere olduğunu hissediyorsun!",
+  "new": "Yeter! Kara büyünün seni ele geçirmesi riskini göze aldığını hissediyorsun!",
+  "why": "Back-translation: 'the dark magic is about to swallow you', a certainty; English says you are risking being overwhelmed."
+ },
+ {
+  "idx": 1028,
+  "label": "polish",
+  "category": "order",
+  "en": "The Town Hall is hastily transformed into a field hospital. The victims are lucky a Doctor was passing through town!",
+  "old": "Belediye Binası alelacele bir sahra hastanesine çevriliyor. Kasabadan bir Doktor geçiyor olması yaralılar için büyük şans!",
+  "new": "Belediye Binası alelacele bir sahra hastanesine çevriliyor. Bir Doktor'un kasabadan geçiyor olması yaralılar için büyük şans!",
+  "why": "Back-translation read 'a Doctor from the town'; the sentence-initial ablative attaches to the Doctor, while English says he was passing through town."
+ },
+ {
+  "idx": 1053,
+  "label": "polish",
+  "category": "added",
+  "en": "Carefully balancing, you stand up on the horse's back. The noose is right above you, and you reach up and grab it. The horse runs off as soon as you pull yourself up, and the Girl laughs. \"See? Crows. Much more reliable.\" It takes some work, but finally, you reach the nest.\n\n[tech]Discard the [[itm:Horse]].[/tech]",
+  "old": "Dengeni korumaya çalışarak atın sırtında ayağa kalkıyorsun. İlmik tam tepende; uzanıp kavrıyorsun. Sen kendini yukarı çekerken at dörtnala uzaklaşıyor, Kız da gülüyor. « Gördün mü? Kargalar. Çok daha güvenilir. » Biraz uğraştırıyor, ama sonunda yuvaya ulaşıyorsun.\n\n[tech][[itm:Horse]] eşyasını at.[/tech]",
+  "new": "Dengeni korumaya çalışarak atın sırtında ayağa kalkıyorsun. İlmik tam tepende; uzanıp kavrıyorsun. Sen kendini yukarı çekerken at koşup gidiyor, Kız da gülüyor. « Gördün mü? Kargalar. Çok daha güvenilir. » Biraz uğraştırıyor, ama sonunda yuvaya ulaşıyorsun.\n\n[tech][[itm:Horse]] eşyasını at.[/tech]",
+  "why": "Back-translation: 'gallops away' (detail added; English only 'runs off')."
+ },
+ {
+  "idx": 1059,
+  "label": "polish",
+  "category": "word",
+  "en": "The Beast has been seen in the woods again. Its bloodcurdling howl echoes in the wilderness.",
+  "old": "Canavar yine ormanda görülmüş. Kanı donduran uluması ıssız kırlarda yankılanıyor.",
+  "new": "Canavar yine ormanda görülmüş. Kanı donduran uluması yabanda yankılanıyor.",
+  "why": "Back-translation: 'deserted fields'; English wilderness (yaban elsewhere, e.g. #667)."
+ },
+ {
+  "idx": 723,
+  "label": "polish",
+  "category": "added",
+  "en": "With calm efficiency that no one, including yourself, would suspect of you, you craft order from the surrounding chaos. Men flank the monster while you, unwilling to put anyone else in such danger, take the central position. As expected, monstrous claws soon cut your skin, despite your best effort to dodge them.",
+  "old": "Etrafı saran kargaşaya, kimsenin, hatta senin bile kendinden beklemeyeceğin bir soğukkanlılık ve ustalıkla çeki düzen veriyorsun. Adamlar canavarı yanlardan kuşatırken sen, kimseyi böyle bir tehlikeye atmak istemediğin için ortaya, tam karşısına geçiyorsun. Beklendiği gibi, ne kadar sakınmaya çalışsan da canavarın pençeleri çok geçmeden etini yırtıyor.",
+  "new": "Etrafı saran kargaşaya, kimsenin, hatta senin bile kendinden beklemeyeceğin bir soğukkanlılık ve ustalıkla çeki düzen veriyorsun. Adamlar canavarı yanlardan kuşatırken sen, kimseyi böyle bir tehlikeye atmak istemediğin için ortaya geçiyorsun. Beklendiği gibi, ne kadar sakınmaya çalışsan da canavarın pençeleri çok geçmeden etini yırtıyor.",
+  "why": "Back-translation: 'right in front of it'; English only says central position."
+ }
+]

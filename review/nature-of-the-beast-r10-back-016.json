@@ -1,0 +1,29 @@
+[
+ {
+  "idx": 1160,
+  "label": "polish",
+  "category": "dropped",
+  "en": "The path inside is open. The house is dark and quiet.",
+  "old": "Yol açıldı. Ev karanlık ve sessiz.",
+  "new": "İçeri giden yol açık. Ev karanlık ve sessiz.",
+  "why": "Back-translation shows 'The path is opened'; English 'The path inside is open' (inside dropped)."
+ },
+ {
+  "idx": 1249,
+  "label": "polish",
+  "category": "dropped",
+  "en": "It comes, bounding through the snow on all fours. This is it. You grasp your weapon tighter as you march to meet it at last… and end this once and for all. [[cs:finale.H.silver.4.desc.mob]]",
+  "old": "Canavar geliyor; dört ayak üstünde karı yararak sıçraya sıçraya geliyor. İşte an geldi. Silahını daha sıkı kavrayıp bu işi sonsuza dek bitirmek için ona doğru yürüyorsun. [[cs:finale.H.silver.4.desc.mob]]",
+  "new": "Canavar geliyor; dört ayak üstünde karı yararak sıçraya sıçraya geliyor. İşte an geldi. Silahını daha sıkı kavrayıp bu işi sonsuza dek bitirmek için nihayet ona doğru yürüyorsun. [[cs:finale.H.silver.4.desc.mob]]",
+  "why": "Back-translation has no 'at last': English 'to meet it at last' dropped."
+ },
+ {
+  "idx": 1170,
+  "label": "mistake",
+  "category": "added",
+  "en": "The Priest will know more than I do.",
+  "old": "Rahip benden daha çok şey biliyordur.",
+  "new": "Rahip benden daha çok şey bilir.",
+  "why": "Back-translation reads 'probably knows'; English 'will know' states it plainly, so -dir adds doubt."
+ }
+]
