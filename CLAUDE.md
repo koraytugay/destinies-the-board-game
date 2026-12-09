@@ -15,7 +15,7 @@ The game has no Turkish, so the Turkish overwrites each text's French value and 
 - **Where are we.** "Where are we with <scenario>": read `targets/<target>/PROGRESS.md` and answer in a few lines: the current step and round, mistakes and polish per round so far, whether it waits for the user, what comes next. The user may stop at any time. "Continue <scenario>" resumes at its first unticked line; plain "continue" resumes the scenario worked on last.
 - **Spoilers:** story lines may be shown, but never endings (`ending.*`); avoid finales where possible.
 - Ask or show **one item at a time**, with the full English and full Turkish.
-- **Quality over usage.** Never drop or shorten a review to save usage; a run takes as many sessions as it needs.
+- **Quality first, waste never.** Don't cut what finds mistakes; cut what doesn't (below: one reviewer per loop chunk, mistakes only in loop rounds, stop at the first clean round). A run takes as many sessions as it needs, and a fresh session per round is fine: all state is in git and PROGRESS.md.
 - A new word choice also updates finished scenarios.
 
 ## Translating a scenario
@@ -35,12 +35,12 @@ After setup, write the steps below as a checklist into `targets/<target>/PROGRES
 8. **Finish.** `lint` clean, `apply` (game running: tell the user to close it), empty `review/` of the target except the rejected list, delete `targets/<target>/PROGRESS.md`, update **Done** above, commit, push. Report: mistakes per round, and whether it ended clean or at a safety stop.
 
 ## Review rounds
-- **Kinds of read:** side-by-side (prompt 1), Turkish only (2), blind back-translation (3). The loop rotates through them: each round a different kind from the round before. Reviewers share blind spots; a new kind of read finds what they all missed.
-- **Reviewers:** Sonnet (its fixes were taken far more often than Opus's or Fable's). Rounds 1–2: one per chunk. Loop rounds: **two independent reviewers** per chunk, in parallel, neither seeing the other's file.
+- **Kinds of read:** side-by-side (prompt 1), Turkish only (2), blind back-translation (3). The loop rotates through them, each round a different kind from the round before, **starting with back-translation** (it found the most mistakes). Reviewers share blind spots; a new kind of read finds what they all missed.
+- **Reviewers:** Sonnet (its fixes were taken far more often than Opus's or Fable's). Rounds 1–2: one per chunk. Loop rounds: **one reviewer** per chunk, **mistakes and questions only** (no polish: it is never shown and costs the most output).
 - **Labels:** each finding is a `mistake` (wrong meaning, wrong person or owner, added or dropped content, grammar, a broken or calqued phrase, anything a reader would stumble on), `polish` (correct and readable, but could be better) or `question` (a doubt only the user can settle). Good polish is applied too, but **only mistakes count**: polish never runs out, mistakes do.
 - **Judge** (Claude, main session): take, edit or reject each finding against TRANSLATOR.md, relabelling where needed. `python3 -I tool.py fix <target> review/<files> --skip <rejected idx>`, then **Every change, before committing** below. Rejected findings go to `review/<target>-rejected.txt` as `#idx: reason`. A `question` in a loop round: settle it yourself unless it touches several lines and no rule decides it; then ask the user.
-- **Record** in PROGRESS.md, counts after judging: `round N: <kind>, M mistakes, P polish`. With two reviewers, also how many lines both found: mostly the same = little left; mostly different = much more left.
-- **Clean:** two loop rounds in a row with no mistake taken. Then stop.
+- **Record** in PROGRESS.md, counts after judging: `round N: <kind>, M mistakes, P polish`. 
+- **Clean:** one loop round with no mistake taken. Then stop.
 - **Hand-off to the user:** when a loop round's findings (all labels, before judging) are **20 or fewer**, stop the loop. Don't judge or apply them: write each into `review/<target>-questions.md` (English, current Turkish, the proposed fix, your verdict), note in PROGRESS.md that they wait for the user, and when the user next asks where the scenario is, ask them one at a time. Apply the answers (check the changes as below), then finish (step 8).
 - **Safety stops:** two rounds in a row without fewer mistakes than the round before them, or 6 loop rounds. Then stop, tell the user the last count, and let them decide whether to go on.
 
