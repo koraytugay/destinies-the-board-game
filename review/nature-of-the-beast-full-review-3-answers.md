@@ -49,3 +49,4 @@ Also deferred (finale tag inside text): 660
 974 -> option 1: "aç bir kurdun saldırısına uğruyor!" (take)
 975 -> keep "diyor" (reject)
 127 -> keep "sokaklar" (reject)
+157 -> keep "bakışlarını" (reject)
