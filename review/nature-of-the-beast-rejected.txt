@@ -63,3 +63,4 @@
 #636: 'Burada oyalanmamak gerektiğini bilecek kadar akıllısın' and 'ulumasının' kept (user, full review 3)
 #989: 'Roman Kampı'nın Ticaret destesi' kept; same stack as #952 (user, full review 3)
 #1177: 'anlatırken Taşlar sözlerini yankılıyor' kept (user, full review 3 round 3)
+#536: 'teklifine bakıp' kept for 'seeing your offering' (user, full review 3 round 3)
