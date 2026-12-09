@@ -141,7 +141,7 @@ One line per English word that always has the same Turkish: `` - `english` → `
   - Devouring Swarm = `Yutan Sürü`; swarm = `sürü`; vermin = `haşarat`.
   - Bride of Blood = `Kanın Gelini`; Bride of Iron = `Demirin Gelini`; *the Brides of Blood and Iron* = `Kan ve Demirin Gelinleri` (menu title). *her sisters* = these two and the One Foretold.
   - Buttons *The Righteous / The Humble / The Wise* (which of the three women the One Foretold was) = `Erdemli / Alçakgönüllü / Bilge`. *righteous* elsewhere = `erdemli` (person) / `adil` (judgement).
-- The souls of the Destined: *the Destined (Ones)* = `Kaderi Yazılanlar`; *Destined Soul* = `Kaderi Yazılan ruh`. Their titles (*Hearts, Voices, Heralds* = `Yürekler, Sesler, Haberciler`):
+- The souls of the Destined: *the Destined (Ones)* = `Kaderi Yazılanlar`; *Destined Soul* = `Kaderi Yazılan ruh`. *wandering spirits / souls* = `başıboş dolaşan ruhlar` (user decision). Their titles (*Hearts, Voices, Heralds* = `Yürekler, Sesler, Haberciler`):
   - Heart of Valor = `Yiğitlik Yüreği` (a nobleman's ghost); Heart of Obedience = `İtaat Yüreği` (a hunter's ghost; *his mistress* = `Hanımı`); Heart of Compassion = `Merhamet Yüreği` (a woman on the fiery shore, `poi.witch`).
   - Voice of the Holy = `Kutsalın Sesi` (a nun); Voice of the Mortal = `Ölümlünün Sesi` (a soldier); Voice of the Ancient = `Kadim Olanın Sesi` (a woodsman).
   - Herald of Hope = `Umudun Habercisi`; Herald of Despair = `Umutsuzluğun Habercisi`; Herald of Resolve = `Kararlılığın Habercisi` (the mail-clad guardian; *the guardian* = `muhafız`). *herald* as a verb = `haber vermek` (*I herald his arrival* = `gelişini haber veriyorum`).
