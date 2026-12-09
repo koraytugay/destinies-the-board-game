@@ -94,3 +94,8 @@ Queue: 908 76
 Answers:
 908 -> option 1, both: "ama ayrıntılar bulanık." and "kesenin belirgin biçimde ağırlaşmış olduğunu" (take)
 76 -> option 1: "Eli boş geliyorsun." (take)
+
+## Round 5 (back-translation, files review/nature-of-the-beast-r13-back-*.json): candidate mistakes, one by one
+Queue: 283 248 526 1055 1391 1479 1540 1467 1539(finale, ask last)
+Answers:
+283 -> option 1: "« Zor zamanlardayız, » diyorsun kendi kendine, içini rahatlatmaya çalışıyorsun ama boşuna." (take)
