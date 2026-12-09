@@ -8,3 +8,4 @@ Claude rejects (show the user? no, judged): #293 #606 #1026 #1742 #1667 #1176 #1
 - #651: take
 - #1546: take, as "kederli bir uluma daha" (natural order)
 - #971: user wording for the first sentence: Piskopos'un çabaları, son derece acımasız bir biçimde, yanlış yönlendirilmiş olduklarını ortaya koyuyor. (apostrophe kept as in the rest of the scenario)
+- #982: take
