@@ -41,3 +41,4 @@ Answers:
 1398 -> keep "anlar" (reject)
 1473 -> keep "hayırlı" (reject)
 1533 -> option 2: "Özgür bırakılmış bir yaşam armağanı. Masum." (take)
+1569 -> user wording: "Son mührü, adanmışlıkla kır." (take; comma after mührü. Check the paired button #1571 "Son mührü sevinçle kır." for the same comma pattern.)
