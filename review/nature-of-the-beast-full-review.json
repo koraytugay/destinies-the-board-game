@@ -1,0 +1,302 @@
+[
+ {
+  "idx": 588,
+  "key": "Action.DisplayText.Text_191",
+  "label": "mistake",
+  "category": "comma",
+  "en": "\"Here it is!\" she laughs, \"and it seems to like you! But I would very much like to have it back.\"",
+  "old": "« İşte burada! » diyor gülerek, « Hem seni sevmiş gibi! Ama onu gerçekten geri almak istiyorum. »",
+  "new": "« İşte burada! » diyor gülerek, « hem seni sevmiş gibi! Ama onu gerçekten geri almak istiyorum. »",
+  "why": "Quote continues after a comma and a speech tag; Hem must be lowercase (the English 'and' is lowercase; other lines in this scenario continue lowercase)."
+ },
+ {
+  "idx": 560,
+  "key": "Action.DisplayText.Text_219",
+  "label": "polish",
+  "category": "comma",
+  "en": "\"Maybe it's for the best,\" he sighs. \"Destiny doesn't care whether you believe in it.\"",
+  "old": "« Belki de böylesi daha iyidir! » diye iç çekiyor. « Kader, ona inanıp inanmamana aldırmaz. »",
+  "new": "« Belki de böylesi daha iyidir, » diye iç çekiyor. « Kader, ona inanıp inanmamana aldırmaz. »",
+  "why": "English has a comma and a sigh; the exclamation mark makes the sigh read as a shout."
+ },
+ {
+  "idx": 293,
+  "key": "finale.N.Silver.3.known",
+  "label": "mistake",
+  "category": "added",
+  "en": "You make your presence known. The Beast wants to strike again? Here you are, waiting!\nBehind you, curious villagers gather, whispering of both courage and insanity.",
+  "old": "Burada olduğunu herkese duyuruyorsun. Canavar yeniden mi saldırmak istiyor? İşte buradasın, onu bekliyorsun!\nArkanda meraklı kasabalılar toplanıyor; fısıltılarında hem cesaretten hem delilikten söz ediliyor.",
+  "new": "Burada olduğunu duyuruyorsun. Canavar yeniden mi saldırmak istiyor? İşte buradasın, onu bekliyorsun!\nArkanda meraklı kasabalılar toplanıyor; fısıltılarında hem cesaretten hem delilikten söz ediliyor.",
+  "why": "EN 'You make your presence known' has no 'to everyone'; the next sentence addresses the Beast, so 'herkese' adds an audience."
+ },
+ {
+  "idx": 606,
+  "key": "Action.DisplayText.Text_250",
+  "label": "polish",
+  "category": "word",
+  "en": "You spill just enough of it. You can't afford to weaken yourself in this crucial moment.\n[[s:finale.N.Silver.3.blood]]\n[[s:finale.N.Silver.3.sighting]]",
+  "old": "Ancak gerektiği kadarını akıtıyorsun. Böylesine kritik bir anda kendini zayıf düşürmeyi göze alamazsın.\n[[s:finale.N.Silver.3.blood]]\n[[s:finale.N.Silver.3.sighting]]",
+  "new": "Tam gerektiği kadarını akıtıyorsun. Böylesine kritik bir anda kendini zayıf düşürmeyi göze alamazsın.\n[[s:finale.N.Silver.3.blood]]\n[[s:finale.N.Silver.3.sighting]]",
+  "why": "Opening 'Ancak' reads as 'however/only' and can hide the sense 'just enough'."
+ },
+ {
+  "idx": 651,
+  "key": "Action.DisplayText.Text_271",
+  "label": "polish",
+  "category": "consistency",
+  "en": "[[s:finale.N.Silver.6.pity]]\nCheers resound, breaking your moment of reflection. You try to object, but the growing enthusiastic crowd sweeps you away. A hero, they call you. Maybe you truly are.",
+  "old": "[[s:finale.N.Silver.6.pity]]\nSevinç çığlıkları yankılanıp düşüncelerini bölüyor. İtiraz etmeye çalışıyorsun, ama giderek coşan kalabalık seni sürükleyip götürüyor. Sana kahramanımız diyorlar. Kim bilir, belki de gerçekten öylesin.",
+  "new": "[[s:finale.N.Silver.6.pity]]\nSevinç çığlıkları yankılanıp düşüncelerini bölüyor. İtiraz etmeye çalışıyorsun, ama giderek coşan kalabalık seni sürükleyip götürüyor. Sana kahraman diyorlar. Kim bilir, belki de gerçekten öylesin.",
+  "why": "EN 'A hero, they call you'; 'kahramanımız' adds 'our'; twin line #660 says 'Sana kahraman diyorlar'."
+ },
+ {
+  "idx": 1546,
+  "key": "finale.N.Recruit.4.beast.trap",
+  "label": "mistake",
+  "category": "meaning",
+  "en": "Its limbs become entangled, and it falls flat on its face, bellowing in rage. Before it regains its footing, the militiamen are upon it, hacking at its flesh with swords and axes, stabbing with knives and spears… When you get close, it's already heavily wounded. It lets out one more mournful howl that sends the men reeling back, but you can clearly see its time is coming to an end. It tries to run, staggering back into darkness, breaking its bonds… You will find it soon enough.",
+  "old": "Canavar'ın bacakları dolaşıyor ve öfkeyle kükreyerek yüzüstü yere kapaklanıyor. Daha ayağa kalkamadan milisler üstüne çullanıyor; kılıçlarla, baltalarla etini doğrayıp bıçaklarla, mızraklarla deşiyorlar… Sen yaklaştığında Canavar çoktan ağır yaralanmış. Milisleri geri sendeleten son bir kederli uluma koparıyor, ama sonunun yaklaştığını açıkça görüyorsun. Bağlarını kırıp yalpalayarak karanlığa geri kaçmaya çalışıyor… Onu çok geçmeden bulacaksın.",
+  "new": "Canavar'ın bacakları dolaşıyor ve öfkeyle kükreyerek yüzüstü yere kapaklanıyor. Daha ayağa kalkamadan milisler üstüne çullanıyor; kılıçlarla, baltalarla etini doğrayıp bıçaklarla, mızraklarla deşiyorlar… Sen yaklaştığında Canavar çoktan ağır yaralanmış. Milisleri geri sendeleten bir kederli uluma daha koparıyor, ama sonunun yaklaştığını açıkça görüyorsun. Bağlarını kırıp yalpalayarak karanlığa geri kaçmaya çalışıyor… Onu çok geçmeden bulacaksın.",
+  "why": "EN 'one more mournful howl' (not 'a last one'); 'son bir' says final howl, yet the Beast then runs and is still alive."
+ },
+ {
+  "idx": 285,
+  "key": "lose.coin.1",
+  "label": "mistake",
+  "category": "phrase",
+  "en": "[tech]Lose 1 [[i:coin]].[/tech]\n[info]If you don't have any, nothing happens.[/info]",
+  "old": "[tech]Kaybet: 1 [[i:coin]].[/tech]\n[info]Hiç yoksa bir şey olmaz.[/info]",
+  "new": "[tech]Kaybet: 1 [[i:coin]].[/tech]\n[info]Hiç paran yoksa bir şey olmaz.[/info]",
+  "why": "'Hiç yoksa' is also the idiom 'at least / if nothing else'; the reader can stumble. 'Hiç paran yoksa' is unambiguous (EN: 'If you don't have any')."
+ },
+ {
+  "idx": 971,
+  "key": "Action.DisplayText.Text_632",
+  "label": "polish",
+  "category": "meaning",
+  "en": "The Bishop's efforts prove misguided in a most cruel way. The Beast, unimpeded by the sacred ground, enters the Church and chooses the Bishop as its next victim. There's not much left of the poor man after it is done. Is this vengeance for its lesser brethren, or just a horrible coincidence? A wave of terror floods the town, as even the Church proves to offer no sanctuary.",
+  "old": "Piskopos'un çabaları boşa çıkıyor... hem de en acımasız biçimde. Kutsal topraklara aldırmayan Canavar Kilise'ye giriyor ve bir sonraki kurbanı olarak Piskopos'u seçiyor. İşi bittiğinde zavallı adamdan geriye pek bir şey kalmıyor. Canavar, küçük kardeşleri kurtların öcünü mü alıyor, yoksa bu korkunç bir tesadüf mü? Kasabayı bir dehşet dalgası kaplıyor; çünkü artık Kilise bile sığınak değil.",
+  "new": "Piskopos'un çabalarının yanlış olduğu en acımasız biçimde ortaya çıkıyor. Kutsal topraklara aldırmayan Canavar Kilise'ye giriyor ve bir sonraki kurbanı olarak Piskopos'u seçiyor. İşi bittiğinde zavallı adamdan geriye pek bir şey kalmıyor. Canavar, küçük kardeşleri kurtların öcünü mü alıyor, yoksa bu korkunç bir tesadüf mü? Kasabayı bir dehşet dalgası kaplıyor; çünkü artık Kilise bile sığınak değil.",
+  "why": "EN 'efforts prove misguided' (turn out to be wrong); 'boşa çıkıyor' = come to nothing, a different claim."
+ },
+ {
+  "idx": 982,
+  "key": "Action.DisplayText.Text_629",
+  "label": "polish",
+  "category": "word",
+  "en": "Drawn by rumors of the monster, the Bishop himself arrives in town. He takes up residence in the Church, and it's said that he offers a reward to anyone who slays the wolves threatening the faithful. He believes them to be in league with the Beast.",
+  "old": "Canavar söylentilerinin peşinden Piskopos bizzat kasabaya geliyor. Kilise'ye yerleşiyor; dediklerine göre müminleri tehdit eden kurtları öldürene ödül verecekmiş. Kurtların Canavar'la iş birliği içinde olduğuna inanıyor.",
+  "new": "Canavar söylentilerinin peşinden Piskopos bizzat kasabaya geliyor. Kilise'ye yerleşiyor; dediklerine göre inananları tehdit eden kurtları öldürene ödül verecekmiş. Kurtların Canavar'la iş birliği içinde olduğuna inanıyor.",
+  "why": "'mümin' first means a Muslim believer; here Christian faithful ('inananlar' as in the Bishop's other lines)."
+ },
+ {
+  "idx": 1026,
+  "key": "Action.DisplayText.Text_657",
+  "label": "polish",
+  "category": "meaning",
+  "en": "The Plowman laughs. \"There's fight in you! I like that, so I'll leave you be. But if you want to be rid of me, mind this: it's not yet my time! You cannot kill me in any way that matters!\"\n\n[[s:lose.dice.1]]",
+  "old": "Sabancı gülüyor. « Sende savaşçı ruhu var! Hoşuma gitti, o yüzden seni rahat bırakacağım. Ama benden kurtulmak istiyorsan şunu aklından çıkarma: Daha vaktim gelmedi! Beni öldürsen bile hiçbir şey değişmez! »\n\n[[s:lose.dice.1]]",
+  "new": "Sabancı gülüyor. « Sende savaşçı ruhu var! Hoşuma gitti, o yüzden seni rahat bırakacağım. Ama benden kurtulmak istiyorsan şunu aklından çıkarma: Daha vaktim gelmedi! Beni gerçek anlamda öldüremezsin! »\n\n[[s:lose.dice.1]]",
+  "why": "EN states a fact ('You cannot kill me in any way that matters'); 'öldürsen bile' is a concessive hypothetical."
+ },
+ {
+  "idx": 1084,
+  "key": "Action.DisplayText.Text_686",
+  "label": "polish",
+  "category": "word",
+  "en": "You run as fast as you can, but the wolves are faster. A short and desperate fight ensues, but luckily, the carrion still strewn around the crashed cart makes for an easier meal. The pack abandons the chase, leaving you utterly exhausted.\n\n[[s:lose.dice.all]]",
+  "old": "Var gücünle koşuyorsun, ama kurtlar senden hızlı. Kısa ve umutsuz bir boğuşma başlıyor; neyse ki devrilmiş arabanın çevresine saçılmış leşler daha kolay bir av. Sürü kovalamayı kesiyor ve seni bitap düşmüş hâlde geride bırakıyor.\n\n[[s:lose.dice.all]]",
+  "new": "Var gücünle koşuyorsun, ama kurtlar senden hızlı. Kısa ve umutsuz bir boğuşma başlıyor; neyse ki devrilmiş arabanın çevresine saçılmış leşler daha kolay bir lokma. Sürü kovalamayı kesiyor ve seni bitap düşmüş hâlde geride bırakıyor.\n\n[[s:lose.dice.all]]",
+  "why": "EN 'an easier meal'; 'av' means prey that is hunted, which carrion is not."
+ },
+ {
+  "idx": 1098,
+  "key": "Action.DisplayText.Text_699",
+  "label": "polish",
+  "category": "word",
+  "en": "It's hard to work under the Doctor's judgemental gaze. The remedy you prepare might not meet his exacting standards. \"I see some potential in it,\" he says. \"Maybe you should try again.\"\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "old": "Doktor'un eleştirel bakışları altında çalışmak zor. Hazırladığın ilaç onun titiz ölçütlerini karşılamayabilir. « Bunda bir cevher görüyorum, » diyor. « Belki bir daha denemelisin. »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "new": "Doktor'un eleştirel bakışları altında çalışmak zor. Hazırladığın ilaç onun titiz ölçütlerini karşılamayabilir. « Bunda biraz umut görüyorum, » diyor. « Belki bir daha denemelisin. »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "why": "EN 'some potential'; 'bir cevher' (a gem) is far stronger praise."
+ },
+ {
+  "idx": 1048,
+  "key": "Action.DisplayText.Text_722",
+  "label": "polish",
+  "category": "added",
+  "en": "The Bishop himself performs the blessing, and as he prays, you could swear the tip of your spear glows. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]",
+  "old": "Kutsama duasını Piskopos bizzat okuyor; o dua ederken senin mızrağının ucunun ışıldamaya başladığına yemin edebilirsin. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]",
+  "new": "Kutsama duasını Piskopos bizzat okuyor; o dua ederken senin mızrağının ucunun ışıldadığına yemin edebilirsin. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]",
+  "why": "EN 'the tip of your spear glows' (no 'starts to'); 'başladığına' adds an onset."
+ },
+ {
+  "idx": 1250,
+  "key": "Action.SetPoIDialogDescription.Description_21",
+  "label": "polish",
+  "category": "added",
+  "en": "They're not the hardened warriors you'd like to have by your side in a moment like this. Yes, they volunteered to follow, but now some are hesitating. Some whisper of the death that awaits you all. You must do something to encourage them!",
+  "old": "Böyle bir anda yanında olmasını isteyeceğin savaşta pişmiş savaşçılar değil bunlar. Seni izlemeye razı oldular, evet, ama şimdi bazıları tereddüt ediyor. Hatta hepinizi ölümün beklediğini fısıldayanlar bile var. Onları yüreklendirmek için bir şeyler yapmalısın!",
+  "new": "Böyle bir anda yanında olmasını isteyeceğin savaşta pişmiş savaşçılar değil bunlar. Seni izlemeye razı oldular, evet, ama şimdi bazıları tereddüt ediyor. Bazıları hepinizi ölümün beklediğini fısıldıyor. Onları yüreklendirmek için bir şeyler yapmalısın!",
+  "why": "EN 'Some whisper of the death...' is a parallel 'some'; 'Hatta ... bile' adds an escalation the English lacks."
+ },
+ {
+  "idx": 408,
+  "key": "poi.ruins.chalice",
+  "label": "polish",
+  "category": "story",
+  "en": "There's a chalice inside, its surface shining as only silver can. How long has it been here, forgotten by all?",
+  "old": "İçinde, yüzeyi ancak gümüşün parlayabileceği gibi parlayan bir kadeh var. Kaç zamandır burada, herkesçe unutulmuş hâlde duruyordu acaba?",
+  "new": "İçinde, yüzeyi ancak gümüşün parlayabileceği gibi parlayan bir kadeh var. Kaç zamandır burada, herkesçe unutulmuş hâlde duruyor acaba?",
+  "why": "EN present perfect 'How long has it been here'; the past 'duruyordu' slips tense against the present-tense scene."
+ },
+ {
+  "idx": 350,
+  "key": "MapTile.UnexploredDescription_4",
+  "label": "polish",
+  "category": "consistency",
+  "en": "The noble Manor lies that way.",
+  "old": "Soylu konak bu tarafta.",
+  "new": "Soylu Konak bu tarafta.",
+  "why": "Konak is the place name (Konak'ın, Konak'a elsewhere, incl. 'soylu Konak'ın' in #969); lowercase here is inconsistent."
+ },
+ {
+  "idx": 347,
+  "key": "MapTile.UnexploredDescription_1",
+  "label": "polish",
+  "category": "consistency",
+  "en": "The ruins of the old Abbey lie in this direction.",
+  "old": "Eski manastırın yıkıntıları bu yönde.",
+  "new": "Eski Manastır'ın yıkıntıları bu yönde.",
+  "why": "Abbey as place name is Manastır (Manastır'dan, Manastır'ın elsewhere; PoI Yıkık Manastır); lowercase here is inconsistent."
+ },
+ {
+  "idx": 1742,
+  "key": "Dialog.Text_74",
+  "label": "polish",
+  "category": "story",
+  "en": "Long have you waited to do this…",
+  "old": "Bunu yapmak için uzun zamandır bekliyordun…",
+  "new": "Bunu yapmak için uzun zamandır bekliyorsun…",
+  "why": "EN 'Long have you waited' (present perfect); 'bekliyordun' is a past tense in a present-tense button."
+ },
+ {
+  "idx": 1517,
+  "key": "PoI.DialogDescription_30",
+  "label": "polish",
+  "category": "phrase",
+  "en": "Some say Crossroads are places of arcane power, where dark deals are made. In times like these, in the shadow of the Hanging Tree, you're inclined to agree.\n[[cs:poi.crossroads.dog]]\n[[cs:poi.crossroads.priest]]\n\n[[cs:event.priest.dilemma.crossroads]]",
+  "old": "Kimileri Yol Ayrımı'nın, kara pazarlıkların yapıldığı gizemli bir güç yeri olduğunu söyler. Böyle zamanlarda, Asılmış Adam'ın Ağacı'nın gölgesinde, sen de onlara hak vermeye meyillisin.\n[[cs:poi.crossroads.dog]]\n[[cs:poi.crossroads.priest]]\n\n[[cs:event.priest.dilemma.crossroads]]",
+  "new": "Kimileri Yol Ayrımı'nın, karanlık anlaşmaların yapıldığı gizemli bir güç yeri olduğunu söyler. Böyle zamanlarda, Asılmış Adam'ın Ağacı'nın gölgesinde, sen de onlara hak vermeye meyillisin.\n[[cs:poi.crossroads.dog]]\n[[cs:poi.crossroads.priest]]\n\n[[cs:event.priest.dilemma.crossroads]]",
+  "why": "'kara pazarlık' is not a set phrase for dark deals (it reads like black-market bargaining); EN 'dark deals'."
+ },
+ {
+  "idx": 1239,
+  "key": "ending.H.win",
+  "label": "mistake",
+  "category": "meaning",
+  "en": "The Beast was no more. The townsfolk never learned its final fate, for the Huntsman was discreet and never spoke a word about those strange events. Some suspected his role in ridding the town of the monster, for how else would he deserve the praise he received from the Mayor's wife, miraculously returned?\nThe Mayor himself was never seen again, but he was soon forgotten. One more victim of the Beast. His widow governed in his stead and proved herself effective and just. Under the Huntsman's watchful eye, men's distrust for her faded, despite the rumors of the sorceries she practiced.",
+  "old": "Canavar artık yoktu. Kasabalılar onun sonunu hiçbir zaman öğrenemedi; çünkü Avcı ağzı sıkı bir adamdı ve o tuhaf olaylar hakkında tek kelime etmedi. Bazıları canavardan kurtulmalarında onun da parmağı olduğuna inanıyordu; yoksa Belediye Başkanı'nın mucize eseri geri dönen karısı onu neden böyle göklere çıkarırdı?\nBelediye Başkanı'na gelince, bir daha hiç görülmedi ve çok geçmeden unutuldu. Canavar'ın kurbanlarından biri daha. Onun yerine kasabayı dul karısı yönetti ve hem becerikli hem adil olduğunu kanıtladı. Avcı'nın tetikte bakışları altında, kadının büyücülükle uğraştığına dair söylentilere rağmen insanların ona duyduğu güvensizlik yavaş yavaş silindi.",
+  "new": "Canavar artık yoktu. Kasabalılar onun sonunu hiçbir zaman öğrenemedi; çünkü Avcı ağzı sıkı bir adamdı ve o tuhaf olaylar hakkında tek kelime etmedi. Bazıları canavardan kurtulmalarında onun da parmağı olduğundan şüpheleniyordu; yoksa Belediye Başkanı'nın mucize eseri geri dönen karısı onu neden böyle göklere çıkarırdı?\nBelediye Başkanı'na gelince, bir daha hiç görülmedi ve çok geçmeden unutuldu. Canavar'ın kurbanlarından biri daha. Onun yerine kasabayı dul karısı yönetti ve hem becerikli hem adil olduğunu kanıtladı. Avcı'nın tetikte bakışları altında, kadının büyücülükle uğraştığına dair söylentilere rağmen insanların ona duyduğu güvensizlik yavaş yavaş silindi.",
+  "why": "EN 'Some suspected his role'; 'inanıyordu' (believed) states it as their belief, losing the suspicion."
+ },
+ {
+  "idx": 373,
+  "key": "ending.N.fail",
+  "label": "polish",
+  "category": "dropped",
+  "en": "The Noble, having lost his one chance of earning glory, left in shame, mocked by the villagers. It's said that he soon perished in some other misguided heroic endeavor.",
+  "old": "Şan şeref kazanma fırsatını yitiren Asil, kasabalıların alayları arasında utanç içinde çekip gitti. Söylenene göre çok geçmeden yine akılsızca giriştiği başka bir kahramanlık sevdasında can verdi.",
+  "new": "Şan şeref kazanma tek fırsatını yitiren Asil, kasabalıların alayları arasında utanç içinde çekip gitti. Söylenene göre çok geçmeden yine akılsızca giriştiği başka bir kahramanlık sevdasında can verdi.",
+  "why": "EN 'his one chance of earning glory' (only chance); 'tek' is dropped."
+ },
+ {
+  "idx": 1667,
+  "key": "finale.H.Ritual.5.again",
+  "label": "polish",
+  "category": "added",
+  "en": "You're now dabbling in things you have previously only barely witnessed. You know any error can put your own soul in peril. A pause. A deep breath. Another try.",
+  "old": "Daha önce ancak uzaktan tanık olduğun işlere bulaşıyorsun artık. En küçük bir hatanın kendi ruhunu tehlikeye atabileceğini biliyorsun. Bir duraklama. Derin bir nefes. Bir deneme daha.",
+  "new": "Daha önce yalnızca zar zor tanık olduğun işlere bulaşıyorsun artık. En küçük bir hatanın kendi ruhunu tehlikeye atabileceğini biliyorsun. Bir duraklama. Derin bir nefes. Bir deneme daha.",
+  "why": "EN 'only barely witnessed'; 'ancak uzaktan' invents a distance the English lacks."
+ },
+ {
+  "idx": 1167,
+  "key": "ending.N.win",
+  "label": "polish",
+  "category": "word",
+  "en": "People rejoiced as their hero, bloodied but triumphant, stood over the fallen Beast. Finally, he gained the admiration he craved! As the bravest of the villagers marveled at the monster's carcass, gasps of disbelief resounded! The Beast's form, no longer held by the curse that shaped it, shifted and transformed, revealing the maimed but recognizable face of the Mayor himself! No one knew what curse befell him, but they were sure of two things: his wife, the Sorceress, was to blame, and surely, the Noble was a hero, worthy of presiding over the land.\nShe was soon found, hiding in the Dark Woods, and exiled in shame. He reigned for long years, a just and brave man, beloved by his subjects.",
+  "old": "Kahramanları kanlar içinde ama zafer kazanmış bir hâlde devrilmiş Canavar'ın başında dururken halk coşkuyla bayram etti. Asil nihayet o çok özlediği hayranlığı kazanmıştı! Kasabalıların en yiğitleri canavarın leşine hayretle bakarken bir anda şaşkın çığlıklar yükseldi! Canavar'a biçim veren lanet çözülünce bedeni kıpırdayıp dönüştü ve parçalanmış ama yine de tanınabilir bir yüz ortaya çıktı: Belediye Başkanı'nın ta kendisi! Lanetin aslını kimse tam olarak bilmiyordu, ama iki şeyden emindiler: suçlu, karısı Büyücü Kadın'dı; ve Asil, kuşkusuz bu toprakları yönetmeye layık bir kahramandı.\nKadın çok geçmeden Karanlık Orman'da saklanırken bulundu ve rezil edilerek sürgüne gönderildi. Asil ise uzun yıllar boyunca, adaletine ve yiğitliğine hayran halkının sevgisi içinde hüküm sürdü.",
+  "new": "Kahramanları kanlar içinde ama zafer kazanmış bir hâlde devrilmiş Canavar'ın başında dururken halk coşkuyla bayram etti. Asil nihayet o çok özlediği hayranlığı kazanmıştı! Kasabalıların en yiğitleri canavarın leşine hayretle bakarken bir anda şaşkın çığlıklar yükseldi! Canavar'a biçim veren lanet çözülünce bedeni kıpırdayıp dönüştü ve sakatlanmış ama yine de tanınabilir bir yüz ortaya çıktı: Belediye Başkanı'nın ta kendisi! Lanetin aslını kimse tam olarak bilmiyordu, ama iki şeyden emindiler: suçlu, karısı Büyücü Kadın'dı; ve Asil, kuşkusuz bu toprakları yönetmeye layık bir kahramandı.\nKadın çok geçmeden Karanlık Orman'da saklanırken bulundu ve rezil edilerek sürgüne gönderildi. Asil ise uzun yıllar boyunca, adaletine ve yiğitliğine hayran halkının sevgisi içinde hüküm sürdü.",
+  "why": "EN 'maimed'; 'parçalanmış' means torn to pieces, which does not fit a face that is still recognizable."
+ },
+ {
+  "idx": 1176,
+  "key": "finale.W.Ritual.6.together",
+  "label": "polish",
+  "category": "phrase",
+  "en": "Together, you descend back to the town awaiting its Mayor. And what a tale he has to tell!",
+  "old": "Birlikte, Belediye Başkanı'nı bekleyen kasabaya iniyorsunuz. Hem anlatacak öyle bir hikâyesi var ki!",
+  "new": "Birlikte, Belediye Başkanı'nı bekleyen kasabaya iniyorsunuz. Anlatacak öyle bir hikâyesi var ki!",
+  "why": "Opening 'Hem' reads as 'moreover/also' and misleads; EN 'And what a tale he has to tell!' is a plain exclamation."
+ },
+ {
+  "idx": 304,
+  "key": "finale.W.recruit.1.ritual",
+  "label": "polish",
+  "category": "consistency",
+  "en": "The ritual can commence.",
+  "old": "Ayin başlayabilir.",
+  "new": "Ritüel başlayabilir.",
+  "why": "EN 'ritual' is rendered 'ritüel' in the same finale (Ritüel doruğuna ulaştı, ritüel tamamlanacak); 'Ayin' here names the same thing differently."
+ },
+ {
+  "idx": 1358,
+  "key": "finale.W.recruit.3.win",
+  "label": "polish",
+  "category": "word",
+  "en": "Again, the Stones whisper the words that must be said, as if the dead gods themselves are present at your gathering. The air grows warmer despite the winter's chill, and the moon bathes the scene in silver light.",
+  "old": "Taşlar, söylenmesi gereken sözleri bir kez daha fısıldıyor; sanki ölü tanrıların kendileri de toplantınızda hazır bulunuyor. Kışın soğuğuna rağmen hava ılıyor ve ay, sahneyi gümüşi bir ışıkla yıkıyor.",
+  "new": "Taşlar, söylenmesi gereken sözleri bir kez daha fısıldıyor; sanki ölü tanrıların kendileri de aranızda hazır bulunuyor. Kışın soğuğuna rağmen hava ılıyor ve ay, sahneyi gümüşi bir ışıkla yıkıyor.",
+  "why": "'toplantı' is a business meeting; EN 'your gathering' is a ritual gathering."
+ },
+ {
+  "idx": 1495,
+  "key": "finale.W.recruit.4.calm",
+  "label": "polish",
+  "category": "comma",
+  "en": "Despite the rising fear and rumbling earth, you implore the townsfolk to trust you. Just this one final part, and the ritual will be complete.",
+  "old": "Büyüyen korkuya ve gürleyen toprağa rağmen kasabalılara sana güvenmeleri için yalvarıyorsun. Yalnızca bu son kısım kaldı; sonra ritüel tamamlanacak.",
+  "new": "Büyüyen korkuya ve gürleyen toprağa rağmen kasabalılara, sana güvenmeleri için yalvarıyorsun. Yalnızca bu son kısım kaldı; sonra ritüel tamamlanacak.",
+  "why": "Two datives in a row ('kasabalılara sana') have to be read twice; a comma separates the plea from its object."
+ },
+ {
+  "idx": 1352,
+  "key": "poi.fortuneteller.priest.win",
+  "label": "polish",
+  "category": "order",
+  "en": "The Fortuneteller laughs. \"I had hoped he would gather enough courage to come here himself, instead of sending messengers, but it is what it is. If you can convince him that he can ask his questions safely, I will welcome him.\"",
+  "old": "Falcı gülüyor. « Haberci göndermek yerine buraya gelecek kadar cesaret toplamasını umuyordum, ama ne yapalım. Sorularını bana gönül rahatlığıyla sorabileceğine onu ikna edersen, onu kabul ederim. »",
+  "new": "Falcı gülüyor. « Haberci göndermek yerine buraya gelecek kadar cesaret toplamasını umuyordum, ama ne yapalım. Onu, sorularını bana gönül rahatlığıyla sorabileceğine ikna edersen, kabul ederim. »",
+  "why": "'Sorularını ... sorabileceğine onu ikna edersen' puts the object after a long clause so it has to be read twice, and 'onu kabul ederim' repeats 'onu'."
+ },
+ {
+  "idx": 1105,
+  "key": "poi.woods.read",
+  "label": "polish",
+  "category": "word",
+  "en": "You don't understand much of the notes, but what you do is unsettling enough. Words of curses, failed spells, and something entering the mortal world. A demon, proclaiming the coming of the End Times… How much of it is just fear-driven ramblings?",
+  "old": "Notlardan pek bir şey anlamıyorsun, ama anladığın kadarı bile tüylerini ürpertmeye yetiyor: lanet sözleri, ters gitmiş büyüler ve ölümlülerin dünyasına giren bir şey hakkında yazılanlar; Kıyamet'in gelişini müjdeleyen bir iblis… Bunların ne kadarı korkuya kapılmış bir zihnin sayıklamaları?",
+  "new": "Notlardan pek bir şey anlamıyorsun, ama anladığın kadarı bile tüylerini ürpertmeye yetiyor: lanet sözleri, ters gitmiş büyüler ve ölümlülerin dünyasına giren bir şey hakkında yazılanlar; Kıyamet'in geldiğini ilan eden bir iblis… Bunların ne kadarı korkuya kapılmış bir zihnin sayıklamaları?",
+  "why": "'müjdelemek' means to announce good news; EN 'proclaiming the coming of the End Times' is dread, not glad tidings."
+ },
+ {
+  "idx": 113,
+  "key": "solo.intro.H",
+  "label": "polish",
+  "category": "phrase",
+  "en": "You fear for your Mistress's safety. If you don't hurry, the Beast will claim her.",
+  "old": "Hanımının güvenliğinden endişe ediyorsun. Acele etmezsen Canavar onu alacak.",
+  "new": "Hanımının güvenliğinden endişe ediyorsun. Acele etmezsen Canavar onun canını alacak.",
+  "why": "EN 'the Beast will claim her' (as a victim); 'onu alacak' alone reads as 'will take her (away)'."
+ }
+]
