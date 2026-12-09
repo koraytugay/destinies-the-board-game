@@ -1,0 +1,72 @@
+[
+ {
+  "idx": 551,
+  "key": "Action.DisplayText.Text_222",
+  "label": "mistake",
+  "category": "dropped",
+  "en": "You move slowly and quietly, staying still when the bird raises its head. Soon, you're close enough to reach it, and you quickly grab it. It doesn't put up a fight.\n\n[[s:gain.crow]]",
+  "old": "Kuş başını kaldırdığında olduğun yerde donup kalarak yavaş ve dikkatli ilerliyorsun. Çok geçmeden uzanıp yakalayabileceğin kadar yaklaşıyorsun ve onu çevik bir hareketle kapıyorsun. Kuş hiç çırpınmıyor.\n\n[[s:gain.crow]]",
+  "new": "Kuş başını kaldırdığında olduğun yerde donup kalarak yavaş ve sessizce ilerliyorsun. Çok geçmeden uzanıp yakalayabileceğin kadar yaklaşıyorsun ve onu çevik bir hareketle kapıyorsun. Kuş hiç çırpınmıyor.\n\n[[s:gain.crow]]",
+  "why": "English says slowly and quietly; 'dikkatli' (careful) replaces 'quietly'"
+ },
+ {
+  "idx": 1043,
+  "key": "Action.DisplayText.Text_671",
+  "label": "polish",
+  "category": "meaning",
+  "en": "The offer of a free meal is remarkably effective in bringing him back to his senses.\n\n[[s:poi.manor.story.1]]",
+  "old": "Bedava bir yemek teklifi onu çabucak kendine getiriyor.\n\n[[s:poi.manor.story.1]]",
+  "new": "Bedava bir yemek teklifi onu kendine getirmekte şaşırtıcı derecede etkili oluyor.\n\n[[s:poi.manor.story.1]]",
+  "why": "'remarkably effective' (how well it works) became 'çabucak' (how fast); the sentences that follow (#1047, #1051) do not say fast either"
+ },
+ {
+  "idx": 35,
+  "key": "Dialog.Confirmation.NoButtonText_17",
+  "label": "polish",
+  "category": "phrase",
+  "en": "You have your resolve.",
+  "old": "Kararlılığın yeter.",
+  "new": "Kararlılığın var.",
+  "why": "'You have your resolve' states what the player has, like the sibling buttons (Ateşin var, Yanında otlar var); 'yeter' adds 'is enough'"
+ },
+ {
+  "idx": 102,
+  "key": "finale.H.Ritual.5.inhuman",
+  "label": "polish",
+  "category": "added",
+  "en": "You feel something inhuman guiding your hand, ensuring the execution is flawless. Somewhere far away, the man within the Beast cries out in pain.",
+  "old": "İnsan dışı bir şeyin elini yönlendirdiğini, çizginin kusursuz olmasını sağladığını hissediyorsun. Çok uzaklarda bir yerde, Canavar'ın içine hapsolmuş adam acıyla haykırıyor.",
+  "new": "İnsan dışı bir şeyin elini yönlendirdiğini, çizginin kusursuz olmasını sağladığını hissediyorsun. Çok uzaklarda bir yerde, Canavar'ın içindeki adam acıyla haykırıyor.",
+  "why": "'within the Beast'; 'hapsolmuş' (trapped) is added; Dialog.Text_154 already says 'Canavar'ın içindeki adam'"
+ },
+ {
+  "idx": 1209,
+  "key": "poi.king.desc.inner",
+  "label": "polish",
+  "category": "consistency",
+  "en": "Bonfires illuminate the meadow. Music and laughter is heard in the cold wind. Sitting on a heavy chair, surrounded by dancers and musicians, you notice a handsome man with long dark hair. He claps and laughs as you come closer. It must be the Romani King!",
+  "old": "Şenlik ateşleri açıklığı aydınlatıyor. Buz gibi rüzgâr müzik ve kahkaha sesleri taşıyor. Dansçılar ve çalgıcılarla çevrili, ağır bir sandalyede oturan, uzun kara saçlı, yakışıklı bir adam gözüne çarpıyor. Sen yaklaşınca adam el çırpıp gülmeye başlıyor. Bu Roman Kralı olmalı!",
+  "new": "Şenlik ateşleri çayırı aydınlatıyor. Buz gibi rüzgâr müzik ve kahkaha sesleri taşıyor. Dansçılar ve çalgıcılarla çevrili, ağır bir sandalyede oturan, uzun kara saçlı, yakışıklı bir adam gözüne çarpıyor. Sen yaklaşınca adam el çırpıp gülmeye başlıyor. Bu Roman Kralı olmalı!",
+  "why": "English 'meadow' is 'çayır' elsewhere (#349, #974); 'açıklık' is used for 'glade' (finale.H.ritual.6.wolf)"
+ },
+ {
+  "idx": 1316,
+  "key": "hint.notdestiny",
+  "label": "polish",
+  "category": "added",
+  "en": "Ask about DESTINY.",
+  "old": "KADERİN hakkında soru sor.",
+  "new": "KADER hakkında soru sor.",
+  "why": "English has no 'your'; parallel hint 'Bir EŞYA hakkında soru sor.' has none either"
+ },
+ {
+  "idx": 506,
+  "key": "Action.DisplayText.Text_144",
+  "label": "polish",
+  "category": "word",
+  "en": "Their son is missing, you learn. The boy has been causing trouble recently, sneaking around and picking pockets, causing his parents great worry, then suddenly, a few days ago, he simply disappeared. They swear they heard him crying not long ago, near the Spring, but they couldn't find him. Did the Beast take him?\n\n[[s:gain.exp.1]]",
+  "old": "Oğullarının kaybolduğunu öğreniyorsun. Oğlan son zamanlarda başına iş açıyormuş; ortalıkta sinsi sinsi dolaşıp yankesicilik yapıyor, anne babasını kaygıdan perişan ediyormuş. Sonra birkaç gün önce birdenbire ortadan kaybolmuş. Kısa süre önce Kaynak'ın oralarda ağladığını duyduklarına yemin ediyorlar, ama onu bulamamışlar. Onu Canavar mı kaçırdı?\n\n[[s:gain.exp.1]]",
+  "new": "Oğullarının kaybolduğunu öğreniyorsun. Oğlan son zamanlarda başına iş açıyormuş; ortalıkta sinsi sinsi dolaşıp yankesicilik yapıyor, anne babasını kaygıdan perişan ediyormuş. Sonra birkaç gün önce birdenbire ortadan kaybolmuş. Kısa süre önce Kaynak'ın oralarda ağladığını duyduklarına yemin ediyorlar, ama onu bulamamışlar. Onu Canavar mı alıp götürdü?\n\n[[s:gain.exp.1]]",
+  "why": "'kaçırmak' = abduct/kidnap, which reads as a person's act and is stronger than 'take'; the boy is later found frozen, not abducted"
+ }
+]
