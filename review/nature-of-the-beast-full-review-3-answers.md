@@ -76,3 +76,7 @@ Answers:
 1344 -> option 1, both: "Basit bir tapınma biçimiydi;" and "birçok sunuyla" (take)
 1039 -> option 1, both: "Canavar onu yakalamış" and "gümüş ve altın parıldıyor" (take)
 989 -> keep "Roman Kampı'nın" (reject; same stack as #952)
+
+## Round 3 (Turkish-only, files review/nature-of-the-beast-r11-turkish-*.json): candidate mistakes, one by one
+Queue: 207 971 1035 1177 1276 959 536 1570
+Answers:
