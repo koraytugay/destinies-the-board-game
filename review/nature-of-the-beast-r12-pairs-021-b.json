@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1391,
+  "label": "polish",
+  "category": "added",
+  "en": "Wolves howl. The forest does not welcome you.",
+  "old": "Kurtlar uluyor. Orman pek de konuksever değil.",
+  "new": "Kurtlar uluyor. Orman seni hoş karşılamıyor.",
+  "why": "'pek de' softens 'does not welcome you' to 'not very hospitable' (added hedge, rule 2); the English is a flat statement addressed to you."
+ }
+]
