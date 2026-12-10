@@ -40,7 +40,7 @@ English: alternative player name for the Nun: *Pilgrim.* (`Hacı` reads as a Mus
 - A: `Hac Yolcusu` (pick)
 - B: `Hacı`
 - C: `Hristiyan Hacı`
-Answer:
+Answer: B, `Hacı`
 
 ## 7. Palace and mansion
 English: place names *Ruined Palace* and *Rat Palace*; the text of the same place says *An army of rats blocks your entry to the mansion itself.*
