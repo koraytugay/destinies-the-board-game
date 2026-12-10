@@ -3,7 +3,7 @@
 
 ## Non-finale
 
-### [ ] #1312
+### [x] #1312: take
 EN: Another beast ravages the land. A wolf-like beast, reminiscent of the old tales of the cursed winter. The camp lies in ruins as the chilling howl resounds.
 
 [tech]All players[/tech]
