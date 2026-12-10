@@ -15,7 +15,7 @@ Fix: « Üç yargıcın varlığıyla kutsandık. Sen yargılanmadan önce… »
 [[s:gain.power.1]]
 Why: Back-translation reads 'Before you are judged… by Him, you must pass through their judgment': 'O'nun tarafından' lands after the 'önce' clause and attaches to 'geçmelisin'. 'hafife alarak girme' is also a calque of 'do not undertake lightly'.
 
-### [ ] #1547
+### [x] #1547: take
 EN: She touches the white fabric, leaving burned marks with her fingers. "I remember it. It's yours now, bound to your soul. Put it to good use."
 TR: Beyaz kumaşa dokunuyor; parmakları üzerinde yanık izleri bırakıyor. « Bunu hatırlıyorum. Artık senin, ruhuna bağlı. Onu iyi kullan. »
 Fix: Beyaz kumaşa dokunuyor; parmakları kumaşta yanık izleri bırakıyor. « Bunu hatırlıyorum. Artık senin, ruhuna bağlı. Onu iyi kullan. »
