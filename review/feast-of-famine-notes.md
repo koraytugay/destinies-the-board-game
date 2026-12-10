@@ -7,3 +7,5 @@
 - #804, #810, #812, #816: *charm* (gives the Talisman item) = `tılsım`.
 - #795, #802: *as he speaks the last word* (hungry) = `« Aç » derken` (in Turkish *hungry* is not the last word).
 - #870: the mock epitaph *"Driven away by the rats…"* put in « » as its own sentence.
+- #858: the English opens with a stray `"` (no speech); dropped.
+- #876, #905, #877: *your bait* = `yem olarak getirdiğin` / `attığın yemi` (bare `yemin` reads as "oath").
