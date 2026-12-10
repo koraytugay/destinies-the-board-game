@@ -14,3 +14,8 @@
 - #1024, #1027: the English has a double period after `[[s:poi.shrine.wrong]]` (the piece ends with one); the extra `.` dropped. Keep the final `.` in poi.shrine.wrong.
 - #1022, #1023: *the shrine* with the oak door and chain mail = the Shrine to the Fallen → `anıt`.
 - #967: the Rat King's 6-line rhyme rendered as verse; *the beast* (Rat King) = `yaratık`. #972 repeats #962's couplet word for word.
+- #1079, #1085, #1087: map places named in hints are capitalised (`Çiçek Açmış Koru`, `Tek Ağaç`, `Taş Çemberi`) though the English is lowercase; *the pond* stays `gölet`.
+- #1092: *The Shrine by the river* = `nehir kıyısındaki Düşenler Anıtı` (named, so it isn't read as a pagan `küçük tapınak`).
+- #1128, #1130: *followers* = `yandaş` on both the Soldier's (palace) and the chapel path.
+- #1143: *the cart has been overrun* = `arabasını fareler bastı` (rats made explicit; the POI is the Infested Cart).
+- #925: *a weapon, maybe?* = `bir silah mı acaba?` (lint hedge warning: the question keeps the doubt).
