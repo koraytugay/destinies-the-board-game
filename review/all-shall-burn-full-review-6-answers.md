@@ -27,7 +27,7 @@ TR: Etrafındaki toprak kanıyor.
 Fix: Kadının etrafındaki toprak kanıyor.
 Why: The back-translation read 'The ground around you bleeds'; the bare possessive in this one-line outer description can be taken as the player's.
 
-### [ ] #812
+### [x] #812: take
 EN: He gazes at your dark gift in astonishment. "How terrible it is," he whispers. "I can hardly bear its corruption…" A realization dawns on his face, as his form begins to fade. "There's yet light in me…"
 TR: Getirdiğin karanlık armağana hayretle bakıyor. « Ne kadar korkunç, » diye fısıldıyor. « Yozluğuna zar zor dayanabiliyorum… » Silueti silikleşmeye başlarken yüzünde bir farkındalık beliriyor. « İçimde hâlâ ışık var… »
 Fix: Getirdiğin karanlık armağana hayretle bakıyor. « Ne kadar korkunç, » diye fısıldıyor. « Bunun yozluğuna zar zor dayanabiliyorum… » Silueti silikleşmeye başlarken yüzünde bir farkındalık beliriyor. « İçimde hâlâ ışık var… »
