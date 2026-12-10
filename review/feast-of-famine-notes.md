@@ -9,3 +9,5 @@
 - #870: the mock epitaph *"Driven away by the rats…"* put in « » as its own sentence.
 - #858: the English opens with a stray `"` (no speech); dropped.
 - #876, #905, #877: *your bait* = `yem olarak getirdiğin` / `attığın yemi` (bare `yemin` reads as "oath").
+- #956, #959, #962: the Rat King's rhymes rendered as rhyming Turkish verse (sense kept, rhyme loose); #959's last line (*so beware!*) does not rhyme; #956 *will toil* = `ter döktü`.
+- #943: *the demon* (the Rat King) = `iblis` (lowercase, as in *demon* elsewhere).
