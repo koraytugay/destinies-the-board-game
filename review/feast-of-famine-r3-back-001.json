@@ -1,0 +1,29 @@
+[
+ {
+  "idx": 855,
+  "label": "mistake",
+  "category": "word",
+  "en": "You get to work, and the work is long and bloody. You stab, stomp, and crush, until the rats are no more. \"This house is clean,\" you'd announce, if not for all the blood.\n\n[[s:gain.coin.2]]",
+  "old": "İşe koyuluyorsun; uzun ve kanlı bir iş bu. Fareler tükenene dek saplıyor, çiğniyor, eziyorsun. Bunca kan olmasa, « Bu ev temiz, » diye ilan ederdin.\n\n[[s:gain.coin.2]]",
+  "new": "İşe koyuluyorsun; uzun ve kanlı bir iş bu. Fareler tükenene dek saplıyor, tepeliyor, eziyorsun. Bunca kan olmasa, « Bu ev temiz, » diye ilan ederdin.\n\n[[s:gain.coin.2]]",
+  "why": "Back-translation rendered 'çiğniyor' as 'chew'; English 'stomp' (on rats). 'çiğnemek' first means to chew, so a reader may stumble. Same sentence also in #597 (batch 009)."
+ },
+ {
+  "idx": 989,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Even devout Christians sometimes leave offerings for harvest celebrations. It seems like the right thing to do.\n\n[[s:gain.dice.1]]",
+  "old": "Dindar Hristiyanlar bile bazen hasat kutlamaları için adak bırakır. Yapılacak doğru şey bu gibi geliyor.\n\n[[s:gain.dice.1]]",
+  "new": "Dindar Hristiyanlar bile bazen hasat kutlamaları için adak bırakır. Bu, yapılacak doğru şey gibi geliyor.\n\n[[s:gain.dice.1]]",
+  "why": "Back-translation read 'bu gibi' as 'this feels like the right thing' only loosely; 'bu gibi' reads as 'such as this', so the sentence has to be read twice. 'gibi' belongs after the whole predicate."
+ },
+ {
+  "idx": 1007,
+  "label": "mistake",
+  "category": "number",
+  "en": "Turning over the devilish carcass is unpleasant, but you help the Merchant gather the most valuable of his wares. Sadly, a lot was too damaged to salvage, but enough remains that he is satisfied.",
+  "old": "Şeytanın leşini ters çevirmek hiç hoş değil, ama Tüccar'ın mallarının en değerlilerini toplamasına yardım ediyorsun. Ne yazık ki çoğu kurtarılamayacak kadar hasar görmüş, ama adamı memnun edecek kadarı sağlam kalmış.",
+  "new": "Şeytanın leşini ters çevirmek hiç hoş değil, ama Tüccar'ın mallarının en değerlilerini toplamasına yardım ediyorsun. Ne yazık ki birçoğu kurtarılamayacak kadar hasar görmüş, ama adamı memnun edecek kadarı sağlam kalmış.",
+  "why": "Back-translation says 'most' for English 'a lot'; 'çoğu' = the majority, which the English does not claim."
+ }
+]

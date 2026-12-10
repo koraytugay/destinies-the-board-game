@@ -1,0 +1,29 @@
+[
+ {
+  "idx": 1202,
+  "label": "mistake",
+  "category": "who",
+  "en": "The remaining rats flee to their king. It looks at you from a distance, and gives you a bow utterly devoid of respect. You respond with the same and notice a simple talisman lying at your feet.",
+  "old": "Geriye kalan fareler krallarının yanına kaçıyor. Kral uzaktan sana bakıyor ve saygıdan tümüyle yoksun bir şekilde eğilip selam veriyor. Sen de aynı şekilde karşılık verirken, ayaklarının dibinde duran basit bir tılsım fark ediyorsun.",
+  "new": "Geriye kalan fareler krallarının yanına kaçıyor. Kral uzaktan sana bakıyor ve saygıdan tümüyle yoksun bir şekilde eğilip selam veriyor. Sen de aynı şekilde karşılık verirken, senin ayaklarının dibinde duran basit bir tılsım fark ediyorsun.",
+  "why": "EN: at YOUR feet. Back-translation read it as the King's feet (talisman lying at his feet); the sentence has the King as subject throughout, so a bare ayaklarının reads as his."
+ },
+ {
+  "idx": 111,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "\"Oh,\" the Witch notices, \"I should probably repay you for your invaluable help!\" She rummages through her assortment of strange possessions. \"Here! Take this - I'll have a steady supply now anyway.\"",
+  "old": "« Ah, » diyor Cadı, birden fark ederek, « paha biçilmez yardımın için sana bir karşılık vermeliyim herhalde! » Türlü tuhaf eşyasının arasını karıştırıyor. « İşte! Al bunu; nasılsa artık bundan elime düzenli olarak geçecek. »",
+  "new": "« Ah, » diyor Cadı, birden fark ederek, « paha biçilmez yardımın için sana bir karşılık vermeliyim herhalde! » Türlü tuhaf eşyasının arasını karıştırıyor. « İşte! Al bunu; nasılsa artık elime düzenli olarak geçecek. »",
+  "why": "EN: I'll have a steady supply now anyway. Back-translation: \"from it I will be getting this regularly\", unclear referent; bundan wrongly suggests the item she gives away is the source."
+ },
+ {
+  "idx": 2073,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "\"I can't do much to help your cause,\" he says. \"But I do hope you succeed. I heard you are hunting the blasted vermin. Here, take this!\" He hands you a well-made animal trap. \"It should prove useful to you.\"",
+  "old": "« Davana pek yardımım dokunmaz, » diyor. « Ama başarmanı gerçekten umuyorum. Şu lanet olası haşaratı avladığını duydum. Al, bunu al! » Sana iyi yapılmış bir hayvan tuzağı uzatıyor. « İşine yarayacaktır. »",
+  "new": "« Davana pek yardımım dokunmaz, » diyor. « Ama başarmanı gerçekten umuyorum. Şu lanet olası haşaratı avlıyormuşsun diye duydum. Al, bunu al! » Sana iyi yapılmış bir hayvan tuzağı uzatıyor. « İşine yarayacaktır. »",
+  "why": "EN: I heard you ARE hunting the vermin (ongoing). The Turkish avladığını says you hunted (past); back-translation gave \"hunted\"."
+ }
+]
