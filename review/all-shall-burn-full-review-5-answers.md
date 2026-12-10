@@ -36,7 +36,7 @@ TR: Deniyorsun, ama külden başka bir şey bulamıyorsun. Ona verebildiğin umu
 Fix: Deniyorsun, ama külden başka bir şey bulamıyorsun. Ona vermiş olabileceğin umut da yeniden sönüyor.
 Why: Back-translation shows the clumsy construction ('whatever hope you were able to give, it too goes out'); 'ne kadarsa, o da' is a stumbling calque and 'verebildiğin' asserts you did give it ('might have').
 
-### [ ] #691
+### [x] #691: take
 EN: Where she sets her foot, stones crack and grass withers. Where she goes, shadows follow. The light of her flame brings no solace. "Have you come to be judged?" You hear her voice, not entirely human.
 TR: Ayak bastığı yerde taşlar çatlıyor, otlar kuruyor. Gittiği her yere gölgeler de onu izliyor. Alevinin ışığı hiçbir teselli getirmiyor. « Yargılanmaya mı geldin? » Sesini duyuyorsun; tümüyle insana ait değil.
 Fix: Ayak bastığı yerde taşlar çatlıyor, otlar kuruyor. Gittiği her yerde gölgeler peşinden geliyor. Alevinin ışığı hiçbir teselli getirmiyor. « Yargılanmaya mı geldin? » Sesini duyuyorsun; tümüyle insana ait değil.
