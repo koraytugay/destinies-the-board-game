@@ -109,6 +109,7 @@ One line per English word that always has the same Turkish: `` - `english` → `
   - Kâşif / Yaşlı Kâşif (Pathfinder; the English once says *Old Hunter* for him: also `Yaşlı Kâşif`, since `Avcı` is the Huntsman), neşeli keşiş (Jolly Monk), Taş bekçileri (stone keepers), yandaş (follower)
 - Places:
   - Konak (Manor), Belediye Başkanı'nın Evi
+  - noble Manor → soyluların Konağı (user; not "soylu Konak")
   - Taş Çemberi / Çember (Stone Circle), Dikili Taşlar / Taşlar (Standing Stones)
   - Kutsal Kaynak / Aziz Simon Kaynağı / Kaynak (Spring)
   - Asılmış Adam'ın Ağacı (Hanged Man's Tree), İn / Kurt İni (Lair)
