@@ -31,3 +31,5 @@
 - #24: *Steal some.* = `Biraz aşır.` (`Biraz çal` also reads as "play a bit").
 - #2032: *Flood it.* (context not found, probably a nest) = `Suyla doldur.`
 - #679: the English typo *A dreadful times* read as *Dreadful times* = `Ne korkunç günler`.
+- batch-010 buttons: paired Yes/No buttons translated as pairs without seeing their dialog (*You are armed.* / *You are strong.* = `Silahlısın.` / `Güçlüsün.`; *With words of power* = `Kudret sözleriyle`; *Fight it!* = `Onunla dövüş!`).
+- #94, #96, #97: *gain X at 8* = `8'e yeni bir X almak için` (matching *Place a new X at 8* = `8'e … yerleştir`).
