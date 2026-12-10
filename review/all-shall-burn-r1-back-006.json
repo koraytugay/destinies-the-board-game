@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 47,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "You retrace your steps as precisely as you can in this featureless Void. The closer you get, the stronger the hold you have on your instincts.",
+  "old": "Hiçbir şeyin ayırt edilemediği bu Hiçlik'te, adımlarını olabildiğince dikkatle geri izliyorsun. Yaklaştıkça içgüdülerine daha sıkı hâkim oluyorsun.",
+  "new": "Hiçbir şeyin ayırt edilemediği bu Hiçlik'te, geldiğin yolu olabildiğince dikkatle geri dönüyorsun. Yaklaştıkça içgüdülerine daha sıkı hâkim oluyorsun.",
+  "why": "'adımlarını geri izlemek' is a calque of 'retrace your steps'; the back-translation came out as 'trace back your steps'."
+ },
+ {
+  "idx": 180,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Eyes glow in the darkness, and beneath them a maw opens, filled with hellfire. The barbed tail rips back out from your chest, and something serpentine stirs in the blackness. Your old terror is back as the Dragon unfolds its wings and stretches its reptilian body to its full enormous length. Its scales glitter in the firelight. There's nowhere to run. The Dragon sees all.",
+  "old": "Karanlıkta gözler parlıyor ve altlarında cehennem ateşiyle dolu bir ağız açılıyor. Dikenli kuyruk göğsünden geri sökülüyor ve karanlıkta yılanımsı bir şey kıpırdıyor. Ejderha kanatlarını açıp sürüngen bedenini bütün muazzam boyuyla gererken eski dehşetin geri geliyor. Pulları ateşin ışığında parıldıyor. Kaçacak hiçbir yer yok. Ejderha her şeyi görüyor.",
+  "new": "Karanlıkta gözler parlıyor ve altlarında cehennem ateşiyle dolu bir ağız açılıyor. Dikenli kuyruk göğsünden yırtarak geri çıkıyor ve karanlıkta yılanımsı bir şey kıpırdıyor. Ejderha kanatlarını açıp sürüngen bedenini bütün muazzam boyuyla gererken eski dehşetin geri geliyor. Pulları ateşin ışığında parıldıyor. Kaçacak hiçbir yer yok. Ejderha her şeyi görüyor.",
+  "why": "'göğsünden geri sökülüyor' is not natural Turkish (sökülmek = be unstitched/dismantled); the tail rips back out of your chest."
+ }
+]
