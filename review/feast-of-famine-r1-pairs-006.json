@@ -1,0 +1,56 @@
+[
+ {
+  "idx": 1113,
+  "label": "polish",
+  "category": "added",
+  "en": "You try to lead it away from the cart, but you might have succeeded too much. The rats overtake you, and only with the Merchant's help do you manage to shake them off as the devil giggles in triumph. \"Oh, I knew that was a mistake! All is lost!\" despairs the Merchant.\n\n[[s:gain.exp.1]]\n[[s:gain.intelligence.1]]",
+  "old": "Onu arabadan uzaklaştırmaya çalışıyorsun, ama bunda fazla başarılı olmuş olabilirsin. Fareler sana yetişip çevreni sarıyor ve şeytan zaferle kıkırdarken onları ancak Tüccar'ın yardımıyla üstünden atabiliyorsun. « Ah, bunun bir hata olduğunu biliyordum! Her şey mahvoldu! » diye umutsuzca sızlanıyor Tüccar.\n\n[[s:gain.exp.1]]\n[[s:gain.intelligence.1]]",
+  "new": "Onu arabadan uzaklaştırmaya çalışıyorsun, ama bunda fazla başarılı olmuş olabilirsin. Fareler sana yetişiyor ve şeytan zaferle kıkırdarken onları ancak Tüccar'ın yardımıyla üstünden atabiliyorsun. « Ah, bunun bir hata olduğunu biliyordum! Her şey mahvoldu! » diye umutsuzca sızlanıyor Tüccar.\n\n[[s:gain.exp.1]]\n[[s:gain.intelligence.1]]",
+  "why": "English: the rats overtake you. 'çevreni sarıyor' (surround you) is added."
+ },
+ {
+  "idx": 1181,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "You try to approach the cart, but the devil notices you! You're quickly driven off by its verminous minions and mocked relentlessly by the drunken creature.\n\n[[s:gain.exp.1]]",
+  "old": "Arabaya yaklaşmaya çalışıyorsun, ama şeytan seni fark ediyor! Şeytanın haşarattan uşakları seni çabucak kovalıyor; sarhoş yaratık da arkandan durmadan seninle alay ediyor.\n\n[[s:gain.exp.1]]",
+  "new": "Arabaya yaklaşmaya çalışıyorsun, ama şeytan seni fark ediyor! Şeytanın haşarat uşakları seni çabucak geri püskürtüyor; sarhoş yaratık da durmadan seninle alay ediyor.\n\n[[s:gain.exp.1]]",
+  "why": "'haşarattan uşakları' is a broken phrase; 'arkandan' is added (English has no 'behind you'); 'kovalıyor' = chases, while English says you are driven off."
+ },
+ {
+  "idx": 202,
+  "label": "mistake",
+  "category": "word",
+  "en": "You stand with steely resolve against the powers of hell. What more could you have asked for to prove that the might of Man can overcome anything? In the end, the Rat King lies dead, and you lie beside it, brought down by many wounds. You were barely a match for it, but…",
+  "old": "Çelik gibi bir kararlılıkla cehennemin güçlerine karşı duruyorsun. İnsanın gücünün her şeyin üstesinden gelebileceğini kanıtlamak için daha ne isteyebilirdin? Sonunda Fare Kral ölü yatıyor, sen de aldığın sayısız yarayla yere serilmiş, onun yanında yatıyorsun. Ona ancak güç bela denk gelebildin, ama…",
+  "new": "Çelik gibi bir kararlılıkla cehennemin güçlerine karşı duruyorsun. İnsanın gücünün her şeyin üstesinden gelebileceğini kanıtlamak için daha ne isteyebilirdin? Sonunda Fare Kral ölü yatıyor, sen de aldığın sayısız yarayla yere serilmiş, onun yanında yatıyorsun. Ona ancak güç bela denk olabildin, ama…",
+  "why": "'denk gelmek' means to come across/coincide; English 'barely a match for it' = 'denk olmak'."
+ },
+ {
+  "idx": 559,
+  "label": "mistake",
+  "category": "consistency",
+  "en": "\"Why would you mock my great desires when I command infernal fires?\" it roars, swatting you aside with little effort.\n\n[[s:lose.power.1]]",
+  "old": "« Cehennem ateşleri emrimdeyken,\nbüyük arzularımla alay mı edersin sen? » diye kükrüyor ve seni hiç zorlanmadan bir kenara savuruyor.\n\n[[s:lose.power.1]]",
+  "new": "« Cehennem ateşi yanar emrimle, alay mı edersin ulu emelimle? » diye kükrüyor ve seni hiç zorlanmadan bir kenara savuruyor.\n\n[[s:lose.power.1]]",
+  "why": "The Rat King speaks in rhyme (GLOSSARY); the English rhymes (desires/fires) but the Turkish does not, and it adds a line break the English lacks."
+ },
+ {
+  "idx": 717,
+  "label": "mistake",
+  "category": "word",
+  "en": "Restore his strength!",
+  "old": "Onun gücünü yerine getir!",
+  "new": "Ona gücünü geri ver!",
+  "why": "'yerine getirmek' = to carry out/fulfil, not restore; bare possessive could read as the player's own strength (rule 6)."
+ },
+ {
+  "idx": 710,
+  "label": "polish",
+  "category": "phrase",
+  "en": "Lure it in.",
+  "old": "Onu yemle çek.",
+  "new": "Onu yemle içeri çek.",
+  "why": "'Onu yemle çek' reads like pulling it; English 'Lure it in' keeps 'in'."
+ }
+]
