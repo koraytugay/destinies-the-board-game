@@ -30,7 +30,7 @@ TR: Şarap baş döndürücü. Karanlıkta şekiller kıvrılıp bükülüyor, s
 Fix: Şarap baş döndürücü. Karanlıkta şekiller kıvrılıp bükülüyor, seni öbür ikramları da tatmaya çağırıyor. Elinde olmadan onlara kulak veriyorsun.
 Why: 'Kendine rağmen' is a calque of 'despite yourself' (back-translated literally as 'in spite of yourself'); not Turkish idiom.
 
-### [ ] #669
+### [x] #669: take
 EN: You try, but find nothing but ash. Whatever hope you might have given him fades again.
 TR: Deniyorsun, ama külden başka bir şey bulamıyorsun. Ona verebildiğin umut ne kadarsa, o da yeniden sönüyor.
 Fix: Deniyorsun, ama külden başka bir şey bulamıyorsun. Ona vermiş olabileceğin umut da yeniden sönüyor.
