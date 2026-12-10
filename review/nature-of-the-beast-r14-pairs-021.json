@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1395,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "It's not the first time you've had to quickly build a fire in the woods, but never before was it to feed hungry magic.",
+  "old": "Ormanda alelacele ateş yakmak zorunda kaldığın ilk sefer değil bu, ama daha önce hiç aç bir büyüyü beslemek için yapmamıştın.",
+  "new": "Ormanda alelacele ateş yakmak zorunda kaldığın ilk sefer değil bu, ama daha önce hiç aç bir büyüyü beslemek için yakmamıştın.",
+  "why": "The verb refers back to \"ateş yakmak\"; without an object, \"yapmamıştın\" is a broken pro-verb (English-like \"never did it\")."
+ }
+]
