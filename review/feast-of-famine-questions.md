@@ -5,7 +5,7 @@ English: *The year was lean… people from the town of Sceau gathered at a humbl
 - A: `Kıtlık Şöleni` (pick; *kıtlık* = famine, and *Şölen* is already used for *the Feast* in All Shall Burn)
 - B: `Açlık Şöleni`
 - C: `Kıtlık Ziyafeti`
-Answer:
+Answer: A, `Kıtlık Şöleni`
 
 ## 2. The convent
 English: *The convent's high towers were a sign of hope for many.* (`Manastır` is already the Abbey of other scenarios.)
