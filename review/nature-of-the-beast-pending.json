@@ -1,0 +1,17 @@
+[
+ {
+  "idx": 112,
+  "old": "Eski bilginin buyurduğu gibi onu Yol Ayrımı'na gömüyorsun. Onun gücünün süzülüp sana aktığını hissediyorsun.",
+  "proposals": [
+   {
+    "new": "Eski rivayetlerin buyurduğu gibi onu Yol Ayrımı'na gömüyorsun. Onun gücünün süzülüp sana aktığını hissediyorsun.",
+    "why": "'Eski bilginin buyurduğu' calques 'old lore': 'bilgi' does not mean lore, and 'bilginin' reads as 'of your knowledge' or 'of the old scholar'."
+   },
+   {
+    "new": "Eski öğretilerin buyurduğu gibi onu Yol Ayrımı'na gömüyorsun. Onun gücünün süzülüp sana aktığını hissediyorsun.",
+    "why": "My alternative: a teaching can \"command\" more naturally than a tale can."
+   }
+  ],
+  "doubt": "\"Eski bilginin\" can also be read as \"the old scholar's\", but it is understandable in context."
+ }
+]

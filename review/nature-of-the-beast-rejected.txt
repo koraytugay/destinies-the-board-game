@@ -73,3 +73,4 @@
 #11: user kept "bulması zordur" (round 7)
 #1167: user kept "tam olarak bilmiyordu" (round 7)
 #1395: current line kept (user: "yapmamıştın" was fine, maybe slightly better)
+#1461: "onu" kept; nobody would take the land as what is harnessed by magic, so the current line is defensible
