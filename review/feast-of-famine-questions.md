@@ -47,7 +47,7 @@ English: place names *Ruined Palace* and *Rat Palace*; the text of the same plac
 - A: names `Yıkık Saray` / `Fare Sarayı`; in prose *mansion* = `konak` (pick)
 - B: `Saray` everywhere, even where the English says *mansion*
 - C: `Konak` everywhere: `Yıkık Konak`, `Fare Konağı`
-Answer:
+Answer: C, `Konak` everywhere: `Yıkık Konak`, `Fare Konağı`
 
 ## 8. The shrines
 English: place *Shrine to the Fallen* (*a simple shrine was built on the riverbank to commemorate battles that took place here in ages past*), and *The Old Widow tends to a small, pagan shrine by her house.* (`Türbe` is the Mausoleum of other scenarios.)
