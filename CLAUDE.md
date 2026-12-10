@@ -14,7 +14,8 @@ The game has no Turkish, so the Turkish overwrites each text's French value and 
 - **One command, one run.** "Translate <scenario>" runs all the steps below to the end. The user is needed only for the names (step 1, about 5 minutes) and the questions (step 5); the run waits for those and for nothing else: otherwise Claude decides. Report briefly, without plot.
 - **Where are we.** "Where are we with <scenario>": read `targets/<target>/PROGRESS.md` and answer in a few lines: the current step and round, mistakes and polish per round so far, whether it waits for the user, what comes next. The user may stop at any time. "Continue <scenario>" resumes at its first unticked line; plain "continue" resumes the scenario worked on last.
 - **Spoilers:** story lines may be shown, but never endings (`ending.*`); avoid finales where possible.
-- Ask or show **one item at a time**, with the full English and full Turkish.
+- In chat, ask or show **one item at a time**, with the full English and full Turkish.
+- Doubtful review findings go on the **review page**, not into chat (below).
 - **Quality first, waste never.** Don't cut what finds mistakes; cut what doesn't (below: one reviewer per loop chunk, mistakes only in loop rounds, stop at the first clean round). A run takes as many sessions as it needs, and a fresh session per round is fine: all state is in git and PROGRESS.md.
 - A new word choice also updates finished scenarios.
 
@@ -32,19 +33,24 @@ After setup, write the steps below as a checklist into `targets/<target>/PROGRES
    - Record each answer in GLOSSARY.md (a word) or TRANSLATOR.md (a rule).
 6. **Apply the answers** to every line they touch (prompt 4). Judge, apply, check.
 7. **Loop rounds** (below) until clean or a safety stop.
-8. **Finish.** `lint` clean, `apply` (game running: tell the user to close it), empty `review/` of the target except the rejected list, delete `targets/<target>/PROGRESS.md`, update **Done** above, commit, push. Report: mistakes per round, and whether it ended clean or at a safety stop.
+8. **Finish.** `lint` clean, `apply` (game running: tell the user to close it), empty `review/` of the target except the rejected list and the pending file, delete `targets/<target>/PROGRESS.md`, update **Done** above, commit, push. Report: mistakes per round, and whether it ended clean or at a safety stop.
 
 ## Review rounds
 - **Kinds of read:** side-by-side (prompt 1), Turkish only (2), blind back-translation (3). The loop rotates through them, each round a different kind from the round before, **starting with back-translation** (it found the most mistakes). Reviewers share blind spots; a new kind of read finds what they all missed.
 - **Reviewers:** Sonnet (its fixes were taken far more often than Opus's or Fable's). Rounds 1–2: one per chunk. Loop rounds: **one reviewer** per chunk, **mistakes and questions only** (no polish: it is never shown and costs the most output).
 - **Labels:** each finding is a `mistake` (wrong meaning, wrong person or owner, added or dropped content, grammar, a broken or calqued phrase, anything a reader would stumble on), `polish` (correct and readable, but could be better) or `question` (a doubt only the user can settle). Good polish is applied too, but **only mistakes count**: polish never runs out, mistakes do.
-- **Judge** (Claude, main session): take, edit or reject each finding against TRANSLATOR.md, relabelling where needed. `python3 -I tool.py fix <target> review/<files> --skip <rejected idx>`, then **Every change, before committing** below. Rejected findings go to `review/<target>-rejected.txt` as `#idx: reason`. A `question` in a loop round: settle it yourself unless it touches several lines and no rule decides it; then ask the user.
+- **Judge** (Claude, main session): take, edit or reject each finding against TRANSLATOR.md, relabelling where needed. `python3 -I tool.py fix <target> review/<files> --skip <rejected idx>`, then **Every change, before committing** below. Rejected findings go to `review/<target>-rejected.txt` as `#idx: reason`. A finding you cannot confidently take or reject, or a `question` in a loop round that no rule decides, goes on the review page; it never holds up the run.
 - **Record** in PROGRESS.md, counts after judging: `round N: <kind>, M mistakes, P polish`. 
 - **Clean:** one loop round with no mistake taken. Then stop.
-- **Hand-off to the user:** when a loop round's findings (all labels, before judging) are **20 or fewer**, stop the loop. Don't judge or apply them: write each into `review/<target>-questions.md` (English, current Turkish, the proposed fix, your verdict), note in PROGRESS.md that they wait for the user, and when the user next asks where the scenario is, ask them one at a time. Apply the answers (check the changes as below), then finish (step 8).
+- **Hand-off to the user:** when a loop round's findings (all labels, before judging) are **20 or fewer**, stop the loop. Don't judge or apply them: put them all on the review page, then finish (step 8) without waiting.
 - **Safety stops:** two rounds in a row without fewer mistakes than the round before them, or 6 loop rounds. Then stop, tell the user the last count, and let them decide whether to go on.
 
-**"Do a full review"** (the user asks after a scenario is finished): run loop rounds with fresh reviewers, but **change nothing until the user has judged**. Give the counts, then show the findings you would take, one at a time with a suggested fix (endings last, ask before showing them or finale lines). Apply, commit and push once, at the end, if the user says so; verdicts become rules.
+**"Review <scenario>"** (finished scenarios, whenever the user has usage to spare): loop rounds with fresh reviewers, as many as the user says (one if they don't). Take and apply what is clear, record rejections, put the doubtful ones on the review page; change check, `apply` (game running: leave it and say so), commit, push. Name the kind in the commit message, so the next round picks a different one (`git log`). Report only the counts.
+
+## Review page
+The user settles doubtful findings there without Claude (`review.command` in the root, saved to `review/<target>-pending.json`).
+- **Add:** `python3 -I tool.py ask <target> review/<files> "idx=why it is in doubt" …`, before the review files are deleted. Skip these idx in `fix` (`--skip`). The note is one plain sentence the user can decide from, without plot beyond the line.
+- **"Process my answers":** commit the pending file. `python3 -I tool.py answers <target>` lists the choices (`status` shows which targets have any). Read each own text against the English and TRANSLATOR.md; if you see a slip, ask before changing it (edit `text` in the pending file). A chosen text for a line that has since changed: merge it with the user's agreement. Then `answers <target> --apply`, the change check, `apply`, commit, push. A choice that sets a word or rule goes in GLOSSARY.md / TRANSLATOR.md and updates its other lines. Unanswered items stay on the page.
 
 ## Never lose progress
 Usage can run out in the middle of anything. **Commit and push after every small unit:** each translated batch (the translator does this), each answer from the user, each review file as soon as it returns, each set of fixes, each ticked line of PROGRESS.md. Nothing needed to resume may live only in the scratchpad or the chat.

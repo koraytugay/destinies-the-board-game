@@ -9,6 +9,9 @@ French is never a source. All binary work lives here; translators only write JSO
   python3 -I tool.py apply [--dry-run] [target ...]   # write out/ into the game files' French field, verify
   python3 -I tool.py fix <target> <review.json ...> [--skip idx,idx]  # write reviewers' {idx, old, new} into out/
   python3 -I tool.py lint <target>          # whole-target warnings: same English worded differently, GLOSSARY avoid words and checked terms, dropped hedges
+  python3 -I tool.py ask <target> <review.json ...> "idx=why it is in doubt" ...  # put doubtful findings on the review page
+  python3 -I tool.py serve                  # the review page, for the user (review.command does this); no Claude needed
+  python3 -I tool.py answers <target> [--apply] [--skip idx,idx]  # list the user's choices; --apply writes them
   python3 -I tool.py screens <target> [file]  # every text as the player sees it: [[s:key]] pieces filled in (EN + TR)
   python3 -I tool.py changes <target> [rev]   # texts changed since git rev (default HEAD): EN, old, new on its full screen
 
@@ -20,7 +23,8 @@ Entries are addressed by idx (position in the file), not key: keys are not uniqu
 No copy of the original is kept: apply only replaces French fields, so it works on an already translated file;
 to revert, re-download the scenario in the game.
 """
-import json, os, re, shutil, subprocess, sys, glob
+import json, os, re, shutil, subprocess, sys, glob, difflib, html, threading, webbrowser
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 GAME = os.path.expanduser('~/Library/Application Support/com.luckyduckgames.destinies.steam/cas/cache/data')  # Steam only
@@ -119,6 +123,8 @@ def dotted(key, text):
 
 assert dotted('PoI.Name_1', 'iz {0}') == '<size=80%>İ</size>z {0}' and dotted('x', 'iz') == 'iz'
 
+def straight_quotes(s): return '"' in re.sub(r'"\{\d+\}"', '', s)  # "{0}" is the game's own
+
 def batch_names(t):
     return sorted(os.path.basename(p) for p in glob.glob(f'{tdir(t)}/in/batch-*.json'))
 
@@ -166,7 +172,7 @@ def check(t, name, quiet=False):
         got = sorted(PH.findall(s))
         if got != sorted(PH.findall(e['en'])) and s != '[[empty]]':  # [[empty]] = the game's blank text (French-only screens)
             errs.append(f"idx {e['idx']} ({e['key']}): placeholders {sorted(PH.findall(e['en']))} -> {got}")
-        if '"' in re.sub(r'"\{\d+\}"', '', s):  # spoken lines use « … » (GLOSSARY.md → Style)
+        if straight_quotes(s):  # spoken lines use « … » (GLOSSARY.md → Style)
             errs.append(f"idx {e['idx']} ({e['key']}): straight quotes \"…\"; use « … »")
         src = e['en']
         if re.search(r'\n[ \t]', s) and not re.search(r'\n[ \t]', src):
@@ -189,23 +195,30 @@ def fix(t, args):
             if i in skip or x.get('label') == 'question': continue  # questions are settled by the user, not written
             if i in todo and todo[i]['new'] != x['new']: bad.append(f'#{i}: two different fixes, merge them by hand')
             todo[i] = x
-    done = 0
+    done, more = write(t, todo)
+    bad += more
+    print('\n'.join(bad + [f'{t}: {len(done)} fixes written, {len(bad)} not']))
+    if bad: sys.exit(1)
+
+def write(t, todo):
+    """Write {idx: {old, new}} into out/ -> (idx written or already so, problems)."""
+    todo, done, bad = dict(todo), [], []
     for name in batch_names(t):
         p = f'{tdir(t)}/out/{name}'
         if not os.path.exists(p): continue
         s = open(p).read(); before = s
         for k, cur in json.loads(s).items():
             x = todo.pop(int(k), None)
-            if x is None or cur == x['new']: continue
+            if x is None: continue
+            if cur == x['new']: done.append(int(k)); continue
             if cur != x['old']: bad.append(f'#{k}: `old` is not the current text'); continue
             if sorted(PH.findall(cur)) != sorted(PH.findall(x['new'])): bad.append(f'#{k}: placeholders differ'); continue
+            if straight_quotes(x['new']): bad.append(f'#{k}: straight quotes "…"; use « … »'); continue
             m = re.search(rf'"{k}"\s*:\s*("(?:[^"\\]|\\.)*")', s)  # replace only this value, keep the file's formatting
-            s = s[:m.start(1)] + json.dumps(x['new'], ensure_ascii=False) + s[m.end(1):]; done += 1
+            s = s[:m.start(1)] + json.dumps(x['new'], ensure_ascii=False) + s[m.end(1):]; done.append(int(k))
         if s != before:
             open(p, 'w').write(s); check(t, name)
-    bad += [f'#{i}: no such idx in {t}' for i in todo]
-    print('\n'.join(bad + [f'{t}: {done} fixes written, {len(bad)} not']))
-    if bad: sys.exit(1)
+    return done, bad + [f'#{i}: no such idx in {t}' for i in todo]
 
 def status(only=None):
     lines, nxt = [], None
@@ -215,7 +228,8 @@ def status(only=None):
         names = batch_names(t); done = [n for n in names if not check(t, n, quiet=True)]
         p = f'{tdir(t)}/PROGRESS.md'
         step = next((l.strip()[6:] for l in open(p) if l.strip().startswith('- [ ]')), None) if os.path.exists(p) else None
-        lines.append(f'- **{t}** ({cfg["title"]}): {len(done)}/{len(names)} batches done' + (f'; next step: {step}' if step else ''))
+        lines.append(f'- **{t}** ({cfg["title"]}): {len(done)}/{len(names)} batches done' + (f'; next step: {step}' if step else '')
+                     + (f'; review page: {sum("choice" in x for x in pend)} of {len(pend)} answered' if (pend := load_pending(t)) else ''))
         left = [n for n in names if n not in done]
         if left and nxt is None: nxt = f'{t} {left[0]}'
     lines.append(f'- **Next batch:** {nxt or "none"}')
@@ -301,6 +315,197 @@ def changes(t, rev='HEAD'):
                 print(f'  inside #{j} {k2}: {expand(tr2, 1)}')
         print()
     print(f'{t}: {n} changed texts since {rev}')
+
+# ---- review page: doubtful findings the user settles without Claude ----
+# review/<target>-pending.json: [{idx, doubt, old, proposals: [{new, why}], choice?, text?}]
+# choice: 'keep', 'own' (with text) or the number of a proposal; absent = not answered yet.
+def pending_path(t): return f'{HERE}/review/{t}-pending.json'
+def load_pending(t):
+    p = pending_path(t); return json.load(open(p)) if os.path.exists(p) else []
+def save_pending(t, items):
+    p = pending_path(t)
+    if not items:
+        if os.path.exists(p): os.remove(p)
+        return
+    with open(p + '.tmp', 'w') as f: json.dump(items, f, ensure_ascii=False, indent=1)
+    os.replace(p + '.tmp', p)
+
+def ask(t, args):
+    notes = {int(k): v for k, v in (a.split('=', 1) for a in args if re.match(r'\d+=', a))}
+    cur = {i: tr for i, k, en, tr in load(t)}
+    items = {x['idx']: x for x in load_pending(t)}
+    found = {}
+    for f in (a for a in args if not re.match(r'\d+=', a)):
+        for x in json.load(open(f)):
+            if int(x['idx']) in notes: found.setdefault(int(x['idx']), []).append(x)
+    bad = [f'#{i}: no finding in these files' for i in notes if i not in found]
+    for i, xs in found.items():
+        if cur.get(i) is None: bad.append(f'#{i}: no such translated idx'); continue
+        it = items.setdefault(i, {'idx': i, 'old': cur[i], 'proposals': []})
+        if it['old'] != cur[i]: it.update(old=cur[i], proposals=[]); it.pop('choice', None)
+        it['doubt'] = notes[i]
+        for x in xs:
+            if x['new'] != cur[i] and x['new'] not in [p['new'] for p in it['proposals']]:
+                it['proposals'].append({'new': x['new'], 'why': x.get('why', '')})
+    for i in [i for i in found if i in items and not items[i]['proposals']]:
+        del items[i]; bad.append(f'#{i}: proposes nothing but the current text, nothing to decide')
+    save_pending(t, sorted(items.values(), key=lambda x: x['idx']))
+    print('\n'.join(bad + [f'{t}: {len(items)} on the review page']))
+    if bad: sys.exit(1)
+
+def answers(t, args):
+    skip = set()
+    if '--skip' in args: skip = {int(x) for x in args[args.index('--skip') + 1].split(',')}
+    items = load_pending(t); cur = {i: tr for i, k, en, tr in load(t)}
+    answered = [x for x in items if 'choice' in x and x['idx'] not in skip]
+    new = {x['idx']: x['old'] if x['choice'] == 'keep' else x['text'] if x['choice'] == 'own' else x['proposals'][x['choice']]['new']
+           for x in answered}
+    if '--apply' not in args:
+        for x in answered:
+            i = x['idx']
+            stale = '  [the line changed since the finding]' if cur[i] != x['old'] else ''
+            kind = {'keep': 'keep current', 'own': 'OWN TEXT'}.get(x['choice'], 'take proposal')
+            print(f'#{i}: {kind}{stale}' + (f'\n  was: {cur[i]}\n  new: {new[i]}' if x['choice'] != 'keep' else ''))
+        print(f'{t}: {len(answered)} answered, {len(items) - len(answered)} left')
+        return
+    done, bad = write(t, {x['idx']: {'old': x['old'], 'new': new[x['idx']]} for x in answered if x['choice'] != 'keep'})
+    kept = [x for x in answered if x['choice'] == 'keep']
+    if kept:
+        with open(f'{HERE}/review/{t}-rejected.txt', 'a') as f:
+            f.writelines(f"#{x['idx']}: current line kept (user)\n" for x in kept)
+    gone = set(done) | {x['idx'] for x in kept}
+    save_pending(t, [x for x in items if x['idx'] not in gone])
+    print('\n'.join(bad + [f'{t}: {len(done)} written, {len(kept)} kept, {len(items) - len(gone)} left on the page']))
+    if bad: sys.exit(1)
+
+def marked(a, b):
+    "(a, b) as HTML with the words that differ marked."
+    x, y = re.findall(r'\w+|\s+|[^\w\s]', a), re.findall(r'\w+|\s+|[^\w\s]', b)
+    outa, outb = '', ''
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, x, y, autojunk=False).get_opcodes():
+        l, r = html.escape(''.join(x[i1:i2])), html.escape(''.join(y[j1:j2]))
+        if op != 'equal':
+            l, r = l and f'<b>{l}</b>', r and f'<b>{r}</b>'
+        outa += l; outb += r
+    return outa, outb
+
+assert marked('a b', 'a c') == ('a <b>b</b>', 'a <b>c</b>')
+
+PAGE = '''<!doctype html><html lang="tr"><meta charset="utf-8"><title>Destinies review</title>
+<style>
+body{font:16px/1.5 -apple-system,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;background:#fff;color:#111}
+section{border:1px solid #ccc;border-radius:8px;padding:1rem;margin:1rem 0}
+section.done{border-color:#393;background:#f4fbf4}
+p,label>span,.text{white-space:pre-wrap;margin:.2rem 0}
+h4{margin:.8rem 0 0;font-size:.8rem;color:#666}
+b{background:#ffe45c;font-weight:700}
+label{display:flex;gap:.6rem;padding:.5rem;border:1px solid #ddd;border-radius:6px;margin:.4rem 0;cursor:pointer}
+textarea{width:100%;box-sizing:border-box;font:inherit;min-height:4rem}
+.why,.doubt{color:#555;font-size:.9rem}.warn{color:#b00}
+#state{position:fixed;top:.5rem;right:1rem;font-size:.9rem}
+</style><div id="state"></div><h1>Destinies review</h1>
+BODY
+<script>
+const state = document.getElementById('state')
+let chain = Promise.resolve(), timer
+function save(s) {
+  const c = s.querySelector('input:checked'), text = s.querySelector('textarea').value
+  let choice = c ? c.value : null
+  if (choice === 'own' && !text.trim()) choice = null
+  const body = JSON.stringify({t: s.dataset.t, idx: +s.dataset.idx, choice, text})
+  chain = chain.then(async () => {
+    const r = await fetch('save', {method: 'POST', headers: {'Content-Type': 'application/json'}, body})
+    if (!r.ok) throw 0
+    s.querySelector('.warn.tags').textContent = (await r.json()).warn
+    s.classList.toggle('done', !!choice)
+    state.textContent = 'Saved'
+  }).catch(() => state.textContent = 'NOT SAVED: is the review window still running?')
+}
+document.querySelectorAll('section').forEach(s => {
+  s.addEventListener('change', e => save(s))
+  s.querySelector('textarea').addEventListener('input', () => {
+    s.querySelector('input[value=own]').checked = true
+    clearTimeout(timer); timer = setTimeout(() => save(s), 400)
+  })
+  s.querySelector('.clear').addEventListener('click', () => {
+    s.querySelectorAll('input').forEach(i => i.checked = false); save(s)
+  })
+})
+</script></html>'''
+
+def card(t, x, key, en, tr, expand):
+    i, e = x['idx'], html.escape
+    def radio(value, title, body):
+        on = ' checked' if str(x.get('choice')) == str(value) else ''
+        return f'<label><input type="radio" name="{t}-{i}" value="{value}"{on}><span><strong>{title}</strong>\n{body}</span></label>'
+    first = marked(tr, x['proposals'][0]['new'])[0] if x['proposals'] else e(tr)
+    out = [f'<section data-t="{t}" data-idx="{i}"{" class=done" if "choice" in x else ""}><small>{t} #{i} {e(key)}</small>',
+           f'<h4>English</h4><p>{e(en)}</p>']
+    if REF.search(en): out.append(f'<details><summary>Full screen</summary><p>{e(expand(en, 0))}</p><p>{e(expand(tr, 1))}</p></details>')
+    out.append(f'<p class="doubt"><strong>In doubt because:</strong> {e(x["doubt"])}</p>')
+    if tr != x['old']: out.append('<p class="warn">This line changed after the finding was made. Check the proposal still fits.</p>')
+    out.append(radio('keep', 'Keep current', first))
+    for n, p in enumerate(x['proposals']):
+        out.append(radio(n, 'Take proposal' + (f' {n + 1}' if len(x['proposals']) > 1 else ''),
+                         marked(tr, p['new'])[1] + f'\n<span class="why">{e(p["why"])}</span>'))
+    out.append(radio('own', 'My own text', f'<span class="why">Type or paste below.</span>'))
+    out.append(f'<textarea>{e(x.get("text", ""))}</textarea><p class="warn tags"></p><button class="clear">Clear my choice</button></section>')
+    return ''.join(out)
+
+def render():
+    body = []
+    for t, cfg in TARGETS.items():
+        items = load_pending(t)
+        if not items: continue
+        rows = load(t); expand = expander(rows); by = {r[0]: r[1:] for r in rows}
+        cards = [(by[x['idx']][0], card(t, x, *by[x['idx']], expand)) for x in items]
+        body.append(f'<h2>{html.escape(cfg["title"])} ({len(items)})</h2>')
+        body += [c for k, c in cards if not k.startswith('ending.')]
+        ends = [c for k, c in cards if k.startswith('ending.')]
+        if ends: body.append(f'<details><summary>Endings ({len(ends)}): spoilers</summary>{"".join(ends)}</details>')
+    return PAGE.replace('BODY', ''.join(body) or '<p>Nothing is waiting for you.</p>')
+
+LOCK = threading.Lock()
+
+class Page(BaseHTTPRequestHandler):
+    def log_message(self, *a): pass
+    def local(self):  # refuse other sites' pages (DNS rebinding)
+        return self.headers.get('Host', '').split(':')[0] in ('127.0.0.1', 'localhost')
+    def reply(self, code, body, kind):
+        self.send_response(code); self.send_header('Content-Type', f'{kind}; charset=utf-8')
+        self.send_header('Cache-Control', 'no-store'); self.end_headers(); self.wfile.write(body.encode())
+    def do_GET(self):
+        if not self.local() or self.path != '/': return self.reply(404, '', 'text/plain')
+        self.reply(200, render(), 'text/html')
+    def do_POST(self):
+        # a JSON content type cannot be sent cross-site without a preflight, which this server never grants
+        if not self.local() or self.path != '/save' or self.headers.get('Content-Type') != 'application/json':
+            return self.reply(404, '', 'text/plain')
+        d = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
+        with LOCK:
+            items = load_pending(d['t']) if d['t'] in TARGETS else []
+            x = next((x for x in items if x['idx'] == d['idx']), None)
+            if x is None: return self.reply(404, '', 'text/plain')
+            x.pop('choice', None); x.pop('text', None)
+            if d['text']: x['text'] = d['text'].replace('\r\n', '\n')
+            c = d['choice']
+            if c is not None: x['choice'] = c if c in ('keep', 'own') else int(c)
+            save_pending(d['t'], items)
+        warn = ''
+        if c == 'own' and straight_quotes(d['text']):
+            warn = 'Saved, but write spoken lines with « … », not straight quotes.'
+        if c == 'own' and sorted(PH.findall(d['text'])) != sorted(PH.findall(x['old'])):
+            warn = 'Saved, but your text must keep these tags: ' + ' '.join(PH.findall(x['old']))
+        self.reply(200, json.dumps({'warn': warn}), 'application/json')
+
+def serve():
+    url = 'http://127.0.0.1:8765/'
+    try: server = ThreadingHTTPServer(('127.0.0.1', 8765), Page)
+    except OSError: webbrowser.open(url); sys.exit(f'Already running: {url}')
+    print(f'Review page: {url}\nYour choices are saved as you click. Close this window when you are done.')
+    webbrowser.open(url)
+    try: server.serve_forever()
+    except KeyboardInterrupt: pass
 
 HEDGE_EN = re.compile(r'\b(seem(s|ed|ingly)?|perhaps|maybe|likely|apparently)\b', re.I)
 HEDGE_TR = re.compile(r'gibi|belki|galiba|görün|benzi|muhtemel|herhalde|olabil|[ae]bilir|sanki|anlaşıl|belli ki|bakılırsa|pekâlâ|ihtimal|olsa gerek')
@@ -388,6 +593,9 @@ if __name__ == '__main__':
     elif cmd == 'apply': apply(args)
     elif cmd == 'fix': fix(args[0], args[1:])
     elif cmd == 'lint': lint(args[0])
+    elif cmd == 'ask': ask(args[0], args[1:])
+    elif cmd == 'serve': serve()
+    elif cmd == 'answers': answers(args[0], args[1:])
     elif cmd == 'screens': screens(args[0], args[1] if len(args) > 1 else None)
     elif cmd == 'changes': changes(args[0], args[1] if len(args) > 1 else 'HEAD')
     else: sys.exit(__doc__)
