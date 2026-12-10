@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 488,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "The wolf doesn't chase you for long, eager to return to more worthwhile prey, but still, you end up dead tired before you finally get away.\n\n[[s:lose.dice.all]]",
+  "old": "Kurt daha değerli bir avın peşine dönmeye hevesli olduğundan seni uzun süre kovalamıyor, ama sonunda kurtulduğunda bitap düşmüş oluyorsun.\n\n[[s:lose.dice.all]]",
+  "new": "Kurt daha değerli bir ava dönmeye hevesli olduğundan seni uzun süre kovalamıyor, ama sonunda kurtulduğunda bitap düşmüş oluyorsun.\n\n[[s:lose.dice.all]]",
+  "why": "'bir avın peşine dönmek' is not a Turkish phrase (peşine düşmek / ava dönmek); the reader stumbles."
+ },
+ {
+  "idx": 595,
+  "label": "mistake",
+  "category": "word",
+  "en": "You carefully examine the dead trunk and something green catches your attention. Is it…? \"Look here!\" shouts the Girl, confirming your suspicion. You recognize a patch of herbs growing among the gnarly roots, despite the chill. \"They're good for both medicine and magic,\" explains the Girl.\n\n[[s:gain.herbs]]",
+  "old": "Ölü gövdeyi dikkatle inceliyorsun; yeşil bir şey gözüne çarpıyor. Yoksa…? « Bak, şurada! » diye bağırıyor Kız, şüpheni doğrulayarak. Boğumlu köklerin arasında, soğuğa rağmen bitmiş bir tutam ot görüyorsun. « Bunlar hem büyüde hem hekimlikte işe yarar, » diye açıklıyor Kız.\n\n[[s:gain.herbs]]",
+  "new": "Ağacın kurumuş gövdesini dikkatle inceliyorsun; yeşil bir şey gözüne çarpıyor. Yoksa…? « Bak, şurada! » diye bağırıyor Kız, şüpheni doğrulayarak. Boğumlu köklerin arasında, soğuğa rağmen bitmiş bir tutam ot görüyorsun. « Bunlar hem büyüde hem hekimlikte işe yarar, » diye açıklıyor Kız.\n\n[[s:gain.herbs]]",
+  "why": "'Ölü gövde' at the Hanged Man's Tree reads as a dead body/torso; English means the dead tree trunk."
+ }
+]
