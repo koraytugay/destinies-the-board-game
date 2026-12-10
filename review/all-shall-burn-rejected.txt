@@ -31,3 +31,4 @@
 #409: Onu kılıçtan geçir kept (user)
 #1456: « Sen yargılanmadan önce… » … « …O'nun tarafından, kept (user); only the last sentence changed
 #976: ruhlarını imzalayıp ona devrediyor kept (user)
+#1705: "Masumiyetin ve saflığın … özlemini çekiyor" kept; a normal genitive, the current line is defensible
