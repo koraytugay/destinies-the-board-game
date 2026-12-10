@@ -8,7 +8,9 @@
     "why": "'soylu Konak' calques 'noble Manor'; a house is not 'soylu' in this sense."
    }
   ],
-  "doubt": "The map also calls this place \"Soylu Konak\" in other lines, so changing it only here would give the house two names."
+  "doubt": "The map also calls this place \"Soylu Konak\" in other lines, so changing it only here would give the house two names.",
+  "text": "take proposal but also change it in other places too..",
+  "choice": "own"
  },
  {
   "idx": 1014,
@@ -19,6 +21,7 @@
     "why": "'ölü olarak yere yığılıyor' is translated-sounding."
    }
   ],
-  "doubt": "This would bring back an earlier wording of the line."
+  "doubt": "This would bring back an earlier wording of the line.",
+  "choice": 0
  }
 ]
