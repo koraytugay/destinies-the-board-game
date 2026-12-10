@@ -1,0 +1,101 @@
+[
+ {
+  "idx": 111,
+  "old": "« Ah, » diyor Cadı, birden fark ederek, « paha biçilmez yardımın için sana bir karşılık vermeliyim herhalde! » Türlü tuhaf eşyasının arasını karıştırıyor. « İşte! Al bunu; nasılsa artık bundan elime düzenli olarak geçecek. »",
+  "proposals": [
+   {
+    "new": "« Ah, » diyor Cadı, birden fark ederek, « paha biçilmez yardımın için sana bir karşılık vermeliyim herhalde! » Türlü tuhaf eşyasının arasını karıştırıyor. « İşte! Al bunu; nasılsa artık elime düzenli olarak geçecek. »",
+    "why": "EN: I'll have a steady supply now anyway. Back-translation: \"from it I will be getting this regularly\", unclear referent; bundan wrongly suggests the item she gives away is the source."
+   }
+  ],
+  "doubt": "bundan may suggest the item she gives you is the source of her supply."
+ },
+ {
+  "idx": 855,
+  "old": "İşe koyuluyorsun; uzun ve kanlı bir iş bu. Fareler tükenene dek saplıyor, çiğniyor, eziyorsun. Bunca kan olmasa, « Bu ev temiz, » diye ilan ederdin.\n\n[[s:gain.coin.2]]",
+  "proposals": [
+   {
+    "new": "İşe koyuluyorsun; uzun ve kanlı bir iş bu. Fareler tükenene dek saplıyor, tepeliyor, eziyorsun. Bunca kan olmasa, « Bu ev temiz, » diye ilan ederdin.\n\n[[s:gain.coin.2]]",
+    "why": "Back-translation rendered 'çiğniyor' as 'chew'; English 'stomp' (on rats). 'çiğnemek' first means to chew, so a reader may stumble. Same sentence also in #597 (batch 009)."
+   }
+  ],
+  "doubt": "çiğniyor can first read as chew; the English is stomp (the same sentence is #597)."
+ },
+ {
+  "idx": 989,
+  "old": "Dindar Hristiyanlar bile bazen hasat kutlamaları için adak bırakır. Yapılacak doğru şey bu gibi geliyor.\n\n[[s:gain.dice.1]]",
+  "proposals": [
+   {
+    "new": "Dindar Hristiyanlar bile bazen hasat kutlamaları için adak bırakır. Bu, yapılacak doğru şey gibi geliyor.\n\n[[s:gain.dice.1]]",
+    "why": "Back-translation read 'bu gibi' as 'this feels like the right thing' only loosely; 'bu gibi' reads as 'such as this', so the sentence has to be read twice. 'gibi' belongs after the whole predicate."
+   }
+  ],
+  "doubt": "Round 1 already reworded this; the reviewer says gibi sits in the wrong place."
+ },
+ {
+  "idx": 1007,
+  "old": "Şeytanın leşini ters çevirmek hiç hoş değil, ama Tüccar'ın mallarının en değerlilerini toplamasına yardım ediyorsun. Ne yazık ki çoğu kurtarılamayacak kadar hasar görmüş, ama adamı memnun edecek kadarı sağlam kalmış.",
+  "proposals": [
+   {
+    "new": "Şeytanın leşini ters çevirmek hiç hoş değil, ama Tüccar'ın mallarının en değerlilerini toplamasına yardım ediyorsun. Ne yazık ki birçoğu kurtarılamayacak kadar hasar görmüş, ama adamı memnun edecek kadarı sağlam kalmış.",
+    "why": "Back-translation says 'most' for English 'a lot'; 'çoğu' = the majority, which the English does not claim."
+   }
+  ],
+  "doubt": "çoğu means most of them; the English only says a lot."
+ },
+ {
+  "idx": 1202,
+  "old": "Geriye kalan fareler krallarının yanına kaçıyor. Kral uzaktan sana bakıyor ve saygıdan tümüyle yoksun bir şekilde eğilip selam veriyor. Sen de aynı şekilde karşılık verirken, ayaklarının dibinde duran basit bir tılsım fark ediyorsun.",
+  "proposals": [
+   {
+    "new": "Geriye kalan fareler krallarının yanına kaçıyor. Kral uzaktan sana bakıyor ve saygıdan tümüyle yoksun bir şekilde eğilip selam veriyor. Sen de aynı şekilde karşılık verirken, senin ayaklarının dibinde duran basit bir tılsım fark ediyorsun.",
+    "why": "EN: at YOUR feet. Back-translation read it as the King's feet (talisman lying at his feet); the sentence has the King as subject throughout, so a bare ayaklarının reads as his."
+   }
+  ],
+  "doubt": "A bare ayaklarının may read as the King's feet; the English says your feet."
+ },
+ {
+  "idx": 1496,
+  "old": "Bunu daha önce de yaptın. Kan yeniden akıyor ve artık öylesine zayıfsın ki. Ama iş tamam.",
+  "proposals": [
+   {
+    "new": "Bunu daha önce de yaptın. Kan yeniden akıyor ve artık çok güçsüzsün. Ama iş tamam.",
+    "why": "Back-translation 'so weak that.' shows a dangling 'öylesine … ki.' clause; English is a plain statement 'you are so very weak now'."
+   }
+  ],
+  "doubt": "öylesine zayıfsın ki ends on a hanging ki; the English is a plain statement."
+ },
+ {
+  "idx": 1698,
+  "old": "Hayaleti izle.",
+  "proposals": [
+   {
+    "new": "Hayaletin peşinden git.",
+    "why": "Back-translation read 'Hayaleti izle' as 'Watch the ghost'; izlemek first means watch, while the English says follow."
+   }
+  ],
+  "doubt": "izle can read as watch; the English button says follow."
+ },
+ {
+  "idx": 1978,
+  "old": "Varlık sana kükrüyor; elinde birden alevden bir kılıç beliriyor. Parıltı dayanılmaz; gözlerin bir anlığına görmez oluyor. Salıverilmeyi bekleyen tanrısal gücün kulakları sağır eden gümbürtüsü bütün öteki sesleri bastırıyor.",
+  "proposals": [
+   {
+    "new": "Varlık sana kükrüyor; onun elinde birden alevden bir kılıç beliriyor. Parıltı dayanılmaz; gözlerin bir anlığına görmez oluyor. Salıverilmeyi bekleyen tanrısal gücün kulakları sağır eden gümbürtüsü bütün öteki sesleri bastırıyor.",
+    "why": "Back-translation read the sword as appearing in the player's hand: after 'sana kükrüyor' a bare 'elinde' can be taken as yours; English says 'in its hand'."
+   }
+  ],
+  "doubt": "A bare elinde may read as the sword appearing in your hand, not the being's."
+ },
+ {
+  "idx": 2073,
+  "old": "« Davana pek yardımım dokunmaz, » diyor. « Ama başarmanı gerçekten umuyorum. Şu lanet olası haşaratı avladığını duydum. Al, bunu al! » Sana iyi yapılmış bir hayvan tuzağı uzatıyor. « İşine yarayacaktır. »",
+  "proposals": [
+   {
+    "new": "« Davana pek yardımım dokunmaz, » diyor. « Ama başarmanı gerçekten umuyorum. Şu lanet olası haşaratı avlıyormuşsun diye duydum. Al, bunu al! » Sana iyi yapılmış bir hayvan tuzağı uzatıyor. « İşine yarayacaktır. »",
+    "why": "EN: I heard you ARE hunting the vermin (ongoing). The Turkish avladığını says you hunted (past); back-translation gave \"hunted\"."
+   }
+  ],
+  "doubt": "avladığını reads as hunted (past); the English says you are hunting now. The proposed wording may itself sound odd."
+ }
+]
