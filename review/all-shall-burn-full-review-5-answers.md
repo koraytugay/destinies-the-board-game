@@ -18,7 +18,7 @@ Fix: Başka bir canavar toprakları kasıp kavuruyor. Lanetli kışın eski masa
 [[s:lose.dice.1]]
 Why: Back-translation: 'the camp lies reduced to ruin'. Meaning is right, but 'hâlde yatıyor' copies English 'lies in ruins'; a camp does not 'yatmak' in Turkish.
 
-### [ ] #210
+### [x] #210: take
 EN: A cursed creature, both a beast and a man, howls its pain to the hidden moon. Horse carcasses surround it, while survivors cower under overturned wagons. Soon, it'll find them.
 TR: Hem canavar hem insan olan lanetli bir yaratık, acısını saklı aya doğru uluyor. Etrafında at leşleri var; hayatta kalanlar ise devrilmiş arabaların altına sinmiş. Çok geçmeden onları bulacak.
 Fix: Hem canavar hem insan olan lanetli bir yaratık, acısını saklı aya doğru uluyor. Etrafında at leşleri var; hayatta kalanlar ise devrilmiş arabaların altına sinmiş. Yaratık çok geçmeden onları bulacak.
