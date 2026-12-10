@@ -1,0 +1,83 @@
+[
+ {
+  "idx": 956,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "\"Oh kindred spirit I can see, \ndo tell me how it came to be \nthat one so wicked of the soul \nwill for the good of many toll?\"",
+  "old": "« Ey kardeş ruh, gördüm hemen;\nanlat bana, nasıl, neden\nruhu kapkara, kötü mü kötü\nbiri, çoğunun hayrına ter döktü? »",
+  "new": "« Ey kardeş ruh, görüyorum seni,\nanlat bana, nasıl oldu da\nruhu bu kadar kötü biri\npek çoklarının iyiliği için didiniyor? »",
+  "why": "User answer: Rat King's verse as plain exact prose, no rhyme, line breaks as in the English."
+ },
+ {
+  "idx": 959,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "\"You think the weight of soul you bear\nwill somehow cause your god to care?\"\nIt laughs.\n\"The time has come: a final test\nbefore this earth is put to rest.\nThe first seal's broken, so beware!\"",
+  "old": "« Taşıdığın ruh yüküyle, sanki\ntanrın seni umursar mı ki? »\nGülüyor.\n« Vakit geldi, işte son sınav bu,\nsonra dünya uyur ebedî uykuyu.\nİlk mühür kırıldı, sakın ha! »",
+  "new": "« Taşıdığın ruh yükünün\ntanrının umurunda olmasını sağlayacağını mı sanıyorsun? »\nGülüyor.\n« Vakit geldi: son bir sınav,\nbu dünya toprağa verilmeden önce.\nİlk mühür kırıldı, o yüzden dikkat et! »",
+  "why": "User answer: Rat King's verse as plain exact prose, no rhyme, line breaks as in the English."
+ },
+ {
+  "idx": 962,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "\"Oh, pure of heart, can you not tell\n that you approach a thing of Hell?\"\nIt speaks in mocking exaltation.\n\"Why would I answer one so low?\nYou bore me, mortal. Off you go!\"\nBefore you can respond, it swats you away effortlessly. \n[[s:poi.RatKing.running]]\n\n[[s:lose.dice.1]]",
+  "old": "« Ey saf yürekli, sezmez mi gönlün\ncehennemden bir şeye yaklaştığını bugün? »\nAlaycı bir coşkuyla konuşuyor.\n« Ne diye cevap vereyim senin gibi değersiz birine?\nSıktın beni, ölümlü. Haydi, tut yolunu! »\nSen daha karşılık veremeden, seni hiç zorlanmadan savurup atıyor. \n[[s:poi.RatKing.running]]\n\n[[s:lose.dice.1]]",
+  "new": "« Ey saf yürekli, anlayamıyor musun\ncehennemden bir şeye yaklaştığını? »\nAlaycı bir coşkuyla konuşuyor.\n« Ne diye cevap vereyim senin gibi değersiz birine?\nSıktın beni, ölümlü. Haydi, tut yolunu! »\nSen daha karşılık veremeden, seni hiç zorlanmadan savurup atıyor. \n[[s:poi.RatKing.running]]\n\n[[s:lose.dice.1]]",
+  "why": "User answer: Rat King's verse as plain exact prose, no rhyme, line breaks as in the English."
+ },
+ {
+  "idx": 967,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "As you ask, the beast gives you a toothy grin and responds: \n\"Strange tidings passing time shall bring,\nand I'm the one the rats call king!\nOutside the realms of wrong and right,\nLight-Bringer and his father bright\nhave sent me in this fateful hour,\nensuring all shall be devoured.\"\n\n[[cs:poi.RatKing.reward.Demon]]",
+  "old": "Sen sorunca yaratık dişlerini göstererek sırıtıyor ve şöyle cevap veriyor:\n« Tuhaf haberler getirecek geçen zaman;\nfarelerin kral dediği benim, inan!\nDoğrunun da yanlışın da ötesinden\nIşık Getiren'le parlak babası\ngönderdi beni bu yazgılı anda:\nher şey yutulacak, kalmayacak ortada! »\n\n[[cs:poi.RatKing.reward.Demon]]",
+  "new": "Sen sorunca yaratık dişlerini göstererek sırıtıyor ve şöyle cevap veriyor:\n« Tuhaf haberler getirecek geçen zaman,\nve farelerin kral dediği benim!\nDoğru ile yanlışın diyarlarının dışında,\nIşık Getiren ve parlak babası\nbeni bu kaderli saatte gönderdi,\nher şeyin yutulmasını sağlamak için! »\n\n[[cs:poi.RatKing.reward.Demon]]",
+  "why": "User answer: Rat King's verse as plain exact prose, no rhyme, line breaks as in the English."
+ },
+ {
+  "idx": 972,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "The demon almost effortlessly picks you up, and you know better than to struggle. Its breath stinks of rot and sulfur as it speaks:\n\"Why would I speak to one so low?\nYou bore me, mortal. Off you go!\"\nIt flicks you aside, and you tumble to the ground. The rats watch in silence, waiting for a command. You run before it happens.",
+  "old": "İblis seni neredeyse hiç zorlanmadan yerden kaldırıyor; çırpınmanın akıllıca olmayacağını biliyorsun. Konuşurken nefesi çürük ve kükürt kokuyor:\n« Ne diye cevap vereyim senin gibi değersiz birine?\nSıktın beni, ölümlü. Haydi, tut yolunu! »\nSeni bir fiskeyle kenara savuruyor, sen de yere yuvarlanıyorsun. Fareler sessizce izliyor, bir buyruk bekliyor. O buyruk gelmeden kaçıyorsun.",
+  "new": "İblis seni neredeyse hiç zorlanmadan yerden kaldırıyor; çırpınmanın akıllıca olmayacağını biliyorsun. Konuşurken nefesi çürük ve kükürt kokuyor:\n« Ne diye cevap vereyim senin gibi değersiz birine?\nSıktın beni, ölümlü. Haydi, tut yolunu! »\nSeni bir fiskeyle kenara savuruyor, sen de yere yuvarlanıyorsun. Fareler sessizce izliyor, bir buyruk bekliyor. O buyruk gelmeden kaçıyorsun.",
+  "why": "User answer: Rat King's verse as plain exact prose, no rhyme, line breaks as in the English."
+ },
+ {
+  "idx": 559,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "\"Why would you mock my great desires when I command infernal fires?\" it roars, swatting you aside with little effort.\n\n[[s:lose.power.1]]",
+  "old": "« Cehennem ateşi yanar emrimle, alay mı edersin ulu emelimle? » diye kükrüyor ve seni hiç zorlanmadan bir kenara savuruyor.\n\n[[s:lose.power.1]]",
+  "new": "« Cehennem ateşlerine ben hükmederken, büyük arzularımla neden alay ediyorsun? » diye kükrüyor ve seni hiç zorlanmadan bir kenara savuruyor.\n\n[[s:lose.power.1]]",
+  "why": "User answer: Rat King's verse as plain exact prose, no rhyme, line breaks as in the English."
+ },
+ {
+  "idx": 2006,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "\"And still you're unafraid to fight against the beast of endless night? Come see the wrath that I shall bring when mortal man dares fight a King!\" says the Rat King, emerging from its palace. But the King looks… somehow weakened, or drained? Your chance has come! Charge!",
+  "old": "« Korkmadan mı geldin yine, sonsuz gecenin canavarına? Gel de gör gazabımı, ölümlü kul kafa tutarsa Kral'a! » diyor Fare Kral, konağından çıkarken. Ama Kral… bir şekilde zayıflamış, tükenmiş gibi görünüyor. Fırsat ayağına geldi! Saldır!",
+  "new": "« Ve hâlâ sonsuz gecenin canavarına karşı savaşmaktan korkmuyor musun? Ölümlü insan bir Kral'a karşı savaşmaya kalkıştığında getireceğim gazabı gel de gör! » diyor Fare Kral, konağından çıkarken. Ama Kral… bir şekilde zayıflamış, tükenmiş gibi görünüyor. Fırsat ayağına geldi! Saldır!",
+  "why": "User answer: Rat King's verse as plain exact prose, no rhyme, line breaks as in the English."
+ },
+ {
+  "idx": 1625,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "The beast watches you very attentively. Its eyes are pits of darkness. \n\"Take heed and witness, mortal thing,\nfor God above gave rats their king.\nAnd now His test must I perform, \nto break the earth to its new form. \nYou may seek methods to resist, \nbut know this…\" \nIt pauses, enjoying your anticipation…\n\"With Famine's Feast was End released.\" \nIts retinue of rats parts before you, as it lets you leave. Its words, half understood, weigh heavy.",
+  "old": "Yaratık seni büyük bir dikkatle izliyor. Gözleri birer karanlık kuyu.\n« Dinle ve tanık ol, ey ölümlü varlık:\nyücelerdeki Tanrı farelere kral verdi artık.\nŞimdi O'nun sınavını yerine getirmeliyim,\ndünyayı kırıp yeni biçimine sokmalıyım.\nKarşı koymanın yollarını arayabilirsin belki,\nama şunu bil… »\nDuraksıyor; senin merakla beklemenden zevk alıyor…\n« Kıtlık Şöleni'yle salıverildi Son. »\nYaratık gitmene izin verirken etrafındaki fareler önünde iki yana açılıyor. Ancak yarısını anlayabildiğin sözleri içine ağır bir yük gibi çöküyor.",
+  "new": "Yaratık seni büyük bir dikkatle izliyor. Gözleri birer karanlık kuyu.\n« Dikkat et ve tanık ol, ölümlü varlık,\nçünkü yukarıdaki Tanrı farelere kralını verdi.\nŞimdi O'nun sınavını yerine getirmeliyim,\ndünyayı yeni biçimine kavuşturmak üzere kırmak için.\nKarşı koymanın yollarını arayabilirsin,\nama şunu bil… »\nDuraksıyor; senin merakla beklemenden zevk alıyor…\n« Kıtlık Şöleni'yle Son salıverildi. »\nYaratık gitmene izin verirken etrafındaki fareler önünde iki yana açılıyor. Ancak yarısını anlayabildiğin sözleri içine ağır bir yük gibi çöküyor.",
+  "why": "User answer: Rat King's verse as plain exact prose, no rhyme, line breaks as in the English."
+ },
+ {
+  "idx": 2100,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "The demon pauses its frolicking and turns toward you. It's easily twice your size, and you can't help but notice that the rats following it now surround you in a tight circle. It grins at you, showing a frightening number of sharp teeth.\n\"Hello, hello, my honored guest!\nDo you enjoy God's little test?\"\nYou realize you can't move. A living carpet of rats surrounds your feet, binding you in place.",
+  "old": "İblis hoplayıp zıplamayı bırakıp sana dönüyor. Boyu en az senin iki katın kadar ve peşindeki farelerin artık etrafını sıkı bir çember gibi sardığını fark etmeden edemiyorsun. Ürkütücü sayıda sivri dişini göstererek sana sırıtıyor.\n« Merhaba, merhaba, konuğum şerefli!\nTanrı'nın küçük sınavı, söyle, keyifli mi? »\nKımıldayamadığını fark ediyorsun. Farelerden oluşan canlı bir halı ayaklarını sarmış, seni olduğun yere çiviliyor.",
+  "new": "İblis hoplayıp zıplamayı bırakıp sana dönüyor. Boyu en az senin iki katın kadar ve peşindeki farelerin artık etrafını sıkı bir çember gibi sardığını fark etmeden edemiyorsun. Ürkütücü sayıda sivri dişini göstererek sana sırıtıyor.\n« Merhaba, merhaba, şerefli konuğum!\nTanrı'nın küçük sınavından keyif alıyor musun? »\nKımıldayamadığını fark ediyorsun. Farelerden oluşan canlı bir halı ayaklarını sarmış, seni olduğun yere çiviliyor.",
+  "why": "User answer: Rat King's verse as plain exact prose, no rhyme, line breaks as in the English."
+ }
+]
