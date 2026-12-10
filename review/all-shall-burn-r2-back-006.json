@@ -1,0 +1,29 @@
+[
+ {
+  "idx": 409,
+  "label": "mistake",
+  "category": "added",
+  "en": "Cut it down!",
+  "old": "Onu kılıçtan geçir!",
+  "new": "Onu yere ser!",
+  "why": "Back-translation 'put him to the sword': the Turkish adds a sword, and 'kılıçtan geçirmek' means to slaughter; English only says Cut it down."
+ },
+ {
+  "idx": 1686,
+  "label": "mistake",
+  "category": "word",
+  "en": "You compare your life-threatening experiences to his martyrdom. The words ring hollow as you realize self-aggrandizement will not help you.",
+  "old": "Ölümle burun buruna geldiğin anları onun şehitliğiyle kıyaslıyorsun. Kendini büyütmenin sana bir yararı olmayacağını anlarken sözlerin içi boş çınlıyor.",
+  "new": "Ölümle burun buruna geldiğin anları onun şehitliğiyle kıyaslıyorsun. Kendini yüceltmenin sana bir yararı olmayacağını anlarken sözlerin içi boş çınlıyor.",
+  "why": "Back-translation 'making yourself bigger': 'kendini büyütmek' reads as enlarging yourself, not self-aggrandizement."
+ },
+ {
+  "idx": 1326,
+  "label": "mistake",
+  "category": "who",
+  "en": "\"Do you remember how we met?\" she asks, seeming much more human now… like back then. \"They were mocking you, the common folk! And I never suspected that among the decisions I'd have to make on my way to ascension would be whether to join them!\" Shame cuts deep. Why were you chosen? Weren't there any knights more worthy?",
+  "old": "« Nasıl tanıştığımızı hatırlıyor musun? » diye soruyor; şimdi çok daha insan gibi görünüyor… tıpkı o zamanki gibi. « Sıradan halk seninle alay ediyordu! Yükselişe giden yolumda vermem gereken kararlardan birinin, onlara katılıp katılmamak olacağını hiç tahmin etmemiştim! » Utanç seni derinden yaralıyor. Neden sen seçildin? Daha layık şövalyeler yok muydu?",
+  "new": "« Nasıl tanıştığımızı hatırlıyor musun? » diye soruyor Kehanetteki Kadın; şimdi çok daha insan gibi görünüyor… tıpkı o zamanki gibi. « Sıradan halk seninle alay ediyordu! Yükselişe giden yolumda vermem gereken kararlardan birinin, onlara katılıp katılmamak olacağını hiç tahmin etmemiştim! » Utanç seni derinden yaralıyor. Neden sen seçildin? Daha layık şövalyeler yok muydu?",
+  "why": "Back-translation 'he/she asks': the screen names nobody and Turkish drops the gender, so the speaker can be any of the three judges; the neighbouring laughing screens name theirs."
+ }
+]
