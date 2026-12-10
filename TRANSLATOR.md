@@ -64,6 +64,7 @@ Change a line only if it is **wrong** (meaning, who/whose, grammar, punctuation,
 23. **The word order a Turkish writer would choose.** *It's my crow that I need* → `bana kargam lazım` (not `bana lazım olan kargam`). Don't leave a long modifier chain that has to be read twice (`senin bile senden beklemeyeceğin` → `senin bile kendinden beklemeyeceğin`).
 
 ### D. Form
+- One Turkish text per entry: no commentary, explanation or alternative versions inside a text. Doubts go to the notes file (step 5).
 - Spoken lines always use « … », never straight "…" (`check` rejects them). Address the player as `sen` even where the English is formal (yes/no system questions may be impersonal: `Ana menüye dönülsün mü?`). Story text in literary present tense; endings (`ending.*`) in past tense. Choices and buttons are short imperatives. Debug labels (`n recruit`, `.SOLO MANAGER`) never show: leave them or translate them plainly.
 - Translate the **English**, always. The game must behave as the English version does. If `en` is a label for a screen that only another language shows (e.g. "FRENCH ERRATA TEXT FOR…", a correction for the French printed cards; the English game never shows it), write exactly `[[empty]]`, the game's own blank text. Report any such entry.
 - Keep every placeholder and markup tag exactly as written: `[[...]]` (including what's inside), `<...>`, `{0}`, `[small]…[/small]`, `[tech]`, `[header]`. You may move them within the sentence. Keep line breaks (`\n`) where the English has them, with no leading spaces.
