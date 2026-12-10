@@ -182,7 +182,7 @@ Open name questions are in `review/feast-of-famine-questions.md`; the picks belo
   - Healer = `Şifacı` (a man; herbs and tinctures); Witch = `Cadı` (an old woman; he and she quarrel; also *old hag* = `yaşlı cadı`). Two different people: `Şifacı` is never the `Cadı`.
   - Bishop = `Piskopos` (in the convent chapel; novices = `çömezler`); Gardener = `Bahçıvan` (a woman of the convent; *Convent Garden* = `Manastır Bahçesi`); Old Widow / the Widow = `Yaşlı Dul` / `Dul` (near the Inn, keeps a pagan shrine); Storyteller (old, in the orchard) = `Hikâyeci` (*Ask the Storyteller for a story* = `Hikâyeciden bir hikâye iste`).
   - Orphan Girl / the Orphan = `Yetim Kız` / `Yetim` (the thief of the outskirts; also `poi.Thief`; the same person as the Farmer's *thieving wench*); *Thieves' Camp* = `Hırsızların Kampı`.
-  - Road Warden / the Warden = `Yol Bekçisi` / `Bekçi` (likes his drink and music; he lives to the west; not the Gardener or the Innkeeper).
+  - Road Warden / the Warden = `Yol Bekçisi` / `Bekçi` (user; likes his drink and music; he lives to the west; not the Gardener or the Innkeeper).
   - Rat King = `Fare Kral` (the hellish beast of the palace; *the King* = `Kral`; *Light-Bringer* in its rhyme = `Işık Getiren`); rat = `fare`, Rat Swarm = `Fare Sürüsü`, *vermin* = `haşarat`.
   - devil / imp (the small horned rat-like creatures; *devilish* = `şeytani`) = `şeytan` / `küçük şeytan`; *beast of hell* = `Cehennem canavarı`; hell = `cehennem`. Not `İblis` (that is the Demon of Hunger of other scenarios).
   - the Lord's angel = `Rab'bin meleği` (*Angel* = `Melek`); the figure crowned with antlers = `boynuzlu` (*crowned with antlers* = `geyik boynuzlarıyla taçlanmış`); ghostly warrior of old = `eski çağlardan kalma bir savaşçı hayaleti`.

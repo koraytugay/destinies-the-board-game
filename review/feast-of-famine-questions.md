@@ -19,7 +19,7 @@ English: *Some distance away, you see the Road Warden, beckoning you to come clo
 - A: `Yol Bekçisi`, short `Bekçi` (pick)
 - B: `Yol Muhafızı`, short `Muhafız`
 - C: `Yol Gözcüsü`, short `Gözcü`
-Answer:
+Answer: A, `Yol Bekçisi` / `Bekçi`
 
 ## 4. The small devils
 English: *Among them, a small, laughing devil beckons.* (also *imp*, *devilish servants*; `İblis` is the Demon of Hunger of All Shall Burn.)
