@@ -77,3 +77,6 @@
 - #13, #83, #631, #634: the Farmer's *And you know what?* = `Bak ne diyeceğim?` / `Hem bak ne diyeceğim?`; *this will not stand* = `bu böyle kalamaz`.
 - #1600: James 1:2–3 in the wording of the modern Turkish Bible (`Kardeşlerim, çeşitli denemelerle…`).
 - #622: *the fated feast* = `o uğursuz şölen`; #1459, #206 *a ghostly figure … dressed like a warrior of old* = `eski çağlardan kalma bir savaşçı gibi giyinmiş … hayalet bir karaltı`.
+- #1272: the dog as the garden's *new guardian* = `koruyucu` (`bekçi` is the Road Warden).
+- #1278: the Innkeeper's *hoard of supplies* = `malzeme yığını` (not `erzak`).
+- #204: *sacrifices … offerings of grain* = `sunular … tahıl adakları`.
