@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 976,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "A devilish trader laughs as the innocent sign away their souls.",
+  "old": "Şeytani bir tüccar kahkahalar atıyor; masumlar ruhlarını imzalayıp ona devrediyor.",
+  "new": "Şeytani bir tüccar kahkahalar atıyor; masumlar ruhlarını bir imzayla ona devrediyor.",
+  "why": "Back-translation 'sign their souls and hand them over': 'ruhlarını imzalayıp' reads as signing the souls themselves, a calque of 'sign away'."
+ }
+]
