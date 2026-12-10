@@ -27,10 +27,10 @@ TR: Şeytani bir tüccar kahkahalar atıyor; masumlar ruhlarını imzalayıp ona
 Fix: Şeytani bir tüccar kahkahalar atıyor; masumlar ruhlarını bir imzayla ona devrediyor.
 Why: Back-translation 'sign their souls and hand them over': 'ruhlarını imzalayıp' reads as signing the souls themselves, a calque of 'sign away'.
 
-### [ ] #601
+### [x] #601: user wording
 EN: "Not for me the chalice of flame." She bows her head, bloody tears flowing from her eyes. "Not for me the prophecy. Only this monstrous curse." She gestures toward her retinue of damned souls. "End my torment to end theirs. Bring me the blood I so crave and awaken my monstrous form. Then… cut me down. Please."
 TR: « Alevden kadeh bana nasip değil. » Başını eğiyor; gözlerinden kanlı yaşlar akıyor. « Kehanet de bana nasip değil. Yalnızca bu canavarca lanet. » Yanındaki lanetli ruhları gösteriyor. « Onlarınkine son vermek için benim azabıma son ver. Bu kadar arzuladığım kanı bana getir ve canavar hâlimi uyandır. Sonra… canımı al. Lütfen. »
-Fix: « Alevden kadeh bana nasip değil. » Başını eğiyor; gözlerinden kanlı yaşlar akıyor. « Kehanet de bana nasip değil. Yalnızca bu canavarca lanet. » Yanındaki lanetli ruhları gösteriyor. « Onların azabına son vermek için benimkine son ver. Bu kadar arzuladığım kanı bana getir ve canavar hâlimi uyandır. Sonra… canımı al. Lütfen. »
+Fix: « Alevden kadeh bana nasip değil. » Başını eğiyor; gözlerinden kanlı yaşlar akıyor. « Kehanet de bana nasip değil. Yalnızca bu canavarca lanet. » Yanındaki lanetli ruhları gösteriyor. « Onların azabına son vermek için benim azabıma son ver. Bu kadar arzuladığım kanı bana getir ve canavar hâlimi uyandır. Sonra… canımı al. Lütfen. »
 Why: "Onlarınkine" comes before the noun it stands for (azap); the back-translation had to guess it as "to end theirs" with nothing preceding to attach to.
 
 ### [ ] #635
