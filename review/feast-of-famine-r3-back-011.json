@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1698,
+  "label": "mistake",
+  "category": "word",
+  "en": "Follow the ghost.",
+  "old": "Hayaleti izle.",
+  "new": "Hayaletin peşinden git.",
+  "why": "Back-translation read 'Hayaleti izle' as 'Watch the ghost'; izlemek first means watch, while the English says follow."
+ }
+]
