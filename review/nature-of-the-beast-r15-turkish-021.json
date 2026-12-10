@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1461,
+  "label": "mistake",
+  "category": "who",
+  "en": "Success or failure, you've done all you could. You scoured the land in search of power; you harnessed it with magic beyond your skill. Your strength is spent.",
+  "old": "Başarsan da başarmasan da, elinden gelen her şeyi yaptın. Güç bulmak için diyarı karış karış aradın; onu, ustalığını aşan bir büyüyle dizginledin. Takatin kalmadı.",
+  "new": "Başarsan da başarmasan da, elinden gelen her şeyi yaptın. Güç bulmak için diyarı karış karış aradın; bulduğun gücü, ustalığını aşan bir büyüyle dizginledin. Takatin kalmadı.",
+  "why": "\"onu\" follows \"diyarı karış karış aradın\", so it reads as the land (diyar) was harnessed; the English \"it\" is the power."
+ }
+]
