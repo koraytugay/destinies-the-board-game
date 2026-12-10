@@ -40,7 +40,7 @@
  "943": "Fareler çok kalabalık. Dövüşüyorsun, sonra kaçıyorsun, ama önünü kesiyorlar; dikenlerle haşarat sürüleri arasında kapana kısılıyorsun. Canını pahalıya satmaya hazırlanıyorsun, ama birden kulaklarını yakan bir dilde kısa bir buyruk duyuyorsun. Fareler önünde aralanıp sana yol açıyor. İblis gülüyor. Neden gitmene izin verdi?\n\n[[s:gain.exp.1]]",
  "964": "Tuzağın ilk kurbanını yakalıyor ve öbürleri vahşi bir açlıkla can çekişen soydaşlarını hemen yiyip bitiriyor. Bu onları zerre kadar doyurmuyor, bu yüzden dikkatlerini sana çeviriyorlar. Kaçıyorsun.\n\n[[s:lose.last-scanned]]",
  "951": "Hayır. Aç sürüden kaçarken çabucak anladığın gibi, bu burada işe yaramaz.\n\n[[s:gain.dexterity.1]]",
- "956": "« Ey kardeş ruh, gördüm hemen;\nanlat bana, nasıl, neden\nruhu kapkara, kötü mü kötü\nbiri, çoğunun hayrına ter döktü? »",
- "959": "« Taşıdığın ruh yüküyle, sanki\ntanrın seni umursar mı ki? »\nGülüyor.\n« Vakit geldi, işte son sınav bu,\nsonra dünya uyur ebedî uykuyu.\nİlk mühür kırıldı, sakın ha! »",
- "962": "« Ey saf yürekli, sezmez mi gönlün\ncehennemden bir şeye yaklaştığını bugün? »\nAlaycı bir coşkuyla konuşuyor.\n« Ne diye cevap vereyim senin gibi değersiz birine?\nSıktın beni, ölümlü. Haydi, tut yolunu! »\nSen daha karşılık veremeden, seni hiç zorlanmadan savurup atıyor. \n[[s:poi.RatKing.running]]\n\n[[s:lose.dice.1]]"
+ "956": "« Ey kardeş ruh, görüyorum seni;\nanlat bana, nasıl oldu da\nruhu bu kadar kötü biri\npek çoklarının iyiliği için didinecek? »",
+ "959": "« Taşıdığın ruh yükü yüzünden\ntanrının seni umursayacağını mı sanıyorsun? »\nGülüyor.\n« Vakit geldi: son bir sınav,\nbu dünya ebedî uykusuna yatmadan önce.\nİlk mühür kırıldı, o yüzden dikkat et! »",
+ "962": "« Ey saf yürekli, anlayamıyor musun\ncehennemden bir şeye yaklaştığını? »\nAlaycı bir coşkuyla konuşuyor.\n« Ne diye cevap vereyim senin gibi değersiz birine?\nSıktın beni, ölümlü. Haydi, tut yolunu! »\nSen daha karşılık veremeden, seni hiç zorlanmadan savurup atıyor. \n[[s:poi.RatKing.running]]\n\n[[s:lose.dice.1]]"
 }
