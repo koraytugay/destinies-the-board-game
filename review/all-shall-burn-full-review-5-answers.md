@@ -42,7 +42,7 @@ TR: Ayak bastığı yerde taşlar çatlıyor, otlar kuruyor. Gittiği her yere g
 Fix: Ayak bastığı yerde taşlar çatlıyor, otlar kuruyor. Gittiği her yerde gölgeler peşinden geliyor. Alevinin ışığı hiçbir teselli getirmiyor. « Yargılanmaya mı geldin? » Sesini duyuyorsun; tümüyle insana ait değil.
 Why: 'her yere ... onu izliyor' is ungrammatical (dative with izlemek); the back-translator had to repair it with 'follow her too'.
 
-### [ ] #215
+### [x] #215: take
 EN: The revelations shine bright, searing marks into your soul in the moment of illumination.
 TR: Aydınlanma anında açığa çıkan gerçekler parıl parıl parlıyor ve ruhuna izler dağlıyor.
 Fix: Aydınlanma anında açığa çıkan gerçekler parıl parıl parlıyor ve ruhunda yakıcı izler bırakıyor.
