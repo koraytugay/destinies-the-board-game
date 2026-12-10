@@ -85,3 +85,8 @@
 - #632, #1237, #4: *an Orphan* = `bir Yetim` (capitalised, as in the English); #1554 *a famished-looking Girl* = `bir kız` (lowercase, first sighting).
 - #98 (`poi.StoneCircle.run.common`): *Run until…* kept as an imperative (`koş`).
 - #62, #628: the Shrine to the Fallen = `anıt`.
+- #1205: *strike at the heart* = `Düşmanı kalbinden vurmanın` (object `düşman` added; Turkish needs one).
+- #1984: *the fateful sheep* = `o uğursuz koyun` (as *fated feast*, #622).
+- #1020: *The Healer quarreled* = `Şifacı benimle kavga etti` (with her, implied).
+- #702: *it* (the drowning imp) named `Şeytanın` (bare `boğuluşunu` could read as yours).
+- progress.*: *the Palace* = `konağa` (lowercase, as #1128); *recruit* (S path) = `yandaş`; W-path *shrine restored* = `küçük tapınak yeniden canlandırıldı` (as #486).
