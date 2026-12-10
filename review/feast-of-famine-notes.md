@@ -25,3 +25,9 @@
 - #318: *It beats its wings* opens with `Melek` (named for clarity); *the vile talismans you destroyed* (ritual items) = `tılsımlar`; *the circle by the river* = `çember`.
 - #520, #512: *Skill Marker* = `Beceri işaretçisi` (added to GLOSSARY game terms, after *Beceri testi* / *Eylem işaretçisi*).
 - #554: *she* (fence, tools) taken as the Orphan Girl with the sheep; no name in the Turkish either.
+- #540: *a long dead priestess* (pagan, stone circle) = `kadın rahip` (`rahibe` is the Nun).
+- #588: *the Ancient One* (Woodsman path) = `Kadim Olan`.
+- #559: the Rat King's couplet as loose-rhyme verse.
+- #24: *Steal some.* = `Biraz aşır.` (`Biraz çal` also reads as "play a bit").
+- #2032: *Flood it.* (context not found, probably a nest) = `Suyla doldur.`
+- #679: the English typo *A dreadful times* read as *Dreadful times* = `Ne korkunç günler`.
