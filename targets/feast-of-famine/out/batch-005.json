@@ -10,7 +10,7 @@
  "989": "Dindar Hristiyanlar bile bazen hasat kutlamaları için adak bırakır. Yapılacak doğru şey bu gibi geliyor.\n\n[[s:gain.dice.1]]",
  "1001": "Parası kıt; bunu düzeltmek için eşyalarından bazılarını sana seve seve satacak.\n\n[tech]Marangoz'un Ticaret destesini kullan.[/tech]",
  "1008": "« Madem bu kadar ısrar ediyorsun… » Marangoz derin bir iç çekiyor. « Paranı kabul edeceğim. »",
- "1012": "« Hayır! Paranı kabul edemem; çok iyisin! » İçinin ikiye bölündüğünü açıkça görüyorsun.\n\n[[s:gain.intelligence.1]]",
+ "1012": "« Hayır! Paranı kabul edemem; çok iyisin! » İkilemde kaldığını açıkça görüyorsun.\n\n[[s:gain.intelligence.1]]",
  "1034": "Bu değirmenin yanında suların altına batan hiçbir şey bir daha yüzeye çıkmaz. O eski şey artık yok ve halk hikâyelerinin doğru olmasını yürekten umuyorsun. Bu toprakların putperest ibadetine ihtiyacı yok. Bu yerle işin bitti; buraya daha fazla ritüel eşyası bırakıp burayı da büyülü bir yere dönüştürmekten korkarsın.\n\n[[s:lose.last-scanned]]\n[[s:gain.intelligence.1]] [[s:gain.power.1]] [[s:gain.dexterity.1]]\n\n[[s:progress.feedback.ritual]]",
  "1038": "Bundan kurtulmak için bir neden yok. Yok etmek için suya bir Ritüel eşyası at.",
  "1040": "Nehrin bu kesiminde boğduğun hiçbir şeyin bir daha yüzeye çıkmayacağı söylenir. Çarka var gücünle vuruyorsun; çark sarsılıp dönüyor. Bu, küçük şeytanın dengesini kaybetmesine yetiyor. [[s:poi.WaterWheel.success]]\n\n[[s:gain.lyre]]\n[[s:gain.power.1]]\n\n[[s:progress.feedback.kill]]",

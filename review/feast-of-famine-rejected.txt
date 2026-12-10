@@ -8,3 +8,6 @@
 #1964: Sen daha bir şey yapamadan is the idiomatic form
 #82: senin is needed: a bare planını reads as the chosen one's plan (change check)
 #1233: one -sun on the last verb covers the whole series; adding it to the first only breaks the series (change check)
+#1520: narrative past (sönük kalıyordu) fits the past-tense sentence before it
+#691: olanaksız bir kolaylıkla is literary but correct
+#1067: "taunt with what could help" = dangle hope; umutlandırıp vermemek is right, alay etmek is not

@@ -4,7 +4,7 @@
 - [x] 1. names: scan (~90 terms), 8 name questions answered (in GLOSSARY.md)
 - [x] 2. draft: batches 1–26, judgement calls settled, lint clean (#925 kept: hedge kept as "acaba")
 - [x] 3. round 1: side-by-side, 19 mistakes, 7 polish (1 more mistake fixed before the round: #1271)
-- [ ] 4. round 2: Turkish only
+- [x] 4. round 2: Turkish only, 3 mistakes, 6 polish (2 of the mistakes found by the judge; readers were thin)
 - [ ] 5. questions answered
 - [ ] 6. answers applied
 - [ ] 7. loop rounds (start: back-translation)
