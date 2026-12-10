@@ -67,6 +67,19 @@ One line per English word that always has the same Turkish: `` - `english` → `
 - `Abaddon` → `Abaddon`
 - `City of Lilies` → `Zambaklar Şehri`
 - `silver blade` → `gümüş bıça|gümüş bir bıça`
+- `Warden` → `Bekçi`
+- `Gardener` → `Bahçıvan`
+- `Orphan` → `Yetim`
+- `Widow` → `Dul`
+- `Healer` → `Şifacı`
+- `Carpenter` → `Marangoz`
+- `Storyteller` → `Hikâyeci`
+- `Rat King` → `Fare Kral`
+- `Nun` → `Rahibe`
+- `Woodsman` → `Oduncu`
+- `Trapper` → `Tuzakçı`
+- `Feast of Famine` → `Kıtlık Şöleni`
+- `Sceau` → `Sceau`
 
 ## Rule text ([tech]…[/tech])
 - Gain X → "Kazan: X" ("[tech]Kazan: [[i:pip_gain]] [[i:pip_pow]].[/tech]", "[tech]Kazan: 1 [[i:exp]].[/tech]")
@@ -159,3 +172,21 @@ One line per English word that always has the same Turkish: `` - `english` → `
   - Trade stacks: `Falcı'nın / Kutsanmış Usta'nın / Tüccar'ın Ticaret destesi`. Rules: *Adversity Mode* = `Felaket Modu`; *Character Trait Module* = `Karakter Özellikleri modülü`; *Days remaining* = `Kalan gün`; *FINALE* = `FİNAL`; difficulty *Easy / Medium / Hard* = `Kolay / Normal / Zor`.
 - Which Destined soul is which (`poi.*`): noble = Heart of Valor; hunter = Heart of Obedience; witch = Heart of Compassion; nun = Voice of the Holy; soldier = Voice of the Mortal; woodsman = Voice of the Ancient; savior (fought the plague) = Herald of Hope; corruptor (thinks himself cursed) = Herald of Despair; guardian = Herald of Resolve. Player-facing mentions use the title, never a made-up name. *his god* (Voice of the Ancient) = `tanrısı`.
 - Hell = `Cehennem` (*Demon of Hell* = `Cehennem İblisi`, the same Demon of Hunger: translate each as written; *beasts of Hell and Earth* = `Cehennem ve dünya canavarları`); heaven = `cennet`; God = `Tanrı` (*God's Light* = `Tanrı'nın Işığı`, *By God* = `Tanrım`); the Lord = `Rab`; the Abyss = `Uçurum`; the Earth (world) = `dünya`; oblivion = `yokluk`.
+
+## Feast of Famine (Kıtlık Şöleni)
+Open name questions are in `review/feast-of-famine-questions.md`; the picks below hold until the user answers.
+- Title: *Feast of Famine* / *The Feast of Famine* (scenario and PoI name) = `Kıtlık Şöleni`; famine = `kıtlık`; *the (fated) feast* = `şölen`; revelers = `şölen halkı` / `eğlenenler`. The town = `Sceau` (`Sceau'da`, `Sceau'nun`); townsfolk = `kasaba halkı`; the valley = `vadi`.
+- Player characters (`Player.Name` / `AlternativeName`): Nun = `Rahibe` (alt. Pilgrim = `Hac Yolcusu`); Soldier = `Asker` (alt. Mercenary = `Paralı Asker`); Woodsman = `Oduncu` (alt. Trapper = `Tuzakçı`). The three paths (N / S / W): the Nun's faith (`iman`, the faithful = `inananlar`, the flock = `cemaat`, never `sürü`, which is the rat swarm), the Soldier's plan (followers = `yandaşlar`), the Woodsman's old rite (the sleeping one = `Uyuyan`, he).
+- People (each addresses the player as `sen`; *friend* = `dostum`, *my child* = `evladım`):
+  - Innkeeper = `Hancı`; Farmer = `Çiftçi` (greedy, owns sheep); Blacksmith = `Demirci` (his sick son); Carpenter = `Marangoz` (owes the Innkeeper); Merchant = `Tüccar` (the traveling merchant; not the *Merchant of Fates*; *Destitute Merchant* = `Züğürt Tüccar`); Baker = `Fırıncı`.
+  - Healer = `Şifacı` (a man; herbs and tinctures); Witch = `Cadı` (an old woman; he and she quarrel; also *old hag* = `yaşlı cadı`). Two different people: `Şifacı` is never the `Cadı`.
+  - Bishop = `Piskopos` (in the convent chapel; novices = `çömezler`); Gardener = `Bahçıvan` (a woman of the convent; *Convent Garden* = `Manastır Bahçesi`); Old Widow / the Widow = `Yaşlı Dul` / `Dul` (near the Inn, keeps a pagan shrine); Storyteller (old, in the orchard) = `Hikâyeci` (*Ask the Storyteller for a story* = `Hikâyeciden bir hikâye iste`).
+  - Orphan Girl / the Orphan = `Yetim Kız` / `Yetim` (the thief of the outskirts; also `poi.Thief`; the same person as the Farmer's *thieving wench*); *Thieves' Camp* = `Hırsızların Kampı`.
+  - Road Warden / the Warden = `Yol Bekçisi` / `Bekçi` (likes his drink and music; he lives to the west; not the Gardener or the Innkeeper).
+  - Rat King = `Fare Kral` (the hellish beast of the palace; *the King* = `Kral`; *Light-Bringer* in its rhyme = `Işık Getiren`); rat = `fare`, Rat Swarm = `Fare Sürüsü`, *vermin* = `haşarat`.
+  - devil / imp (the small horned rat-like creatures; *devilish* = `şeytani`) = `şeytan` / `küçük şeytan`; *beast of hell* = `Cehennem canavarı`; hell = `cehennem`. Not `İblis` (that is the Demon of Hunger of other scenarios).
+  - the Lord's angel = `Rab'bin meleği` (*Angel* = `Melek`); the figure crowned with antlers = `boynuzlu` (*crowned with antlers* = `geyik boynuzlarıyla taçlanmış`); ghostly warrior of old = `eski çağlardan kalma bir savaşçı hayaleti`.
+- Places: Mystic Pond = `Gizemli Gölet`; Bakery = `Fırın`; Blacksmith's Workshop = `Demirci Atölyesi`; Carpenter's Workshop = `Marangoz Atölyesi`; Abandoned Orchard = `Terk Edilmiş Meyve Bahçesi` (*orchard* = `meyve bahçesi`); Blooming Grove = `Çiçek Açmış Koru`; Healer's Hut = `Şifacı'nın Kulübesi`; Witch's hut = `Cadı'nın Kulübesi`; Watchtower = `Gözetleme Kulesi`; Infested Barn = `Fare Basmış Ahır`; Infested Cart = `Fare Basmış Araba`; Barn = `Ahır` (the large barn of the field); Inn = `Han`; Bell Tower = `Çan Kulesi`; Chapel = `Şapel` (Kilise is the church of other scenarios); Farmhouse = `Çiftlik Evi`; Sacred Tree = `Kutsal Ağaç`; Lone Tree (`poi.LoneTree`, the tall dead tree) = `Tek Ağaç`; Ruined Palace = `Yıkık Saray`; Rat Palace = `Fare Sarayı` (the English also says *mansion* / *estate* for the same place: `konak` / `malikâne` in prose); Broken Bridge = `Yıkık Köprü`; Stone Circle = `Taş Çemberi`; Water Wheel = `Su Çarkı`; Shrine to the Fallen = `Düşenlerin Anıtı`; Shorn Field = `Biçilmiş Tarla`; Convent = `Rahibe Manastırı` (Manastır is the Abbey of other scenarios); Finale = `Final`.
+- Land and tiles: the Overlook = `Seyir Tepesi`; Wildwood(s) = `Yaban Ormanı`; Witchwood = `Cadıorman`; the Outskirts = `varoşlar`; Town Square = `Meydan`; South Town = `Güney Mahallesi`; Eastern / Western Fields = `Doğu / Batı Tarlaları`; Estate = `Malikâne`; Crossing = `Geçit`; Orchards = `Meyve Bahçeleri`. `[[mt:…]]` tile names are placeholders: copy them unchanged.
+- Things and terms: Stone Idol = `Taş Put` (idol = `put`); Ritual item = `Ritüel eşyası` (the user's term; *ritual artifact* = `ritüel eşyası`); pagan = `putperest`; relic = `kalıntı` (pagan relic = `putperest kalıntı`, not `emanet`); shrine (small pagan shrine of the Widow, the Healer, the orchard) = `küçük tapınak`; altar = `sunak`; Christian = `Hristiyan`; the faithful = `inananlar`; devout = `dindar`; saint = `aziz`; harvest rite = `hasat ayini`; offering = `adak` / `sunu`; ceremony = `tören`; days remaining = `Kalan gün`; *Adversity Mode* = `Felaket Modu`; *Trait* = `Özellik`; *Trade Stack* = `Ticaret destesi` (`Marangoz'un / Şifacı'nın / Demirci'nin / Tüccar'ın Ticaret destesi`).
+- Item names: use `targets/items*/out/` (Sword = `Kılıç`, Rosary = `Tespih`, Hatchet = `Balta`, Herbs = `Şifalı Otlar`, Alcohol = `Alkol`, Rope = `İp`, Toolbox = `Alet Çantası`, Trap = `Tuzak`, Torch = `Meşale`, Medicine = `İlaç`, Lockpick = `Maymuncuk`, Crucifix = `Haç`, Magic Flower = `Büyülü Çiçek`, Copper Sickle = `Bakır Orak`).
