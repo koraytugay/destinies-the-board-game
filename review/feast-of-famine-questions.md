@@ -12,7 +12,7 @@ English: *The convent's high towers were a sign of hope for many.* (`Manastır` 
 - A: `Rahibe Manastırı` (pick; *Convent Garden* = `Manastır Bahçesi`, the Gardener is a woman of the convent)
 - B: `Manastır`
 - C: `Kadınlar Manastırı`
-Answer:
+Answer: A, `Rahibe Manastırı`
 
 ## 3. The Road Warden
 English: *Some distance away, you see the Road Warden, beckoning you to come closer.* (Short form: *the Warden*.)
