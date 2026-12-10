@@ -33,3 +33,7 @@
 - #679: the English typo *A dreadful times* read as *Dreadful times* = `Ne korkunç günler`.
 - batch-010 buttons: paired Yes/No buttons translated as pairs without seeing their dialog (*You are armed.* / *You are strong.* = `Silahlısın.` / `Güçlüsün.`; *With words of power* = `Kudret sözleriyle`; *Fight it!* = `Onunla dövüş!`).
 - #94, #96, #97: *gain X at 8* = `8'e yeni bir X almak için` (matching *Place a new X at 8* = `8'e … yerleştir`).
+- #1946: `Hikâyeci'den bir hikâye iste` with the apostrophe (titles take one; the GLOSSARY example lacks it).
+- #1723: *Tell him his debt is paid* = `Ona artık borcu kalmadığını söyle` (bare `borcunun` in a button reads as yours).
+- #1952: *Get out!* taken as the player leaving = `Dışarı çık!`
+- #1719, #1721: *God's Test* = `Tanrı'nın Sınavı`; *the Demon* (Rat King) = `İblis`.
