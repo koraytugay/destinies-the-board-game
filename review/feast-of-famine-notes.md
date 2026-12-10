@@ -73,3 +73,7 @@
 - #115: *the Old God … His faithful* = `Eski Tanrı kendisine inananları`; #64 *the pestilence … her conquest* = `salgın … Onun fethi`.
 - #1825: *the western fields* (lowercase) = `batıdaki tarlalar`; #66 *its leader* (swarm) = `elebaşı`; #134 *minions* = `yardakçılar`.
 - batch-021 hints (`hint.destiny.*.vague`): no « » (the English has no quotes).
+- #631: *Give me what is owed, and I will help you instead!* = `Alacağımı ver, o zaman ben de sana yardım ederim!` (*instead* left implicit); *thieving wench* = `hırsız kız parçası`; *honest* = `dürüst` (not `namuslu`).
+- #13, #83, #631, #634: the Farmer's *And you know what?* = `Bak ne diyeceğim?` / `Hem bak ne diyeceğim?`; *this will not stand* = `bu böyle kalamaz`.
+- #1600: James 1:2–3 in the wording of the modern Turkish Bible (`Kardeşlerim, çeşitli denemelerle…`).
+- #622: *the fated feast* = `o uğursuz şölen`; #1459, #206 *a ghostly figure … dressed like a warrior of old* = `eski çağlardan kalma bir savaşçı gibi giyinmiş … hayalet bir karaltı`.
