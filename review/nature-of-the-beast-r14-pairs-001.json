@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 20,
+  "label": "mistake",
+  "category": "order",
+  "en": "The Beast raises its clawed hand in a last futile act of defense as you end its life. Bloodied, dead tired, you stand over the monstrous corpse.",
+  "old": "Sen onu öldürürken Canavar, pençeli elini son, boş bir savunma çabasıyla kaldırıyor. Kanlar içinde, ölesiye yorgun, o canavarca cesedin başında dikiliyorsun.",
+  "new": "Canavar, sen canını alırken, pençeli elini son, boş bir savunma çabasıyla kaldırıyor. Kanlar içinde, ölesiye yorgun, o canavarca cesedin başında dikiliyorsun.",
+  "why": "'onu' comes before its noun, so it first reads as someone else (rule 14)."
+ }
+]
