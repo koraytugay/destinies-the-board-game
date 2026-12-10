@@ -15,7 +15,7 @@ Fix: « Üç yargıcın varlığıyla kutsandık. Sen yargılanmadan önce… »
 [[s:gain.power.1]]
 Why: Back-translation shows the interrupted sentence falls apart: 'Sen yargılanmadan önce… O'nun tarafından.' is closed as a fragment, then a new sentence starts. English is one sentence: Before you're judged by… Him, you must pass through them.
 
-### [ ] #409
+### [x] #409: keep
 EN: Cut it down!
 TR: Onu kılıçtan geçir!
 Fix: Onu yere ser!
