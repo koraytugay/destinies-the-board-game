@@ -56,3 +56,5 @@
 - #1829, #1982: the convent's *supplies* (tools and food) = `ambarlar` (`erzak` is food only).
 - #2006: the Rat King's couplet (one line in the English) as rhyming Turkish on one line.
 - #760: the Soldier's taunt *Come, beast! … monster* = `yaratık … canavar`; #1325 *horned monstrosity* = `boynuzlu bir ucube`.
+- #85, #82: the Soldier's chosen repair leader (English singular *they*) = `seçtiğin kişi`; #1998 *your chosen leader* = `seçtiğin önder`.
+- #1681 (`finale.S.kill.ending`, present tense in the English) kept in the present; #1520 (past in the English) in the past.
