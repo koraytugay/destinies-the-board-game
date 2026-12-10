@@ -6,4 +6,4 @@ English: *"Oh kindred spirit I can see, / do tell me how it came to be / that on
 - A: rhyming verse, meaning kept, small liberties for the rhyme (current): `« Ey kardeş ruh, gördüm hemen; / anlat bana, nasıl, neden / ruhu kapkara, kötü mü kötü / biri, çoğunun hayrına ter döktü? »` (pick)
 - B: plain, exact prose, no rhyme: `« Ey kardeş ruh, görüyorum seni; anlat bana, nasıl oldu da ruhu bu kadar kötü biri pek çoklarının iyiliği için didinecek? »`
 - C: rhyme, but reviewers may change any line whose meaning drifts, even if the rhyme is lost
-Answer:
+Answer: B, plain, exact prose, no rhyme.
