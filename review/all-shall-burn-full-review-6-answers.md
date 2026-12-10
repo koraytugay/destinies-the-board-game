@@ -33,10 +33,10 @@ TR: Getirdiğin karanlık armağana hayretle bakıyor. « Ne kadar korkunç, » 
 Fix: Getirdiğin karanlık armağana hayretle bakıyor. « Ne kadar korkunç, » diye fısıldıyor. « Bunun yozluğuna zar zor dayanabiliyorum… » Silueti silikleşmeye başlarken yüzünde bir farkındalık beliriyor. « İçimde hâlâ ışık var… »
 Why: Back-translation read the bare 'Yozluğuna' as 'your corruption'; English says 'its' (the dark gift).
 
-### [ ] #941
+### [x] #941: user wording
 EN: It holds sway over your mortal soul, but in this time of ending you are no mere mortal, and your soul is destined for greater things.
 TR: Tüccar'ın ölümlü ruhun üzerinde bir gücü var; ama her şeyin sona erdiği bu zamanda sen sıradan bir ölümlü değilsin ve ruhunun kaderinde daha büyük şeyler var.
-Fix: Tüccar'ın, senin ölümlü ruhun üzerinde bir gücü var; ama her şeyin sona erdiği bu zamanda sen sıradan bir ölümlü değilsin ve ruhunun kaderinde daha büyük şeyler var.
+Fix: Tüccar'ın, senin ölümlü ruhunun üzerinde bir gücü var; ama her şeyin sona erdiği bu zamanda sen sıradan bir ölümlü değilsin ve ruhunun kaderinde daha büyük şeyler var.
 Why: Back-translation lost 'your' (read 'the mortal soul'): 'Tüccar'ın ölümlü ruhun' parses as a genitive chain.
 
 ### [ ] #674
