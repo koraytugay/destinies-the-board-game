@@ -48,7 +48,7 @@ TR: Aydınlanma anında açığa çıkan gerçekler parıl parıl parlıyor ve r
 Fix: Aydınlanma anında açığa çıkan gerçekler parıl parıl parlıyor ve ruhunda yakıcı izler bırakıyor.
 Why: 'ruhuna izler dağlamak' is not Turkish (dağlamak brands the thing itself, not marks into it); the back-translation 'brand marks on' mirrors the calque.
 
-### [ ] #1659
+### [x] #1659: take
 EN: She falls silent. Maybe you're not ready for her revelations just yet.
 TR: Susuyor. Belki de henüz açığa vuracağı gerçeklere hazır değilsin.
 Fix: Susuyor. Belki de açığa vuracağı gerçeklere henüz hazır değilsin.
