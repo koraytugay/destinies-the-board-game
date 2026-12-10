@@ -68,3 +68,8 @@
 - #32, #691, #763, #1429: the angel as *the creature* = `yaratık`; as *the being* (#1978, #1383, #109) = `varlık`.
 - #1463: *this one is not yours to judge* (the player) = `bu kişi senin yargılayacağın biri değil`.
 - #1601 (`finale.end.N.win`, present in the English) kept mostly present; #33 (past) in the past.
+- #1556: *the father's face* (the Blacksmith) = `Demirci'nin yüzünde` (bare `Babanın` reads as "your father's").
+- #1332: *shrines… with crosses* = `üzerinde haç olanlar` (`haçlı` = crusader); the convent's hidden *stores* = `ambarlar`.
+- #115: *the Old God … His faithful* = `Eski Tanrı kendisine inananları`; #64 *the pestilence … her conquest* = `salgın … Onun fethi`.
+- #1825: *the western fields* (lowercase) = `batıdaki tarlalar`; #66 *its leader* (swarm) = `elebaşı`; #134 *minions* = `yardakçılar`.
+- batch-021 hints (`hint.destiny.*.vague`): no « » (the English has no quotes).
