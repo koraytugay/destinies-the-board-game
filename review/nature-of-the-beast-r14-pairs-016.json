@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 1236,
+  "label": "mistake",
+  "category": "dropped",
+  "en": "It is done! By all gods and demons, it's finally done!\nLong have you watched your friend and mentor suffer by the side of this man, who no one else saw for the brute he was. The punishment is just. He got what he deserved.",
+  "old": "Bitti! Bütün tanrılar ve iblisler adına, sonunda bitti!\nDostun ve akıl hocan olan kadının bu adamın yanında acı çekişini uzun zamandır izliyordun; adamın gerçekte ne kadar vahşi biri olduğunu ise kimse görmemişti. Ceza adil. Hak ettiğini buldu.",
+  "new": "Bitti! Bütün tanrılar ve iblisler adına, sonunda bitti!\nDostun ve akıl hocan olan kadının bu adamın yanında acı çekişini uzun zamandır izliyordun; adamın gerçekte ne kadar vahşi biri olduğunu ise başka kimse görmemişti. Ceza adil. Hak ettiğini buldu.",
+  "why": "'no one else' lost 'else': 'kimse görmemişti' includes the player, who did see it."
+ },
+ {
+  "idx": 1271,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Slowly, with great hesitation, the Beast enters the Stone Circle.[[cs:finale.W.recruit.6.wounds]] [[cs:finale.W.recruit.6.desc.magic]] In this strange, peaceful atmosphere at the Stones, just for this short moment, no one seems afraid. Not anymore.\nIts eyes meet yours, and they're full of grief.",
+  "old": "Canavar yavaşça, büyük bir tereddütle Taş Çemberi'ne giriyor. [[cs:finale.W.recruit.6.wounds]] [[cs:finale.W.recruit.6.desc.magic]] Taşlar'ı saran bu tuhaf, huzurlu havada, şu kısacık an boyunca kimse korkmuyor gibi. Artık değil.\nCanavar'ın gözleri seninkilerle buluşuyor; o gözlerde derin bir keder var.",
+  "new": "Canavar yavaşça, büyük bir tereddütle Taş Çemberi'ne giriyor. [[cs:finale.W.recruit.6.wounds]] [[cs:finale.W.recruit.6.desc.magic]] Taşlar'ı saran bu tuhaf, huzurlu havada, şu kısacık an boyunca kimse korkmuyor gibi. Artık korkan yok.\nCanavar'ın gözleri seninkilerle buluşuyor; o gözlerde derin bir keder var.",
+  "why": "'Artık değil' after a negative clause is a calque of 'Not anymore' and can read as negating 'no one is afraid'."
+ }
+]
