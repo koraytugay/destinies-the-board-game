@@ -54,7 +54,7 @@ TR: Susuyor. Belki de henüz açığa vuracağı gerçeklere hazır değilsin.
 Fix: Susuyor. Belki de açığa vuracağı gerçeklere henüz hazır değilsin.
 Why: 'just yet' limits 'not ready'; before the participle, 'henüz' reads as 'the truths she is yet to reveal / has only now' instead of 'you are not ready yet'.
 
-### [ ] #1674
+### [x] #1674: take
 EN: The circle of swords weightlessly floats in the hot breeze.
 Behind her walks a procession of flagellants, blindly following their failed prophet. Their moves are forced, as if they were stripped of their will. Their eyes are full of pain.
 TR: Kılıç çemberi sıcak meltemde ağırlıksızca süzülüyor.
