@@ -45,3 +45,6 @@
 - #1868: *Too late they came to pray! Repent!* (no dialog found) taken as the player repenting = `Tövbe et!`; #1877 *It rests upon you.* = `Bu yük senin omuzlarında.`
 - #1816, #1842, #1827 (rite buttons, no dialog found): *Sing your praise* = `Övgü şarkıları söyle.`; *Call out the name!* = `İsmi haykır!`; *Speak the words* = `Sözleri söyle.`
 - #1845, #1854, #1884: *Restore their resolve / Coordinate their efforts / Inspire their faith* rephrased without a possessive (`Onlara yeniden azim ver!`, `Onları bir düzen içinde çalıştır.`, `Onlara iman aşıla!`).
+- #1563, #1564: the carry-over *#4560* is idx 1563 (*You turn your thoughts toward…*) = `Düşüncelerini çeviriyorsun…`; #1564 `Düşüncelerini çevir…` (both take the dative buttons).
+- #850, #41, #90: the masked, antlered *figures* of the stone-circle vision = `karaltı(lar)`.
+- #1595, #1516: *heavenly trumpet(s)* = `cennetin borazanları` / `Cennetten bir borazan sesi`; *the angel* (finale) = `Melek`; *procession* = `alay`.
