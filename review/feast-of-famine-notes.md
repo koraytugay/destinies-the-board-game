@@ -70,7 +70,7 @@
 - #1601 (`finale.end.N.win`, present in the English) kept mostly present; #33 (past) in the past.
 - #1556: *the father's face* (the Blacksmith) = `Demirci'nin yüzünde` (bare `Babanın` reads as "your father's").
 - #1332: *shrines… with crosses* = `üzerinde haç olanlar` (`haçlı` = crusader); the convent's hidden *stores* = `ambarlar`.
-- #115: *the Old God … His faithful* = `Eski Tanrı kendisine inananları`; #64 *the pestilence … her conquest* = `salgın … Onun fethi`.
+- #115: *the Old God … His faithful* = `Kadim Tanrı kendisine inananları` (lint: `eski tanrı` is on the Avoid list); #64 *the pestilence … her conquest* = `salgın … Onun fethi`.
 - #1825: *the western fields* (lowercase) = `batıdaki tarlalar`; #66 *its leader* (swarm) = `elebaşı`; #134 *minions* = `yardakçılar`.
 - batch-021 hints (`hint.destiny.*.vague`): no « » (the English has no quotes).
 - #631: *Give me what is owed, and I will help you instead!* = `Alacağımı ver, o zaman ben de sana yardım ederim!` (*instead* left implicit); *thieving wench* = `hırsız kız parçası`; *honest* = `dürüst` (not `namuslu`).
