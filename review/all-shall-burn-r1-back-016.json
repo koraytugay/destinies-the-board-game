@@ -1,0 +1,56 @@
+[
+ {
+  "idx": 1659,
+  "label": "mistake",
+  "category": "order",
+  "en": "She falls silent. Maybe you're not ready for her revelations just yet.",
+  "old": "Susuyor. Belki de henüz açığa vuracağı gerçeklere hazır değilsin.",
+  "new": "Susuyor. Belki de açığa vuracağı gerçeklere henüz hazır değilsin.",
+  "why": "'just yet' limits 'not ready'; before the participle, 'henüz' reads as 'the truths she is yet to reveal / has only now' instead of 'you are not ready yet'."
+ },
+ {
+  "idx": 692,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "The wine is intoxicating. Shapes twist in the darkness, calling you to taste the other offerings. Despite yourself, you listen.",
+  "old": "Şarap baş döndürücü. Karanlıkta şekiller kıvrılıp bükülüyor, seni öbür ikramları da tatmaya çağırıyor. Kendine rağmen onları dinliyorsun.",
+  "new": "Şarap baş döndürücü. Karanlıkta şekiller kıvrılıp bükülüyor, seni öbür ikramları da tatmaya çağırıyor. Elinde olmadan onlara kulak veriyorsun.",
+  "why": "'Kendine rağmen' is a calque of 'despite yourself' (back-translated literally as 'in spite of yourself'); not Turkish idiom."
+ },
+ {
+  "idx": 1674,
+  "label": "mistake",
+  "category": "who",
+  "en": "The circle of swords weightlessly floats in the hot breeze.\nBehind her walks a procession of flagellants, blindly following their failed prophet. Their moves are forced, as if they were stripped of their will. Their eyes are full of pain.",
+  "old": "Kılıç çemberi sıcak meltemde ağırlıksızca süzülüyor.\nArkasında, başarısızlığa uğramış peygamberlerinin peşinden körü körüne giden, kendini kırbaçlayanlardan oluşan bir alay yürüyor. Hareketleri zoraki, sanki iradeleri ellerinden alınmış gibi. Gözleri acıyla dolu.",
+  "new": "Kılıç çemberi sıcak meltemde ağırlıksızca süzülüyor.\nKadının arkasında, başarısızlığa uğramış peygamberlerinin peşinden körü körüne giden, kendini kırbaçlayanlardan oluşan bir alay yürüyor. Hareketleri zoraki, sanki iradeleri ellerinden alınmış gibi. Gözleri acıyla dolu.",
+  "why": "The back-translation could not tell whose back: after 'Kılıç çemberi ... süzülüyor', bare 'Arkasında' reads as behind the circle; English says behind her, and she is the failed prophet they follow."
+ },
+ {
+  "idx": 669,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "You try, but find nothing but ash. Whatever hope you might have given him fades again.",
+  "old": "Deniyorsun, ama külden başka bir şey bulamıyorsun. Ona verebildiğin umut ne kadarsa, o da yeniden sönüyor.",
+  "new": "Deniyorsun, ama külden başka bir şey bulamıyorsun. Ona vermiş olabileceğin umut da yeniden sönüyor.",
+  "why": "Back-translation shows the clumsy construction ('whatever hope you were able to give, it too goes out'); 'ne kadarsa, o da' is a stumbling calque and 'verebildiğin' asserts you did give it ('might have')."
+ },
+ {
+  "idx": 691,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "Where she sets her foot, stones crack and grass withers. Where she goes, shadows follow. The light of her flame brings no solace. \"Have you come to be judged?\" You hear her voice, not entirely human.",
+  "old": "Ayak bastığı yerde taşlar çatlıyor, otlar kuruyor. Gittiği her yere gölgeler de onu izliyor. Alevinin ışığı hiçbir teselli getirmiyor. « Yargılanmaya mı geldin? » Sesini duyuyorsun; tümüyle insana ait değil.",
+  "new": "Ayak bastığı yerde taşlar çatlıyor, otlar kuruyor. Gittiği her yerde gölgeler peşinden geliyor. Alevinin ışığı hiçbir teselli getirmiyor. « Yargılanmaya mı geldin? » Sesini duyuyorsun; tümüyle insana ait değil.",
+  "why": "'her yere ... onu izliyor' is ungrammatical (dative with izlemek); the back-translator had to repair it with 'follow her too'."
+ },
+ {
+  "idx": 215,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "The revelations shine bright, searing marks into your soul in the moment of illumination.",
+  "old": "Aydınlanma anında açığa çıkan gerçekler parıl parıl parlıyor ve ruhuna izler dağlıyor.",
+  "new": "Aydınlanma anında açığa çıkan gerçekler parıl parıl parlıyor ve ruhunda yakıcı izler bırakıyor.",
+  "why": "'ruhuna izler dağlamak' is not Turkish (dağlamak brands the thing itself, not marks into it); the back-translation 'brand marks on' mirrors the calque."
+ }
+]
