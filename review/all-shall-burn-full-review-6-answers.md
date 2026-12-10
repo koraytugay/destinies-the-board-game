@@ -21,7 +21,7 @@ TR: Onu kılıçtan geçir!
 Fix: Onu yere ser!
 Why: Back-translation 'put him to the sword': the Turkish adds a sword, and 'kılıçtan geçirmek' means to slaughter; English only says Cut it down.
 
-### [ ] #656
+### [x] #656: take
 EN: The earth around her bleeds.
 TR: Etrafındaki toprak kanıyor.
 Fix: Kadının etrafındaki toprak kanıyor.
