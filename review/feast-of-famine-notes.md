@@ -64,3 +64,7 @@
 - #14: *It's growing louder* (the heartbeat/cheers) = `Ses giderek yükseliyor` (subject named).
 - #1966: *Life lost for life given.* = `Verilen hayata karşılık yitirilen bir hayat.` (#127 repeats it).
 - #1373: *a tall figure* (the sleeping one, epilogue) = `uzun boylu bir karaltı`, as the vision figures.
+- #878, #1958, #106: *the sleeping one* = `Uyuyan` (GLOSSARY); #1615, #980 *the Old One* = `Kadim Olan` (as *the Ancient One*, #588).
+- #32, #691, #763, #1429: the angel as *the creature* = `yaratık`; as *the being* (#1978, #1383, #109) = `varlık`.
+- #1463: *this one is not yours to judge* (the player) = `bu kişi senin yargılayacağın biri değil`.
+- #1601 (`finale.end.N.win`, present in the English) kept mostly present; #33 (past) in the past.
