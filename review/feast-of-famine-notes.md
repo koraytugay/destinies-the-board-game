@@ -53,3 +53,6 @@
 - #971, #1834: *the Lord's / God's messenger* (the angel) = `Rab'bin / Tanrı'nın elçisi`; #116 *Holy One* (the angel to the Nun) = `Kutsal Olan`.
 - #1606, #1445: *the beast* (the devil at the procession) kept as `şeytan` (not switched to `yaratık`).
 - #1512: the English has no final period (*Even as they start dying*); a period added.
+- #1829, #1982: the convent's *supplies* (tools and food) = `ambarlar` (`erzak` is food only).
+- #2006: the Rat King's couplet (one line in the English) as rhyming Turkish on one line.
+- #760: the Soldier's taunt *Come, beast! … monster* = `yaratık … canavar`; #1325 *horned monstrosity* = `boynuzlu bir ucube`.
