@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 1067,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "\"You taunt me with what could help my son, and then you refuse to give it? You are a bad person!\"",
+  "old": "« Oğluma iyi gelebilecek şeyi gösterip beni umutlandırıyor, sonra da vermiyor musun? Kötü bir insansın sen! »",
+  "new": "« Oğluma iyi gelebilecek şeyi gösterip benimle alay ediyorsun, sonra da vermiyor musun? Kötü bir insansın sen! »",
+  "why": "Finite verb 'umutlandırıyor' is third person while the speaker addresses the player (-sun needed); 'beni umutlandırıyor' (raises my hope) is not 'taunt'."
+ },
+ {
+  "idx": 584,
+  "label": "polish",
+  "category": "phrase",
+  "en": "You awkwardly force your way through the bushes, but in the end, you reach your goal. Before you lies the fabled grove.",
+  "old": "Çalıların arasından beceriksizce zorlayarak geçiyorsun, ama sonunda hedefine ulaşıyorsun. Önünde dillere destan koru uzanıyor.",
+  "new": "Çalıların arasından beceriksizce yolunu zorlayarak geçiyorsun, ama sonunda hedefine ulaşıyorsun. Önünde dillere destan koru uzanıyor.",
+  "why": "'zorlayarak geçiyorsun' has no object and reads broken; 'force your way' needs yolunu."
+ }
+]
