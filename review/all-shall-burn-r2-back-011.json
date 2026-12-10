@@ -1,0 +1,29 @@
+[
+ {
+  "idx": 791,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Memories strike you as you remember the man you punished so cruelly on the walls of the City of Lilies, right before meeting… Her.",
+  "old": "Anılar üstüne üşüşüyor; Zambaklar Şehri'nin surlarında öylesine zalimce cezalandırdığın adamı hatırlıyorsun. Bu, o… Kadın'la karşılaşmandan hemen önceydi.",
+  "new": "Anılar üstüne üşüşüyor; Zambaklar Şehri'nin surlarında öylesine zalimce cezalandırdığın adamı hatırlıyorsun. Hemen ardından da… O Kadın'la karşılaşmıştın.",
+  "why": "The back-translation read 'Bu, o…' as 'This is him…', a claim the English does not make; the hesitation before 'Her' gets lost."
+ },
+ {
+  "idx": 674,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Clang! The hammer falls again. Clang! Endless rhythm, endless work. The Craftsman's eyes burn with the light of Heaven. His human form feels… off, somehow. \"Fear not,\" rings his voice, \"I've been sent to assist you.\"",
+  "old": "Çang! Çekiç yeniden iniyor. Çang! Bitmeyen bir ritim, bitmeyen bir iş. Usta'nın gözleri cennetin ışığıyla yanıyor. İnsan görünüşünde bir şeyler… nedense yanlış geliyor. « Korkma, » diye çınlıyor sesi, « sana yardım etmek için gönderildim. »",
+  "new": "Çang! Çekiç yeniden iniyor. Çang! Bitmeyen bir ritim, bitmeyen bir iş. Usta'nın gözleri cennetin ışığıyla yanıyor. İnsan görünüşünde nedense bir… tuhaflık var. « Korkma, » diye çınlıyor sesi, « sana yardım etmek için gönderildim. »",
+  "why": "The back-translation gave 'feels wrong': 'yanlış geliyor' is a calque of 'feels off'."
+ },
+ {
+  "idx": 656,
+  "label": "mistake",
+  "category": "who",
+  "en": "The earth around her bleeds.",
+  "old": "Etrafındaki toprak kanıyor.",
+  "new": "Onun etrafındaki toprak kanıyor.",
+  "why": "The back-translation read 'The ground around you bleeds'; the bare possessive in this one-line outer description can be taken as the player's."
+ }
+]
