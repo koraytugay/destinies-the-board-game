@@ -1,0 +1,110 @@
+[
+ {
+  "idx": 1256,
+  "label": "polish",
+  "category": "who",
+  "en": "She only stole out of desperation, and it weighs heavy on her conscience. Few doubt her honesty.",
+  "old": "Yetim Kız yalnızca çaresizlikten hırsızlık yaptı ve bu, vicdanına ağır geliyor. Onun dürüstlüğünden pek az kişi şüphe ediyor.",
+  "new": "Yetim Kız yalnızca çaresizlikten hırsızlık yaptı ve bu, vicdanına ağır geliyor. Dürüstlüğünden pek az kişi şüphe ediyor.",
+  "why": "Only she is in play; added Onun stresses who (rule 12)."
+ },
+ {
+  "idx": 1445,
+  "label": "mistake",
+  "category": "word",
+  "en": "Guided by your presence, they fight with fanatical strength. As the devil pounces upon you, you pick up a discarded pitchfork and impale the beast! The faithful descend upon it as it's pinned down, and the beast meets its grisly end.",
+  "old": "Senin varlığından yol bulan inananlar gözü dönmüş bir güçle dövüşüyor. Şeytan üzerine atıldığında, yerde unutulmuş bir yabayı kapıp onu şişliyorsun! İnananlar yere mıhlanan şeytanın üzerine çullanıyor ve şeytanın korkunç sonu geliyor.",
+  "new": "Varlığından yol bulan inananlar gözü dönmüş bir güçle dövüşüyor. Şeytan üzerine atıldığında, yere atılmış bir yabayı kapıp onu şişliyorsun! İnananlar yere mıhlanan şeytanın üzerine çullanıyor ve şeytanın korkunç sonu geliyor.",
+  "why": "discarded = atılmış, not unutulmuş (forgotten); added Senin only stresses who."
+ },
+ {
+  "idx": 1515,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "As the madmen rush toward you, you pray. Your faithful join you in calm words of hope and salvation, even as the crazed horde surrounds them.",
+  "old": "Deliler üzerine koşarken dua ediyorsun. Kudurmuş kalabalık etraflarını sarsa bile inananların, umut ve kurtuluş dolu sakin sözlerle sana eşlik ediyor.",
+  "new": "Deliler üzerine koşarken dua ediyorsun. Kudurmuş kalabalık etraflarını sarsa bile inananlar, umut ve kurtuluş dolu sakin sözlerle sana eşlik ediyor.",
+  "why": "Stray genitive: subject of eşlik ediyor must be inananlar."
+ },
+ {
+  "idx": 1820,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "The procession stops, waiting for a sign from you. No wonder, because the path is blocked by a devil. It's small, but its eyes burn with unholy fire, and a swarm of vermin surrounds it. The minions of hell attack! You advance to defend your flock, ordering one of the faithful to accompany you. Who will it be?",
+  "old": "Alay durup senden bir işaret bekliyor. Buna şaşmamalı, çünkü yolu bir şeytan kesiyor. Küçük, ama gözleri uğursuz bir ateşle yanıyor ve etrafını bir haşarat sürüsü sarmış. Cehennemin uşakları saldırıyor! Cemaatini korumak için öne çıkıyor ve inananlardan birine sana eşlik etmesini buyuruyorsun. Kim olacak?",
+  "new": "Alay durup senden bir işaret bekliyor. Buna şaşmamalı, çünkü yolu bir şeytan kesiyor. Küçük, ama gözleri uğursuz bir ateşle yanıyor ve etrafını bir haşarat sürüsü sarmış. Cehennemin uşakları saldırıyor! Cemaatini korumak için öne çıkıyorsun ve inananlardan birine sana eşlik etmesini buyuruyorsun. Kim olacak?",
+  "why": "You advance: verb is third person, but the player is the actor."
+ },
+ {
+  "idx": 1233,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "You work harder than anyone, burning the nests, securing the supplies. You show no sign of exhaustion. People cheer and follow! You feel the victory drawing near!",
+  "old": "Herkesten çok çalışıyor, yuvaları yakıyor, erzakı güvenceye alıyorsun. Hiçbir yorgunluk belirtisi göstermiyorsun. İnsanlar coşkuyla bağırıp seni izliyor! Zaferin yaklaştığını hissediyorsun!",
+  "new": "Herkesten çok çalışıyorsun, yuvaları yakıyor, erzakı güvenceye alıyorsun. Hiçbir yorgunluk belirtisi göstermiyorsun. İnsanlar coşkuyla bağırıp seni izliyor! Zaferin yaklaştığını hissediyorsun!",
+  "why": "First verb in the series is third person; the player works."
+ },
+ {
+  "idx": 109,
+  "label": "mistake",
+  "category": "word",
+  "en": "Your fire grows brighter… No, wait - it's another light! Did you really expect no resistance from the new faith? Bells ring, crying out for help. And they are answered. Before you, a luminous being stands, roaring with holy rage.",
+  "old": "Yaktığın ateş daha da parlıyor… Hayır, dur, bu başka bir ışık! Yeni inançtan gerçekten hiçbir direniş beklemiyor muydun? Çanlar yardım istercesine çalıyor. Ve çağrılarına karşılık geliyor. Karşında, kutsal bir öfkeyle kükreyen ışıl ışıl bir varlık duruyor.",
+  "new": "Yaktığın ateş daha da parlıyor… Hayır, dur, bu başka bir ışık! Yeni inançtan gerçekten hiçbir direniş beklemiyor muydun? Çanlar yardım çağırarak çalıyor. Ve çağrılarına yanıt geliyor. Karşında, kutsal bir öfkeyle kükreyen ışıl ışıl bir varlık duruyor.",
+  "why": "karşılık gelmek = correspond to, not be answered; istercesine adds as-if."
+ },
+ {
+  "idx": 1247,
+  "label": "polish",
+  "category": "added",
+  "en": "The trees flail their branches in spurts of uncontrollable growth. The devils scream in pain and run, seeking shelter. There is none. In the distance, you hear their shrieks as thorns rip the hellish beasts apart. But something still stands blocking the Awakening. The bells of the convent ring, calling for help, and as they do, a luminous being stands before you, seething with holy rage.",
+  "old": "Ağaçlar, önü alınmaz bir büyümeyle fışkırırken dallarını savuruyor. Şeytanlar acıyla çığlık atıp sığınacak bir yer aramak için kaçışıyor. Ama sığınacak yer yok. Uzaklarda, dikenler cehennem yaratıklarını parçalarken attıkları çığlıkları duyuyorsun. Ama Uyanış'ın önünde hâlâ duran bir şey var. Rahibe Manastırı'nın çanları yardım istercesine çalıyor ve çaldıkça karşında, kutsal bir öfkeyle kaynayan ışıl ışıl bir varlık beliriyor.",
+  "new": "Ağaçlar, önü alınmaz bir büyümeyle fışkırırken dallarını savuruyor. Şeytanlar acıyla çığlık atıp sığınacak bir yer aramak için kaçışıyor. Ama sığınacak yer yok. Uzaklarda, dikenler cehennem yaratıklarını parçalarken attıkları çığlıkları duyuyorsun. Ama Uyanış'ın önünde hâlâ duran bir şey var. Rahibe Manastırı'nın çanları yardım çağırarak çalıyor ve çaldıkça karşında, kutsal bir öfkeyle kaynayan ışıl ışıl bir varlık beliriyor.",
+  "why": "English says calling for help; istercesine adds as-if (same as #109)."
+ },
+ {
+  "idx": 141,
+  "label": "mistake",
+  "category": "word",
+  "en": "Tired and afraid, it doesn't even try to defend itself. A bloody ruin lies before you, and as you look up, you notice a crowd. People are watching from their windows. They start to cheer.",
+  "old": "Yorgun ve korkmuş yaratık kendini savunmaya bile çalışmıyor. Önünde kanlar içinde, paramparça bir beden yatıyor; başını kaldırdığında bir kalabalık fark ediyorsun. İnsanlar pencerelerinden izliyor. Tezahürat yapmaya başlıyorlar.",
+  "new": "Yorgun ve korkmuş yaratık kendini savunmaya bile çalışmıyor. Önünde kanlar içinde, harap bir beden yatıyor; başını kaldırdığında bir kalabalık fark ediyorsun. İnsanlar pencerelerinden izliyor. Tezahürat yapmaya başlıyorlar.",
+  "why": "paramparça = in pieces; the creature is still alive here (rule 5)."
+ },
+ {
+  "idx": 698,
+  "label": "polish",
+  "category": "word",
+  "en": "You give it time to compose itself, but you bloody well deserve this moment. As you hack and slash at its ruined form, you list all your misfortunes, all the tragedies its famine has caused. Before you finish, it's long dead.",
+  "old": "Toparlanması için ona zaman tanıyorsun, ama bu anı sonuna kadar hak ettin. Onun paramparça bedenini doğrayıp yararken, yaşadığın bütün talihsizlikleri, onun getirdiği kıtlığın yol açtığı bütün felaketleri tek tek sayıyorsun. Sen daha bitirmeden o çoktan ölmüş.",
+  "new": "Toparlanması için ona zaman tanıyorsun, ama bu anı sonuna kadar hak ettin. Onun harap bedenini doğrayıp yararken, yaşadığın bütün talihsizlikleri, onun getirdiği kıtlığın yol açtığı bütün felaketleri tek tek sayıyorsun. Sen daha bitirmeden o çoktan ölmüş.",
+  "why": "ruined form: paramparça = in pieces (rule 5); it is hacked after."
+ },
+ {
+  "idx": 1996,
+  "label": "polish",
+  "category": "added",
+  "en": "You waste your advantage of surprise, announcing your presence to the demon. But no matter - weakened by the deaths of its servants, its defense is slow and desperate. Soon it falls, wounded.",
+  "old": "Kendini iblise belli ederek gafil avlama üstünlüğünü boşa harcıyorsun. Ama fark etmez; hizmetkârlarının ölümüyle zayıflamış iblis ancak yavaş ve çaresizce kendini savunabiliyor. Çok geçmeden yaralı hâlde yere düşüyor.",
+  "new": "Kendini iblise belli ederek gafil avlama üstünlüğünü boşa harcıyorsun. Ama fark etmez; hizmetkârlarının ölümüyle zayıflamış iblis yavaş ve çaresizce kendini savunuyor. Çok geçmeden yaralı hâlde yere düşüyor.",
+  "why": "ancak adds a restriction the English lacks."
+ },
+ {
+  "idx": 82,
+  "label": "polish",
+  "category": "who",
+  "en": "Alas, they struggle to understand your plan. You are all tired and afraid; maybe you expected too much? Still, a group of workers splits from the main force to cover more ground.",
+  "old": "Ne yazık ki seçtiğin kişi senin planını anlamakta zorlanıyor. Hepiniz yorgun ve korkmuşsunuz; belki de fazla şey bekledin? Yine de bir grup işçi, daha geniş bir alana yetişmek için ana koldan ayrılıyor.",
+  "new": "Ne yazık ki seçtiğin kişi planını anlamakta zorlanıyor. Hepiniz yorgun ve korkmuşsunuz; belki de fazla şey bekledin? Yine de bir grup işçi, daha geniş bir alana yetişmek için ana koldan ayrılıyor.",
+  "why": "Only the player and the chosen one are in play; senin stresses who."
+ },
+ {
+  "idx": 1267,
+  "label": "polish",
+  "category": "word",
+  "en": "No mortal is a match for this beast. You strike together, but despite your attempts to distract it, its clawed hand fatally strikes your follower, tossing the broken body aside. Terrible as it is, the sacrifice buys you just enough time to strike!",
+  "old": "Hiçbir ölümlü bu yaratıkla baş edemez. Birlikte saldırıyorsunuz, ama onun dikkatini dağıtma çabalarınıza rağmen yaratığın pençeli eli yandaşına öldürücü bir darbe indiriyor ve parçalanmış bedeni bir kenara fırlatıyor. Ne kadar korkunç olsa da bu fedakârlık, saldırman için sana tam yetecek kadar zaman kazandırıyor!",
+  "new": "Hiçbir ölümlü bu yaratıkla baş edemez. Birlikte saldırıyorsunuz, ama onun dikkatini dağıtma çabalarınıza rağmen yaratığın pençeli eli yandaşına öldürücü bir darbe indiriyor ve kırılmış bedeni bir kenara fırlatıyor. Ne kadar korkunç olsa da bu fedakârlık, saldırman için sana tam yetecek kadar zaman kazandırıyor!",
+  "why": "broken body, not torn apart."
+ }
+]
