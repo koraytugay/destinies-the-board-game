@@ -206,7 +206,7 @@ def committed(t, idxs):
         git = lambda *a: subprocess.run(['git', *a], cwd=HERE, capture_output=True, text=True, check=True).stdout
         here = [i for i in idxs if os.path.exists(f'{HERE}/{path}') and str(i) in json.load(open(f'{HERE}/{path}'))]
         if not here: continue
-        for rev in git('log', '--format=%H', '--', path).split():
+        for rev in git('log', '--diff-filter=AM', '--format=%H', '--', path).split():  # not the commits that deleted it
             old = json.loads(git('show', f'{rev}:{path}'))
             for i in here:
                 if str(i) in old: out[i].append(old[str(i)])
