@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1012,
+  "label": "polish",
+  "category": "phrase",
+  "en": "\"No! I can't accept your money; you're too kind!\" You see he's clearly conflicted.\n\n[[s:gain.intelligence.1]]",
+  "old": "« Hayır! Paranı kabul edemem; çok iyisin! » İçinin ikiye bölündüğünü açıkça görüyorsun.\n\n[[s:gain.intelligence.1]]",
+  "new": "« Hayır! Paranı kabul edemem; çok iyisin! » Kararsız kaldığını açıkça görüyorsun.\n\n[[s:gain.intelligence.1]]",
+  "why": "'içinin ikiye bölünmesi' is not a Turkish idiom for 'conflicted' and reads translated; 'kararsız kaldığını' is the natural wording."
+ }
+]
