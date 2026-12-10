@@ -72,3 +72,4 @@
 #1306: user kept "yakında bulduğun" (round 6)
 #11: user kept "bulması zordur" (round 7)
 #1167: user kept "tam olarak bilmiyordu" (round 7)
+#1395: current line kept (user: "yapmamıştın" was fine, maybe slightly better)
