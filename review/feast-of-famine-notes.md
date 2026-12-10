@@ -58,3 +58,9 @@
 - #760: the Soldier's taunt *Come, beast! … monster* = `yaratık … canavar`; #1325 *horned monstrosity* = `boynuzlu bir ucube`.
 - #85, #82: the Soldier's chosen repair leader (English singular *they*) = `seçtiğin kişi`; #1998 *your chosen leader* = `seçtiğin önder`.
 - #1681 (`finale.S.kill.ending`, present tense in the English) kept in the present; #1520 (past in the English) in the past.
+- #19, #92, #1384: *symbols of power* = `kudret simgeleri` (as *words of power* = `kudret sözleri`); *glyphs* (#6, #1249) = `işaretler`; *divine power* (the sleeping god's) = `tanrısal güç`.
+- #1510: *your body and blade* (Woodsman) = `bedeninden ve bıçağından` (not `kılıç`: the weapon is unknown).
+- #1245, #1246: *your flames* = `alevler` (bare `alevlerin` reads as "of the flames").
+- #14: *It's growing louder* (the heartbeat/cheers) = `Ses giderek yükseliyor` (subject named).
+- #1966: *Life lost for life given.* = `Verilen hayata karşılık yitirilen bir hayat.` (#127 repeats it).
+- #1373: *a tall figure* (the sleeping one, epilogue) = `uzun boylu bir karaltı`, as the vision figures.
