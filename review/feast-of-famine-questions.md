@@ -54,4 +54,4 @@ English: place *Shrine to the Fallen* (*a simple shrine was built on the riverba
 - A: place `Düşenlerin Anıtı`; the small pagan shrines `küçük tapınak` (pick)
 - B: place `Düşenlerin Türbesi`; pagan shrines `türbe`
 - C: place `Düşenlerin Sunağı`; pagan shrines `sunak`
-Answer:
+Answer: C, place `Düşenler Anıtı`; small pagan shrines `küçük tapınak`
