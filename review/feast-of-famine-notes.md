@@ -19,3 +19,6 @@
 - #1128, #1130: *followers* = `yandaş` on both the Soldier's (palace) and the chapel path.
 - #1143: *the cart has been overrun* = `arabasını fareler bastı` (rats made explicit; the POI is the Infested Cart).
 - #925: *a weapon, maybe?* = `bir silah mı acaba?` (lint hedge warning: the question keeps the doubt).
+- #1151: *the one who has been awakened* (the antlered figure, the Woodsman path's sleeping one) = `uyandırılan`.
+- #1187: *their own, living, Saint* = `kendi aralarından çıkmış yaşayan Aziz'lerine` (Saint capitalised as in the English).
+- #1222: *devours it* (the scanned item thrown to the swarm) left as `onu`.
