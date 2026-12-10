@@ -1,0 +1,297 @@
+[
+ {
+  "idx": 1821,
+  "key": "finale.end.S.lose",
+  "en": "Some, led by the one known as the Soldier, left immediately after the bridge was rebuilt, to seek their fortunes elsewhere. Or rather, some followed the disillusioned man who had lost all will to lead, yet had no conviction left to make them leave him. No one knows their final fates."
+ },
+ {
+  "idx": 1332,
+  "key": "finale.end.S.win",
+  "en": "The town of Sceau has been transformed. With food stocks ravaged by the rats, the next winter was lean, of course, but through rationing, planning and the hardiness of the townsfolk, most people survived. The additional stores hidden in the convent helped, of course, and their discovery turned the populace even further from God. Soon, the convent itself was turned to better use. A true center for the community, where they could meet to discuss their grievances under the fair judgement of the town's new leader. No one really asked the Soldier if he wanted the job, but when the offer was made, he didn't refuse. Now, all the shrines are gone, both with crosses and with horned skulls. The bridge was rebuilt with recut stones taken from the old circles and altars. The people of Sceau, who were defiant in the face of God's judgement, bow to no one. Not all, of course, accepted the new order."
+ },
+ {
+  "idx": 1981,
+  "key": "finale.end.W.lose",
+  "en": "Few followed the Woodsman, and little is known of their fate. Some say they live in the wilderness still, trying in vain to restore the false deity. Others claim they perished soon after their departure, not protected by the divine will that made this land its own."
+ },
+ {
+  "idx": 115,
+  "key": "finale.end.W.win",
+  "en": "The town of Sceau has been transformed. Gone are the crosses and chapels, and where they once stood sacred trees grow again. The standing stones have been restored, and in their shadows ancestral celebrations take place, like in days of old. Most have embraced the old ways, in clear understanding to whom they owe their survival. News of the famine ravaging other lands was met mostly with disbelief… if Sceau overcame it, how terrible could it be elsewhere? The following years were prosperous for Sceau, as the Old God rewarded His faithful with bountiful harvests and nature's innumerable gifts. Not all, of course, wanted to submit."
+ },
+ {
+  "idx": 64,
+  "key": "finale.end.summary",
+  "en": "Alas, no chronicle recounts how the town fared when some years later the pestilence came. Such was her conquest that few were left with the strength to pen proper chronicles."
+ },
+ {
+  "idx": 1320,
+  "key": "gain.coin.1",
+  "en": "[tech]Gain 1 [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 1321,
+  "key": "gain.coin.2",
+  "en": "[tech]Gain 2 [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 1322,
+  "key": "gain.coin.3",
+  "en": "[tech]Gain 3 [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 608,
+  "key": "gain.dexterity.1",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_dex]].[/tech]"
+ },
+ {
+  "idx": 609,
+  "key": "gain.dexterity.2",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_dex]], [[i:pip_gain]] [[i:pip_dex]].[/tech]"
+ },
+ {
+  "idx": 102,
+  "key": "gain.dice.1",
+  "en": "[tech]Refresh 1 of your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 1495,
+  "key": "gain.dice.all",
+  "en": "[tech]Refresh all your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 1591,
+  "key": "gain.exp.1",
+  "en": "[tech]Gain 1 [[i:exp]].[/tech]"
+ },
+ {
+  "idx": 1592,
+  "key": "gain.exp.2",
+  "en": "[tech]Gain 2 [[i:exp]].[/tech]"
+ },
+ {
+  "idx": 765,
+  "key": "gain.intelligence.1",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_int]].[/tech]"
+ },
+ {
+  "idx": 767,
+  "key": "gain.intelligence.2",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_int]], [[i:pip_gain]] [[i:pip_int]].[/tech]"
+ },
+ {
+  "idx": 131,
+  "key": "gain.item",
+  "en": "Gain"
+ },
+ {
+  "idx": 2076,
+  "key": "gain.power.1",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_pow]].[/tech]"
+ },
+ {
+  "idx": 2077,
+  "key": "gain.power.2",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_pow]], [[i:pip_gain]] [[i:pip_pow]].[/tech]"
+ },
+ {
+  "idx": 1970,
+  "key": "hint.destiny.collect.vague.1",
+  "en": "I don't know much about this. The old Storyteller may be of help."
+ },
+ {
+  "idx": 1971,
+  "key": "hint.destiny.collect.vague.2",
+  "en": "I'm no expert, but try asking the Witch."
+ },
+ {
+  "idx": 1972,
+  "key": "hint.destiny.collect.vague.3",
+  "en": "The Old Widow living near the Inn knows about this sort of thing."
+ },
+ {
+  "idx": 1639,
+  "key": "hint.destiny.kill.vague.1",
+  "en": "I can't help you much, but try asking the Road Warden."
+ },
+ {
+  "idx": 1640,
+  "key": "hint.destiny.kill.vague.2",
+  "en": "If you want to know more, you should ask the Innkeeper."
+ },
+ {
+  "idx": 1641,
+  "key": "hint.destiny.kill.vague.3",
+  "en": "Try asking the Witch. She's often in the Wildwood."
+ },
+ {
+  "idx": 572,
+  "key": "hint.destiny.recruit.vague.1",
+  "en": "I don't know much about this… the Old Widow might!"
+ },
+ {
+  "idx": 573,
+  "key": "hint.destiny.recruit.vague.2",
+  "en": "Have you tried asking the Storyteller?"
+ },
+ {
+  "idx": 576,
+  "key": "hint.destiny.recruit.vague.3",
+  "en": "The Innkeeper might be of more help."
+ },
+ {
+  "idx": 1464,
+  "key": "hint.notdestiny",
+  "en": "Ask about DESTINY."
+ },
+ {
+  "idx": 792,
+  "key": "hint.nothanks",
+  "en": "Not now."
+ },
+ {
+  "idx": 756,
+  "key": "lose.dexterity.1",
+  "en": "[tech]Lose [[i:pip_dex]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 757,
+  "key": "lose.dexterity.2",
+  "en": "[tech]Lose [[i:pip_dex]] [[i:pip_lose]], [[i:pip_dex]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 1624,
+  "key": "lose.dice.1",
+  "en": "[tech]Exhaust 1 of your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 192,
+  "key": "lose.dice.all",
+  "en": "[tech]Exhaust all your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 1629,
+  "key": "lose.intelligence.1",
+  "en": "[tech]Lose [[i:pip_int]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 1630,
+  "key": "lose.intelligence.2",
+  "en": "[tech]Lose [[i:pip_int]] [[i:pip_lose]], [[i:pip_int]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 2081,
+  "key": "lose.last-scanned",
+  "en": "[tech]Discard the [[last-scanned:item]].[/tech]"
+ },
+ {
+  "idx": 659,
+  "key": "lose.power.1",
+  "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 661,
+  "key": "lose.power.2",
+  "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 1466,
+  "key": "poi.Bakery.desc.inner",
+  "en": "The supplies are few, but there's still enough for the Baker and his family to thrive. They greet you with friendly smiles, but as you hear what they have to offer, you notice the prices are inflated."
+ },
+ {
+  "idx": 1602,
+  "key": "poi.Bakery.desc.outer",
+  "en": "The aroma of fresh bread smells even better in this time of hunger."
+ },
+ {
+  "idx": 1987,
+  "key": "poi.Barn.desc.inner",
+  "en": "A goat-like devil mocks you from the far side of the barn. Between you and it, the dry hay stored inside this barn is crawling with uncountably many rats."
+ },
+ {
+  "idx": 1501,
+  "key": "poi.Barn.desc.inner.some_killed",
+  "en": "Most rats are gone, but the devil is still inside. It's a matter of time before it attracts more."
+ },
+ {
+  "idx": 67,
+  "key": "poi.Barn.desc.outer",
+  "en": "The barn is swarming with a huge infestation of rats. This one may be the largest you have seen yet. This fight will be hard."
+ },
+ {
+  "idx": 611,
+  "key": "poi.Barn.kill",
+  "en": "You see nothing but carcasses and worthless junk here, until you notice a crucifix hanging from a support beam."
+ },
+ {
+  "idx": 1300,
+  "key": "poi.Barn.killwith.animal",
+  "en": "You release the poor animal into the swarm, and the grisly results will haunt you for a long time. At least it's devoured quickly. Why would you even do this?"
+ },
+ {
+  "idx": 1962,
+  "key": "poi.Barn.killwith.consumable",
+  "en": "The living carpet of rats devours the bait immediately, and you're forced to run. At least you kept them busy - you leave unharmed."
+ },
+ {
+  "idx": 1711,
+  "key": "poi.Barn.killwith.else",
+  "en": "It is a poor tool against the chittering horde. The moment of hesitation has cost you: as the first rats reach you, you're forced to run, but not before receiving some nasty bites."
+ },
+ {
+  "idx": 1825,
+  "key": "poi.Barn.killwith.fire",
+  "en": "The barn catches fire, and burns fast. The haystacks catch fire as well. And soon, the field itself. You're forced to admit you might've succeeded a little too well. You are forced to flee, leaving a roaring inferno behind. One thing is certain: the western fields are thoroughly cleansed."
+ },
+ {
+  "idx": 134,
+  "key": "poi.Barn.minionsgone",
+  "en": "With many of its minions gone, the devil realizes it's in danger. It tries to run, but it's too late. You unleash your fury on the diminutive beast, smashing it against the wall."
+ },
+ {
+  "idx": 66,
+  "key": "poi.Barn.weakened",
+  "en": "The swarm has been weakened enough for you to reach its leader!"
+ },
+ {
+  "idx": 100,
+  "key": "poi.Belltower.desc.inner",
+  "en": "The bell tower door is solid wood bound in iron. It's also locked. As another bout of high-pitched laughter bursts from the top of the tower, you see several rats watching you with great attention."
+ },
+ {
+  "idx": 1874,
+  "key": "poi.Belltower.desc.inner.upstairs",
+  "en": "As you climb the steep stairs to the top of the tower, numerous rats skitter up and down, and the burning stench of sulfur permeates the air. \"Welcome!\" shrieks a small but vicious-looking devil sitting by the bell. \"Welcome to my castle!\" Rats surround it, their eyes set firmly upon its horned visage."
+ },
+ {
+  "idx": 688,
+  "key": "poi.Belltower.desc.outer",
+  "en": "Inhuman laughter resounds from the bell tower."
+ },
+ {
+  "idx": 665,
+  "key": "poi.Belltower.opening",
+  "en": "You approach the bell tower. Somewhere from above, malevolent laughter reaches you, and a thrown bottle soon follows. Miraculously, you catch it. It's mostly full."
+ },
+ {
+  "idx": 1473,
+  "key": "poi.Blacksmith.desc.inner",
+  "en": "His hammer strikes sound uneven, and the Blacksmith seems distracted. You notice that his eldest son, usually helping him with work, is nowhere to be seen. When asked, he confides his son has fallen ill, and with no food nor medicine, he's only getting worse."
+ },
+ {
+  "idx": 1266,
+  "key": "poi.Blacksmith.desc.inner.helped",
+  "en": "The Blacksmith strikes the iron with renewed energy. His son, albeit still weak, attentively watches him work."
+ },
+ {
+  "idx": 1607,
+  "key": "poi.Blacksmith.desc.outer",
+  "en": "The Blacksmith appears to be working as usual, but something seems wrong."
+ },
+ {
+  "idx": 1556,
+  "key": "poi.Blacksmith.helped.SN",
+  "en": "You can clearly see hope replacing despair on the father's face. What comes next is a series of crushing hugs and assurances of help in all your future endeavors."
+ }
+]

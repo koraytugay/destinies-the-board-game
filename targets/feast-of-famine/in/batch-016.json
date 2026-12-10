@@ -1,0 +1,232 @@
+[
+ {
+  "idx": 1544,
+  "key": "finale.N.recruit.2.Healer",
+  "en": "He accepts, but doesn't seem to be very remorseful for his sin. If he even sees it as such."
+ },
+ {
+  "idx": 574,
+  "key": "finale.N.recruit.2.Merchant",
+  "en": "He sought profit while others suffered. But now, after you helped him, he's here. The Merchant seems ready to repent."
+ },
+ {
+  "idx": 1256,
+  "key": "finale.N.recruit.2.Orphan",
+  "en": "She only stole out of desperation, and it weighs heavy on her conscience. Few doubt her honesty."
+ },
+ {
+  "idx": 2099,
+  "key": "finale.N.recruit.2.fail",
+  "en": "It is not enough. Crushed by the strain, the Repentant falls as the others force themselves to move forward. But there's power in innocent sacrifice. You focus all your faith, and somehow, channeling all your grief, you manage to diminish the dark power's hold. After what feels like hours, you are free from the dark aura."
+ },
+ {
+  "idx": 1236,
+  "key": "finale.N.recruit.2.win",
+  "en": "You feel the holy power growing, shaped by the confession. You take it into your outstretched hands, and, invoking the Lord, you force it upon the unholy aura, breaking its hold upon your flock. The procession moves forward. Some call you a miracle worker in hushed whispers."
+ },
+ {
+  "idx": 1442,
+  "key": "finale.N.recruit.3.Blacksmith",
+  "en": "He raises his heavy hammer, and the crowd cheers, knowing he will not fail to protect them."
+ },
+ {
+  "idx": 1550,
+  "key": "finale.N.recruit.3.Carpenter",
+  "en": "A strong man accustomed to hard work and skilled with a hatchet and knife. The crowd cheers."
+ },
+ {
+  "idx": 130,
+  "key": "finale.N.recruit.3.Farmer",
+  "en": "He seems shocked you chose him, but before he can object, the crowd cheers. Somewhat mockingly."
+ },
+ {
+  "idx": 1288,
+  "key": "finale.N.recruit.3.Gardener",
+  "en": "It is time for servants of the faith to be protectors. She is scared, but determined."
+ },
+ {
+  "idx": 1598,
+  "key": "finale.N.recruit.3.Healer",
+  "en": "They know him; he has helped many of them before. They trust him to protect."
+ },
+ {
+  "idx": 35,
+  "key": "finale.N.recruit.3.Merchant",
+  "en": "He went through hell, and accepts your choice calmly. The faithful, however, are uncertain."
+ },
+ {
+  "idx": 1315,
+  "key": "finale.N.recruit.3.Orphan",
+  "en": "Sometimes protection is a spiritual matter. The faithful respect your choice."
+ },
+ {
+  "idx": 1606,
+  "key": "finale.N.recruit.3.core",
+  "en": "The faithful descend upon it as it's pinned down, and within moments the beast meets its grisly end. Rats scatter, and you proceed forward."
+ },
+ {
+  "idx": 1604,
+  "key": "finale.N.recruit.3.fail",
+  "en": "For a moment, you are lost in chaos, busy fighting for survival. Suddenly, a shriek! The crowd parts, and you see the devil impaled on a pitchfork next to your fallen companion."
+ },
+ {
+  "idx": 1622,
+  "key": "finale.N.recruit.3.he",
+  "en": "Together, you lead the faithful in defense."
+ },
+ {
+  "idx": 2078,
+  "key": "finale.N.recruit.3.solo.fail",
+  "en": "The devil pounces upon you, taking you by surprise. You desperately try to throw it off. Luckily, you're not alone. A stab from a pitchfork pins it to the ground right next to you. You end its life with a desperate swing."
+ },
+ {
+  "idx": 1474,
+  "key": "finale.N.recruit.3.solo.win",
+  "en": "You lead the faithful yourself. By faith and might, you lead them through the swarm. The devil tries to flee, unable to bear your holy aura, but your followers pin it down, enabling you to end its miserable life."
+ },
+ {
+  "idx": 1445,
+  "key": "finale.N.recruit.3.win",
+  "en": "Guided by your presence, they fight with fanatical strength. As the devil pounces upon you, you pick up a discarded pitchfork and impale the beast! The faithful descend upon it as it's pinned down, and the beast meets its grisly end."
+ },
+ {
+  "idx": 78,
+  "key": "finale.N.recruit.4.fight.fail",
+  "en": "The fight is bloody. Brother against brother, father against son. The faithful weep as they're forced to fight their kin."
+ },
+ {
+  "idx": 1494,
+  "key": "finale.N.recruit.4.fight.win",
+  "en": "The fight is long and exhausting. The faithful do their best to subdue their crazed kin without hurting them, and, fueled by faith, they gradually gain ground."
+ },
+ {
+  "idx": 1678,
+  "key": "finale.N.recruit.4.pact",
+  "en": "The angel's eyes pierce your soul and find it pure, and then it speaks. \"So be it. Enough! You have been tried. And you are not found wanting.\""
+ },
+ {
+  "idx": 1515,
+  "key": "finale.N.recruit.4.save.core",
+  "en": "As the madmen rush toward you, you pray. Your faithful join you in calm words of hope and salvation, even as the crazed horde surrounds them."
+ },
+ {
+  "idx": 1512,
+  "key": "finale.N.recruit.4.save.fail",
+  "en": "Even as they claw and bite in a dark feeding frenzy. Even as they start dying"
+ },
+ {
+  "idx": 116,
+  "key": "finale.N.recruit.4.save.win",
+  "en": "Peace in the face of Hell, under Heaven's watchful eye. This is the way. Suddenly, time stands still. Or so it feels, at least, with everyone frozen in place, like sculptures. The Angel nods. \"You have done enough, Holy One.\""
+ },
+ {
+  "idx": 1557,
+  "key": "finale.N.recruit.5.demand.win",
+  "en": "You are more than demanding. You are angry. Have you not done enough? You ask it if it's content seeing His faithful murder each other under Hell's sorcery. You question yourself, people, and God. The angel is silent for a long while. Then it relents."
+ },
+ {
+  "idx": 697,
+  "key": "finale.N.recruit.5.plead.win",
+  "en": "You plead and you beg. You cast off your dignity, asking only for your faithful to be saved. Have you not done enough? Hasn't the town been tested?"
+ },
+ {
+  "idx": 39,
+  "key": "finale.N.recruit.6.core",
+  "en": "It works. The procession rushes forward, invigorated. The angel smiles, impressed. Is it testing you? If so, you will not fail!"
+ },
+ {
+  "idx": 36,
+  "key": "finale.N.recruit.6.fail",
+  "en": "Fear paralyses them under the Angel's stern gaze. You finally wrestle back control over the procession, but they're still shaken. Have you made a mistake calling it?"
+ },
+ {
+  "idx": 52,
+  "key": "finale.N.recruit.6.fear.win",
+  "en": "\"The Lord's punishment awaits those who falter in the presence of His servants!\""
+ },
+ {
+  "idx": 971,
+  "key": "finale.N.recruit.6.inspire.win",
+  "en": "\"The Lord's messenger is watching! Prove your worth!\""
+ },
+ {
+  "idx": 149,
+  "key": "finale.N.recruit.angelevent",
+  "en": "Filled with holy power and guided by strange insight, you recite a half-forgotten prayer. A prayer to call and summon. And so it happens. In an aura of heavenly light, the Lord's Angel descends in its luminous, winged glory. The faithful and the revelers alike gaze in amazement."
+ },
+ {
+  "idx": 1374,
+  "key": "finale.N.recruit.dead.Blacksmith",
+  "en": "The Blacksmith's sacrifice will not be forgotten."
+ },
+ {
+  "idx": 1304,
+  "key": "finale.N.recruit.dead.Carpenter",
+  "en": "The Carpenter's body is left behind, martyred for the cause."
+ },
+ {
+  "idx": 99,
+  "key": "finale.N.recruit.dead.Farmer",
+  "en": "At least in death the Farmer got the admiration he craved."
+ },
+ {
+  "idx": 1685,
+  "key": "finale.N.recruit.dead.Gardener",
+  "en": "The Gardener is mourned quietly. The loss of innocent life weighs heavy."
+ },
+ {
+  "idx": 1581,
+  "key": "finale.N.recruit.dead.Healer",
+  "en": "The Healer was a good man. He will be missed."
+ },
+ {
+  "idx": 1238,
+  "key": "finale.N.recruit.dead.Merchant",
+  "en": "The Merchant's death is a shock to the faithful, but they walk on."
+ },
+ {
+  "idx": 1289,
+  "key": "finale.N.recruit.dead.Orphan",
+  "en": "For the Orphan Girl, it's time to rest at last. Her body is left where she fell."
+ },
+ {
+  "idx": 1811,
+  "key": "finale.N.recruit.desc.1",
+  "en": "You have been noticed! Your enemy is clearly afraid, sending a swarm of rats toward you. Leaping to the front, you proclaim,\"No servant of hell can bear the presence of the cross held by the faithful! Together we stand!\" Who will accompany you?"
+ },
+ {
+  "idx": 1815,
+  "key": "finale.N.recruit.desc.2",
+  "en": "Your progress was slow before, but now it suddenly becomes even more sluggish. Your limbs grow heavy. Exhaustion and despair almost overwhelm the faithful… It is time for the Repentant to proclaim their sins. Whom will you choose?"
+ },
+ {
+  "idx": 1820,
+  "key": "finale.N.recruit.desc.3",
+  "en": "The procession stops, waiting for a sign from you. No wonder, because the path is blocked by a devil. It's small, but its eyes burn with unholy fire, and a swarm of vermin surrounds it. The minions of hell attack! You advance to defend your flock, ordering one of the faithful to accompany you. Who will it be?"
+ },
+ {
+  "idx": 1822,
+  "key": "finale.N.recruit.desc.4",
+  "en": "You enter the celebration in the town square, approaching the crazed celebrants. Among them are many faces you recognize. Your kin. Many ignore you, and some stare empty-eyed at your faithful. The music stops. Sudden silence. Then, with inhuman shrieks, the revelers attack!"
+ },
+ {
+  "idx": 1826,
+  "key": "finale.N.recruit.desc.5",
+  "en": "\"Your deeds are admirable,\" it says, \"as is your faith. Few could muster the power to summon me. But beware; I should not interfere in mortal matters.\" Some of the faithful drop to their knees. Others stand in stunned awe, gazing at the miraculous creature. Others try to flee. You must do something before you completely lose control over the procession."
+ },
+ {
+  "idx": 1834,
+  "key": "finale.N.recruit.desc.6",
+  "en": "The angel observes, motionless and impassive before the face of impending carnage. Crazed celebrants prepare to attack again. The faithful prepare to defend themselves. You look at God's messenger; what is it waiting for?!"
+ },
+ {
+  "idx": 86,
+  "key": "finale.N.recruit.feastevent",
+  "en": "You walk through the deserted streets. Rats scatter and hide as you approach, and no one dares to stop you. In the distance, you hear the unnervingly joyful sounds of the Feast of Famine."
+ },
+ {
+  "idx": 1593,
+  "key": "finale.N.recruit.intro",
+  "en": "\"One to bear the cross. One to repent. One to defend.\" You remember the rites. You look at your procession, moving slowly toward the town, and realize that with the many dangers ahead, you will have to assign those roles with care."
+ }
+]

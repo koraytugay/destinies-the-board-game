@@ -1,0 +1,207 @@
+[
+ {
+  "idx": 804,
+  "key": "Action.DisplayText.Text_272",
+  "en": "What's this, right where the path enters the woods? Someone has left a simple charm hanging from a branch. You wonder why it is here, and you decide it will be of more use with you.\n\n[[s:gain.talisman]]"
+ },
+ {
+  "idx": 807,
+  "key": "Action.DisplayText.Text_274",
+  "en": "The Witch's quarrel with the Healer having ended, she returns to live with him in his house on the Overlook."
+ },
+ {
+  "idx": 809,
+  "key": "Action.DisplayText.Text_275",
+  "en": "The wolf, as if driven by the same hunger that brought rats to the valley, runs to the bait, ignoring you completely.\n\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 811,
+  "key": "Action.DisplayText.Text_276",
+  "en": "With the Idol gone, the aura of power surrounding the pond fades. Its water no longer holds magical properties."
+ },
+ {
+  "idx": 813,
+  "key": "Action.DisplayText.Text_277",
+  "en": "You kneel by the pond's water and fill a flask. The water is warm and sweet.\n\n[[s:gain.holywater]]"
+ },
+ {
+  "idx": 815,
+  "key": "Action.DisplayText.Text_278",
+  "en": "You kneel by the pond's water and fill a flask. The water is foul and bitter.\n\n[[s:gain.poison]]"
+ },
+ {
+  "idx": 820,
+  "key": "Action.DisplayText.Text_291",
+  "en": "The rotting fruit smells disgusting, but you fail to make anything useful from it. Whatever makes the difference between poison and stinky mush, you fail to see it for now.\n\n[[s:gain.exp.1]]\n[[s:lose.intelligence.1]]"
+ },
+ {
+  "idx": 821,
+  "key": "Action.DisplayText.Text_292",
+  "en": "You need a Ritual artifact to restore this shrine!"
+ },
+ {
+  "idx": 824,
+  "key": "Action.DisplayText.Text_293",
+  "en": "You feel as if the thorny bushes are a living beast, actively defending itself from you. Its spiny tentacles whip and flail, tearing at your clothes and skin."
+ },
+ {
+  "idx": 825,
+  "key": "Action.DisplayText.Text_294",
+  "en": "You hack and slash, but the labyrinth of briars is impenetrable. You are so close, and yet the sickle in the center remains out of reach. As you're forced to leave, the rustle of vegetation sounds almost spiteful.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 827,
+  "key": "Action.DisplayText.Text_295",
+  "en": "The briars burn as you force your way through. Fire is like an antithesis of the force controlling this place, and despite its best efforts to defend itself, the grove lets you in.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 831,
+  "key": "Action.DisplayText.Text_296",
+  "en": "It somehow feels like something conscious purposefully ignored your efforts. You need to think of another way."
+ },
+ {
+  "idx": 795,
+  "key": "Action.DisplayText.Text_311",
+  "en": "You try, but he's stubborn. \"No pay, no story!\" he sternly insists. \"I won't tell you anything as long as I'm hungry!\" There's something unsettlingly animalistic in his expression as he speaks the last word. You quickly say your goodbyes.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 797,
+  "key": "Action.DisplayText.Text_312",
+  "en": "He's hesitant, but you're persuasive. You explain how the times are tough, how everything he says might be useful in your quest to end the rat plague. Finally, he's convinced and begins the story of the magical sickle."
+ },
+ {
+  "idx": 800,
+  "key": "Action.DisplayText.Text_314",
+  "en": "He devours what you provided with the fervor of someone who's been starving for days. After he's done, he lets out a relieved sigh. \"I'm sorry, I don't know what got into me… I just felt so… hungry. I promised you a tale, though, didn't I? Stay a while and listen, then. I'll tell you about the magical sickle!\" \n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 802,
+  "key": "Action.DisplayText.Text_315",
+  "en": "\"What am I supposed to do with this? I won't tell you anything as long as I'm hungry!\" There's something unsettlingly animalistic in his expression as he speaks the last word. You quickly say your goodbyes."
+ },
+ {
+  "idx": 805,
+  "key": "Action.DisplayText.Text_318",
+  "en": "You find nothing of use. Just bushes, sticks, and leaves of no particular value.\n\n[[s:gain.dexterity.1]]"
+ },
+ {
+  "idx": 814,
+  "key": "Action.DisplayText.Text_328",
+  "en": "Finally, you make your way to the sickle. As you pick it up, you notice that the ancient metal seems almost untouched by the ages. The light and warmth of the grove quickly start dimming as you leave.\n\n[[s:gain.coppersickle]]"
+ },
+ {
+  "idx": 818,
+  "key": "Action.DisplayText.Text_329",
+  "en": "You hack at the briars, and your weapon gets stuck. With rising terror you watch as vines entangle it further and, despite your efforts, rip it from your hand.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 808,
+  "key": "Action.DisplayText.Text_330",
+  "en": "Not here. Not in the place of power much older than the symbol you've shown."
+ },
+ {
+  "idx": 810,
+  "key": "Action.DisplayText.Text_331",
+  "en": "You present the charm before you, and suddenly the path feels more welcoming. The thorns part before you, leaving the path to the sickle wide open.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 812,
+  "key": "Action.DisplayText.Text_332",
+  "en": "After a short pause, he hands you a few stringed twigs. \"A charm will guide you on the path.\"\n[[s:gain.talisman]]"
+ },
+ {
+  "idx": 816,
+  "key": "Action.DisplayText.Text_333",
+  "en": "The Witch appreciates you asking nicely. She still refuses. \"He interfered with my work, you know? Claimed his tinctures and potions can do all that my charms can! Ha! I proved him wrong.\" You try to explain, but she cuts you off. \"No! He will suffer some more. At least until it stops being amusing. Is there anything else you want?\"\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 817,
+  "key": "Action.DisplayText.Text_334",
+  "en": "[[s:poi.Witch.recruit]]\n\"You say he wants me to come back? I need to talk to him.\" She thinks aloud. \"We used to live together, did you know that? Thinking about it now, I was much happier back then…\""
+ },
+ {
+  "idx": 819,
+  "key": "Action.DisplayText.Text_335",
+  "en": "\"She cursed me! Just for speaking my mind! No. I will not forgive her that easily!\" He might be miserable, but he seems entirely determined to stay that way. This will take some more convincing…\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 838,
+  "key": "Action.DisplayText.Text_348",
+  "en": "The swarm starts to overwhelm you. Suddenly, the Road Warden bursts in! \"I saw you were in trouble!\" With combined efforts, you manage to severely thin down the swarm. \"It's still dangerous!\" warns the Warden. [[s:poi.Barn.weakened]]"
+ },
+ {
+  "idx": 829,
+  "key": "Action.DisplayText.Text_351",
+  "en": "[[s:poi.Barn.killwith.animal]]\n\nThe devil laughs.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 835,
+  "key": "Action.DisplayText.Text_353",
+  "en": "The food is overpriced but good. You keep some for later.\n\n[[s:gain.food]]"
+ },
+ {
+  "idx": 849,
+  "key": "Action.DisplayText.Text_363",
+  "en": "The wolf proves a dangerous opponent, and it starts to gain the advantage. Suddenly, the Road Warden rushes in and chases the beast away. \"I saw you were in trouble, friend!\" he says."
+ },
+ {
+  "idx": 860,
+  "key": "Action.DisplayText.Text_366",
+  "en": "There's an unguarded sack of grain sitting right behind an open door."
+ },
+ {
+  "idx": 865,
+  "key": "Action.DisplayText.Text_367",
+  "en": "If it was important, it would be locked, you explain to yourself while taking the bag. You're on a mission; you need it more!\n\n[[s:gain.food]]"
+ },
+ {
+  "idx": 867,
+  "key": "Action.DisplayText.Text_368",
+  "en": "You shut the door. It's better than nothing, and at least the supplies are no longer visible."
+ },
+ {
+  "idx": 870,
+  "key": "Action.DisplayText.Text_369",
+  "en": "\"Driven away by the rats from the cellar of a grieving widow's home\" is not what you'd expect to happen to you, but, swatting away the most persistent rodents and covered in nasty bites, here you are. This will require a different or more determined approach.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 855,
+  "key": "Action.DisplayText.Text_370",
+  "en": "You get to work, and the work is long and bloody. You stab, stomp, and crush, until the rats are no more. \"This house is clean,\" you'd announce, if not for all the blood.\n\n[[s:gain.coin.2]]"
+ },
+ {
+  "idx": 859,
+  "key": "Action.DisplayText.Text_371",
+  "en": "The rats' nest is gone, that's for sure. So is the house, consumed by flames. The Widow's wailing and curses echo in your ears long after some townsfolk drag her away from you.\n\n[[s:lose.last-scanned]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 862,
+  "key": "Action.DisplayText.Text_372",
+  "en": "As choking fumes of poison fill the cellar, the rats start dying. It is quick and bloodless. You cover your nose and watch from the stairs until it is over. This house is clean.\n\n[[s:lose.last-scanned]]\n[[s:gain.coin.2]]"
+ },
+ {
+  "idx": 873,
+  "key": "Action.DisplayText.Text_375",
+  "en": "This will not help you. The Widow looks at you doubtfully, seemingly reconsidering whether she was right to let you in."
+ },
+ {
+  "idx": 875,
+  "key": "Action.DisplayText.Text_376",
+  "en": "You fail to avoid the swarm's advance, and you're forced to break through, suffering numerous bites before you break free.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 879,
+  "key": "Action.DisplayText.Text_377",
+  "en": "You maneuver through the rats, hay, and support beams, managing to escape from the barn. The rats don't follow. For now.\n\n[[s:gain.exp.1]]\n[[s:gain.dexterity.1]]"
+ },
+ {
+  "idx": 882,
+  "key": "Action.DisplayText.Text_379",
+  "en": "Rats devour your ill-fated bait alive in seconds. It's enough time for you to break free unscathed. Its agonized cries will haunt you for a long time.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 872,
+  "key": "Action.DisplayText.Text_380",
+  "en": "Rats devour your bait in seconds. It's enough time for you to break free.\n\n[[s:lose.last-scanned]]"
+ }
+]

@@ -1,0 +1,207 @@
+[
+ {
+  "idx": 1625,
+  "key": "poi.RatKing.GodTest",
+  "en": "The beast watches you very attentively. Its eyes are pits of darkness. \n\"Take heed and witness, mortal thing,\nfor God above gave rats their king.\nAnd now His test must I perform, \nto break the earth to its new form. \nYou may seek methods to resist, \nbut know this…\" \nIt pauses, enjoying your anticipation…\n\"With Famine's Feast was End released.\" \nIts retinue of rats parts before you, as it lets you leave. Its words, half understood, weigh heavy."
+ },
+ {
+  "idx": 2100,
+  "key": "poi.RatKing.desc.inner",
+  "en": "The demon pauses its frolicking and turns toward you. It's easily twice your size, and you can't help but notice that the rats following it now surround you in a tight circle. It grins at you, showing a frightening number of sharp teeth.\n\"Hello, hello, my honored guest!\nDo you enjoy God's little test?\"\nYou realize you can't move. A living carpet of rats surrounds your feet, binding you in place."
+ },
+ {
+  "idx": 151,
+  "key": "poi.RatKing.desc.outer",
+  "en": "A laughing, singing demon surrounded by an aura of dark power jumps and dances in the old garden. Wherever he goes, a swarm of rats follows."
+ },
+ {
+  "idx": 1493,
+  "key": "poi.RatKing.eating",
+  "en": "It accepts your gift, taking it almost gently with its clawed hand. Then, with all pretense of subtlety gone, it devours your gift in one gulp. You find yourself holding a handful of gold and feeling your soul somewhat stained."
+ },
+ {
+  "idx": 1339,
+  "key": "poi.RatKing.retreat",
+  "en": "The Rat King retreats to the palace. Is it afraid?"
+ },
+ {
+  "idx": 1586,
+  "key": "poi.RatKing.running",
+  "en": "You tumble to the ground, and the horde of rats chases you as you run. Devilish laughter follows you."
+ },
+ {
+  "idx": 1574,
+  "key": "poi.RatPalace.desc.inner",
+  "en": "The garden is overrun with rats. A veritable army of rats blocks your entry to the mansion itself. Only the path to the chapel is somehow clear."
+ },
+ {
+  "idx": 2087,
+  "key": "poi.RatPalace.desc.inner.cleared",
+  "en": "The rats in the garden are gone, for now. The path to the chapel looks welcoming. The mansion itself, less so."
+ },
+ {
+  "idx": 1963,
+  "key": "poi.RatPalace.desc.outer",
+  "en": "Ominous lights dance in the empty windows as strange laughter resounds over the grounds. Something has changed in the ruins."
+ },
+ {
+  "idx": 1202,
+  "key": "poi.RatPalace.success.first",
+  "en": "The remaining rats flee to their king. It looks at you from a distance, and gives you a bow utterly devoid of respect. You respond with the same and notice a simple talisman lying at your feet."
+ },
+ {
+  "idx": 700,
+  "key": "poi.RatSwarm.desc.inner",
+  "en": "The swarm of rats is led by a devil! The beast itself is rat-like, but if its much larger size didn't give it away, its horns and red fur certainly do!"
+ },
+ {
+  "idx": 205,
+  "key": "poi.RatSwarm.desc.inner.nodevil",
+  "en": "The swarm, now leaderless, is ravaging the area. It is far too numerous to be eradicated; who knows what destruction it will bring."
+ },
+ {
+  "idx": 2011,
+  "key": "poi.RatSwarm.desc.inner.phase2",
+  "en": "You face the swarm's leader now. The devil shrieks and tries to retreat back into its swarm."
+ },
+ {
+  "idx": 1255,
+  "key": "poi.RatSwarm.desc.inner.rats",
+  "en": "You must act quickly; those rats are ravenous, and they have no qualms about eating human flesh."
+ },
+ {
+  "idx": 1279,
+  "key": "poi.RatSwarm.desc.outer",
+  "en": "A swarm of rats is ravaging the area, devouring everything in their path."
+ },
+ {
+  "idx": 37,
+  "key": "poi.RatSwarm.loot",
+  "en": "The rats devour everything, but you still manage to salvage something before being forced to run."
+ },
+ {
+  "idx": 125,
+  "key": "poi.RatSwarm.success",
+  "en": "The devil is defeated, and you smash your way out of the swarm, bloodied but triumphant."
+ },
+ {
+  "idx": 806,
+  "key": "poi.Shrine.chestloot",
+  "en": "Inside, you find a well-preserved suit of chain mail. It should fit you well enough."
+ },
+ {
+  "idx": 62,
+  "key": "poi.Shrine.desc.inner",
+  "en": "A long time ago, a simple shrine was built on the riverbank to commemorate battles that took place here in ages past. Villagers often pray here for the souls of the deceased. A strange feeling of sadness hangs in the air."
+ },
+ {
+  "idx": 628,
+  "key": "poi.Shrine.desc.outer",
+  "en": "A shrine honoring the fallen has seen better days, but it's still recognizable."
+ },
+ {
+  "idx": 1378,
+  "key": "poi.StoneCircle.apparition.fail",
+  "en": "She rejects your gift and lets out a cry more bloodcurdling than anything you have ever heard. You cover your ears and barely get away. Her screams will haunt you for many nights…"
+ },
+ {
+  "idx": 1684,
+  "key": "poi.StoneCircle.apparition.story",
+  "en": "Her presence alone is chilling, and you feel your strength leaving you. Still, you listen to her wails. She weeps for times past, when offerings were prepared here to be brought to the shrines. She bemoans the devils, whose dark presence despoils the land."
+ },
+ {
+  "idx": 1450,
+  "key": "poi.StoneCircle.apparition.success",
+  "en": "She quickly weaves it with the wild flowers growing in the circle, creating a simple wreath, like the ones woven for harvest celebrations. She hands it to you and, with a smile, disappears like a wisp of smoke. The wreath pulses with power in your hand."
+ },
+ {
+  "idx": 670,
+  "key": "poi.StoneCircle.desc.ghost",
+  "en": "\"We used to make such wreaths here!\" she wails, as her chilling aura bites your skin and soul. \"If only I had green herbs to make one more, no longer would I wander…\" She cries longingly for the sacrifices of old. Wreaths that the ancients used to offer in their shrines."
+ },
+ {
+  "idx": 1588,
+  "key": "poi.StoneCircle.desc.inner",
+  "en": "To your surprise, a woman dressed in white stands in the usually deserted old stone circle. You approach to greet her, but when she turns toward you, her face is dried and wizened, and her eyes are filled with ancient sadness. Her weeping chills you to the bone."
+ },
+ {
+  "idx": 1977,
+  "key": "poi.StoneCircle.desc.outer",
+  "en": "These standing stones have been part of the landscape since time immemorial."
+ },
+ {
+  "idx": 98,
+  "key": "poi.StoneCircle.run.common",
+  "en": "Run until you're sure you left her behind. She doesn't follow."
+ },
+ {
+  "idx": 50,
+  "key": "poi.Thief.desc.inner.nosheep.currentStole",
+  "en": "The Orphan Girl is still here. When you approach, she welcomes you with a stream of insults and curses. She's clearly in no mood to talk with you."
+ },
+ {
+  "idx": 9,
+  "key": "poi.Thief.desc.inner.nosheep.otherStole",
+  "en": "The Orphan Girl is still here. She sits alone by the fire, grumbling a litany of angry curses to herself."
+ },
+ {
+  "idx": 632,
+  "key": "poi.Thief.desc.inner.sheep.FarmerHelpedCurrent",
+  "en": "You recognize her. She's an Orphan living here on the outskirts. She sits by a small fire, holding a well-groomed sheep by a piece of string. \"You're the one who helped that greedy Farmer!\" she says angrily. \"I want nothing to do with you!\""
+ },
+ {
+  "idx": 1237,
+  "key": "poi.Thief.desc.inner.sheep.FarmerHelpedOther",
+  "en": "You recognize her. She's an Orphan living here on the outskirts. She sits by a small fire, holding a well-groomed sheep by a piece of string. \"I heard you could use some help. That damned greedy Farmer got his help, so I'm sure you deserve some too.\""
+ },
+ {
+  "idx": 4,
+  "key": "poi.Thief.desc.inner.sheep.FarmerNotHelped",
+  "en": "You recognize her. She's an Orphan living here on the outskirts. Or at least, she used to, before the fire that broke out when the rats came. Now she sits by a small fire, holding a well-groomed sheep by a piece of string. There's a broken down fenced enclosure nearby, but it has been damaged to the point of uselessness."
+ },
+ {
+  "idx": 1554,
+  "key": "poi.Thief.desc.outer",
+  "en": "A famished-looking Girl has made her camp here."
+ },
+ {
+  "idx": 2000,
+  "key": "poi.Thief.recruit.N",
+  "en": "\"You are right! All this, all the troubles, must be because we've turned away from God!\" She brightens. \"He has tested me for such a long time that he definitely has some reward in store for me! I will support your cause!\""
+ },
+ {
+  "idx": 2002,
+  "key": "poi.Thief.recruit.S",
+  "en": "\"You are right! God has tested me for my entire life, and for what? For me to die in a disaster he sent himself? No!\" She stands up straight. \"We need to work together! And we can achieve anything! When the time comes, you can count on me!\""
+ },
+ {
+  "idx": 2004,
+  "key": "poi.Thief.recruit.W",
+  "en": "\"Oh, if only I could help you in turn…\" she sighs, but suddenly brightens. \"Here, take this!\" She puts a lockpick into your hand \"You could certainly use it!\" Where did she even get this…?"
+ },
+ {
+  "idx": 571,
+  "key": "poi.Thief.recruit.offer",
+  "en": "Her smile is a little grim, but she seems determined to help. \"Let's make sure it all ends up your way,\" she says."
+ },
+ {
+  "idx": 429,
+  "key": "poi.Watchtower.desc.inner",
+  "en": "This stone tower has served the Road Wardens in these parts for years. Now, with the bridge gone, the gruff Warden seems lonely and frustrated at his own uselessness. \"Mind you! I'm not taking part in your silly quest!\" he says \"But i still might be of some assistance to a friend.\""
+ },
+ {
+  "idx": 38,
+  "key": "poi.Watchtower.desc.notyourfriend",
+  "en": "The Warden greets you in his tower \"I seem to be getting more and more visitors, lately.\" he says, doing his best to sound gruff."
+ },
+ {
+  "idx": 1055,
+  "key": "poi.Watchtower.desc.outer",
+  "en": "The Road Warden's post overlooks the valley."
+ },
+ {
+  "idx": 638,
+  "key": "poi.Watchtower.desc.yourfriend",
+  "en": "\"Hello, friend\" says the Warden \"How fares your quest?\""
+ }
+]

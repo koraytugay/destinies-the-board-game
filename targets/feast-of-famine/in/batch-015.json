@@ -1,0 +1,247 @@
+[
+ {
+  "idx": 850,
+  "key": "finale.N.deliver.6.corewin",
+  "en": "Figures scream in anguish and drop to their knees. You stand in cleansing flames, untouched, their brightness blinding you… when you regain your sight, you're in the chapel, pinpricks of light dancing around you."
+ },
+ {
+  "idx": 1594,
+  "key": "finale.N.deliver.6.faithfail",
+  "en": "You start your prayer, but it is drowned among many voices beginning their own."
+ },
+ {
+  "idx": 138,
+  "key": "finale.N.deliver.6.faithwin",
+  "en": "The light of faith, through your sheer willpower, is as destructive as fire would be."
+ },
+ {
+  "idx": 41,
+  "key": "finale.N.deliver.6.firefail",
+  "en": "You try to set fire to the flowers, but a gust of wind snuffs out your candle. The figures begin chanting."
+ },
+ {
+  "idx": 602,
+  "key": "finale.N.deliver.6.firewin",
+  "en": "Hay burns, and so do flowers."
+ },
+ {
+  "idx": 1988,
+  "key": "finale.N.deliver.7.fight.core",
+  "en": "And you halt the blow. The angel seems impressed. \"Truly there is light in you.\""
+ },
+ {
+  "idx": 1500,
+  "key": "finale.N.deliver.7.fight.weapon",
+  "en": "You raise your weapon…"
+ },
+ {
+  "idx": 2092,
+  "key": "finale.N.deliver.7.fight.win",
+  "en": "You invoke God's name…"
+ },
+ {
+  "idx": 1447,
+  "key": "finale.N.deliver.7.fightfail",
+  "en": "You are no match for godly might. Despite your best efforts, you find yourself on your knees. \"Oh, child,\" says the angel with sorrow in its voice, \"despite all your faith, there's so much you don't know…\""
+ },
+ {
+  "idx": 643,
+  "key": "finale.N.deliver.7.provedestiny",
+  "en": "Surprised, it says, \"Oh, of course. What more proof should I need than you and your deeds?\""
+ },
+ {
+  "idx": 1642,
+  "key": "finale.N.deliver.7.provefail",
+  "en": "You speak of faith, and you say that the people may have strayed, but they can still be brought back to the light. You ask for more time to prove their devotion. You speak for a long time, until finally, the angel orders you to be silent. \"Your effort is admirable,\" it says. \"Now behold.\""
+ },
+ {
+  "idx": 5,
+  "key": "finale.N.deliver.7.proveitem",
+  "en": "\"Holy signs are still present in this land… Under your guidance, this land can yet return to God. So be it, then.\""
+ },
+ {
+  "idx": 1058,
+  "key": "finale.N.deliver.7.provewin",
+  "en": "You speak of faith and redemption, and it listens. You say the folk are waiting for a sign to be strengthened in their faith. And it agrees."
+ },
+ {
+  "idx": 888,
+  "key": "finale.N.deliver.8.core",
+  "en": "The light intensifies. Soon, it's hard to keep your eyes open."
+ },
+ {
+  "idx": 1299,
+  "key": "finale.N.deliver.8.pray.fail",
+  "en": "You lead the prayer, and your handful of faithful join in. The tricks of light that accompanied you previously return, filling the chapel with glimmering movement. Or are the figures of saints really turning their heads toward you? You lose track of time. Hours could have passed."
+ },
+ {
+  "idx": 701,
+  "key": "finale.N.deliver.8.pray.win",
+  "en": "You lead them in prayer, and the light starts dancing again. Somehow, you are illuminated by bright rays piercing through the clouds, like a painting of a saint."
+ },
+ {
+  "idx": 1680,
+  "key": "finale.N.deliver.8.repent.fail",
+  "en": "They are reluctant to accept your judgement. But as you speak longer of their sins and guilt, one by one they repent, praying for forgiveness."
+ },
+ {
+  "idx": 187,
+  "key": "finale.N.deliver.8.repent.win",
+  "en": "You chastise them. Where were they when the rats came? When you began your prayers? They confess their sins and repent, praying even harder."
+ },
+ {
+  "idx": 1563,
+  "key": "finale.N.deliver.desc.1a",
+  "en": "There's so much to cleanse… You think of all the places where pagan worship never really died. Places that surely attracted the devils and their rats to teach men a lesson. You turn your thoughts toward…"
+ },
+ {
+  "idx": 1564,
+  "key": "finale.N.deliver.desc.1b",
+  "en": "Again! There's more to be done! Turn your thoughts toward…"
+ },
+ {
+  "idx": 1502,
+  "key": "finale.N.deliver.desc.2",
+  "en": "Light through the stained glass shifts and dances around you in colorful shards. Was it just a stray cloud? Or… something more? You turn around and see light forming into shapes. Transforming the chapel into another place."
+ },
+ {
+  "idx": 1503,
+  "key": "finale.N.deliver.desc.3",
+  "en": "The dizzying patterns of light form new shapes around you. You feel like you've been transported to another place."
+ },
+ {
+  "idx": 1504,
+  "key": "finale.N.deliver.desc.4",
+  "en": "Once more you are transported to a place deserving purification. The light swirls around you."
+ },
+ {
+  "idx": 1505,
+  "key": "finale.N.deliver.desc.5",
+  "en": "Again the colorful sparks shift."
+ },
+ {
+  "idx": 1506,
+  "key": "finale.N.deliver.desc.6",
+  "en": "Is this the last place?"
+ },
+ {
+  "idx": 1507,
+  "key": "finale.N.deliver.desc.7",
+  "en": "A sudden flash of light and a sound like mighty trumpets startle you, but the feeling is quickly replaced by a strange calm. Before you stands the luminous figure of the Lord's angel. It speaks to you, and its voice rings with hope."
+ },
+ {
+  "idx": 1508,
+  "key": "finale.N.deliver.desc.8",
+  "en": "Is… is it over? No. There's more to be done. You realize you're surrounded by a faint murmur of prayers. You are not alone. In the back of the chapel, some of the townsfolk have gathered. Somehow, you feel their prayers empowering yours."
+ },
+ {
+  "idx": 1969,
+  "key": "finale.N.deliver.desc.angelno",
+  "en": "\"In this time of trials,\" it says, \"there's still hope for your land. Prove to me and to God that there's still faith here.\""
+ },
+ {
+  "idx": 1584,
+  "key": "finale.N.deliver.desc.grove",
+  "en": "Blooming flowers surround you. The fiery glow of the setting sun makes it hard to discern their colors, and their thorny bushes seem alien to you. You're in a grove surrounded by impenetrable woods. Somewhere beyond the trees, torches are dancing, accompanied by wild music and laughter."
+ },
+ {
+  "idx": 68,
+  "key": "finale.N.deliver.desc.pond",
+  "en": "The water is so smooth that ancient trees reflecting from it create an illusion of a second forest, upside-down below the surface. Next to you stands a stone altar. On it, candles burn in a circle, and in the middle there's a carved likeness of some forgotten false god. Drumbeats echo through the forest."
+ },
+ {
+  "idx": 90,
+  "key": "finale.N.deliver.desc.ring",
+  "en": "Tall stones rise around you, and you find yourself in the middle of a circle. A row of figures stands just outside, clad in furs, masked. Their heads are crowned with antlers. A drum beats slowly. The ground you stand on is covered in dry flowers. In the center of the stone circle, someone has placed a tangle of golden hay, dry flowers, and sticks, as tall as a person."
+ },
+ {
+  "idx": 1486,
+  "key": "finale.N.deliver.desc.stone",
+  "en": "A single block of stone, monumental and ancient, rises before you. Around you, the field is strewn with dead. They wear unfamiliar armor and clothing. You barely recognize what is now the western field. In the darkness, campfires in the distance are clearly visible. You hear the echoes of chants that may be prayers."
+ },
+ {
+  "idx": 604,
+  "key": "finale.N.deliver.desc.tree",
+  "en": "The mighty tree rises before you, familiar and yet… It's the old tree that has always towered over the eastern fields, but where you remember a dead husk, there's life in it, still. Animal skulls hang from it, and candles burn below, more openly than you'd ever allow! In the distance, drums and songs in forgotten tongues resound. You know why you're here. It must be purified."
+ },
+ {
+  "idx": 1175,
+  "key": "finale.N.deliver.faith",
+  "en": "Let the faith cleanse it."
+ },
+ {
+  "idx": 607,
+  "key": "finale.N.deliver.fire",
+  "en": "It must burn."
+ },
+ {
+  "idx": 1551,
+  "key": "finale.N.recruit.1.Blacksmith",
+  "en": "The Blacksmith raises a crucifix and places himself at the front of the faithful. People cheer; this man is well respected."
+ },
+ {
+  "idx": 771,
+  "key": "finale.N.recruit.1.Carpenter",
+  "en": "He carries a wooden cross, and the symbolism is clear for many. The faithful part before him and let him pass to the front."
+ },
+ {
+  "idx": 2098,
+  "key": "finale.N.recruit.1.Farmer",
+  "en": "The Farmer praises the Lord loudly and elbows his way to the front."
+ },
+ {
+  "idx": 1635,
+  "key": "finale.N.recruit.1.Gardener",
+  "en": "One of the lowest in the convent, chosen to lead. Her humility is respected, and her faith is clear. The crowd clearly approves."
+ },
+ {
+  "idx": 1483,
+  "key": "finale.N.recruit.1.Healer",
+  "en": "The Healer makes no attempt to force his way forward, but the people let him through. A murmur of approval resounds."
+ },
+ {
+  "idx": 1140,
+  "key": "finale.N.recruit.1.Merchant",
+  "en": "The Merchant, uncertain, grabs the crucifix and places himself at the front. The congregation's prayers steel his resolve."
+ },
+ {
+  "idx": 941,
+  "key": "finale.N.recruit.1.Orphan",
+  "en": "The Orphan Girl carries a simple cross, and as she heads to the front, the faithful part before her in respect. Her prayers are quiet."
+ },
+ {
+  "idx": 1632,
+  "key": "finale.N.recruit.1.core.win",
+  "en": "\"Begone, Hell's vermin!\" you proclaim, and the tide of rats stops in its tracks. You give a sign for your companion to join you."
+ },
+ {
+  "idx": 1364,
+  "key": "finale.N.recruit.1.core.win2",
+  "en": "The rats flee, struck by the holy power, as the procession moves forward with prayers on their lips."
+ },
+ {
+  "idx": 623,
+  "key": "finale.N.recruit.1.fail",
+  "en": "A wave of rats crashes into your procession and knock the bearer down. You pick up the holy symbol from the dirt as the faithful, bloodied and disheartened, drive the swarm away."
+ },
+ {
+  "idx": 1497,
+  "key": "finale.N.recruit.2.Blacksmith",
+  "en": "The Blacksmith bows his head, regretful for having lost hope until a woman of God restored it."
+ },
+ {
+  "idx": 1319,
+  "key": "finale.N.recruit.2.Carpenter",
+  "en": "He doesn't really see himself as sinful, but he accepts your verdict. The crowd is not entirely convinced."
+ },
+ {
+  "idx": 45,
+  "key": "finale.N.recruit.2.Farmer",
+  "en": "The Farmer shouts prayers of repentance and tells anyone who's willing to listen that he will change his ways. Few are convinced."
+ },
+ {
+  "idx": 1514,
+  "key": "finale.N.recruit.2.Gardener",
+  "en": "She knows she had doubts when faith was needed the most. She accepts your choice, eager to be redeemed. As she goes forward, the faithful bow their heads."
+ }
+]

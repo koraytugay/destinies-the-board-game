@@ -1,0 +1,197 @@
+[
+ {
+  "idx": 1272,
+  "key": "poi.Garden.recruit.thanks.dog",
+  "en": "The dog turns out to be an avid rat-catcher, and sets off to hunt. Soon, the garden is rat free while its new guardian stands proudly on watch. The Gardener is delighted."
+ },
+ {
+  "idx": 493,
+  "key": "poi.Garden.recruit.thanks.tools",
+  "en": "\"Thank you! With this, I can nail a plank to block the hole!\" Turns out she's a bit clumsy with tools, and you end up doing most of the work yourself. She is, however, eternally grateful."
+ },
+ {
+  "idx": 10,
+  "key": "poi.Garden.recruit.thanks.utilities",
+  "en": "\"Yes! This will surely help! I'll lay it out immediately.\" She sets to work, and soon everything is in place."
+ },
+ {
+  "idx": 837,
+  "key": "poi.Grove.desc.inner",
+  "en": "You stand at the edge of the Witchwood, where the path starts winding between the trees. You start to follow the path, but it soon branches in two at an ancient oak. The woods are dark and silent, and neither of the choices feels welcoming."
+ },
+ {
+  "idx": 101,
+  "key": "poi.Grove.desc.inner.pathEnd",
+  "en": "There's magic in this strange place. It's like this grove forgot about the passage of time and got stuck in perpetual spring. At the center of the grove, you see a thicket of briars and in the middle of it… there it is. An ancient, copper sickle, embedded in a tree trunk."
+ },
+ {
+  "idx": 1323,
+  "key": "poi.Grove.desc.outer",
+  "en": "The flowers are blooming, and the leaves are still green in this strange grove."
+ },
+ {
+  "idx": 1979,
+  "key": "poi.Grove.desc.stones",
+  "en": "You continue on the path flanked by mossy stones. Suddenly, a veritable labyrinth of thorns and briars blocks your way. You could swear you can see them moving."
+ },
+ {
+  "idx": 69,
+  "key": "poi.Healer.recruit",
+  "en": "\"The old hag cursed me with misfortune,\" he rants, \"just because I suggested an alternative to her methods. Repeatedly…\" He ponders for a moment. \"Actually, I might have talked about it way too much… No wonder she got mad and moved out to her old home… Oh, I hope she comes back…\" It's clear that whatever happened, he now regrets it."
+ },
+ {
+  "idx": 1316,
+  "key": "poi.Healer.recruit.N",
+  "en": "\"Do you know what I think?\" he adds. \"In these hard times, I can clearly count only on servants of God! You're a good person and helped me when no one else did. So now, I'm ready to help you!\""
+ },
+ {
+  "idx": 1317,
+  "key": "poi.Healer.recruit.S",
+  "en": "\"Do you know what I think?\" he adds. \"None of those alleged Christians did anything for me! Even after all I did for them! And here you come and talk to me about relying on one other. It seems like you're right - I'll help you!\""
+ },
+ {
+  "idx": 1318,
+  "key": "poi.Healer.recruit.W",
+  "en": "\"Thank you!\" he says. \"You helped me so much… There's not much I can do for your quest, but I heard it's dangerous.\" He gives you a jar of his best medicine. \"This should help with any wounds!\""
+ },
+ {
+  "idx": 1270,
+  "key": "poi.Healer.recruit.thanks",
+  "en": "\"You say she's not mad anymore? Oh, I'm sure she'll come back soon, then! Thank you, friend!\" He proceeds to shower you with gratitude."
+ },
+ {
+  "idx": 1295,
+  "key": "poi.HealerHut.desc.inner",
+  "en": "The Healer's hut is located right where the fields meet the impenetrable woods. The door is always open. As the Healer greets you, he trips and falls on his own doorstep. \"It's the Witch's fault!\" he explains. \"She cursed me out of envy!\""
+ },
+ {
+  "idx": 646,
+  "key": "poi.HealerHut.desc.inner.withWitch",
+  "en": "The Healer and the Witch are arguing again, but they somehow seem happier that way. They stop their bickering as you approach."
+ },
+ {
+  "idx": 1519,
+  "key": "poi.HealerHut.desc.outer",
+  "en": "The Healer's hut stands at the edge of the wood."
+ },
+ {
+  "idx": 1549,
+  "key": "poi.Inn.desc.inner",
+  "en": "As you approach the inn, the delicious aromas from within seem incongruous with the disaster all around. You knock, and the Innkeeper reluctantly lets you in."
+ },
+ {
+  "idx": 1861,
+  "key": "poi.Inn.desc.outer",
+  "en": "The Inn seems closed, but you see light inside."
+ },
+ {
+  "idx": 1278,
+  "key": "poi.Inn.desc.problem",
+  "en": "\"What do you want?\" he asks nervously, standing between you and a large hoard of supplies. \"Did that useless Carpenter send you? He still owes me money!\""
+ },
+ {
+  "idx": 204,
+  "key": "poi.LoneTree.desc.inner",
+  "en": "A lone tree overlooks this part of the valley. Some still leave sacrifices underneath in the harvest time. It's mostly offerings of grain, but there's a small box where townsfolk leave coins for luck."
+ },
+ {
+  "idx": 1552,
+  "key": "poi.LoneTree.desc.inner.item",
+  "en": "As you approach the tree, you notice a large flower blooming on the otherwise dead giant, a few meters above your head. It gleams with unnatural light."
+ },
+ {
+  "idx": 822,
+  "key": "poi.LoneTree.desc.outer",
+  "en": "The tall, dead tree has been standing here longer than anyone remembers."
+ },
+ {
+  "idx": 750,
+  "key": "poi.LoneTree.success",
+  "en": "As you reach the flower and pick it, you feel strange, invigorating power. Why did it choose this time to bloom? Is it a sign?"
+ },
+ {
+  "idx": 1498,
+  "key": "poi.Merchant.desc.inner",
+  "en": "You almost took him for a stranger, without his cart full of goods, with his clothes torn and bloodied, but it's the traveling Merchant who often comes to town. He's consumed with despair: a rat swarm attacked his cart, he was forced to flee, and he feels powerless to regain his property."
+ },
+ {
+  "idx": 65,
+  "key": "poi.Merchant.desc.inner.cart.norats",
+  "en": "Here it is! The abandoned cart! Next to it, a broken carcass of a small devil. Looks like the hardest part is done already!"
+ },
+ {
+  "idx": 1324,
+  "key": "poi.Merchant.desc.inner.cart.rats",
+  "en": "Here it is! The abandoned cart, now claimed by rats. And, even worse, a small, very drunk devil is merrily drinking wine from a broken barrel. The Merchant suggests, \"Try leading it away while I rescue the cargo!\" You don't feel especially safe in that role, but, well, you agreed to help and have come this far…"
+ },
+ {
+  "idx": 770,
+  "key": "poi.Merchant.desc.inner.stall",
+  "en": "The Merchant, no longer destitute, has reopened his stall. He gives you a warm welcome, and his newly hired assistant presents his wares."
+ },
+ {
+  "idx": 1617,
+  "key": "poi.Merchant.desc.inner.walk",
+  "en": "You walk through the countryside, passing the convent. Further along the road, the Merchant suddenly collapses. \"I'm so… damnably… hungry…\" he grunts with a wild expression on his face. \"Not sure I can walk anymore…\" You've seen enough already to know that this is not a natural hunger. You'll need to make him move."
+ },
+ {
+  "idx": 1628,
+  "key": "poi.Merchant.desc.outer",
+  "en": "A bloodied man in torn clothes is sitting near a small fire."
+ },
+ {
+  "idx": 2069,
+  "key": "poi.Merchant.recruit.N",
+  "en": "\"I knew that if I could count on anyone, it would be servants of God!\" he exclaims. \"You are right! We've turned to godless ways, and it needs to change! When the time comes, I will follow you!\""
+ },
+ {
+  "idx": 2072,
+  "key": "poi.Merchant.recruit.S",
+  "en": "\"God sent a calamity upon me and tried to take my mind as well!\" he exclaims. \"But you came and helped me! You are right! We need to support one another, especially in dark times like these! When the time comes, I will help!\""
+ },
+ {
+  "idx": 2073,
+  "key": "poi.Merchant.recruit.W",
+  "en": "\"I can't do much to help your cause,\" he says. \"But I do hope you succeed. I heard you are hunting the blasted vermin. Here, take this!\" He hands you a well-made animal trap. \"It should prove useful to you.\""
+ },
+ {
+  "idx": 1239,
+  "key": "poi.MysticPond.desc.inner",
+  "en": "As you approach the pond, you notice something gleaming underwater. An unusually large wolf is prowling on the shore, as if it were guarding this place. The air is heavy with strange power."
+ },
+ {
+  "idx": 1457,
+  "key": "poi.MysticPond.desc.outer",
+  "en": "Animals are often seen gathering around this pond. There are rumors of its magical powers."
+ },
+ {
+  "idx": 1518,
+  "key": "poi.MysticPond.grabLoot",
+  "en": "You grab the idol lying just below the surface. It thrums with power."
+ },
+ {
+  "idx": 42,
+  "key": "poi.Orchard.FlowerStory",
+  "en": "\"The path is perilous! Don't trust the moss and the stone, that is your first lesson! Go where the roots tangle, for they guide you to the grove! Beware of iron, for iron will not help you! Carry with you instead a bright fire! But keep it until the very end, until the grove itself! For on the path, fire, too, shall betray you!\""
+ },
+ {
+  "idx": 690,
+  "key": "poi.Orchard.desc.inner",
+  "en": "Most of the fruit has been picked already, and what's left is now food for the rats. The old Storyteller is resting in a peaceful corner under a tree."
+ },
+ {
+  "idx": 1269,
+  "key": "poi.Orchard.desc.outer",
+  "en": "With the harvest done, only the wind visits the orchards."
+ },
+ {
+  "idx": 868,
+  "key": "poi.Palace.desc.inner",
+  "en": "The place is decrepit and swarming with rats. And you've clearly aroused their attention. You take a quick look and see some potentially useful things, but you don't have much time before the bulk of the swarm arrives."
+ },
+ {
+  "idx": 1327,
+  "key": "poi.Palace.desc.outer",
+  "en": "The old mansion stands empty and ruined. Rats skitter around the gardens."
+ }
+]

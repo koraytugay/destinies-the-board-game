@@ -1,0 +1,212 @@
+[
+ {
+  "idx": 967,
+  "key": "Action.DisplayText.Text_535",
+  "en": "As you ask, the beast gives you a toothy grin and responds: \n\"Strange tidings passing time shall bring,\nand I'm the one the rats call king!\nOutside the realms of wrong and right,\nLight-Bringer and his father bright\nhave sent me in this fateful hour,\nensuring all shall be devoured.\"\n\n[[cs:poi.RatKing.reward.Demon]]"
+ },
+ {
+  "idx": 972,
+  "key": "Action.DisplayText.Text_536",
+  "en": "The demon almost effortlessly picks you up, and you know better than to struggle. Its breath stinks of rot and sulfur as it speaks:\n\"Why would I speak to one so low?\nYou bore me, mortal. Off you go!\"\nIt flicks you aside, and you tumble to the ground. The rats watch in silence, waiting for a command. You run before it happens."
+ },
+ {
+  "idx": 982,
+  "key": "Action.DisplayText.Text_539",
+  "en": "\"Such wreaths we used to make!\" she rejoices, taking the bundle from your hand and setting to work. \n[[s:poi.StoneCircle.apparition.success]]\n\n[[s:lose.last-scanned]]\n\n[[s:gain.harvestwreath]]"
+ },
+ {
+  "idx": 968,
+  "key": "Action.DisplayText.Text_541",
+  "en": "You run. [[s:poi.StoneCircle.run.common]] Her mournful cries and the heart-piercing chill will haunt you for a long time.\n\n[[s:gain.dexterity.2]]\n[[s:lose.intelligence.1]]"
+ },
+ {
+  "idx": 975,
+  "key": "Action.DisplayText.Text_542",
+  "en": "You avert your eyes, pray to whatever you believe in, and run. [[s:poi.StoneCircle.run.common]]\n\n[[s:gain.dexterity.1]]\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 979,
+  "key": "Action.DisplayText.Text_543",
+  "en": "The ghost is no more, nor the chill she brought. The stones are silent."
+ },
+ {
+  "idx": 981,
+  "key": "Action.DisplayText.Text_544",
+  "en": "Small offerings of grain have been left by the townsfolk outside the circle. You could easily steal some."
+ },
+ {
+  "idx": 986,
+  "key": "Action.DisplayText.Text_545",
+  "en": "Times are tough; food is scarce. Why let it go to waste, when you can put it to good use?\n\n[[s:gain.food]]"
+ },
+ {
+  "idx": 989,
+  "key": "Action.DisplayText.Text_546",
+  "en": "Even devout Christians sometimes leave offerings for harvest celebrations. It seems like the right thing to do.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 1001,
+  "key": "Action.DisplayText.Text_554",
+  "en": "He is short of coin and will gladly sell you some of his belongings to remedy that.\n\n[tech]Use the Carpenter's Trade Stack.[/tech]"
+ },
+ {
+  "idx": 1008,
+  "key": "Action.DisplayText.Text_561",
+  "en": "\"If you truly insist…\" The Carpenter sighs deeply. \"I'll accept your money.\""
+ },
+ {
+  "idx": 1012,
+  "key": "Action.DisplayText.Text_562",
+  "en": "\"No! I can't accept your money; you're too kind!\" You see he's clearly conflicted.\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1034,
+  "key": "Action.DisplayText.Text_577",
+  "en": "Whatever sinks below the waters by this mill never rises back to the surface. The old thing is gone, and you dearly hope the folk tales are true. This land needs no pagan worship. You're done with this spot - you'd be afraid to turn it into another place of magic by leaving more artifacts here.\n\n[[s:lose.last-scanned]]\n[[s:gain.intelligence.1]] [[s:gain.power.1]] [[s:gain.dexterity.1]]\n\n[[s:progress.feedback.ritual]]"
+ },
+ {
+  "idx": 1038,
+  "key": "Action.DisplayText.Text_578",
+  "en": "There's no reason to get rid of this. Throw a Ritual artifact into the water to destroy it."
+ },
+ {
+  "idx": 1040,
+  "key": "Action.DisplayText.Text_579",
+  "en": "It is said that whatever you drown in this part of the river will never rise back to the surface. You smash the wheel with all your might, and it shakes and turns. That's enough for the imp to lose his footing. [[s:poi.WaterWheel.success]]\n\n[[s:gain.lyre]]\n[[s:gain.power.1]]\n\n[[s:progress.feedback.kill]]"
+ },
+ {
+  "idx": 1025,
+  "key": "Action.DisplayText.Text_580",
+  "en": "You strike the old wooden wheel, but it does not break or yield. The imp responds with high-pitched mocking laughter, and as it points its finger at you, the rats attack. You attempt to shake them off as you retreat, but you still suffer a few bites. \n\n[[s:gain.exp.1]]\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 1029,
+  "key": "Action.DisplayText.Text_581",
+  "en": "The devil cackles, but as it sees the symbol, it cries out in pain. It tries to run, but its hoofed feet slip and stumble on the water wheel, and with a loud splash, it falls into the river. [[s:poi.WaterWheel.success]]\n\n[[s:gain.lyre]]\n[[s:gain.power.1]]\n\n[[s:progress.feedback.kill]]"
+ },
+ {
+  "idx": 1033,
+  "key": "Action.DisplayText.Text_582",
+  "en": "This will not help you. The small devil cackles at your failure to conceive a plan."
+ },
+ {
+  "idx": 1037,
+  "key": "Action.DisplayText.Text_583",
+  "en": "The devil on the wheel is beyond your reach. Its mocking laughter follows you as you reluctantly leave.\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1042,
+  "key": "Action.DisplayText.Text_584",
+  "en": "With some of his fortune restored, the Merchant will gladly sell some of his wares.\n\n[tech]Use the Merchant's Trade Stack.[/tech]"
+ },
+ {
+  "idx": 1044,
+  "key": "Action.DisplayText.Text_592",
+  "en": "He is weak, hungry and in despair. And yet, you came and offered him help. And, more than might be expected, this works wonders for his motivation. \"All right,\" he says with determination. \"Let's go restore my livelihood!\"\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1045,
+  "key": "Action.DisplayText.Text_593",
+  "en": "You plead, bargain, and even threaten. Nothing works. He seems truly convinced that the only thing left for him to do is to wait for his end.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1046,
+  "key": "Action.DisplayText.Text_594",
+  "en": "He gulps down the whole flask before you can even react. \"All right,\" he says with determination. \"Let's go restore my livelihood!\"\n\n[[s:gain.intelligence.1]]\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1048,
+  "key": "Action.DisplayText.Text_595",
+  "en": "\"You seek to mock me?\" he asks, looking at your misguided gift. \"There is no point to this. I have no dignity left.\""
+ },
+ {
+  "idx": 1050,
+  "key": "Action.DisplayText.Text_596",
+  "en": "He refuses to move, and you have no strength left to drag him by force. After several futile attempts, you both give up for now.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1052,
+  "key": "Action.DisplayText.Text_597",
+  "en": "You pull him upright. He refuses to move, so you slap his face. The effect is instant, as if he just woke up from a nightmare. \"What… what was I saying? Ah, the cart! Let's move!\" With a sudden burst of strength, he starts marching so fast, you can barely keep up.\n\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 1053,
+  "key": "Action.DisplayText.Text_598",
+  "en": "The Merchant quickly wolfs down the food you offered. \"Thank… thank you.\" He speaks like a man coming back to his senses. \"I feel much better now. Onwards!\" With a sudden burst of strength, he starts marching so fast, you can barely keep up.\n\n[[s:gain.power.1]]\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1057,
+  "key": "Action.DisplayText.Text_599",
+  "en": "\"You seek to mock me?\" he asks, looking at your misguided gift. \"There is no point to this. I have no dignity left.\""
+ },
+ {
+  "idx": 991,
+  "key": "Action.DisplayText.Text_601",
+  "en": "The devil notices you and, leading the swarm, it gives chase! You know there's not much time before they turn their attention to him, too, but you keep them distracted long enough for him to gather some valuables."
+ },
+ {
+  "idx": 1007,
+  "key": "Action.DisplayText.Text_606",
+  "en": "Turning over the devilish carcass is unpleasant, but you help the Merchant gather the most valuable of his wares. Sadly, a lot was too damaged to salvage, but enough remains that he is satisfied."
+ },
+ {
+  "idx": 1009,
+  "key": "Action.DisplayText.Text_611",
+  "en": "Her tale is one of woe. With no family, and her meager possessions devoured by rats, she was refused help by all. As a last resort, she took a sheep from a rich Farmer, who owned many sheep."
+ },
+ {
+  "idx": 1011,
+  "key": "Action.DisplayText.Text_612",
+  "en": "She thanks you for your good will, but this will not help her with the fence."
+ },
+ {
+  "idx": 1022,
+  "key": "Action.DisplayText.Text_623",
+  "en": "The old oak door holds firm, and despite your efforts, the shrine remains secure.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1023,
+  "key": "Action.DisplayText.Text_624",
+  "en": "You use all your strength, and soon the old rusty hinges give way. The shrine is opened! [[s:poi.Shrine.chestloot]]\n\n[[s:gain.chainmail]]"
+ },
+ {
+  "idx": 1026,
+  "key": "Action.DisplayText.Text_625",
+  "en": "The lock is heavy, but old and simple. You quickly pick it. [[s:poi.Shrine.chestloot]]\n\n[[s:lose.last-scanned]]\n[[s:gain.chainmail]]"
+ },
+ {
+  "idx": 1028,
+  "key": "Action.DisplayText.Text_626",
+  "en": "You hit once, then twice, then many more times. Finally, you hack a sizable hole in the door, just as your hatchet breaks. [[s:poi.Shrine.chestloot]]\n\n[[s:lose.last-scanned]]\n[[s:gain.chainmail]]"
+ },
+ {
+  "idx": 1032,
+  "key": "Action.DisplayText.Text_627",
+  "en": "This will not help you open the door."
+ },
+ {
+  "idx": 1036,
+  "key": "Action.DisplayText.Text_628",
+  "en": "Many met their final fate in the old wars. Folks sometimes leave offerings for the dead here."
+ },
+ {
+  "idx": 1041,
+  "key": "Action.DisplayText.Text_629",
+  "en": "Whether by prayer, blessing, or a mere moment of contemplation, you feel that the dead deserve some respect. Somehow, you feel that it made the place feel a little bit more welcoming.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 1024,
+  "key": "Action.DisplayText.Text_630",
+  "en": "[[s:poi.shrine.wrong]]. You take the sword left as an offering.\n\n[[s:gain.sword]]"
+ },
+ {
+  "idx": 1027,
+  "key": "Action.DisplayText.Text_631",
+  "en": "[[s:poi.shrine.wrong]]. Clearly somebody had the same thought before you."
+ },
+ {
+  "idx": 1035,
+  "key": "Action.DisplayText.Text_633",
+  "en": "You need a Ritual artifact to purify this place!"
+ }
+]

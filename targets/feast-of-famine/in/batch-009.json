@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 537,
+  "key": "Action.DisplayText.Text_1427",
+  "en": "She reluctantly takes the bundle of twigs. It seems clearly familiar to what remains of her mind.\n[[s:poi.StoneCircle.apparition.success]]\n\n[[s:lose.last-scanned]]\n\n[[s:gain.harvestwreath]]"
+ },
+ {
+  "idx": 540,
+  "key": "Action.DisplayText.Text_1428",
+  "en": "A long dead priestess is weeping as she wanders around the circle, and the freezing cold she emanates is painful to bear.\n\n[[s:lose.power.1]]"
+ },
+ {
+  "idx": 544,
+  "key": "Action.DisplayText.Text_1429",
+  "en": "The apparition shrieks when shown a symbol of Christian faith. The cry is bone chilling. Both the symbol and the spirit shatter into thousands of splinters.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 526,
+  "key": "Action.DisplayText.Text_1430",
+  "en": "Soon, you hear her weeping again, just as when you first entered the circle. She doesn't seem to remember you or what you've done."
+ },
+ {
+  "idx": 533,
+  "key": "Action.DisplayText.Text_1431",
+  "en": "Her cold aura is unbearable, and you can't divine any meaning in her wailing. You are forced to retreat.\n\n[[s:lose.power.1]]"
+ },
+ {
+  "idx": 534,
+  "key": "Action.DisplayText.Text_1432",
+  "en": "You attempt to rest, but suddenly, a painful bite reminds you that the rats, and whatever leads them, are still around. You should've chosen a calmer time.\n\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 539,
+  "key": "Action.DisplayText.Text_1433",
+  "en": "You sit down and contemplate your less savory deeds. You've done some morally questionable things, but it all brings you closer to your goal.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 542,
+  "key": "Action.DisplayText.Text_1434",
+  "en": "You rest for a while, reflecting upon your quest. With some pride, you realize you've managed to remain moral and virtuous despite all the obstacles.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 547,
+  "key": "Action.DisplayText.Text_1435",
+  "en": "The rat-devil is gone. There is nothing interesting at the broken bridge for now."
+ },
+ {
+  "idx": 559,
+  "key": "Action.DisplayText.Text_1438",
+  "en": "\"Why would you mock my great desires when I command infernal fires?\" it roars, swatting you aside with little effort.\n\n[[s:lose.power.1]]"
+ },
+ {
+  "idx": 561,
+  "key": "Action.DisplayText.Text_1439",
+  "en": "You shake off both its dark influence and the rats. [[s:poi.RatKing.running]]"
+ },
+ {
+  "idx": 546,
+  "key": "Action.DisplayText.Text_1440",
+  "en": "You break free, but not before suffering many painful bites. [[s:poi.RatKing.running]]\n\n[[s:lose.dexterity.1]]\n[[s:lose.power.1]]"
+ },
+ {
+  "idx": 553,
+  "key": "Action.DisplayText.Text_1441",
+  "en": "In a desperate attempt to fight the swarm, the villagers set the field on fire. Flames quickly devour the hay, the barn… everything. The destruction is vast, but at least the swarm is no more."
+ },
+ {
+  "idx": 557,
+  "key": "Action.DisplayText.Text_1442",
+  "en": "She shares with you the knowledge of secret herbs that empower the body.\n\n[tech]Place a new [[i:pip_pow]] at 8. If you already have a Skill Marker there, place the new one on the closest empty space to the left.[/tech]"
+ },
+ {
+  "idx": 577,
+  "key": "Action.DisplayText.Text_1471",
+  "en": "The lock clicks open. Among various used and damaged goods, you find a toolbox of exceptional quality. This might prove useful!\n\n[[s:gain.toolbox]]\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 579,
+  "key": "Action.DisplayText.Text_1473",
+  "en": "You are not alone in your fight. You gain a moment of respite.\n\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 582,
+  "key": "Action.DisplayText.Text_1474",
+  "en": "Prayers resound through the valley. The darkness recedes a little.\n\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 583,
+  "key": "Action.DisplayText.Text_1475",
+  "en": "The light of faith shines a little brighter. The hellish powers are delayed in their efforts.\n\n[[s:solo.extratime.3]]"
+ },
+ {
+  "idx": 585,
+  "key": "Action.DisplayText.Text_1476",
+  "en": "The ancient power grows, slowing down the tide of rats.\n\n[[s:solo.extratime.3]]"
+ },
+ {
+  "idx": 588,
+  "key": "Action.DisplayText.Text_1477",
+  "en": "The Ancient One is empowered by the blood. The dark tide is slowed.\n\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 590,
+  "key": "Action.DisplayText.Text_1478",
+  "en": "The hellish horde has been weakened, if only by just a bit.\n\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 584,
+  "key": "Action.DisplayText.Text_1481",
+  "en": "You awkwardly force your way through the bushes, but in the end, you reach your goal. Before you lies the fabled grove."
+ },
+ {
+  "idx": 586,
+  "key": "Action.DisplayText.Text_1482",
+  "en": "You're now certain you've chosen the wrong path. The thicket between you and the light seems utterly impenetrable, and despite your best efforts, the grove remains out of reach.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 589,
+  "key": "Action.DisplayText.Text_1483",
+  "en": "The ladder is just tall enough. [[s:poi.LoneTree.success]]\n\n[[s:gain.magicflower]]"
+ },
+ {
+  "idx": 591,
+  "key": "Action.DisplayText.Text_1484",
+  "en": "[info]Place your character's miniature on the tile [[mt:Convent]].[/info]"
+ },
+ {
+  "idx": 593,
+  "key": "Action.DisplayText.Text_1485",
+  "en": "[info]Place your character's miniature on the tile [[mt:EasternFields]].[/info]"
+ },
+ {
+  "idx": 595,
+  "key": "Action.DisplayText.Text_1486",
+  "en": "\"That's our Carpenter's work! He's indebted to the Innkeeper, you know?\""
+ },
+ {
+  "idx": 592,
+  "key": "Action.DisplayText.Text_1490",
+  "en": "The devil shrieks in terror and starts to run. Too late. Blood flows. The rats scatter.\n[[s:poi.Barn.kill]]\n\n[[s:lose.last-scanned]]\n[[s:gain.intelligence.1]]\n[[s:gain.crucifix]]\n\n[[s:progress.feedback.kill]]"
+ },
+ {
+  "idx": 594,
+  "key": "Action.DisplayText.Text_1491",
+  "en": "The devil shrieks! Terrified by death of one of its brethren, it leaps out of the tower head first. You find its broken body below."
+ },
+ {
+  "idx": 597,
+  "key": "Action.DisplayText.Text_1493",
+  "en": "You get to work, and the work is long and bloody. You stab, stomp, and crush, until the rats are no more. \"This house is clean,\" you'd announce, if not for all the blood.\n\n[[s:gain.coin.2]]"
+ },
+ {
+  "idx": 599,
+  "key": "Action.DisplayText.Text_1494",
+  "en": "You throw the rope over a branch above the flower. Climbing the tree is easy now. [[s:poi.LoneTree.success]]\n\n[[s:lose.last-scanned]]\n[[s:gain.magicflower]]"
+ },
+ {
+  "idx": 601,
+  "key": "Action.DisplayText.Text_1495",
+  "en": "Choose your difficulty level."
+ },
+ {
+  "idx": 1314,
+  "key": "Action.DisplayText.YesButtonText_8",
+  "en": "Give."
+ },
+ {
+  "idx": 20,
+  "key": "Action.DisplayText.YesButtonText_11",
+  "en": "Take the grain."
+ },
+ {
+  "idx": 22,
+  "key": "Action.DisplayText.YesButtonText_13",
+  "en": "Give it."
+ },
+ {
+  "idx": 24,
+  "key": "Action.DisplayText.YesButtonText_17",
+  "en": "Steal some."
+ },
+ {
+  "idx": 26,
+  "key": "Action.DisplayText.YesButtonText_19",
+  "en": "Take some grain."
+ },
+ {
+  "idx": 23,
+  "key": "Action.DisplayText.YesButtonText_21",
+  "en": "Steal the offering."
+ },
+ {
+  "idx": 25,
+  "key": "Action.DisplayText.YesButtonText_23",
+  "en": "Give."
+ },
+ {
+  "idx": 31,
+  "key": "Action.DisplayText.YesButtonText_29",
+  "en": "Continue the theft."
+ },
+ {
+  "idx": 27,
+  "key": "Action.DisplayText.YesButtonText_30",
+  "en": "Agree."
+ },
+ {
+  "idx": 28,
+  "key": "Action.DisplayText.YesButtonText_31",
+  "en": "Give it back."
+ },
+ {
+  "idx": 29,
+  "key": "Action.DisplayText.YesButtonText_32",
+  "en": "Climb the ladder."
+ },
+ {
+  "idx": 30,
+  "key": "Action.DisplayText.YesButtonText_33",
+  "en": "Go inside."
+ },
+ {
+  "idx": 1395,
+  "key": "Action.SetPoIDialogDescription.Description_25",
+  "en": "The grove is within your sight… However, it's separated from you by a nearly impenetrable thicket of saplings and shrubs. You'll have to force your way through."
+ },
+ {
+  "idx": 667,
+  "key": "Action.SetPoIDialogDescription.Description_159",
+  "en": "The wolf is gone. Under the pond's surface, you see a small carved idol, glowing faintly."
+ },
+ {
+  "idx": 679,
+  "key": "Action.SetPoIDialogDescription.Description_175",
+  "en": "The Old Widow tends to a small, pagan shrine by her house. \"A dreadful times\" she says \"Anything I can help you with?\"\n[[cs:poi.Widow.grain]]"
+ },
+ {
+  "idx": 681,
+  "key": "Action.SetPoIDialogDescription.Description_176",
+  "en": "A small, pagan shrine stands untouched by the flames. Apart from that, only ash remains."
+ },
+ {
+  "idx": 1257,
+  "key": "Action.SetPoIName.Name_2",
+  "en": "Rat Palace"
+ },
+ {
+  "idx": 1258,
+  "key": "Action.SetPoIName.Name_3",
+  "en": "Scorched Field"
+ },
+ {
+  "idx": 1260,
+  "key": "Action.SetPoIName.Name_5",
+  "en": "Merchant's Stall"
+ },
+ {
+  "idx": 1292,
+  "key": "Dialog.Confirmation.NoButtonText_1",
+  "en": "Fight it!"
+ },
+ {
+  "idx": 1293,
+  "key": "Dialog.Confirmation.NoButtonText_2",
+  "en": "With kind words."
+ },
+ {
+  "idx": 1294,
+  "key": "Dialog.Confirmation.NoButtonText_4",
+  "en": "No, thanks."
+ },
+ {
+  "idx": 1296,
+  "key": "Dialog.Confirmation.NoButtonText_5",
+  "en": "Force your way through."
+ },
+ {
+  "idx": 1297,
+  "key": "Dialog.Confirmation.NoButtonText_8",
+  "en": "Force it open."
+ },
+ {
+  "idx": 1298,
+  "key": "Dialog.Confirmation.NoButtonText_9",
+  "en": "Scare it off!"
+ },
+ {
+  "idx": 2012,
+  "key": "Dialog.Confirmation.NoButtonText_11",
+  "en": "No."
+ },
+ {
+  "idx": 2013,
+  "key": "Dialog.Confirmation.NoButtonText_12",
+  "en": "Tip over the barrel."
+ },
+ {
+  "idx": 2014,
+  "key": "Dialog.Confirmation.NoButtonText_13",
+  "en": "Force your way in."
+ },
+ {
+  "idx": 2015,
+  "key": "Dialog.Confirmation.NoButtonText_14",
+  "en": "Convince him."
+ },
+ {
+  "idx": 2018,
+  "key": "Dialog.Confirmation.NoButtonText_17",
+  "en": "With your strength alone."
+ },
+ {
+  "idx": 2021,
+  "key": "Dialog.Confirmation.NoButtonText_18",
+  "en": "With your strength alone."
+ },
+ {
+  "idx": 2022,
+  "key": "Dialog.Confirmation.NoButtonText_19",
+  "en": "No."
+ },
+ {
+  "idx": 2016,
+  "key": "Dialog.Confirmation.NoButtonText_20",
+  "en": "By hand."
+ },
+ {
+  "idx": 2017,
+  "key": "Dialog.Confirmation.NoButtonText_21",
+  "en": "Slip past them!"
+ },
+ {
+  "idx": 2019,
+  "key": "Dialog.Confirmation.NoButtonText_22",
+  "en": "Chase it down."
+ },
+ {
+  "idx": 2020,
+  "key": "Dialog.Confirmation.NoButtonText_23",
+  "en": "No."
+ },
+ {
+  "idx": 2023,
+  "key": "Dialog.Confirmation.NoButtonText_24",
+  "en": "Fight."
+ },
+ {
+  "idx": 2024,
+  "key": "Dialog.Confirmation.NoButtonText_26",
+  "en": "With your might alone."
+ },
+ {
+  "idx": 2027,
+  "key": "Dialog.Confirmation.NoButtonText_28",
+  "en": "No."
+ },
+ {
+  "idx": 2025,
+  "key": "Dialog.Confirmation.NoButtonText_31",
+  "en": "Smash the wheel!"
+ },
+ {
+  "idx": 2026,
+  "key": "Dialog.Confirmation.NoButtonText_33",
+  "en": "Help him walk!"
+ },
+ {
+  "idx": 2028,
+  "key": "Dialog.Confirmation.NoButtonText_34",
+  "en": "With rousing speech!"
+ },
+ {
+  "idx": 2029,
+  "key": "Dialog.Confirmation.NoButtonText_35",
+  "en": "Break the door open."
+ },
+ {
+  "idx": 2032,
+  "key": "Dialog.Confirmation.NoButtonText_36",
+  "en": "Flood it."
+ },
+ {
+  "idx": 2034,
+  "key": "Dialog.Confirmation.NoButtonText_37",
+  "en": "No."
+ },
+ {
+  "idx": 2036,
+  "key": "Dialog.Confirmation.NoButtonText_38",
+  "en": "Destroy it by hand."
+ },
+ {
+  "idx": 2037,
+  "key": "Dialog.Confirmation.NoButtonText_39",
+  "en": "No."
+ },
+ {
+  "idx": 2030,
+  "key": "Dialog.Confirmation.NoButtonText_40",
+  "en": "Gather fruit."
+ }
+]

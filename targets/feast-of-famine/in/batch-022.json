@@ -1,0 +1,277 @@
+[
+ {
+  "idx": 15,
+  "key": "poi.Blacksmith.helped.W",
+  "en": "You can clearly see hope replacing despair on the father's face. What comes next is a series of crushing hugs and, after that, coins pushed straight into your hands."
+ },
+ {
+  "idx": 1596,
+  "key": "poi.Blacksmith.helping",
+  "en": "The Blacksmith administers the medicine you supplied, and his son almost miraculously regains some strength."
+ },
+ {
+  "idx": 1484,
+  "key": "poi.Bridge.desc.inner",
+  "en": "The area around the ruined bridge seems devoid of life… but hellish shrieks and the sound of claws scraping on stone make it clear something is lurking nearby."
+ },
+ {
+  "idx": 2074,
+  "key": "poi.Bridge.desc.inner.warden",
+  "en": "Some distance away, you see the Road Warden, beckoning you to come closer."
+ },
+ {
+  "idx": 1616,
+  "key": "poi.Bridge.desc.outer",
+  "en": "High water has taken the middle part of the bridge."
+ },
+ {
+  "idx": 1379,
+  "key": "poi.Bridge.trophy",
+  "en": "You take the devil's claw as a trophy."
+ },
+ {
+  "idx": 84,
+  "key": "poi.Carpenter.acceptMoney",
+  "en": "\"Let it be so. I'll take it to the Innkeeper. But I do feel like now I owe you, instead.\" He ponders for a moment."
+ },
+ {
+  "idx": 1277,
+  "key": "poi.Carpenter.desc.inner",
+  "en": "Light shines through the window, but the door is locked and barred. As you knock on the Carpenter's door, you hear a voice from inside \"Did you come for my debt? I don't have any money for the Innkeeper! Be gone!\""
+ },
+ {
+  "idx": 587,
+  "key": "poi.Carpenter.desc.inner.debtPaid",
+  "en": "Light shines through the window, and the door is unlocked. As you knock on the Carpenter's door, you hear a voice from inside: \"Hello! What can I help you with?\""
+ },
+ {
+  "idx": 1499,
+  "key": "poi.Carpenter.desc.outer",
+  "en": "No work is being done in the Carpenter's workshop today."
+ },
+ {
+  "idx": 1577,
+  "key": "poi.Carpenter.recruit.N",
+  "en": "\"When some men would extort my last money from me in this time of calamity and famine, you helped me. I can see clearly that I should put my trust in servants of God! I will help you in your cause!\""
+ },
+ {
+  "idx": 1579,
+  "key": "poi.Carpenter.recruit.S",
+  "en": "\"With the Innkeeper so adamant about the debt despite the famine and the rats, I must admit I lost some faith in my community. Thank you for restoring it, friend. I will aid you!\""
+ },
+ {
+  "idx": 1580,
+  "key": "poi.Carpenter.recruit.W",
+  "en": "\"I can't do much in return, but know that I am eternally grateful. Here, I think you might use one!\" He hands you a well-made trap."
+ },
+ {
+  "idx": 1488,
+  "key": "poi.Cart.desc.inner",
+  "en": "The cart is overturned and abandoned."
+ },
+ {
+  "idx": 1455,
+  "key": "poi.Cart.desc.inner.boxes",
+  "en": "There are several locked chests still inside."
+ },
+ {
+  "idx": 1637,
+  "key": "poi.Cart.desc.inner.rats",
+  "en": "A small devil, clearly drunk, is sitting on a broken wine barrel. Rats are crawling all around it, busily devouring anything edible."
+ },
+ {
+  "idx": 1618,
+  "key": "poi.Cart.desc.outer",
+  "en": "Something dark has claimed this overturned cart."
+ },
+ {
+  "idx": 1161,
+  "key": "poi.Cart.devilfight",
+  "en": "The devil crawls away from the cart, startled, but still fierce."
+ },
+ {
+  "idx": 846,
+  "key": "poi.Cart.devilwin",
+  "en": "Beast of hell it might be, but it's also drunk. You dodge its attack, and it trips, breaking its neck."
+ },
+ {
+  "idx": 1600,
+  "key": "poi.Chapel.bishop.quote",
+  "en": "\"James 1:2–3. Consider it pure joy, my brothers and sisters, whenever you face trials of many kinds, because you know that the testing of your faith produces perseverance.\""
+ },
+ {
+  "idx": 1451,
+  "key": "poi.Chapel.desc.inner",
+  "en": "The Bishop, safe in his refuge in the chapel, pauses his prayer as you enter. \"What can I help you with?\" he asks, and his voice is shaking only a little. A few scared novices hide in the corner."
+ },
+ {
+  "idx": 683,
+  "key": "poi.Chapel.desc.inner.clean",
+  "en": "The chapel is serene again."
+ },
+ {
+  "idx": 1605,
+  "key": "poi.Chapel.desc.inner.deadBishop",
+  "en": "The silence in the chapel is now disturbed only by skittering rats."
+ },
+ {
+  "idx": 1585,
+  "key": "poi.Chapel.desc.outer",
+  "en": "The Bishop has been praying in the chapel since the rats came."
+ },
+ {
+  "idx": 1232,
+  "key": "poi.Chapel.improper",
+  "en": "Not here. This place will suffer neither flame nor poison. Even if you tried, the nuns wouldn't let you."
+ },
+ {
+  "idx": 2075,
+  "key": "poi.Chapel.loot.bishops",
+  "en": "Amidst the rat carcasses you find a lost rosary. Was it the Bishop's?"
+ },
+ {
+  "idx": 1679,
+  "key": "poi.Farmhouse.desc.inner",
+  "en": "Your first knock goes unanswered, drowned by the bleating of many sheep corralled near the house. Finally, the Farmer lets you in. He vents his anger on you, yelling about a thief who stole one of the prized animals from his herd."
+ },
+ {
+  "idx": 129,
+  "key": "poi.Farmhouse.desc.inner.rats",
+  "en": "You notice a small rat nest in a hole under the foundations. You'd have to crawl inside to reach it."
+ },
+ {
+  "idx": 631,
+  "key": "poi.Farmhouse.desc.inner.thiefhelped.other",
+  "en": "\"Did you hear?!\" the Farmer greets you in anger. \"Someone actually helped that thieving wench, while I, an honest man, end up a loser! You know what? Give me what is owed, and I will help you instead!\""
+ },
+ {
+  "idx": 634,
+  "key": "poi.Farmhouse.desc.inner.thiefhelped.player",
+  "en": "\"I know what you did and want nothing to do with you, villain! Go talk to your thieving friends, and you know what? I'm ready to assist anyone who opposes you!\""
+ },
+ {
+  "idx": 2097,
+  "key": "poi.Farmhouse.desc.outer",
+  "en": "A prosperous Farmer's home. Angry voices resound from inside."
+ },
+ {
+  "idx": 624,
+  "key": "poi.Farmhouse.disapprove",
+  "en": "The Farmer doesn't approve of you removing the nest this way. You need a subtler approach."
+ },
+ {
+  "idx": 1449,
+  "key": "poi.Farmhouse.pesticide_thanks",
+  "en": "The Farmer berates you for taking so long, but nonetheless rewards you."
+ },
+ {
+  "idx": 1470,
+  "key": "poi.Farmhouse.recruit.N",
+  "en": "\"I'm a pious man! Did you have any doubts?! Of course I will help your cause! Put me at the front of your procession, so I may serve as a shining example!\""
+ },
+ {
+  "idx": 1471,
+  "key": "poi.Farmhouse.recruit.S",
+  "en": "\"I'm always one to help the community! I'll help you with your quest. Just remember to tell anyone who asks how reliable I am!\""
+ },
+ {
+  "idx": 1472,
+  "key": "poi.Farmhouse.recruit.W",
+  "en": "\"I don't ever forget my debts! Here, take this!\" He shoves a somewhat burned but functional torch into your hands. \"Now we're even!\""
+ },
+ {
+  "idx": 13,
+  "key": "poi.Farmhouse.recruit.thanks.dog",
+  "en": "\"This is not what I asked for!\" yells the Farmer \"However… I've been meaning to buy a new sheepdog anyway! I'm now indebted to you, and this will not stand! And you know what?\""
+ },
+ {
+  "idx": 1276,
+  "key": "poi.Farmhouse.recruit.thanks.money",
+  "en": "\"I feel like I owe you something for your generosity, so I will support you in your endeavor. Remember to tell everyone that I can be counted on!\""
+ },
+ {
+  "idx": 83,
+  "key": "poi.Farmhouse.recruit.thanks.sheep",
+  "en": "\"Imagine, honest people being robbed all around!\" You wait for him to finish his rant until he finally cares to glance at the sheep you brought. \"Oh, just put it with the others. I'm now indebted to you, and this will not stand! And you know what?\""
+ },
+ {
+  "idx": 77,
+  "key": "poi.Feast.catchdevil",
+  "en": "You're hungry, and it eludes you, laughing… the sunrise comes as a surprise. Were you doing that the entire night?"
+ },
+ {
+  "idx": 44,
+  "key": "poi.Feast.desc.inner",
+  "en": "The townsfolk have begun, in a dream-like state, to gather among the rotting remains of the feast. You see them drink, dance and indulge in spoiled foods as if it were the grandest of feasts. With abject horror, you realize that against all common sense, some part of you wants to join the revelers.\nAmong them, a small, laughing devil beckons."
+ },
+ {
+  "idx": 622,
+  "key": "poi.Feast.desc.outer",
+  "en": "The townsfolk have started returning to the site of the fated feast. Something feels wrong."
+ },
+ {
+  "idx": 1975,
+  "key": "poi.Feast.killdevil",
+  "en": "The dancers laugh in their trance as you catch and cut down the monster. It doesn't defend itself; it only laughs and laughs until it is gone. The blood splatters onto the tables, onto the people… no one seems to notice."
+ },
+ {
+  "idx": 1459,
+  "key": "poi.Field.desc.inner.Scorched",
+  "en": "The strange fog bank is still there, now mixed with smoke from the burning field. You clearly see someone in there! It's not a man - it's a ghostly figure, barely more solid than the mist itself, dressed like a warrior of old. It beckons you to follow him."
+ },
+ {
+  "idx": 206,
+  "key": "poi.Field.desc.inner.Shorn",
+  "en": "You look into the fog, certain you saw someone moving. And again, there! But it's not a man - it's a ghostly figure, barely more solid than the mist itself, dressed like a warrior of old. It beckons you to follow him."
+ },
+ {
+  "idx": 625,
+  "key": "poi.Field.desc.inner.ghost",
+  "en": "Your ghostly guide gestures toward the stone, clearly showing you something. But what?"
+ },
+ {
+  "idx": 3,
+  "key": "poi.Field.desc.outer.Scorched",
+  "en": "The hay has been burned to ash. The strange fog mixes with the smoke."
+ },
+ {
+  "idx": 1030,
+  "key": "poi.Field.desc.outer.Shorn",
+  "en": "A strange, faint fog has gathered over the shorn field."
+ },
+ {
+  "idx": 1814,
+  "key": "poi.Garden.desc.dog",
+  "en": "Some distance away, you notice a stray dog watching you closely."
+ },
+ {
+  "idx": 1337,
+  "key": "poi.Garden.desc.inner",
+  "en": "\"The Bishop said we need to pray and have faith,\" confesses the Gardener, \"but what faith can I have if I'm doing nothing? I saw the first rats sneak into the garden through a hole in the wall… If only I had a way to get rid of them…\""
+ },
+ {
+  "idx": 1461,
+  "key": "poi.Garden.desc.onlydog",
+  "en": "The Gardener has retreated to her quarters. Only the stray dog remains in the garden."
+ },
+ {
+  "idx": 1548,
+  "key": "poi.Garden.desc.outer",
+  "en": "The garden is left oddly untouched by the vermin."
+ },
+ {
+  "idx": 776,
+  "key": "poi.Garden.recruit.N",
+  "en": "\"I had my doubts, do you know? But now, it's clear to me that there are God's servants worth following. I will join your cause.\""
+ },
+ {
+  "idx": 779,
+  "key": "poi.Garden.recruit.S",
+  "en": "\"I had my doubts when serving God. And yet, you helped me.\" She pauses for a moment \"Maybe you are right. Maybe we need to rely on each other the most. I will help you.\""
+ },
+ {
+  "idx": 782,
+  "key": "poi.Garden.recruit.W",
+  "en": "\"I can't do much to help you, but have this, at least.\" She hands you a bundle of herbs. \"They have healing properties.\""
+ }
+]

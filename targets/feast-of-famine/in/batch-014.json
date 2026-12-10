@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 1528,
+  "key": "Player.AlternativeName_1",
+  "en": "Pilgrim"
+ },
+ {
+  "idx": 1529,
+  "key": "Player.AlternativeName_2",
+  "en": "Mercenary"
+ },
+ {
+  "idx": 1530,
+  "key": "Player.AlternativeName_3",
+  "en": "Trapper"
+ },
+ {
+  "idx": 1241,
+  "key": "Player.AlternativeSetupText_2",
+  "en": "[[s:a.basic.setup]]\n[tech]Take an [[itm:Alcohol]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 1242,
+  "key": "Player.AlternativeSetupText_3",
+  "en": "[[s:a.basic.setup]]\n[tech]Take [[itm:Herbs]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 1243,
+  "key": "Player.AlternativeSetupText_4",
+  "en": "[[s:a.basic.setup]]\n[tech]Take a [[itm:Rope]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 301,
+  "key": "Player.Name_1",
+  "en": "Soldier"
+ },
+ {
+  "idx": 307,
+  "key": "Player.Name_2",
+  "en": "Nun"
+ },
+ {
+  "idx": 313,
+  "key": "Player.Name_3",
+  "en": "Woodsman"
+ },
+ {
+  "idx": 1263,
+  "key": "Player.SetupText_2",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Sword]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 1264,
+  "key": "Player.SetupText_3",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Rosary]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 1265,
+  "key": "Player.SetupText_4",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Hatchet]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 1475,
+  "key": "PoI.Name_1",
+  "en": "Mystic Pond"
+ },
+ {
+  "idx": 1476,
+  "key": "PoI.Name_4",
+  "en": "Bakery"
+ },
+ {
+  "idx": 1477,
+  "key": "PoI.Name_5",
+  "en": "Blacksmith's Workshop"
+ },
+ {
+  "idx": 1478,
+  "key": "PoI.Name_6",
+  "en": "Rat Swarm"
+ },
+ {
+  "idx": 1479,
+  "key": "PoI.Name_7",
+  "en": "Abandoned Orchard"
+ },
+ {
+  "idx": 1480,
+  "key": "PoI.Name_8",
+  "en": "Blooming Grove"
+ },
+ {
+  "idx": 1481,
+  "key": "PoI.Name_9",
+  "en": "Witch"
+ },
+ {
+  "idx": 1338,
+  "key": "PoI.Name_10",
+  "en": "Healer's Hut"
+ },
+ {
+  "idx": 1340,
+  "key": "PoI.Name_11",
+  "en": "Watchtower"
+ },
+ {
+  "idx": 1342,
+  "key": "PoI.Name_12",
+  "en": "Infested Barn"
+ },
+ {
+  "idx": 1343,
+  "key": "PoI.Name_13",
+  "en": "Inn"
+ },
+ {
+  "idx": 1346,
+  "key": "PoI.Name_15",
+  "en": "Old Widow"
+ },
+ {
+  "idx": 1347,
+  "key": "PoI.Name_16",
+  "en": "Convent Garden"
+ },
+ {
+  "idx": 1350,
+  "key": "PoI.Name_17",
+  "en": "Bell Tower"
+ },
+ {
+  "idx": 1351,
+  "key": "PoI.Name_18",
+  "en": "Chapel"
+ },
+ {
+  "idx": 1352,
+  "key": "PoI.Name_19",
+  "en": "Farmhouse"
+ },
+ {
+  "idx": 1345,
+  "key": "PoI.Name_20",
+  "en": "Infested Cart"
+ },
+ {
+  "idx": 1348,
+  "key": "PoI.Name_21",
+  "en": "Sacred Tree"
+ },
+ {
+  "idx": 1349,
+  "key": "PoI.Name_22",
+  "en": "Ruined Palace"
+ },
+ {
+  "idx": 1353,
+  "key": "PoI.Name_24",
+  "en": "Rat King"
+ },
+ {
+  "idx": 1355,
+  "key": "PoI.Name_25",
+  "en": "Broken Bridge"
+ },
+ {
+  "idx": 1357,
+  "key": "PoI.Name_26",
+  "en": "Stone Circle"
+ },
+ {
+  "idx": 1358,
+  "key": "PoI.Name_27",
+  "en": "Carpenter's Workshop"
+ },
+ {
+  "idx": 1360,
+  "key": "PoI.Name_29",
+  "en": "Destitute Merchant"
+ },
+ {
+  "idx": 1354,
+  "key": "PoI.Name_30",
+  "en": "Thieves' Camp"
+ },
+ {
+  "idx": 1356,
+  "key": "PoI.Name_31",
+  "en": "Water Wheel"
+ },
+ {
+  "idx": 1359,
+  "key": "PoI.Name_32",
+  "en": "Shrine to the Fallen"
+ },
+ {
+  "idx": 1361,
+  "key": "PoI.Name_35",
+  "en": "The Feast of Famine"
+ },
+ {
+  "idx": 1365,
+  "key": "PoI.Name_36",
+  "en": "Shorn Field"
+ },
+ {
+  "idx": 1366,
+  "key": "PoI.Name_37",
+  "en": "Finale"
+ },
+ {
+  "idx": 1368,
+  "key": "PoI.Name_38",
+  "en": "Finale"
+ },
+ {
+  "idx": 1370,
+  "key": "PoI.Name_39",
+  "en": "Finale"
+ },
+ {
+  "idx": 1362,
+  "key": "PoI.Name_40",
+  "en": "Finale"
+ },
+ {
+  "idx": 1363,
+  "key": "PoI.Name_41",
+  "en": "Finale"
+ },
+ {
+  "idx": 1367,
+  "key": "PoI.Name_42",
+  "en": "Finale"
+ },
+ {
+  "idx": 40,
+  "key": "Scenario.Name_1",
+  "en": "Feast of Famine"
+ },
+ {
+  "idx": 1965,
+  "key": "Shrine.desc.sword",
+  "en": "A sword lies near the locked door. A tribute to the warriors of old?"
+ },
+ {
+  "idx": 626,
+  "key": "Trait.Setup",
+  "en": "[tech] Choose your Trait card, as detailed in the Character Trait Module rules. [/tech]"
+ },
+ {
+  "idx": 1377,
+  "key": "a.basic.setup",
+  "en": "[tech]Standard setup:\nTake 1 [[i:coin]], exhaust all your [[i:effort_die]].\n\n\nCharacter bonus:[/tech]"
+ },
+ {
+  "idx": 1219,
+  "key": "bug",
+  "en": "If you see this, please tell us. You shouldn't see this. Get yourself 1 [[i:exp]] as a compensation prize. Get 2 [[i:exp]] more if you actually report this bug to us -> info@luckyduckgames.com."
+ },
+ {
+  "idx": 1251,
+  "key": "finale.N.dead.onentry.1",
+  "en": "You take a moment to reflect upon the dead."
+ },
+ {
+  "idx": 1252,
+  "key": "finale.N.dead.onentry.2",
+  "en": "You allow yourself another moment of sorrow."
+ },
+ {
+  "idx": 1253,
+  "key": "finale.N.dead.onentry.3",
+  "en": "So many have fallen…"
+ },
+ {
+  "idx": 1114,
+  "key": "finale.N.deliver.2.corefail",
+  "en": "The drums grow louder, and the world shatters into thousands of sparks. You are back in the chapel, with a feeling you've made a mistake."
+ },
+ {
+  "idx": 1961,
+  "key": "finale.N.deliver.2.corewin",
+  "en": "Where before you heard drums and ancient songs, now choirs sing hymns of praise. This might all be just a figment of your imagination, or a dream, but you hear them even as you find yourself back in the chapel."
+ },
+ {
+  "idx": 2102,
+  "key": "finale.N.deliver.2.faithfail",
+  "en": "You present the symbol. You sanctify the earth. Nothing happens."
+ },
+ {
+  "idx": 1636,
+  "key": "finale.N.deliver.2.faithwin",
+  "en": "With a crack of thunder, the trunk splinters and breaks."
+ },
+ {
+  "idx": 1555,
+  "key": "finale.N.deliver.2.firefail",
+  "en": "You try to set it alight, but the old tree somehow repels the flames."
+ },
+ {
+  "idx": 1595,
+  "key": "finale.N.deliver.2.firewin",
+  "en": "You set it aflame, and it burns. Amid the roaring flames, heavenly trumpets sound."
+ },
+ {
+  "idx": 566,
+  "key": "finale.N.deliver.3.corefail",
+  "en": "Then thorns lash out toward you, entangling your hand. The music grows louder. Wilder. You're back in the chapel. This was not a victory."
+ },
+ {
+  "idx": 627,
+  "key": "finale.N.deliver.3.corewin",
+  "en": "As you are returned to the chapel, the sound is still ringing in your ears."
+ },
+ {
+  "idx": 219,
+  "key": "finale.N.deliver.3.faithfail",
+  "en": "You pray. You touch the briars with the holy symbol. Nothing happens for a moment."
+ },
+ {
+  "idx": 1516,
+  "key": "finale.N.deliver.3.faithwin",
+  "en": "In the divine light, the plants around you wither. In their place, small flowers bloom, white as the angel's feathers. A heavenly trumpet sounds."
+ },
+ {
+  "idx": 1385,
+  "key": "finale.N.deliver.3.firefail",
+  "en": "You bring a fire to the briars, but the candle is instantly snuffed out."
+ },
+ {
+  "idx": 95,
+  "key": "finale.N.deliver.3.firewin",
+  "en": "The flowers burn. The briars burn. Everything around you burns. The roaring flames drown out the sounds of celebration, overpowering everything."
+ },
+ {
+  "idx": 34,
+  "key": "finale.N.deliver.4.corefail",
+  "en": "Somewhere, a war horn sounds, and then a roar of many voices, closing in. As you return to the chapel, a chilling need to flee persists for a while."
+ },
+ {
+  "idx": 1489,
+  "key": "finale.N.deliver.4.corewin",
+  "en": "And then, with a thunderous crack, the stone splits in two, and then splits further into many, many splinters of light. You're back in the chapel."
+ },
+ {
+  "idx": 1109,
+  "key": "finale.N.deliver.4.faithfail",
+  "en": "You press the holy symbol onto the stone, but before you even start praying, a sharp stab of pain sends you reeling backwards."
+ },
+ {
+  "idx": 1290,
+  "key": "finale.N.deliver.4.faithwin",
+  "en": "You press the symbol against the cold stone. You say the prayer of purification. For several heartbeats, nothing happens."
+ },
+ {
+  "idx": 1191,
+  "key": "finale.N.deliver.4.firefail",
+  "en": "You say your prayers over the flame in your hand. You try to light the grass around the stone, but it's wet with blood and refuses to burn."
+ },
+ {
+  "idx": 1291,
+  "key": "finale.N.deliver.4.firewin",
+  "en": "In this strange dream, through sheer force of will and against all reason, you make it burn."
+ },
+ {
+  "idx": 1964,
+  "key": "finale.N.deliver.5.corefail",
+  "en": "They're closing in from every direction. You're surrounded! Before you can react, you find yourself back in the chapel. Your fear fades."
+ },
+ {
+  "idx": 2088,
+  "key": "finale.N.deliver.5.corewin",
+  "en": "The idol shudders and breaks. And the altar crumbles into nothing. The drum goes silent. A distant bell tolls, and you still hear it when you find yourself back in the chapel."
+ },
+ {
+  "idx": 1446,
+  "key": "finale.N.deliver.5.faithfail",
+  "en": "The surface of the pond is hard as ice when you try to drop the crucifix in. You press against it, and suddenly many torches light up in the woods around you."
+ },
+ {
+  "idx": 758,
+  "key": "finale.N.deliver.5.faithwin",
+  "en": "You speak the words of purification, and as the pond's water comes into contact with the sacred, the altar candles fade."
+ },
+ {
+  "idx": 603,
+  "key": "finale.N.deliver.5.firefail",
+  "en": "Even in this dreamlike world, you can't burn stone or water. You wave your fire about… and several other fires appear among the trees."
+ },
+ {
+  "idx": 1708,
+  "key": "finale.N.deliver.5.firewin",
+  "en": "Your conviction is so strong that, in this strange vision, the water burns."
+ },
+ {
+  "idx": 1576,
+  "key": "finale.N.deliver.6.corefail",
+  "en": "You don't understand the words, but you know you are not welcome. They all take a step forward, entering the circle, tightening around you like a noose. Antlers on their heads cast crazed shadows. The shadows are still moving as you regain your senses in the chapel."
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "idx": 876,
+  "key": "Action.DisplayText.Text_381",
+  "en": "Your bait is of no use. You're forced to break through, suffering numerous bites before you break free.\n\n[[s:lose.last-scanned]]\n[[s:lose.dexterity.1]]\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 880,
+  "key": "Action.DisplayText.Text_382",
+  "en": "You strike the lock, and after a few hits, your weapon breaks. Luckily, you've dented the lock enough to force it open.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 884,
+  "key": "Action.DisplayText.Text_384",
+  "en": "It hisses and charges at you, lowering its head to gore you with its horns. You try to hit it, but your improvised weapon's reach is too short! The impact is painful and draws blood, but in response you bury your hatchet in the wicked imp's skull.\n\n[[s:lose.power.1]]\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 889,
+  "key": "Action.DisplayText.Text_385",
+  "en": "The devil shrieks! Unable to bear the presence of power greater than its own, it leaps out of the tower head first. You find its broken body below.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 890,
+  "key": "Action.DisplayText.Text_390",
+  "en": "The garden is quiet and empty now."
+ },
+ {
+  "idx": 895,
+  "key": "Action.DisplayText.Text_392",
+  "en": "It seems frightened animals can be very agile. You spend hours fruitlessly chasing the dog. Luckily no one is watching.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 897,
+  "key": "Action.DisplayText.Text_393",
+  "en": "It takes some work, time, and planning. The beast is cunning and ready to evade you. But in the end, you get the dog safely on a leash.\n\n[[s:gain.dog]]"
+ },
+ {
+  "idx": 901,
+  "key": "Action.DisplayText.Text_394",
+  "en": "It runs straight toward you and voraciously devours the presented offering. When it is finished, it immediately calms down and starts following you around. Despite the success, you feel a slight unease… has the same hunger that drives the rats started infecting other animals as well?\n\n[[s:lose.last-scanned]]\n[[s:gain.dog]]"
+ },
+ {
+  "idx": 905,
+  "key": "Action.DisplayText.Text_395",
+  "en": "The animal ignores your bait, warily keeping its distance from you."
+ },
+ {
+  "idx": 908,
+  "key": "Action.DisplayText.Text_396",
+  "en": "The bell tower is quiet once again."
+ },
+ {
+  "idx": 854,
+  "key": "Action.DisplayText.Text_415",
+  "en": "It slips from your grasp!\n[[s:poi.Feast.catchdevil]]\n\n[[s:gain.exp.1]]\n[[s:lose.intelligence.1]]"
+ },
+ {
+  "idx": 863,
+  "key": "Action.DisplayText.Text_417",
+  "en": "The sunrise greets you. You barely remember anything from last night. Crazed celebrations still rage around you, but whatever possessed you yesterday seems gone now. Except for the hunger. The hunger is still there.\n\n[[s:gain.exp.1]]\n[[s:lose.dice.all]]"
+ },
+ {
+  "idx": 866,
+  "key": "Action.DisplayText.Text_418",
+  "en": "The same haze that gripped the rest of the celebrants takes you over. In the wild fire-lit revel, you enter the circle and dance for all to see. Some, laughing like mad men, throw coins at you for your effort. When you wake up, you still have some coins. What possessed you?\n\n[[s:gain.coin.2]]\n[[s:gain.dexterity.1]]"
+ },
+ {
+  "idx": 869,
+  "key": "Action.DisplayText.Text_419",
+  "en": "You awake, still half drunk and with only a faint memory of last night's dark celebrations. What possessed you yesterday? Why are you so hungry?\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 856,
+  "key": "Action.DisplayText.Text_420",
+  "en": "A girl hands you a drink. Her eyes are empty, and she laughs unnaturally. You drink. Then again. Somehow, you manage to keep your sanity long enough to leave the celebrations before the same madness overtakes you.\n\n[[cs:poi.Feast.reward.drink]]\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 858,
+  "key": "Action.DisplayText.Text_421",
+  "en": "\"You raise the relic high, drawing the attention of some of the revelers… And then you smash it to the ground, grinding it beneath your boot. Some watch in admiration, despite their trance-like state. Some, their spell broken by your resolve, run and hide in their homes.\n\n[[s:lose.last-scanned]]\n[[s:gain.power.1]] [[s:gain.dexterity.1]] [[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 864,
+  "key": "Action.DisplayText.Text_422",
+  "en": "You need a ritual artifact of Pagan worship to destroy. For now, your efforts are ignored."
+ },
+ {
+  "idx": 871,
+  "key": "Action.DisplayText.Text_430",
+  "en": "You need a Ritual artifact to restore this shrine!"
+ },
+ {
+  "idx": 874,
+  "key": "Action.DisplayText.Text_431",
+  "en": "The Road Warden's sudden appearance tips the scales in your favor. [[s:poi.Barn.minionsgone]]\n[[s:poi.Barn.kill]]\n\n[[s:gain.crucifix]]\n[[s:gain.power.1]]\n\n[[s:progress.feedback.kill]]"
+ },
+ {
+  "idx": 877,
+  "key": "Action.DisplayText.Text_432",
+  "en": "The strange hunger driving the rats seems to be ruling the devil as well. Without hesitation, it devours your bait. Soon, it drops dead, while the remaining rats scatter.\n[[s:poi.Barn.kill]]\n\n[[s:lose.last-scanned]]\n[[s:gain.dexterity.1]]\n[[s:gain.crucifix]]\n\n[[s:progress.feedback.kill]]"
+ },
+ {
+  "idx": 885,
+  "key": "Action.DisplayText.Text_434",
+  "en": "[[s:poi.Barn.killwith.consumable]]\n\nThe devil laughs.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 887,
+  "key": "Action.DisplayText.Text_435",
+  "en": "The devil realizes it's in danger and attempts to run… straight into the trap you set in advance. Finishing it off is simple, if bloody. The rats scatter.\n[[s:poi.Barn.kill]]\n\n[[s:lose.last-scanned]]\n[[s:gain.intelligence.1]]\n[[s:gain.crucifix]]\n\n[[s:progress.feedback.kill]]"
+ },
+ {
+  "idx": 900,
+  "key": "Action.DisplayText.Text_444",
+  "en": "You lie down comfortably in the fog, and after a short time you doze off. A vision of roaring flames wakes you before you get to rest properly.\n\n[[s:lose.dice.1]]\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 903,
+  "key": "Action.DisplayText.Text_445",
+  "en": "When you enter the fog, you notice many more silhouettes surrounding you. They flicker and fade as you look at them, and you quickly lose your guide.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 910,
+  "key": "Action.DisplayText.Text_446",
+  "en": "You enter the fog and see many more silhouettes moving on the edges of your vision. You are soon surrounded by a ghostly battle, in which warriors of old relive their last fight. Your guide beckons you to follow him further, to the old standing stone."
+ },
+ {
+  "idx": 913,
+  "key": "Action.DisplayText.Text_447",
+  "en": "Whatever this revenant might want to use you for, you'll have none of it! You strike the ghost's incorporeal form, and your attack passes right through it. The specter gazes at you with immeasurable sorrow and fades from view. You can't help but feel you've made a terrible mistake.\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 914,
+  "key": "Action.DisplayText.Text_448",
+  "en": "It clearly wants something from you, but who would trust a restless dead soul? You strike the apparition, and your attack dissipates it like a wisp of smoke. As it disappears, you feel its… disappointment? Sadness? You are alone. And you might have made a mistake.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 919,
+  "key": "Action.DisplayText.Text_449",
+  "en": "Whatever the long dead warrior tries to show you, you're just not seeing it. After a few tries, it vanishes, disappointed.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 904,
+  "key": "Action.DisplayText.Text_450",
+  "en": "There, beneath the stone! You find a small opening, and in it an ancient knife. It's cleaner and sharper than anything this old has any right to be. The fog and ghosts are gone.\n\n[[s:gain.obsidianknife]]"
+ },
+ {
+  "idx": 909,
+  "key": "Action.DisplayText.Text_451",
+  "en": "\"I don't know why you would care for this useless fool,\" laughs the Innkeeper, pocketing your money. \"Maybe you want him to be indebted to you in turn? Never mind!\" [[s:poi.inn.payment]]"
+ },
+ {
+  "idx": 916,
+  "key": "Action.DisplayText.Text_453",
+  "en": "\"That's Carpenter's? I can accept it as his payment.\""
+ },
+ {
+  "idx": 918,
+  "key": "Action.DisplayText.Text_454",
+  "en": "\"Whatever. If he doesn't want his debt paid, so be it.\""
+ },
+ {
+  "idx": 945,
+  "key": "Action.DisplayText.Text_469",
+  "en": "Figures of saints watch with emotionless eyes as you spill vermin blood in the chapel. Some hours and many painful bites later, your work is done. Novices will have to clean that up. [[cs:poi.Chapel.BishopLooted]]\n\n[[s:gain.exp.1]]\n[[cs:poi.Chapel.BishopGift]]"
+ },
+ {
+  "idx": 930,
+  "key": "Action.DisplayText.Text_470",
+  "en": "The rats elude you, hiding under the benches, behind the altar… everywhere. You chase them to the point of exhaustion, to no avail.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 933,
+  "key": "Action.DisplayText.Text_471",
+  "en": "The rats, driven by insane hunger, forget their normal caution. The trap springs shut. And again. And many more times. It's not the fastest method, but it works. Finally, the chapel is clean again. [[cs:poi.Chapel.BishopLooted]]\n\n[[s:lose.last-scanned]]\n[[s:gain.exp.1]]\n[[cs:poi.Chapel.BishopGift]]"
+ },
+ {
+  "idx": 942,
+  "key": "Action.DisplayText.Text_474",
+  "en": "This will not help you. The rats drive you away from the chapel, and precious time is lost."
+ },
+ {
+  "idx": 950,
+  "key": "Action.DisplayText.Text_476",
+  "en": "You need a Ritual artifact to purify here."
+ },
+ {
+  "idx": 954,
+  "key": "Action.DisplayText.Text_477",
+  "en": "No matter what you believe, in this silent hall you are at peace with yourself. You are filled with determination.\n\n[[s:gain.dice.all]]"
+ },
+ {
+  "idx": 960,
+  "key": "Action.DisplayText.Text_478",
+  "en": "Your sins feel like a burden in this place of worship. Why did you come here, sinner?\n\n[[s:lose.dice.1]]"
+ }
+]

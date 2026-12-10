@@ -1,0 +1,272 @@
+[
+ {
+  "idx": 318,
+  "key": "Action.DisplayText.Text_1207",
+  "en": "It beats its wings once, and just as the vile talismans you destroyed crumbled, the devil crumbles. It beats its wings twice, and all over the land, rats flee in terror, drown themselves in the river, or burn to ashes when they find no shelter from the light. Thrice, and the lone tree crumbles. And the circle by the river. And the shrines, once kept for tradition's sake. Nothing impure remains."
+ },
+ {
+  "idx": 321,
+  "key": "Action.DisplayText.Text_1208",
+  "en": "The land is clean. Inside the ruined chapel, light shines straight at you, for all to see. You stand up. You know what comes next."
+ },
+ {
+  "idx": 416,
+  "key": "Action.DisplayText.Text_1273",
+  "en": "[[s:finale.N.recruit.4.fight.win]] The Angel watches in silence."
+ },
+ {
+  "idx": 432,
+  "key": "Action.DisplayText.Text_1277",
+  "en": "Death and despair surround you. So many have been slain…\n[[s:finale.N.recruit.5.plead.win]]\n[[s:finale.N.recruit.4.pact]]"
+ },
+ {
+  "idx": 433,
+  "key": "Action.DisplayText.Text_1278",
+  "en": "Death and despair surround you. So many have been slain…\n[[s:finale.N.recruit.5.demand.win]]\n[[s:finale.N.recruit.4.pact]]"
+ },
+ {
+  "idx": 459,
+  "key": "Action.DisplayText.Text_1294",
+  "en": "Behind you, the windows of the old palace gleam with unholy light. You chose this place to meet your followers to make them see what awaits if you fail. They're gathered before you in a huddled group, scared, yet determined to act. There's not much time. You move out."
+ },
+ {
+  "idx": 368,
+  "key": "Action.DisplayText.Text_1300",
+  "en": "You need a Ritual artifact to restore this shrine!"
+ },
+ {
+  "idx": 371,
+  "key": "Action.DisplayText.Text_1301",
+  "en": "Some sacrifices are necessary. Your resolve is strengthened.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 376,
+  "key": "Action.DisplayText.Text_1302",
+  "en": "It was a terrible thing. The end doesn't always justify the means.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 391,
+  "key": "Action.DisplayText.Text_1306",
+  "en": "You could've sworn you heard something like a heartbeat. But now there's only the wind.\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 395,
+  "key": "Action.DisplayText.Text_1307",
+  "en": "You hear a sound like a slow heartbeat throbbing in the wind and water. You feel very unwelcome.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 399,
+  "key": "Action.DisplayText.Text_1308",
+  "en": "You hear a sound like a slow heartbeat in the wind and water. It's familiar and reassuring.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 400,
+  "key": "Action.DisplayText.Text_1309",
+  "en": "\"I don't want to slaughter it, but if I have to… Well, what can you do…\" She shrugs and throws more twigs into her pitiful fire. \"I can't even leave it here alone until the fence is fixed. And I can't go get the tools because I need to watch the sheep. I didn't think this through, did I?\""
+ },
+ {
+  "idx": 392,
+  "key": "Action.DisplayText.Text_1311",
+  "en": "\"With all the goods back, I can set up my stall again! Visit me in the town, opposite the inn.\""
+ },
+ {
+  "idx": 408,
+  "key": "Action.DisplayText.Text_1316",
+  "en": "The Merchant clearly sees what you're doing, but he is helpless to stop you."
+ },
+ {
+  "idx": 415,
+  "key": "Action.DisplayText.Text_1318",
+  "en": "You should visit the strange feast! But be careful!"
+ },
+ {
+  "idx": 406,
+  "key": "Action.DisplayText.Text_1321",
+  "en": "Maybe the Innkeeper would accept it as a payment…"
+ },
+ {
+  "idx": 414,
+  "key": "Action.DisplayText.Text_1323",
+  "en": "The rats leave nothing of the Inn and its inhabitants."
+ },
+ {
+  "idx": 419,
+  "key": "Action.DisplayText.Text_1324",
+  "en": "The Warden arrives after a while, and he helps you reach a good handhold.\n[[s:poi.LoneTree.success]]\n\n[[s:gain.magicflower]]"
+ },
+ {
+  "idx": 423,
+  "key": "Action.DisplayText.Text_1325",
+  "en": "As soon as you get rid of the Devil, the excited Merchant rushes past you and starts collecting goods from the cart. Not much is left, so he finishes in a short time."
+ },
+ {
+  "idx": 422,
+  "key": "Action.DisplayText.Text_1330",
+  "en": "You stumble among the entranced dancers, fruitlessly chasing the frolicking monster. [[s:poi.Feast.catchdevil]]\n\n[[s:gain.exp.1]]\n[[s:lose.intelligence.1]]"
+ },
+ {
+  "idx": 425,
+  "key": "Action.DisplayText.Text_1331",
+  "en": "You corner it between two tables. It snarls at you and flicks its snake-like tongue.\n\n[[s:gain.dexterity.1]]"
+ },
+ {
+  "idx": 434,
+  "key": "Action.DisplayText.Text_1333",
+  "en": "It was foolish to wander into the heart of the swarm! You don't get away unscathed.\n\n[[s:lose.power.1]]\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 447,
+  "key": "Action.DisplayText.Text_1336",
+  "en": "It may be a devil, but it's driven by animalistic hunger. It devours your bait immediately and shortly thereafter drops dead.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 449,
+  "key": "Action.DisplayText.Text_1337",
+  "en": "It's to no avail! The devil is a vicious opponent. You are forced to flee, chased by rats.\n\n[[s:gain.exp.1]]\n[[s:lose.power.1]]"
+ },
+ {
+  "idx": 461,
+  "key": "Action.DisplayText.Text_1339",
+  "en": "It might not be much of a fighter, but, with rats assisting it, it still drives you off in shame.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 451,
+  "key": "Action.DisplayText.Text_1342",
+  "en": "Despite the rats watching you hungrily, you take time to remove its horn as a trophy. This was a worthy victory.\n\n[[s:gain.devilshorn]]\n[[s:gain.exp.1]]\n\n[[s:progress.feedback.kill]]"
+ },
+ {
+  "idx": 479,
+  "key": "Action.DisplayText.Text_1349",
+  "en": "You arrive at the palace gate. All around the garden, rats watch you in unnatural silence. Their King? Nowhere to be seen. The gate is shut tight; the King must have taken refuge inside."
+ },
+ {
+  "idx": 465,
+  "key": "Action.DisplayText.Text_1351",
+  "en": "The wind strengthens, and the earth trembles. All is ready. You begin."
+ },
+ {
+  "idx": 486,
+  "key": "Action.DisplayText.Text_1355",
+  "en": "All has been prepared. The shrines thrum with power, and you know what happens next. You've known the rites for a long time, but now, with the places of worship finally restored… the god of old will listen at last."
+ },
+ {
+  "idx": 492,
+  "key": "Action.DisplayText.Text_1356",
+  "en": "The crowd of faithful awaits your command.\n[[s:finale.N.recruit.intro]]"
+ },
+ {
+  "idx": 498,
+  "key": "Action.DisplayText.Text_1357",
+  "en": "With your help, many townsfolk have accepted the light of faith. They join your congregation."
+ },
+ {
+  "idx": 491,
+  "key": "Action.DisplayText.Text_1361",
+  "en": "You have done your best, but something is still lacking. You feel your life force being drained to compensate for what the rituals lacked. Spasms of pain wrack your body, and you feel so weary… but something is stirring below.\n\n[[s:lose.power.2]]"
+ },
+ {
+  "idx": 530,
+  "key": "Action.DisplayText.Text_1376",
+  "en": "The chapel is silent, clear of both men and vermin. Soft light seeps in through stained-glass windows. You kneel before the altar. You are ready. In your right hand is a cross; in your left hand, a candle."
+ },
+ {
+  "idx": 535,
+  "key": "Action.DisplayText.Text_1377",
+  "en": "\"Maybe it can ward off other dark powers!\""
+ },
+ {
+  "idx": 541,
+  "key": "Action.DisplayText.Text_1378",
+  "en": "\"Are those the Carpenter's tools? He's indebted to the Innkeeper.\""
+ },
+ {
+  "idx": 525,
+  "key": "Action.DisplayText.Text_1380",
+  "en": "\"There's an old shrine right here, in this very orchard! Maybe it is what you seek!\""
+ },
+ {
+  "idx": 532,
+  "key": "Action.DisplayText.Text_1381",
+  "en": "\"I've kept a shrine by my house for tradition's sake. Maybe you could use it?\""
+ },
+ {
+  "idx": 536,
+  "key": "Action.DisplayText.Text_1382",
+  "en": "\"A shrine has been standing by my house since time immemorial. Is that what you seek?\""
+ },
+ {
+  "idx": 538,
+  "key": "Action.DisplayText.Text_1383",
+  "en": "\"The Healer would surely help you, if he hadn't made me curse him. Such a waste.\""
+ },
+ {
+  "idx": 545,
+  "key": "Action.DisplayText.Text_1384",
+  "en": "Someone has already picked the place clean of all the offerings."
+ },
+ {
+  "idx": 549,
+  "key": "Action.DisplayText.Text_1385",
+  "en": "\"If you help me, I would certainly assist you!\""
+ },
+ {
+  "idx": 550,
+  "key": "Action.DisplayText.Text_1386",
+  "en": "\"You have no compassion.\""
+ },
+ {
+  "idx": 554,
+  "key": "Action.DisplayText.Text_1387",
+  "en": "\"This can help me!\" she says with joy. \"Shall we get to work?\""
+ },
+ {
+  "idx": 555,
+  "key": "Action.DisplayText.Text_1392",
+  "en": "\"Hey, that's mine! Did you steal it from my cart?\" he shouts \"Give it back!\""
+ },
+ {
+  "idx": 560,
+  "key": "Action.DisplayText.Text_1393",
+  "en": "You insist that you found it, but the angry Merchant is not easily convinced. When you leave after a long discussion, he's still grumbling."
+ },
+ {
+  "idx": 562,
+  "key": "Action.DisplayText.Text_1394",
+  "en": "\"I knew you were an honest person!\"\n\n[[s:gain.power.1]]\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 564,
+  "key": "Action.DisplayText.Text_1395",
+  "en": "\"I knew you were an honest person!\"\n\n[[s:gain.power.1]]\n[[s:lose.last-scanned]]\n[info]Add [[itm:Toolbox]] to the Merchant's Trade Stack.[/info]"
+ },
+ {
+  "idx": 520,
+  "key": "Action.DisplayText.Text_1419",
+  "en": "Years of life on dangerous roads and steep cliffs made him surprisingly knowledgeable when it comes to survival skills.\n\n[tech]Place a new [[i:pip_dex]] at 8. If you already have a Skill Marker there, place the new one on the closest empty space to the left.[/tech]"
+ },
+ {
+  "idx": 512,
+  "key": "Action.DisplayText.Text_1421",
+  "en": "You learn much concerning arcane and forgotten lore. You will put this knowledge to good use.\n\n[tech]Place a new [[i:pip_int]] at 8. If you already have a Skill Marker there, place the new one on the closest empty space to the left.[/tech]"
+ },
+ {
+  "idx": 514,
+  "key": "Action.DisplayText.Text_1422",
+  "en": "Sounds coming from within make it clear: there's something alive in the barn. Something worse than mere rats. Looking around, you notice a ladder propped against the wall, next to a small opening. You could probably take a peek inside."
+ },
+ {
+  "idx": 518,
+  "key": "Action.DisplayText.Text_1423",
+  "en": "You climb the ladder and look through a convenient hole in the wall. The barn is filled with rats, hundreds of them. And a devil sits among them, laughing as its minions devour some bloody remains. This will be a hard fight."
+ },
+ {
+  "idx": 522,
+  "key": "Action.DisplayText.Text_1424",
+  "en": "Sometimes discretion is the better part of valor. You decide you're not yet ready for this confrontation.\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 527,
+  "key": "Action.DisplayText.Text_1425",
+  "en": "It's not like anyone else was using it. You take the ladder with you and walk into the barn.\n\n[[s:gain.ladder]]"
+ }
+]

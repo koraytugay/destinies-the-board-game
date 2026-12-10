@@ -1,0 +1,187 @@
+[
+ {
+  "idx": 174,
+  "key": "solo.warning2.N",
+  "en": "There's no rest on the path of faith!"
+ },
+ {
+  "idx": 184,
+  "key": "solo.warning2.S",
+  "en": "It is not yet time to rest. Steel your will."
+ },
+ {
+  "idx": 188,
+  "key": "solo.warning2.W",
+  "en": "You hear the unspoken command rumbling through the valley."
+ },
+ {
+  "idx": 1638,
+  "key": "talk.PoisonBrewing.else",
+  "en": "\"I can make rat poison from herbs. I can't use this.\""
+ },
+ {
+  "idx": 1670,
+  "key": "talk.PoisonBrewing.herbs",
+  "en": "She quickly mixes water and mysterious powders in a mortar, then she hands you a dose of poison. \"This should help against rats,\" she says."
+ },
+ {
+  "idx": 49,
+  "key": "talk.PoisonBrewing.poison",
+  "en": "She smiles. \"Some changes are irreversible. I can't turn it back into its ingredients.\""
+ },
+ {
+  "idx": 1164,
+  "key": "tile.Convent.desc",
+  "en": "The convent's high towers were a sign of hope for many. But is there still hope left?"
+ },
+ {
+  "idx": 1619,
+  "key": "tile.Convent.desc.unexplored",
+  "en": "The convent's bell tower can be seen from afar."
+ },
+ {
+  "idx": 1994,
+  "key": "tile.Crossing.desc",
+  "en": "The river marks the border of this land. With the bridge gone, there's no safe way out."
+ },
+ {
+  "idx": 1456,
+  "key": "tile.Crossing.desc.unexplored",
+  "en": "A stone circle towers over a broken bridge."
+ },
+ {
+  "idx": 1976,
+  "key": "tile.EasternFields.desc",
+  "en": "The road leading to the fields to the old estate has fallen into disuse. The fields themselves lie abandoned to the vermin."
+ },
+ {
+  "idx": 1274,
+  "key": "tile.EasternFields.desc.unexplored",
+  "en": "A tall tree stands amid the farmland."
+ },
+ {
+  "idx": 1546,
+  "key": "tile.Estate.desc",
+  "en": "No one came to claim the noble abode when its master died. Some say it's cursed."
+ },
+ {
+  "idx": 43,
+  "key": "tile.Estate.desc.unexplored",
+  "en": "The ruins of the old estate lie that way. Few venture there."
+ },
+ {
+  "idx": 686,
+  "key": "tile.Orchards.desc",
+  "en": "With the harvest done, only wind visits the orchards."
+ },
+ {
+  "idx": 682,
+  "key": "tile.Orchards.desc.unexplored",
+  "en": "In the distance, you see Sceau's orchards."
+ },
+ {
+  "idx": 2001,
+  "key": "tile.Outskirts.desc",
+  "en": "When the rats came, this poor area was hit hard when someone tried to fight the vermin with fire."
+ },
+ {
+  "idx": 148,
+  "key": "tile.Outskirts.desc.unexplored",
+  "en": "A water wheel slowly turns by the river."
+ },
+ {
+  "idx": 1250,
+  "key": "tile.Overlook.desc",
+  "en": "High above the river, bordering the woods, is the place known as the Overlook."
+ },
+ {
+  "idx": 2096,
+  "key": "tile.Overlook.desc.unexplored",
+  "en": "An old watchtower stands to the west."
+ },
+ {
+  "idx": 1511,
+  "key": "tile.Town.desc",
+  "en": "Most of the folk live here. Many are cowering in their homes now, unsure of the future."
+ },
+ {
+  "idx": 1547,
+  "key": "tile.Town.desc.unexplored",
+  "en": "The town center lies that way."
+ },
+ {
+  "idx": 2091,
+  "key": "tile.TownSouth.desc",
+  "en": "A calm part of the town, sitting comfortably by the river."
+ },
+ {
+  "idx": 1590,
+  "key": "tile.TownSouth.desc.unexplored",
+  "en": "The southern part of the town is less frequented."
+ },
+ {
+  "idx": 1376,
+  "key": "tile.TownSquare.desc",
+  "en": "The remains of the fated feast are still strewn about the main square."
+ },
+ {
+  "idx": 1273,
+  "key": "tile.TownSquare.desc.unexplored",
+  "en": "Sceau's main square."
+ },
+ {
+  "idx": 1271,
+  "key": "tile.WesternFields.desc",
+  "en": "The fields to the west of the village were bustling with activity just days ago. Now, with harvest done, they're silent."
+ },
+ {
+  "idx": 81,
+  "key": "tile.WesternFields.desc.burnt",
+  "en": "Fire has consumed the fields. Flames still linger on what remains."
+ },
+ {
+  "idx": 236,
+  "key": "tile.WesternFields.desc.unexplored",
+  "en": "You see a large barn standing over a shorn field."
+ },
+ {
+  "idx": 1610,
+  "key": "tile.Wildwoods.desc",
+  "en": "Despite its proximity to the town, this part of the woods is a domain of beasts. People rarely wander here."
+ },
+ {
+  "idx": 1485,
+  "key": "tile.Wildwoods.desc.unexplored",
+  "en": "Some say a strange pond awaits in the midst of this wood."
+ },
+ {
+  "idx": 1985,
+  "key": "tile.Witchwood.desc",
+  "en": "They call this place the Witchwood. Few venture here without good reason."
+ },
+ {
+  "idx": 641,
+  "key": "tile.Witchwood.desc.unexplored",
+  "en": "Few venture into these woods. Some say they're haunted."
+ },
+ {
+  "idx": 685,
+  "key": "trade.setup.blacksmith",
+  "en": "Set up the Blacksmith's Trade Stack with:\n\n[[itm:Hatchet]]\n[[itm:Lockpick]]\n[[itm:Sword]] x2"
+ },
+ {
+  "idx": 1691,
+  "key": "trade.setup.carpenter",
+  "en": "Set up the Carpenter's Trade Stack with:\n\n[[itm:Hatchet]]\n[[itm:Torch]]\n[[itm:Rope]]"
+ },
+ {
+  "idx": 2089,
+  "key": "trade.setup.healer",
+  "en": "Set up the Healer's Trade Stack with:\n\n[[itm:Herbs]]\n[[itm:Medicine]]\n[[itm:Alcohol]]\n[[itm:Torch]]"
+ },
+ {
+  "idx": 1959,
+  "key": "trade.setup.merchant",
+  "en": "Set up the Merchant's Trade Stack with:\n\n[[itm:Rosary]] x2\n[[itm:Torch]]\n[[cs:poi.Merchant.setup.Trap]]\n[[itm:Rope]]\n[[cs:poi.Merchant.setup.Toolbox]]"
+ }
+]

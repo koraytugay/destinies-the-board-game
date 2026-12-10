@@ -1,0 +1,307 @@
+[
+ {
+  "idx": 70,
+  "key": "Action.DisplayScanning.CancelButtonText_4",
+  "en": "No, thanks."
+ },
+ {
+  "idx": 173,
+  "key": "Action.DisplayScanning.Text_5",
+  "en": "Scan item card."
+ },
+ {
+  "idx": 21,
+  "key": "Action.DisplayText.CustomButton1Text_1",
+  "en": "Easy."
+ },
+ {
+  "idx": 1767,
+  "key": "Action.DisplayText.CustomButton2Text_1",
+  "en": "Medium."
+ },
+ {
+  "idx": 1532,
+  "key": "Action.DisplayText.CustomButton3Text_1",
+  "en": "Leave."
+ },
+ {
+  "idx": 1533,
+  "key": "Action.DisplayText.CustomButton3Text_2",
+  "en": "Leave."
+ },
+ {
+  "idx": 1534,
+  "key": "Action.DisplayText.CustomButton3Text_3",
+  "en": "Hard"
+ },
+ {
+  "idx": 1468,
+  "key": "Action.DisplayText.NoButtonText_7",
+  "en": "Refuse."
+ },
+ {
+  "idx": 1469,
+  "key": "Action.DisplayText.NoButtonText_8",
+  "en": "Shut the door."
+ },
+ {
+  "idx": 1302,
+  "key": "Action.DisplayText.NoButtonText_10",
+  "en": "Keep it."
+ },
+ {
+  "idx": 1303,
+  "key": "Action.DisplayText.NoButtonText_12",
+  "en": "Put 1 [[i:coin]] into the box."
+ },
+ {
+  "idx": 1305,
+  "key": "Action.DisplayText.NoButtonText_13",
+  "en": "Make an offering of 1 [[i:coin]]."
+ },
+ {
+  "idx": 1306,
+  "key": "Action.DisplayText.NoButtonText_14",
+  "en": "Pay your respects."
+ },
+ {
+  "idx": 1307,
+  "key": "Action.DisplayText.NoButtonText_15",
+  "en": "Refuse."
+ },
+ {
+  "idx": 1310,
+  "key": "Action.DisplayText.NoButtonText_17",
+  "en": "Listen to your conscience."
+ },
+ {
+  "idx": 1311,
+  "key": "Action.DisplayText.NoButtonText_18",
+  "en": "Decline."
+ },
+ {
+  "idx": 1312,
+  "key": "Action.DisplayText.NoButtonText_19",
+  "en": "Decline."
+ },
+ {
+  "idx": 1308,
+  "key": "Action.DisplayText.NoButtonText_20",
+  "en": "Take it and go inside."
+ },
+ {
+  "idx": 1309,
+  "key": "Action.DisplayText.NoButtonText_21",
+  "en": "Back away."
+ },
+ {
+  "idx": 768,
+  "key": "Action.DisplayText.Text_1",
+  "en": "The wolf is no match for you, and its survival instinct soon overcomes whatever force compelled it to defend this place. It runs off into the woods."
+ },
+ {
+  "idx": 769,
+  "key": "Action.DisplayText.Text_4",
+  "en": "The beast fights as if possessed. It bites relentlessly, unnaturally determined to keep you away from this place of power. You retreat, wounded.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 145,
+  "key": "Action.DisplayText.Text_27",
+  "en": "He's on his guard, that's for sure. But when he turns around for a moment, you manage to pilfer a loaf of bread.\n\n[[s:gain.food]]"
+ },
+ {
+  "idx": 146,
+  "key": "Action.DisplayText.Text_28",
+  "en": "He guards his wares like a dragon on its hoard. You're unable to find an opportunity."
+ },
+ {
+  "idx": 147,
+  "key": "Action.DisplayText.Text_33",
+  "en": "The Blacksmith lets you take a look at his wares. Times are tough, the selection is slim, but now, more than ever, he needs money for food.\n\n[tech]Use the Blacksmith's Trade Stack.[/tech]"
+ },
+ {
+  "idx": 152,
+  "key": "Action.DisplayText.Text_47",
+  "en": "You fail to open the door.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 154,
+  "key": "Action.DisplayText.Text_48",
+  "en": "You quickly make your way in. All around the bell tower, rats watch you as you climb."
+ },
+ {
+  "idx": 156,
+  "key": "Action.DisplayText.Text_49",
+  "en": "You notice several scratches near the keyhole. Evidently someone has done this before. The previous attempt has made the lock easier to open, and the door is soon unlocked.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 150,
+  "key": "Action.DisplayText.Text_51",
+  "en": "You look around in panic, and the beast is soon upon you. Its diminutive size is deceptive: before you manage to tumble down the stairs, it inflicts several nasty scratches and bites upon you. As you pick yourself up below, you hear its laughter and songs again.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 153,
+  "key": "Action.DisplayText.Text_52",
+  "en": "You realize that in its arrogance, the devilish imp chose hallowed ground as its lair! And it's frolicking right next to the bell! It notices you grabbing the rope and pounces toward you, clawing and biting. Too late. The bell tolls, and the devil, unable to bear the sound, jumps out head first. You find its broken body below."
+ },
+ {
+  "idx": 155,
+  "key": "Action.DisplayText.Text_53",
+  "en": "It hisses and charges you, lowering its head to gore you with its horns. You step aside and give it a quick kick as it passes you. Unable to control its momentum, the devil rams its head into the wall. It sits there, dazed, until you finish it off.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 157,
+  "key": "Action.DisplayText.Text_63",
+  "en": "It is of no help! You wasted a precious moment, and the beast is soon upon you. Its diminutive size is deceptive: before you manage to tumble down the stairs, it inflicts several nasty scratches and bites upon you. As you pick yourself up below, you hear its laughter and songs again.\n\n[[s:lose.power.2]]"
+ },
+ {
+  "idx": 159,
+  "key": "Action.DisplayText.Text_64",
+  "en": "This will not help you open the door. The wood is thick and the iron lock looks secure."
+ },
+ {
+  "idx": 160,
+  "key": "Action.DisplayText.Text_71",
+  "en": "It was not what he needed. The man needs a strong drink more than anything else."
+ },
+ {
+  "idx": 161,
+  "key": "Action.DisplayText.Text_72",
+  "en": "He practically pounces upon the jug you offered; evidently he needed that. While he drinks, there's an inhuman fervor in his eyes. Or maybe you're mistaken; when he looks back at you, he looks perfectly ordinary, if a bit drunk. \"Lemme tell ya about the damn vermin!\" he starts.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 163,
+  "key": "Action.DisplayText.Text_73",
+  "en": "As you console him, he seems to gain a little confidence. \"You know what? I might not be able to do much here, but I know something you might use,\" he says."
+ },
+ {
+  "idx": 164,
+  "key": "Action.DisplayText.Text_74",
+  "en": "You try to console him, but he doesn't seem to listen. He's entirely concentrated on bemoaning his fate.\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 165,
+  "key": "Action.DisplayText.Text_75",
+  "en": "There's a devil below! Akin to a great, horned rat with flaming eyes, it greedily devours everything the rats bring into its lair, driven by animalistic hunger."
+ },
+ {
+  "idx": 167,
+  "key": "Action.DisplayText.Text_76",
+  "en": "It must be somewhere in here! Beastly shrieks give it away, but you can't find the entrance. Rats watch you curiously.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 168,
+  "key": "Action.DisplayText.Text_77",
+  "en": "You find a place where the bridge support is weak. You find a good-sized rock. You strike the weak spot… and nothing happens. Rats watch you with increasing curiosity. You leave before their master notices you.\n\n[[s:gain.exp.1]]\n[[s:lose.dice.all]]"
+ },
+ {
+  "idx": 170,
+  "key": "Action.DisplayText.Text_78",
+  "en": "You notice that if you shift a few boulders near the support it should… Yes! Within moments, the rat hole fills with water. The trapped monster's shrieks are cut short as the water claims it.\n\n[[s:gain.dexterity.1]]\n\n[[s:progress.feedback.kill]]"
+ },
+ {
+  "idx": 172,
+  "key": "Action.DisplayText.Text_79",
+  "en": "The hunger that drives the devilish creature lures it straight into your trap. It's dead soon after.\n\n[[s:gain.dexterity.1]]\n\n[[s:progress.feedback.kill]]"
+ },
+ {
+  "idx": 166,
+  "key": "Action.DisplayText.Text_80",
+  "en": "This will not help you trap the entrance. Valuable time is lost as rats watch you hungrily."
+ },
+ {
+  "idx": 171,
+  "key": "Action.DisplayText.Text_84",
+  "en": "It's downright unsettling watching the rats, normally clever and cautious, spring the trap again and again, completely ignoring their survival instincts in a wild feeding frenzy. [[s:poi.Barn.weakened]]\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 180,
+  "key": "Action.DisplayText.Text_88",
+  "en": "The swarm of vermin crawls around you, bites, gnaws and harasses you while you try to fight… Your only reward is small but painful wounds. You're forced to flee as the devil laughs.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 182,
+  "key": "Action.DisplayText.Text_89",
+  "en": "You enter the barn like a knight entering a dragon's lair, and fight like one. It is long and bloody work. [[s:poi.Barn.weakened]]"
+ },
+ {
+  "idx": 176,
+  "key": "Action.DisplayText.Text_91",
+  "en": "Toxic vapors fill the barn, killing numerous rats… [[s:poi.Barn.weakened]]\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 178,
+  "key": "Action.DisplayText.Text_92",
+  "en": "What remains of the swarm proves to be more than a match for you. The agile enemies evade your blows and retaliate with painful bites. You're soon forced to flee. The devil laughs as you run.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]\n[[s:lose.dice.all]]"
+ },
+ {
+  "idx": 772,
+  "key": "Action.DisplayText.Text_123",
+  "en": "The death cry of your unfortunate bait resounds as you approach the pond unimpeded.\n\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 773,
+  "key": "Action.DisplayText.Text_124",
+  "en": "The wolf stares at you with hunger in its eyes, ignoring the item you brought."
+ },
+ {
+  "idx": 777,
+  "key": "Action.DisplayText.Text_149",
+  "en": "It could help my son! Give it to me, please, and you'll have my undying loyalty!"
+ },
+ {
+  "idx": 781,
+  "key": "Action.DisplayText.Text_158",
+  "en": "\"This surely won't help my son regain health.\""
+ },
+ {
+  "idx": 785,
+  "key": "Action.DisplayText.Text_180",
+  "en": "Always a reliable source of healing supplies, the Healer is willing to trade with you.\n\n[tech]Use the Healer's Trade Stack.[/tech]"
+ },
+ {
+  "idx": 790,
+  "key": "Action.DisplayText.Text_190",
+  "en": "\"Oh I don't need this right now. I need something for the rats or for the wall…\""
+ },
+ {
+  "idx": 780,
+  "key": "Action.DisplayText.Text_213",
+  "en": "\"What are you trying to peddle here?!\" screams the Farmer. \"This is not what I'm looking for!\""
+ },
+ {
+  "idx": 783,
+  "key": "Action.DisplayText.Text_216",
+  "en": "A dry twig snaps under your foot, and the beast notices you. It attacks relentlessly, unnaturally determined to keep you away from this place of power. You retreat.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 789,
+  "key": "Action.DisplayText.Text_229",
+  "en": "The Baker's smile is dishonest, but the bread is fresh and warm.\n\n[[s:gain.food]]"
+ },
+ {
+  "idx": 784,
+  "key": "Action.DisplayText.Text_230",
+  "en": "It's hard work helping the Blacksmith, and lacking proper skills you do more harm than good. He still appreciates the effort and gives you some hints for the future. \n\n[[s:gain.power.2]]"
+ },
+ {
+  "idx": 786,
+  "key": "Action.DisplayText.Text_231",
+  "en": "Being the Blacksmith's helper is tiring work, but you manage. When you are done, he looks at you with new respect. He offers you a gift from among his wares.\n\n[[s:gain.power.1]]\n[tech]Take any one item from Blacksmith's stack or 1[[i:coin]].[/tech]"
+ },
+ {
+  "idx": 799,
+  "key": "Action.DisplayText.Text_264",
+  "en": "You move silently, slipping past the wolf. You manage to reach the water and fill a flask. The water is warm and sweet.\n\n[[s:gain.holywater]]"
+ },
+ {
+  "idx": 801,
+  "key": "Action.DisplayText.Text_265",
+  "en": "You move silently, slipping past the wolf. You manage to reach the water and fill a flask. The water is foul and bitter.\n\n[[s:gain.poison]]"
+ },
+ {
+  "idx": 803,
+  "key": "Action.DisplayText.Text_270",
+  "en": "Most of the fruit is useless, but some is too rotten even for rats to eat. You manage to scrounge enough to make some perfectly serviceable rat poison.\n\n[[s:gain.poison]]"
+ }
+]

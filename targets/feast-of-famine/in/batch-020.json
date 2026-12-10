@@ -1,0 +1,197 @@
+[
+ {
+  "idx": 127,
+  "key": "finale.W.deliver.2.3.strwin",
+  "en": "Life lost for life given. You push another dancer off the cliff. Another dancer? You were alone here."
+ },
+ {
+  "idx": 1627,
+  "key": "finale.W.deliver.2.4.core",
+  "en": "Drums sound like a heartbeat. Wait. You are alone here. And yet, ghostly shapes linger for a moment. Even as they are gone, the heartbeat persists. Louder. Ever louder."
+ },
+ {
+  "idx": 1626,
+  "key": "finale.W.deliver.2.4.fail",
+  "en": "Warriors let out a battle cry! What warriors? You were alone! A blow comes suddenly, knocking you out. Before slipping into darkness, you hear cheers. And a heartbeat. The heartbeat grows louder. You're sitting by your fire. How much time has passed?"
+ },
+ {
+  "idx": 1583,
+  "key": "finale.W.deliver.2.4.intwin",
+  "en": "You speak the old words. Others repeat after you."
+ },
+ {
+  "idx": 630,
+  "key": "finale.W.deliver.2.4.itemwin",
+  "en": "You place your weapon on the altar. A priest, crowned with antlers, says a blessing while his attendants beat their drums."
+ },
+ {
+  "idx": 580,
+  "key": "finale.W.deliver.2.4.strwin",
+  "en": "You grab the stone altar and, with a great strain of muscles, lift it! Warriors cheer around you! Who…? You struggle to look around but can only glimpse ghostly figures at the edge of your vision. The stone is heavy. Your heart beats louder and louder. Is that sound really your heart?"
+ },
+ {
+  "idx": 1989,
+  "key": "finale.W.deliver.2.5.charmwin",
+  "en": "The talisman burns within your hand."
+ },
+ {
+  "idx": 1429,
+  "key": "finale.W.deliver.2.5.fail",
+  "en": "Light blinds you. The creature raises its sword of flame. You raise your weapon in defiance, but there's not much you can do. Except…"
+ },
+ {
+  "idx": 1634,
+  "key": "finale.W.deliver.2.5.intwin",
+  "en": "Your words are of wind and earth."
+ },
+ {
+  "idx": 32,
+  "key": "finale.W.deliver.2.5.pactwinend",
+  "en": "Awakening power flows through you. Confronted with might much grander and older than a mere servant of the new god can possess, it screams in pain and fades to nothing."
+ },
+ {
+  "idx": 691,
+  "key": "finale.W.deliver.2.5.strwin",
+  "en": "You let out a mighty roar with a voice that is not your own. Blood is rushing through you… or is it still the heartbeat of the one waiting to be awakened? You grab the stone slab lying next to you and, with impossible ease, lift it above your head, and throw it toward the creature! There's a flash of light!"
+ },
+ {
+  "idx": 763,
+  "key": "finale.W.deliver.2.6.core",
+  "en": "You can barely see anything, but the sounds of creaking wood and bark, the whipping branches, and the shouting creature entangled and crushed by the very trees are clear enough. The heartbeat is overpowering."
+ },
+ {
+  "idx": 759,
+  "key": "finale.W.deliver.2.6.fail",
+  "en": "You slip into blackness. When you awake, you are alone. How much time has passed?"
+ },
+ {
+  "idx": 878,
+  "key": "finale.W.deliver.2.6.intfail",
+  "en": "You call out for help, from anyone and anything who will listen. And the sleeping one answers in force."
+ },
+ {
+  "idx": 1958,
+  "key": "finale.W.deliver.2.6.intwin",
+  "en": "You call out for help. For help from the sleeping one; has he not supported you on your journey? And he answers."
+ },
+ {
+  "idx": 1615,
+  "key": "finale.W.deliver.2.6.strfail",
+  "en": "With no hope and strength left, all you have left is your defiance. And the Old One notices."
+ },
+ {
+  "idx": 980,
+  "key": "finale.W.deliver.2.6.strwin",
+  "en": "Ready to lay down your life as a final sacrifice, you roar like a wild beast. And the Old One answers."
+ },
+ {
+  "idx": 1280,
+  "key": "finale.W.deliver.2.6.win",
+  "en": "When you open your eyes again, you are alone."
+ },
+ {
+  "idx": 124,
+  "key": "finale.W.deliver.2.7.fire",
+  "en": "You relight the fire."
+ },
+ {
+  "idx": 1386,
+  "key": "finale.W.deliver.2.7.int",
+  "en": "You will the fire back to life."
+ },
+ {
+  "idx": 1490,
+  "key": "finale.W.deliver.2.7.magicfail",
+  "en": "Your final attempts to relight the fire fail. Despair consumes you, and then, just as your tears fall upon the embers…"
+ },
+ {
+  "idx": 1344,
+  "key": "finale.W.deliver.2.7.magicwin",
+  "en": "The twigs explode with a roar worthy of the greatest wildfires. In this roar is a name. A name you know, but the world has forgotten. You shout it with the fire. Loud. Loud enough for everyone to hear. The revelers at the feast snap out of their trance and listen to the echo of your voice."
+ },
+ {
+  "idx": 126,
+  "key": "finale.W.deliver.2.7.strfail",
+  "en": "You scream the name that was forgotten. Loud, but not loud enough to drown out the heartbeat. But there is a response. The revelers at the feast snap out of their trance and listen to another voice, the voice of the woods and rocks and rivers. You, and many others, are swept from your feet by the sheer force of it. You struggle to stay conscious, but ultimately fail."
+ },
+ {
+  "idx": 1259,
+  "key": "finale.W.deliver.2.7.strwin",
+  "en": "You scream the name that was forgotten. Scream it loud enough to drown out the heartbeat. Loud enough for everyone to hear. The revelers at the feast snap out of their trance and listen to the echo of your voice. There's a moment of silence. And another voice, the voice of the woods and rocks and rivers, responds. You, and many others, are swept from your feet."
+ },
+ {
+  "idx": 1166,
+  "key": "finale.W.deliver.2.desc.1.a",
+  "en": "Listening to the slow, relaxing beat of an ancient heart, you ponder the altars of old and think of the ceremonies your grandfather told you about. You've restored the shrines. Time to observe the old rituals."
+ },
+ {
+  "idx": 1169,
+  "key": "finale.W.deliver.2.desc.1.b",
+  "en": "Again, you think of the old rituals. The fire is warm, and the heartbeat calming."
+ },
+ {
+  "idx": 1172,
+  "key": "finale.W.deliver.2.desc.1.c",
+  "en": "The last one. You look into the fire and think of the last place of worship."
+ },
+ {
+  "idx": 106,
+  "key": "finale.W.deliver.2.desc.2",
+  "en": "Once, they celebrated the harvest here. Offerings of herbs, fruit and grain were made here. People adorned themselves with wreaths and danced around fires. You must remind the sleeping one of those rituals."
+ },
+ {
+  "idx": 107,
+  "key": "finale.W.deliver.2.desc.3",
+  "en": "Once, there was a shrine high on the cliff. Here they gave thanks to the river for its gifts of food, water and protection. Dancers danced on the edge, proving their prowess… Fires were built on the rocky shore, and sacrifices of a darker kind were made. A gust of wind shakes you out of your contemplation, and you're there! The river flows below you."
+ },
+ {
+  "idx": 108,
+  "key": "finale.W.deliver.2.desc.4",
+  "en": "Long before Sceau got its name, warriors competed in contests of strength where the Widow's house now stands. Praise was sung by the spectators as the strongest performed feats of might, and priests blessed their weapons. You blink in disbelief, finding a simple altar, a stone slab, right before you. Is it real?"
+ },
+ {
+  "idx": 109,
+  "key": "finale.W.deliver.2.desc.5",
+  "en": "Your fire grows brighter… No, wait - it's another light! Did you really expect no resistance from the new faith? Bells ring, crying out for help. And they are answered. Before you, a luminous being stands, roaring with holy rage."
+ },
+ {
+  "idx": 110,
+  "key": "finale.W.deliver.2.desc.6",
+  "en": "You're blinded. A messenger of heaven is trying to stop your ceremony. You can't resist it alone. Are you really alone?"
+ },
+ {
+  "idx": 112,
+  "key": "finale.W.deliver.2.desc.7",
+  "en": "You regain your senses, and the angel is gone. Your fire has almost burned out. The heartbeat is louder. Faster. Deep whispers urge you to finish this. To complete the awakening."
+ },
+ {
+  "idx": 1463,
+  "key": "finale.W.kill.2.4.event",
+  "en": "\"This is not your domain!\" roars the voice that is one with the earth's rumble. \"And this one is not yours to judge!\" The light fades. You regain your senses, and as you do, a silhouette of a man crowned with antlers looms before you. You've been given a chance!"
+ },
+ {
+  "idx": 748,
+  "key": "finale.confirm",
+  "en": "There is no stopping now."
+ },
+ {
+  "idx": 158,
+  "key": "finale.confirm.cancel",
+  "en": "Not yet…"
+ },
+ {
+  "idx": 1553,
+  "key": "finale.confirm.ok",
+  "en": "It is time."
+ },
+ {
+  "idx": 33,
+  "key": "finale.end.N.lose",
+  "en": "A group that refused to abandon their Christian ways left as soon as the bridge was rebuilt, led by their so-called saint, now wracked with the guilt of failure. It is said that their reverence of a lowly nun didn't sit well with church officials. Their final fate is unknown."
+ },
+ {
+  "idx": 1601,
+  "key": "finale.end.N.win",
+  "en": "The town of Sceau has been transformed. The rat menace has ended, of course, burned away by divine light, but that is not all. Gone are the harvest rites and relics of old. Bells ring over the valley, bringing the faithful to holy mass. Thanks are given for Sceau's continued survival, for bountiful harvests… for the truth, that only through God can lasting prosperity be achieved. A church, its towers taller than any other in the land, looms over the town. Its altar was built with newly consecrated stones from the pagan shrines and circles. Above the altar, a newly built stained-glass window shows everyone the scene where a once simple Nun convenes with angels and casts down devils. Most have submitted to this new order, happy to live a life of peace, work and prayer. Not all, of course, wanted to submit."
+ }
+]

@@ -1,0 +1,217 @@
+[
+ {
+  "idx": 1690,
+  "key": "finale.W.Kill.2.2.corewin",
+  "en": "The earth shakes. Somewhere in the distance, a bell tolls. In the woods, something is roaring loud enough for the entire valley to hear. Rats run in panic, those closest to the river jumping to their death."
+ },
+ {
+  "idx": 1487,
+  "key": "finale.W.Kill.2.2.fire",
+  "en": "You relight the fires, and they burn beyond what could be expected."
+ },
+ {
+  "idx": 19,
+  "key": "finale.W.Kill.2.2.int",
+  "en": "You write the symbols of power in the sand. When did you learn them? No matter. They come to you as you write."
+ },
+ {
+  "idx": 162,
+  "key": "finale.W.Kill.2.2.intfail",
+  "en": "It's too late! The circle is broken, and the rats pour through!"
+ },
+ {
+  "idx": 1382,
+  "key": "finale.W.Kill.2.2.ratsfail",
+  "en": "You try to write the words of power to shield yourself from the attack, but you're too late. Rats spill into the circle."
+ },
+ {
+  "idx": 92,
+  "key": "finale.W.Kill.2.2.ratswin",
+  "en": "You write the symbols of power, not for the ritual, but for your protection. The rats attack, but as soon as they cross the circle, their hellish forms burn. Soon they are gone. A greater power guards you now."
+ },
+ {
+  "idx": 6,
+  "key": "finale.W.Kill.2.3.corefail",
+  "en": "You're uncertain how much time has passed, but it feels like the untamed energy is splitting your head. You notice the glyphs surrounding you, drinking the spilled blood, empowering the ritual further."
+ },
+ {
+  "idx": 1375,
+  "key": "finale.W.Kill.2.3.intfail",
+  "en": "In this sacred place your words carry power, but your enemies are so many…"
+ },
+ {
+  "idx": 2052,
+  "key": "finale.W.Kill.2.3.strfail",
+  "en": "Their dark blood soaks the earth. So does yours."
+ },
+ {
+  "idx": 1384,
+  "key": "finale.W.Kill.2.3.winend",
+  "en": "Their blood soaks the earth, spilling onto the symbols of power. Feeding them further."
+ },
+ {
+  "idx": 1452,
+  "key": "finale.W.Kill.2.3.winint",
+  "en": "Not now, when divine power flows from your voice."
+ },
+ {
+  "idx": 1454,
+  "key": "finale.W.Kill.2.3.winopen",
+  "en": "Devilish or not, they are no match for you."
+ },
+ {
+  "idx": 1510,
+  "key": "finale.W.Kill.2.3.winstr",
+  "en": "Not now, when divine power flows through your body and blade."
+ },
+ {
+  "idx": 1458,
+  "key": "finale.W.Kill.2.4.corewin",
+  "en": "An angel? A manifestation of faith? You don't care."
+ },
+ {
+  "idx": 1978,
+  "key": "finale.W.Kill.2.4.intfail",
+  "en": "The being roars at you, a flaming sword suddenly in its hand. The radiance is overwhelming, and your sight momentarily fails you. The ear-splitting rumble of divine power waiting to be unleashed drowns out all other sounds."
+ },
+ {
+  "idx": 2090,
+  "key": "finale.W.Kill.2.4.intwin",
+  "en": "You speak with a voice that is not your own. It is the voice of trees, rocks and beasts. And the angelic light fades to nothing as you speak, channeling a power much greater than a mere godly servant could possess."
+ },
+ {
+  "idx": 1383,
+  "key": "finale.W.Kill.2.4.itemwin",
+  "en": "The talisman burns within your hand as the angelic light fades, the awakening power channeled through the simple symbol overpowering the being. In a short while, its scream fades."
+ },
+ {
+  "idx": 766,
+  "key": "finale.W.Kill.2.4.strfail",
+  "en": "Even with ancient power coursing through you, you're no match for it. You block its blow, but its force brings you to your knees. The brightness is overwhelming."
+ },
+ {
+  "idx": 1281,
+  "key": "finale.W.Kill.2.4.strwin",
+  "en": "No mortal could have matched it, but now a power that even Heaven must respect flows through you. You fight it atop the cliff, or rather, something fights it through you. You don't remember much, but as you regain your senses, it's gone."
+ },
+ {
+  "idx": 1509,
+  "key": "finale.W.Kill.2.5.cliff",
+  "en": "Where you are standing. Just under your feet. Yes, there is power there! Something vast reaches out to you. Your sacrifices have been accepted. It has drunk of the blood you offered. It yearns to awaken."
+ },
+ {
+  "idx": 1545,
+  "key": "finale.W.Kill.2.5.orchard",
+  "en": "A sacred site in the orchard, where harvest celebrations were performed for generations. You meditate on it, but nothing happens, at first… and then something reaches out to you, but not from there. It's distant! You need more blood to sacrifice!"
+ },
+ {
+  "idx": 1147,
+  "key": "finale.W.Kill.2.5.town",
+  "en": "Where there's now a town, a holy shrine once stood. You meditate on it, but nothing happens, at first… and then something reaches out to you, but not from there. It's distant! You need more blood to sacrifice!"
+ },
+ {
+  "idx": 1460,
+  "key": "finale.W.Kill.2.6.bloodfail",
+  "en": "Was your last effort not enough? You cry out in despair, begging for guidance in this final moment. But as your tears fall onto the hungry earth… you feel the presence."
+ },
+ {
+  "idx": 764,
+  "key": "finale.W.Kill.2.6.bloodwin",
+  "en": "The deed comes easily to you, and the blood flows freely. You feel no pain, only joy from the ancient power that surrounds you."
+ },
+ {
+  "idx": 1496,
+  "key": "finale.W.Kill.2.6.moreblood",
+  "en": "You've done this before. Blood flows again, and you are so very weak now. But it's done."
+ },
+ {
+  "idx": 1944,
+  "key": "finale.W.Kill.2.6.scanwin",
+  "en": "You place the weapon in the center of the circle. The metal is worn and well-used, and still stained with blood. Around it… are those worms? No! Tiny roots squirm where it lies, sprouting new green shoots, which in turn give birth to blood-red flowers."
+ },
+ {
+  "idx": 1244,
+  "key": "finale.W.Kill.2.desc.1",
+  "en": "As your grandfather taught you, you carve the symbols into the earth around you. You start the ceremonial fire. The heartbeat returns, drumming in your head, making it difficult to concentrate. There are voices in the wind now. They plead for release."
+ },
+ {
+  "idx": 1245,
+  "key": "finale.W.Kill.2.desc.2",
+  "en": "Amidst the chaos, you notice rats gathering around your circle, seemingly unable to enter. Their eyes burn like coals. The wind is howling, and your flames flicker and fade - don't let them die!"
+ },
+ {
+  "idx": 1246,
+  "key": "finale.W.Kill.2.desc.3",
+  "en": "As your flames weaken, you feel your progress slowing! And you're surrounded by rats… or rat-like creatures. Their fur is black, but their eyes burn like coals. The swarm descends upon you!"
+ },
+ {
+  "idx": 1247,
+  "key": "finale.W.Kill.2.desc.4",
+  "en": "The trees flail their branches in spurts of uncontrollable growth. The devils scream in pain and run, seeking shelter. There is none. In the distance, you hear their shrieks as thorns rip the hellish beasts apart. But something still stands blocking the Awakening. The bells of the convent ring, calling for help, and as they do, a luminous being stands before you, seething with holy rage."
+ },
+ {
+  "idx": 1248,
+  "key": "finale.W.Kill.2.desc.5",
+  "en": "Despite the howling winds, despite the earth shaking, you feel in control. Now is the time to call him forth in his place of rest. Reach out toward him! Where is his place of rest?"
+ },
+ {
+  "idx": 1249,
+  "key": "finale.W.Kill.2.desc.6",
+  "en": "You must have done something wrong! As the ritual progresses, a sudden gust of wind knocks you to your knees. The earth shifts, and your glyphs starts to crumble… What else needs to be done?"
+ },
+ {
+  "idx": 1372,
+  "key": "finale.W.Kill.2.epilogue.1",
+  "en": "You speak the name a final time.\nThe rumbling ends. All is silent. No rats. No devils. No church bell.\nNo angel."
+ },
+ {
+  "idx": 1373,
+  "key": "finale.W.Kill.2.epilogue.2",
+  "en": "You witness beauty. In the early day of autumn, it seems like summer has briefly returned. The fields are golden again, as if not yet harvested. Around the old standing stones and shrines, flowers bloom, alive with the buzzing of bees. The crowd gathered at the cursed feast, free of their spell, looks around in confused joy. With a wide smile, you march toward the town, already thinking how to begin the story.\nIn the distance, at the edge of the woods, you think you see a tall figure. You're almost certain it gives you a nod of gratitude before disappearing."
+ },
+ {
+  "idx": 647,
+  "key": "finale.W.deliver.2.2.core",
+  "en": "Ghostly figures and ethereal lights dance around immaterial fires. The heartbeat quickens, empowered even by this echo of worship."
+ },
+ {
+  "idx": 1326,
+  "key": "finale.W.deliver.2.2.dexwin",
+  "en": "You gather the fruits scattered on the ground and offer them as a sacrifice."
+ },
+ {
+  "idx": 636,
+  "key": "finale.W.deliver.2.2.fail",
+  "en": "Has your memory failed you? Or did you do something wrong? Something's happening, but so slowly that it's almost imperceptible. In the orchard, ghostly lights cast shadows, reminiscent of the dancers of old. Slowly, the heartbeat grows stronger."
+ },
+ {
+  "idx": 1462,
+  "key": "finale.W.deliver.2.2.intwin",
+  "en": "You barely know the meaning of the words you sing, but nonetheless the song flows. In the orchard, something stirs."
+ },
+ {
+  "idx": 1328,
+  "key": "finale.W.deliver.2.2.itemwin",
+  "en": "Your offering burns. Aromatic smoke traces strange shapes against the sky. In the orchard, something stirs."
+ },
+ {
+  "idx": 14,
+  "key": "finale.W.deliver.2.3.core",
+  "en": "It's growing louder. It still rings loud as you find yourself back by your fire."
+ },
+ {
+  "idx": 1465,
+  "key": "finale.W.deliver.2.3.dexwin",
+  "en": "Somehow, you know the steps. Somehow, you hear cheers from an invisible crowd of bystanders. The cheers turn into a thunderous sound like… a heartbeat?"
+ },
+ {
+  "idx": 11,
+  "key": "finale.W.deliver.2.3.fail",
+  "en": "Below you, the water looks almost inviting… and you slip! As you fall, voices above cheer for your sacrifice. The river's embrace is cold. You regain your senses, staring into your fire. The heartbeat grows stronger."
+ },
+ {
+  "idx": 1966,
+  "key": "finale.W.deliver.2.3.itemwin",
+  "en": "You toss the unfortunate sacrifice off the cliff. Life lost for life given. There's a heartbeat."
+ }
+]

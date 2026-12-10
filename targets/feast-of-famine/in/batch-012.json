@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 1732,
+  "key": "Dialog.Text_139",
+  "en": "Confront it!"
+ },
+ {
+  "idx": 1728,
+  "key": "Dialog.Text_140",
+  "en": "Throw a Ritual artifact in the river."
+ },
+ {
+  "idx": 1730,
+  "key": "Dialog.Text_141",
+  "en": "Trade."
+ },
+ {
+  "idx": 1731,
+  "key": "Dialog.Text_143",
+  "en": "Ask the Merchant about an item."
+ },
+ {
+  "idx": 1733,
+  "key": "Dialog.Text_144",
+  "en": "Help him collect the goods."
+ },
+ {
+  "idx": 1735,
+  "key": "Dialog.Text_145",
+  "en": "Distract the devil!"
+ },
+ {
+  "idx": 1739,
+  "key": "Dialog.Text_146",
+  "en": "Make him move!"
+ },
+ {
+  "idx": 1741,
+  "key": "Dialog.Text_147",
+  "en": "Encourage him!"
+ },
+ {
+  "idx": 1742,
+  "key": "Dialog.Text_148",
+  "en": "Ask her what's wrong."
+ },
+ {
+  "idx": 1745,
+  "key": "Dialog.Text_149",
+  "en": "Give her tools to fix the fence."
+ },
+ {
+  "idx": 1734,
+  "key": "Dialog.Text_150",
+  "en": "Ask the Orphan about an item."
+ },
+ {
+  "idx": 1737,
+  "key": "Dialog.Text_151",
+  "en": "Break into the shrine."
+ },
+ {
+  "idx": 1744,
+  "key": "Dialog.Text_153",
+  "en": "Investigate the shrine."
+ },
+ {
+  "idx": 1746,
+  "key": "Dialog.Text_154",
+  "en": "Purify a ritual artifact in the shrine."
+ },
+ {
+  "idx": 1749,
+  "key": "Dialog.Text_155",
+  "en": "Follow the Warden to the nest."
+ },
+ {
+  "idx": 1754,
+  "key": "Dialog.Text_162",
+  "en": "Ask the Storyteller about your destiny."
+ },
+ {
+  "idx": 1755,
+  "key": "Dialog.Text_163",
+  "en": "Ask the Witch about your destiny."
+ },
+ {
+  "idx": 1759,
+  "key": "Dialog.Text_164",
+  "en": "Ask the Warden about your destiny."
+ },
+ {
+  "idx": 1762,
+  "key": "Dialog.Text_165",
+  "en": "Ask the Innkeeper about your destiny."
+ },
+ {
+  "idx": 1769,
+  "key": "Dialog.Text_166",
+  "en": "Ask the Bishop for advice."
+ },
+ {
+  "idx": 1773,
+  "key": "Dialog.Text_168",
+  "en": "Ask the Orphan about your destiny."
+ },
+ {
+  "idx": 1778,
+  "key": "Dialog.Text_169",
+  "en": "Take the sheep by force."
+ },
+ {
+  "idx": 1764,
+  "key": "Dialog.Text_170",
+  "en": "Leave."
+ },
+ {
+  "idx": 1766,
+  "key": "Dialog.Text_171",
+  "en": "Ask about the thief."
+ },
+ {
+  "idx": 1771,
+  "key": "Dialog.Text_172",
+  "en": "Toss a coin into the water."
+ },
+ {
+  "idx": 1774,
+  "key": "Dialog.Text_173",
+  "en": "Accept her offer in exchange for a [[i:coin]]."
+ },
+ {
+  "idx": 1780,
+  "key": "Dialog.Text_175",
+  "en": "Think of the shrine where the fruit trees grow."
+ },
+ {
+  "idx": 1785,
+  "key": "Dialog.Text_176",
+  "en": "Think of the shrine on the top of the cliff."
+ },
+ {
+  "idx": 1788,
+  "key": "Dialog.Text_177",
+  "en": "Think of the shrine where the town now stands."
+ },
+ {
+  "idx": 1790,
+  "key": "Dialog.Text_178",
+  "en": "Celebrate!"
+ },
+ {
+  "idx": 1791,
+  "key": "Dialog.Text_179",
+  "en": "Complete the sacrifice!"
+ },
+ {
+  "idx": 1782,
+  "key": "Dialog.Text_180",
+  "en": "Begin the ritual of Awakening!"
+ },
+ {
+  "idx": 1783,
+  "key": "Dialog.Text_181",
+  "en": "Dance on the edge."
+ },
+ {
+  "idx": 1786,
+  "key": "Dialog.Text_182",
+  "en": "Give praise!"
+ },
+ {
+  "idx": 1789,
+  "key": "Dialog.Text_183",
+  "en": "Banish it!"
+ },
+ {
+  "idx": 1793,
+  "key": "Dialog.Text_185",
+  "en": "Call for help!"
+ },
+ {
+  "idx": 1795,
+  "key": "Dialog.Text_186",
+  "en": "Restore the fire."
+ },
+ {
+  "idx": 1800,
+  "key": "Dialog.Text_188",
+  "en": "Choose the offering."
+ },
+ {
+  "idx": 1805,
+  "key": "Dialog.Text_195",
+  "en": "Renew the flames!"
+ },
+ {
+  "idx": 1808,
+  "key": "Dialog.Text_196",
+  "en": "Fight them off!"
+ },
+ {
+  "idx": 1818,
+  "key": "Dialog.Text_199",
+  "en": "Draw your own blood."
+ },
+ {
+  "idx": 1736,
+  "key": "Dialog.Text_200",
+  "en": "The cliff."
+ },
+ {
+  "idx": 1738,
+  "key": "Dialog.Text_201",
+  "en": "The orchard."
+ },
+ {
+  "idx": 1740,
+  "key": "Dialog.Text_202",
+  "en": "The town."
+ },
+ {
+  "idx": 1743,
+  "key": "Dialog.Text_203",
+  "en": "Gather the faithful!"
+ },
+ {
+  "idx": 1747,
+  "key": "Dialog.Text_205",
+  "en": "Choose the Healer; may he serve as an example."
+ },
+ {
+  "idx": 1750,
+  "key": "Dialog.Text_206",
+  "en": "Choose the Gardener; she has served the faith."
+ },
+ {
+  "idx": 1753,
+  "key": "Dialog.Text_207",
+  "en": "Choose the Farmer; he is vocal about his devotion."
+ },
+ {
+  "idx": 1757,
+  "key": "Dialog.Text_208",
+  "en": "Choose the Carpenter, an honest man."
+ },
+ {
+  "idx": 1760,
+  "key": "Dialog.Text_209",
+  "en": "Choose the Merchant; his misfortune turned him toward faith."
+ },
+ {
+  "idx": 1748,
+  "key": "Dialog.Text_210",
+  "en": "Choose the Orphan; let the downtrodden lead."
+ },
+ {
+  "idx": 1751,
+  "key": "Dialog.Text_211",
+  "en": "Choose the Blacksmith; people respect him."
+ },
+ {
+  "idx": 1752,
+  "key": "Dialog.Text_212",
+  "en": "Choose the Healer; he consorted with the Witch."
+ },
+ {
+  "idx": 1756,
+  "key": "Dialog.Text_213",
+  "en": "Choose the Farmer; he says he's ready to repent."
+ },
+ {
+  "idx": 1758,
+  "key": "Dialog.Text_214",
+  "en": "Choose the Gardener; she wavered in her faith."
+ },
+ {
+  "idx": 1761,
+  "key": "Dialog.Text_215",
+  "en": "Choose the Carpenter; he let his debts go unpaid."
+ },
+ {
+  "idx": 1765,
+  "key": "Dialog.Text_216",
+  "en": "Choose the Merchant; he profited in this hard time."
+ },
+ {
+  "idx": 1770,
+  "key": "Dialog.Text_217",
+  "en": "Choose the Orphan; she regrets her theft."
+ },
+ {
+  "idx": 1775,
+  "key": "Dialog.Text_218",
+  "en": "Choose the Blacksmith; misfortune made him doubtful."
+ },
+ {
+  "idx": 1779,
+  "key": "Dialog.Text_219",
+  "en": "Choose the Healer; there are many ways to protect."
+ },
+ {
+  "idx": 1763,
+  "key": "Dialog.Text_220",
+  "en": "Choose the Gardener; this calls for a servant of the church."
+ },
+ {
+  "idx": 1768,
+  "key": "Dialog.Text_221",
+  "en": "Choose the Farmer; he declares his bravery."
+ },
+ {
+  "idx": 1772,
+  "key": "Dialog.Text_222",
+  "en": "Choose the Carpenter; he knows physical work."
+ },
+ {
+  "idx": 1776,
+  "key": "Dialog.Text_223",
+  "en": "Choose the Merchant; he survived a time of desperation."
+ },
+ {
+  "idx": 1777,
+  "key": "Dialog.Text_224",
+  "en": "Choose the Orphan; she has nothing to lose."
+ },
+ {
+  "idx": 1781,
+  "key": "Dialog.Text_225",
+  "en": "Choose the Blacksmith, a man of great strength."
+ },
+ {
+  "idx": 1784,
+  "key": "Dialog.Text_231",
+  "en": "Save their souls!"
+ },
+ {
+  "idx": 1787,
+  "key": "Dialog.Text_232",
+  "en": "In the name of the lost, save their souls!"
+ },
+ {
+  "idx": 1794,
+  "key": "Dialog.Text_235",
+  "en": "Use their fear!"
+ },
+ {
+  "idx": 1796,
+  "key": "Dialog.Text_236",
+  "en": "Begin the purification ceremony!"
+ },
+ {
+  "idx": 1801,
+  "key": "Dialog.Text_239",
+  "en": "…the lone tree."
+ },
+ {
+  "idx": 1792,
+  "key": "Dialog.Text_240",
+  "en": "…the blooming grove."
+ },
+ {
+  "idx": 1797,
+  "key": "Dialog.Text_241",
+  "en": "…the stone on the fields."
+ },
+ {
+  "idx": 1798,
+  "key": "Dialog.Text_242",
+  "en": "…the mystic pond."
+ },
+ {
+  "idx": 1799,
+  "key": "Dialog.Text_243",
+  "en": "…the stone circle by the river."
+ },
+ {
+  "idx": 1802,
+  "key": "Dialog.Text_244",
+  "en": "…the land under the light of God. It's time to end this!"
+ },
+ {
+  "idx": 1803,
+  "key": "Dialog.Text_250",
+  "en": "Prove there's devotion in this land!"
+ },
+ {
+  "idx": 1830,
+  "key": "Dialog.Text_256",
+  "en": "Take holy water from the bowl."
+ },
+ {
+  "idx": 1837,
+  "key": "Dialog.Text_258",
+  "en": "Gather your followers!"
+ },
+ {
+  "idx": 1839,
+  "key": "Dialog.Text_259",
+  "en": "Go for the kill!"
+ }
+]

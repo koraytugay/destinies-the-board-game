@@ -1,0 +1,377 @@
+[
+ {
+  "idx": 1039,
+  "key": "Action.DisplayText.Text_634",
+  "en": "\"Here!\" He leads you down to the river. The nest is stirring with activity. You glimpse a devilish creature within. Animalistic and rat-like… but its horns and burning eyes clearly reveal its true nature. As you ponder your next move, the Warden wishes you good luck and returns to his post."
+ },
+ {
+  "idx": 1065,
+  "key": "Action.DisplayText.Text_657",
+  "en": "Visiting both the Healer and the Witch should help you progress. You'll find them in the western part of the valley."
+ },
+ {
+  "idx": 1069,
+  "key": "Action.DisplayText.Text_658",
+  "en": "The convent garden could really use something to help with the rats."
+ },
+ {
+  "idx": 1072,
+  "key": "Action.DisplayText.Text_659",
+  "en": "A Farmer near the eastern fields has lost some of his animals."
+ },
+ {
+  "idx": 1061,
+  "key": "Action.DisplayText.Text_660",
+  "en": "The Carpenter living in the southern part of the town could help you, if you help solve his debt problem."
+ },
+ {
+  "idx": 1064,
+  "key": "Action.DisplayText.Text_661",
+  "en": "A traveling Merchant has a camp south of the town. He has lost everything and will surely join you if you help him."
+ },
+ {
+  "idx": 1066,
+  "key": "Action.DisplayText.Text_662",
+  "en": "The Orphan Girl at the outskirts is desperate. She will surely join you if you help her."
+ },
+ {
+  "idx": 1068,
+  "key": "Action.DisplayText.Text_663",
+  "en": "\"It is high time to stop searching for more. You already have all that you need.\""
+ },
+ {
+  "idx": 1071,
+  "key": "Action.DisplayText.Text_664",
+  "en": "\"Unless you have some Ritual items with you, you might want to choose the other path. There are no stories about other Ritual items.\""
+ },
+ {
+  "idx": 1075,
+  "key": "Action.DisplayText.Text_665",
+  "en": "\"The pond in the Wildwood in the northwestern part of the valley is the place to go.\""
+ },
+ {
+  "idx": 1079,
+  "key": "Action.DisplayText.Text_666",
+  "en": "\"Go to the blooming grove, in the northeastern part of the valley.\""
+ },
+ {
+  "idx": 1083,
+  "key": "Action.DisplayText.Text_667",
+  "en": "\"The western field is haunted! Follow the ghost - it will lead you to what you need.\""
+ },
+ {
+  "idx": 1085,
+  "key": "Action.DisplayText.Text_668",
+  "en": "\"The lone tree by the eastern fields used to be worshiped in old times. Maybe something is still there.\""
+ },
+ {
+  "idx": 1087,
+  "key": "Action.DisplayText.Text_669",
+  "en": "\"They say the stone circle in the southwestern part of the land should have what you need.\""
+ },
+ {
+  "idx": 1082,
+  "key": "Action.DisplayText.Text_672",
+  "en": "I have nothing to say about [[last-scanned:item]]."
+ },
+ {
+  "idx": 1084,
+  "key": "Action.DisplayText.Text_673",
+  "en": "\"The Road Warden likes his drink. Oh, and the traveling Merchant… I wonder where he is now.\""
+ },
+ {
+  "idx": 1089,
+  "key": "Action.DisplayText.Text_675",
+  "en": "You've destroyed enough. Take care of your quest!"
+ },
+ {
+  "idx": 1091,
+  "key": "Action.DisplayText.Text_676",
+  "en": "If you want to destroy a Ritual item, it is best to do it publicly, like at the Feast. That will set an example!"
+ },
+ {
+  "idx": 1094,
+  "key": "Action.DisplayText.Text_677",
+  "en": "It is said that whatever you drown by the mill never rises back to the surface. If you want to get rid of something, that's a place to go."
+ },
+ {
+  "idx": 1095,
+  "key": "Action.DisplayText.Text_678",
+  "en": "There are no more Ritual objects left!"
+ },
+ {
+  "idx": 1097,
+  "key": "Action.DisplayText.Text_679",
+  "en": "The chapel in the convent is the holiest place around here. It will surely help you."
+ },
+ {
+  "idx": 1090,
+  "key": "Action.DisplayText.Text_680",
+  "en": "There's a chapel in the old palace to the east, if you're looking for one!"
+ },
+ {
+  "idx": 1092,
+  "key": "Action.DisplayText.Text_681",
+  "en": "The Shrine by the river in the southern part of the town is another holy place you could use."
+ },
+ {
+  "idx": 1093,
+  "key": "Action.DisplayText.Text_682",
+  "en": "There are no more Ritual items left!"
+ },
+ {
+  "idx": 1096,
+  "key": "Action.DisplayText.Text_683",
+  "en": "The Old Widow maintains a small pagan shrine for tradition's sake."
+ },
+ {
+  "idx": 1098,
+  "key": "Action.DisplayText.Text_684",
+  "en": "In the west, a pagan temple once stood where the Healer lives. There's still a small shrine there."
+ },
+ {
+  "idx": 1100,
+  "key": "Action.DisplayText.Text_685",
+  "en": "There's an old pagan shrine by the orchard!"
+ },
+ {
+  "idx": 1103,
+  "key": "Action.DisplayText.Text_686",
+  "en": "\"…Food is getting scarce, so hold on to it… Why am I so hungry…?\""
+ },
+ {
+  "idx": 1104,
+  "key": "Action.DisplayText.Text_687",
+  "en": "\"Good for chopping wood… or in a fight, too, if you're desperate.\""
+ },
+ {
+  "idx": 1106,
+  "key": "Action.DisplayText.Text_688",
+  "en": "\"There are some who can make poison from those!\""
+ },
+ {
+  "idx": 1108,
+  "key": "Action.DisplayText.Text_689",
+  "en": "\"It is said that spirits and demons can't bear the touch of holy water!\""
+ },
+ {
+  "idx": 1101,
+  "key": "Action.DisplayText.Text_690",
+  "en": "\"A virtuous person wouldn't use this.\""
+ },
+ {
+  "idx": 1102,
+  "key": "Action.DisplayText.Text_691",
+  "en": "\"The Blacksmith's son has fallen ill. Maybe this can help him?\""
+ },
+ {
+  "idx": 1105,
+  "key": "Action.DisplayText.Text_692",
+  "en": "\"Poisonous fumes are the best way to kill rats!\""
+ },
+ {
+  "idx": 1107,
+  "key": "Action.DisplayText.Text_693",
+  "en": "\"This is useful for repairs or climbing.\""
+ },
+ {
+  "idx": 1110,
+  "key": "Action.DisplayText.Text_694",
+  "en": "\"Many distressed souls find solace in prayer.\""
+ },
+ {
+  "idx": 1111,
+  "key": "Action.DisplayText.Text_695",
+  "en": "\"This should help you in any fight!\""
+ },
+ {
+  "idx": 1112,
+  "key": "Action.DisplayText.Text_696",
+  "en": "\"Priests might say otherwise, but these really work! They keep away evil spirits!\""
+ },
+ {
+  "idx": 1115,
+  "key": "Action.DisplayText.Text_697",
+  "en": "\"Be careful what you do with open fire. It's a weapon that's hard to control!\""
+ },
+ {
+  "idx": 1116,
+  "key": "Action.DisplayText.Text_698",
+  "en": "\"This trap is good for catching rats, and larger beasts, too!\""
+ },
+ {
+  "idx": 1118,
+  "key": "Action.DisplayText.Text_699",
+  "en": "\"This will protect you in any fight.\""
+ },
+ {
+  "idx": 1047,
+  "key": "Action.DisplayText.Text_700",
+  "en": "\"Use this to banish devils and dark spirits!\""
+ },
+ {
+  "idx": 1049,
+  "key": "Action.DisplayText.Text_701",
+  "en": "\"You killed a devil? Surely other beasts will fear such a trophy!\""
+ },
+ {
+  "idx": 1051,
+  "key": "Action.DisplayText.Text_702",
+  "en": "\"The Farmer near the eastern fields has been looking for a new sheepdog!\""
+ },
+ {
+  "idx": 1054,
+  "key": "Action.DisplayText.Text_703",
+  "en": "\"No enemy will withstand a blow from such a weapon.\""
+ },
+ {
+  "idx": 1056,
+  "key": "Action.DisplayText.Text_704",
+  "en": "\"Whenever you need fire, this will do nicely!\""
+ },
+ {
+  "idx": 1060,
+  "key": "Action.DisplayText.Text_705",
+  "en": "\"Music has calming effects. I heard the Warden living to the west is particularly fond of it.\""
+ },
+ {
+  "idx": 1062,
+  "key": "Action.DisplayText.Text_706",
+  "en": "\"Take it to the Farmer who lives by the eastern fields! It's his prize-winning sheep!\""
+ },
+ {
+  "idx": 1067,
+  "key": "Action.DisplayText.Text_707",
+  "en": "\"You taunt me with what could help my son, and then you refuse to give it? You are a bad person!\""
+ },
+ {
+  "idx": 1070,
+  "key": "Action.DisplayText.Text_708",
+  "en": "You don't play very well, but the soothing sounds cheer him up. It looks like he needed it. \"Thank you, friend,\" he says. \"Let me share a story with you.\""
+ },
+ {
+  "idx": 1073,
+  "key": "Action.DisplayText.Text_709",
+  "en": "You lay the trap at the nest's entrance. In the next few hours, you reset it many, many times, but your bloody work is successful. This house is clean now.\n\n[[s:lose.last-scanned]]\n[[s:gain.coin.2]]"
+ },
+ {
+  "idx": 1059,
+  "key": "Action.DisplayText.Text_710",
+  "en": "Is nothing sacred? A voracious swarm of rats floods the chapel. The Bishop tries to fend off the rodents, but they are unaffected by the holy powers of his pastoral staff. Barely human screams abruptly change to the soft sounds of flesh being devoured."
+ },
+ {
+  "idx": 1076,
+  "key": "Action.DisplayText.Text_720",
+  "en": "\"Why do you even ask? Just give it to me!\""
+ },
+ {
+  "idx": 1080,
+  "key": "Action.DisplayText.Text_721",
+  "en": "\"Why waste my time, then?\""
+ },
+ {
+  "idx": 1113,
+  "key": "Action.DisplayText.Text_751",
+  "en": "You try to lead it away from the cart, but you might have succeeded too much. The rats overtake you, and only with the Merchant's help do you manage to shake them off as the devil giggles in triumph. \"Oh, I knew that was a mistake! All is lost!\" despairs the Merchant.\n\n[[s:gain.exp.1]]\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1117,
+  "key": "Action.DisplayText.Text_753",
+  "en": "Ominous lights dance in the empty windows as strange laughter resounds over the grounds. Something has changed in the ruins."
+ },
+ {
+  "idx": 1119,
+  "key": "Action.DisplayText.Text_754",
+  "en": "You have destroyed all the ritual items you needed to! Head to the chapel!"
+ },
+ {
+  "idx": 1121,
+  "key": "Action.DisplayText.Text_755",
+  "en": "You have empowered all the shrines you needed to. Head to the watchtower!"
+ },
+ {
+  "idx": 1128,
+  "key": "Action.DisplayText.Text_756",
+  "en": "You have recruited all the followers you needed to. Head to the old palace!"
+ },
+ {
+  "idx": 1130,
+  "key": "Action.DisplayText.Text_757",
+  "en": "You have recruited enough followers! Head to the chapel!"
+ },
+ {
+  "idx": 1136,
+  "key": "Action.DisplayText.Text_758",
+  "en": "There are no more people willing to join you!"
+ },
+ {
+  "idx": 1141,
+  "key": "Action.DisplayText.Text_759",
+  "en": "You have sacrificed enough enemies! Head to the watchtower!"
+ },
+ {
+  "idx": 1123,
+  "key": "Action.DisplayText.Text_760",
+  "en": "You have killed enough enemies! Head to the old estate!"
+ },
+ {
+  "idx": 1133,
+  "key": "Action.DisplayText.Text_762",
+  "en": "A devil led a swarm of rats into the convent's bell tower!"
+ },
+ {
+  "idx": 1134,
+  "key": "Action.DisplayText.Text_763",
+  "en": "There's a huge rat swarm in the orchards! Something dark is leading it!"
+ },
+ {
+  "idx": 1143,
+  "key": "Action.DisplayText.Text_765",
+  "en": "The Merchant's cart has been overrun on the road through the eastern fields!"
+ },
+ {
+  "idx": 1154,
+  "key": "Action.DisplayText.Text_767",
+  "en": "Something has made its nest under the bridge southwest of the valley!"
+ },
+ {
+  "idx": 1156,
+  "key": "Action.DisplayText.Text_768",
+  "en": "Strange music can be heard near the water wheel down south!"
+ },
+ {
+  "idx": 1146,
+  "key": "Action.DisplayText.Text_770",
+  "en": "There are no more enemies to send to death!"
+ },
+ {
+  "idx": 1148,
+  "key": "Action.DisplayText.Text_771",
+  "en": "She is small, weak and unarmed, but fights back with strength that can only come from desperation. She scratches, bites and screams until you are forced to retreat, with wounds on both your body and your dignity. You leave her there, as she sobs, clutching the terrified animal.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1153,
+  "key": "Action.DisplayText.Text_772",
+  "en": "She is small, weak and unarmed. She tries to fight, but you shove her away. You take the sheep with you and leave the Girl there, crying. Her curses follow you for longer than you'd imagine.\n\n[[s:gain.sheep]]"
+ },
+ {
+  "idx": 1158,
+  "key": "Action.DisplayText.Text_773",
+  "en": "She does not wish to talk to you. Nor to see you ever again. Coming back was a mistake."
+ },
+ {
+  "idx": 1159,
+  "key": "Action.DisplayText.Text_774",
+  "en": "\"Theft can't be tolerated! It's that Orphan from the outskirts, south of here. She's good for nothing, just like her parents were! And now she thinks she can freely steal from me, just because, what, food is in short supply? I hope those rats eat her!\"\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 1165,
+  "key": "Action.DisplayText.Text_784",
+  "en": "Some say water spirits live here. Some say it's a resting place for the soul of a man who tragically drowned. They toss coins here, for luck and guidance. You're not sure whether you believe this, but as your coin disappears in the murky depths, you take some time to collect your thoughts.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1167,
+  "key": "Action.DisplayText.Text_785",
+  "en": "The Orphan Girl leaves the camp, waiting until you need her help."
+ }
+]

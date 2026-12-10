@@ -1,0 +1,192 @@
+[
+ {
+  "idx": 85,
+  "key": "finale.S.Recruit.2.2.core",
+  "en": "Together with a group of workers, they move on to rat-proof yet more stores. To lay more traps. Now, with two separate forces, you can cover much more ground."
+ },
+ {
+  "idx": 82,
+  "key": "finale.S.Recruit.2.2.fail",
+  "en": "Alas, they struggle to understand your plan. You are all tired and afraid; maybe you expected too much? Still, a group of workers splits from the main force to cover more ground."
+ },
+ {
+  "idx": 610,
+  "key": "finale.S.Recruit.2.2.win",
+  "en": "It takes hours, but the results are worth it. Traps. Ditches to keep the vermin away. Nests burned out. It looks like success is on the horizon!"
+ },
+ {
+  "idx": 338,
+  "key": "finale.S.Recruit.2.3.coordinate.fail",
+  "en": "Chaos surrounds you, and you struggle to control your unruly crowd of helpers. Finally, you prevail."
+ },
+ {
+  "idx": 1693,
+  "key": "finale.S.Recruit.2.3.coordinate.win",
+  "en": "Regaining control over the crowd, you quickly relay your rat-fighting experience. People begin to follow your advice, and soon more and more join in. All around the town, the vermin start to die in a coordinated effort. The food stored here, and elsewhere, is safe for now."
+ },
+ {
+  "idx": 193,
+  "key": "finale.S.Recruit.2.3.generic.fail",
+  "en": "With help from others, you manage to drive off the swarm, but the food stores are left in worse shape than before."
+ },
+ {
+  "idx": 1597,
+  "key": "finale.S.Recruit.2.3.kill.fail",
+  "en": "You're tired. The rats elude you. Are they faster than before, or are you getting slower?"
+ },
+ {
+  "idx": 2066,
+  "key": "finale.S.Recruit.2.3.kill.win",
+  "en": "You've done this so many times that it comes to you naturally. You work systematically, finding the right spots to apply your equipment and skills. Soon, the rats are gone or scattered. Some of the townsfolk, busy with their own fights, cheer as their morale improves."
+ },
+ {
+  "idx": 2053,
+  "key": "finale.S.Recruit.2.4.example.fail",
+  "en": "You work harder than anyone. You're dead tired, but you continue with grim resolve. Others follow. Your body is close to collapsing, but victory will soon be yours."
+ },
+ {
+  "idx": 1233,
+  "key": "finale.S.Recruit.2.4.example.win",
+  "en": "You work harder than anyone, burning the nests, securing the supplies. You show no sign of exhaustion. People cheer and follow! You feel the victory drawing near!"
+ },
+ {
+  "idx": 2070,
+  "key": "finale.S.Recruit.2.4.restore.fail",
+  "en": "Your words fall onto deaf ears as they try, without plans or coordination, to fix holes in food store walls and burn out the nests. But what convincing words can't do, desperation often can, and their work slowly starts to bring effective results."
+ },
+ {
+  "idx": 142,
+  "key": "finale.S.Recruit.2.4.restore.item",
+  "en": "Whatever supplies you have are shared among your followers. Others offer their last rations as well. There will be no better time to gain strength. With grim resolve, all head back to work."
+ },
+ {
+  "idx": 1631,
+  "key": "finale.S.Recruit.2.4.restore.win",
+  "en": "\"One last push,\" you urge them on. \"You're making progress! There's a chance!\" Some agree. Some even share their last rations with the weaker ones. Medicine and herbs find their way to the wounded. Soon, many more start working."
+ },
+ {
+  "idx": 139,
+  "key": "finale.S.Recruit.2.5.charge.core",
+  "en": "All around you, the battle rages. You once promised that you'd left fighting behind you, and yet… The demon leading the swarm turns toward you, towering over the humans trying to stop it…"
+ },
+ {
+  "idx": 136,
+  "key": "finale.S.Recruit.2.5.charge.fail",
+  "en": "You can't fight the beast alone."
+ },
+ {
+  "idx": 16,
+  "key": "finale.S.Recruit.2.5.charge.win",
+  "en": "But… what is this? It looks weak, as if ravaged by disease. And with every rat killed, every nest burned, it grows weaker… You have a chance!"
+ },
+ {
+  "idx": 114,
+  "key": "finale.S.Recruit.2.5.lead.fail",
+  "en": "The huge beast leading the swarm laughs as it effortlessly swats the townsfolk aside. You desperately look around for anyone left who could assist you in this fight. You fear that, even with all your experience, you will not prevail alone."
+ },
+ {
+  "idx": 1683,
+  "key": "finale.S.Recruit.2.5.lead.win",
+  "en": "Whatever may come, you will face it together. Ordinary humans against a hellish beast. You charge as one. And you bring the beast down."
+ },
+ {
+  "idx": 217,
+  "key": "finale.S.Recruit.2.6.alone.fail",
+  "en": "You gravely overestimated your own strength. It effortlessly knocks you off your feet, but… as it stands above you, it finds itself surrounded. You were never alone in this."
+ },
+ {
+  "idx": 1517,
+  "key": "finale.S.Recruit.2.6.alone.win",
+  "en": "You see your chance. The beast looks… sick, somehow. You brace for this last effort as it, even in its weakened state, swats aside your followers."
+ },
+ {
+  "idx": 1267,
+  "key": "finale.S.Recruit.2.6.distract.fail",
+  "en": "No mortal is a match for this beast. You strike together, but despite your attempts to distract it, its clawed hand fatally strikes your follower, tossing the broken body aside. Terrible as it is, the sacrifice buys you just enough time to strike!"
+ },
+ {
+  "idx": 75,
+  "key": "finale.S.Recruit.2.6.distract.win",
+  "en": "What is happening? The beast looks… weakened, somehow! And with every rat killed, every nest burned, it grows weaker… You have a chance! Your follower distracts the beast, leaving you enough time to act!"
+ },
+ {
+  "idx": 2079,
+  "key": "finale.S.Recruit.2.desc.1",
+  "en": "You approach the convent. The place that, full of supplies, locked itself shut and ignored the people's plight. Your followers are as angry as you are, and there's no point leaving all that material stashed inside, not helping anyone. You all knew this was coming."
+ },
+ {
+  "idx": 2080,
+  "key": "finale.S.Recruit.2.desc.2",
+  "en": "Your followers have gathered in the town center. You see hatchets, ropes, shovels, and ladders. Others hold traps and flasks of poison… Now is the time! The food stores must be rat-proofed. The rats must be culled. You hesitate. You can't do all this at once! You need to split your group, and someone else will have to lead them in repairs. Who will it be?"
+ },
+ {
+  "idx": 2082,
+  "key": "finale.S.Recruit.2.desc.3",
+  "en": "You move toward the town, better equipped but disheartened. Your leadership choices are being questioned already, and the crowd demands to work on extermination first, pointing at a nearby grain store that was just infested by rats. This is not how you envisioned it, but you need to start with something."
+ },
+ {
+  "idx": 2083,
+  "key": "finale.S.Recruit.2.desc.4",
+  "en": "Food stores are low already, and time is running out. The repair efforts are going slowly, and the people are exhausted. Some, consumed by despair, start dropping their tools. You need to restore their morale somehow!"
+ },
+ {
+  "idx": 2084,
+  "key": "finale.S.Recruit.2.desc.5",
+  "en": "Is it done? Have you actually succeeded? The rats have been stopped, for the most part. What remains of the food stores is safe. But just as the townsfolk start cheering… you are grimly reminded that this was no ordinary infestation, as a huge, demonic beast appears, escorted by smaller devils and another swarm of rats. The King has arrived, and his minions descend upon your followers, who mount a desperate defense."
+ },
+ {
+  "idx": 2085,
+  "key": "finale.S.Recruit.2.desc.6",
+  "en": "You need help, and you are not alone. But can you risk another's life like that? Do you have a choice?"
+ },
+ {
+  "idx": 1681,
+  "key": "finale.S.kill.ending",
+  "en": "All around the valley, rats run. Many drown in the river. The remaining devils, terrified, are soon dealt with. The cleanup lasts several days. Stockpiling and rationing the supplies takes a few more. No one is really surprised by the large food stock hidden in the convent's pantries, and as soon as you distribute it fairly, all turn to you. Their leader."
+ },
+ {
+  "idx": 1998,
+  "key": "finale.S.recruit.2.dead",
+  "en": "But hope is not for all. Your chosen leader lies dead where a fallen beam made them easy prey for the rats. They will be remembered."
+ },
+ {
+  "idx": 1520,
+  "key": "finale.S.recruit.ending",
+  "en": "It was not important. It pales in comparison to the great deeds of ordinary folk who, armed only with their determination and faith in each other, stopped this unnatural disaster. You will be praised, of course. But not as a conquering hero, but rather as one who brought them together."
+ },
+ {
+  "idx": 1286,
+  "key": "finale.W.Kill.2.1.corewin",
+  "en": "The overpowering rumbling sounds more and more heart-like. Something is awakening - push forward!"
+ },
+ {
+  "idx": 1633,
+  "key": "finale.W.Kill.2.1.intfail",
+  "en": "You speak the words of power, but the wind drowns them out. You feel like control over the unleashed force is slipping from your grasp!"
+ },
+ {
+  "idx": 1608,
+  "key": "finale.W.Kill.2.1.intwin",
+  "en": "Words of power resound through the valley, carried by the winds."
+ },
+ {
+  "idx": 143,
+  "key": "finale.W.Kill.2.1.itemfail",
+  "en": "You feel as if hours have passed. You think you are ready, but precious time has been lost. Is this sense of anticipation yours? Or does it come from something else?"
+ },
+ {
+  "idx": 1261,
+  "key": "finale.W.Kill.2.1.itemwin",
+  "en": "You sprinkle the offerings all around you, speaking words in a language no longer used."
+ },
+ {
+  "idx": 606,
+  "key": "finale.W.Kill.2.1.strfail",
+  "en": "Your blood flows, empowering the ritual. How much more is needed? It is taking so long, and you feel so weak…"
+ },
+ {
+  "idx": 629,
+  "key": "finale.W.Kill.2.1.strwin",
+  "en": "Blood is needed, and you give it gladly."
+ }
+]

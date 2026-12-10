@@ -1,0 +1,227 @@
+[
+ {
+  "idx": 605,
+  "key": "finale.S.Kill.2.1.break.fail",
+  "en": "No door will stop you! You can, however, be slowed down. The wood, while ancient, is thick and sturdy, and it takes you an embarrassingly long time to finally break through. The darkness inside beckons."
+ },
+ {
+  "idx": 1268,
+  "key": "finale.S.Kill.2.1.break.win",
+  "en": "You will not be stopped! Not this close to the end, and certainly not by an old door! The darkness inside beckons."
+ },
+ {
+  "idx": 760,
+  "key": "finale.S.Kill.2.1.core",
+  "en": "\"Come, beast! Face the strength of man! Prove yourself stronger than me, monster, if you can!\" You roar a challenge toward the palace. There's no answer. Even the remaining rats are silent."
+ },
+ {
+  "idx": 1537,
+  "key": "finale.S.Kill.2.1.taunt.fail",
+  "en": "It doesn't show up… but the gate slowly opens in invitation."
+ },
+ {
+  "idx": 128,
+  "key": "finale.S.Kill.2.1.taunt.win",
+  "en": "The gate opens. And the Rat King emerges, in all its dark glory."
+ },
+ {
+  "idx": 1513,
+  "key": "finale.S.Kill.2.2.listen.fail",
+  "en": "Does it lead you deeper? No matter. It takes time, but deep within the bowels of the palace, you finally sneak upon the beast."
+ },
+ {
+  "idx": 774,
+  "key": "finale.S.Kill.2.2.listen.win",
+  "en": "You hear its heavy breathing through the squeaks and scratches. It thinks itself hidden. You shall prove it wrong."
+ },
+ {
+  "idx": 1412,
+  "key": "finale.S.Kill.2.2.track.fail",
+  "en": "It's a maze. You spend a long time tracking the beast, only catching a few glimpses as it evades you. But finally, you catch up to it."
+ },
+ {
+  "idx": 1325,
+  "key": "finale.S.Kill.2.2.track.win",
+  "en": "There it is! A horned monstrosity lurks in the shadows, but you find it. You have even surprised it!"
+ },
+ {
+  "idx": 699,
+  "key": "finale.S.Kill.2.3.caution.core",
+  "en": "You strike! Dodge its clawed hand, strike again. Roll away from its kicking hoof, then hit again, right below the knee. Its blood is black and stinks of tar."
+ },
+ {
+  "idx": 696,
+  "key": "finale.S.Kill.2.3.caution.fail",
+  "en": "Wounded, it retreats, mocking you as it runs into the palace. You follow it into the darkness."
+ },
+ {
+  "idx": 1882,
+  "key": "finale.S.Kill.2.3.caution.win",
+  "en": "Its moves are sluggish, and most of its servants are gone. One mistake could mean your death, but you're careful. It overextends, leaving you an opening, and you don't waste the opportunity. Your blow knocks it to the ground."
+ },
+ {
+  "idx": 1682,
+  "key": "finale.S.Kill.2.3.kill.core",
+  "en": "It strikes you, drawing blood, but you don't stop, attacking it again and again. Its blood is black and stinks of tar."
+ },
+ {
+  "idx": 186,
+  "key": "finale.S.Kill.2.3.kill.win",
+  "en": "Its moves are sluggish, and most of its servants are gone. One mistake could mean your death, but you fight with savage fury, not giving it time to attack. Your blow knocks it to the ground."
+ },
+ {
+  "idx": 1968,
+  "key": "finale.S.Kill.2.4.ambush.fail",
+  "en": "You're not certain what gave you away, but at the last moment the beast moves aside, dampening your deadly strike. It's wounded and dazed but, regrettably, still alive. It roars in terror and flees."
+ },
+ {
+  "idx": 1623,
+  "key": "finale.S.Kill.2.4.ambush.win",
+  "en": "It is weak, and you are armed… and you have the advantage of surprise. You strike it right between the horns, perhaps not gracefully, but with enough force to bring it down."
+ },
+ {
+  "idx": 1491,
+  "key": "finale.S.Kill.2.4.duel.fail",
+  "en": "You waste your advantage of surprise, announcing your presence to the demon. In response, it turns and flees, shoving you aside. You manage to wound it as it passes you, but it's gone."
+ },
+ {
+  "idx": 1996,
+  "key": "finale.S.Kill.2.4.duel.win",
+  "en": "You waste your advantage of surprise, announcing your presence to the demon. But no matter - weakened by the deaths of its servants, its defense is slow and desperate. Soon it falls, wounded."
+ },
+ {
+  "idx": 1967,
+  "key": "finale.S.Kill.2.5.chase.fail",
+  "en": "You're both wounded and exhausted, but you are faster. You catch it before it reaches the town. Despite its grievous wounds, the demon is not quite dead yet. It snarls at you, slowly backing away."
+ },
+ {
+  "idx": 1208,
+  "key": "finale.S.Kill.2.5.chase.win",
+  "en": "You're both wounded and exhausted, but you are faster. You catch it before it reaches the town."
+ },
+ {
+  "idx": 141,
+  "key": "finale.S.Kill.2.5.death",
+  "en": "Tired and afraid, it doesn't even try to defend itself. A bloody ruin lies before you, and as you look up, you notice a crowd. People are watching from their windows. They start to cheer."
+ },
+ {
+  "idx": 788,
+  "key": "finale.S.Kill.2.5.follow.core",
+  "en": "It's a long walk, and you're both exhausted and injured. It runs toward the town… why? Does it have a plan, or is it just blind panic?"
+ },
+ {
+  "idx": 778,
+  "key": "finale.S.Kill.2.5.follow.fail",
+  "en": "The town offers no salvation. A crowd, armed with torches and pitchforks, emerges from among the houses. They surround the wounded demon. It threatens and pleads, but the circle grows tighter."
+ },
+ {
+  "idx": 680,
+  "key": "finale.S.Kill.2.5.follow.win",
+  "en": "It doesn't matter. You catch it right at the edge of the town."
+ },
+ {
+  "idx": 113,
+  "key": "finale.S.Kill.2.6.fail",
+  "en": "In a final desperate attempt, it lunges at you, taking you by surprise! As it towers over you, it roars in triumph - then suddenly stops roaring. You both look around and see men from the village, armed with pitchforks, axes and scythes, surrounding you. They've come to your aid!"
+ },
+ {
+  "idx": 698,
+  "key": "finale.S.Kill.2.6.gloat.win",
+  "en": "You give it time to compose itself, but you bloody well deserve this moment. As you hack and slash at its ruined form, you list all your misfortunes, all the tragedies its famine has caused. Before you finish, it's long dead."
+ },
+ {
+  "idx": 1974,
+  "key": "finale.S.Kill.2.6.quick.win",
+  "en": "Broken, it barely gives any resistance. You almost pity it when you end its life."
+ },
+ {
+  "idx": 2003,
+  "key": "finale.S.Kill.2.desc.1",
+  "en": "Something is watching you from the eerily glowing windows, you're certain. Of course. How could you expect courage from a beast of hell?"
+ },
+ {
+  "idx": 2005,
+  "key": "finale.S.Kill.2.desc.2",
+  "en": "The darkness is alive with rats. They don't attack. Fear is in the air, fear and sulfur. The beast hides from you."
+ },
+ {
+  "idx": 2006,
+  "key": "finale.S.Kill.2.desc.3",
+  "en": "\"And still you're unafraid to fight against the beast of endless night? Come see the wrath that I shall bring when mortal man dares fight a King!\" says the Rat King, emerging from its palace. But the King looks… somehow weakened, or drained? Your chance has come! Charge!"
+ },
+ {
+  "idx": 2007,
+  "key": "finale.S.Kill.2.desc.4",
+  "en": "It's hiding. It reeks of fear. It doesn't know you're here. You have every advantage, but your opponent is still powerful! Don't waste your chance!"
+ },
+ {
+  "idx": 2008,
+  "key": "finale.S.Kill.2.desc.5",
+  "en": "The Demon breaks and runs, bleeding from many wounds. You don't look much better yourself, but at least you've given it a challenge. Your hunt for its servants clearly left it weaker than a creature this large should be. Time to end this!"
+ },
+ {
+  "idx": 2009,
+  "key": "finale.S.Kill.2.desc.6",
+  "en": "The King's pride and dignity are gone. What squirms before you is a cornered animal, growling and lashing out with its claws. It's time to end this."
+ },
+ {
+  "idx": 1578,
+  "key": "finale.S.Recruit.2.1.rats",
+  "en": "You give your orders, but many are hesitant. Whatever tools they could've found might not make up for the loss of morale. \"Rats in the granary!\" someone shouts, and they're off to handle the problem. Are you losing control?"
+ },
+ {
+  "idx": 1381,
+  "key": "finale.S.Recruit.2.1.save.fail",
+  "en": "You don't have much, but it's still more they have hoped for. It takes a long time, but more and more people join your group. Some even bring traps, torches and poison."
+ },
+ {
+  "idx": 1983,
+  "key": "finale.S.Recruit.2.1.save.win",
+  "en": "It's not much, but sometimes an example is all that's needed. Encouraged, more and more people start bringing their own tools. As your group moves toward the town, you're pretty well equipped."
+ },
+ {
+  "idx": 1982,
+  "key": "finale.S.Recruit.2.1.storm.fail",
+  "en": "You give your orders, but many are hesitant. It's a sacred place, after all… As some loot the defenseless convent's rich supplies, others wait, their spirits dropping. Is this the path you will lead them on? Will the tools you might salvage here compensate for the loss of morale?"
+ },
+ {
+  "idx": 242,
+  "key": "finale.S.Recruit.2.1.storm.win",
+  "en": "No one tries to stop you. Tools and food are distributed, and those who were uncertain about such sacrilege are now strengthened in their resolve, as they see how much was hidden here, compared to their own meager means. Now it's time to save the town!"
+ },
+ {
+  "idx": 1980,
+  "key": "finale.S.Recruit.2.2.Blacksmith",
+  "en": "The Blacksmith is calm and collected, years of experience with tools and hard work making him a good man for the job."
+ },
+ {
+  "idx": 2086,
+  "key": "finale.S.Recruit.2.2.Carpenter",
+  "en": "The Carpenter waits for your command, ready to provide his expertise."
+ },
+ {
+  "idx": 1603,
+  "key": "finale.S.Recruit.2.2.Farmer",
+  "en": "The Farmer is unused to taking commands, but just for once, he listens."
+ },
+ {
+  "idx": 1997,
+  "key": "finale.S.Recruit.2.2.Gardener",
+  "en": "You helped the Gardener with repairs once, in what feels like a long time ago. She's eager to try and repay in kind."
+ },
+ {
+  "idx": 1099,
+  "key": "finale.S.Recruit.2.2.Healer",
+  "en": "The Healer might not be experienced in this sort of work, but he is wise and eager to learn."
+ },
+ {
+  "idx": 1313,
+  "key": "finale.S.Recruit.2.2.Merchant",
+  "en": "The Merchant knows a thing or two about tools, and what he lacks in skill, he makes up for in determination."
+ },
+ {
+  "idx": 103,
+  "key": "finale.S.Recruit.2.2.Orphan",
+  "en": "This is a new experience for the Orphan Girl, but she does her best to understand what you want from her."
+ }
+]

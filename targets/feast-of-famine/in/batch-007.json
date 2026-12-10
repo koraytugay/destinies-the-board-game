@@ -1,0 +1,202 @@
+[
+ {
+  "idx": 1171,
+  "key": "Action.DisplayText.Text_786",
+  "en": "There's not much space under the house, but you manage to squeeze in. Killing off the rats in this relatively small nest is an easy task.\n\n[[s:poi.Farmhouse.pesticide_thanks]]\n\n[[s:gain.coin.2]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1177,
+  "key": "Action.DisplayText.Text_787",
+  "en": "You try and fail to get close enough to the nest. There's just not enough space for you to squeeze in. The Farmer watches you disapprovingly.\n\n[[s:gain.exp.1]]\n[[s:lose.intelligence.1]]"
+ },
+ {
+  "idx": 1178,
+  "key": "Action.DisplayText.Text_793",
+  "en": "You sneak to the cart and give a strong push to the barrel the devil is sitting on. Drunk as it is, it slips on the spilled wine and falls from the cart head first.\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 1181,
+  "key": "Action.DisplayText.Text_794",
+  "en": "You try to approach the cart, but the devil notices you! You're quickly driven off by its verminous minions and mocked relentlessly by the drunken creature.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1149,
+  "key": "Action.DisplayText.Text_821",
+  "en": "\"Rise and witness,\" speaks a voice that somehow comes from the landscape itself. Next to you, a figure crowned with antlers stands. \"You have work to do, my child,\" it says, and again the sound comes from all around you. \"We both do!\" The figure turns away and gestures with its gnarled staff. After only moments, the rats arrive, circling around you… waiting. \"Go!\" it orders. \"Devour your old masters. And leave my domain forever.\" The swarm obeys. This doesn't surprise you. Nothing does at this blissful moment."
+ },
+ {
+  "idx": 1151,
+  "key": "Action.DisplayText.Text_822",
+  "en": "\"And as for you,\" chuckles the one who has been awakened, \"don't you have a story to tell?\" Oh, you do! You march joyfully toward the town, already thinking how best to relay the good news. The confused townsfolk greet you with joy."
+ },
+ {
+  "idx": 1157,
+  "key": "Action.DisplayText.Text_823",
+  "en": "The convent is gone, the chapel now just an overgrown ruin, the bell tower a pile of rubble entangled in strangling roots. No one seems to mind."
+ },
+ {
+  "idx": 1185,
+  "key": "Action.DisplayText.Text_902",
+  "en": "And then there's light. All around you, people shake off their trance and fall to their knees, weeping. The faithful they were attacking just moments ago drop their weapons and console them, leading them in silent prayers. And all around the valley, the rats run in terror. Run toward the river, jumping in to drown. You hear wails of devils burned to nothing by the rays of the sun, stronger and brighter than it ever was in summer."
+ },
+ {
+  "idx": 1187,
+  "key": "Action.DisplayText.Text_903",
+  "en": "It's impossible to say how long the chaos lasts, but as it ends, the rats are gone, and so are the devils. The only sign that the angel was ever there is a single bright white feather lying on the ground. You pick it up and look at all the people standing around you, their eyes full of admiration for their own, living, Saint."
+ },
+ {
+  "idx": 1206,
+  "key": "Action.DisplayText.Text_935",
+  "en": "The light is blinding and overwhelming. All around the valley, people drop to their knees, watching a luminous figure break through the chapel's roof and float over the valley."
+ },
+ {
+  "idx": 1212,
+  "key": "Action.DisplayText.Text_954",
+  "en": "You turn and run, but some of the rodents catch up to you. Before you manage to get away, you receive some nasty bites.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1214,
+  "key": "Action.DisplayText.Text_955",
+  "en": "You turn and run. Before the swarm's attention fully turns toward you, you're already far away.\n\n[[s:gain.exp.1]]\n[[s:gain.dexterity.1]]"
+ },
+ {
+  "idx": 1215,
+  "key": "Action.DisplayText.Text_956",
+  "en": "You hack, smash, and stomp. You shake off the vicious rodents crawling all over you and reduce them to bloody pulp.\n\n[[s:gain.coin.2]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1218,
+  "key": "Action.DisplayText.Text_957",
+  "en": "You fight like a hero, but it's not enough. You can barely reach your opponents: the rats are fast, avoiding your blows and retaliating with vicious bites. Soon, you are forced to run away.\n\n[[s:gain.power.1]]\n[[s:lose.dice.all]]"
+ },
+ {
+  "idx": 1221,
+  "key": "Action.DisplayText.Text_958",
+  "en": "Toxic fumes drive off the rats just enough for you to reach the devil.\n\n[[s:lose.last-scanned]]\n[[s:gain.coin.2]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1222,
+  "key": "Action.DisplayText.Text_959",
+  "en": "A living carpet of rats devours it immediately, and you're forced to flee. At least you kept them busy - you leave unharmed.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1213,
+  "key": "Action.DisplayText.Text_960",
+  "en": "You led the poor animal into the swarm, and the grisly results will haunt you for a long time. It's finished mercifully fast. Why would you even do this?\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1216,
+  "key": "Action.DisplayText.Text_961",
+  "en": "It is a poor tool against the chattering horde. The moment of hesitation has cost you: as the first rats reach you, you're forced to run away, but not before receiving some nasty bites.\n\n[[s:lose.dexterity.2]]\n[[s:lose.dice.all]]"
+ },
+ {
+  "idx": 1217,
+  "key": "Action.DisplayText.Text_962",
+  "en": "You came armed, and quickly cut your way toward the devil. \n\n[[s:gain.coin.2]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1220,
+  "key": "Action.DisplayText.Text_963",
+  "en": "Fire quickly engulfs the swarm, and soon the carpet of rodents burns. It's far from enough, but it does buy you enough time to reach your opponent.\n\n[[s:lose.last-scanned]]\n[[s:gain.coin.2]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1223,
+  "key": "Action.DisplayText.Text_965",
+  "en": "Townsfolk have begun, in a dream-like state, to gather among the rotting remains of the feast."
+ },
+ {
+  "idx": 1224,
+  "key": "Action.DisplayText.Text_967",
+  "en": "The rat swarm, now leaderless, is on the move! The Bakery is overrun!"
+ },
+ {
+  "idx": 1225,
+  "key": "Action.DisplayText.Text_968",
+  "en": "The rat swarm is on the move! The Inn is under attack! The Innkeeper was seen running away!"
+ },
+ {
+  "idx": 1226,
+  "key": "Action.DisplayText.Text_969",
+  "en": "The rat swarm is on the move! It reaches the western fields!"
+ },
+ {
+  "idx": 1227,
+  "key": "Action.DisplayText.Text_990",
+  "en": "Beware of the barn on the western fields!"
+ },
+ {
+  "idx": 1228,
+  "key": "Action.DisplayText.Text_991",
+  "en": "There's just enough holy water to fill your flask. \n\n[[s:gain.holywater]]"
+ },
+ {
+  "idx": 1229,
+  "key": "Action.DisplayText.Text_992",
+  "en": "[[s:poi.Witch.recruit]]\n\n\"You'd better go talk to him now.\""
+ },
+ {
+  "idx": 1230,
+  "key": "Action.DisplayText.Text_993",
+  "en": "[[s:poi.Healer.recruit]]\n\nYou can see it is time to talk to the Witch now."
+ },
+ {
+  "idx": 200,
+  "key": "Action.DisplayText.Text_1012",
+  "en": "You stand against the powers of hell. You have nothing on your side, but you are not afraid. You are not alone. The loss of life is terrible, but the King soon falls under many swords, hatchets and pitchforks. You were unable to defeat it alone, but…"
+ },
+ {
+  "idx": 202,
+  "key": "Action.DisplayText.Text_1013",
+  "en": "You stand with steely resolve against the powers of hell. What more could you have asked for to prove that the might of Man can overcome anything? In the end, the Rat King lies dead, and you lie beside it, brought down by many wounds. You were barely a match for it, but…"
+ },
+ {
+  "idx": 211,
+  "key": "Action.DisplayText.Text_1047",
+  "en": "You return to town, dragging behind you a severed head crowned with horns. As you drop it in the town square, surrounded by the dazed celebrants no longer bound by the feast's spell, everyone cheers. They call you a hero. A savior."
+ },
+ {
+  "idx": 213,
+  "key": "Action.DisplayText.Text_1048",
+  "en": "\"The King is dead! The hero defeated it!\" all cheer. And so it is. You'd sworn you'd left fighting behind you, but just this once… the exception was worth it."
+ },
+ {
+  "idx": 218,
+  "key": "Action.DisplayText.Text_1049",
+  "en": "\"The King is dead. The hero defeated it!\" everyone cheers. It's not true. The killing blow was not yours, but that doesn't matter. You cornered the avatar of hellish punishment like an animal, and now it's dead. This will always be remembered."
+ },
+ {
+  "idx": 245,
+  "key": "Action.DisplayText.Text_1072",
+  "en": "The Blacksmith at the town square has a sick child."
+ },
+ {
+  "idx": 259,
+  "key": "Action.DisplayText.Text_1076",
+  "en": "Thankful for your help, the Widow rewards you with a story.\n\n[[s:poi.Widow.Story]]\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 261,
+  "key": "Action.DisplayText.Text_1077",
+  "en": "The water is deep and cold, and the idol remains out of reach. You could've sworn it was closer a moment ago.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 277,
+  "key": "Action.DisplayText.Text_1092",
+  "en": "Power surges through you as you recite the ancient spells. You put your hand on the ground, and the earth responds, entwining it with quickly growing stalks. Something stirs below.\n\n[[s:gain.talisman]]"
+ },
+ {
+  "idx": 352,
+  "key": "Action.DisplayText.Text_1178",
+  "en": "You call upon the Heavens to cleanse all the vile places you visited in your visions. And your prayers are answered. Choirs and trumpets resound as the chapel grows impossibly bright."
+ },
+ {
+  "idx": 355,
+  "key": "Action.DisplayText.Text_1179",
+  "en": "You look around you. The chapel is quiet. The dancing lights are gone."
+ },
+ {
+  "idx": 347,
+  "key": "Action.DisplayText.Text_1180",
+  "en": "Despite being mere dreamlike visions, the encounters have left you utterly drained. Have you failed? You pray. Has Heaven forsaken you?\n\n[[s:lose.power.1]]\n[[s:lose.dexterity.1]]\n[[s:lose.intelligence.1]]"
+ }
+]

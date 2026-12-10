@@ -1,0 +1,222 @@
+[
+ {
+  "idx": 963,
+  "key": "Action.DisplayText.Text_479",
+  "en": "Hunger made the rats heedless of danger. You set a trap at the nest's entrance. A few hours and many resettings of the trap later, the nest is empty.\n\n[[s:poi.Farmhouse.pesticide_thanks]]\n\n[[s:gain.coin.2]]\n[[s:gain.exp.1]]\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 946,
+  "key": "Action.DisplayText.Text_480",
+  "en": "You place poison near the nest, careful to keep it far from the sheep. The fumes make short work of the rats, and you stomp the few that try to escape.\n\n[[s:poi.Farmhouse.pesticide_thanks]]\n\n[[s:gain.coin.2]]\n[[s:gain.exp.1]]\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 958,
+  "key": "Action.DisplayText.Text_483",
+  "en": "This will not help you with the nest."
+ },
+ {
+  "idx": 970,
+  "key": "Action.DisplayText.Text_486",
+  "en": "An axe lodged into the dead wood serves as a foothold. Climbing the tree is easy now. [[s:poi.LoneTree.success]]\n\n[[s:lose.last-scanned]]\n[[s:gain.magicflower]]"
+ },
+ {
+  "idx": 974,
+  "key": "Action.DisplayText.Text_487",
+  "en": "You need something to help you climb. Or maybe assistance from a friend."
+ },
+ {
+  "idx": 978,
+  "key": "Action.DisplayText.Text_488",
+  "en": "Not all problems can be solved with fire."
+ },
+ {
+  "idx": 984,
+  "key": "Action.DisplayText.Text_489",
+  "en": "It's bad luck to steal the offerings, but the box is unguarded."
+ },
+ {
+  "idx": 965,
+  "key": "Action.DisplayText.Text_490",
+  "en": "Guided by a feeling, you leave a coin as an offering beneath the tree. \"It's a tradition, after all,\" you tell yourself. You feel strangely empowered.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 969,
+  "key": "Action.DisplayText.Text_491",
+  "en": "The food offerings left here have started to spoil, but among them you also find a few coins left for good luck during harvest celebrations. They'll certainly be of more use to you.\n\n[[s:gain.coin.2]]"
+ },
+ {
+  "idx": 976,
+  "key": "Action.DisplayText.Text_492",
+  "en": "Someone has clearly been here before you, but you still manage to find a single coin at the bottom.\n\n[[s:gain.coin.1]]"
+ },
+ {
+  "idx": 977,
+  "key": "Action.DisplayText.Text_493",
+  "en": "The box has been picked clean already. Nothing is sacred in these hard times."
+ },
+ {
+  "idx": 983,
+  "key": "Action.DisplayText.Text_494",
+  "en": "Your attempt to pry open the locked chests is unsuccessful. The cart's owner secured his property well.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 987,
+  "key": "Action.DisplayText.Text_495",
+  "en": "After struggling a bit, you manage to pry open one of the chests. Among used and damaged goods, you find a toolbox of exceptional quality. This might prove useful!\n\n[[s:gain.toolbox]]"
+ },
+ {
+  "idx": 988,
+  "key": "Action.DisplayText.Text_496",
+  "en": "Surprisingly, it accepts your offer. Already drunk, it tips over after one swig, falling from the cart head first. You can't help but feel a little bad about this.\n\n[[s:lose.last-scanned]]\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 992,
+  "key": "Action.DisplayText.Text_497",
+  "en": "The symbol overwhelms the devil's measly power, so it turns and flees. Drunk as it is, it slips on the spilled wine and falls from the cart head first.\n\n[[s:lose.last-scanned]]\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 998,
+  "key": "Action.DisplayText.Text_498",
+  "en": "You attack the vile imp, and it accepts your challenge! Drunk as it is, it slips on the spilled wine and falls from the cart head first. \n\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 906,
+  "key": "Action.DisplayText.Text_500",
+  "en": "This will not help you now. The devil responds with drunken laughter."
+ },
+ {
+  "idx": 911,
+  "key": "Action.DisplayText.Text_502",
+  "en": "You need a Ritual artifact to destroy here."
+ },
+ {
+  "idx": 915,
+  "key": "Action.DisplayText.Text_503",
+  "en": "You contemplate the fate that befell the lords of old. The dusty remains of the once beautiful chapel remind you of the inevitable passage of time. You leave filled with dread.\n\n[[s:lose.dice.1]]\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 917,
+  "key": "Action.DisplayText.Text_504",
+  "en": "The old chapel is somehow still intact and free of rats. Once, noble lords of the valley prayed here; now it stands forgotten. Somehow, the preserved remains of the old place of worship fill you with determination.\n\n[[s:gain.dice.all]]"
+ },
+ {
+  "idx": 920,
+  "key": "Action.DisplayText.Text_505",
+  "en": "As soon as you step inside, the rotten floor breaks beneath your foot. From below, a wave of rats emerges and you must run before they engulf you. \n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 924,
+  "key": "Action.DisplayText.Text_507",
+  "en": "The hall is full of rotting remains of past lives. You search in silence, to avoid drawing attention, hoping to find anything of worth. Most of what you find is crumbling and decrepit, but you dig up a tool of some sort. You'll take a closer look after you get out of here."
+ },
+ {
+  "idx": 926,
+  "key": "Action.DisplayText.Text_508",
+  "en": "The main hall has been already picked clean. You need to go deeper."
+ },
+ {
+  "idx": 928,
+  "key": "Action.DisplayText.Text_509",
+  "en": "You trip over a broken chair, and the rotten wood breaks. The sound attracts many, many rats. Too many to fight. You run, in panic, back into the light."
+ },
+ {
+  "idx": 921,
+  "key": "Action.DisplayText.Text_510",
+  "en": "The inner rooms are silent, and you do your best to keep it that way. You hear scratching in the walls as you look for anything of use. Someone has left a sack here. No time to examine it more closely now; you grab it to look at later, after you get out."
+ },
+ {
+  "idx": 922,
+  "key": "Action.DisplayText.Text_511",
+  "en": "These rooms have already been robbed of everything valuable. The dark interior of the household beckons you deeper."
+ },
+ {
+  "idx": 923,
+  "key": "Action.DisplayText.Text_512",
+  "en": "You can't see anything down here, and you can't risk bringing the light down here. There are too many rats, and they find you anyway, before you find anything of worth. Your desperate escape from the hungry darkness will haunt your dreams for a long time.\n\n[[s:lose.dice.all]]\n[[s:lose.power.2]]"
+ },
+ {
+  "idx": 925,
+  "key": "Action.DisplayText.Text_513",
+  "en": "Down in the darkness, surrounded by hungry rats, you sneak toward a place that was once well guarded. And there it is! The armory door! Fumbling in the darkness, you find… a weapon, maybe? You'll need to look at it after you get back outside."
+ },
+ {
+  "idx": 927,
+  "key": "Action.DisplayText.Text_514",
+  "en": "There's nothing more of worth in the cellar, only the rats."
+ },
+ {
+  "idx": 929,
+  "key": "Action.DisplayText.Text_515",
+  "en": "That was a grave mistake. You run in the darkness, surrounded on all sides by vicious rats, as you search a way out in panic. You drop everything you found on your way. The sunlight outside is so welcoming… the darkness inside is full of eyes and teeth.\n\n[[s:lose.dice.all]]\n[[s:lose.intelligence.2]]"
+ },
+ {
+  "idx": 934,
+  "key": "Action.DisplayText.Text_516",
+  "en": "Deep within the bowels of the mansion, you sneak through the rat-infested cellars. And there it is! The door you've been looking for. The treasury has been nearly cleared out, but you find several coin pouches. You'll count the money after you leave."
+ },
+ {
+  "idx": 936,
+  "key": "Action.DisplayText.Text_517",
+  "en": "The treasury has been picked clean."
+ },
+ {
+  "idx": 940,
+  "key": "Action.DisplayText.Text_518",
+  "en": "Finally, a chance to take a closer look at your findings in broad daylight."
+ },
+ {
+  "idx": 944,
+  "key": "Action.DisplayText.Text_519",
+  "en": "Amidst the assorted junk you blindly picked up, you find a well-made hatchet.\n\n[[s:gain.hatchet]]"
+ },
+ {
+  "idx": 931,
+  "key": "Action.DisplayText.Text_520",
+  "en": "The bag taken from deep within the mansion contains animal traps. One is functional.\n\n[[s:gain.trap]]"
+ },
+ {
+  "idx": 932,
+  "key": "Action.DisplayText.Text_521",
+  "en": "The weapon you took from the armory is a flail in perfect condition! Finally something of real worth!\n\n[[s:gain.flail]]"
+ },
+ {
+  "idx": 937,
+  "key": "Action.DisplayText.Text_522",
+  "en": "Despite robbing the place in darkness, you still found a respectable number of coins, too.\n\n[[s:gain.coin.3]]"
+ },
+ {
+  "idx": 938,
+  "key": "Action.DisplayText.Text_523",
+  "en": "You barely get out in one piece, still shaking off the most persistent of the rats clinging to you. Despite leaving empty-handed, you still consider yourself lucky."
+ },
+ {
+  "idx": 943,
+  "key": "Action.DisplayText.Text_524",
+  "en": "The rats are too numerous. You fight, and then you flee, but they cut you off, trapped between thorns and hordes of vermin. You prepare to sell your life dearly, but suddenly you hear a short command in a language that burns your ears. The rats part before you, clearing a path. The demon laughs. Why did it let you go?\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 964,
+  "key": "Action.DisplayText.Text_529",
+  "en": "Your trap catches its first victim, and in savage hunger the others immediately devour their dying kin. It doesn't satisfy them in the least, so they turn their attention toward you. You run.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 951,
+  "key": "Action.DisplayText.Text_531",
+  "en": "No. This will not help here, as you quickly discover, running from the hungry swarm.\n\n[[s:gain.dexterity.1]]"
+ },
+ {
+  "idx": 956,
+  "key": "Action.DisplayText.Text_532",
+  "en": "\"Oh kindred spirit I can see, \ndo tell me how it came to be \nthat one so wicked of the soul \nwill for the good of many toll?\""
+ },
+ {
+  "idx": 959,
+  "key": "Action.DisplayText.Text_533",
+  "en": "\"You think the weight of soul you bear\nwill somehow cause your god to care?\"\nIt laughs.\n\"The time has come: a final test\nbefore this earth is put to rest.\nThe first seal's broken, so beware!\""
+ },
+ {
+  "idx": 962,
+  "key": "Action.DisplayText.Text_534",
+  "en": "\"Oh, pure of heart, can you not tell\n that you approach a thing of Hell?\"\nIt speaks in mocking exaltation.\n\"Why would I answer one so low?\nYou bore me, mortal. Off you go!\"\nBefore you can respond, it swats you away effortlessly. \n[[s:poi.RatKing.running]]\n\n[[s:lose.dice.1]]"
+ }
+]

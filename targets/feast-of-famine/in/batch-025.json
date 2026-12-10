@@ -1,0 +1,317 @@
+[
+ {
+  "idx": 1558,
+  "key": "poi.Watchtower.friends",
+  "en": "He tells you what he saw when he was investigating the fallen bridge. He swears he saw some devilish form leading rats to a lair under one of the supports. \"I'll be watching you from my watchtower, friend,\" he adds, \"and if I see you run into trouble, I'll do my best to help you!\""
+ },
+ {
+  "idx": 133,
+  "key": "poi.WaterWheel.desc.inner",
+  "en": "You approach the mill and hear a happy melody played on a lyre. There are rats in the mill, but they mostly ignore you, seemingly enchanted by the music. And then you see it: a diminutive devilish creature sitting high atop the water wheel, pausing its concert to give you a mocking bow."
+ },
+ {
+  "idx": 725,
+  "key": "poi.WaterWheel.desc.outer",
+  "en": "The creaking water wheel is turning slowly, but there's no miller to be seen."
+ },
+ {
+  "idx": 702,
+  "key": "poi.WaterWheel.success",
+  "en": "You watch with grim satisfaction as it struggles briefly and drowns. You pick up the lyre it left behind."
+ },
+ {
+  "idx": 775,
+  "key": "poi.Widow.Story",
+  "en": "\"There was once a god watching over this land,\" she says, \"but as churches and priests appeared, he went to sleep. To wait. Some say our watchtower has been built on his place of rest! Many relics of him still linger, such as a stone on the western field that some say stays cool even when touched by fire!\""
+ },
+ {
+  "idx": 737,
+  "key": "poi.Widow.desc.grain",
+  "en": "You notice an unguarded sack of grain clearly visible in the open doorway of a poorer house nearby."
+ },
+ {
+  "idx": 1453,
+  "key": "poi.Widow.desc.inner",
+  "en": "The rats living in the Widow's cellar could clearly be a problem if left unchecked. She agrees to let you in after you promise to get rid of them. \"I'm in no state to leave the house anymore\" she says \"but I'll reward you with a coin and a story.\""
+ },
+ {
+  "idx": 1587,
+  "key": "poi.Widow.desc.outer",
+  "en": "Rats constantly skitter in and out of the Widow's cellar."
+ },
+ {
+  "idx": 18,
+  "key": "poi.Witch.recruit",
+  "en": "You give her a stern look of disapproval and a short talk on punishment proportionate to the crime. Finally, she relents. \"Oh, all right, he's suffered enough, and he's a good person. We need more good people amid…\" She gestures at nothing in particular. \"…all this.\""
+ },
+ {
+  "idx": 104,
+  "key": "poi.Witch.recruit.N",
+  "en": "She ponders for a moment. \"If I know him well, and I do, I'm sure that the Healer will help you with whatever Christian thing you're planning. He's always had a soft spot for you religious types.\""
+ },
+ {
+  "idx": 105,
+  "key": "poi.Witch.recruit.S",
+  "en": "She ponders for a moment. \"If I know him well, and I do, I'm sure he'll be more than happy to help you now when you need him for… whatever you're planning. He always had a soft spot for this 'helping each other' thing.\""
+ },
+ {
+  "idx": 111,
+  "key": "poi.Witch.recruit.W",
+  "en": "\"Oh,\" the Witch notices, \"I should probably repay you for your invaluable help!\" She rummages through her assortment of strange possessions. \"Here! Take this - I'll have a steady supply now anyway.\""
+ },
+ {
+  "idx": 1020,
+  "key": "poi.WitchHut.desc.inner",
+  "en": "The Witch waves at you and greets you with a knowing, if a bit mischievous, smile. \"You want something, don't you? Do you want your fortune told, or something else?\" she asks. \"It better be good! The Healer quarreled, you know? So I cursed him!\""
+ },
+ {
+  "idx": 1341,
+  "key": "poi.WitchHut.desc.outer",
+  "en": "The old woman known as the Witch is gathering herbs in the woods."
+ },
+ {
+  "idx": 1301,
+  "key": "poi.inn.payment",
+  "en": "\"Consider his debt paid. Go tell him he can stop groveling on my doorstep. He needs to hear that I want nothing more to do with him!\""
+ },
+ {
+  "idx": 1287,
+  "key": "poi.orchard.desc.inner.story",
+  "en": "You recall his stories of strange tools used in the ancient rituals. Perhaps he could share a tale with you?"
+ },
+ {
+  "idx": 952,
+  "key": "poi.palace.kill.fight",
+  "en": "You hack and you slash, and the rats come in waves, each more ferocious than the previous one. Finally, you are victorious."
+ },
+ {
+  "idx": 17,
+  "key": "poi.palace.kill.tool",
+  "en": "The rats die by the dozen. Finally, you are victorious."
+ },
+ {
+  "idx": 2101,
+  "key": "poi.shrine.wrong",
+  "en": "Disturbing a place of remembrance is wrong, but it can sometimes be profitable."
+ },
+ {
+  "idx": 1984,
+  "key": "poi.thiefcamp.help",
+  "en": "\"I can surely repair the fence with this!\" She is overjoyed. It turns out, however, that her repair skills are lacking. A few tries, several hours, and one life-changing decision later, here you are, with the fateful sheep roasting over the flames. You use the opportunity to convince her to help you. Finally, she responds."
+ },
+ {
+  "idx": 1686,
+  "key": "progress.N.recruit.1",
+  "en": "The first of the faithful is ready. More must follow."
+ },
+ {
+  "idx": 1687,
+  "key": "progress.N.recruit.2",
+  "en": "The second one joins you in devotion. One more, and you can begin."
+ },
+ {
+  "idx": 1688,
+  "key": "progress.N.recruit.3",
+  "en": "Three faithful are on your side. If there was ever a time to lead them, it is now. The chapel awaits."
+ },
+ {
+  "idx": 1689,
+  "key": "progress.N.recruit.4",
+  "en": "Your flock has grown more than enough. Time to gather them in the chapel!"
+ },
+ {
+  "idx": 1282,
+  "key": "progress.N.ritual.1",
+  "en": "The first pagan relic has been destroyed. You need one more."
+ },
+ {
+  "idx": 1284,
+  "key": "progress.N.ritual.2",
+  "en": "The aura of the second relic dissipates. The time to break the pagan power has come. Go to the Chapel."
+ },
+ {
+  "idx": 1285,
+  "key": "progress.N.ritual.3",
+  "en": "It's more than enough! It's time to begin the ceremony! Rush to the Chapel!"
+ },
+ {
+  "idx": 1203,
+  "key": "progress.S.kill.1",
+  "en": "The first devil is dead. Time to hunt down another."
+ },
+ {
+  "idx": 1204,
+  "key": "progress.S.kill.2",
+  "en": "The second devil lies dead. Your exploits are drawing attention."
+ },
+ {
+  "idx": 1205,
+  "key": "progress.S.kill.3",
+  "en": "The third devil has died. The time to strike at the heart has come! End this - go to the Palace!"
+ },
+ {
+  "idx": 1207,
+  "key": "progress.S.kill.4",
+  "en": "The Rat King howls its challenge for all to hear. Time to end this - go to the Palace!"
+ },
+ {
+  "idx": 1609,
+  "key": "progress.S.recruit.1",
+  "en": "The first recruit has agreed to your plan. More await."
+ },
+ {
+  "idx": 1611,
+  "key": "progress.S.recruit.2",
+  "en": "The second recruit has joined you. One more, and the plan can commence."
+ },
+ {
+  "idx": 1612,
+  "key": "progress.S.recruit.3",
+  "en": "The third one has joined. You must enact your plan! Folk have started gathering, awaiting you. Meet them in the Palace."
+ },
+ {
+  "idx": 1614,
+  "key": "progress.S.recruit.4",
+  "en": "You have more than enough followers. Time is short. It's time to act! Go to the Palace!"
+ },
+ {
+  "idx": 1540,
+  "key": "progress.W.kill.1",
+  "en": "The first sacrifice has been made. A faint rumbling resounds."
+ },
+ {
+  "idx": 1541,
+  "key": "progress.W.kill.2",
+  "en": "The devilish servants' blood flows in the second sacrifice. The earth trembles. Something stirs."
+ },
+ {
+  "idx": 1542,
+  "key": "progress.W.kill.3",
+  "en": "The final sacrifice has been made! The rumbling sounds like a heartbeat. You must begin. Go to the Watchtower."
+ },
+ {
+  "idx": 1543,
+  "key": "progress.W.kill.4",
+  "en": "Enough blood! You must act! Rush to the Watchtower!"
+ },
+ {
+  "idx": 0,
+  "key": "progress.W.ritual.1",
+  "en": "The first shrine has been restored. The ancient heartbeat grows stronger."
+ },
+ {
+  "idx": 1,
+  "key": "progress.W.ritual.2",
+  "en": "The second shrine thrums with ancient power. Something stirs. Let the ritual commence at the Watchtower!"
+ },
+ {
+  "idx": 2,
+  "key": "progress.W.ritual.3",
+  "en": "The sense of anticipation is overpowering. You must begin! Rush to the Watchtower!"
+ },
+ {
+  "idx": 1613,
+  "key": "quest.N.deliver.spent",
+  "en": "The pagan relic crumbles to dust. Candles at the altar dim and fade as the shrine's power is spent. No more pagan items can be destroyed here."
+ },
+ {
+  "idx": 1692,
+  "key": "quest.W.deliver.spent",
+  "en": "A flicker of light dances in the empty eye sockets of the animal skull at the center of the shrine as its power is restored. The artifact, now drained, crumbles to dust. This shrine is restored."
+ },
+ {
+  "idx": 1973,
+  "key": "solo.daysremain",
+  "en": "Days remaining: [[wv:Solo.Days_remaining]]"
+ },
+ {
+  "idx": 1394,
+  "key": "solo.daysremain.1",
+  "en": "Only 1 day remains."
+ },
+ {
+  "idx": 276,
+  "key": "solo.ending.N",
+  "en": "The power of faith was not enough. The Nun, determined as she was, lost her race against time, and as she failed, the famine triumphed."
+ },
+ {
+  "idx": 292,
+  "key": "solo.ending.S",
+  "en": "Despite his determination and desperate strength, the Soldier lost his race against the encroaching famine."
+ },
+ {
+  "idx": 305,
+  "key": "solo.ending.W",
+  "en": "The Woodsman's time ran out. As the town succumbed to famine, the sleeper remained dormant. All hope was lost."
+ },
+ {
+  "idx": 137,
+  "key": "solo.ending.all",
+  "en": "Rats feasted on the ruins of the town. Those unlucky enough to live succumbed to starvation or madness. For many years to come, few dared to mention the cursed town by name."
+ },
+ {
+  "idx": 2010,
+  "key": "solo.extratime",
+  "en": "The town is not at risk of being devoured by the tide of rats for a few more days."
+ },
+ {
+  "idx": 79,
+  "key": "solo.extratime.hard.less",
+  "en": "[info]You gain 2 extra days.[/info]"
+ },
+ {
+  "idx": 207,
+  "key": "solo.extratime.hard.more",
+  "en": "[info]You gain 3 extra days.[/info]"
+ },
+ {
+  "idx": 1531,
+  "key": "solo.extratime.nothard.less",
+  "en": "[info]You gain 3 extra days.[/info]"
+ },
+ {
+  "idx": 1599,
+  "key": "solo.extratime.nothard.more",
+  "en": "[info]You gain 4 extra days.[/info]"
+ },
+ {
+  "idx": 762,
+  "key": "solo.finale.fail",
+  "en": "You fought bravely, but time is up. As rats devour all that remains, there's no hope for you to save the town."
+ },
+ {
+  "idx": 189,
+  "key": "solo.finale.fail.N",
+  "en": "Despite all your devotion, you were still not strong enough."
+ },
+ {
+  "idx": 190,
+  "key": "solo.finale.fail.S",
+  "en": "What can a single mortal do against divine wrath?"
+ },
+ {
+  "idx": 191,
+  "key": "solo.finale.fail.W",
+  "en": "You were the last hope of the sleeping one. And you have failed."
+ },
+ {
+  "idx": 80,
+  "key": "solo.opening",
+  "en": "It all hinges upon you, and you know that, as the rats devour what little food is left and people quickly lose their hope, you're in a race against time. Hurry!"
+ },
+ {
+  "idx": 796,
+  "key": "solo.statupgrade",
+  "en": "Your experience grows. [[i:pip_gain]][[i:pip]]."
+ },
+ {
+  "idx": 140,
+  "key": "solo.warning",
+  "en": "Time is running out, and you have made no real progress on your path… you must act soon, or all hope is lost!"
+ },
+ {
+  "idx": 761,
+  "key": "solo.warning2",
+  "en": "Don't become complacent! Time is not on your side!"
+ }
+]
