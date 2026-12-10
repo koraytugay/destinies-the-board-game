@@ -3,7 +3,7 @@
 
 ## Non-finale (show)
 
-### [ ] #1456
+### [x] #1456: take
 EN: "We've been blessed by the presence of the three judges. Before you're judged by…" She shudders. "…Him, you must pass through them. But beware; you will be forced to give much of yourself! Do not undertake the trials lightly!"
 
 [[s:gain.power.1]]
