@@ -37,7 +37,7 @@
 - #1723: *Tell him his debt is paid* = `Ona artık borcu kalmadığını söyle` (bare `borcunun` in a button reads as yours).
 - #1952: *Get out!* taken as the player leaving = `Dışarı çık!`
 - #1719, #1721: *God's Test* = `Tanrı'nın Sınavı`; *the Demon* (Rat King) = `İblis`.
-- #1801, #1792, #1797, #1798, #1799, #1802: buttons that finish #4560's *You turn your thoughts toward…*; written in the dative (`…Tek Ağaç'a.`), so #4560 must end on a verb that takes it (e.g. `Düşüncelerini çeviriyorsun…` before the buttons: `…düşüncelerin şuraya yöneliyor…`).
+- #1801, #1792, #1797, #1798, #1799, #1802: buttons that finish #4560's *You turn your thoughts toward…*; written in the dative (`…Tek Ağaç'a.`), so #4560 must end on a phrase that takes it (e.g. `Düşüncelerini çeviriyorsun…`).
 - #1737, #1744, #1746: *the shrine* (oak door; purify a ritual artifact there) = the Shrine to the Fallen → `anıt`, as in #1022.
 - #1747–#1781: the Nun's procession roles (bear the cross / repent / defend); the reasons kept short after `seç;`.
 - #1742: *Ask her what's wrong* = `Ona neyin yolunda gitmediğini sor` (no bare possessive); #1784, #1794: `Onların` added (bare `ruhlarını` / `korkularını` would read as yours).
