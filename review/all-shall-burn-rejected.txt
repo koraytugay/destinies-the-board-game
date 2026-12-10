@@ -29,3 +29,4 @@
 #1357: tears/glow order; user says both are fine, keep
 #95: bir ses duyuyorsun kept: the English leaves the speaker open (rule 7)
 #409: Onu kılıçtan geçir kept (user)
+#1456: « Sen yargılanmadan önce… » … « …O'nun tarafından, kept (user); only the last sentence changed

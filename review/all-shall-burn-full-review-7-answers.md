@@ -3,14 +3,14 @@
 
 ## Show
 
-### [ ] #1456
+### [x] #1456: only the last sentence
 EN: "We've been blessed by the presence of the three judges. Before you're judged by…" She shudders. "…Him, you must pass through them. But beware; you will be forced to give much of yourself! Do not undertake the trials lightly!"
 
 [[s:gain.power.1]]
 TR: « Üç yargıcın varlığıyla kutsandık. Sen yargılanmadan önce… » Falcı ürperiyor. « …O'nun tarafından, onların yargısından geçmelisin. Ama dikkat et; kendinden çok şey vermek zorunda kalacaksın! Bu sınavlara hafife alarak girme! »
 
 [[s:gain.power.1]]
-Fix: « Üç yargıcın varlığıyla kutsandık. Seni yargılayacak olan… » Falcı ürperiyor. « …O'ndan önce, onların yargısından geçmelisin. Ama dikkat et; kendinden çok şey vermek zorunda kalacaksın! Bu sınavları hafife alma! »
+Fix: « Üç yargıcın varlığıyla kutsandık. Sen yargılanmadan önce… » Falcı ürperiyor. « …O'nun tarafından, onların yargısından geçmelisin. Ama dikkat et; kendinden çok şey vermek zorunda kalacaksın! Bu sınavları hafife alma! »
 
 [[s:gain.power.1]]
 Why: Back-translation reads 'Before you are judged… by Him, you must pass through their judgment': 'O'nun tarafından' lands after the 'önce' clause and attaches to 'geçmelisin'. 'hafife alarak girme' is also a calque of 'do not undertake lightly'.
