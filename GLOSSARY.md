@@ -98,6 +98,7 @@ One line per English word that always has the same Turkish: `` - `english` → `
   - effort die = Efor zarı
   - tile = karo
   - Action Marker = Eylem işaretçisi
+  - Skill Marker = Beceri işaretçisi (*Place a new X at 8* = `8'e yeni bir X yerleştir.`)
   - Trait card = Özellik kartı
   - Adversity card = Felaket kartı
   - Trade stack = Ticaret destesi

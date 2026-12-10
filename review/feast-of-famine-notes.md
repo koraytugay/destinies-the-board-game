@@ -22,3 +22,6 @@
 - #1151: *the one who has been awakened* (the antlered figure, the Woodsman path's sleeping one) = `uyandırılan`.
 - #1187: *their own, living, Saint* = `kendi aralarından çıkmış yaşayan Aziz'lerine` (Saint capitalised as in the English).
 - #1222: *devours it* (the scanned item thrown to the swarm) left as `onu`.
+- #318: *It beats its wings* opens with `Melek` (named for clarity); *the vile talismans you destroyed* (ritual items) = `tılsımlar`; *the circle by the river* = `çember`.
+- #520, #512: *Skill Marker* = `Beceri işaretçisi` (added to GLOSSARY game terms, after *Beceri testi* / *Eylem işaretçisi*).
+- #554: *she* (fence, tools) taken as the Orphan Girl with the sheep; no name in the Turkish either.
