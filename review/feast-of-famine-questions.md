@@ -33,7 +33,7 @@ English: *people from the town of Sceau gathered at a humble feast.* (a French s
 - A: keep `Sceau`, with suffixes after an apostrophe: `Sceau'da`, `Sceau'nun` (pick)
 - B: write it as pronounced: `Sö`
 - C: `Seau`
-Answer:
+Answer: A, keep `Sceau` (`Sceau'da`, `Sceau'nun`)
 
 ## 6. The Nun's other name
 English: alternative player name for the Nun: *Pilgrim.* (`Hacı` reads as a Muslim pilgrim.)
