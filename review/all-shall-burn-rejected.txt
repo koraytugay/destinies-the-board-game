@@ -27,3 +27,4 @@
 #697: 'Gülümsemekten kendini alıkoymuyorsun' kept; user: don't copy #1130's 'kendine bir gülümseme izni veriyorsun'
 #609: 'Bunlar, şeyin surları…' kept as the natural Turkish trail-off (user)
 #1357: tears/glow order; user says both are fine, keep
+#95: bir ses duyuyorsun kept: the English leaves the speaker open (rule 7)

@@ -57,7 +57,7 @@
  "1299": "[[sg:tile.destroy]]\n\n[tech]Tüm oyuncu minyatürlerini [[mt:Descent]] karosundan [[mt:River]] karosuna taşı[/tech]\n\n[[s:lose.stats.all]]",
  "1304": "Ölümlünün Sesi gitti; sonunda öbür tarafa geçti.\n\n[[s:progress.feedback.souls]]",
  "1306": "Ölümlünün Sesi gitti; sonunda öbür tarafa geçti.\n\n[[s:gain.exp.1]]\n[[s:gain.coin.1]]",
- "1312": "Başka bir canavar toprakları kasıp kavuruyor. Lanetli kışın eski masallarını hatırlatan, kurda benzer bir canavar. Ürpertici uluma yankılanırken kamp harabeye dönmüş hâlde yatıyor.\n\n[tech]Tüm oyuncular[/tech]\n[[s:lose.dice.1]]",
+ "1312": "Başka bir canavar toprakları kasıp kavuruyor. Lanetli kışın eski masallarını hatırlatan, kurda benzer bir canavar. Ürpertici uluma yankılanırken kamp harabeye dönmüş.\n\n[tech]Tüm oyuncular[/tech]\n[[s:lose.dice.1]]",
  "1314": "[[s:poi.beast.thanks]] Kazanacak hiçbir şeyin yoktu, yine de onlara yardım ettin. Bu unutulmayacak.\n\n[[s:gain.food]]\n[[s:gain.exp.1]]",
  "1317": "Veba Kadını gitti. Yine geri dönecek mi? [[s:poi.maiden.winner]] Övgüye hâlâ alışık değilsin.\n\n[[s:progress.feedback.monsters]]\n[[s:gain.reapersblade]]",
  "1305": "Veba Kadını gitti. Yine geri dönecek mi? [[s:poi.maiden.winner]] Bunu hiçbir karşılık beklemeden yaptın, ama ödüllendiriliyorsun.\n\n[[s:gain.reapersblade]]\n[[s:gain.exp.1]]",
