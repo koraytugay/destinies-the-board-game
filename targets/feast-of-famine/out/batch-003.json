@@ -1,5 +1,5 @@
 {
- "876": "Yem olarak getirdiğin şey hiçbir işe yaramıyor. Zorla yarıp geçmek zorunda kalıyor, kurtulana dek sayısız ısırık yiyorsun.\n\n[[s:lose.last-scanned]]\n[[s:lose.dexterity.1]]\n[[s:lose.dice.1]]",
+ "876": "Yem olarak getirdiğin şey hiçbir işe yaramıyor. Zorla yarıp geçmek zorunda kalıyorsun, kurtulana dek sayısız ısırık yiyorsun.\n\n[[s:lose.last-scanned]]\n[[s:lose.dexterity.1]]\n[[s:lose.dice.1]]",
  "880": "Kilide vuruyorsun ve birkaç darbeden sonra silahın kırılıyor. Neyse ki kilidi, zorlayıp açabileceğin kadar göçertmişsin.\n\n[[s:lose.last-scanned]]",
  "884": "Tıslayarak sana saldırıyor, boynuzlarıyla seni şişlemek için başını eğiyor. Ona vurmaya çalışıyorsun, ama derme çatma silahının menzili çok kısa! Darbe canını yakıyor ve kanını akıtıyor, ama karşılığında baltanı o habis küçük şeytanın kafatasına gömüyorsun.\n\n[[s:lose.power.1]]\n[[s:lose.last-scanned]]",
  "889": "Şeytan çığlık atıyor! Kendininkinden büyük bir gücün varlığına dayanamayıp kendini kuleden balıklama aşağı atıyor. Aşağıda parçalanmış bedenini buluyorsun.\n\n[[s:lose.last-scanned]]",
@@ -13,7 +13,7 @@
  "863": "Gün doğumu seni karşılıyor. Dün geceden neredeyse hiçbir şey hatırlamıyorsun. Çılgınca kutlamalar etrafında hâlâ bütün hızıyla sürüyor, ama dün seni ele geçiren şey her neyse artık gitmiş gibi. Açlık dışında. Açlık hâlâ orada.\n\n[[s:gain.exp.1]]\n[[s:lose.dice.all]]",
  "866": "Eğlenenlerin geri kalanını saran aynı sersemlik seni de ele geçiriyor. Ateşlerle aydınlanan çılgın eğlencede çembere girip herkesin gözü önünde dans ediyorsun. Bazıları, deliler gibi gülerek, emeğin için sana para atıyor. Uyandığında hâlâ biraz paran var. Seni ne ele geçirmişti?\n\n[[s:gain.coin.2]]\n[[s:gain.dexterity.1]]",
  "869": "Hâlâ yarı sarhoş uyanıyorsun; dün geceki karanlık kutlamalardan aklında yalnızca belli belirsiz bir anı kalmış. Dün seni ne ele geçirmişti? Neden bu kadar açsın?\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]",
- "856": "Bir kız sana bir içki uzatıyor. Gözleri bomboş; tuhaf, doğal olmayan bir şekilde gülüyor. İçiyorsun. Sonra bir daha. Bir şekilde, aynı delilik seni de ele geçirmeden kutlamalardan ayrılacak kadar aklını korumayı başarıyorsun.\n\n[[cs:poi.Feast.reward.drink]]\n[[s:gain.intelligence.1]]",
+ "856": "Bir kız sana bir içki uzatıyor. Gözleri bomboş; doğal olmayan bir biçimde gülüyor. İçiyorsun. Sonra bir daha. Bir şekilde, aynı delilik seni de ele geçirmeden kutlamalardan ayrılacak kadar aklını korumayı başarıyorsun.\n\n[[cs:poi.Feast.reward.drink]]\n[[s:gain.intelligence.1]]",
  "858": "Kalıntıyı havaya kaldırıp şölen halkından bazılarının dikkatini çekiyorsun… Sonra onu yere çarpıp çizmenin altında eziyorsun. Bazıları, transa geçmiş gibi olmalarına rağmen hayranlıkla izliyor. Bazıları da, senin kararlılığınla büyüleri bozulunca koşup evlerine saklanıyor.\n\n[[s:lose.last-scanned]]\n[[s:gain.power.1]] [[s:gain.dexterity.1]] [[s:gain.intelligence.1]]",
  "864": "Yok etmek için putperest ibadetine ait bir ritüel eşyasına ihtiyacın var. Şimdilik çabaların görmezden geliniyor.",
  "871": "Bu küçük tapınağı onarmak için bir Ritüel eşyasına ihtiyacın var!",
