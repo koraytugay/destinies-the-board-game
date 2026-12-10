@@ -21,7 +21,7 @@ TR: Beyaz kumaşa dokunuyor; parmakları üzerinde yanık izleri bırakıyor. «
 Fix: Beyaz kumaşa dokunuyor; parmakları kumaşta yanık izleri bırakıyor. « Bunu hatırlıyorum. Artık senin, ruhuna bağlı. Onu iyi kullan. »
 Why: 'parmakları üzerinde' can be read as 'on her fingers' (burn marks left on the fingers); naming the cloth settles it.
 
-### [ ] #976
+### [x] #976: keep
 EN: A devilish trader laughs as the innocent sign away their souls.
 TR: Şeytani bir tüccar kahkahalar atıyor; masumlar ruhlarını imzalayıp ona devrediyor.
 Fix: Şeytani bir tüccar kahkahalar atıyor; masumlar ruhlarını bir imzayla ona devrediyor.
