@@ -48,3 +48,8 @@
 - #1563, #1564: the carry-over *#4560* is idx 1563 (*You turn your thoughts toward…*) = `Düşüncelerini çeviriyorsun…`; #1564 `Düşüncelerini çevir…` (both take the dative buttons).
 - #850, #41, #90: the masked, antlered *figures* of the stone-circle vision = `karaltı(lar)`.
 - #1595, #1516: *heavenly trumpet(s)* = `cennetin borazanları` / `Cennetten bir borazan sesi`; *the angel* (finale) = `Melek`; *procession* = `alay`.
+- #2099, #1815: the procession role *the Repentant* = `Tövbekâr` (capitalised, as in the English).
+- #1236, #1474, #2099: *(un)holy / dark aura* = `kutsal / uğursuz / karanlık hâle`; #1820 *unholy fire* = `uğursuz bir ateş`.
+- #971, #1834: *the Lord's / God's messenger* (the angel) = `Rab'bin / Tanrı'nın elçisi`; #116 *Holy One* (the angel to the Nun) = `Kutsal Olan`.
+- #1606, #1445: *the beast* (the devil at the procession) kept as `şeytan` (not switched to `yaratık`).
+- #1512: the English has no final period (*Even as they start dying*); a period added.
