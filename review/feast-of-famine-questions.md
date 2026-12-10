@@ -26,7 +26,7 @@ English: *Among them, a small, laughing devil beckons.* (also *imp*, *devilish s
 - A: `şeytan` / `küçük şeytan` (pick)
 - B: `iblis`
 - C: `cin`
-Answer:
+Answer: A, `şeytan` / `küçük şeytan`. Other scenarios don't constrain word choices here.
 
 ## 5. The town's name
 English: *people from the town of Sceau gathered at a humble feast.* (a French spelling, read roughly "Sso")

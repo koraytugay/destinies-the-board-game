@@ -2,6 +2,8 @@
 
 Read this before translating. Add new recurring terms to the right section. Scenario-specific names go under that scenario's heading. Create a heading for a new scenario.
 
+Each scenario is distinct (user): a word another scenario uses for something else is no reason against it here. Consistency holds within a scenario and for shared terms (items, menus, game terms).
+
 ## User decisions (override everything below)
 A settled word goes here (and in Avoid if a variant must not appear); a settled rule goes in TRANSLATOR.md.
 - *Your conscience weighs heavy* = `Vicdanın sana ağır geliyor` (judged fine; don't re-raise).
@@ -184,7 +186,7 @@ Open name questions are in `review/feast-of-famine-questions.md`; the picks belo
   - Orphan Girl / the Orphan = `Yetim Kız` / `Yetim` (the thief of the outskirts; also `poi.Thief`; the same person as the Farmer's *thieving wench*); *Thieves' Camp* = `Hırsızların Kampı`.
   - Road Warden / the Warden = `Yol Bekçisi` / `Bekçi` (user; likes his drink and music; he lives to the west; not the Gardener or the Innkeeper).
   - Rat King = `Fare Kral` (the hellish beast of the palace; *the King* = `Kral`; *Light-Bringer* in its rhyme = `Işık Getiren`); rat = `fare`, Rat Swarm = `Fare Sürüsü`, *vermin* = `haşarat`.
-  - devil / imp (the small horned rat-like creatures; *devilish* = `şeytani`) = `şeytan` / `küçük şeytan`; *beast of hell* = `Cehennem canavarı`; hell = `cehennem`. Not `İblis` (that is the Demon of Hunger of other scenarios).
+  - devil / imp (the small horned rat-like creatures; *devilish* = `şeytani`) = `şeytan` / `küçük şeytan` (user); *beast of hell* = `Cehennem canavarı`; hell = `cehennem`.
   - the Lord's angel = `Rab'bin meleği` (*Angel* = `Melek`); the figure crowned with antlers = `boynuzlu` (*crowned with antlers* = `geyik boynuzlarıyla taçlanmış`); ghostly warrior of old = `eski çağlardan kalma bir savaşçı hayaleti`.
 - Places: Convent = `Rahibe Manastırı` (user; `Manastır` alone is the Abbey of other scenarios); Mystic Pond = `Gizemli Gölet`; Bakery = `Fırın`; Blacksmith's Workshop = `Demirci Atölyesi`; Carpenter's Workshop = `Marangoz Atölyesi`; Abandoned Orchard = `Terk Edilmiş Meyve Bahçesi` (*orchard* = `meyve bahçesi`); Blooming Grove = `Çiçek Açmış Koru`; Healer's Hut = `Şifacı'nın Kulübesi`; Witch's hut = `Cadı'nın Kulübesi`; Watchtower = `Gözetleme Kulesi`; Infested Barn = `Fare Basmış Ahır`; Infested Cart = `Fare Basmış Araba`; Barn = `Ahır` (the large barn of the field); Inn = `Han`; Bell Tower = `Çan Kulesi`; Chapel = `Şapel` (Kilise is the church of other scenarios); Farmhouse = `Çiftlik Evi`; Sacred Tree = `Kutsal Ağaç`; Lone Tree (`poi.LoneTree`, the tall dead tree) = `Tek Ağaç`; Ruined Palace = `Yıkık Saray`; Rat Palace = `Fare Sarayı` (the English also says *mansion* / *estate* for the same place: `konak` / `malikâne` in prose); Broken Bridge = `Yıkık Köprü`; Stone Circle = `Taş Çemberi`; Water Wheel = `Su Çarkı`; Shrine to the Fallen = `Düşenlerin Anıtı`; Shorn Field = `Biçilmiş Tarla`; Convent = `Rahibe Manastırı` (Manastır is the Abbey of other scenarios); Finale = `Final`.
 - Land and tiles: the Overlook = `Seyir Tepesi`; Wildwood(s) = `Yaban Ormanı`; Witchwood = `Cadıorman`; the Outskirts = `varoşlar`; Town Square = `Meydan`; South Town = `Güney Mahallesi`; Eastern / Western Fields = `Doğu / Batı Tarlaları`; Estate = `Malikâne`; Crossing = `Geçit`; Orchards = `Meyve Bahçeleri`. `[[mt:…]]` tile names are placeholders: copy them unchanged.
