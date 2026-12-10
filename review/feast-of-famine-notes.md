@@ -90,3 +90,6 @@
 - #1020: *The Healer quarreled* = `Şifacı benimle kavga etti` (with her, implied).
 - #702: *it* (the drowning imp) named `Şeytanın` (bare `boğuluşunu` could read as yours).
 - progress.*: *the Palace* = `konağa` (lowercase, as #1128); *recruit* (S path) = `yandaş`; W-path *shrine restored* = `küçük tapınak yeniden canlandırıldı` (as #486).
+- #1670, #49, #1638 (`talk.PoisonBrewing.*`): the poison-brewing *she* not identified; left unnamed.
+- #1271: *the village* kept as `köyün` (the town elsewhere is `kasaba`).
+- #1976: *the road leading to the fields to the old estate* read as the fields toward the estate.
