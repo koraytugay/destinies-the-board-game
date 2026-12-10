@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1017,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "You fall to your knees and beg. All the cruel contempt you had for your subjects and enemies feels so impossibly heavy. The man silences you.",
+  "old": "Dizlerinin üstüne çöküp yalvarıyorsun. Halkına ve düşmanlarına duyduğun bütün o zalim küçümseme imkânsız derecede ağır geliyor. Adam seni susturuyor.",
+  "new": "Dizlerinin üstüne çöküp yalvarıyorsun. Halkına ve düşmanlarına duyduğun bütün o zalim küçümseme akıl almaz derecede ağır geliyor. Adam seni susturuyor.",
+  "why": "'imkânsız derecede ağır' is a calque of 'impossibly heavy'; the scenario says 'akıl almaz derecede' elsewhere (#184, #1105, #823)."
+ }
+]
