@@ -31,15 +31,16 @@ After setup, write the steps below as a checklist into `targets/<target>/PROGRES
    - Don't ask what the rules or glossary already settle, or about one line's wording.
    - At most 15, the ones touching most lines first. Each with the English sentence, 2–3 full Turkish options and your pick. No endings.
    - Record each answer in GLOSSARY.md (a word) or TRANSLATOR.md (a rule).
-6. **Apply the answers** to every line they touch (prompt 4). Judge, apply, check.
+6. **Apply the answers** to every line they touch (prompt 4). Judge, apply (`fix --user`), check.
 7. **Loop rounds** (below) until clean or a safety stop.
-8. **Finish.** `lint` clean, `apply` (game running: tell the user to close it), empty `review/` of the target except the rejected list and the pending file, delete `targets/<target>/PROGRESS.md`, update **Done** above, commit, push. Report: mistakes per round, and whether it ended clean or at a safety stop.
+8. **Finish.** `lint` clean, `apply` (game running: tell the user to close it), empty `review/` of the target except the rejected list, the pending file and the locks, delete `targets/<target>/PROGRESS.md`, update **Done** above, commit, push. Report: mistakes per round, and whether it ended clean or at a safety stop.
 
 ## Review rounds
 - **Kinds of read:** side-by-side (prompt 1), Turkish only (2), blind back-translation (3). The loop rotates through them, each round a different kind from the round before, **starting with back-translation** (it found the most mistakes). Reviewers share blind spots; a new kind of read finds what they all missed.
 - **Reviewers:** Sonnet (its fixes were taken far more often than Opus's or Fable's). Rounds 1–2: one per chunk. Loop rounds: **one reviewer** per chunk, **mistakes and questions only** (no polish: it is never shown and costs the most output).
 - **Labels:** each finding is a `mistake` (wrong meaning, wrong person or owner, added or dropped content, grammar, a broken or calqued phrase, anything a reader would stumble on), `polish` (correct and readable, but could be better) or `question` (a doubt only the user can settle). Good polish is applied too, but **only mistakes count**: polish never runs out, mistakes do.
 - **Judge** (Claude, main session): take, edit or reject each finding against TRANSLATOR.md, relabelling where needed. `python3 -I tool.py fix <target> review/<files> --skip <rejected idx>`, then **Every change, before committing** below. Rejected findings go to `review/<target>-rejected.txt` as `#idx: reason`. A finding you cannot confidently take or reject, or a `question` in a loop round that no rule decides, goes on the review page; it never holds up the run.
+- **No looping** (enforced by `fix` and `ask`, state in `review/<target>-locks.json`, kept for good): a review changes a line once; a further change, or a return to an earlier wording, goes to the review page; a line the user has decided is never proposed again. Correcting a not-yet-committed change is part of that change. `--user` is only for findings that carry out the user's own answers (step 6).
 - **Record** in PROGRESS.md, counts after judging: `round N: <kind>, M mistakes, P polish`. 
 - **Clean:** one loop round with no mistake taken. Then stop.
 - **Hand-off to the user:** when a loop round's findings (all labels, before judging) are **20 or fewer**, stop the loop. Don't judge or apply them: put them all on the review page, then finish (step 8) without waiting.

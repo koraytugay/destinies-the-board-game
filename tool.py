@@ -7,7 +7,7 @@ French is never a source. All binary work lives here; translators only write JSO
   python3 -I tool.py setup <target>         # start a target listed in targets.json: build batches from the game file
   python3 -I tool.py check <target> <batch> # validate one out/ batch against its input
   python3 -I tool.py apply [--dry-run] [target ...]   # write out/ into the game files' French field, verify
-  python3 -I tool.py fix <target> <review.json ...> [--skip idx,idx]  # write reviewers' {idx, old, new} into out/
+  python3 -I tool.py fix <target> <review.json ...> [--skip idx,idx] [--user]  # write reviewers' {idx, old, new} into out/
   python3 -I tool.py lint <target>          # whole-target warnings: same English worded differently, GLOSSARY avoid words and checked terms, dropped hedges
   python3 -I tool.py ask <target> <review.json ...> "idx=why it is in doubt" ...  # put doubtful findings on the review page
   python3 -I tool.py serve                  # the review page, for the user (review.command does this); no Claude needed
@@ -182,10 +182,44 @@ def check(t, name, quiet=False):
     if not quiet: print('\n'.join(errs) or f'{t}/{name}: OK ({len(inp)} entries)')
     return errs
 
+# ---- limits, so reviews cannot loop on a line ----
+# review/<target>-locks.json: {"auto": [idx a review has changed], "user": [idx the user has decided]}
+def locks(t):
+    p = f'{HERE}/review/{t}-locks.json'
+    d = json.load(open(p)) if os.path.exists(p) else {}
+    out = {k: set(d.get(k, [])) for k in ('auto', 'user')}
+    p = f'{HERE}/review/{t}-rejected.txt'  # earlier decisions: "#idx: … (user …)" or "#idx: user …"
+    if os.path.exists(p): out['user'] |= {int(i) for i in re.findall(r"^#(\d+): (?=.*(?:\(user|\buser\b)).*", open(p).read(), re.M)}
+    return out
+
+def lock(t, kind, idxs):
+    p = f'{HERE}/review/{t}-locks.json'
+    d = json.load(open(p)) if os.path.exists(p) else {}
+    d[kind] = sorted(set(d.get(kind, [])) | set(idxs))
+    if d[kind]: json.dump(d, open(p, 'w'))
+
+def committed(t, idxs):
+    """{idx: [every committed text of that line, newest first]}"""
+    out = {i: [] for i in idxs}
+    for name in batch_names(t):
+        path = f'targets/{t}/out/{name}'
+        git = lambda *a: subprocess.run(['git', *a], cwd=HERE, capture_output=True, text=True, check=True).stdout
+        here = [i for i in idxs if os.path.exists(f'{HERE}/{path}') and str(i) in json.load(open(f'{HERE}/{path}'))]
+        if not here: continue
+        for rev in git('log', '--format=%H', '--', path).split():
+            old = json.loads(git('show', f'{rev}:{path}'))
+            for i in here:
+                if str(i) in old: out[i].append(old[str(i)])
+    return out
+
 def fix(t, args):
     """Write review findings into out/. A finding is written only if its `old` is exactly the current text and
-    `new` keeps the placeholders; the others are listed, and the exit status is 1."""
+    `new` keeps the placeholders; the others are listed, and the exit status is 1. The limits: a line the user has
+    decided is dropped; a line a review changed before, or a return to an earlier wording, goes to the review page.
+    --user (the findings carry out the user's own answers) skips the limits."""
     skip = set()
+    by_user = '--user' in args
+    if by_user: args.remove('--user')
     if '--skip' in args:
         n = args.index('--skip'); skip = {int(x) for x in args[n+1].split(',')}; del args[n:n+2]
     todo, bad = {}, []
@@ -195,7 +229,21 @@ def fix(t, args):
             if i in skip or x.get('label') == 'question': continue  # questions are settled by the user, not written
             if i in todo and todo[i]['new'] != x['new']: bad.append(f'#{i}: two different fixes, merge them by hand')
             todo[i] = x
+    held = []
+    if not by_user:
+        lk = locks(t); cur = {i: tr for i, k, en, tr in load(t)}; hist = committed(t, list(todo))
+        for i in list(todo):
+            new = todo[i]['new']
+            if cur.get(i) is None or cur[i] == new: continue
+            if i in lk['user']: print(f'#{i}: the user decided this line, finding dropped'); del todo[i]; continue
+            if hist[i] and cur[i] != hist[i][0]: continue  # already being changed now: correcting that change
+            why = ('This would bring back an earlier wording of the line.' if new in hist[i] else
+                   'A review already changed this line once.' if i in lk['auto'] else None)
+            if why:
+                x = todo.pop(i); hold(t, i, why, cur[i], x); held.append(i)
     done, more = write(t, todo)
+    if not by_user: lock(t, 'auto', done)
+    if held: print(f'held for the user on the review page: {", ".join("#%d" % i for i in held)}')
     bad += more
     print('\n'.join(bad + [f'{t}: {len(done)} fixes written, {len(bad)} not']))
     if bad: sys.exit(1)
@@ -330,27 +378,33 @@ def save_pending(t, items):
     with open(p + '.tmp', 'w') as f: json.dump(items, f, ensure_ascii=False, indent=1)
     os.replace(p + '.tmp', p)
 
+def hold(t, i, doubt, cur, *findings):
+    """Put one line on the review page -> False if it proposes nothing but the current text."""
+    items = {x['idx']: x for x in load_pending(t)}
+    it = items.setdefault(i, {'idx': i, 'old': cur, 'proposals': []})
+    if it['old'] != cur: it.update(old=cur, proposals=[]); it.pop('choice', None)
+    it['doubt'] = doubt
+    for x in findings:
+        if x['new'] != cur and x['new'] not in [p['new'] for p in it['proposals']]:
+            it['proposals'].append({'new': x['new'], 'why': x.get('why', '')})
+    if not it['proposals']: del items[i]
+    save_pending(t, sorted(items.values(), key=lambda x: x['idx']))
+    return i in items
+
 def ask(t, args):
     notes = {int(k): v for k, v in (a.split('=', 1) for a in args if re.match(r'\d+=', a))}
     cur = {i: tr for i, k, en, tr in load(t)}
-    items = {x['idx']: x for x in load_pending(t)}
     found = {}
     for f in (a for a in args if not re.match(r'\d+=', a)):
         for x in json.load(open(f)):
             if int(x['idx']) in notes: found.setdefault(int(x['idx']), []).append(x)
     bad = [f'#{i}: no finding in these files' for i in notes if i not in found]
+    decided = locks(t)['user']
     for i, xs in found.items():
-        if cur.get(i) is None: bad.append(f'#{i}: no such translated idx'); continue
-        it = items.setdefault(i, {'idx': i, 'old': cur[i], 'proposals': []})
-        if it['old'] != cur[i]: it.update(old=cur[i], proposals=[]); it.pop('choice', None)
-        it['doubt'] = notes[i]
-        for x in xs:
-            if x['new'] != cur[i] and x['new'] not in [p['new'] for p in it['proposals']]:
-                it['proposals'].append({'new': x['new'], 'why': x.get('why', '')})
-    for i in [i for i in found if i in items and not items[i]['proposals']]:
-        del items[i]; bad.append(f'#{i}: proposes nothing but the current text, nothing to decide')
-    save_pending(t, sorted(items.values(), key=lambda x: x['idx']))
-    print('\n'.join(bad + [f'{t}: {len(items)} on the review page']))
+        if cur.get(i) is None: bad.append(f'#{i}: no such translated idx')
+        elif i in decided: print(f'#{i}: the user decided this line, finding dropped')
+        elif not hold(t, i, notes[i], cur[i], *xs): bad.append(f'#{i}: proposes nothing but the current text, nothing to decide')
+    print('\n'.join(bad + [f'{t}: {len(load_pending(t))} on the review page']))
     if bad: sys.exit(1)
 
 def answers(t, args):
@@ -374,6 +428,7 @@ def answers(t, args):
         with open(f'{HERE}/review/{t}-rejected.txt', 'a') as f:
             f.writelines(f"#{x['idx']}: current line kept (user)\n" for x in kept)
     gone = set(done) | {x['idx'] for x in kept}
+    lock(t, 'user', gone)
     save_pending(t, [x for x in items if x['idx'] not in gone])
     print('\n'.join(bad + [f'{t}: {len(done)} written, {len(kept)} kept, {len(items) - len(gone)} left on the page']))
     if bad: sys.exit(1)
