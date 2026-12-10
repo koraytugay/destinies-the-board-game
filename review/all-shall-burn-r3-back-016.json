@@ -16,5 +16,23 @@
   "old": "Evet. Artık daha fazlasına dönüştüğü için dile getirdiği bilgelik kadim ve korkunç. Omzuna bir karga konuyor.",
   "new": "Evet. Artık daha fazlasına dönüştüğü için dile getirdiği bilgelik kadim ve korkunç. Senin omzuna bir karga konuyor.",
   "why": "After a sentence about her, bare \"Omzuna\" was read as her shoulder; the crow lands on the player's."
+ },
+ {
+  "idx": 972,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "The second soul, selflessly helped. Is there hope for you after all?",
+  "old": "İkinci ruha da özveriyle yardım ettin. Sonuçta senin için de bir umut olabilir mi?",
+  "new": "İkinci ruha da özveriyle yardım ettin. Yoksa senin için de bir umut mu var?",
+  "why": "Back-translation shows \"Sonuçta ... olabilir mi?\" as a calque of \"after all\"; \"Sonuçta\" reads as \"in conclusion\", not as the surprised \"after all\"."
+ },
+ {
+  "idx": 346,
+  "label": "mistake",
+  "category": "word",
+  "en": "The darkness hungers.",
+  "old": "Karanlık aç.",
+  "new": "Karanlığın karnı aç.",
+  "why": "Meaning survived back-translation, but \"Karanlık aç\" standing alone is also read as \"open the darkness / turn on dark\" (homograph aç)."
  }
 ]
