@@ -41,3 +41,7 @@
 - #1737, #1744, #1746: *the shrine* (oak door; purify a ritual artifact there) = the Shrine to the Fallen → `anıt`, as in #1022.
 - #1747–#1781: the Nun's procession roles (bear the cross / repent / defend); the reasons kept short after `seç;`.
 - #1742: *Ask her what's wrong* = `Ona neyin yolunda gitmediğini sor` (no bare possessive); #1784, #1794: `Onların` added (bare `ruhlarını` / `korkularını` would read as yours).
+- #637: *You are those few.* (scenario description, players as a group) = `Sen de o birkaç kişiden birisin.` (player addressed as `sen`; `sizsiniz` would break the rule).
+- #1868: *Too late they came to pray! Repent!* (no dialog found) taken as the player repenting = `Tövbe et!`; #1877 *It rests upon you.* = `Bu yük senin omuzlarında.`
+- #1816, #1842, #1827 (rite buttons, no dialog found): *Sing your praise* = `Övgü şarkıları söyle.`; *Call out the name!* = `İsmi haykır!`; *Speak the words* = `Sözleri söyle.`
+- #1845, #1854, #1884: *Restore their resolve / Coordinate their efforts / Inspire their faith* rephrased without a possessive (`Onlara yeniden azim ver!`, `Onları bir düzen içinde çalıştır.`, `Onlara iman aşıla!`).
