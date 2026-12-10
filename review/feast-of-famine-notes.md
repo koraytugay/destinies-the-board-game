@@ -80,3 +80,8 @@
 - #1272: the dog as the garden's *new guardian* = `koruyucu` (`bekçi` is the Road Warden).
 - #1278: the Innkeeper's *hoard of supplies* = `malzeme yığını` (not `erzak`).
 - #204: *sacrifices … offerings of grain* = `sunular … tahıl adakları`.
+- #1625, #2100: the Rat King's couplets as loose-rhyme verse; *With Famine's Feast was End released* = `Kıtlık Şöleni'yle salıverildi Son.` (*End* = `Son`, as in All Shall Burn); *Its retinue of rats* = `etrafındaki fareler` (`maiyet` is on the Avoid list).
+- #429: *the Road Wardens in these parts* (generic plural) = `bu bölgedeki yol bekçileri` (lowercase).
+- #632, #1237, #4: *an Orphan* = `bir Yetim` (capitalised, as in the English); #1554 *a famished-looking Girl* = `bir kız` (lowercase, first sighting).
+- #98 (`poi.StoneCircle.run.common`): *Run until…* kept as an imperative (`koş`).
+- #62, #628: the Shrine to the Fallen = `anıt`.
