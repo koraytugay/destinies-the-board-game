@@ -1,0 +1,17 @@
+[
+ {
+  "idx": 1130,
+  "old": "[[s:poi.beast.thanks]] Teşekkür görmeye alışık değilsin; kendine bir gülümseme izni veriyorsun.\n\n[[s:progress.feedback.monsters]]\n\n[[s:gain.food]]",
+  "proposals": [
+   {
+    "new": "[[s:poi.beast.thanks]] Teşekkür görmeye alışık değilsin; gülümsemene izin veriyorsun.\n\n[[s:progress.feedback.monsters]]\n\n[[s:gain.food]]",
+    "why": "Says the same with a plainer construction."
+   },
+   {
+    "new": "[[s:poi.beast.thanks]] Teşekkür görmeye alışık değilsin; gülümsemekten kendini alıkoymuyorsun.\n\n[[s:progress.feedback.monsters]]\n\n[[s:gain.food]]",
+    "why": "My alternative: the wording you kept on a similar line (#697)."
+   }
+  ],
+  "doubt": "\"Kendine bir gülümseme izni veriyorsun\" sounds a bit like English; you once asked not to copy it elsewhere."
+ }
+]
