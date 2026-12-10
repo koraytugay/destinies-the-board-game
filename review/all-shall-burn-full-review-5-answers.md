@@ -24,7 +24,7 @@ TR: Hem canavar hem insan olan lanetli bir yaratık, acısını saklı aya doğr
 Fix: Hem canavar hem insan olan lanetli bir yaratık, acısını saklı aya doğru uluyor. Etrafında at leşleri var; hayatta kalanlar ise devrilmiş arabaların altına sinmiş. Yaratık çok geçmeden onları bulacak.
 Why: The preceding subject is the survivors, so the bare verb does not say who will find them (English 'it'll find them'); back-translation carried over a bare 'it'.
 
-### [ ] #692
+### [x] #692: take
 EN: The wine is intoxicating. Shapes twist in the darkness, calling you to taste the other offerings. Despite yourself, you listen.
 TR: Şarap baş döndürücü. Karanlıkta şekiller kıvrılıp bükülüyor, seni öbür ikramları da tatmaya çağırıyor. Kendine rağmen onları dinliyorsun.
 Fix: Şarap baş döndürücü. Karanlıkta şekiller kıvrılıp bükülüyor, seni öbür ikramları da tatmaya çağırıyor. Elinde olmadan onlara kulak veriyorsun.
