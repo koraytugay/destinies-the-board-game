@@ -38,7 +38,7 @@ English: *There it is! The Saint's Ward, exactly as described, carved ages ago i
 - A: `İşte orada! Aziz'in Koruyucu Mührü, tarif edildiği gibi, çağlar önce Kapı Kulesi'nin taşlarına oyulmuş!` (pick; `mühür` also names the sigils elsewhere)
 - B: `…Aziz'in Koruması…`
 - C: `…Aziz'in Büyüsü…`
-Answer:
+Answer: user: Aziz'in Koruma Mührü (not Koruyucu, which is the Guardian)
 
 ## 6. The Abbess
 The woman who runs the sick church with her nuns. `Başrahibe` is also the tarot card Popess (`Tarot Kartı: Başrahibe`).
