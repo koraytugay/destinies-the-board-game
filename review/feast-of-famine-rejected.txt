@@ -17,3 +17,4 @@
 #1202: current line kept (user)
 #1978: current line kept (user)
 #2073: current line kept (user)
+#553: çaresizce son bir girişim is the Turkish idiom for a desperate attempt
