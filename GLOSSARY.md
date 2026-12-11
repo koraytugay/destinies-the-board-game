@@ -38,7 +38,7 @@ One line per variant that must not appear, as `` - `avoid` → `use` `` (matched
 One line per English word that always has the same Turkish: `` - `english` → `stem` `` (`a|b` = either is fine; use the shortest stem that survives suffixes). Add each recurring name and term here when it is settled.
 - `rat` → `fare`
 - `sigil` → `mühür|mühr`
-- `Priest` → `Rahip`
+- `Priest` → `Rahip|Rahib`
 - `Bishop` → `Piskopos`
 - `Innkeeper` → `Hancı`
 - `Fortuneteller` → `Falcı`
