@@ -1,0 +1,35 @@
+[
+ {
+  "idx": 410,
+  "old": "« Ah, bir din adamı! Öyle olsun. » Tövbekâr güzel bir tarot kartı çıkarıyor. « Görümün önceden haber verdiği gibi, bunu sana vereceğim. Kardeşlik'in bir işaretidir. Vebayı başımıza getirenin onların büyüleri olduğundan eminim! Senin yerinde olsam bu kartı yakardım! »",
+  "proposals": [
+   {
+    "new": "« Ah, bir din adamı! Öyle olsun. » Tövbekâr güzel bir tarot kartı çıkarıyor. « Görümümün önceden haber verdiği gibi, bunu sana vereceğim. Kardeşlik'in bir işaretidir. Vebayı başımıza getirenin onların büyüleri olduğundan eminim! Senin yerinde olsam bu kartı yakardım! »",
+    "why": "'my vision' lost its first-person suffix: 'Görümün' reads as 'your vision' or 'the vision's'."
+   }
+  ],
+  "doubt": "A review already changed this line once."
+ },
+ {
+  "idx": 437,
+  "old": "« Burada büyücü olduğu söylenen birini yaktılar, biliyor musun? » diye soruyor Yaşlı Bilge, kimseye hitap etmeden. « Vebayı yaydığı için. Hepsi aptal. En çok da büyücü. Gizli ilimlerde gerçekten ustalaşmış olsaydı buna izin vermezdi. » Çantasından, gizli ilimlerle ilgili olduğu açıkça belli bir kitabın dışarı uzandığını fark ediyorsun.",
+  "proposals": [
+   {
+    "new": "« Burada büyücü olduğu söylenen birini yaktılar, biliyor musun? » diye soruyor Yaşlı Bilge, kimseye hitap etmeden. « Vebayı yaydığı için. Hepsi aptal. En çok da büyücü. Gizli ilimlerde gerçekten ustalaşmış olsaydı buna izin vermezdi. » Çantasından, gizli ilimlerle ilgili olduğu açıkça belli bir kitabın ucunun göründüğünü fark ediyorsun.",
+    "why": "A book does not 'uzanmak' out of a bag; it reads as if the book were reaching out."
+   }
+  ],
+  "doubt": "A review already changed this line once."
+ },
+ {
+  "idx": 695,
+  "old": "Katipler işlerini büyük bir dikkatle takip ediyor. Onlar fark etmeden bir şey çalmanın hiçbir yolu yok.",
+  "proposals": [
+   {
+    "new": "Kâtipler işlerini büyük bir dikkatle takip ediyor. Onlar fark etmeden bir şey çalmanın hiçbir yolu yok.",
+    "why": "TDK spells the word 'kâtip' (with circumflex). The glossary says 'Katip', so it is for the judge/user; if taken, also idx 2120, 774, 777, 661 and the glossary."
+   }
+  ],
+  "doubt": "Spelling of the Clerk: the dictionary form is 'Kâtip', the glossary and all lines say 'Katip'. Your choice here applies to every Clerk line."
+ }
+]

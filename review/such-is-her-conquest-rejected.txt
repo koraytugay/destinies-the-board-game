@@ -31,3 +31,4 @@
 #2327: the user decided this line
 #2218: current wording is defensible
 #1051: the user decided this line
+#347: 'yağmuru yağdırılmasını yönetiyor' is defensible
