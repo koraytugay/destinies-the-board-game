@@ -1,0 +1,5 @@
+# Such is Her Conquest: translator notes
+
+#2199: the English says "The Old Man" (a Brotherhood member); from the other screens he is the Old Sage by the pyre, so `Yaşlı Bilge`.
+#2230/#2234: "He" whose tome you steal is the Sage (the occult book in his bag), so `Bilge` named on these screens.
+#2128: squire = `yaver`.
