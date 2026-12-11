@@ -178,7 +178,7 @@ One line per English word that always has the same Turkish: `` - `english` → `
 
 ## Feast of Famine (Kıtlık Şöleni)
 Open name questions are in `review/feast-of-famine-questions.md`; the picks below hold until the user answers.
-- Title: *Feast of Famine* / *The Feast of Famine* (scenario and PoI name) = `Kıtlık Şöleni` (user); famine = `kıtlık`; *the (fated) feast* = `şölen`; revelers = `şölen halkı` / `eğlenenler`. The town = `Sceau` (user; said "So": `Sceau'da`, `Sceau'nun`, `Sceau'ya`); townsfolk = `kasaba halkı`; the valley = `vadi`.
+- Title: *Feast of Famine* / *The Feast of Famine* (scenario and PoI name) = `Kıtlık Şöleni` (user); famine = `kıtlık`; *the feast* = `şölen`; *the fated feast* = `o talihsiz şölen` (user; *the fateful sheep* stays `o uğursuz koyun`); revelers = `şölen halkı` / `eğlenenler`. The town = `Sceau` (user; said "So": `Sceau'da`, `Sceau'nun`, `Sceau'ya`); townsfolk = `kasaba halkı`; the valley = `vadi`.
 - Player characters (`Player.Name` / `AlternativeName`): Nun = `Rahibe` (alt. Pilgrim = `Hacı`, user); Soldier = `Asker` (alt. Mercenary = `Paralı Asker`); Woodsman = `Oduncu` (alt. Trapper = `Tuzakçı`). The three paths (N / S / W): the Nun's faith (`iman`, the faithful = `inananlar`, the flock = `cemaat`, never `sürü`, which is the rat swarm), the Soldier's plan (followers = `yandaşlar`), the Woodsman's old rite (the sleeping one = `Uyuyan`, he).
 - People (each addresses the player as `sen`; *friend* = `dostum`, *my child* = `evladım`):
   - Innkeeper = `Hancı`; Farmer = `Çiftçi` (greedy, owns sheep); Blacksmith = `Demirci` (his sick son); Carpenter = `Marangoz` (owes the Innkeeper); Merchant = `Tüccar` (the traveling merchant; not the *Merchant of Fates*; *Destitute Merchant* = `Züğürt Tüccar`); Baker = `Fırıncı`.
