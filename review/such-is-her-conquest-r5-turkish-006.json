@@ -1,0 +1,83 @@
+[
+ {
+  "idx": 1580,
+  "label": "mistake",
+  "category": "who",
+  "en": "You are alone on the bridge. Below you, the city is dying. Above you… Your Lord is watching! There he is, standing on the wall, saluting his most devout servant! Tears of joy flow from your eyes as the gate opens. No one uninvited can walk through the warded gate now. But you do. Weariness, worries, and indeed sickness wash away from you as you pass through.",
+  "old": "Köprüde yalnızsın. Aşağıda şehir ölüyor. Yukarıda… Lord'un seni izliyor! İşte orada, surun üstünde durmuş, en bağlı hizmetkârını selamlıyor! Kapı açılırken gözlerinden sevinç gözyaşları akıyor. Mühürlü kapıdan artık davet edilmeyen kimse geçemez. Ama sen geçiyorsun. İçeri geçerken yorgunluk, kaygılar ve hatta hastalık senden akıp gidiyor.",
+  "new": "Köprüde yalnızsın. Aşağıda şehir ölüyor. Yukarıda… Lord'un seni izliyor! İşte orada, surun üstünde durmuş, en bağlı hizmetkârını selamlıyor! Kapı açılırken senin gözlerinden sevinç gözyaşları akıyor. Mühürlü kapıdan artık davet edilmeyen kimse geçemez. Ama sen geçiyorsun. İçeri geçerken yorgunluk, kaygılar ve hatta hastalık senden akıp gidiyor.",
+  "why": "Önceki iki cümlenin öznesi Lord; yalın 'gözlerinden' Lord'un gözyaşları gibi okunuyor, İngilizcede ağlayan oyuncu."
+ },
+ {
+  "idx": 1319,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "With the power of the plague writhing inside you, you cut down the first of them. And the next. Your horde follows and finishes the bloody job. Who else will rise to challenge you?",
+  "old": "İçinde kıvranan vebanın gücüyle ilkini yere seriyorsun. Sonra bir sonrakini. Güruhun ardından gelip bu kanlı işi bitiriyor. Başka kim karşına dikilip sana meydan okuyacak?",
+  "new": "İçinde kıvranan vebanın gücüyle ilkini yere seriyorsun. Sonra bir sonrakini. Güruhun arkandan gelip bu kanlı işi bitiriyor. Başka kim karşına dikilip sana meydan okuyacak?",
+  "why": "'Güruhun ardından gelip' güruhtan sonra başkası geliyor diye okunuyor; anlatılan güruhunun senin arkandan gelmesi."
+ },
+ {
+  "idx": 1244,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "And then you see him. Through the rain of missiles falling from the wall, you meet the impressed eyes of your Lord, watching your battle. The tide approaches you again, and you know it is your last chance.",
+  "old": "Ve sonra onu görüyorsun. Surdan yağan ok yağmurunun arasından, seni savaşırken izleyen Lord'unun etkilenmiş bakışlarıyla göz göze geliyorsun. Sel yeniden üzerine geliyor ve bunun son şansın olduğunu biliyorsun.",
+  "new": "Ve sonra onu görüyorsun. Surdan yağan ok yağmurunun arasından, seni savaşırken hayranlıkla izleyen Lord'unla göz göze geliyorsun. Sel yeniden üzerine geliyor ve bunun son şansın olduğunu biliyorsun.",
+  "why": "'Bakışlarıyla göz göze gelmek' bozuk bir ifade; insan bir kişiyle göz göze gelir."
+ },
+ {
+  "idx": 1242,
+  "label": "mistake",
+  "category": "word",
+  "en": "The respite was short, if any. The mob… no, the horde would be a better word, is regrouping. Blasphemous hymns of death and disease resound over the crazed crowd, and behind them, amid the townhouses, you see her.",
+  "old": "Soluklanma, olduysa bile, kısa sürdü. Kalabalık… hayır, güruh demek daha doğru olur, yeniden toplanıyor. Gözü dönmüş kalabalığın üzerinde ölümün ve hastalığın küfür dolu ilahileri yankılanıyor ve onların arkasında, şehir evlerinin arasında onu görüyorsun.",
+  "new": "Soluklanma, olduysa bile, kısa sürdü. Kalabalık… hayır, güruh demek daha doğru olur, yeniden toplanıyor. Gözü dönmüş kalabalığın üzerinde ölümün ve hastalığın Tanrı'ya küfreden ilahileri yankılanıyor ve onların arkasında, şehir evlerinin arasında onu görüyorsun.",
+  "why": "'Küfür dolu ilahiler' ilk anda sövgü dolu diye anlaşılıyor; kastedilen kutsala hakaret (blasphemous)."
+ },
+ {
+  "idx": 1243,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "You and what remains of your army stand with your backs against the gate. The bridge does much to stem the flow of your enemies, but if you don't break them fast, they will bleed you out. A powerful Flagellant swinging a huge flail leads them, howling prayers of the Apocalypse. The Plague Maiden is waiting.",
+  "old": "Sen ve ordundan geriye kalanlar sırtınızı kapıya vermiş duruyorsunuz. Köprü, düşmanlarının akınını epey yavaşlatıyor, ama onları çabucak kırmazsan seni kan kaybından tüketecekler. Başlarında, dev bir zincirli gürzü savurarak Kıyamet dualarını uluyan güçlü bir Kendini Kırbaçlayan var. Veba Kadını bekliyor.",
+  "new": "Sen ve ordundan geriye kalanlar sırtınızı kapıya vermiş duruyorsunuz. Köprü, düşmanlarının akınını epey yavaşlatıyor, ama onları çabucak kırmazsan kanınızı son damlasına kadar akıtacaklar. Başlarında, dev bir zincirli gürzü savurarak Kıyamet dualarını uluyan güçlü bir Kendini Kırbaçlayan var. Veba Kadını bekliyor.",
+  "why": "'Kan kaybından tüketmek' İngilizce 'bleed you out'tan kalma bozuk bir ifade."
+ },
+ {
+  "idx": 1233,
+  "label": "mistake",
+  "category": "word",
+  "en": "A mob of madmen strikes you like a wave crashing against a rock.",
+  "old": "Bir deliler kalabalığı, kayaya çarpan bir dalga gibi sana çarpıyor.",
+  "new": "Bir deliler kalabalığı, kayaya vuran bir dalga gibi sana çarpıyor.",
+  "why": "Aynı cümlede 'çarpan … çarpıyor' yankısı kulak tırmalıyor."
+ },
+ {
+  "idx": 808,
+  "label": "mistake",
+  "category": "word",
+  "en": "And force yourself to consciousness.",
+  "old": "Ve kendini zorlayarak kendine geliyorsun.",
+  "new": "Ve zorlayarak da olsa kendine geliyorsun.",
+  "why": "'Kendini … kendine' yankısı cümleyi iki kez okutuyor."
+ },
+ {
+  "idx": 2327,
+  "label": "mistake",
+  "category": "word",
+  "en": "You won't wait! You'll prepare a proper welcome for the rightful conqueror. You cut your way through the defenders and behind you, the Plague follows.",
+  "old": "Beklemeyeceksin! Haklı fatihe layık bir karşılama hazırlayacaksın. Savunucuları biçerek kendine yol açıyorsun ve Veba da arkandan geliyor.",
+  "new": "Beklemeyeceksin! Meşru fatihe layık bir karşılama hazırlayacaksın. Savunucuları biçerek kendine yol açıyorsun ve Veba da arkandan geliyor.",
+  "why": "'Haklı' davasında haklı demek; 'rightful conqueror' fethe hakkı olan, meşru fatih."
+ },
+ {
+  "idx": 683,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "You were promised help. Call upon it!",
+  "old": "Sana yardım sözü verildi. Onu çağır!",
+  "new": "Sana yardım sözü verildi. Şimdi o yardımı iste!",
+  "why": "'Onu çağır' bir kişiyi çağır diye okunuyor; İngilizcede çağrılan, söz verilen yardım."
+ }
+]
