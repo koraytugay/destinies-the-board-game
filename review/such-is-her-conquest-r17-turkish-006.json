@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1117,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "You don't beg. You speak calmly. You speak of your duty to protect the castle and ask her to let you fulfill it. \"Your courage is admirable,\" she responds. \"But it's all for naught.\"",
+  "old": "Yalvarmıyorsun. Sakin bir sesle konuşuyorsun. Kaleyi koruma görevinden söz ediyor ve ondan bu görevi yerine getirmene izin vermesini istiyorsun. « Cesaretin takdire değer, » diye karşılık veriyor. « Ama hepsi boşuna. »",
+  "new": "Yalvarmıyorsun. Sakin bir sesle konuşuyorsun. Kaleyi koruma görevinden söz ediyorsun ve ondan bu görevi yerine getirmene izin vermesini istiyorsun. « Cesaretin takdire değer, » diye karşılık veriyor. « Ama hepsi boşuna. »",
+  "why": "'söz ediyor' is third person; the subject is you (söz ediyorsun), matching 'istiyorsun' in the same sentence."
+ }
+]
