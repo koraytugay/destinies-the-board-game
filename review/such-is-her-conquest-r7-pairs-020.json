@@ -1,0 +1,38 @@
+[
+ {
+  "idx": 410,
+  "label": "mistake",
+  "category": "who",
+  "en": "\"Ah, a man of God! So be it.\" The Repentant produces a beautiful tarot card. \"I shall give it to you, as my vision foretold. It's a sign of the Brotherhood. I'm certain it's their spells that brought the plague upon us! I would burn this card if I were in your place!\"",
+  "old": "« Ah, bir din adamı! Öyle olsun. » Tövbekâr güzel bir tarot kartı çıkarıyor. « Görümün önceden haber verdiği gibi, bunu sana vereceğim. Kardeşlik'in bir işaretidir. Vebayı başımıza getirenin onların büyüleri olduğundan eminim! Senin yerinde olsam bu kartı yakardım! »",
+  "new": "« Ah, bir din adamı! Öyle olsun. » Tövbekâr güzel bir tarot kartı çıkarıyor. « Görümümün önceden haber verdiği gibi, bunu sana vereceğim. Kardeşlik'in bir işaretidir. Vebayı başımıza getirenin onların büyüleri olduğundan eminim! Senin yerinde olsam bu kartı yakardım! »",
+  "why": "'my vision' lost its first-person suffix: 'Görümün' reads as 'your vision' or 'the vision's'."
+ },
+ {
+  "idx": 944,
+  "label": "question",
+  "category": "word",
+  "en": "\"Oh, all right,\" agrees the Clerk. \"I'll mark you as the legal representative. And it's done! The pardon has been approved,\" he proclaims after a lot of vigorous writing.",
+  "old": "« Peki, tamam, » diye razı oluyor Katip. « Seni yasal temsilci olarak kaydedeceğim. İşte oldu! Af onaylandı, » diye ilan ediyor, uzun uzun ve hararetle yazdıktan sonra.",
+  "new": "« Peki, tamam, » diye razı oluyor Kâtip. « Seni yasal temsilci olarak kaydedeceğim. İşte oldu! Af onaylandı, » diye ilan ediyor, uzun uzun ve hararetle yazdıktan sonra.",
+  "why": "TDK spells the word 'kâtip' (with circumflex). The glossary says 'Katip', so it is for the judge/user; if taken, also idx 2120, 774, 777, 661 and the glossary."
+ },
+ {
+  "idx": 695,
+  "label": "question",
+  "category": "word",
+  "en": "The clerks watch their work with great attention. There's no way to steal anything without them noticing.",
+  "old": "Katipler işlerini büyük bir dikkatle takip ediyor. Onlar fark etmeden bir şey çalmanın hiçbir yolu yok.",
+  "new": "Kâtipler işlerini büyük bir dikkatle takip ediyor. Onlar fark etmeden bir şey çalmanın hiçbir yolu yok.",
+  "why": "TDK spells the word 'kâtip' (with circumflex). The glossary says 'Katip', so it is for the judge/user; if taken, also idx 2120, 774, 777, 661 and the glossary."
+ },
+ {
+  "idx": 844,
+  "label": "question",
+  "category": "word",
+  "en": "\"Finally, you are here!\" exclaims a tired Clerk, before realizing that he mistook you for someone else. \"I thought you were a thief I am supposed to pardon. Everything is set, but I need to do it in person, and she disappeared somewhere! Dreadful times…\"",
+  "old": "« Nihayet geldin! » diye bağırıyor yorgun bir Katip, sonra seni başka biriyle karıştırdığını fark ediyor. « Seni, affetmem gereken bir hırsız sandım. Her şey hazır, ama bunu yüz yüze yapmam gerekiyor ve kadın bir yerlerde kayboldu! Korkunç günler… »",
+  "new": "« Nihayet geldin! » diye bağırıyor yorgun bir Kâtip, sonra seni başka biriyle karıştırdığını fark ediyor. « Seni, affetmem gereken bir hırsız sandım. Her şey hazır, ama bunu yüz yüze yapmam gerekiyor ve kadın bir yerlerde kayboldu! Korkunç günler… »",
+  "why": "TDK spells the word 'kâtip' (with circumflex). The glossary says 'Katip', so it is for the judge/user; if taken, also idx 2120, 774, 777, 661 and the glossary."
+ }
+]
