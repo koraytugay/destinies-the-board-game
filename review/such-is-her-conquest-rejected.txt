@@ -23,3 +23,6 @@
 #692: "ışığında yıkan" (bathe in its light) is an established image for bask
 #909: "bir zamanki" is valid Turkish
 #371: "umutsuzlaşıyor" is fine
+#964: current line kept (user)
+#1051: current line kept (user)
+#2128: current line kept (user)
