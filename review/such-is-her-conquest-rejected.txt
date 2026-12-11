@@ -26,3 +26,6 @@
 #964: current line kept (user)
 #1051: current line kept (user)
 #2128: current line kept (user)
+#605: 'savaştan kaçan bir davetli' is defensible for 'a guest running from the fight'
+#1242: 'küfür dolu ilahiler' is defensible for 'blasphemous hymns'
+#2327: the user decided this line

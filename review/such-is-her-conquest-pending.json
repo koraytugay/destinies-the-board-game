@@ -1,0 +1,13 @@
+[
+ {
+  "idx": 1075,
+  "old": "Tövbekâr, cehennemi saldırganlarla savaşmak için bir grup çaresiz inananın başına geçiyor. Onun başına gelenlerden söz etmeye pek az kişi cesaret edecek ve kimse bir daha Veba Kadını'na karşı gelmeye kalkışmayacak. Kale de düşecek mi? Veba Kadını neyi bekliyor?",
+  "proposals": [
+   {
+    "new": "Tövbekâr, cehennemî saldırganlarla savaşmak için bir grup çaresiz inananın başına geçiyor. Onun başına gelenlerden söz etmeye pek az kişi cesaret edecek ve kimse bir daha Veba Kadını'na karşı gelmeye kalkışmayacak. Kale de düşecek mi? Veba Kadını neyi bekliyor?",
+    "why": "'cehennemi saldırganlarla' ilk okuyuşta 'cehennem' sözcüğünün belirtme hâli gibi okunuyor. (Bu satır daha önce bir kez değişti.)"
+   }
+  ],
+  "doubt": "A review already changed this line once."
+ }
+]
