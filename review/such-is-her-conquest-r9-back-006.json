@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 686,
+  "label": "mistake",
+  "category": "who",
+  "en": "Let the rage take over!",
+  "old": "Bırak, öfke seni ele geçirsin!",
+  "new": "Bırak, öfke hâkim olsun!",
+  "why": "The English does not say whom the rage takes over, and the Turkish says 'you'. This finale choice is about the mob's rage (result lines: 'rage overtakes them', 'restore their rage'), so 'seni' points at the wrong person."
+ }
+]
