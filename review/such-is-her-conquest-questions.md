@@ -6,7 +6,7 @@ English: *"Such is her glory…" "…Such is her conquest!"* (scenario: *Such is
 - A: `İşte onun ihtişamı… İşte onun fethi!` (scenario: `İşte Onun Fethi`) (pick)
 - B: `Böyledir onun ihtişamı… Böyledir onun fethi!` (scenario: `Onun Fethi Böyledir`)
 - C: `Onundur ihtişam… Onundur fetih!` (scenario: `Fetih Onundur`)
-Answer:
+Answer: A (user): İşte Onun Fethi
 
 ## 2. The Guardian
 A player character (and its alternative name, the Sentinel). City guards are `muhafız` in this scenario, so the Guardian needs a different word.
