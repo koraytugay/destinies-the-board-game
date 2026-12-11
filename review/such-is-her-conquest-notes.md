@@ -33,3 +33,7 @@
 #325: *the Trader in the Western Market* = `Satıcı`, then *a Smuggler* = `Kaçakçı` (same person, as the English does).
 #2377/#979/#1147/#262: the bare *Her eyes / her gaze* of the Plague Maiden's judgement named `Veba Kadını` (standalone screens).
 #220: *a Trader dealing in contraband* (the Shady Trader's house, before you meet him) = `kaçak mal ticareti yapan bir tüccar`.
+#237: *The Trader is gone* (the Shady Trader's house) = `Üçkâğıtçı Tüccar` (bare `Tüccar` is the Merchant).
+#332/#333/#1042/#1043: *the Cavern* (Savior's finale meeting place) = `Aziz'in Mağarası`.
+#806/#1050/#33/#192: *Take any one item from his/their Trade Stack* kept as `Onun` / `Onların` (same English shared by several keys; the screen names the owner).
+#699: *Her will is clear* (Corruptor's finale warning) named `Veba Kadını'nın iradesi`.
