@@ -1,0 +1,24 @@
+[
+ {
+  "idx": 628,
+  "old": "Merhum Piskopos'un yandaşları, haklı bir davanın şevkiyle hareket ediyor.",
+  "proposals": [
+   {
+    "new": "Merhum Piskopos'un yandaşları, erdemli bir şevkle hareket ediyor.",
+    "why": "'haklı bir davanın şevkiyle' adds a cause the English lacks (righteous zeal only)."
+   }
+  ],
+  "doubt": "Does 'haklı bir davanın şevkiyle' add a cause to 'righteous zeal'? Round 1 kept it as defensible, round 2 says it adds one."
+ },
+ {
+  "idx": 2196,
+  "old": "Sana zar zor bir bakış atıyor. Onurun zedeleniyor.\n\n[[s:lose.dice.1]]",
+  "proposals": [
+   {
+    "new": "Sana neredeyse bir bakış bile ayırmıyor. Onurun zedeleniyor.\n\n[[s:lose.dice.1]]",
+    "why": "'zar zor bir bakış atıyor' is a broken calque; it reads as 'he glances with difficulty'. English: he barely spares you a glance."
+   }
+  ],
+  "doubt": "Is 'Sana zar zor bir bakış atıyor' natural for 'He barely spares you a glance'? Round 1 kept it, round 2 calls it a calque."
+ }
+]

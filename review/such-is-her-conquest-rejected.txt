@@ -18,3 +18,8 @@
 #998: "imkânsız görünen koşullar" is the natural Turkish for "impossible odds"
 #397: TDK: a full sentence after a colon starts with a capital
 #1097: "işime yarardı" = I could really use that
+#1338: "düzen görüntüsü" fits semblance of peace (civic order); defensible
+#20: "hiç pişmanlık duyduysa da" is natural
+#692: "ışığında yıkan" (bathe in its light) is an established image for bask
+#909: "bir zamanki" is valid Turkish
+#371: "umutsuzlaşıyor" is fine
