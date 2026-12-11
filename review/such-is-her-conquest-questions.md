@@ -46,7 +46,7 @@ English: *The Abbess has transformed this church into a makeshift infirmary, whe
 - A: `Rahibe Ana, bu kiliseyi rahibelerin hastalara ellerinden geldiğince yardım ettiği derme çatma bir revire çevirmiş.` (pick)
 - B: `Başrahibe, bu kiliseyi …` (clashes with the tarot card)
 - C: `Manastır Başrahibesi, bu kiliseyi …`
-Answer:
+Answer: A (user): Rahibe Ana
 
 ## 7. The Councilman
 A rich, influential, corrupt man of the city; `Mayor` is `Başkan` in other scenarios.
