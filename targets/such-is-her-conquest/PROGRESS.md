@@ -5,7 +5,7 @@
 - [x] 2. draft (22 batches), judgement calls settled, lint clean
 - [x] 3. round 1: side-by-side, 6 mistakes, 9 polish (2 chunks re-read after skims)
 - [x] 4. round 2: Turkish only, 5 mistakes, 6 polish (2 on the review page)
-- [ ] 5. questions answered
+- [x] 5. questions answered: 2 (pyres changed, "It is done" kept)
 - [ ] 6. answers applied
 - [ ] 7. loop rounds (start with back-translation)
 - [ ] 8. finish

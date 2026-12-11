@@ -128,4 +128,4 @@ English: *Again! You repeat the Saint's prayer, this time perfectly. It is done.
 - A: `Oldu.` / inscription `Oldu, borç ödendi`
 - B: `İş tamam.` / `İş tamam, borç ödendi`
 - C: keep `Tamamlandı.` / `Tamamlandı, borç ödendi` (pick)
-Answer:
+Answer: C (user): Tamamlandı. (no change)
