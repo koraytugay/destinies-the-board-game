@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 846,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "The inhabitants of these poor houses are close to starvation, but they won't leave their homes, fearing the plague.",
+  "old": "Bu yoksul evlerinde yaşayanlar açlıktan ölmek üzere, ama vebadan korktukları için evlerini terk etmiyorlar.",
+  "new": "Bu yoksul evlerde yaşayanlar açlıktan ölmek üzere, ama vebadan korktukları için evlerini terk etmiyorlar.",
+  "why": "Possessive 'evlerinde' after 'Bu yoksul' has no owner and reads as 'in their (someone's) houses'; the English says 'these poor houses', so the locative 'evlerde' is needed."
+ }
+]

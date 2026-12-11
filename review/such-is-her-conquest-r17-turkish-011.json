@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1299,
+  "label": "question",
+  "category": "who",
+  "en": "\"It is time for you to go,\" resounds the Angel's voice as it descends between you and the Plague Maiden. \"The seal has been broken, and you have done your part. There is no reason to linger here!\" And just like that, she turns and leaves.",
+  "old": "« Gitme vaktin geldi, » diye yankılanıyor Melek'in sesi; Melek, seninle Veba Kadını'nın arasına iniyor. « Mühür bozuldu, sen de üzerine düşeni yaptın. Burada oyalanman için hiçbir neden yok! » Ve Veba Kadını öylece arkasını dönüp gidiyor.",
+  "new": "« Gitme vaktin geldi, » diye yankılanıyor Melek'in sesi; Melek, seninle Veba Kadını'nın arasına iniyor. « Mühür bozuldu, sen de üzerine düşeni yaptın. Burada oyalanman için hiçbir neden yok! » Ve Veba Kadını öylece arkasını dönüp gidiyor.",
+  "why": "English 'she turns and leaves' does not say whether the Angel or the Plague Maiden leaves; the Turkish picks the Plague Maiden (the one blocking the way). Rule 7: ambiguous English stays open."
+ }
+]
