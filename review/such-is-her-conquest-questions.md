@@ -120,7 +120,7 @@ English: *Illuminated by the eerie glow of the funeral pyres, the Church of Rede
 - A: `Ölü yakma ateşleri` (PoI `Ölü Yakma Ateşleri`): `Ölü yakma ateşlerinin ürkütücü ışıltısıyla aydınlanan Kurtuluş Kilisesi, hiç de davetkâr bir yer değil.` (pick)
 - B: `Cenaze ateşleri` (PoI `Cenaze Ateşleri`)
 - C: keep `cenaze odun yığınları` (PoI `Cenaze Odun Yığınları`)
-Answer:
+Answer: B (user): cenaze ateşleri (PoI Cenaze Ateşleri; bare *pyre* = cenaze ateşi)
 
 ## 16. "It is done."
 5 lines: the Savior's finale (the ritual completed) and a grave inscription (*It is done, the debt is paid*). The draft has `Tamamlandı.`
