@@ -1,0 +1,56 @@
+[
+ {
+  "idx": 2133,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "He discreetly yet clearly lets you know he's not interested in helping anyone for free. This will cost you.\n\n[[s:lose.intelligence.1]]",
+  "old": "Muhafız, kimseye karşılıksız yardım etmeye niyeti olmadığını üstü kapalı ama açık açık belli ediyor. Bunun bir bedeli olacak.\n\n[[s:lose.intelligence.1]]",
+  "new": "Muhafız, kimseye karşılıksız yardım etmeye niyeti olmadığını usulca ama açıkça belli ediyor. Bunun bir bedeli olacak.\n\n[[s:lose.intelligence.1]]",
+  "why": "\"üstü kapalı ama açık açık\" reads as a self-contradiction (discreetly yet clearly)."
+ },
+ {
+  "idx": 2224,
+  "label": "mistake",
+  "category": "who",
+  "en": "Bells are ringing to commemorate the Bishop's death. His faithful disperse, waiting for your plan to progress.",
+  "old": "Piskopos'un ölümünü anmak için çanlar çalıyor. Ona bağlı inananlar dağılıyor; planının ilerlemesini bekliyorlar.",
+  "new": "Piskopos'un ölümünü anmak için çanlar çalıyor. Ona bağlı inananlar dağılıyor; senin planının ilerlemesini bekliyorlar.",
+  "why": "The screen is about the dead Bishop and his faithful, so bare \"planının\" reads as the Bishop's plan; English says your plan."
+ },
+ {
+  "idx": 2201,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Because of the burglary, the Merchant bolts his house shut. No one will get in as he waits out the plague.",
+  "old": "Hırsızlık yüzünden Tüccar evini sımsıkı sürgülüyor. Vebanın geçmesini evinde bekleyecek; kimse içeri giremeyecek.",
+  "new": "Hırsızlık yüzünden Tüccar evinin kapılarını sımsıkı sürgülüyor. Vebanın geçmesini evinde bekleyecek; kimse içeri giremeyecek.",
+  "why": "One bolts a door, not a house; \"evini sürgülemek\" is calqued."
+ },
+ {
+  "idx": 2218,
+  "label": "mistake",
+  "category": "comma",
+  "en": "No safer in his home than he would be in the streets, the Merchant succumbs to the plague's touch.",
+  "old": "Evinde sokaklarda olacağından daha güvende olmayan Tüccar, vebanın dokunuşuna yenik düşüyor.",
+  "new": "Evinde, sokaklarda olacağından daha güvende olmayan Tüccar, vebanın dokunuşuna yenik düşüyor.",
+  "why": "Two adjacent locatives \"Evinde sokaklarda\" are read together at first; a comma separates them."
+ },
+ {
+  "idx": 2234,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "He's lost in thought. You take advantage of that, and his tome is soon in your possession.\n\n[[s:gain.occultfolio]]",
+  "old": "Bilge derin düşüncelere dalmış. Bundan faydalanıyorsun ve çok geçmeden kalın kitabı senin elinde oluyor.\n\n[[s:gain.occultfolio]]",
+  "new": "Bilge derin düşüncelere dalmış. Bundan faydalanıyorsun ve çok geçmeden kalın kitabı senin eline geçiyor.\n\n[[s:gain.occultfolio]]",
+  "why": "\"kalın kitabı senin elinde oluyor\" is not natural Turkish for coming into possession."
+ },
+ {
+  "idx": 605,
+  "label": "mistake",
+  "category": "word",
+  "en": "Abandon your dignity and pretend to be a guest running from the fight.",
+  "old": "Onurunu bir kenara bırak ve savaştan kaçan bir davetliymiş gibi yap.",
+  "new": "Onurunu bir kenara bırak ve çatışmadan kaçan bir konukmuş gibi yap.",
+  "why": "\"davetli\" is someone invited to an event, so \"a davetli fleeing the war\" is odd; English: a guest running from the fight."
+ }
+]
