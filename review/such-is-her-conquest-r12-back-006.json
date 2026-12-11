@@ -1,0 +1,29 @@
+[
+ {
+  "idx": 960,
+  "label": "question",
+  "category": "who",
+  "en": "She bows to you in respect, then walks toward the castle hall.",
+  "old": "Şapele ulaşıyorsun. Şehirde Veba'nın henüz dokunmadığı son sunak. Başında dururken elini kesip kanın akmasına izin veriyorsun; taşıdığın hastalıkla sunağın saflığını kirletiyorsun. Ve yalnız değilsin. O da burada, yırtık pırtık giysileri içinde, elinde paslı tırpanıyla yanında duruyor. Saygıyla önünde eğiliyor, sonra kalenin büyük salonuna doğru yürüyor. Ardından çığlıklar başlıyor.",
+  "new": "Şapele ulaşıyorsun. Şehirde Veba'nın henüz dokunmadığı son sunak. Başında dururken elini kesip kanın akmasına izin veriyorsun; taşıdığın hastalıkla sunağın saflığını kirletiyorsun. Ve yalnız değilsin. O da burada, yırtık pırtık giysileri içinde, elinde paslı tırpanıyla yanında duruyor. Sana saygıyla eğiliyor, sonra kalenin büyük salonuna doğru yürüyor. Ardından çığlıklar başlıyor.",
+  "why": "'önünde eğiliyor' can be read as bowing before the altar (nearest noun) rather than to the player; English says she bows to you."
+ },
+ {
+  "idx": 1074,
+  "label": "mistake",
+  "category": "number",
+  "en": "you notice many of them look sick",
+  "old": "İyi seçtin! Kalabalık saldırdıkça çığlıkları daha öfkeli ve daha anlaşılmaz bir hâl alıyor. Gittikçe daha fazlası gelirken çoğunun hasta göründüğünü fark ediyorsun. Ama onları ele geçiren tuhaf delilik her neyse, sen ve müttefiklerin onların selini durdurmayı başarıyorsunuz. Silahlarınızın gücü, sadakatiniz ve aceleyle kurulan barikatlar, fanatik öfkelerinden üstün geliyor. Şimdilik.",
+  "new": "İyi seçtin! Kalabalık saldırdıkça çığlıkları daha öfkeli ve daha anlaşılmaz bir hâl alıyor. Gittikçe daha fazlası gelirken birçoğunun hasta göründüğünü fark ediyorsun. Ama onları ele geçiren tuhaf delilik her neyse, sen ve müttefiklerin onların selini durdurmayı başarıyorsunuz. Silahlarınızın gücü, sadakatiniz ve aceleyle kurulan barikatlar, fanatik öfkelerinden üstün geliyor. Şimdilik.",
+  "why": "'çoğu' means most/the majority; English says many."
+ },
+ {
+  "idx": 1580,
+  "label": "mistake",
+  "category": "order",
+  "en": "No one uninvited can walk through the warded gate now.",
+  "old": "Köprüde yalnızsın. Aşağıda şehir ölüyor. Yukarıda… Lord'un seni izliyor! İşte orada, surun üstünde durmuş, en bağlı hizmetkârını selamlıyor! Kapı açılırken senin gözlerinden sevinç gözyaşları akıyor. Mühürlü kapıdan artık davet edilmeyen kimse geçemez. Ama sen geçiyorsun. İçeri geçerken yorgunluk, kaygılar ve hatta hastalık senden akıp gidiyor.",
+  "new": "Köprüde yalnızsın. Aşağıda şehir ölüyor. Yukarıda… Lord'un seni izliyor! İşte orada, surun üstünde durmuş, en bağlı hizmetkârını selamlıyor! Kapı açılırken senin gözlerinden sevinç gözyaşları akıyor. Artık mühürlü kapıdan davet edilmeyen kimse geçemez. Ama sen geçiyorsun. İçeri geçerken yorgunluk, kaygılar ve hatta hastalık senden akıp gidiyor.",
+  "why": "'artık davet edilmeyen' reads as 'no longer invited'; 'now' belongs to the whole clause (line is locked)."
+ }
+]
