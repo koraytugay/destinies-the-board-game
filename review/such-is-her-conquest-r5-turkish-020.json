@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 736,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "It's only a matter of time until the plague finds its way to the castle. You must be quicker.",
+  "old": "Vebanın kaleye yolunu bulması zaman meselesi. Daha hızlı olmalısın.",
+  "new": "Vebanın kaleye ulaşması zaman meselesi. Daha hızlı olmalısın.",
+  "why": "'kaleye yolunu bulması' is a calque of 'finds its way to the castle'; Turkish says 'kaleye ulaşması'."
+ }
+]
