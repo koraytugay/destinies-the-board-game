@@ -1,0 +1,56 @@
+[
+ {
+  "idx": 2250,
+  "label": "mistake",
+  "category": "word",
+  "en": "This is the bad part of town. Respectable citizens know to avoid it. Even the Guards rarely venture here, and those that do… Well, the body of a dead guard you find in the alley is still warm.",
+  "old": "Burası şehrin kötü tarafı. Saygın vatandaşlar buradan uzak durmayı bilir. Muhafızlar bile buraya nadiren adım atar, atanlar da… Şey, ara sokakta bulduğun muhafız cesedi hâlâ sıcak.",
+  "new": "Burası şehrin kötü tarafı. Saygın vatandaşlar buradan uzak durmayı bilir. Muhafızlar bile buraya nadiren adım atar, adım atan olursa da… Şey, ara sokakta bulduğun muhafız cesedi hâlâ sıcak.",
+  "why": "`atanlar` reads as 'those appointed'; the English means guards who do venture here."
+ },
+ {
+  "idx": 2196,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "He barely spares you a glance. Your dignity suffers.\n\n[[s:lose.dice.1]]",
+  "old": "Sana zar zor bir bakış atıyor. Onurun zedeleniyor.\n\n[[s:lose.dice.1]]",
+  "new": "Sana neredeyse bir bakış bile ayırmıyor. Onurun zedeleniyor.\n\n[[s:lose.dice.1]]",
+  "why": "`zar zor` = with difficulty; 'barely spares you a glance' means he hardly looks at you."
+ },
+ {
+  "idx": 2131,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "It turns out the guard is one to gossip after all. \"You see, my employer is a man of flexible morals. No matter what you want from him, a large sum of money will likely help you.\"\nNow that's interesting.\n\n[[s:gain.intelligence.1]]\n[[s:gain.dice.1]]",
+  "old": "Meğer muhafız dedikodu yapacak biriymiş. « Bak, efendim ahlakı esnek bir adamdır. Ondan ne istersen iste, yüklüce bir para muhtemelen işini görür. »\nİşte bu ilginç.\n\n[[s:gain.intelligence.1]]\n[[s:gain.dice.1]]",
+  "new": "Meğer muhafız dedikodu yapacak biriymiş. « Bak, işverenim ahlakı esnek bir adamdır. Ondan ne istersen iste, yüklüce bir para muhtemelen işini görür. »\nİşte bu ilginç.\n\n[[s:gain.intelligence.1]]\n[[s:gain.dice.1]]",
+  "why": "`Bak, efendim ahlakı…` reads as an address ('look, sir') or 'pardon'; the English is 'my employer'."
+ },
+ {
+  "idx": 1362,
+  "label": "mistake",
+  "category": "word",
+  "en": "Pick his pockets.",
+  "old": "Onun ceplerini yokla.",
+  "new": "Onun ceplerinden çal.",
+  "why": "'Pick his pockets' is theft; `ceplerini yokla` only means feel/search his pockets."
+ },
+ {
+  "idx": 591,
+  "label": "polish",
+  "category": "added",
+  "en": "Sneak slowly through the hidden passages.",
+  "old": "Gizli geçitlerden yavaşça ve sessizce ilerle.",
+  "new": "Gizli geçitlerden yavaşça ilerle.",
+  "why": "`sessizce` is added; the English has only 'slowly' (sneak already implies quiet)."
+ },
+ {
+  "idx": 628,
+  "label": "polish",
+  "category": "added",
+  "en": "The late Bishop's followers are driven by righteous zeal.",
+  "old": "Merhum Piskopos'un yandaşları, haklı bir davanın şevkiyle hareket ediyor.",
+  "new": "Merhum Piskopos'un yandaşları, haklı bir şevkle hareket ediyor.",
+  "why": "'righteous zeal' has no 'cause' (`dava`); added detail."
+ }
+]
