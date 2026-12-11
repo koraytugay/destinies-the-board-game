@@ -46,3 +46,4 @@
 #2151: on the screen (you gain power) "ustalığını" can only be yours; senin adds needless stress (rule 12)
 #2120: "kararlı bir sesle karşı çıkıyor" carries vehement's forcefulness; "öfkeli" adds anger the English doesn't state
 #36: "herhangi bir şeyi" is singular, already one item
+#1456: "geri dönüş yok" is the idiomatic equivalent and matches Feast of Famine
