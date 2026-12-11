@@ -70,7 +70,7 @@ English: *As you approach the Barbican, a group of desperate men, driven insane 
 - A: `Barbakan'a yaklaşırken, hastalıktan aklını yitirmiş bir grup çaresiz adam şehirden kaçmaya çalışıyor.` (pick)
 - B: `Kapı Kalesi'ne yaklaşırken, …`
 - C: `Dış Kapı'ya yaklaşırken, …`
-Answer:
+Answer: user: Sur Kapısı
 
 ## 10. The Burglar
 The jailed man in the Guardhouse (a different person from the Master Thief, the Bandit Leader and the Grave Robber).
