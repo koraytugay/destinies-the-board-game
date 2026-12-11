@@ -38,7 +38,7 @@
  "165": "Aşağıda bir şeytan var! Boynuzlu, gözleri alev alev yanan iri bir fareye benziyor; hayvani bir açlıkla, farelerin onun inine taşıdığı her şeyi açgözlülükle yutuyor.",
  "167": "Burada bir yerde olmalı! Hayvani çığlıklar onu ele veriyor, ama girişi bulamıyorsun. Fareler seni merakla izliyor.\n\n[[s:gain.exp.1]]",
  "168": "Köprü ayağının zayıf olduğu bir yer buluyorsun. İri bir taş buluyorsun. Zayıf noktaya vuruyorsun… ve hiçbir şey olmuyor. Fareler seni gittikçe artan bir merakla izliyor. Efendileri seni fark etmeden oradan ayrılıyorsun.\n\n[[s:gain.exp.1]]\n[[s:lose.dice.all]]",
- "170": "Fark ediyorsun ki, ayağın yanındaki birkaç kayayı yerinden oynatırsan… Evet! Birkaç an içinde fare deliği suyla doluyor. Sular onu yutarken, kapana kısılan canavarın çığlıkları yarıda kesiliyor.\n\n[[s:gain.dexterity.1]]\n\n[[s:progress.feedback.kill]]",
+ "170": "Fark ediyorsun ki, köprü ayağının yanındaki birkaç kayayı yerinden oynatırsan… Evet! Birkaç an içinde fare deliği suyla doluyor. Sular onu yutarken, kapana kısılan canavarın çığlıkları yarıda kesiliyor.\n\n[[s:gain.dexterity.1]]\n\n[[s:progress.feedback.kill]]",
  "172": "Şeytani yaratığı sürükleyen açlık, onu doğruca senin kurduğun tuzağa çekiyor. Çok geçmeden ölü yatıyor.\n\n[[s:gain.dexterity.1]]\n\n[[s:progress.feedback.kill]]",
  "166": "Bu, girişe tuzak kurmana yardım etmez. Fareler seni aç gözlerle izlerken değerli zaman yitip gidiyor.",
  "171": "Normalde akıllı ve temkinli olan farelerin, vahşi bir yeme çılgınlığı içinde hayatta kalma içgüdülerini tamamen hiçe sayarak tuzağı tekrar tekrar tetiklemelerini izlemek düpedüz tedirgin edici. [[s:poi.Barn.weakened]]\n\n[[s:lose.last-scanned]]",
