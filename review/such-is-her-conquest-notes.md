@@ -8,3 +8,6 @@
 #953: "Her domain" (capital H, the Plague Maiden) = `O'nun hükmü`.
 #576/#574: *incantation of Saint Andrew* / *the spell* = `büyü sözleri` (the Savior's finale; the Saint's prayer elsewhere is `Aziz'in duası`).
 #578/#598: *You are pure* (finale choices) = `Lekesizsin`.
+#1413: *turns into the largest pyre in the city* = `şehrin en büyük odun yığını gibi yanıyor` (keeps pyre = `odun yığını`; a church is not a wood pile).
+#685/#687: *the leader* (of the enemy, finale) = `lider`.
+#2398: "The plague he feared" names `Kapı Bekçisi` (key gatekeeper).
