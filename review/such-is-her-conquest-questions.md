@@ -111,3 +111,21 @@ English: *"Ah, a man of God! So be it." The Repentant produces a beautiful tarot
 - B: `"Ah, bir Tanrı adamı! Öyle olsun."`
 - C: `"Ah, Tanrı'nın bir kulu! Öyle olsun."`
 Answer: A (user): din adamı
+
+# Step 5: questions from the draft and rounds 1–2
+
+## 15. Funeral pyres
+14 lines: the PoI *Funeral Pyres*, where the plague dead are burned. The draft uses the All Shall Burn word `odun yığını`.
+English: *Illuminated by the eerie glow of the funeral pyres, the Church of Redemption is not a welcoming place.*
+- A: `Ölü yakma ateşleri` (PoI `Ölü Yakma Ateşleri`): `Ölü yakma ateşlerinin ürkütücü ışıltısıyla aydınlanan Kurtuluş Kilisesi, hiç de davetkâr bir yer değil.` (pick)
+- B: `Cenaze ateşleri` (PoI `Cenaze Ateşleri`)
+- C: keep `cenaze odun yığınları` (PoI `Cenaze Odun Yığınları`)
+Answer:
+
+## 16. "It is done."
+5 lines: the Savior's finale (the ritual completed) and a grave inscription (*It is done, the debt is paid*). The draft has `Tamamlandı.`
+English: *Again! You repeat the Saint's prayer, this time perfectly. It is done.*
+- A: `Oldu.` / inscription `Oldu, borç ödendi`
+- B: `İş tamam.` / `İş tamam, borç ödendi`
+- C: keep `Tamamlandı.` / `Tamamlandı, borç ödendi` (pick)
+Answer:
