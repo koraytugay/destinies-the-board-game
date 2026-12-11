@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 2151,
+  "label": "mistake",
+  "category": "who",
+  "en": "For a hefty fee, he agrees to show you some techniques that greatly improve your prowess.\n\n[[s:gain.pip.power.8]]",
+  "old": "Yüklü bir ücret karşılığında, ustalığını epey artıran birkaç teknik göstermeyi kabul ediyor.\n\n[[s:gain.pip.power.8]]",
+  "new": "Yüklü bir ücret karşılığında, senin ustalığını epey artıran birkaç teknik göstermeyi kabul ediyor.\n\n[[s:gain.pip.power.8]]",
+  "why": "\"ustalığını\" can be read as his skill (3sg + accusative) as well as yours; English says \"your prowess\"."
+ },
+ {
+  "idx": 2120,
+  "label": "mistake",
+  "category": "word",
+  "en": "The Clerk is vehement. \"No! The pardon can be delivered to the recipient's hands only!\"\n\n[[s:lose.intelligence.1]]",
+  "old": "Kâtip kararlı bir sesle karşı çıkıyor. « Hayır! Af belgesi yalnızca alacak kişinin kendi eline teslim edilebilir! »\n\n[[s:lose.intelligence.1]]",
+  "new": "Kâtip öfkeli bir sesle karşı çıkıyor. « Hayır! Af belgesi yalnızca alacak kişinin kendi eline teslim edilebilir! »\n\n[[s:lose.intelligence.1]]",
+  "why": "\"vehement\" = forceful, heated; \"kararlı\" only means resolute."
+ }
+]
