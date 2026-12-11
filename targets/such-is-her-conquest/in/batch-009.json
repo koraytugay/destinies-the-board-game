@@ -1,0 +1,242 @@
+[
+ {
+  "idx": 2296,
+  "key": "Finale.g.community.4.angel",
+  "en": "Surrounded by a radiant halo, the Angel descends upon the field of battle. Your opponents' madness breaks its hold, and they flee in panic. Your followers cheer. The Angel nods toward you, and just like that, it's gone."
+ },
+ {
+  "idx": 525,
+  "key": "Finale.g.community.4.respect.fail",
+  "en": "And they hold. They pay dearly with blood, with each step back they take. But brave as they are, you know they can not hold for much longer."
+ },
+ {
+  "idx": 384,
+  "key": "Finale.g.community.4.respect.generic",
+  "en": "You are the Guardian! You are the voice of their Lord, and you order them to hold fast!"
+ },
+ {
+  "idx": 911,
+  "key": "Finale.g.community.4.respect.win",
+  "en": "And they hold. Waves of madmen crash and break over the fortifications, again and again, and each time, their fury grows weaker. The battle is won."
+ },
+ {
+  "idx": 371,
+  "key": "Finale.g.community.4.weapon.fail",
+  "en": "You fight with valor, but you must give ground as more and more arrive. Around you, your men are fleeing and dying as well. Your prospects look increasingly bleak!"
+ },
+ {
+  "idx": 1233,
+  "key": "Finale.g.community.4.weapon.generic",
+  "en": "A mob of madmen strikes you like a wave crashing against a rock."
+ },
+ {
+  "idx": 405,
+  "key": "Finale.g.community.4.weapon.win",
+  "en": "And like a rock, you are unyielding. You fight, you kill, and you bleed, but after what feels like eternity, you're still standing while they run."
+ },
+ {
+  "idx": 827,
+  "key": "Finale.g.community.5.charge.fail",
+  "en": "You challenge the giant. His first blow sends you reeling. As you try to regain your balance, your men intervene."
+ },
+ {
+  "idx": 1254,
+  "key": "Finale.g.community.5.charge.win",
+  "en": "You walk in front of your men and challenge the giant. Like a hero of legend, you strike him down."
+ },
+ {
+  "idx": 1007,
+  "key": "Finale.g.community.5.genericfail",
+  "en": "They try to attack him, but the Flagellant fights with fanatical strength, swatting them aside, throwing them off the bridge, and trampling them. Your men manage to slow him down, but not much more. You are nearly alone."
+ },
+ {
+  "idx": 2315,
+  "key": "Finale.g.community.5.genericwin",
+  "en": "The horde's momentum breaks, and the madness seems to lose its hold on them. They run, chased by the missiles fired from the walls."
+ },
+ {
+  "idx": 495,
+  "key": "Finale.g.community.5.sacrifice.fail",
+  "en": "They don't lack valor."
+ },
+ {
+  "idx": 908,
+  "key": "Finale.g.community.5.sacrifice.win",
+  "en": "They don't lack valor. Encouraged by your words, they attack the huge Flagellant and, with great effort, manage to take him down."
+ },
+ {
+  "idx": 403,
+  "key": "Finale.g.community.6.arrows",
+  "en": "Arrows and bolts strike the fanatics assailing you, and one finally hits their leader. Their morale falters."
+ },
+ {
+  "idx": 455,
+  "key": "Finale.g.community.6.block.fail",
+  "en": "The next moments are a haze. You fight with desperate strength, blocking and dodging multiple blows."
+ },
+ {
+  "idx": 1943,
+  "key": "Finale.g.community.6.block.win",
+  "en": "You gather all your strength. The closeness of the gate invigorates you somehow, filling you with strength you didn't know you had. Where you first failed, you strike down the giant. The enemy tide breaks and ebbs."
+ },
+ {
+  "idx": 1102,
+  "key": "Finale.g.community.6.cheer",
+  "en": "Guards on the wall cheer!"
+ },
+ {
+  "idx": 347,
+  "key": "Finale.g.community.6.ending",
+  "en": "In the distance, the Plague Maiden turns and walks back to the ravaged city, defeated. For now. The mob's morale is broken. The Lord himself directs a hail of bolts and arrows at them from the castle walls as they flee. He looks at you with respect and gives you an approving nod. And then, as was promised, the gate opens. And you walk through, feeling the Wards over the gate cleansing you of the plague and worries."
+ },
+ {
+  "idx": 2203,
+  "key": "Finale.g.community.6.survive.win",
+  "en": "You dodge and block, concentrating on your goal. You are so close to safety!"
+ },
+ {
+  "idx": 1237,
+  "key": "Finale.g.community.desc.1",
+  "en": "Your allies are here, each leading their own group of followers. Before the plague, you never expected to end up as a mighty defender of the castle in the face of an invading onslaught. And yet, here you are."
+ },
+ {
+  "idx": 2373,
+  "key": "Finale.g.community.desc.1a",
+  "en": "The angry mob grows in strength. You don't have much time before they attack. Smoke is rising from the slums, and alarm bells are ringing. And then they rush the gate! Who will you order to fight them?"
+ },
+ {
+  "idx": 1239,
+  "key": "Finale.g.community.desc.2",
+  "en": "There's chaos in your rear lines! Some of the crazed attackers have found a passage through the caves, and now they're pouring out from underground! Someone needs to block the passage before too many of them get in!"
+ },
+ {
+  "idx": 1241,
+  "key": "Finale.g.community.desc.3",
+  "en": "The last assault hit the defenders hard. Many are dead and dying, even more are wounded. Who will tend to them?"
+ },
+ {
+  "idx": 1242,
+  "key": "Finale.g.community.desc.4",
+  "en": "The respite was short, if any. The mob… no, the horde would be a better word, is regrouping. Blasphemous hymns of death and disease resound over the crazed crowd, and behind them, amid the townhouses, you see her."
+ },
+ {
+  "idx": 2376,
+  "key": "Finale.g.community.desc.4a",
+  "en": "The Plague Maiden stands there, waiting. She does not step forward, as if she's held back by an invisible force, but she raises her hand and points her bony finger toward the gate. The horde roars and rushes forward again."
+ },
+ {
+  "idx": 1243,
+  "key": "Finale.g.community.desc.5",
+  "en": "You and what remains of your army stand with your backs against the gate. The bridge does much to stem the flow of your enemies, but if you don't break them fast, they will bleed you out. A powerful Flagellant swinging a huge flail leads them, howling prayers of the Apocalypse. The Plague Maiden is waiting."
+ },
+ {
+  "idx": 1244,
+  "key": "Finale.g.community.desc.6",
+  "en": "And then you see him. Through the rain of missiles falling from the wall, you meet the impressed eyes of your Lord, watching your battle. The tide approaches you again, and you know it is your last chance."
+ },
+ {
+  "idx": 1316,
+  "key": "Finale.g.tarot.3.genericfail",
+  "en": "It's a laborious process, and you find it hard to concentrate on the words of power you've learned. You end up repeating the spell several times until you finally get it right."
+ },
+ {
+  "idx": 2357,
+  "key": "Finale.g.tarot.3.genericwin",
+  "en": "You feel its strange energy filling you as well."
+ },
+ {
+  "idx": 2307,
+  "key": "Finale.g.tarot.3.holy.fail",
+  "en": "Lacking the holy symbol, you always have the spells and prayers you've learned. It takes much longer than you'd like. You feel like you chant for hours before you finally get it right."
+ },
+ {
+  "idx": 1392,
+  "key": "Finale.g.tarot.3.holy.win",
+  "en": "The Saint made it. Holy power is what it needs, and as you provide it, the symbol drinks it greedily."
+ },
+ {
+  "idx": 414,
+  "key": "Finale.g.tarot.3.restore.fail",
+  "en": "You begin to deepen the symbol weathered by wind, rain and time."
+ },
+ {
+  "idx": 1824,
+  "key": "Finale.g.tarot.3.restore.win",
+  "en": "Speaking words of power, you carefully scrape away at the faded symbol. With each line redefined, it grows brighter."
+ },
+ {
+  "idx": 448,
+  "key": "Finale.g.tarot.4.arcane.win",
+  "en": "You speak the prayers of protection and feel them struggle against her power."
+ },
+ {
+  "idx": 2282,
+  "key": "Finale.g.tarot.4.endure.fail",
+  "en": "Your efforts fail, and darkness envelops you. You fall into unconsciousness as she slowly approaches."
+ },
+ {
+  "idx": 1024,
+  "key": "Finale.g.tarot.4.endure.win",
+  "en": "You've survived much; you will survive this as well. You steel your will as she approaches, enduring the dark aura."
+ },
+ {
+  "idx": 2177,
+  "key": "Finale.g.tarot.4.genericwin",
+  "en": "You manage to keep some of your strength as she approaches."
+ },
+ {
+  "idx": 1480,
+  "key": "Finale.g.tarot.4.meds.win",
+  "en": "It won't help for long, but it does grant you relief."
+ },
+ {
+  "idx": 2,
+  "key": "Finale.g.tarot.5.bargain.fail",
+  "en": "You offer the city. The lives of everyone outside the castle. You list all your enemies, and then your allies. \"Cruel,\" she responds, after a very long time. \"And futile. They are all already mine.\""
+ },
+ {
+  "idx": 1053,
+  "key": "Finale.g.tarot.5.bargain.win",
+  "en": "You offer your own life, unable to think of anything she might value. \"Noble,\" she responds. \"But futile. It is already mine, as is this entire city.\""
+ },
+ {
+  "idx": 271,
+  "key": "Finale.g.tarot.5.cheat.fail",
+  "en": "Cheating the ancient being of death and disease? Probably not your wisest decision."
+ },
+ {
+  "idx": 73,
+  "key": "Finale.g.tarot.5.cheat.win",
+  "en": "Can a skull look surprised? This one certainly does. The Plague Maiden looks at your winning dice. Then at you. She doesn't say anything, but turns away and walks back to the city."
+ },
+ {
+  "idx": 912,
+  "key": "Finale.g.tarot.5.conquest",
+  "en": "\"I am conquest. I conquer all.\" She raises her scythe."
+ },
+ {
+  "idx": 1339,
+  "key": "Finale.g.tarot.5.fair.fail",
+  "en": "You roll low. She rolls high. Is it over, then? \"If you know your place,\" she says with sadness in her voice, \"you will submit peacefully.\""
+ },
+ {
+  "idx": 990,
+  "key": "Finale.g.tarot.5.fair.win",
+  "en": "She rolls high. But you roll higher. Could this be it? \"There's no winning against the plague,\" she says, her voice almost sad. You look at your dice and, pushed by some invisible force, they turn over once more, to lower numbers. Did you really expect her to play fair?"
+ },
+ {
+  "idx": 423,
+  "key": "Finale.g.tarot.5.plead.fail",
+  "en": "You beg. You grovel. You speak of your hopes unfulfilled, plans unfulfilled… It buys you some time, at least, for she patiently listens, until she finally raises her bony finger to her grinning mouth, silencing you. \"There's no point.\""
+ },
+ {
+  "idx": 1117,
+  "key": "Finale.g.tarot.5.plead.win",
+  "en": "You don't beg. You speak calmly. You speak of your duty to protect the castle and ask her to let you fulfill it. \"Your courage is admirable,\" she responds. \"But it's all for naught.\""
+ },
+ {
+  "idx": 186,
+  "key": "Finale.g.tarot.5.sheattacks",
+  "en": "She stands tall, raising her scythe!"
+ }
+]

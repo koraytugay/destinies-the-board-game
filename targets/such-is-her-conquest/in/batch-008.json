@@ -1,0 +1,252 @@
+[
+ {
+  "idx": 928,
+  "key": "Finale.d.crooks.5.gate.win",
+  "en": "The guards aren't prepared for the sheer ferocity of your attack. Someone calls for reinforcements, but for the poor souls at the gate, it's too late. You're in."
+ },
+ {
+  "idx": 616,
+  "key": "Finale.d.crooks.6.angel",
+  "en": "\"I am justice!\" Your voice is not your own. Your voice is a roaring horn of the heavens, vengeful and powerful. Guards cower and run. \"And I bring forth her conquest!\" Even your allies are shaken. You march on, unimpeded. [[cs:Finale.d.crooks.6.angelmob]]"
+ },
+ {
+  "idx": 1044,
+  "key": "Finale.d.crooks.6.angel.mob",
+  "en": "The mob storming the castle redoubles their efforts, eager to bring the plague forth."
+ },
+ {
+  "idx": 277,
+  "key": "Finale.d.crooks.6.fight.fail",
+  "en": "You will not be stopped this close to your goal! You fight! One of your allies dies, pierced by a guard's spear. Behind you, the riot turns into a siege. You persevere and slowly advance, leaving a trail of blood behind."
+ },
+ {
+  "idx": 1081,
+  "key": "Finale.d.crooks.6.fight.win",
+  "en": "You will not be stopped now, so close to your goal! You fight, and so do your allies. And, cutting your way through the guard, you're getting closer!"
+ },
+ {
+  "idx": 97,
+  "key": "Finale.d.crooks.6.run.fail",
+  "en": "The chapel is so close! You run! But just as you break into a sprint, a tolling bell and the sound of many footsteps make it clear it will not be that easy. The guards surround you!"
+ },
+ {
+  "idx": 1455,
+  "key": "Finale.d.crooks.6.run.win",
+  "en": "The chapel is so close! You run, like you've never run before! You hear distant bells and the heavy footsteps of many men approaching! You're halfway through the courtyard when the guards surround you!"
+ },
+ {
+  "idx": 281,
+  "key": "Finale.d.crooks.6.sneak.fail",
+  "en": "You've been spotted! The guards, already on alert from the growing unrest of the populace, notice your group and quickly surround you. This will get bloody."
+ },
+ {
+  "idx": 841,
+  "key": "Finale.d.crooks.6.sneak.win",
+  "en": "No one sees you and your allies. No one hears as you approach. You almost reach the chapel's door, when an authoritative voice commands you to stop!"
+ },
+ {
+  "idx": 2300,
+  "key": "Finale.d.crooks.7.break.burglar",
+  "en": "The Burglar lies dead."
+ },
+ {
+  "idx": 2326,
+  "key": "Finale.d.crooks.7.break.courier",
+  "en": "The Courier lies dead."
+ },
+ {
+  "idx": 464,
+  "key": "Finale.d.crooks.7.break.fail",
+  "en": "It's long and bloody. You crawl out of the massacre, as the rest of your group are cut down or arrested. There's chaos all around you."
+ },
+ {
+  "idx": 335,
+  "key": "Finale.d.crooks.7.break.fence",
+  "en": "The Shady Trader lies dead."
+ },
+ {
+  "idx": 224,
+  "key": "Finale.d.crooks.7.break.graverobber",
+  "en": "The Grave Robber lies dead."
+ },
+ {
+  "idx": 1315,
+  "key": "Finale.d.crooks.7.break.leader",
+  "en": "The Bandit Leader lies dead."
+ },
+ {
+  "idx": 821,
+  "key": "Finale.d.crooks.7.break.smith",
+  "en": "The Smith lies dead."
+ },
+ {
+  "idx": 813,
+  "key": "Finale.d.crooks.7.break.thief",
+  "en": "The Master Thief lies dead."
+ },
+ {
+  "idx": 1168,
+  "key": "Finale.d.crooks.7.break.win",
+  "en": "Others are bloodied. But you have prevailed, cutting and stabbing your way out of the ring of guards."
+ },
+ {
+  "idx": 526,
+  "key": "Finale.d.crooks.8.demand.fail",
+  "en": "\"Bring me his head! Or I'll take yours!\" demands the Lord, thoroughly unimpressed with your words. The guards hesitate. You take a chance and simply run toward the chapel. In the ensuing chaos, their pursuit is too slow."
+ },
+ {
+  "idx": 1217,
+  "key": "Finale.d.crooks.8.demand.win",
+  "en": "You're weak and bloody, but your voice rings with authority. The guards part to let you through, while the Lord just stands there, shocked and ashamed."
+ },
+ {
+  "idx": 1464,
+  "key": "Finale.d.crooks.9.cower.fail",
+  "en": "You scream in panic and run, whimpering. The guard takes you for one of the many panicked bystanders and ignores you for a while, just long enough for you to hide. You're forced to stay in your hiding spot longer than you'd like… but finally, the path to the chapel is open again!"
+ },
+ {
+  "idx": 2372,
+  "key": "Finale.d.crooks.9.cower.win",
+  "en": "You scream in panic and run, whimpering. Convincingly, you suppose, as no one tries to stop one panicked priest in the midst of this chaos. The chapel is near!"
+ },
+ {
+  "idx": 960,
+  "key": "Finale.d.crooks.9.ending",
+  "en": "You reach the chapel. The last altar in the city not yet touched by the Plague. As you stand over it, you cut your hand and let the blood flow, defiling its purity with the disease you've been carrying. And you're not alone. She stands here, beside you in her tattered robes, holding her rusty scythe. She bows to you in respect, then walks toward the castle hall. Then the screams begin."
+ },
+ {
+  "idx": 327,
+  "key": "Finale.d.crooks.9.pay",
+  "en": "As ever, man's will proves weak. He takes your coin and looks the other way. You run."
+ },
+ {
+  "idx": 1106,
+  "key": "Finale.d.crooks.desc.1",
+  "en": "You gather in the ruins with all your less than reputable followers. Most of them know each other, but they were rarely forced to work together. Even here, you see the plague's touch on some of their faces. It is time."
+ },
+ {
+  "idx": 815,
+  "key": "Finale.d.crooks.desc.1.leaderno",
+  "en": "The owners of this den look at your gathering with a mix of amusement and disdain."
+ },
+ {
+  "idx": 1080,
+  "key": "Finale.d.crooks.desc.1.leaderyes",
+  "en": "The Bandit Leader sits in the place of honor, hosting your strange meeting in her den."
+ },
+ {
+  "idx": 1107,
+  "key": "Finale.d.crooks.desc.2",
+  "en": "Your group is… diverse, to say the least. Some of them don't even like each other. They need to know who to obey when things go bad. Who will lead them?"
+ },
+ {
+  "idx": 1109,
+  "key": "Finale.d.crooks.desc.4",
+  "en": "You're on the move. The city is dark and quiet for now. How will you proceed?"
+ },
+ {
+  "idx": 1110,
+  "key": "Finale.d.crooks.desc.5",
+  "en": "The walls are silent. Guards regularly patrol them, but they pay no attention to you and your friends. You are free to choose your approach."
+ },
+ {
+  "idx": 1406,
+  "key": "Finale.d.crooks.desc.5a",
+  "en": "The alarm has been raised! You have but a short moment before the guards on the walls notice you!"
+ },
+ {
+  "idx": 1407,
+  "key": "Finale.d.crooks.desc.5b",
+  "en": "Around you, an angry mob gathers, intent on storming the castle, further diminishing your chances of a silent approach. Many of them bear marks of the plague, you notice. Well, at least that makes them your allies."
+ },
+ {
+  "idx": 1111,
+  "key": "Finale.d.crooks.desc.6",
+  "en": "You are inside!"
+ },
+ {
+  "idx": 1410,
+  "key": "Finale.d.crooks.desc.6a",
+  "en": "The castle courtyard is empty, for now, but you need to hurry!"
+ },
+ {
+  "idx": 1411,
+  "key": "Finale.d.crooks.desc.6b",
+  "en": "The castle courtyard is full of guards and servants, running frantically. You've been noticed!"
+ },
+ {
+  "idx": 1113,
+  "key": "Finale.d.crooks.desc.8",
+  "en": "\"Who are you? What do you want? I'll have the heads of everyone responsible!\" screams a nobleman surrounded by a group of guards, blocking your way. Aha, this must be the Lord himself."
+ },
+ {
+  "idx": 1114,
+  "key": "Finale.d.crooks.desc.9",
+  "en": "All the criminals you've brought on your quest are dead or captured. All around you, guards are screaming, servants and castle guests are running around in chaos, and the chapel seems very far away. One guard notices you! You have seconds before he recognizes you as an intruder!"
+ },
+ {
+  "idx": 2217,
+  "key": "Finale.g.community.1.abbess",
+  "en": "As you survey the battlefield, you see faithful grieving over the body of the Abbess."
+ },
+ {
+  "idx": 402,
+  "key": "Finale.g.community.1.bishop",
+  "en": "As you survey the battlefield, you see many of the Bishop's faithful lying dead, martyred as he was."
+ },
+ {
+  "idx": 453,
+  "key": "Finale.g.community.1.captain",
+  "en": "As you survey the battlefield, you see the Captain fallen amidst his guards."
+ },
+ {
+  "idx": 283,
+  "key": "Finale.g.community.1.councilman",
+  "en": "As you survey the battlefield, you glimpse the Councilman's rich robes in the pile of the dead."
+ },
+ {
+  "idx": 185,
+  "key": "Finale.g.community.1.fail",
+  "en": "Have you chosen poorly, or is it just a stroke of bad luck? A tide of madmen washes over your lines, and the defense quickly devolves into a chaotic, desperate melee. It's a long bloody fight before they're repelled. For now."
+ },
+ {
+  "idx": 394,
+  "key": "Finale.g.community.1.gatekeeper",
+  "en": "As you survey the battlefield, you see the Gatekeeper has fallen at his post."
+ },
+ {
+  "idx": 991,
+  "key": "Finale.g.community.1.knight",
+  "en": "As you survey the battlefield, you see the Knight fallen amidst his followers."
+ },
+ {
+  "idx": 61,
+  "key": "Finale.g.community.1.refugees",
+  "en": "As you survey the battlefield, you see many former refugees lying dead."
+ },
+ {
+  "idx": 1074,
+  "key": "Finale.g.community.1.win",
+  "en": "You have chosen well! As the mob attacks, their cries grow angrier and less articulate. As more and more arrive, you notice many of them look sick. But whatever strange madness has overtaken them, you and your allies manage to stop their tide. Your strength of arms, loyalty, and quickly raised barricades prove superior to their fanatical fury. For now."
+ },
+ {
+  "idx": 1469,
+  "key": "Finale.g.community.2.fail",
+  "en": "Did you choose your companions poorly, or was it just a stroke of bad luck? Before they manage to bury the entrance in rubble, many are dead or injured. Cleaning up the remaining fanatics takes time."
+ },
+ {
+  "idx": 1369,
+  "key": "Finale.g.community.2.win",
+  "en": "Your defenders work well. They locate the hidden entrance, and while you stem the tide of fanatics crawling from beneath, they bury it in rubble. No one will come through here any time soon!"
+ },
+ {
+  "idx": 1027,
+  "key": "Finale.g.community.3.fail",
+  "en": "Your followers struggle to assist the wounded. Before you manage to restore a semblance of order, there are more dead than there should be. You swallow grief; there's not yet time to mourn."
+ },
+ {
+  "idx": 2318,
+  "key": "Finale.g.community.3.win",
+  "en": "You've chosen your helpers well! You barely need to do anything. The wounded are taken good care of, and the bodies of the diseased attackers are quickly removed before they pose any danger.\nWith your help, order is quickly restored."
+ }
+]

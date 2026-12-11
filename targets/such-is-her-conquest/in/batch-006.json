@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 646,
+  "key": "Dialog.Text_238",
+  "en": "The power of the Plague flows through you. Strike him down."
+ },
+ {
+  "idx": 649,
+  "key": "Dialog.Text_239",
+  "en": "Speak of his downfall."
+ },
+ {
+  "idx": 650,
+  "key": "Dialog.Text_244",
+  "en": "Ask him about an item."
+ },
+ {
+  "idx": 654,
+  "key": "Dialog.Text_245",
+  "en": "Ask him about your quest."
+ },
+ {
+  "idx": 663,
+  "key": "Dialog.Text_248",
+  "en": "One final push! Duty calls!"
+ },
+ {
+  "idx": 667,
+  "key": "Dialog.Text_249",
+  "en": "One final push! You will live!"
+ },
+ {
+  "idx": 653,
+  "key": "Dialog.Text_250",
+  "en": "The Knight's retinue has seen many defensive structures in their careers."
+ },
+ {
+  "idx": 657,
+  "key": "Dialog.Text_251",
+  "en": "The late Bishop's group is full of righteous zeal."
+ },
+ {
+  "idx": 660,
+  "key": "Dialog.Text_252",
+  "en": "The Councilman has brought skilled carpenters among his followers."
+ },
+ {
+  "idx": 662,
+  "key": "Dialog.Text_253",
+  "en": "The Councilman has brought skilled carpenters among his followers."
+ },
+ {
+  "idx": 666,
+  "key": "Dialog.Text_254",
+  "en": "The Abbess's followers are driven by faith."
+ },
+ {
+  "idx": 670,
+  "key": "Dialog.Text_255",
+  "en": "The Gatekeeper's men know this castle well."
+ },
+ {
+  "idx": 671,
+  "key": "Dialog.Text_256",
+  "en": "There are skilled craftsmen among the Refugees."
+ },
+ {
+  "idx": 674,
+  "key": "Dialog.Text_257",
+  "en": "The Knight and his retinue have seen many wounded warriors in their wars."
+ },
+ {
+  "idx": 677,
+  "key": "Dialog.Text_258",
+  "en": "The late Bishop's followers are selfless and ready to help."
+ },
+ {
+  "idx": 678,
+  "key": "Dialog.Text_259",
+  "en": "The Councilman has brought many skilled followers. Perhaps they can take care of the wounded?"
+ },
+ {
+  "idx": 669,
+  "key": "Dialog.Text_260",
+  "en": "The Captain and his men are well-trained. They won't flinch at the sight of blood."
+ },
+ {
+  "idx": 672,
+  "key": "Dialog.Text_261",
+  "en": "The Abbess and her group have spent their lives helping the sick and wounded."
+ },
+ {
+  "idx": 675,
+  "key": "Dialog.Text_262",
+  "en": "The Gatekeeper and his castle guard are ready to do their duty."
+ },
+ {
+  "idx": 676,
+  "key": "Dialog.Text_263",
+  "en": "There are skilled craftsmen in the refugee group. Maybe they know how to heal?"
+ },
+ {
+  "idx": 679,
+  "key": "Dialog.Text_264",
+  "en": "Fight them off yourself!"
+ },
+ {
+  "idx": 680,
+  "key": "Dialog.Text_265",
+  "en": "Bolster your men's morale!"
+ },
+ {
+  "idx": 683,
+  "key": "Dialog.Text_267",
+  "en": "You were promised help. Call upon it!"
+ },
+ {
+  "idx": 685,
+  "key": "Dialog.Text_268",
+  "en": "Order your men to kill the leader!"
+ },
+ {
+  "idx": 687,
+  "key": "Dialog.Text_269",
+  "en": "Attack the leader yourself!"
+ },
+ {
+  "idx": 681,
+  "key": "Dialog.Text_270",
+  "en": "Push them back!"
+ },
+ {
+  "idx": 682,
+  "key": "Dialog.Text_271",
+  "en": "Concentrate on surviving!"
+ },
+ {
+  "idx": 684,
+  "key": "Dialog.Text_272",
+  "en": "Draw out the guards. Start fires in the city."
+ },
+ {
+  "idx": 686,
+  "key": "Dialog.Text_273",
+  "en": "Let the rage take over!"
+ },
+ {
+  "idx": 688,
+  "key": "Dialog.Text_274",
+  "en": "Burn the Town Hall!"
+ },
+ {
+  "idx": 689,
+  "key": "Dialog.Text_275",
+  "en": "Burn the Redemption Church!"
+ },
+ {
+  "idx": 691,
+  "key": "Dialog.Text_276",
+  "en": "Burn the Western Market!"
+ },
+ {
+  "idx": 694,
+  "key": "Dialog.Text_277",
+  "en": "Let the divine power break them."
+ },
+ {
+  "idx": 698,
+  "key": "Dialog.Text_278",
+  "en": "Their end will come."
+ },
+ {
+  "idx": 701,
+  "key": "Dialog.Text_279",
+  "en": "Ask about his employer."
+ },
+ {
+  "idx": 690,
+  "key": "Dialog.Text_280",
+  "en": "Ask him about your quest."
+ },
+ {
+  "idx": 692,
+  "key": "Dialog.Text_281",
+  "en": "Bask in its light."
+ },
+ {
+  "idx": 693,
+  "key": "Dialog.Text_282",
+  "en": "Learn advanced fighting skills for 3 [[i:coin]]. [info](Gain extra [[i:pip_pow]])[/info]"
+ },
+ {
+  "idx": 696,
+  "key": "Dialog.Text_283",
+  "en": "Improve your academic knowledge for 3 [[i:coin]]. [info](Gain an extra [[i:pip_int]])[/info]"
+ },
+ {
+  "idx": 700,
+  "key": "Dialog.Text_284",
+  "en": "Learn the secret techniques for 3 [[i:coin]]. [info](Gain extra [[i:pip_dex]])[/info]"
+ },
+ {
+  "idx": 704,
+  "key": "Dialog.Text_285",
+  "en": "Who else but the Knight should be the first to join the fray?"
+ },
+ {
+  "idx": 706,
+  "key": "Dialog.Text_286",
+  "en": "The city has scorned the Refugees. Time for them to have vengeance."
+ },
+ {
+  "idx": 711,
+  "key": "Dialog.Text_287",
+  "en": "The Gatekeeper will no longer abide being locked out."
+ },
+ {
+  "idx": 714,
+  "key": "Dialog.Text_288",
+  "en": "The Abbess is ready to dispense God's justice."
+ },
+ {
+  "idx": 718,
+  "key": "Dialog.Text_289",
+  "en": "The Captain is a fighter and is eager to take point."
+ },
+ {
+  "idx": 703,
+  "key": "Dialog.Text_290",
+  "en": "People will gladly follow the Councilman."
+ },
+ {
+  "idx": 708,
+  "key": "Dialog.Text_291",
+  "en": "The Bishop's followers are willing to martyr themselves as he did!"
+ },
+ {
+  "idx": 710,
+  "key": "Dialog.Text_292",
+  "en": "Why is she doing this? Ask her!"
+ },
+ {
+  "idx": 713,
+  "key": "Dialog.Text_293",
+  "en": "Offer to disperse the riot."
+ },
+ {
+  "idx": 717,
+  "key": "Dialog.Text_294",
+  "en": "This is not a place for mortals. Run."
+ },
+ {
+  "idx": 723,
+  "key": "Dialog.Text_296",
+  "en": "Steal his book."
+ },
+ {
+  "idx": 726,
+  "key": "Dialog.Text_297",
+  "en": "Steal from the church."
+ },
+ {
+  "idx": 729,
+  "key": "Dialog.Text_298",
+  "en": "Approach her unprotected."
+ },
+ {
+  "idx": 733,
+  "key": "Dialog.Text_299",
+  "en": "Ask him for a spare coin."
+ },
+ {
+  "idx": 652,
+  "key": "Dialog.Text_300",
+  "en": "Steal from his stall."
+ },
+ {
+  "idx": 656,
+  "key": "Dialog.Text_301",
+  "en": "Steal from the chapel."
+ },
+ {
+  "idx": 658,
+  "key": "Dialog.Text_302",
+  "en": "Ask the Thief about an item."
+ },
+ {
+  "idx": 661,
+  "key": "Dialog.Text_303",
+  "en": "Ask the clerk about your quest."
+ },
+ {
+  "idx": 2319,
+  "key": "Event.1st",
+  "en": "Draw two Adversity Cards,\nas detailed in the Adversity Mode rules."
+ },
+ {
+  "idx": 2374,
+  "key": "Event.Next",
+  "en": "Discard any Adversity Cards currently in play.\nDraw two new Adversity Cards."
+ },
+ {
+  "idx": 984,
+  "key": "FINALE",
+  "en": "FINALE"
+ },
+ {
+  "idx": 1073,
+  "key": "Finale.d.community.1.anger",
+  "en": "With your fiery words, rage overtakes them. Some scream out their anger. Some, their minds broken by the disease, let out only inhuman howls. Your army advances."
+ },
+ {
+  "idx": 1346,
+  "key": "Finale.d.community.1.diversion",
+  "en": "With your words, zeal overtakes them! They chant hymns of God's judgement and Plague's conquest, and spill through the city."
+ },
+ {
+  "idx": 1378,
+  "key": "Finale.d.community.1.generic",
+  "en": "They look more like an army of the dead risen from their graves than the regular men and women they once were."
+ },
+ {
+  "idx": 1413,
+  "key": "Finale.d.community.2.church",
+  "en": "The Redemption Church turns into the largest pyre in the city. Misguided guards from the walls rush to assist, leaving their posts woefully undermanned."
+ },
+ {
+  "idx": 1025,
+  "key": "Finale.d.community.2.fire.fail",
+  "en": "You lose control over the crowd, and everything devolves into chaos. Unholy dirges to the Plague are sung as the diseased celebrate their vengeance. Too early, you think, as you try to regain control over the horde. The bells are ringing. Your approach has alerted the castle guard."
+ },
+ {
+  "idx": 957,
+  "key": "Finale.d.community.2.fire.win",
+  "en": "Like a pack of wolves, the mob attacks their target. Soon, a roaring inferno overtakes it."
+ },
+ {
+  "idx": 385,
+  "key": "Finale.d.community.2.market",
+  "en": "The Western Market burns. Even if the castle guards are concerned, it's too far from them to react. Instead, they bolster their defenses."
+ },
+ {
+  "idx": 422,
+  "key": "Finale.d.community.2.townhall",
+  "en": "The Town Hall burns. Reacting quickly, the misguided guards of the gate rush to help, leaving their posts weakened."
+ },
+ {
+  "idx": 1408,
+  "key": "Finale.d.community.3.abbess",
+  "en": "No longer the caring soul you first met, the Abbess is now driven by holy rage, pushing her crowd of plague victims forward with fiery words of retribution."
+ },
+ {
+  "idx": 303,
+  "key": "Finale.d.community.3.bishop",
+  "en": "The faithful following in the footsteps of the martyred Bishop look disturbingly like the Plague Maiden herself. The wizened, skeletal figures clutching improvised weapons are eager to throw their lives away."
+ },
+ {
+  "idx": 1918,
+  "key": "Finale.d.community.3.captain",
+  "en": "Their swords bloodied and colors defiled, what was once the city guard is now a mob of well-armed fanatics, ready to strike at the enemy's heart!"
+ },
+ {
+  "idx": 2264,
+  "key": "Finale.d.community.3.councilman",
+  "en": "Their once rich robes now tattered and soiled, the Councilman's followers are far gone from their once dignified look. The crowd of sickly fanatics is ready to throw themselves at the enemy."
+ },
+ {
+  "idx": 1101,
+  "key": "Finale.d.community.3.defs.fail",
+  "en": "The defenders, few as they are, are fighting with all their strength, but it's not enough. They merely slow down the horde."
+ },
+ {
+  "idx": 2339,
+  "key": "Finale.d.community.3.defs.win",
+  "en": "The defenders, unprepared for this onslaught, are quickly overwhelmed."
+ },
+ {
+  "idx": 2398,
+  "key": "Finale.d.community.3.gatekeeper",
+  "en": "The plague he feared so much has finally claimed him, and now he's accepted his fate. He directs other former guards with cold fury."
+ },
+ {
+  "idx": 909,
+  "key": "Finale.d.community.3.knight",
+  "en": "The Knight accepts this role without pride. Where once was desire for glory, now only grim resolve remains. He looks sickly, you think, and so does his retinue. Does he know they don't have much time left?"
+ },
+ {
+  "idx": 2286,
+  "key": "Finale.d.community.3.refugees",
+  "en": "They no longer try to escape. The refugees become a crazed, sickly mob bristling with torches and sharp tools."
+ },
+ {
+  "idx": 2371,
+  "key": "Finale.d.community.3.win",
+  "en": "Not only did they accept the Plague, but she clearly accepted them as well!"
+ },
+ {
+  "idx": 184,
+  "key": "Finale.d.community.4.angel",
+  "en": "\"Ours is justice!\" you bellow, and your voice is the voice of a vengeful angel. \"Ours is the fury and divine retribution!\" You feel like a man possessed. Maybe you are? Faith returns to your horde, and they redouble their efforts."
+ }
+]

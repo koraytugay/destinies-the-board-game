@@ -1,0 +1,282 @@
+[
+ {
+  "idx": 1232,
+  "key": "poi.Gatehouse.G",
+  "en": "\"We both obey our orders, right?\" he smiles. \"I'll put the castle guard on high alert. You will not find us wanting.\""
+ },
+ {
+  "idx": 1235,
+  "key": "poi.Gatehouse.P",
+  "en": "\"I can't do much to help you, but I do wish you success. Here, take this.\" He hands you a well-made torch. \"May it guide your path in the dark. Sometimes the best paths are dark.\" Was that a wink?"
+ },
+ {
+  "idx": 947,
+  "key": "poi.Gatehouse.desc.gone",
+  "en": "A guard posted here doesn't know where the Gatekeeper went. He seems unhappy about it."
+ },
+ {
+  "idx": 795,
+  "key": "poi.Gatehouse.desc.inner",
+  "en": "The Chief Gatekeeper, known to be a superstitious man, is wearing a makeshift mask and urges you to leave him in peace. The castle guards he commands laugh behind his back, despite his respectable rank."
+ },
+ {
+  "idx": 965,
+  "key": "poi.Gatehouse.desc.outer",
+  "en": "The gate is shut and guarded under the Lord's orders."
+ },
+ {
+  "idx": 389,
+  "key": "poi.Gatehouse.desc.recruited",
+  "en": "The Gatekeeper is nowhere to be seen. A guard you don't know mans his post."
+ },
+ {
+  "idx": 133,
+  "key": "poi.Gatehouse.else",
+  "en": "\"What use is this to me? Do you mock me? Get out of here, before I catch something from you!\""
+ },
+ {
+  "idx": 2324,
+  "key": "poi.Gatehouse.gooditem",
+  "en": "\"That should do it, thank you! It will certainly ward off the disease!\" He seems lost in his thoughts for a moment."
+ },
+ {
+  "idx": 259,
+  "key": "poi.Gatehouse.intfail",
+  "en": "You try to get through. You claim authority. You invoke your good relations with the Lord himself. Nothing helps."
+ },
+ {
+  "idx": 63,
+  "key": "poi.Gatehouse.intwin",
+  "en": "Despite your claims of authority and your standing in society, the Gatekeeper refuses to let you through. He does, however, resort to giving you a small bribe to get rid of you for now."
+ },
+ {
+  "idx": 309,
+  "key": "poi.Guardgouse.Burglar.lock",
+  "en": "\"That will do,\" the Burglar smiles, before disappearing into the shadows. Soon, the guard making his rounds finds only an empty cell."
+ },
+ {
+  "idx": 1247,
+  "key": "poi.Guardhouse.Burglar.D",
+  "en": "Soon after, the Burglar finds you. \"You might be all learned now, but you're still one of us. You're right. The mighty lords have it coming, and I will help you deliver.\""
+ },
+ {
+  "idx": 1251,
+  "key": "poi.Guardhouse.Burglar.G",
+  "en": "Soon after, the Burglar finds you. \"There's no friendship between me and the nobles, but I owe you now. Here, take this.\""
+ },
+ {
+  "idx": 1256,
+  "key": "poi.Guardhouse.Burglar.P",
+  "en": "Soon after, the Burglar finds you. \"A man of God now, but I know where you came from. You're one of us. When the time comes, I'll help you.\""
+ },
+ {
+  "idx": 2115,
+  "key": "poi.Guardhouse.Burglar.else",
+  "en": "\"I'm good, but not that good. I can't break out with this.\""
+ },
+ {
+  "idx": 1115,
+  "key": "poi.Guardhouse.Burglar.garotte",
+  "en": "\"Really?\" asks the Burglar, taking the garotte. \"I'd prefer to get out without killing, but if that's what I have…\" He disappears into the shadows. You hear the guard's footsteps, and then a series of rather unpleasant sounds."
+ },
+ {
+  "idx": 386,
+  "key": "poi.Guardhouse.cell.fail",
+  "en": "The cell is too dark to see anything, and you hear the guard approaching. Time to leave!"
+ },
+ {
+  "idx": 1840,
+  "key": "poi.Guardhouse.cell.light",
+  "en": "In the firelight, you notice a pair of dice and a single coin lying in the corner."
+ },
+ {
+  "idx": 835,
+  "key": "poi.Guardhouse.cell.search",
+  "en": "Searching blindly, you find something in the corner. A pair of dice? You leave, hearing the approaching guard."
+ },
+ {
+  "idx": 1063,
+  "key": "poi.Guardhouse.desc.inner",
+  "en": "And the other…"
+ },
+ {
+  "idx": 1310,
+  "key": "poi.Guardhouse.desc.loot",
+  "en": "You notice that one of the cell windows is missing its bars."
+ },
+ {
+  "idx": 1379,
+  "key": "poi.Guardhouse.desc.outer",
+  "en": "The Guardhouse is closed under the emergency laws."
+ },
+ {
+  "idx": 542,
+  "key": "poi.Guardhouse.desc.prisoner",
+  "en": "Is someone there? Yes! It's the jailed Burglar you heard about! He begs you for anything he could use to open the locks."
+ },
+ {
+  "idx": 225,
+  "key": "poi.Hospital.Enterback",
+  "en": "The door has been barricaded, but you manage, with some effort, to silently remove the debris blocking it. The Hospital stands open."
+ },
+ {
+  "idx": 346,
+  "key": "poi.Hospital.Enterfront",
+  "en": "\"You came to help? Oh, thank the Lord!\" the doctor seems genuinely relieved, and you feel a twinge of guilt at your deception. \"Come in; just don't go into the forbidden wing. We keep the dead there, for now.\""
+ },
+ {
+  "idx": 2384,
+  "key": "poi.Hospital.Frontfail",
+  "en": "\"It's for your own good,\" says the doctor at the entrance. \"If you can't help, you must keep away. No visitors.\""
+ },
+ {
+  "idx": 1516,
+  "key": "poi.Hospital.backfail",
+  "en": "The door has been thoroughly barricaded with heavy wooden beams. Your strength proves insufficient."
+ },
+ {
+  "idx": 1028,
+  "key": "poi.Hospital.desc.inner",
+  "en": "A masked doctor blocks your way. \"Turn back! Unless you're here to help, nothing but suffering awaits you!\""
+ },
+ {
+  "idx": 907,
+  "key": "poi.Hospital.desc.inner2",
+  "en": "The inside is dark. The air is heavy with the stench of death. No one goes to the wing where they keep the dead, as even the doctors fear the disease."
+ },
+ {
+  "idx": 1347,
+  "key": "poi.Hospital.desc.outer",
+  "en": "These days, the hospital houses more dead than living."
+ },
+ {
+  "idx": 1003,
+  "key": "poi.Hospital.dexfail",
+  "en": "One of the doctors notices you as you try to sneak deeper inside and, assuming you belong here, quickly coerces you to help him with the sick. For a few hours, there's no way to escape him."
+ },
+ {
+  "idx": 2314,
+  "key": "poi.Hospital.dexwin",
+  "en": "You outmaneuver the doctors doing their rounds, and sneak in where they keep the dead. A corpse in richly decorated robes catches your attention. It holds a tarot card in one hand and a pouch of gold in the other."
+ },
+ {
+  "idx": 2290,
+  "key": "poi.Hospital.intfail",
+  "en": "Is someone there? The words elude you, and the whispers are maddening. You should leave."
+ },
+ {
+  "idx": 2397,
+  "key": "poi.Hospital.intwin",
+  "en": "\"She comes, and with her, her conquest…\" whisper the voices. Is this place haunted? You listen to their revelations of God's Judgement. Can it be true?"
+ },
+ {
+  "idx": 105,
+  "key": "poi.Hospital.leavemoney",
+  "en": "He won't need this anymore, will he? You pocket the coins and leave in haste."
+ },
+ {
+  "idx": 1398,
+  "key": "poi.Hospital.takemoney",
+  "en": "You take the card. You won't loot the dead for money, like a common thief. Instead, you leave the gold where the doctors can easily find it. They need it more than you."
+ },
+ {
+  "idx": 1493,
+  "key": "poi.Knight.desc.inner",
+  "en": "\"It's you! I've heard of your quest, but I'm torn!\" proclaims the Knight. \"On one hand, I'm bound to defend my Lord. On the other hand, he did leave the city to suffer, and me with them…\" He ponders for a moment. \"I know! Let God himself decide! Duel me, and if you win, you will have my support!\""
+ },
+ {
+  "idx": 19,
+  "key": "poi.Knight.desc.outer",
+  "en": "The Knight has left his house and is wandering the rich quarters."
+ },
+ {
+  "idx": 311,
+  "key": "poi.KnightHouse.desc.inner",
+  "en": "The Knight is gone, and his abode is silent. Might be worth giving it a closer look."
+ },
+ {
+  "idx": 842,
+  "key": "poi.Knighthouse.desc.outer",
+  "en": "A noble Knight lives in this household. Due to some imagined slight, he hasn't been invited to the castle."
+ },
+ {
+  "idx": 836,
+  "key": "poi.Knighthouse.else",
+  "en": "The door is worthy of a fortress. You won't get inside without unlocking it first."
+ },
+ {
+  "idx": 2366,
+  "key": "poi.Knighthouse.infected",
+  "en": "The plague has reached the noble Knight's abode! Surviving servants lock it down."
+ },
+ {
+  "idx": 378,
+  "key": "poi.Knighthouse.intfail",
+  "en": "Were you noticed? Recognized? You can't be certain. You ran as soon as you heard footsteps closing in."
+ },
+ {
+  "idx": 872,
+  "key": "poi.Knighthouse.intwin",
+  "en": "There's a beautifully crafted sword resting on the wall. You hope no one will miss it as you take it for your own."
+ },
+ {
+  "idx": 1341,
+  "key": "poi.Knighthouse.open",
+  "en": "With a click, the lock cedes to your efforts. You hear the servants' steps in the distance."
+ },
+ {
+  "idx": 1895,
+  "key": "poi.Knighthouse.searching",
+  "en": "The house stands open before you."
+ },
+ {
+  "idx": 264,
+  "key": "poi.Knighthouse.servantsfail",
+  "en": "You spend a few pleasant hours socializing. The servants talk a lot, but most of it has little connection to your cause."
+ },
+ {
+  "idx": 381,
+  "key": "poi.Knighthouse.servantswin",
+  "en": "The servants are a friendly bunch, and they talk a lot. The Repentant down south had dealings with the so-called Arcane Brotherhood in the past. The plague is magical in nature. You leave with a gift from the Knight's pantry."
+ },
+ {
+  "idx": 2383,
+  "key": "poi.Knighthouse.str.D",
+  "en": "Then he adds, \"I have seen the wisdom of your ways. What loyalty do we owe to those who betray us so? When the time comes, my wrath is yours.\""
+ },
+ {
+  "idx": 2385,
+  "key": "poi.Knighthouse.str.G",
+  "en": "Then he adds, \"I have faltered in my duty, but no more! When the time comes, I shall gather my retainers to support you!\""
+ },
+ {
+  "idx": 2387,
+  "key": "poi.Knighthouse.str.P",
+  "en": "\"Defeated by a man of God!\" the Knight smiles. \"Surely, it is a sign! Here, take this. Let it protect you on your quest.\""
+ },
+ {
+  "idx": 523,
+  "key": "poi.Knighthouse.str.fail",
+  "en": "You try your best, but he bests you. Still, he is an honorable man, and he congratulates you on your performance."
+ },
+ {
+  "idx": 199,
+  "key": "poi.Knighthouse.str.win",
+  "en": "After a short exchange, you manage to land a glancing blow. \"So be it!\" says the Knight, as he yields. \"God wants me to assist you!\""
+ },
+ {
+  "idx": 392,
+  "key": "poi.Mage.D",
+  "en": "\"I have not much I can teach you of my arts. But I have learned much of this plague of yours,\" he winks. \"And at least I can give you that.\"\nHe spends a long time explaining what he has learned of the plague's magical origin. In addition, he passes on to you some of the equipment he used in his research."
+ },
+ {
+  "idx": 395,
+  "key": "poi.Mage.G",
+  "en": "\"It's knowledge you seek, and I can teach you much!\""
+ },
+ {
+  "idx": 399,
+  "key": "poi.Mage.P",
+  "en": "\"I prefer to use my knowledge to create, not to destroy, but a deal is a deal; come, learn!\""
+ }
+]

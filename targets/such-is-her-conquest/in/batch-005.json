@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 567,
+  "key": "Dialog.Text_131",
+  "en": "Begin the ritual."
+ },
+ {
+  "idx": 568,
+  "key": "Dialog.Text_132",
+  "en": "The criminals are waiting."
+ },
+ {
+  "idx": 569,
+  "key": "Dialog.Text_133",
+  "en": "The followers are ready. Begin."
+ },
+ {
+  "idx": 570,
+  "key": "Dialog.Text_134",
+  "en": "Your friends are waiting."
+ },
+ {
+  "idx": 573,
+  "key": "Dialog.Text_137",
+  "en": "Make the sacrifice."
+ },
+ {
+  "idx": 576,
+  "key": "Dialog.Text_138",
+  "en": "Speak the incantation of Saint Andrew."
+ },
+ {
+  "idx": 572,
+  "key": "Dialog.Text_141",
+  "en": "Spill more blood."
+ },
+ {
+  "idx": 574,
+  "key": "Dialog.Text_142",
+  "en": "Speak the spell perfectly."
+ },
+ {
+  "idx": 575,
+  "key": "Dialog.Text_143",
+  "en": "Spill your blood."
+ },
+ {
+  "idx": 585,
+  "key": "Dialog.Text_148",
+  "en": "You've learned much. Use your arcane knowledge."
+ },
+ {
+  "idx": 586,
+  "key": "Dialog.Text_149",
+  "en": "You've endured much. Resist it."
+ },
+ {
+  "idx": 578,
+  "key": "Dialog.Text_150",
+  "en": "You are pure. And you're not alone."
+ },
+ {
+  "idx": 579,
+  "key": "Dialog.Text_151",
+  "en": "Trick her!"
+ },
+ {
+  "idx": 582,
+  "key": "Dialog.Text_152",
+  "en": "Lie to her!"
+ },
+ {
+  "idx": 583,
+  "key": "Dialog.Text_153",
+  "en": "Speak the words of power."
+ },
+ {
+  "idx": 588,
+  "key": "Dialog.Text_154",
+  "en": "Strike down the gate."
+ },
+ {
+  "idx": 600,
+  "key": "Dialog.Text_159",
+  "en": "Restore the carving."
+ },
+ {
+  "idx": 589,
+  "key": "Dialog.Text_160",
+  "en": "Imbue the carving with power."
+ },
+ {
+  "idx": 594,
+  "key": "Dialog.Text_161",
+  "en": "Protect yourself!"
+ },
+ {
+  "idx": 595,
+  "key": "Dialog.Text_162",
+  "en": "Endure it."
+ },
+ {
+  "idx": 598,
+  "key": "Dialog.Text_163",
+  "en": "You are pure, and you will remain so."
+ },
+ {
+  "idx": 603,
+  "key": "Dialog.Text_164",
+  "en": "You are pure, and you will remain so."
+ },
+ {
+  "idx": 604,
+  "key": "Dialog.Text_165",
+  "en": "You are proud of your wickedness."
+ },
+ {
+  "idx": 607,
+  "key": "Dialog.Text_166",
+  "en": "You are proud of your wickedness."
+ },
+ {
+  "idx": 615,
+  "key": "Dialog.Text_167",
+  "en": "Bargain. Maybe there's something she wants."
+ },
+ {
+  "idx": 619,
+  "key": "Dialog.Text_168",
+  "en": "Plead. Hasn't she done enough?"
+ },
+ {
+  "idx": 621,
+  "key": "Dialog.Text_169",
+  "en": "Or maybe… she's willing to play a game of dice?"
+ },
+ {
+  "idx": 606,
+  "key": "Dialog.Text_170",
+  "en": "You were given a promise, once."
+ },
+ {
+  "idx": 610,
+  "key": "Dialog.Text_171",
+  "en": "You will fight mentally."
+ },
+ {
+  "idx": 612,
+  "key": "Dialog.Text_172",
+  "en": "You will fight bodily."
+ },
+ {
+  "idx": 622,
+  "key": "Dialog.Text_175",
+  "en": "Follow the longer, safer path."
+ },
+ {
+  "idx": 626,
+  "key": "Dialog.Text_176",
+  "en": "Follow the quick, perilous path."
+ },
+ {
+  "idx": 635,
+  "key": "Dialog.Text_179",
+  "en": "Lift them up!"
+ },
+ {
+  "idx": 624,
+  "key": "Dialog.Text_180",
+  "en": "Jump into the water!"
+ },
+ {
+  "idx": 625,
+  "key": "Dialog.Text_181",
+  "en": "It's not worth the risk. Leave them."
+ },
+ {
+  "idx": 630,
+  "key": "Dialog.Text_182",
+  "en": "Force it open!"
+ },
+ {
+  "idx": 633,
+  "key": "Dialog.Text_183",
+  "en": "Unlock it!"
+ },
+ {
+  "idx": 634,
+  "key": "Dialog.Text_184",
+  "en": "Kill him!"
+ },
+ {
+  "idx": 636,
+  "key": "Dialog.Text_185",
+  "en": "Distract him!"
+ },
+ {
+  "idx": 639,
+  "key": "Dialog.Text_186",
+  "en": "You're close. Sneak to the chapel."
+ },
+ {
+  "idx": 643,
+  "key": "Dialog.Text_187",
+  "en": "Forget about stealth! Run to the chapel!"
+ },
+ {
+  "idx": 645,
+  "key": "Dialog.Text_188",
+  "en": "Run to the chapel!"
+ },
+ {
+  "idx": 648,
+  "key": "Dialog.Text_189",
+  "en": "Fight your way to the chapel!"
+ },
+ {
+  "idx": 638,
+  "key": "Dialog.Text_190",
+  "en": "Heaven is watching. Just call upon it!"
+ },
+ {
+  "idx": 640,
+  "key": "Dialog.Text_191",
+  "en": "Sacrifice your companions!"
+ },
+ {
+  "idx": 642,
+  "key": "Dialog.Text_192",
+  "en": "Break through!"
+ },
+ {
+  "idx": 655,
+  "key": "Dialog.Text_196",
+  "en": "The Grave Robber knows many secret paths through the city."
+ },
+ {
+  "idx": 659,
+  "key": "Dialog.Text_197",
+  "en": "The Courier knows how to remain unseen."
+ },
+ {
+  "idx": 664,
+  "key": "Dialog.Text_198",
+  "en": "The Smith is well liked; he'll be easily accepted."
+ },
+ {
+  "idx": 668,
+  "key": "Dialog.Text_199",
+  "en": "The criminals know the Shady Trader well."
+ },
+ {
+  "idx": 577,
+  "key": "Dialog.Text_200",
+  "en": "The Burglar is perfect for this kind of job, but he is not well respected."
+ },
+ {
+  "idx": 580,
+  "key": "Dialog.Text_201",
+  "en": "Everyone knows the Master Thief's skills."
+ },
+ {
+  "idx": 581,
+  "key": "Dialog.Text_202",
+  "en": "The Bandit Leader commands respect among the criminals."
+ },
+ {
+  "idx": 584,
+  "key": "Dialog.Text_203",
+  "en": "You need a diversion. Distract the guards!"
+ },
+ {
+  "idx": 587,
+  "key": "Dialog.Text_204",
+  "en": "You need a diversion! Set buildings on fire!"
+ },
+ {
+  "idx": 591,
+  "key": "Dialog.Text_205",
+  "en": "Sneak slowly through the hidden passages."
+ },
+ {
+  "idx": 592,
+  "key": "Dialog.Text_206",
+  "en": "Go fast, but try to avoid attention."
+ },
+ {
+  "idx": 597,
+  "key": "Dialog.Text_208",
+  "en": "Call upon the Heavens!"
+ },
+ {
+  "idx": 602,
+  "key": "Dialog.Text_209",
+  "en": "Leave everyone behind and run to the chapel!"
+ },
+ {
+  "idx": 590,
+  "key": "Dialog.Text_210",
+  "en": "Fight your way to the chapel!"
+ },
+ {
+  "idx": 593,
+  "key": "Dialog.Text_211",
+  "en": "Sneak toward the chapel, unseen."
+ },
+ {
+  "idx": 596,
+  "key": "Dialog.Text_212",
+  "en": "Force him out of your way."
+ },
+ {
+  "idx": 599,
+  "key": "Dialog.Text_213",
+  "en": "Demand to be let through."
+ },
+ {
+  "idx": 601,
+  "key": "Dialog.Text_214",
+  "en": "Everyone can be bought. Pay 3 [[i:coin]] for his silence."
+ },
+ {
+  "idx": 605,
+  "key": "Dialog.Text_215",
+  "en": "Abandon your dignity and pretend to be a guest running from the fight."
+ },
+ {
+  "idx": 611,
+  "key": "Dialog.Text_216",
+  "en": "Crawl in through a drain!"
+ },
+ {
+  "idx": 613,
+  "key": "Dialog.Text_217",
+  "en": "Climb the walls!"
+ },
+ {
+  "idx": 618,
+  "key": "Dialog.Text_218",
+  "en": "Fight your way through the gate!"
+ },
+ {
+  "idx": 609,
+  "key": "Dialog.Text_221",
+  "en": "The craftsmen from the refugee camp are strong and determined."
+ },
+ {
+  "idx": 614,
+  "key": "Dialog.Text_222",
+  "en": "The Gatekeeper and his men have been defending this gate for years."
+ },
+ {
+  "idx": 617,
+  "key": "Dialog.Text_223",
+  "en": "The Abbess's followers are selfless and ready for sacrifices."
+ },
+ {
+  "idx": 620,
+  "key": "Dialog.Text_224",
+  "en": "The Captain's guards are hardened fighters."
+ },
+ {
+  "idx": 623,
+  "key": "Dialog.Text_225",
+  "en": "The Councilman brought many allies."
+ },
+ {
+  "idx": 628,
+  "key": "Dialog.Text_226",
+  "en": "The late Bishop's followers are driven by righteous zeal."
+ },
+ {
+  "idx": 629,
+  "key": "Dialog.Text_227",
+  "en": "The Knight has been waiting a long time for a chance to prove himself."
+ },
+ {
+  "idx": 627,
+  "key": "Dialog.Text_231",
+  "en": "Speak with the voice of Heaven."
+ },
+ {
+  "idx": 631,
+  "key": "Dialog.Text_232",
+  "en": "Force their obedience."
+ },
+ {
+  "idx": 632,
+  "key": "Dialog.Text_233",
+  "en": "Guide their righteous path."
+ },
+ {
+  "idx": 641,
+  "key": "Dialog.Text_236",
+  "en": "Lead, and let her follow!"
+ },
+ {
+  "idx": 644,
+  "key": "Dialog.Text_237",
+  "en": "Hold. Hers is the conquest."
+ }
+]

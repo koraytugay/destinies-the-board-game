@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 2257,
+  "key": "Action.DisplayText.Text_890",
+  "en": "You've come into contact with the plague one too many times. You feel its dark influence enveloping you…\nYou need something to combat it, quick!"
+ },
+ {
+  "idx": 2275,
+  "key": "Action.DisplayText.Text_897",
+  "en": "The Councilman flees before the Plague Maiden."
+ },
+ {
+  "idx": 2277,
+  "key": "Action.DisplayText.Text_898",
+  "en": "Word spreads that a famous Burglar has been apprehended! Many saw him escorted to the Guardhouse, where he will await punishment!"
+ },
+ {
+  "idx": 2178,
+  "key": "Action.DisplayText.Text_901",
+  "en": "Word spreads that the Bishop himself has been robbed! He promised to reward anyone who brings back his stolen treasures.\n\nWhat monster could have robbed a sick man of God?"
+ },
+ {
+  "idx": 2184,
+  "key": "Action.DisplayText.Text_902",
+  "en": "Inhaling the stench of decay, you approach her, unafraid.\n\n[[cs:poi.PlagueMaiden.whoareyou]]"
+ },
+ {
+  "idx": 2186,
+  "key": "Action.DisplayText.Text_903",
+  "en": "The Sage's tome contains just what you needed!\n[[s:Finale.p.tarot.5.repeat.win]]"
+ },
+ {
+  "idx": 2196,
+  "key": "Action.DisplayText.Text_905",
+  "en": "He barely spares you a glance. Your dignity suffers.\n\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 2198,
+  "key": "Action.DisplayText.Text_906",
+  "en": "The Knight looks at you with a mix of pity and contempt, but still tosses you a coin. Your dignity suffers.\n\n[[s:lose.dice.1]]\n[[s:gain.coin.1]]"
+ },
+ {
+  "idx": 2205,
+  "key": "Action.DisplayText.Text_907",
+  "en": "You watch him patiently, looking for an opening, but he's on his guard. You are forced to concede.\n\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 2206,
+  "key": "Action.DisplayText.Text_908",
+  "en": "You wait for a perfect moment, and there it is! He's distracted talking to another client. You have a go at his wares.\n\n[[s:steal.smith]]"
+ },
+ {
+  "idx": 2211,
+  "key": "Action.DisplayText.Text_909",
+  "en": "The Gatekeeper leaves, no longer afraid. His men take over his post."
+ },
+ {
+  "idx": 2192,
+  "key": "Action.DisplayText.Text_910",
+  "en": "Sick as he is, the Bishop runs, regrouping his faithful by the Academy."
+ },
+ {
+  "idx": 2197,
+  "key": "Action.DisplayText.Text_911",
+  "en": "A miracle to counter the darkness. Some claim to have seen a heavenly being where the Saint's statue stands. Yet, the city folk seem not to notice it now. Has it revealed itself only to you? Why?"
+ },
+ {
+  "idx": 2201,
+  "key": "Action.DisplayText.Text_912",
+  "en": "Because of the burglary, the Merchant bolts his house shut. No one will get in as he waits out the plague."
+ },
+ {
+  "idx": 2210,
+  "key": "Action.DisplayText.Text_913",
+  "en": "The Merchant is gone, running away in panic. Will the plague claim him?"
+ },
+ {
+  "idx": 2215,
+  "key": "Action.DisplayText.Text_914",
+  "en": "No one ventures to the Merchant's abandoned house anymore. The plague rules the Old Quarter."
+ },
+ {
+  "idx": 2218,
+  "key": "Action.DisplayText.Text_915",
+  "en": "No safer in his home than he would be in the streets, the Merchant succumbs to the plague's touch."
+ },
+ {
+  "idx": 2221,
+  "key": "Action.DisplayText.Text_916",
+  "en": "The Angel's gaze burns into your soul. \"You will. In time.\"\n\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 2226,
+  "key": "Action.DisplayText.Text_917",
+  "en": "The Angel's light warms your soul. \"Sometimes, redemption takes time. There's hope for you.\"\n\n[[s:gain.dice]]"
+ },
+ {
+  "idx": 2229,
+  "key": "Action.DisplayText.Text_918",
+  "en": "You notice a glint of silver in the chapel. It's certainly something of great value! But the Monk is vigilant, and you can't find a moment to sneak in. Frustrated, you must give up.\n\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 2233,
+  "key": "Action.DisplayText.Text_919",
+  "en": "You wait until a moment when the Monk is deep in meditation, then you sneak into the chapel. And there it is, a silver reliquary, completely unguarded!\n\n[[s:gain.ashesofsaint]]"
+ },
+ {
+  "idx": 2232,
+  "key": "Action.DisplayText.Text_924",
+  "en": "\"This is very valuable! But it is made of silver, so I could use it. Will you give it to me?\""
+ },
+ {
+  "idx": 2253,
+  "key": "Action.DisplayText.Text_929",
+  "en": "I'd get rid of it if I were you! You could burn for this!"
+ },
+ {
+  "idx": 2252,
+  "key": "Action.DisplayText.Text_934",
+  "en": "The efforts to fight the pestilence are redoubled. You've bought the castle some time.\n\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 2255,
+  "key": "Action.DisplayText.Text_935",
+  "en": "Corruption spreads among the citizens. The conquest draws closer.\n\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 2259,
+  "key": "Action.DisplayText.Text_936",
+  "en": "The castle is one step closer to safety. The plague's progress slows down.\n\n[[s:solo.extratime.3]]"
+ },
+ {
+  "idx": 2261,
+  "key": "Action.DisplayText.Text_937",
+  "en": "Has your dabbling in the arcane slowed the plague's progress, even if by only a little?\n\n[[s:solo.extratime.3]]"
+ },
+ {
+  "idx": 2268,
+  "key": "Action.DisplayText.Text_938",
+  "en": "Events are transpiring in the shadows. You feel you've bought yourself a little time.\n\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 2271,
+  "key": "Action.DisplayText.Text_939",
+  "en": "Corruption spreads in the shadows. The efforts to fight the plague are weakened.\n\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 2256,
+  "key": "Action.DisplayText.Text_940",
+  "en": "\"This looks like a step towards my pardon!\""
+ },
+ {
+  "idx": 2258,
+  "key": "Action.DisplayText.Text_941",
+  "en": "\"There's this Master Thief… I was supposed to pardon her, but she disappeared.\""
+ },
+ {
+  "idx": 2263,
+  "key": "Action.DisplayText.Text_942",
+  "en": "It's a fine mail! Better than the guards by the Barbican have, they're woefully unequipped."
+ },
+ {
+  "idx": 2265,
+  "key": "Action.DisplayText.Text_943",
+  "en": "They have healing properties, but is it enough to keep the plague at bay?"
+ },
+ {
+  "idx": 2272,
+  "key": "Action.DisplayText.Text_944",
+  "en": "Choose your difficulty level."
+ },
+ {
+  "idx": 25,
+  "key": "Action.DisplayText.YesButtonText_2",
+  "en": "Take it."
+ },
+ {
+  "idx": 26,
+  "key": "Action.DisplayText.YesButtonText_3",
+  "en": "Take both the card and the money."
+ },
+ {
+  "idx": 27,
+  "key": "Action.DisplayText.YesButtonText_4",
+  "en": "Brag."
+ },
+ {
+  "idx": 969,
+  "key": "Action.DisplayText.YesButtonText_14",
+  "en": "I'll do it!"
+ },
+ {
+  "idx": 971,
+  "key": "Action.DisplayText.YesButtonText_15",
+  "en": "Yes."
+ },
+ {
+  "idx": 973,
+  "key": "Action.DisplayText.YesButtonText_16",
+  "en": "Join the fight!"
+ },
+ {
+  "idx": 975,
+  "key": "Action.DisplayText.YesButtonText_17",
+  "en": "Loot the corpse."
+ },
+ {
+  "idx": 974,
+  "key": "Action.DisplayText.YesButtonText_22",
+  "en": "Yes."
+ },
+ {
+  "idx": 953,
+  "key": "Action.SetMapTileDescription.Description_1",
+  "en": "No longer pure, this place is now Her domain."
+ },
+ {
+  "idx": 353,
+  "key": "Action.SetPoIDescription.Description_1",
+  "en": "A luminous being now stands where a mere human was moments before."
+ },
+ {
+  "idx": 354,
+  "key": "Action.SetPoIDescription.Description_2",
+  "en": "The Angel of the Lord, in all its luminous glory."
+ },
+ {
+  "idx": 178,
+  "key": "Action.SetPoIDialogDescription.Description_85",
+  "en": "The Thief is gone, waiting for the plan to unfold. Desperate locals look at you without much hope."
+ },
+ {
+  "idx": 179,
+  "key": "Action.SetPoIDialogDescription.Description_86",
+  "en": "The Thief is gone, waiting for the plan to unfold. Desperate locals look at you without much hope."
+ },
+ {
+  "idx": 2331,
+  "key": "Action.SetPoIName.Name_2",
+  "en": "Angel"
+ },
+ {
+  "idx": 2334,
+  "key": "Action.SetPoIName.Name_5",
+  "en": "Abandoned House"
+ },
+ {
+  "idx": 2335,
+  "key": "Action.SetPoIName.Name_6",
+  "en": "Councilman"
+ },
+ {
+  "idx": 2337,
+  "key": "Action.SetPoIName.Name_7",
+  "en": "Bishop"
+ },
+ {
+  "idx": 2388,
+  "key": "Dialog.Confirmation.NoButtonText_1",
+  "en": "With physical violence."
+ },
+ {
+  "idx": 2389,
+  "key": "Dialog.Confirmation.NoButtonText_2",
+  "en": "Search in the dark."
+ },
+ {
+  "idx": 2390,
+  "key": "Dialog.Confirmation.NoButtonText_3",
+  "en": "Sneak past him."
+ },
+ {
+  "idx": 2391,
+  "key": "Dialog.Confirmation.NoButtonText_4",
+  "en": "With threats of violence."
+ },
+ {
+  "idx": 2392,
+  "key": "Dialog.Confirmation.NoButtonText_5",
+  "en": "Promise to arrange her pardon."
+ },
+ {
+  "idx": 2393,
+  "key": "Dialog.Confirmation.NoButtonText_6",
+  "en": "Play fair."
+ },
+ {
+  "idx": 2394,
+  "key": "Dialog.Confirmation.NoButtonText_7",
+  "en": "Break down the back door."
+ },
+ {
+  "idx": 2396,
+  "key": "Dialog.Confirmation.NoButtonText_8",
+  "en": "Navigate the darkness."
+ },
+ {
+  "idx": 851,
+  "key": "Dialog.Confirmation.NoButtonText_13",
+  "en": "Find good handholds."
+ },
+ {
+  "idx": 852,
+  "key": "Dialog.Confirmation.NoButtonText_14",
+  "en": "With your hands."
+ },
+ {
+  "idx": 856,
+  "key": "Dialog.Confirmation.NoButtonText_16",
+  "en": "Play fair."
+ },
+ {
+  "idx": 862,
+  "key": "Dialog.Confirmation.NoButtonText_24",
+  "en": "Of your own blood."
+ },
+ {
+  "idx": 871,
+  "key": "Dialog.Confirmation.NoButtonText_29",
+  "en": "Using the spells you learned."
+ },
+ {
+  "idx": 866,
+  "key": "Dialog.Confirmation.NoButtonText_30",
+  "en": "With arcane knowledge."
+ },
+ {
+  "idx": 867,
+  "key": "Dialog.Confirmation.NoButtonText_31",
+  "en": "Play fair."
+ },
+ {
+  "idx": 868,
+  "key": "Dialog.Confirmation.NoButtonText_32",
+  "en": "Grab them!"
+ },
+ {
+  "idx": 869,
+  "key": "Dialog.Confirmation.NoButtonText_33",
+  "en": "You have experience."
+ },
+ {
+  "idx": 870,
+  "key": "Dialog.Confirmation.NoButtonText_34",
+  "en": "Strangle him."
+ },
+ {
+  "idx": 873,
+  "key": "Dialog.Confirmation.NoButtonText_35",
+  "en": "No."
+ },
+ {
+  "idx": 875,
+  "key": "Dialog.Confirmation.NoButtonText_36",
+  "en": "You have the strength."
+ },
+ {
+  "idx": 878,
+  "key": "Dialog.Confirmation.NoButtonText_37",
+  "en": "Let the rage speak."
+ },
+ {
+  "idx": 880,
+  "key": "Dialog.Confirmation.NoButtonText_38",
+  "en": "Let the rage speak."
+ },
+ {
+  "idx": 882,
+  "key": "Dialog.Confirmation.NoButtonText_39",
+  "en": "Let the rage speak."
+ },
+ {
+  "idx": 874,
+  "key": "Dialog.Confirmation.NoButtonText_40",
+  "en": "Speak the words of justice."
+ },
+ {
+  "idx": 876,
+  "key": "Dialog.Confirmation.NoButtonText_41",
+  "en": "No."
+ },
+ {
+  "idx": 877,
+  "key": "Dialog.Confirmation.NoButtonText_42",
+  "en": "No."
+ },
+ {
+  "idx": 879,
+  "key": "Dialog.Confirmation.NoButtonText_43",
+  "en": "No."
+ },
+ {
+  "idx": 881,
+  "key": "Dialog.Confirmation.NoButtonText_44",
+  "en": "You are strong!"
+ },
+ {
+  "idx": 884,
+  "key": "Dialog.Confirmation.NoButtonText_45",
+  "en": "With fiery speech!"
+ }
+]

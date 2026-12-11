@@ -1,0 +1,382 @@
+[
+ {
+  "idx": 2299,
+  "key": "hint.destiny.tarot.enough",
+  "en": "You clearly know enough about the arcane! No need to seek more."
+ },
+ {
+  "idx": 51,
+  "key": "hint.destiny.tarot.mage",
+  "en": "The Arcane Brotherhood values these! A wise man was burned at the stake in the southern part of town. It is said some of his colleagues came to pay respects."
+ },
+ {
+  "idx": 261,
+  "key": "hint.destiny.tarot.monk",
+  "en": "A card of the Brotherhood! A Monk in the church up north used to deal with the arcane!"
+ },
+ {
+  "idx": 1311,
+  "key": "hint.destiny.tarot.vague.1",
+  "en": "[[s:hint.destiny.vague.dunno]] There's an old man in the southern part of the city who knows much about these things."
+ },
+ {
+  "idx": 1312,
+  "key": "hint.destiny.tarot.vague.2",
+  "en": "[[s:hint.destiny.vague.dunno]] The Abbess may know. She's helping the sick in the western part of the city."
+ },
+ {
+  "idx": 1313,
+  "key": "hint.destiny.tarot.vague.3",
+  "en": "[[s:hint.destiny.vague.dunno]] Ask in the Academy, right in the city center."
+ },
+ {
+  "idx": 914,
+  "key": "hint.destiny.vague.dunno",
+  "en": "I don't know much about this."
+ },
+ {
+  "idx": 1345,
+  "key": "hint.item.alcohol",
+  "en": "Too many like to drink! Like this guard in the Watchtower. Or the Castle's Gatekeeper!"
+ },
+ {
+  "idx": 409,
+  "key": "hint.item.censer",
+  "en": "They say a censer has been stolen from the Cathedral. Its holy fumes can combat the plague."
+ },
+ {
+  "idx": 338,
+  "key": "hint.item.crucifix",
+  "en": "A silver cross, both sacred and valuable! A Smith on the main square is buying silver."
+ },
+ {
+  "idx": 1349,
+  "key": "hint.item.dice",
+  "en": "More and more loaded dice are turning up in the City. A sinful habit attracts cheaters."
+ },
+ {
+  "idx": 2279,
+  "key": "hint.item.doctormask",
+  "en": "It's hard to enter the Hospital without one. But some may fear the wearer, mind you!"
+ },
+ {
+  "idx": 651,
+  "key": "hint.item.documents",
+  "en": "Some will see them as a sign of authority! Others would use them to escape the hand of justice, like this Shady Trader down south."
+ },
+ {
+  "idx": 1318,
+  "key": "hint.item.flail",
+  "en": "A powerful weapon; wouldn't the guard by the main gate need it more?"
+ },
+ {
+  "idx": 2035,
+  "key": "hint.item.food",
+  "en": "The quarantine made food hard to come by. Guards in the Watchtower have been complaining about hunger."
+ },
+ {
+  "idx": 1060,
+  "key": "hint.item.garotte",
+  "en": "A murderer's tool. Its mere appearance is frightening."
+ },
+ {
+  "idx": 1084,
+  "key": "hint.item.holywater",
+  "en": "Some say it keeps the plague at bay, but the crazy Repentant said only a servant of God is able to touch it."
+ },
+ {
+  "idx": 263,
+  "key": "hint.item.ladder",
+  "en": "Useful if you have a wall to climb. The grave robbers who prey upon the cemetery would gladly steal it from you, no doubt!"
+ },
+ {
+  "idx": 280,
+  "key": "hint.item.lantern",
+  "en": "There are many dark corners in the city. And interesting things can be found in the dark."
+ },
+ {
+  "idx": 275,
+  "key": "hint.item.lockpick",
+  "en": "Too many thieves in the city, and not enough cells in the Guardhouse."
+ },
+ {
+  "idx": 274,
+  "key": "hint.item.medicine",
+  "en": "The Gatekeeper is very concerned about his health, but even the hospital lacks good medicine now."
+ },
+ {
+  "idx": 1019,
+  "key": "hint.item.ornamentalkey",
+  "en": "Is it the Guard Captain's key? It's said to open every lock in the city; how did you get this?!"
+ },
+ {
+  "idx": 2369,
+  "key": "hint.item.reliquary",
+  "en": "It's the Bishop's reliquary! A sign of a man of God, for sure!"
+ },
+ {
+  "idx": 391,
+  "key": "hint.item.rope",
+  "en": "The rope in the old well in the eastern part of the city has been missing for a long time. Maybe the grave robbers who sneak into the cemetery used it?"
+ },
+ {
+  "idx": 449,
+  "key": "hint.item.rosary",
+  "en": "Prayer is reassuring for many. The Gatekeeper, for example. Or this crazy Repentant."
+ },
+ {
+  "idx": 950,
+  "key": "hint.item.signetring",
+  "en": "It's the Bishop's stolen ring! It carries his authority."
+ },
+ {
+  "idx": 951,
+  "key": "hint.item.silverdagger",
+  "en": "It's the Bishop's stolen dagger! A weapon of great worth!"
+ },
+ {
+  "idx": 1465,
+  "key": "hint.item.spade",
+  "en": "Looks like a grave digger's tool… or a grave robber's."
+ },
+ {
+  "idx": 282,
+  "key": "hint.item.sword",
+  "en": "A fine weapon; not many would dare to fight its bearer. Wouldn't the guards by the main gate need it more?"
+ },
+ {
+  "idx": 109,
+  "key": "hint.item.torch",
+  "en": "We used to associate torches with light, before the time of pyres…"
+ },
+ {
+  "idx": 223,
+  "key": "hint.notdestiny",
+  "en": "Ask about DESTINY."
+ },
+ {
+  "idx": 1617,
+  "key": "hint.nothanks",
+  "en": "Not now."
+ },
+ {
+  "idx": 812,
+  "key": "hint.notitem",
+  "en": "Ask about an ITEM."
+ },
+ {
+  "idx": 1226,
+  "key": "lose.coin.1",
+  "en": "[tech]Lose 1 [[i:coin]].[/tech]\n[info]If you don't have any, nothing happens.[/info]"
+ },
+ {
+  "idx": 1461,
+  "key": "lose.dexterity.1",
+  "en": "[tech]Lose [[i:pip_dex]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 1462,
+  "key": "lose.dexterity.2",
+  "en": "[tech]Lose [[i:pip_dex]] [[i:pip_lose]], [[i:pip_dex]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 444,
+  "key": "lose.dice.1",
+  "en": "[tech]Exhaust 1 of your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 457,
+  "key": "lose.intelligence.1",
+  "en": "[tech]Lose [[i:pip_int]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 458,
+  "key": "lose.intelligence.2",
+  "en": "[tech]Lose [[i:pip_int]] [[i:pip_lose]], [[i:pip_int]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 906,
+  "key": "lose.last-scanned",
+  "en": "[tech]Discard the [[last-scanned:item]].[/tech]"
+ },
+ {
+  "idx": 1371,
+  "key": "lose.power.1",
+  "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 1372,
+  "key": "lose.power.2",
+  "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 933,
+  "key": "poi.Academy.D",
+  "en": "\"You do not seek my knowledge?\" The Alchemist is not surprised. \"Few do. Most seek more practical applications of my art.\" He hands you a pouch of gold. \"Fruits of my alchemy. The debt is repaid.\""
+ },
+ {
+  "idx": 935,
+  "key": "poi.Academy.G",
+  "en": "\"You seek arcane knowledge? I wouldn't have taken you for such a person, but I see duty takes you above and beyond… Listen, then!\""
+ },
+ {
+  "idx": 937,
+  "key": "poi.Academy.P",
+  "en": "\"You seek my knowledge of the arcane?\" asks the Alchemist \"Good! Learn, then!\""
+ },
+ {
+  "idx": 1051,
+  "key": "poi.Academy.desc.inner",
+  "en": "\"What would you want from a humble scholar?\" asks the frail man you find inside. You've heard of him. He's an Alchemist, a man of great wisdom, privy to arcane secrets."
+ },
+ {
+  "idx": 1354,
+  "key": "poi.Academy.desc.outer",
+  "en": "Before the city locked down, many a scholar chose the Academy as their destination."
+ },
+ {
+  "idx": 1022,
+  "key": "poi.Academy.else",
+  "en": "\"Are you sure you want my help?\" The Alchemist raises an eyebrow. \"You surely know you need a card of the Brotherhood for this!\""
+ },
+ {
+  "idx": 369,
+  "key": "poi.Academy.learn",
+  "en": "Hours pass, and you leave burdened with a wealth of knowledge about arcane symbols and wards."
+ },
+ {
+  "idx": 824,
+  "key": "poi.Academy.tarot",
+  "en": "\"Oh. That explains things.\" He pauses, taking the card. \"Clearly, I'm bound to assist you now; such are the Brotherhood's rules.\""
+ },
+ {
+  "idx": 1463,
+  "key": "poi.Academy.trade",
+  "en": "The Alchemist is willing to part with some of his equipment, for a price."
+ },
+ {
+  "idx": 1195,
+  "key": "poi.AndrewChurch.Highvirtue",
+  "en": "You are a shining beacon of virtue in this city of darkness. New determination fills you."
+ },
+ {
+  "idx": 985,
+  "key": "poi.AndrewChurch.Lowvirtue",
+  "en": "Your sins weigh heavy. Has the city corrupted you, or was the darkness within you all along?"
+ },
+ {
+  "idx": 328,
+  "key": "poi.AndrewChurch.Monk.Delivercard",
+  "en": "\"Ah, a token of the Brotherhood. I'd ask how you came upon it, but I know some of my colleagues have been distributing them rather freely. Well then, I owe you a favor.\""
+ },
+ {
+  "idx": 1381,
+  "key": "poi.AndrewChurch.Monk.Doctor",
+  "en": "\"I see you don't seek my knowledge. Peculiar. Here, take this.\""
+ },
+ {
+  "idx": 407,
+  "key": "poi.AndrewChurch.Monk.Doctor.ashes",
+  "en": "He hands you a small, silver box. \"A repentant thief left it with me.\""
+ },
+ {
+  "idx": 23,
+  "key": "poi.AndrewChurch.Monk.Doctor.money",
+  "en": "He searches for something in the chapel and laughs mirthlessly. \"Cursed thieves. Well, you'll have to settle for a lesser reward.\""
+ },
+ {
+  "idx": 1363,
+  "key": "poi.AndrewChurch.Monk.Else",
+  "en": "\"I'm not interested in trade. Either bring me a tarot card from the Brotherhood, or leave me be.\""
+ },
+ {
+  "idx": 1116,
+  "key": "poi.AndrewChurch.Monk.Guardian",
+  "en": "\"The Saint's Ward? Oh, yes, I can teach you much about it. Just stay a while and listen!\""
+ },
+ {
+  "idx": 929,
+  "key": "poi.AndrewChurch.Monk.Priest",
+  "en": "\"A fellow man of God seeking the knowledge of the Wards? Of course, I'll help you.\""
+ },
+ {
+  "idx": 533,
+  "key": "poi.AndrewChurch.desc.inner",
+  "en": "The garden is quiet and serene. A lone Monk reading by the chapel gives you a brief nod."
+ },
+ {
+  "idx": 945,
+  "key": "poi.AndrewChurch.desc.outer",
+  "en": "Many monks have visited this garden in search of wisdom."
+ },
+ {
+  "idx": 1304,
+  "key": "poi.Captain.D",
+  "en": "\"Truth be told, they have every right to be angry,\" says the Captain as you return. \"And you're right as well. The Lord should never have left us to die here. Let justice be served.\" He laughs until a cough cuts his laughter short."
+ },
+ {
+  "idx": 1305,
+  "key": "poi.Captain.G",
+  "en": "\"Thank you,\" says the Captain as you return. \"You're right. We must do our duty, plague or not. I'll mobilize the guard, and when the time's right, we'll help.\""
+ },
+ {
+  "idx": 1306,
+  "key": "poi.Captain.P",
+  "en": "\"Your quest is a just one. I wish I could do more to help you…\" He thinks for a moment, before giving you a token of his appreciation."
+ },
+ {
+  "idx": 1104,
+  "key": "poi.Captain.desc.inner",
+  "en": "Always an important man, the Captain's job has become even more crucial in these dark times. He frowns. \"Don't stir up any trouble! I have enough already. First a plague, and now a full-blown riot is brewing…\" The Captain sighs."
+ },
+ {
+  "idx": 1457,
+  "key": "poi.Captain.desc.outer",
+  "en": "The Captain suspiciously eyes passersby."
+ },
+ {
+  "idx": 195,
+  "key": "poi.Captain.desc.riot",
+  "en": "A crowd has gathered by the gallows. They're growing restless, feeling oppressed by the emergency laws. Something must be done fast."
+ },
+ {
+  "idx": 2375,
+  "key": "poi.Captain.riot.confirm",
+  "en": "\"Really?\" asks the Captain, surprised. \"Would you take this risk? This might get violent!\""
+ },
+ {
+  "idx": 1609,
+  "key": "poi.Captain.riot.else",
+  "en": "This won't help you calm them down."
+ },
+ {
+  "idx": 1404,
+  "key": "poi.Captain.riot.fail",
+  "en": "Some of the rioters call you a traitor for not supporting the common man's cause!"
+ },
+ {
+  "idx": 2360,
+  "key": "poi.Captain.riot.intfail",
+  "en": "Your good reputation is of no help here."
+ },
+ {
+  "idx": 1409,
+  "key": "poi.Captain.riot.intwin",
+  "en": "They've heard of you, and some admire you for your virtue. You appeal to their Christian natures, and they listen. Soon, they disperse in shame."
+ },
+ {
+  "idx": 452,
+  "key": "poi.Captain.riot.return",
+  "en": "You return victorious. The Captain approaches you."
+ },
+ {
+  "idx": 778,
+  "key": "poi.Captain.riot.strfail",
+  "en": "Your threats of violence don't work."
+ },
+ {
+  "idx": 436,
+  "key": "poi.Captain.riot.strwin",
+  "en": "They are angry, but none of them are fighters. You give a beating to a few ringleaders, and the rest quickly disperse."
+ }
+]

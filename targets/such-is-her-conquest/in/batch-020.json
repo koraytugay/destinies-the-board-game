@@ -1,0 +1,302 @@
+[
+ {
+  "idx": 1375,
+  "key": "poi.Pyres.desc.inner",
+  "en": "\"Such a waste,\" says a haggard man. \"Burned with their belongings. No point in digging through the ashes. And the cemetery is overflowing, but I can't profit from it either, with my tools confiscated…\" What a wretch. But maybe a useful one?"
+ },
+ {
+  "idx": 2348,
+  "key": "poi.Pyres.desc.outer",
+  "en": "The pyres burn, still. The smell of death is in the air."
+ },
+ {
+  "idx": 963,
+  "key": "poi.Pyres.dexfail",
+  "en": "\"See,\" laughs the Grave Robber, as you burn your hand trying to reach into the pile of corpses. \"Told you it's not worth it!\""
+ },
+ {
+  "idx": 2301,
+  "key": "poi.Pyres.dexwin",
+  "en": "\"Who'd have thought!\" laughs the Grave Robber, seeing you nimbly reach into the flames. \"There is something of worth here after all!\""
+ },
+ {
+  "idx": 1058,
+  "key": "poi.Pyres.else",
+  "en": "\"Yeah, I know we're all a bit desperate here, but what would I do with this in your opinion?\""
+ },
+ {
+  "idx": 189,
+  "key": "poi.Pyres.goodtool",
+  "en": "\"Hey, it won't replace all my equipment, but it's a start! Thank you for helping a sinner in need!\""
+ },
+ {
+  "idx": 2363,
+  "key": "poi.RedChurch.desc.inner",
+  "en": "\"I've been talking to the Almighty!\" The Mad Repentant greets you in front of the church, lit by the firelight from the pyre. \"And he told me what you want of me! I no longer follow the path of forbidden knowledge, and I will only help a man of God!\""
+ },
+ {
+  "idx": 272,
+  "key": "poi.RedChurch.desc.outer",
+  "en": "Illuminated by the eerie glow of the funeral pyres, the Church of Redemption is not a welcoming place."
+ },
+ {
+  "idx": 336,
+  "key": "poi.RedChurch.dexfail",
+  "en": "You get a few minor burns in the process."
+ },
+ {
+  "idx": 848,
+  "key": "poi.RedChurch.dexwin",
+  "en": "You grab a torch from the pyre. It may be of some use."
+ },
+ {
+  "idx": 288,
+  "key": "poi.RedChurch.else",
+  "en": "\"Be gone, sinner, or I'll force you to!\" threatens the Repentant, producing a dangerous looking flail. \"You will get nothing from me!\""
+ },
+ {
+  "idx": 203,
+  "key": "poi.RedChurch.highvirtue",
+  "en": "The plague may have claimed this church, but you are pure. You feel reassured."
+ },
+ {
+  "idx": 410,
+  "key": "poi.RedChurch.holy",
+  "en": "\"Ah, a man of God! So be it.\" The Repentant produces a beautiful tarot card. \"I shall give it to you, as my vision foretold. It's a sign of the Brotherhood. I'm certain it's their spells that brought the plague upon us! I would burn this card if I were in your place!\""
+ },
+ {
+  "idx": 1507,
+  "key": "poi.RedChurch.lowvirtue",
+  "en": "Your sins weigh heavy. You pray for forgiveness, but in the plague-stricken church, it feels futile."
+ },
+ {
+  "idx": 427,
+  "key": "poi.Refugees.D",
+  "en": "\"The city has betrayed us. You are right, and we'll follow you. Let us have justice,\" says the leader. \"Let us have justice!\" repeat the others in unison, their eyes feverish."
+ },
+ {
+  "idx": 429,
+  "key": "poi.Refugees.G",
+  "en": "\"Despite everything, our duty is to the city and its rulers. We'll help.\""
+ },
+ {
+  "idx": 434,
+  "key": "poi.Refugees.P",
+  "en": "They can't do much to support you in your quest, but they do offer some fruits of their labor."
+ },
+ {
+  "idx": 804,
+  "key": "poi.Refugees.desc.done",
+  "en": "The Refugees are preparing for something, but nonetheless they're friendly."
+ },
+ {
+  "idx": 342,
+  "key": "poi.Refugees.desc.donebyyou",
+  "en": "The Refugees are preparing. Their leader gives you a quick nod."
+ },
+ {
+  "idx": 913,
+  "key": "poi.Refugees.desc.gone",
+  "en": "Most of the Refugees are gone for some secretive purpose, but the few who are left are still willing to trade."
+ },
+ {
+  "idx": 325,
+  "key": "poi.Refugees.desc.inner",
+  "en": "As you approach the camp, you notice a woman this community regards as their leader. She's currently settling a dispute over dwindling supplies. There's a disagreement whether to trust the Trader in the Western Market. \"Putting all our faith in a Smuggler! We're surely not that desperate!\" she scoffs at her advisors."
+ },
+ {
+  "idx": 536,
+  "key": "poi.Refugees.desc.outer",
+  "en": "Travelers stranded in the city have formed a community strong enough to worry the guard."
+ },
+ {
+  "idx": 2340,
+  "key": "poi.Refugees.dexfail",
+  "en": "Luck is not on your side, and you're forced to pay up."
+ },
+ {
+  "idx": 329,
+  "key": "poi.Refugees.dexwin",
+  "en": "You are lucky this time! Your opponent grumbles, but pays up."
+ },
+ {
+  "idx": 383,
+  "key": "poi.Refugees.dice",
+  "en": "The dice roll high, as always. Your opponent looks at you with suspicion, but pays nonetheless."
+ },
+ {
+  "idx": 459,
+  "key": "poi.Refugees.else",
+  "en": "This will not help you cheat. You lose and are forced to pay."
+ },
+ {
+  "idx": 420,
+  "key": "poi.Refugees.intfail",
+  "en": "\"We won't rely on a Smuggler,\" says an old woman you take for their leader. \"There are surely other ways!\""
+ },
+ {
+  "idx": 415,
+  "key": "poi.Refugees.intwin",
+  "en": "You can be persuasive when you need to be. You manage to convince them that, legal or not, the Smuggler is their only reliable source of food, especially with the famine that has struck the villages."
+ },
+ {
+  "idx": 809,
+  "key": "poi.Refugees.nomoney",
+  "en": "After the series of defeats, no one from the Refugee camp is willing to play dice anymore."
+ },
+ {
+  "idx": 35,
+  "key": "poi.Refugees.smugglerknows",
+  "en": "As they send a delegation to work out the details of the deal, many skilled craftsmen of the group declare their support for your cause."
+ },
+ {
+  "idx": 2103,
+  "key": "poi.Refugees.smugglernotdone",
+  "en": "\"Oh, all right,\" says the refugee leader with resignation. \"Time to put our pride aside. Will you speak to the Smuggler on our behalf? You'll find him in the Western Market.\""
+ },
+ {
+  "idx": 934,
+  "key": "poi.Refugees.stealfail",
+  "en": "You seek a perfect opening, but you get distracted, trip and fall. Your chance is gone."
+ },
+ {
+  "idx": 1281,
+  "key": "poi.Refugees.stealwin",
+  "en": "They don't have much, and they guard what they have. But they trust you enough to drop their guard."
+ },
+ {
+  "idx": 814,
+  "key": "poi.Refugees.trade",
+  "en": "There are some skilled craftsmen in the community, and they're willing to sell some of their stock."
+ },
+ {
+  "idx": 99,
+  "key": "poi.Ruins.D",
+  "en": "\"We have no love for the Lords and Ladies. When you call upon us, we'll help.\""
+ },
+ {
+  "idx": 100,
+  "key": "poi.Ruins.G",
+  "en": "\"I can't do much for you, though. Still, let no debt be left unpaid. I heard you were like us once, before you betrayed us for the high and mighty. Put those old skills to use!\""
+ },
+ {
+  "idx": 103,
+  "key": "poi.Ruins.P",
+  "en": "\"When you need us, we'll help. Note that as a good deed for us up above, would you?\""
+ },
+ {
+  "idx": 817,
+  "key": "poi.Ruins.brag",
+  "en": "You brag, you exaggerate, you revel in your wickedness. The criminals cheer!"
+ },
+ {
+  "idx": 1925,
+  "key": "poi.Ruins.brag.reward",
+  "en": "Someone hands you a silver ring, undoubtedly stolen."
+ },
+ {
+  "idx": 432,
+  "key": "poi.Ruins.desc.inner",
+  "en": "The ruins are lit by several torches affixed to columns. Amid the crumbling architecture, an entrance to the dark tunnel beckons."
+ },
+ {
+  "idx": 219,
+  "key": "poi.Ruins.desc.inside",
+  "en": "It's a fabled den of thieves! They're an oddly friendly bunch, and their leader expresses interest in your quest. \"I'll tell you what,\" she says. \"Do me a favor, and I'll help you.\""
+ },
+ {
+  "idx": 845,
+  "key": "poi.Ruins.desc.outer",
+  "en": "Torchlight shines among the ruins. Is someone there?"
+ },
+ {
+  "idx": 820,
+  "key": "poi.Ruins.dice",
+  "en": "A few of the criminals look at your dice with suspicion, but nonetheless you collect your winnings."
+ },
+ {
+  "idx": 1062,
+  "key": "poi.Ruins.dicefail",
+  "en": "Were you cheated or just unlucky? Never mind; pay!"
+ },
+ {
+  "idx": 2323,
+  "key": "poi.Ruins.dicewin",
+  "en": "Luck is on your side! Your opponent grumbles but pays up. The others cheer."
+ },
+ {
+  "idx": 936,
+  "key": "poi.Ruins.fire",
+  "en": "Illuminating your way, you easily navigate the tunnel. Suddenly, you find yourself in an underground space full of drinks and laughter."
+ },
+ {
+  "idx": 471,
+  "key": "poi.Ruins.intfail",
+  "en": "\"I need something from the Cemetery up north,\" laughs the leader. \"You'll figure it out.\""
+ },
+ {
+  "idx": 1982,
+  "key": "poi.Ruins.intwin",
+  "en": "\"There's a message waiting for me in the Cemetery up north,\" she says. \"Here, take this; you'll need it.\" One of her flunkies hands you a coil of rope."
+ },
+ {
+  "idx": 2345,
+  "key": "poi.Ruins.message",
+  "en": "\"Oh, I'm glad to hear that,\" laughs the Bandit Leader. \"And since you've done me a favor, now I owe you one as well.\""
+ },
+ {
+  "idx": 413,
+  "key": "poi.Ruins.navigatefail",
+  "en": "It's pitch black. You stumble a bit in the dark before giving up."
+ },
+ {
+  "idx": 182,
+  "key": "poi.Ruins.navigatewin",
+  "en": "You walk, first guided by the sound of voices from the depths of the tunnel, then by dim torchlight shining in the distance. Suddenly, you find yourself in an underground space full of drinks and laughter."
+ },
+ {
+  "idx": 2325,
+  "key": "poi.Ruins.regret",
+  "en": "You deny the deeds attributed to you. You regret the ones you've actually done. The criminals gathered around may be disappointed, but they respect your honesty."
+ },
+ {
+  "idx": 1263,
+  "key": "poi.Ruins.searchfail",
+  "en": "The entrance to the dark tunnel is the only interesting thing you notice in the ruins. Laughter and music resound from inside."
+ },
+ {
+  "idx": 2354,
+  "key": "poi.Ruins.searchwin",
+  "en": "One of the torches is rather loose, and you manage to remove it. The dark tunnel beckons as you hear the laughter and music from inside."
+ },
+ {
+  "idx": 2365,
+  "key": "poi.Ruins.wrongcheat",
+  "en": "This will not help you cheat. You lose; pay up!"
+ },
+ {
+  "idx": 1466,
+  "key": "poi.SickChurch.Abbess.fail",
+  "en": "\"You want a reward before the deed?\" the Abbess smiles. \"Go, do good for good's sake, not for my blessings!\""
+ },
+ {
+  "idx": 762,
+  "key": "poi.SickChurch.Abbess.win",
+  "en": "\"Be blessed,\" says the Abbess, \"for you do God's work. Tell the sick I sent you; they will let you in.\""
+ },
+ {
+  "idx": 2370,
+  "key": "poi.SickChurch.Cross.Water",
+  "en": "With the crucifix gone, the holy water in the church turns dark and murky. The plague's power grows."
+ },
+ {
+  "idx": 527,
+  "key": "poi.SickChurch.Cross.fail",
+  "en": "The Abbess watches your every move. You're forced to abandon your plan."
+ },
+ {
+  "idx": 202,
+  "key": "poi.SickChurch.Cross.win",
+  "en": "The church is tainted anyway, defiled by the plague. It's no place for an object of such beauty. You discreetly remove the crucifix when no one is paying attention."
+ }
+]

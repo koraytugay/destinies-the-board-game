@@ -1,0 +1,222 @@
+[
+ {
+  "idx": 1,
+  "key": "Finale.p.crooks.4.sneak.win",
+  "en": "Quick, clean and silent. It might not be a subject for a heroic tale, but you reach the chapel utterly unnoticed."
+ },
+ {
+  "idx": 334,
+  "key": "Finale.p.crooks.4.water.fail",
+  "en": "You jump into the water yourself, but underestimate the current. Your other companions barely drag you back to safety as the poor soul loses his hold on the slippery rocks."
+ },
+ {
+  "idx": 1664,
+  "key": "Finale.p.crooks.4.water.win",
+  "en": "You jump into the water, fighting against the current, and quickly reach your stranded companion. Together, you manage to rejoin the rest of your group, but swimming through the icy water takes a great toll on you."
+ },
+ {
+  "idx": 1021,
+  "key": "Finale.p.crooks.5.run.fail",
+  "en": "You run, praying you won't be noticed. No luck. Someone raises the alarm. The guards surround you."
+ },
+ {
+  "idx": 956,
+  "key": "Finale.p.crooks.5.run.win",
+  "en": "Not particularly heroic, but as long as it works… You run like you've never run before, leaving your companions behind and heading straight for the chapel. Before someone raises the alarm, you're already there. It is done!"
+ },
+ {
+  "idx": 1740,
+  "key": "Finale.p.crooks.5.sneak.fail",
+  "en": "The criminals accompanying you move like shadows, but your stealth skills are rusty. You trip over a discarded bucket. Someone raises the alarm. You are surrounded!"
+ },
+ {
+  "idx": 954,
+  "key": "Finale.p.crooks.6.angel",
+  "en": "A holy light shines down upon the castle courtyard. The guards drop their weapons and fall to their knees, as the Angel glides above them. You need no further assistance. You run straight to the chapel!"
+ },
+ {
+  "idx": 1377,
+  "key": "Finale.p.crooks.6.fight.fail",
+  "en": "They outnumber you, they're better armed, and they're better trained. After the initial clash, you're all bleeding and surrounded."
+ },
+ {
+  "idx": 998,
+  "key": "Finale.p.crooks.6.fight.win",
+  "en": "Despite impossible odds, you succeed. One of your companions lies dead, but you can't even see who it was in the chaos. Others are still fighting while you make a break toward the chapel. This is it!"
+ },
+ {
+  "idx": 825,
+  "key": "Finale.p.crooks.6.run.fail",
+  "en": "You're nowhere near as fast as you need to be. Soon, they have you surrounded.\nHeaven is watching. Just call upon it!"
+ },
+ {
+  "idx": 2281,
+  "key": "Finale.p.crooks.6.run.win",
+  "en": "You run, praying you're fast enough to reach the chapel before the guards do. You aren't. They intercept you right before the entrance; prepare to fight!"
+ },
+ {
+  "idx": 2355,
+  "key": "Finale.p.crooks.7.break.fail",
+  "en": "You hack and slash your way through the guards. It's bloody work, and when you finally break free, you realize you're the last man standing. There's not even time to say a prayer for your fallen companions, as you hear more guards approaching. You run to the chapel."
+ },
+ {
+  "idx": 1041,
+  "key": "Finale.p.crooks.7.break.win",
+  "en": "You throw caution to the wind and cut your way through the guards, praying for their forgiveness. So much has been sacrificed already, what will a few lives more matter? The path to the chapel is clear at last."
+ },
+ {
+  "idx": 341,
+  "key": "Finale.p.crooks.7.ending",
+  "en": "Behind you, someone is demanding the heads of all who failed to secure the castle. Is it the Lord himself? No matter. You stride toward the city's last altar not yet touched by plague. You barely notice the guards running toward you as you spill the sacred oil onto the stone slab. And then there's light."
+ },
+ {
+  "idx": 1638,
+  "key": "Finale.p.crooks.7.ending.sneak",
+  "en": "Only now has your presence been noticed. Too late."
+ },
+ {
+  "idx": 822,
+  "key": "Finale.p.crooks.7.sacrifice.fail",
+  "en": "You leave your companions and run straight to the chapel. They curse you as you run, and at the chapel's door, you truly wonder if you've sacrificed your soul in this quest."
+ },
+ {
+  "idx": 221,
+  "key": "Finale.p.crooks.7.sacrifice.win",
+  "en": "You've sacrificed so much already… And what are those few lives compared to the entire city? You leave them and run straight to the chapel. You pray they'll understand."
+ },
+ {
+  "idx": 209,
+  "key": "Finale.p.crooks.desc.1",
+  "en": "Your companions lead you into the darkness. No one has used this path for ages, but among the thieves and smugglers, tales are still told. You manage, with the help of your new friends, to piece together the story of two paths through the caves, both leading to your destination."
+ },
+ {
+  "idx": 210,
+  "key": "Finale.p.crooks.desc.2",
+  "en": "The cavern gradually loses its natural look, becoming a man-made tunnel. You must be close! Or at least, you will be, if you manage to get past the locked, iron grate that's blocking your way."
+ },
+ {
+  "idx": 211,
+  "key": "Finale.p.crooks.desc.3",
+  "en": "There's a light around the corner! Someone's coming! You all hide in a dark nook, and then a single castle guard walks into view, carrying a lantern. He's inspecting the unlocked grate, muttering."
+ },
+ {
+  "idx": 212,
+  "key": "Finale.p.crooks.desc.4",
+  "en": "It's not that far below. You could probably reach the poor soul! Quick, before the cold water drags them away!"
+ },
+ {
+  "idx": 213,
+  "key": "Finale.p.crooks.desc.5",
+  "en": "It's quiet. The chapel beckons; it's so close!"
+ },
+ {
+  "idx": 214,
+  "key": "Finale.p.crooks.desc.6",
+  "en": "You all draw your weapons as you hear the alarm bells ring. In a moment, you see castle guards running in your direction!"
+ },
+ {
+  "idx": 215,
+  "key": "Finale.p.crooks.desc.7",
+  "en": "No one here signed up for this! You're surrounded, and your only way to the chapel is through the armed castle guard. They won't listen to reason. You must fight."
+ },
+ {
+  "idx": 1314,
+  "key": "Finale.p.crooks.desc.out",
+  "en": "The climb is long, but you finally emerge into the moonlight. You and your small band of followers creep out of the well in the castle's courtyard."
+ },
+ {
+  "idx": 1045,
+  "key": "Finale.p.tarot.2.blood.fail",
+  "en": "You cut your hand and let the blood flow, but it does nothing. Are you not giving enough?"
+ },
+ {
+  "idx": 522,
+  "key": "Finale.p.tarot.2.blood.win",
+  "en": "You cut your hand and let the blood flow upon the symbols."
+ },
+ {
+  "idx": 1373,
+  "key": "Finale.p.tarot.2.generalwin",
+  "en": "Slowly, the glow of the carved symbols grows stronger."
+ },
+ {
+  "idx": 286,
+  "key": "Finale.p.tarot.2.item.fail",
+  "en": "This wasn't the right sacrifice. It does nothing to empower the sigils, and precious time is wasted."
+ },
+ {
+  "idx": 387,
+  "key": "Finale.p.tarot.2.item.win",
+  "en": "You burn the sacrifice in the middle of the circle, and the sigils accept it."
+ },
+ {
+  "idx": 374,
+  "key": "Finale.p.tarot.2.spell.fail",
+  "en": "You try to speak the ancient words, but the sudden toll of a bell somewhere in the city breaks your concentration. Noise from growing riots echoes in the distance. You'll need to start over."
+ },
+ {
+  "idx": 1108,
+  "key": "Finale.p.tarot.2.spell.win",
+  "en": "Half prayer, half spell. You speak the words you've learned."
+ },
+ {
+  "idx": 941,
+  "key": "Finale.p.tarot.5.moreblood",
+  "en": "Does it need more blood? You have more. You spill it until the symbols glow with restored power. It is done."
+ },
+ {
+  "idx": 1321,
+  "key": "Finale.p.tarot.5.repeat.fail",
+  "en": "Again! You try to repeat the Saint's prayer. You stumble again. And again. Finally, you manage to repeat it perfectly. It is done."
+ },
+ {
+  "idx": 2358,
+  "key": "Finale.p.tarot.5.repeat.win",
+  "en": "Again! You repeat the Saint's prayer, this time perfectly. It is done."
+ },
+ {
+  "idx": 1299,
+  "key": "Finale.p.tarot.6.angel",
+  "en": "\"It is time for you to go,\" resounds the Angel's voice as it descends between you and the Plague Maiden. \"The seal has been broken, and you have done your part. There is no reason to linger here!\" And just like that, she turns and leaves."
+ },
+ {
+  "idx": 314,
+  "key": "Finale.p.tarot.6.arcane.fail",
+  "en": "You try to recall anything useful from the spells and prayers you have learned, but your mind is blank. She still blocks your way."
+ },
+ {
+  "idx": 1598,
+  "key": "Finale.p.tarot.6.arcane.win",
+  "en": "You recollect prayers of banishment and protection you've learned on your journey. When you speak, she recoils. And steps out of your way."
+ },
+ {
+  "idx": 840,
+  "key": "Finale.p.tarot.6.resist.fail",
+  "en": "You look into her burning eyes and take a step forward. She doesn't react, but keeps blocking your way, observing your resistance to her virulent aura with something akin to interest."
+ },
+ {
+  "idx": 226,
+  "key": "Finale.p.tarot.6.resist.win",
+  "en": "You look into her burning eyes and take a step forward. Then another. She looks… shocked? Afraid? As you endure her virulent aura, she lets you pass."
+ },
+ {
+  "idx": 916,
+  "key": "Finale.p.tarot.8.lie.fail",
+  "en": "You lie, like in the old days. You surrender to her will, but ask for one last request: to touch the gate of the castle so dear to you. She seems… suspicious? It takes a long time to convince her, but at last, you succeed! You quickly run toward the gate."
+ },
+ {
+  "idx": 2291,
+  "key": "Finale.p.tarot.8.lie.win",
+  "en": "You lie like in the old days, and it comes to you as naturally as breathing. You surrender to her will, but ask for one last request: to touch the gate of the castle so dear to you. Miraculously, she agrees, moved by your words. You run toward the gate, suppressing a smirk."
+ },
+ {
+  "idx": 1000,
+  "key": "Finale.p.tarot.8.trick.fail",
+  "en": "It takes a long while to get her full attention, and you curse the lost time, but you succeed."
+ },
+ {
+  "idx": 955,
+  "key": "Finale.p.tarot.8.trick.win",
+  "en": "You give a convoluted answer, creating a tangled narrative of philosophy and theology, and she listens. And as you speak, you start to slowly walk around her. Before she realizes she's been tricked, you run toward the castle."
+ }
+]

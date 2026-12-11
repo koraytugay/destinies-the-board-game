@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 537,
+  "key": "event.hospitaldestroyed",
+  "en": "Unrest grows in the city. A mob of madmen broke into the hospital, destroying everything they found. They chanted praises to the plague."
+ },
+ {
+  "idx": 983,
+  "key": "event.infection.1.a",
+  "en": "The stench of the plague still lingers around you. It was risky to come this close to the infection."
+ },
+ {
+  "idx": 467,
+  "key": "event.infection.healing",
+  "en": "You feel relieved, as if by magic. Whatever strange providence watches over you, it makes you feel protected from the disease. For now."
+ },
+ {
+  "idx": 1259,
+  "key": "event.infection.no",
+  "en": "Endure."
+ },
+ {
+  "idx": 2298,
+  "key": "event.infection.nohealing",
+  "en": "Barely audible whispers… \"She comes,\" they say. \"She conquers.\" Is your mind sick as well?"
+ },
+ {
+  "idx": 196,
+  "key": "event.infection.nohealing2",
+  "en": "Whispers again. \"Such is her glory…\""
+ },
+ {
+  "idx": 197,
+  "key": "event.infection.nohealing3",
+  "en": "\"…Such is her conquest!\""
+ },
+ {
+  "idx": 198,
+  "key": "event.infection.nohealing4",
+  "en": "\"Such wonders she will bring!\" A diseased wretch turns his head toward you. Does he hear it too?"
+ },
+ {
+  "idx": 200,
+  "key": "event.infection.nohealing5",
+  "en": "\"She brings judgement,\" you hear. You fight yourself not to repeat the words out loud."
+ },
+ {
+  "idx": 190,
+  "key": "event.infection.yes",
+  "en": "Heal yourself."
+ },
+ {
+  "idx": 468,
+  "key": "event.knight.moves",
+  "en": "The Knight was seen soundly beating several crazed assailants at the Town Square. The city is growing restless."
+ },
+ {
+  "idx": 2368,
+  "key": "event.knightleaves",
+  "en": "The Knight leaves his house to wander the city."
+ },
+ {
+  "idx": 1122,
+  "key": "event.plague.angel",
+  "en": "The Angel will not interfere with the Plague Maiden's conquest. Has the Angel left us, or will it return in the time of need?"
+ },
+ {
+  "idx": 1026,
+  "key": "event.plague.cathedral",
+  "en": "Faith gives no protection. The Plague Maiden's grim procession has reached the Cathedral and claimed it as her own. Now, where psalms once resounded, dirges of pestilence are sung. The end is nigh!"
+ },
+ {
+  "idx": 107,
+  "key": "event.plague.estate",
+  "en": "No mortal might will stop her conquest. Where the noble Knight once lived, now chants of despair resound as the Plague Maiden gazes unto the castle itself. The only bulwark left unconquered."
+ },
+ {
+  "idx": 1008,
+  "key": "event.plague.oldquarter",
+  "en": "Rejoice, despair, she arrives! The skeletal Plague Maiden walks the city, and where she goes, death and disease follow. The Old Quarter, where the rich deemed themselves safe, is no longer free from the plague. Now Plague herself walks those streets, accompanied by a procession of the diseased. The city's time is running out."
+ },
+ {
+  "idx": 1075,
+  "key": "event.plague.repentant",
+  "en": "The Repentant leads a group of desperate faithful to fight the hellish attackers. Few will dare to speak about his fate, and none will try to defy her again. Will the castle fall as well? What is she waiting for?"
+ },
+ {
+  "idx": 1047,
+  "key": "event.plaguehousegone",
+  "en": "This house is no longer a place for the living."
+ },
+ {
+  "idx": 441,
+  "key": "event.smugglerdead",
+  "en": "The plague claims another victim. The Marketplace is now a derelict ruin. Hopefully the Refugees managed to get enough supplies before the Smuggler's demise. Diseased scavengers scuttle among the remnants, whispering praises for the plague."
+ },
+ {
+  "idx": 961,
+  "key": "event.townhallgone",
+  "en": "The unrest in the city grows stronger. A starving sick mob attacked the Town Hall, blaming its workers for the Nobles' faults. What remains is an empty ruin. Some say the attackers were driven mad by the plague."
+ },
+ {
+  "idx": 1456,
+  "key": "finale.confirm",
+  "en": "There is no stopping now."
+ },
+ {
+  "idx": 2350,
+  "key": "finale.no",
+  "en": "Not yet…"
+ },
+ {
+  "idx": 463,
+  "key": "finale.yes",
+  "en": "It is time."
+ },
+ {
+  "idx": 43,
+  "key": "gain.coin.1",
+  "en": "[tech]Gain 1 [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 44,
+  "key": "gain.coin.2",
+  "en": "[tech]Gain 2 [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 47,
+  "key": "gain.coin.3",
+  "en": "[tech]Gain 3 [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 49,
+  "key": "gain.coin.4",
+  "en": "[tech]Gain 4 [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 1320,
+  "key": "gain.dexterity.1",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_dex]].[/tech]"
+ },
+ {
+  "idx": 1077,
+  "key": "gain.dice.1",
+  "en": "[tech]Refresh 1 of your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 276,
+  "key": "gain.dice.all",
+  "en": "[tech]Refresh all your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 360,
+  "key": "gain.dice.lore1",
+  "en": "Surprisingly, the dice seem to roll only sixes."
+ },
+ {
+  "idx": 361,
+  "key": "gain.dice.lore2",
+  "en": "This pair of dice also rolls only sixes."
+ },
+ {
+  "idx": 363,
+  "key": "gain.dice.lore3",
+  "en": "Is there not a single set of non-weighted dice in this entire city? These roll only sixes, too!"
+ },
+ {
+  "idx": 398,
+  "key": "gain.exp.1",
+  "en": "[tech]Gain 1 [[i:exp]].[/tech]"
+ },
+ {
+  "idx": 400,
+  "key": "gain.exp.2",
+  "en": "[tech]Gain 2 [[i:exp]].[/tech]"
+ },
+ {
+  "idx": 1467,
+  "key": "gain.intelligence.1",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_int]].[/tech]"
+ },
+ {
+  "idx": 1468,
+  "key": "gain.intelligence.2",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_int]], [[i:pip_gain]] [[i:pip_int]].[/tech]"
+ },
+ {
+  "idx": 1099,
+  "key": "gain.item",
+  "en": "Gain"
+ },
+ {
+  "idx": 1248,
+  "key": "gain.pip.dexterity.8",
+  "en": "[tech] Place new [[i:pip_dex]] at 8. If you already have a Skill Marker there, place the new one on the closest empty space to the left.[/tech]"
+ },
+ {
+  "idx": 94,
+  "key": "gain.pip.intelligence.8",
+  "en": "[tech] Place new [[i:pip_int]] at 8. If you already have a Skill Marker there, place the new one on the closest empty space to the left.[/tech]"
+ },
+ {
+  "idx": 958,
+  "key": "gain.pip.power.8",
+  "en": "[tech] Place new [[i:pip_pow]] at 8. If you already have a Skill Marker there, place the new one on the closest empty space to the left.[/tech]"
+ },
+ {
+  "idx": 903,
+  "key": "gain.power.1",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_pow]].[/tech]"
+ },
+ {
+  "idx": 519,
+  "key": "hint.destiny.community.D.alldone",
+  "en": "You've found enough community leaders willing to stand with you. The time has come!"
+ },
+ {
+  "idx": 217,
+  "key": "hint.destiny.community.D.noneleft",
+  "en": "There are no more community leaders willing to follow your path. Time to seek elsewhere."
+ },
+ {
+  "idx": 829,
+  "key": "hint.destiny.community.G.alldone",
+  "en": "You have recruited enough important people to support you."
+ },
+ {
+  "idx": 1046,
+  "key": "hint.destiny.community.G.noneleft",
+  "en": "You have lost your chance to gain their support, and there are no more people to sway!"
+ },
+ {
+  "idx": 513,
+  "key": "hint.destiny.community.abbess",
+  "en": "The Abbess lacks assistance to comfort all the sick; there's a house by the Gallows Square she couldn't help."
+ },
+ {
+  "idx": 1231,
+  "key": "hint.destiny.community.bishop",
+  "en": "The Bishop has been robbed! He has promised to help anyone who returns his stolen treasures!"
+ },
+ {
+  "idx": 919,
+  "key": "hint.destiny.community.captain",
+  "en": "The Guard Captain is having trouble with the rioters."
+ },
+ {
+  "idx": 2193,
+  "key": "hint.destiny.community.councilman",
+  "en": "The Councilman is an influential man, but his morals are weak."
+ },
+ {
+  "idx": 2386,
+  "key": "hint.destiny.community.gatekeeper",
+  "en": "The Gatekeeper at the castle is fearful of the plague."
+ },
+ {
+  "idx": 3,
+  "key": "hint.destiny.community.knight",
+  "en": "The Knight living to the east is uncertain of his loyalties."
+ },
+ {
+  "idx": 447,
+  "key": "hint.destiny.community.refugee",
+  "en": "The Leader of the refugees by the Barbican has some problems with one of the traders. It would serve you well to resolve this."
+ },
+ {
+  "idx": 987,
+  "key": "hint.destiny.community.vague.1",
+  "en": "[[s:hint.destiny.vague.dunno]] Try asking the Gatekeeper; he's by the Castle."
+ },
+ {
+  "idx": 988,
+  "key": "hint.destiny.community.vague.2",
+  "en": "[[s:hint.destiny.vague.dunno]] Try asking the Guard Captain; he's somewhere around the Academy."
+ },
+ {
+  "idx": 989,
+  "key": "hint.destiny.community.vague.3",
+  "en": "[[s:hint.destiny.vague.dunno]] Try asking the Bishop; he's usually in the Cathedral."
+ },
+ {
+  "idx": 231,
+  "key": "hint.destiny.crooks.D.alldone",
+  "en": "Enough criminals are willing to help you on your path. Time to begin."
+ },
+ {
+  "idx": 2356,
+  "key": "hint.destiny.crooks.D.noneleft",
+  "en": "There are no more criminals willing to join your cause."
+ },
+ {
+  "idx": 942,
+  "key": "hint.destiny.crooks.P.alldone",
+  "en": "You've found enough criminals willing to support a noble cause. Time to begin."
+ },
+ {
+  "idx": 5,
+  "key": "hint.destiny.crooks.P.noneleft",
+  "en": "There are no more criminals willing to support a cause as noble as yours. You must seek an alternate path."
+ },
+ {
+  "idx": 999,
+  "key": "hint.destiny.crooks.burglar",
+  "en": "Try the Guardhouse. It could be just what you seek."
+ },
+ {
+  "idx": 1009,
+  "key": "hint.destiny.crooks.courier",
+  "en": "Look by the well in the eastern part of the city."
+ },
+ {
+  "idx": 709,
+  "key": "hint.destiny.crooks.graverobber",
+  "en": "Funeral pyres near the Academy attract this sort of activity."
+ },
+ {
+  "idx": 1105,
+  "key": "hint.destiny.crooks.leader",
+  "en": "The Roman ruins at the city's center look like just the place you should visit."
+ },
+ {
+  "idx": 1270,
+  "key": "hint.destiny.crooks.masterthief",
+  "en": "Visiting both the Town Hall and the poor living in the western part of town sounds like a reasonable step."
+ },
+ {
+  "idx": 24,
+  "key": "hint.destiny.crooks.smith",
+  "en": "Consider asking the Smith working near the main square. He could be able to help you."
+ },
+ {
+  "idx": 1336,
+  "key": "hint.destiny.crooks.trader",
+  "en": "Try looking down south. There's a trader in dire need of some legal paperwork."
+ },
+ {
+  "idx": 375,
+  "key": "hint.destiny.crooks.vague.1",
+  "en": "[[s:hint.destiny.vague.dunno]] But the Monk in the church up north knows this kind of people."
+ },
+ {
+  "idx": 376,
+  "key": "hint.destiny.crooks.vague.2",
+  "en": "[[s:hint.destiny.vague.dunno]] Ask the Repentant in the church in the eastern part of the city; he has a dark past."
+ },
+ {
+  "idx": 377,
+  "key": "hint.destiny.crooks.vague.3",
+  "en": "[[s:hint.destiny.vague.dunno]] But there's a trader in the southern part of the city who deals with this kind of people."
+ },
+ {
+  "idx": 943,
+  "key": "hint.destiny.tarot.G.alldone",
+  "en": "You have learned all you need to know. You can proceed with the plan."
+ },
+ {
+  "idx": 48,
+  "key": "hint.destiny.tarot.G.noneleft",
+  "en": "No one has heard of any more cards. That must have been all of them."
+ },
+ {
+  "idx": 1458,
+  "key": "hint.destiny.tarot.P.alldone",
+  "en": "You have enough secret knowledge to rival Saint Andrew himself. Time to put it to good use."
+ },
+ {
+  "idx": 981,
+  "key": "hint.destiny.tarot.P.noneleft",
+  "en": "There are no more cards. The path to the secret knowledge is lost."
+ },
+ {
+  "idx": 789,
+  "key": "hint.destiny.tarot.alchemist",
+  "en": "The Arcane Brotherhood uses these cards as favor tokens! It is said that a man in the Academy is a member!"
+ },
+ {
+  "idx": 801,
+  "key": "hint.destiny.tarot.collect.guard",
+  "en": "Check the Watchtower at the western wall. The guard stationed there has been bragging about what you seek."
+ },
+ {
+  "idx": 2295,
+  "key": "hint.destiny.tarot.collect.hospital",
+  "en": "A man with such knowledge died in the hospital recently…"
+ },
+ {
+  "idx": 406,
+  "key": "hint.destiny.tarot.collect.merchant",
+  "en": "The Merchant living just west of the castle has been generously funding such learning."
+ },
+ {
+  "idx": 2341,
+  "key": "hint.destiny.tarot.collect.repentant",
+  "en": "The Repentant in the church on the east once dabbled in these kinds of things."
+ },
+ {
+  "idx": 350,
+  "key": "hint.destiny.tarot.collect.sergeant",
+  "en": "The Sergeant guarding the main gate is said to have had some dealings with this sort of people in the past."
+ }
+]

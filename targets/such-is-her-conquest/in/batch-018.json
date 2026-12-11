@@ -1,0 +1,327 @@
+[
+ {
+  "idx": 437,
+  "key": "poi.Mage.desc.inner",
+  "en": "\"They burned an alleged wizard here, you know?\" the Old Sage asks no one in particular. \"For spreading the plague. Fools, all of them. Especially the wizard. If he was truly versed in the arcane, he would not have let this happen.\" You notice a book, clearly of occult nature, sticking out of his bag."
+ },
+ {
+  "idx": 849,
+  "key": "poi.Mage.desc.outer",
+  "en": "An old man stands by the fading pyre."
+ },
+ {
+  "idx": 1383,
+  "key": "poi.Mage.else",
+  "en": "\"I don't have much need for material goods anymore. Keep it,\" says the Sage."
+ },
+ {
+  "idx": 373,
+  "key": "poi.Mage.learn",
+  "en": "Despite his grumpy nature, he's a good teacher. You spend hours learning secrets you needed."
+ },
+ {
+  "idx": 2284,
+  "key": "poi.Mage.pyrefail",
+  "en": "The fire is mesmerizing. You can barely make out an outline of a charred skeleton in its midst. You lose time gazing into the flames."
+ },
+ {
+  "idx": 1661,
+  "key": "poi.MainSquare.desc.inner",
+  "en": "\"I'll be honest with you: you can't get anywhere without proper permits, but the right token will get you places. I've struck some good deals with certain people making, well, copies. Takes a lot of silver, though. Bring me some silver, and I'll put in a good word for you.\""
+ },
+ {
+  "idx": 37,
+  "key": "poi.MainSquare.desc.outer",
+  "en": "The market has little for sale, but the Blacksmith's business is faring suspiciously well."
+ },
+ {
+  "idx": 2364,
+  "key": "poi.Maingate.desc.inner",
+  "en": "The Sergeant by the Barbican would be bored if not for the restless crowd camped in his sight. \"In all honesty, we're terribly under-equipped here. We need more weapons. Find some, and I'll make it worth your while. Some wise folks owe me a favor, and I could get them to teach you a thing or two.\""
+ },
+ {
+  "idx": 273,
+  "key": "poi.Maingate.desc.outer",
+  "en": "The only way to the outside world, the gate remains closed."
+ },
+ {
+  "idx": 465,
+  "key": "poi.Maingate.else",
+  "en": "\"I have no use for this,\" says the Sergeant. \"Don't waste my time.\""
+ },
+ {
+  "idx": 136,
+  "key": "poi.Maingate.strfail",
+  "en": "The fight is short and bloody. The poor wretches fight in a savage frenzy, and you receive several painful blows before they're dispatched.\nGrateful for your help, the Sergeant gives you a piece of folded paper. \"To make your dealings with the law easier.\""
+ },
+ {
+  "idx": 1460,
+  "key": "poi.Maingate.strwin",
+  "en": "The fight is short and bloody. Despite their frenzy, those poor wretches were weak and half starved. You're uncertain if your help was truly needed, but it was appreciated. Impressed with your skill, the Sergeant gives you a piece of folded paper. \"To make your dealings with the law easier.\""
+ },
+ {
+  "idx": 60,
+  "key": "poi.Maingate.weapon",
+  "en": "\"This will do fine!\" says the Sergeant. \"It's not much, but it will certainly help us if the crowd gets unruly. And here's your reward.\" He hands you a beautiful tarot card. The Sergeant gives you a knowing smile."
+ },
+ {
+  "idx": 34,
+  "key": "poi.Mainsquare.D",
+  "en": "He then adds, \"I can help you in your quest. I have no love for the nobles up high in the Castle.\""
+ },
+ {
+  "idx": 36,
+  "key": "poi.Mainsquare.G",
+  "en": "\"I can't do much for your quest directly, you know? But fair's fair! You may take any one thing you want from my wares!\""
+ },
+ {
+  "idx": 39,
+  "key": "poi.Mainsquare.P",
+  "en": "He then adds, \"I can help you in your quest. When you're ready, I'll be there. Time to do some good deeds, right?\""
+ },
+ {
+  "idx": 1297,
+  "key": "poi.Mainsquare.desc.gone",
+  "en": "The Smith is not here anymore. His scared-looking assistant has taken over the stall."
+ },
+ {
+  "idx": 208,
+  "key": "poi.Mainsquare.done",
+  "en": "The Smith is trading as usual. Some of his clients try very hard to not attract attention."
+ },
+ {
+  "idx": 238,
+  "key": "poi.Mainsquare.else",
+  "en": "\"Silver! Silver is what I need,\" he scolds you."
+ },
+ {
+  "idx": 1401,
+  "key": "poi.Mainsquare.silver",
+  "en": "The Smith examines the silver item you gave him."
+ },
+ {
+  "idx": 1416,
+  "key": "poi.Mainsquare.silver.ashes",
+  "en": "\"Really? It could have much more value than the material it's made of. But if you insist, I'll take it.\""
+ },
+ {
+  "idx": 1222,
+  "key": "poi.Mainsquare.silver.common",
+  "en": "\"Glorious! It will do wonders for my clients!\""
+ },
+ {
+  "idx": 810,
+  "key": "poi.Mainsquare.trade",
+  "en": "The Smith's business is oddly prosperous. There are some fine items for sale."
+ },
+ {
+  "idx": 1400,
+  "key": "poi.Marketplace.D",
+  "en": "The refugee crowd is reinvigorated, and they're not happy about being left for dead by the Lord. They will support you."
+ },
+ {
+  "idx": 1402,
+  "key": "poi.Marketplace.G",
+  "en": "Your support among the refugee crowd grows. When the time comes, you can count on them."
+ },
+ {
+  "idx": 1405,
+  "key": "poi.Marketplace.P",
+  "en": "The refugees are in no position to aid you directly, but they do chip in some resources to reward you, wishing you success."
+ },
+ {
+  "idx": 1255,
+  "key": "poi.Marketplace.desc.after",
+  "en": "An alleged Smuggler still peddles his suspiciously good wares. Might be worth taking a look."
+ },
+ {
+  "idx": 268,
+  "key": "poi.Marketplace.desc.inner",
+  "en": "The Trader shrugs. \"I have my ways. Those refugees by the gate would come to me for my wares if they had any common sense. But their leader doesn't trust me! She called me a Smuggler!\""
+ },
+ {
+  "idx": 445,
+  "key": "poi.Marketplace.desc.outer",
+  "en": "Despite the famines and isolation, the market stall is full of fresh produce. How did it get inside the city?"
+ },
+ {
+  "idx": 435,
+  "key": "poi.Marketplace.dexfail",
+  "en": "Smuggler or not, he's certainly on his guard! He's not distracted for even a moment, so you don't get a chance."
+ },
+ {
+  "idx": 1891,
+  "key": "poi.Marketplace.dexwin",
+  "en": "He's on his guard, that's for sure. But as a city watch patrol approaches, he quickly starts to hide his wares. You manage to take advantage, while pretending to help him."
+ },
+ {
+  "idx": 1057,
+  "key": "poi.Marketplace.intfail",
+  "en": "\"They had their chance!\" he proclaims. \"I'm not that quick to forgive an insult!\""
+ },
+ {
+  "idx": 2322,
+  "key": "poi.Marketplace.intwin",
+  "en": "\"Oh, all right. If they're willing to accept my offer after all… Even if they called me a Smuggler!\" He lowers his voice to a whisper: \"It's true. But they shouldn't say it!\""
+ },
+ {
+  "idx": 2382,
+  "key": "poi.Marketplace.refugeesupdate",
+  "en": "Now would be a good time to talk to the refugee leader as well."
+ },
+ {
+  "idx": 1337,
+  "key": "poi.Marketplace.trade",
+  "en": "The alleged Smuggler's wares are of very good quality, even if the prices are high."
+ },
+ {
+  "idx": 1393,
+  "key": "poi.MasterThief.D",
+  "en": "\"I owe you a great debt, and there's no love lost between me and the nobles. Count me in.\""
+ },
+ {
+  "idx": 1395,
+  "key": "poi.MasterThief.G",
+  "en": "\"Listen, I can't help you much. Nor do I want to help the Lord's dog. But I owe you. I've heard about you, so I trust you know how to use it.\""
+ },
+ {
+  "idx": 1403,
+  "key": "poi.MasterThief.P",
+  "en": "\"You helped a sinner in need. Maybe you're right, and we're worth saving. Count me in.\""
+ },
+ {
+  "idx": 294,
+  "key": "poi.MasterThief.clerkdone",
+  "en": "You explain that you've already arranged the pardon. She is overjoyed."
+ },
+ {
+  "idx": 382,
+  "key": "poi.MasterThief.clerknotdone",
+  "en": "She sighs. \"You'll need to visit the Town Hall, and then I'll be ready to help you.\""
+ },
+ {
+  "idx": 1340,
+  "key": "poi.MasterThief.documents",
+  "en": "\"That's just what I need,\" agrees the Thief. \"With the Town Hall's approval, I'll be able to walk the streets safely again!\""
+ },
+ {
+  "idx": 1258,
+  "key": "poi.MasterThief.else",
+  "en": "\"And what would I do with this?\" asks the Master Thief. \"It's a pardon that I need!\""
+ },
+ {
+  "idx": 430,
+  "key": "poi.MasterThief.intfail",
+  "en": "\"I'm not risking anything for you until I can visit Town Hall myself! Who knows when that will be?\""
+ },
+ {
+  "idx": 187,
+  "key": "poi.MasterThief.intwin",
+  "en": "\"All right. If you're willing to help, I'll trust you. It sure beats waiting in this hole until the plague ends!\""
+ },
+ {
+  "idx": 113,
+  "key": "poi.MerchantHouse.coindesc",
+  "en": "The coin is lying in filth, its shine gone."
+ },
+ {
+  "idx": 1440,
+  "key": "poi.MerchantHouse.desc.dead",
+  "en": "The Merchant's house is silent. The stench of decay hangs in the air."
+ },
+ {
+  "idx": 1309,
+  "key": "poi.MerchantHouse.desc.inner",
+  "en": "\"Be gone!\" cries the Merchant from the safety of his window. \"Who knows what sickness you bring!\""
+ },
+ {
+  "idx": 254,
+  "key": "poi.MerchantHouse.desc.inner2",
+  "en": "He tosses a coin toward you. It lands in the mud beneath your feet."
+ },
+ {
+  "idx": 257,
+  "key": "poi.MerchantHouse.desc.inner3",
+  "en": "A coin is lying in the mud."
+ },
+ {
+  "idx": 2209,
+  "key": "poi.MerchantHouse.desc.outer",
+  "en": "The rich Merchant has locked himself inside the house, afraid of infection."
+ },
+ {
+  "idx": 1374,
+  "key": "poi.MerchantHouse.desc.plague",
+  "en": "The Merchant's house has been ravaged by the plague. No one dares enter it now."
+ },
+ {
+  "idx": 1335,
+  "key": "poi.MerchantHouse.desc.scared",
+  "en": "The Merchant's gone now, likely hiding among his rich friends. His house is open for you to search."
+ },
+ {
+  "idx": 532,
+  "key": "poi.MerchantHouse.fakelaw",
+  "en": "\"Your house is to be put under quarantine!\" you lie. He sees your badge of office and takes your words for the truth."
+ },
+ {
+  "idx": 558,
+  "key": "poi.MerchantHouse.fakeplague",
+  "en": "\"The plague is already in your house!\" you lie. He sees you're carrying the attributes of a doctor and takes your words for truth."
+ },
+ {
+  "idx": 40,
+  "key": "poi.MerchantHouse.heruns",
+  "en": "In seconds, he runs in panic, leaving the house empty and open."
+ },
+ {
+  "idx": 893,
+  "key": "poi.MerchantHouse.leavethecoin",
+  "en": "You leave the coin where it is, valuing your dignity more."
+ },
+ {
+  "idx": 1344,
+  "key": "poi.MerchantHouse.lockelse",
+  "en": "The lock is well-made. This will not open the door."
+ },
+ {
+  "idx": 982,
+  "key": "poi.MerchantHouse.openwin",
+  "en": "The lock yields. As long as you're quiet, you can look around."
+ },
+ {
+  "idx": 270,
+  "key": "poi.MerchantHouse.scare.else",
+  "en": "This doesn't command his respect. The Merchant mocks you from the window."
+ },
+ {
+  "idx": 279,
+  "key": "poi.MerchantHouse.searchfail",
+  "en": "His office is cluttered, but you nonetheless find nothing of any use to you. Wait, are those guards approaching? You run."
+ },
+ {
+  "idx": 839,
+  "key": "poi.MerchantHouse.searchwin",
+  "en": "Among many items of no worth to you, you find a beautiful tarot card, strangely out of place among the more mundane objects."
+ },
+ {
+  "idx": 905,
+  "key": "poi.MerchantHouse.strfail",
+  "en": "You storm the door, but your blows don't amount to much. The Merchant mocks you from the window."
+ },
+ {
+  "idx": 1268,
+  "key": "poi.MerchantHouse.strwin",
+  "en": "You break down the door, cutting the Merchant's mockery short."
+ },
+ {
+  "idx": 191,
+  "key": "poi.MerchantHouse.takecoin",
+  "en": "Coin is coin, right? Some passersby snicker, seeing you digging it out of the mud."
+ },
+ {
+  "idx": 349,
+  "key": "poi.PlagueHouses.D",
+  "en": "Even though she's in no position to help you directly, she enclosed a reward for your service."
+ }
+]

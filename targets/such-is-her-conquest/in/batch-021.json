@@ -1,0 +1,287 @@
+[
+ {
+  "idx": 393,
+  "key": "poi.SickChurch.D",
+  "en": "\"Men should not escape divine punishment, and the rich should be punished for turning their backs on the poor. I will gather the faithful to help you.\" She looks around her church filled with the sick and the dying. \"They all deserve justice.\""
+ },
+ {
+  "idx": 396,
+  "key": "poi.SickChurch.G",
+  "en": "\"You are right. We must all know our place and do our duty. I will call upon the faithful and help you when you need it.\""
+ },
+ {
+  "idx": 450,
+  "key": "poi.SickChurch.Messagewin",
+  "en": "The Abbess is moved by your selfless act, and after hearing of your quest, she responds:"
+ },
+ {
+  "idx": 401,
+  "key": "poi.SickChurch.P",
+  "en": "\"I can not do much to help you directly. But it would be unfair not to reward you. May this be of help.\""
+ },
+ {
+  "idx": 923,
+  "key": "poi.SickChurch.TakeWater1",
+  "en": "The church may be tainted by the plague's touch, but the holy water it houses might still hold some power."
+ },
+ {
+  "idx": 925,
+  "key": "poi.SickChurch.TakeWater2",
+  "en": "All of the holy water is gone now. In the plagued church, no blessing will create more."
+ },
+ {
+  "idx": 267,
+  "key": "poi.SickChurch.desc.inner",
+  "en": "The noble Abbess is tired beyond reason. \"People look up to me, and I can't even bring comfort to all the dying… Will you help me? There's a house ravaged by the plague north of here. Bring them solace, and I'll help you in any way I can. Tell them I sent you!\""
+ },
+ {
+  "idx": 443,
+  "key": "poi.SickChurch.desc.outer",
+  "en": "The Abbess has transformed this church into a makeshift infirmary, where nuns help the sick in any way they can."
+ },
+ {
+  "idx": 786,
+  "key": "poi.TownHall.Thiefmeetsyou",
+  "en": "Soon after, the Master Thief meets you, clearly enjoying her newfound freedom to parade in front of the guards."
+ },
+ {
+  "idx": 944,
+  "key": "poi.TownHall.convince",
+  "en": "\"Oh, all right,\" agrees the Clerk. \"I'll mark you as the legal representative. And it's done! The pardon has been approved,\" he proclaims after a lot of vigorous writing."
+ },
+ {
+  "idx": 695,
+  "key": "poi.TownHall.dexfail",
+  "en": "The clerks watch their work with great attention. There's no way to steal anything without them noticing."
+ },
+ {
+  "idx": 207,
+  "key": "poi.TownHall.dexwin",
+  "en": "The Town Hall is in chaos, and no one notices you quietly procuring a bunch of legal documents."
+ },
+ {
+  "idx": 38,
+  "key": "poi.TownHall.thiefdoesntknow",
+  "en": "If only you could find the Master Thief; she would be happy to hear about this!"
+ },
+ {
+  "idx": 844,
+  "key": "poi.Townhall.desc.inner",
+  "en": "\"Finally, you are here!\" exclaims a tired Clerk, before realizing that he mistook you for someone else. \"I thought you were a thief I am supposed to pardon. Everything is set, but I need to do it in person, and she disappeared somewhere! Dreadful times…\""
+ },
+ {
+  "idx": 1052,
+  "key": "poi.Townhall.desc.outer",
+  "en": "Clerks in the Town Hall are still working, despite the chaos."
+ },
+ {
+  "idx": 315,
+  "key": "poi.TraderHouse.D",
+  "en": "He thinks for a moment, rummages among his things, and finally gets back to you. \"When you proceed with your plan, I can help you.\""
+ },
+ {
+  "idx": 317,
+  "key": "poi.TraderHouse.G",
+  "en": "He looks around his wares for a moment. \"There's not much I can do for your mission, but I still can help. Take any one thing from my stock, and we're even.\""
+ },
+ {
+  "idx": 324,
+  "key": "poi.TraderHouse.P",
+  "en": "He thinks for a moment. \"You've done me a favor, and now I owe you. When you proceed with your plan, I'll help.\""
+ },
+ {
+  "idx": 2317,
+  "key": "poi.TraderHouse.desc.inner",
+  "en": "\"I've heard of you.\" says the Shady Trader. \"It would benefit you to help me first. See, there are some documents I'm currently lacking, and I can't just go get them…\" There must be more to his story, but still, he might be useful."
+ },
+ {
+  "idx": 220,
+  "key": "poi.TraderHouse.desc.outer",
+  "en": "You heard of a Trader dealing in contraband living here."
+ },
+ {
+  "idx": 1059,
+  "key": "poi.TraderHouse.documents",
+  "en": "\"Oh, that's just what I needed!\" the Shady Trader rejoices."
+ },
+ {
+  "idx": 1054,
+  "key": "poi.TraderHouse.else",
+  "en": "\"And how is this supposed to help me? Forget it, I'm staying here!\""
+ },
+ {
+  "idx": 1368,
+  "key": "poi.TraderHouse.strfail",
+  "en": "\"I don't care what you've done.\" The Shady Trader is defiant. \"I'm not doing anything for free.\""
+ },
+ {
+  "idx": 665,
+  "key": "poi.TraderHouse.strwin",
+  "en": "\"If you put it like that,\" the Shady Trader says unhappily, \"then what other choice do I have?\""
+ },
+ {
+  "idx": 2321,
+  "key": "poi.TraderHouse.trade",
+  "en": "As long as you don't care where these items came from, you can look at the wares."
+ },
+ {
+  "idx": 1271,
+  "key": "poi.Watchtower.desc.inner",
+  "en": "A single guard, visibly drunk, keeps watch over the Tower. \"You know what?\" he says, seeing you approach. \"I'm bored and hungry. Relieve either, and you'll get this!\" He shows you a beautifully illustrated tarot card. How did he get this?"
+ },
+ {
+  "idx": 1989,
+  "key": "poi.Watchtower.desc.outer",
+  "en": "The guards have all but abandoned this Tower."
+ },
+ {
+  "idx": 2297,
+  "key": "poi.Watchtower.dexfail",
+  "en": "Luck fails you this time, and you're forced to pay up."
+ },
+ {
+  "idx": 2399,
+  "key": "poi.Watchtower.dexwin",
+  "en": "Luck is on your side! The Guard grumbles drunkenly."
+ },
+ {
+  "idx": 466,
+  "key": "poi.Watchtower.dice",
+  "en": "You win effortlessly. He looks at your dice with suspicion, but, drunk as he is, fails to notice anything wrong with them."
+ },
+ {
+  "idx": 771,
+  "key": "poi.Watchtower.else",
+  "en": "\"Get out of my sight with this junk!\" the Guard berates you."
+ },
+ {
+  "idx": 819,
+  "key": "poi.Watchtower.food",
+  "en": "The Guard accepts your gift and consumes it with a drunken appetite. \"Thank you, kind man!\" he says. \"I thought the Captain forgot me here and left me starved of food and drink!\""
+ },
+ {
+  "idx": 948,
+  "key": "poi.Watchtower.reward",
+  "en": "\"Here, take this.\" He hands you a beautiful tarot card. \"I confiscated it from a crazy old man!\""
+ },
+ {
+  "idx": 807,
+  "key": "poi.Watchtower.wrongcheat",
+  "en": "This will not help you cheat in the game! The guard, drunk as he is, wins."
+ },
+ {
+  "idx": 1223,
+  "key": "poi.Well.D",
+  "en": "\"I remember you, and so do my employers. Some share your sentiments when it comes to our nobles. Expect our help when the time's right!\""
+ },
+ {
+  "idx": 1225,
+  "key": "poi.Well.G",
+  "en": "\"I remember you and where you came from,\" he says. \"There's not much I can arrange for you, but at least take this! Good luck on your quest!\""
+ },
+ {
+  "idx": 1228,
+  "key": "poi.Well.P",
+  "en": "\"I remember you, and so do my employers. I'm sure I can arrange some support for your plan, so expect us when the time's right!\""
+ },
+ {
+  "idx": 45,
+  "key": "poi.Well.climb",
+  "en": "With the Courier's encouragement, you climb down the well, and before long you find a cunningly concealed nook. A small package rests inside. As you take it and begin your ascent, you notice something glimmering down below. Before you manage to investigate, the Courier is already expressing his gratitude."
+ },
+ {
+  "idx": 239,
+  "key": "poi.Well.desc.inner",
+  "en": "\"See, you look like a helpful person,\" says the man by the well. \"I'm just a humble Courier meant to retrieve some…\" He looks around nervously. \"…wares. But I can't get the damn thing out! I know people! And if you help me, I'll help you!\""
+ },
+ {
+  "idx": 419,
+  "key": "poi.Well.desc.outer",
+  "en": "A nervous-looking man is peering into the well."
+ },
+ {
+  "idx": 1342,
+  "key": "poi.Well.desc.recruited",
+  "en": "There's something shining deep in the well. It shouldn't be too hard to climb back in."
+ },
+ {
+  "idx": 289,
+  "key": "poi.Well.dexfail",
+  "en": "You try to reach further into the well, but nearly lose your hold. You notice a glint of silver from the mysterious object before being forced to climb up."
+ },
+ {
+  "idx": 1528,
+  "key": "poi.Well.dexwin",
+  "en": "What is this? Someone else must have used the well as a drop point recently! You find a beautiful silver censer."
+ },
+ {
+  "idx": 310,
+  "key": "poi.Well.else",
+  "en": "This will not help you climb down the well, but you do lose time trying."
+ },
+ {
+  "idx": 922,
+  "key": "poi.Well.intfail",
+  "en": "You're not as convincing as you thought you were, and the Courier's trust has its limits."
+ },
+ {
+  "idx": 2292,
+  "key": "poi.Well.intwin",
+  "en": "\"Listen, I just deliver things for some pretty dangerous people. And this,\" he says, gesturing at the well, \"is a drop point for some valuable objects. What more do you need to know, really? Here, take this.\" He hands you a small pouch. \"Either help, or leave me be.\""
+ },
+ {
+  "idx": 218,
+  "key": "poi.cave.else",
+  "en": "The cave is dark, and you wouldn't dare to enter it without a light source."
+ },
+ {
+  "idx": 240,
+  "key": "poi.cave.fire",
+  "en": "You dare not venture deeper, but in the firelight, you notice a glint of silver hidden between some rocks."
+ },
+ {
+  "idx": 1265,
+  "key": "poi.cave.highvirtue",
+  "en": "It's almost like a faint murmur of prayers echoed throughout the sound of water dripping in the darkness. You feel relieved."
+ },
+ {
+  "idx": 1236,
+  "key": "poi.cave.intfail",
+  "en": "Apart from some old markings on the stones, you can't seem to find anything interesting."
+ },
+ {
+  "idx": 2351,
+  "key": "poi.cave.intwin",
+  "en": "Someone has left a coiled rope near the entrance, by the stone marked with strange sigils."
+ },
+ {
+  "idx": 1350,
+  "key": "poi.cave.lowvirtue",
+  "en": "Do you hear the voices in the dripping water? Why do you feel this cave wants you gone? You feel your sins weighing heavy on your conscience."
+ },
+ {
+  "idx": 2377,
+  "key": "poi.plaguemaiden.judge.bad",
+  "en": "Her empty eyes gaze into your soul, and your insides burn as she finds you lacking."
+ },
+ {
+  "idx": 979,
+  "key": "poi.plaguemaiden.judge.fail",
+  "en": "Her gaze is cold and inhuman, and you fail to endure it. You fall to your knees as she and her grim procession march away."
+ },
+ {
+  "idx": 1147,
+  "key": "poi.plaguemaiden.judge.good",
+  "en": "Her empty eyes gaze into your soul and find you virtuous."
+ },
+ {
+  "idx": 262,
+  "key": "poi.plaguemaiden.judge.win",
+  "en": "You endure her gaze long enough to understand. When her grim procession marches away, you find yourself holding a beautiful tarot card. Judgement."
+ },
+ {
+  "idx": 486,
+  "key": "poi.ruins.desc.gone",
+  "en": "The bandits are mostly gone, with only some stragglers remaining."
+ }
+]

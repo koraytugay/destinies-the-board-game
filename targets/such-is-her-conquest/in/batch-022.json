@@ -1,0 +1,272 @@
+[
+ {
+  "idx": 454,
+  "key": "poi.ruins.desc.helped",
+  "en": "The den of thieves is as joyous as ever, but there's a sense of impatience in the air. They're waiting for the plan to unfold."
+ },
+ {
+  "idx": 101,
+  "key": "poi.sickchurch.desc.gone",
+  "en": "The silence in the church is disturbed by the weak moans of the dying and whispered prayers."
+ },
+ {
+  "idx": 237,
+  "key": "poi.traderhouse.desc.tradergone",
+  "en": "The Trader is gone, his shop now overseen by an equally untrustworthy assistant."
+ },
+ {
+  "idx": 1130,
+  "key": "progress.D.community1",
+  "en": "[info]A noteworthy person has pledged support to your cause, but you need more.[/info]"
+ },
+ {
+  "idx": 1131,
+  "key": "progress.D.community2",
+  "en": "[info]Support among the community leaders grows. As does the unrest. More![/info]"
+ },
+ {
+  "idx": 1136,
+  "key": "progress.D.community3",
+  "en": "[info]It all comes together. All around the city, mobs of the diseased roam, praising the plague. Head to the Old Ruins so you can begin.[/info]"
+ },
+ {
+  "idx": 1138,
+  "key": "progress.D.community4",
+  "en": "[info]Riots break out daily, and people cower in their homes. Victory is within your grasp; what are you waiting for? Head to the Old Ruins![/info]"
+ },
+ {
+  "idx": 1385,
+  "key": "progress.D.crooks1",
+  "en": "[info]The criminal underground has noticed you, but you need to persuade more.[/info]"
+ },
+ {
+  "idx": 1386,
+  "key": "progress.D.crooks2",
+  "en": "[info]Another criminal shares your vision. You're close![/info]"
+ },
+ {
+  "idx": 1387,
+  "key": "progress.D.crooks3",
+  "en": "[info]The underworld's with you! Head to the Old Ruins so you can begin![/info]"
+ },
+ {
+  "idx": 1389,
+  "key": "progress.D.crooks4",
+  "en": "[info]You have gained the support of enough criminals. Act! It's now or never! Head to the Old Ruins![/info]"
+ },
+ {
+  "idx": 857,
+  "key": "progress.G.community1",
+  "en": "[info]A community leader has declared their loyalty to your cause. You must persuade more.[/info]"
+ },
+ {
+  "idx": 861,
+  "key": "progress.G.community2",
+  "en": "[info]Your support among the leaders grows! Not much more is needed. The city is growing restless, hurry![/info]"
+ },
+ {
+  "idx": 863,
+  "key": "progress.G.community3",
+  "en": "[info]You have all the support you need. Time to act! Meet your allies at the Castle Gate.[/info]"
+ },
+ {
+  "idx": 865,
+  "key": "progress.G.community4",
+  "en": "[info]People are on edge; act quickly! Go to the Castle Gate![/info]"
+ },
+ {
+  "idx": 2332,
+  "key": "progress.G.tarot1",
+  "en": "[info]Your arcane knowledge grows, but there's still much to learn.[/info]"
+ },
+ {
+  "idx": 2333,
+  "key": "progress.G.tarot2",
+  "en": "[info]You've learned as much as you can. Time to act. Head to the Castle Gate.[/info]"
+ },
+ {
+  "idx": 2336,
+  "key": "progress.G.tarot3",
+  "en": "[info]There's no point in seeking more knowledge! You must go to the Castle Gate! Hurry![/info]"
+ },
+ {
+  "idx": 330,
+  "key": "progress.P.crooks1",
+  "en": "[info]You've gained some criminal contacts. More support is needed.[/info]"
+ },
+ {
+  "idx": 331,
+  "key": "progress.P.crooks2",
+  "en": "[info]More criminals have declared their help, but still not enough.[/info]"
+ },
+ {
+  "idx": 332,
+  "key": "progress.P.crooks3",
+  "en": "[info]You've gained enough support from the criminals. Time to act! Meet them in the Cavern![/info]"
+ },
+ {
+  "idx": 333,
+  "key": "progress.P.crooks4",
+  "en": "[info]The criminal underground has pledged their support. What are you waiting for? Your allies are already waiting in the Cavern![/info]"
+ },
+ {
+  "idx": 1040,
+  "key": "progress.P.tarot1",
+  "en": "[info]You've learned much, but there's still more knowledge to be gained.[/info]"
+ },
+ {
+  "idx": 1042,
+  "key": "progress.P.tarot2",
+  "en": "[info]You know as much as you need. Time to put it in practice! Head to the Cavern![/info]"
+ },
+ {
+  "idx": 1043,
+  "key": "progress.P.tarot3",
+  "en": "[info]You don't need more! Hurry, before it's too late! You must head to the Cavern![/info]"
+ },
+ {
+  "idx": 811,
+  "key": "solo.daysremain",
+  "en": "Days remaining: [[wv:Solo.Days_remaining]]"
+ },
+ {
+  "idx": 119,
+  "key": "solo.daysremain.1",
+  "en": "Only 1 day remains."
+ },
+ {
+  "idx": 1249,
+  "key": "solo.ending.D",
+  "en": "Despite her mortal agent's best efforts, the Plague has failed to find her way into the castle. Safe in their isolation, the cruel nobles waited out her ravages, and as her power faded, they quickly restored order in the city. [[s:end.D.lose]]"
+ },
+ {
+  "idx": 1252,
+  "key": "solo.ending.G",
+  "en": "With wards weakened over time and men unwilling to defend the castle, the plague's hand soon reached the corrupt nobles. Word of God's justice spread throughout the city, as many, despite their suffering, rejoiced in his judgement. [[s:end.G.lose2]]"
+ },
+ {
+  "idx": 1257,
+  "key": "solo.ending.P",
+  "en": "It was too late. Plague's touch reached the castle chapel, leaving no altar in the city uncorrupted. Soon, the castle fell, and with it, the city succumbed as well. [[s:end.P.lose]]"
+ },
+ {
+  "idx": 1049,
+  "key": "solo.extratime.hard.less",
+  "en": "[info]You gain 2 extra days.[/info]"
+ },
+ {
+  "idx": 1240,
+  "key": "solo.extratime.hard.more",
+  "en": "[info]You gain 3 extra days.[/info]"
+ },
+ {
+  "idx": 312,
+  "key": "solo.extratime.nothard.less",
+  "en": "[info]You gain 3 extra days.[/info]"
+ },
+ {
+  "idx": 411,
+  "key": "solo.extratime.nothard.more",
+  "en": "[info]You gain 4 extra days.[/info]"
+ },
+ {
+  "idx": 1221,
+  "key": "solo.finale.fail.D",
+  "en": "The castle is thoroughly fortified and utterly impenetrable. You have failed. The corrupt nobles will go unpunished."
+ },
+ {
+  "idx": 1224,
+  "key": "solo.finale.fail.G",
+  "en": "The crazed mob assaults the castle, and with it, the plague creeps inside. You have failed."
+ },
+ {
+  "idx": 1227,
+  "key": "solo.finale.fail.P",
+  "en": "The plague and its agents proved faster than you. As pestilence spreads inside, you know there's no hope left."
+ },
+ {
+  "idx": 1056,
+  "key": "solo.finale.warning",
+  "en": "Hurry! Time is not on your side!"
+ },
+ {
+  "idx": 699,
+  "key": "solo.finale.warning.D",
+  "en": "The castle guards are working tirelessly to make it completely impregnable. Her will is clear. Do not linger. Bring forth her conquest."
+ },
+ {
+  "idx": 712,
+  "key": "solo.finale.warning.G",
+  "en": "Unrest is stirring in the city, and if you don't hurry, insurrection is inevitable. You know your orders. You must secure the castle, quickly."
+ },
+ {
+  "idx": 736,
+  "key": "solo.finale.warning.P",
+  "en": "It's only a matter of time until the plague finds its way to the castle. You must be quicker."
+ },
+ {
+  "idx": 339,
+  "key": "solo.opening.D",
+  "en": "The castle guards are doing everything in their power to make the castle secure. You must hurry, lest they succeed."
+ },
+ {
+  "idx": 340,
+  "key": "solo.opening.G",
+  "en": "With the plague's power growing, it's only a matter of days before the castle is in danger. You must secure it, fast."
+ },
+ {
+  "idx": 344,
+  "key": "solo.opening.P",
+  "en": "As pestilence spreads throughout the city, you know you're in a race against time. You must hurry, before the plague claims the castle."
+ },
+ {
+  "idx": 516,
+  "key": "solo.statincrease",
+  "en": "Your experience grows. [[i:pip_gain]][[i:pip]]."
+ },
+ {
+  "idx": 806,
+  "key": "steal.fence",
+  "en": "[tech]Take any one item from his Trade Stack.[/tech]"
+ },
+ {
+  "idx": 192,
+  "key": "steal.refugees",
+  "en": "[tech]Take any one item from their Trade Stack.[/tech]"
+ },
+ {
+  "idx": 1050,
+  "key": "steal.smith",
+  "en": "[tech]Take any one item from his Trade Stack.[/tech]"
+ },
+ {
+  "idx": 33,
+  "key": "steal.smuggler",
+  "en": "[tech]Take any one item from his Trade Stack.[/tech]"
+ },
+ {
+  "idx": 41,
+  "key": "trade.setup.alchemist",
+  "en": "Set up the Alchemist's Trade Stack with:\n\n[[itm:HolyWater]]\n[[itm:Herbs]]\n[[itm:Medicine]]\n[[itm:Alcohol]]"
+ },
+ {
+  "idx": 290,
+  "key": "trade.setup.fence",
+  "en": "Set up the Shady Trader's Trade Stack with:\n\n[[itm:Rope]]\n[[itm:DoctorsMask]]\n[[itm:Dice]]\n[[itm:Garotte]]"
+ },
+ {
+  "idx": 2378,
+  "key": "trade.setup.forger",
+  "en": "Set up the Smith's Trade Stack with:\n\n[[itm:Sword]] x2\n[[itm:Spade]] x2 \n[[itm:Flail]]"
+ },
+ {
+  "idx": 514,
+  "key": "trade.setup.refugees",
+  "en": "Set up the Refugees' Trade Stack with:\n\n[[itm:Rosary]]\n[[itm:Rope]]\n[[itm:Lantern]]\n[[itm:Ladder]]"
+ },
+ {
+  "idx": 417,
+  "key": "trade.setup.smuggler",
+  "en": "Set up the Smuggler's Trade Stack with:\n\n[[itm:Food]] x2\n[[itm:Herbs]]\n[[itm:Rope]]\n[[itm:Toolbox]]"
+ }
+]

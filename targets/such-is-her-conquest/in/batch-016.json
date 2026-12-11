@@ -1,0 +1,297 @@
+[
+ {
+  "idx": 1365,
+  "key": "poi.Captain.riot.symbol",
+  "en": "You show a sign of authority, giving them one last chance to disperse before the guards are forced to intervene. It does enough to weaken their spirits. The crowd disperses, defeated."
+ },
+ {
+  "idx": 927,
+  "key": "poi.Captain.riot.weapon",
+  "en": "They may be angry, but not angry enough to risk a fight to the death. Threats of deadly force are enough to disperse them."
+ },
+ {
+  "idx": 102,
+  "key": "poi.Captain.steal.fail",
+  "en": "He's not nearly as distracted as you imagined! You try to approach him discreetly, but he's growing more and more suspicious."
+ },
+ {
+  "idx": 357,
+  "key": "poi.Captain.steal.win",
+  "en": "Exploiting his moment of distraction, you manage to pilfer an ornamental key from his pocket. He doesn't notice."
+ },
+ {
+  "idx": 637,
+  "key": "poi.Cathedral.D",
+  "en": "After a moment of thought, the Bishop continues weakly. \"You are right, of course. They should not have tried to hide from God's Wrath. I'll gather the faithful. Praise be.\""
+ },
+ {
+  "idx": 647,
+  "key": "poi.Cathedral.G",
+  "en": "After a moment of thought, the Bishop continues. \"You are right. Everyone has his place, and we must keep them in line. When the time comes, you'll have the support of my faithful.\""
+ },
+ {
+  "idx": 348,
+  "key": "poi.Cathedral.Gooditem",
+  "en": "Thank you, kind man. There are still people of worth, it seems!\""
+ },
+ {
+  "idx": 673,
+  "key": "poi.Cathedral.P",
+  "en": "The Bishop raises his hands in prayer. \"It pains me that I can't do more for you, a fellow man of God. I do wish you success. Take my blessing at least; may it guide you.\" Symbolic though it is, it still fills you with strength."
+ },
+ {
+  "idx": 1412,
+  "key": "poi.Cathedral.bishop.censer",
+  "en": "\"My prized silver censer!"
+ },
+ {
+  "idx": 1161,
+  "key": "poi.Cathedral.bishop.dagger",
+  "en": "\"My prized dagger! Some say it was used to slay the Beast of… never mind, that's another story!"
+ },
+ {
+  "idx": 416,
+  "key": "poi.Cathedral.bishop.ring",
+  "en": "\"My signet ring! Who knows what crimes it could have been used for!"
+ },
+ {
+  "idx": 1308,
+  "key": "poi.Cathedral.bishopdying",
+  "en": "Having regained some of his faith in the righteous, the Bishop thanks you for the last time. Now he can die in peace.\nThe gathered faithful weep as the Bishop closes his eyes. Some praise him as a martyr."
+ },
+ {
+  "idx": 917,
+  "key": "poi.Cathedral.bishopsupport",
+  "en": "\"As he promised, so shall we do,\" says one of his followers. \"When the time comes, we are yours to command.\""
+ },
+ {
+  "idx": 284,
+  "key": "poi.Cathedral.desc.inner",
+  "en": "\"Robbed in broad daylight!\" whispers the Bishop. He looks much worse than you remember him. \"My ring! A prized censer! A dagger of great value! All gone! Truly, this plague brings out the worst in people! If you would do a favor to a dying man and return what was stolen…\" He pauses to cough. \"…I will make sure you will not lack support in your quest.\""
+ },
+ {
+  "idx": 816,
+  "key": "poi.Cathedral.desc.inner.notrobbed",
+  "en": "The Bishop doesn't look healthy. He leans heavily on his staff, and his breath is heavy. \"Oh, it's nothing,\" he waves his hand. \"I'm an old man, and we must all meet our end some day. Will you join me in prayer?\""
+ },
+ {
+  "idx": 438,
+  "key": "poi.Cathedral.desc.out",
+  "en": "The Bishop was forced to leave the Cathedral ravaged by the plague. Now, he gathers more and more faithful around him."
+ },
+ {
+  "idx": 472,
+  "key": "poi.Cathedral.desc.outer",
+  "en": "The Bishop rarely leaves the Cathedral these days."
+ },
+ {
+  "idx": 1070,
+  "key": "poi.Cathedral.else",
+  "en": "The Bishop just frowns at you wasting the little time he has left."
+ },
+ {
+  "idx": 412,
+  "key": "poi.Cathedral.highvirtue",
+  "en": "Despite the ravages of the plague, the calming atmosphere of the Cathedral fills you with confidence."
+ },
+ {
+  "idx": 1083,
+  "key": "poi.Cathedral.intfail",
+  "en": "\"Like Lot in Sodom, you might be the last just man in the city, but that won't be enough to convince me,\" wheezes the Bishop before returning to his prayers."
+ },
+ {
+  "idx": 278,
+  "key": "poi.Cathedral.intwin",
+  "en": "He coughs. \"You are righteous and speak the truth,\" he says as you finish your plea."
+ },
+ {
+  "idx": 910,
+  "key": "poi.Cathedral.lowvirtue",
+  "en": "Coughs and weak pleas for help fill the Cathedral. You feel unworthy of God's grace when others suffer so."
+ },
+ {
+  "idx": 1103,
+  "key": "poi.Cathedral.notyourecruited",
+  "en": "For what purpose? What could they want to achieve?"
+ },
+ {
+  "idx": 2329,
+  "key": "poi.Cathedral.plaguefail",
+  "en": "The Bishop's mind is hazy in sickness, and he is lost in his complaints; you hardly learn anything new about the plague."
+ },
+ {
+  "idx": 1399,
+  "key": "poi.Cathedral.plaguewin",
+  "en": "\"Once, the city was protected by the miracles of Saint Andrew himself!\" says the Bishop. \"But now, clearly God doesn't deem us worthy. I blame all the wizards and alchemists and their ilk… Arcane Brotherhood, they call themselves, but they're just common apostates infesting the city!\""
+ },
+ {
+  "idx": 1317,
+  "key": "poi.Cathedral.yourecruited",
+  "en": "For your purpose. The time is drawing near."
+ },
+ {
+  "idx": 1351,
+  "key": "poi.Cave.desc.inner",
+  "en": "The legend says the Saint once lived in this cave. Allegedly, it leads to the Castle itself! The entrance is pitch black and unwelcoming."
+ },
+ {
+  "idx": 2320,
+  "key": "poi.Cave.desc.outer",
+  "en": "There's a dark cavern below the Castle."
+ },
+ {
+  "idx": 2293,
+  "key": "poi.Cemetary.desc.inner",
+  "en": "No one comes here anymore, and the wall discourages anyone willing to try."
+ },
+ {
+  "idx": 1006,
+  "key": "poi.Cemetary.desc.messenger",
+  "en": "A scarred man greets you there. \"She sent you?\" he asks, not waiting for your reply. \"You better get digging, then!\" he says, pointing at the grave next to him, then runs off."
+ },
+ {
+  "idx": 236,
+  "key": "poi.Cemetary.desc.nomessenger",
+  "en": "The strange man is gone. You are alone in the cemetery."
+ },
+ {
+  "idx": 193,
+  "key": "poi.Cemetary.desc.outer",
+  "en": "The cemetery is silent, and the gate is closed."
+ },
+ {
+  "idx": 2352,
+  "key": "poi.Cemetery.climb.consumable",
+  "en": "You effortlessly climb over the wall and enter the quiet cemetery."
+ },
+ {
+  "idx": 362,
+  "key": "poi.Cemetery.climb.dexfail",
+  "en": "Without the necessary equipment or skills, you fail to climb the wall."
+ },
+ {
+  "idx": 404,
+  "key": "poi.Cemetery.climb.dexwin",
+  "en": "You quickly notice some good handholds among the old stones. You manage to climb over the wall."
+ },
+ {
+  "idx": 2353,
+  "key": "poi.Cemetery.dig.consumable",
+  "en": "The earth is soft; someone must have been digging here recently. You dig until your spade hits a wooden plank."
+ },
+ {
+  "idx": 425,
+  "key": "poi.Cemetery.dig.str",
+  "en": "You dig into the soft earth with your hands, for a long time. Finally, you reach a wooden plank."
+ },
+ {
+  "idx": 952,
+  "key": "poi.Cemetery.dig.strfail",
+  "en": "With neither tools nor strength to dig up this grave, its secrets remain hidden from you."
+ },
+ {
+  "idx": 408,
+  "key": "poi.Cemetery.dig.universal",
+  "en": "As you clear off soil from its surface, you see the words \"It is done, the debt is paid\" scratched into it."
+ },
+ {
+  "idx": 1930,
+  "key": "poi.Cemetery.searchwall.intfail",
+  "en": "The wall is old and overgrown, but utterly unremarkable."
+ },
+ {
+  "idx": 2381,
+  "key": "poi.Cemetery.searchwall.intwin",
+  "en": "In the shadow of the cemetery wall, some healing herbs have grown."
+ },
+ {
+  "idx": 1459,
+  "key": "poi.Cemetery.success.Questknown",
+  "en": "This must be the message for which the Bandit Leader sent you. Better go back to her."
+ },
+ {
+  "idx": 2285,
+  "key": "poi.Cemetery.success.Questunknown",
+  "en": "What was this all about? What ruins? Maybe the ones by the hospital?"
+ },
+ {
+  "idx": 1871,
+  "key": "poi.Councilman.desc.escaped",
+  "en": "Even forced to flee, the Councilman is still a man to be respected. \"What do you want?\" he asks in his makeshift new lodgings."
+ },
+ {
+  "idx": 1367,
+  "key": "poi.CouncilmanHouse.D",
+  "en": "\"You are right. We've been left here to die, and justice must be served.\" He ponders for a moment. \"Yes. I'll bring some friends into the fold. You'll have my support. Praise be.\" There's fever in his eyes."
+ },
+ {
+  "idx": 1370,
+  "key": "poi.CouncilmanHouse.G",
+  "en": "\"We must all do our duty,\" he agrees. \"I'll contact some friends in high places. When the time comes, you'll have my support.\""
+ },
+ {
+  "idx": 1376,
+  "key": "poi.CouncilmanHouse.P",
+  "en": "\"Your mission is important to all of us.\" He thinks for a moment. \"Sadly, I can't do much for you with my connections, but I can at least provide you with strength to persevere!\" He regales you with the best meal you've had in ages, and you leave his house reinvigorated."
+ },
+ {
+  "idx": 21,
+  "key": "poi.CouncilmanHouse.bribe",
+  "en": "\"Now, that's an argument I cannot deny,\" he says, accepting your bribe."
+ },
+ {
+  "idx": 244,
+  "key": "poi.CouncilmanHouse.desc.inner",
+  "en": "Getting inside this house won't be easy. A man of the Councilman's status doesn't receive just anyone, and his guard has been instructed not to let anyone in."
+ },
+ {
+  "idx": 940,
+  "key": "poi.CouncilmanHouse.desc.open",
+  "en": "\"What do you want?\" asks the Councilman from behind his desk. He's clearly more curious than angry at your intrusion."
+ },
+ {
+  "idx": 421,
+  "key": "poi.CouncilmanHouse.desc.outer",
+  "en": "The Councilman's house is well guarded."
+ },
+ {
+  "idx": 1269,
+  "key": "poi.CouncilmanHouse.desc.plague",
+  "en": "The Councilman's temporary lodgings are humble, but he's still a man to be reckoned with."
+ },
+ {
+  "idx": 524,
+  "key": "poi.CouncilmanHouse.dexfail",
+  "en": "He's vigilant, and ready for a fight! You are forced to run before he recognizes you."
+ },
+ {
+  "idx": 1214,
+  "key": "poi.CouncilmanHouse.dexwin",
+  "en": "Even the best guard has his moments of distraction. You wait until he takes a short outhouse break, then you silently enter the house."
+ },
+ {
+  "idx": 304,
+  "key": "poi.CouncilmanHouse.else",
+  "en": "The guard is unrelenting. You must rethink your approach."
+ },
+ {
+  "idx": 345,
+  "key": "poi.CouncilmanHouse.garotte",
+  "en": "Where all else fails, thinly veiled threats of murder often succeed. The guard decides he's not paid enough to risk his life; he leaves before you decide to put your deadly tools to use."
+ },
+ {
+  "idx": 287,
+  "key": "poi.CouncilmanHouse.signet",
+  "en": "You present the signet, and the guard yields. He's clearly not willing to stand in the way of authority. You may enter."
+ },
+ {
+  "idx": 838,
+  "key": "poi.CouncilmanHouse.weapon",
+  "en": "He's clearly not paid well enough to deal with deadly weapons. After a few threats, he allows you in."
+ },
+ {
+  "idx": 1229,
+  "key": "poi.Gatehouse.D",
+  "en": "\"They really left us for the plague to claim. They judge us expendable. This will not stand.\" He looks toward the castle with disgust and coughs heavily. \"There will be justice.\""
+ }
+]

@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 446,
+  "key": "Finale.p.tarot.9.ending",
+  "en": "Distant cries of the Lord demanding the heads of all who failed to secure the castle hardly reach you as you stride toward the city's last altar not yet touched by plague. You barely notice the guards running toward you as you spill the sacred oil onto the stone slab. And then there's light."
+ },
+ {
+  "idx": 534,
+  "key": "Finale.p.tarot.9.generalfail",
+  "en": "You feel the Ward's power resisting your own. The guards on the wall point at you, some laughing. But finally, there is a crack in the old wood, just wide enough for you to squeeze through!"
+ },
+ {
+  "idx": 426,
+  "key": "Finale.p.tarot.9.generalwin",
+  "en": "The old wood splinters and explodes, leaving the path wide open. You walk forth, surrounded by holy light, unimpeded by the guards."
+ },
+ {
+  "idx": 1382,
+  "key": "Finale.p.tarot.9.strike.fail",
+  "en": "Imbued by the power of the ritual, you strike the gate with your hand. You are no match for the Saint of old, it seems. Nothing happens. You strike again. And again!"
+ },
+ {
+  "idx": 1352,
+  "key": "Finale.p.tarot.9.strike.win",
+  "en": "Imbued by the power of the ritual, you strike the gate with your hand."
+ },
+ {
+  "idx": 926,
+  "key": "Finale.p.tarot.9.words.fail",
+  "en": "Your ritual was perfect. Your spell carries power… but you're no match for the Saint of old."
+ },
+ {
+  "idx": 2294,
+  "key": "Finale.p.tarot.9.words.win",
+  "en": "Your ritual was perfect. Your spell is powerful. You speak your words, and the gate breaks."
+ },
+ {
+  "idx": 515,
+  "key": "Finale.p.tarot.desc.1",
+  "en": "The cave around you is covered with ancient symbols, weathered and cracked, but visible. This is where the Saint created his Ward as the castle was built above. This is where you will unmake it."
+ },
+ {
+  "idx": 517,
+  "key": "Finale.p.tarot.desc.5",
+  "en": "Concentrate. Breathe. Try again. You know the ritual; you just need time to perform it."
+ },
+ {
+  "idx": 518,
+  "key": "Finale.p.tarot.desc.6",
+  "en": "As you reach the castle gate, she is there, waiting. The guards flee in terror as she blocks your path."
+ },
+ {
+  "idx": 520,
+  "key": "Finale.p.tarot.desc.8",
+  "en": "\"Yet, he still persists,\" says the Plague Maiden, her voice strangely human and compassionate. \"Why? Why do you fight destiny? Why do you seek to deny my rightful conquest?\" You weren't always a priest. And in your past life, which you've come to regret, you picked up numerous skills. It's time to use them for good."
+ },
+ {
+  "idx": 521,
+  "key": "Finale.p.tarot.desc.9",
+  "en": "Howls of the angry apparition follow you as you run to the gate."
+ },
+ {
+  "idx": 291,
+  "key": "Finale.p.tarot.desc.9b",
+  "en": "You quickly run toward the gate, enjoying your temporary safety."
+ },
+ {
+  "idx": 292,
+  "key": "Finale.p.tarot.desc.9c",
+  "en": "The power of the ritual you performed draws you to the sign left by the Saint over the gate. The one that forbids anyone uninvited to enter. The one you must break to bring in the relic you've been carrying. Even now, you feel the sign pushing against you."
+ },
+ {
+  "idx": 1010,
+  "key": "MapTile.Description_1",
+  "en": "The Monastery grounds have been an oasis of peace ever since the graveyard ran out of space to bury more dead."
+ },
+ {
+  "idx": 1011,
+  "key": "MapTile.Description_2",
+  "en": "The grim Guardhouse towers over the Gallows Square."
+ },
+ {
+  "idx": 1012,
+  "key": "MapTile.Description_3",
+  "en": "The Old Quarter. Isolated from the ravages of the plague, only a chosen few may enter and mingle with the City's elite."
+ },
+ {
+  "idx": 1013,
+  "key": "MapTile.Description_4",
+  "en": "The Castle gates are barred shut. No one enters, no one leaves."
+ },
+ {
+  "idx": 1014,
+  "key": "MapTile.Description_5",
+  "en": "With most traders gone or locked in their homes, the Gatehouse Markets are deathly silent."
+ },
+ {
+  "idx": 1015,
+  "key": "MapTile.Description_6",
+  "en": "Before the city locked down, many a scholar chose the Academy as their travel destination."
+ },
+ {
+  "idx": 1016,
+  "key": "MapTile.Description_7",
+  "en": "The rich find some degree of safety in the Cathedral's shadow."
+ },
+ {
+  "idx": 1017,
+  "key": "MapTile.Description_8",
+  "en": "Only a noble knight could afford a manor of this size."
+ },
+ {
+  "idx": 1018,
+  "key": "MapTile.Description_9",
+  "en": "The stench of decay permeates the air. You're in the Dead Quarter."
+ },
+ {
+  "idx": 830,
+  "key": "MapTile.Description_10",
+  "en": "Smoke still lingers around the hospital. Some tried to desperately fight the disease with fire."
+ },
+ {
+  "idx": 831,
+  "key": "MapTile.Description_11",
+  "en": "Folks still go about their daily lives around the main square. What other choice is there?"
+ },
+ {
+  "idx": 832,
+  "key": "MapTile.Description_12",
+  "en": "The stench of burned flesh hangs around the Redemption Church, reminding of the inevitability of death."
+ },
+ {
+  "idx": 833,
+  "key": "MapTile.Description_13",
+  "en": "The poor part of town, ravaged by plague and more hopeless than ever."
+ },
+ {
+  "idx": 834,
+  "key": "MapTile.Description_14",
+  "en": "The crowd trapped by the main gate is restless."
+ },
+ {
+  "idx": 1323,
+  "key": "MapTile.UnexploredDescription_1",
+  "en": "The Church tower stands over the cemetery."
+ },
+ {
+  "idx": 1324,
+  "key": "MapTile.UnexploredDescription_2",
+  "en": "The imposing shape of the Guardhouse looms over this quarter."
+ },
+ {
+  "idx": 1326,
+  "key": "MapTile.UnexploredDescription_3",
+  "en": "The High Castle, home of the Lords, is visible from afar."
+ },
+ {
+  "idx": 1327,
+  "key": "MapTile.UnexploredDescription_4",
+  "en": "Houses of the wealthy dominate this part of town."
+ },
+ {
+  "idx": 1330,
+  "key": "MapTile.UnexploredDescription_5",
+  "en": "A large lavish house stands in the distance."
+ },
+ {
+  "idx": 1331,
+  "key": "MapTile.UnexploredDescription_6",
+  "en": "You hear bells. You smell pyres."
+ },
+ {
+  "idx": 1332,
+  "key": "MapTile.UnexploredDescription_7",
+  "en": "Between two buildings, you glimpse the familiar sight of the main square."
+ },
+ {
+  "idx": 1333,
+  "key": "MapTile.UnexploredDescription_8",
+  "en": "The Gate leading out of the City is this way."
+ },
+ {
+  "idx": 1334,
+  "key": "MapTile.UnexploredDescription_9",
+  "en": "Respectable citizens would rarely venture in this direction. You smell pyres."
+ },
+ {
+  "idx": 316,
+  "key": "MapTile.UnexploredDescription_10",
+  "en": "You smell smoke. The plague hospital has many dead to dispose of."
+ },
+ {
+  "idx": 318,
+  "key": "MapTile.UnexploredDescription_11",
+  "en": "A Watchtower looms over this unfortunate quarter. The plague has hit it hard."
+ },
+ {
+  "idx": 319,
+  "key": "MapTile.UnexploredDescription_12",
+  "en": "The noises of a busy marketplace ring in the distance."
+ },
+ {
+  "idx": 320,
+  "key": "MapTile.UnexploredDescription_13",
+  "en": "Smoke drifting from the direction of the Academy smells of burning flesh."
+ },
+ {
+  "idx": 305,
+  "key": "Player.AlternativeName_1",
+  "en": "Shepherd"
+ },
+ {
+  "idx": 306,
+  "key": "Player.AlternativeName_2",
+  "en": "Afflictor"
+ },
+ {
+  "idx": 307,
+  "key": "Player.AlternativeName_3",
+  "en": "Sentinel"
+ },
+ {
+  "idx": 2303,
+  "key": "Player.AlternativeSetupText_1",
+  "en": "[[s:a.basic.setup]]\n[tech]Take a [[itm:Sword]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 2304,
+  "key": "Player.AlternativeSetupText_2",
+  "en": "[[s:a.basic.setup]]\n[tech]Take [[itm:Herbs]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 2305,
+  "key": "Player.AlternativeSetupText_3",
+  "en": "[[s:a.basic.setup]]\n[tech]Take an [[itm:Alcohol]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 1260,
+  "key": "Player.Name_1",
+  "en": "Guardian"
+ },
+ {
+  "idx": 1261,
+  "key": "Player.Name_2",
+  "en": "Corruptor"
+ },
+ {
+  "idx": 1262,
+  "key": "Player.Name_3",
+  "en": "Savior"
+ },
+ {
+  "idx": 2343,
+  "key": "Player.SetupText_1",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:LegalDocument]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 2344,
+  "key": "Player.SetupText_2",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:DoctorsMask]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 2347,
+  "key": "Player.SetupText_3",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Rosary]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 241,
+  "key": "PoI.Name_2",
+  "en": "Garden of Learning"
+ },
+ {
+  "idx": 242,
+  "key": "PoI.Name_3",
+  "en": "Cemetery"
+ },
+ {
+  "idx": 243,
+  "key": "PoI.Name_4",
+  "en": "Guard Captain"
+ },
+ {
+  "idx": 245,
+  "key": "PoI.Name_5",
+  "en": "Guardhouse"
+ },
+ {
+  "idx": 246,
+  "key": "PoI.Name_6",
+  "en": "Plague Houses"
+ },
+ {
+  "idx": 247,
+  "key": "PoI.Name_7",
+  "en": "Councilman's House"
+ },
+ {
+  "idx": 248,
+  "key": "PoI.Name_8",
+  "en": "Merchant's House"
+ },
+ {
+  "idx": 249,
+  "key": "PoI.Name_9",
+  "en": "Castle Gate"
+ },
+ {
+  "idx": 64,
+  "key": "PoI.Name_10",
+  "en": "Saint's Cavern"
+ },
+ {
+  "idx": 65,
+  "key": "PoI.Name_11",
+  "en": "Marketplace"
+ },
+ {
+  "idx": 66,
+  "key": "PoI.Name_12",
+  "en": "Shady Trader"
+ },
+ {
+  "idx": 67,
+  "key": "PoI.Name_13",
+  "en": "Barbican"
+ },
+ {
+  "idx": 68,
+  "key": "PoI.Name_14",
+  "en": "Funeral Pyres"
+ },
+ {
+  "idx": 70,
+  "key": "PoI.Name_15",
+  "en": "Academy"
+ },
+ {
+  "idx": 71,
+  "key": "PoI.Name_16",
+  "en": "Cathedral"
+ },
+ {
+  "idx": 74,
+  "key": "PoI.Name_17",
+  "en": "Knight's Estate"
+ },
+ {
+  "idx": 77,
+  "key": "PoI.Name_19",
+  "en": "Abbess"
+ },
+ {
+  "idx": 69,
+  "key": "PoI.Name_20",
+  "en": "Watchtower"
+ },
+ {
+  "idx": 72,
+  "key": "PoI.Name_21",
+  "en": "Plague Hospital"
+ },
+ {
+  "idx": 75,
+  "key": "PoI.Name_22",
+  "en": "Old Ruins"
+ },
+ {
+  "idx": 76,
+  "key": "PoI.Name_23",
+  "en": "Town Hall"
+ },
+ {
+  "idx": 78,
+  "key": "PoI.Name_24",
+  "en": "Smith's Workshop"
+ },
+ {
+  "idx": 79,
+  "key": "PoI.Name_25",
+  "en": "Redemption Church"
+ },
+ {
+  "idx": 82,
+  "key": "PoI.Name_26",
+  "en": "Well"
+ },
+ {
+  "idx": 83,
+  "key": "PoI.Name_27",
+  "en": "Old Sage"
+ },
+ {
+  "idx": 86,
+  "key": "PoI.Name_28",
+  "en": "Hideout"
+ },
+ {
+  "idx": 87,
+  "key": "PoI.Name_29",
+  "en": "Refugee Camp"
+ }
+]

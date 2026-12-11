@@ -1,0 +1,362 @@
+[
+ {
+  "idx": 2105,
+  "key": "Action.DisplayScanning.Text_11",
+  "en": "What will you heal yourself with?"
+ },
+ {
+  "idx": 194,
+  "key": "Action.DisplaySkillTest.Text_1",
+  "en": "Fight the frenzied mob!"
+ },
+ {
+  "idx": 968,
+  "key": "Action.DisplayText.CustomButton1Text_1",
+  "en": "Easy."
+ },
+ {
+  "idx": 608,
+  "key": "Action.DisplayText.CustomButton2Text_1",
+  "en": "Medium."
+ },
+ {
+  "idx": 313,
+  "key": "Action.DisplayText.CustomButton3Text_1",
+  "en": "Hard"
+ },
+ {
+  "idx": 227,
+  "key": "Action.DisplayText.NoButtonText_2",
+  "en": "Leave it."
+ },
+ {
+  "idx": 228,
+  "key": "Action.DisplayText.NoButtonText_3",
+  "en": "Take just the card."
+ },
+ {
+  "idx": 229,
+  "key": "Action.DisplayText.NoButtonText_4",
+  "en": "Regret."
+ },
+ {
+  "idx": 8,
+  "key": "Action.DisplayText.NoButtonText_13",
+  "en": "Not yet."
+ },
+ {
+  "idx": 9,
+  "key": "Action.DisplayText.NoButtonText_14",
+  "en": "No."
+ },
+ {
+  "idx": 11,
+  "key": "Action.DisplayText.NoButtonText_15",
+  "en": "He can handle it."
+ },
+ {
+  "idx": 13,
+  "key": "Action.DisplayText.NoButtonText_16",
+  "en": "Alert the guards."
+ },
+ {
+  "idx": 12,
+  "key": "Action.DisplayText.NoButtonText_21",
+  "en": "No."
+ },
+ {
+  "idx": 1492,
+  "key": "Action.DisplayText.Text_113",
+  "en": "The Councilman leaves to gather his supporters."
+ },
+ {
+  "idx": 1508,
+  "key": "Action.DisplayText.Text_125",
+  "en": "[[s:poi.cave.lowvirtue]]\nDo you regret your sins?"
+ },
+ {
+  "idx": 1554,
+  "key": "Action.DisplayText.Text_207",
+  "en": "The Bandit Leader asks how you feel about your deeds. What do you tell her?"
+ },
+ {
+  "idx": 1668,
+  "key": "Action.DisplayText.Text_272",
+  "en": "[[s:poi.TraderHouse.trade]]\n\n\n[tech]Use the Shady Trader's Trade Stack.[/tech]"
+ },
+ {
+  "idx": 1653,
+  "key": "Action.DisplayText.Text_313",
+  "en": "[[s:event.smugglerdead]]\n\n[tech]Remove the Smuggler's Trade Stack.[/tech]"
+ },
+ {
+  "idx": 1678,
+  "key": "Action.DisplayText.Text_325",
+  "en": "This? Unfortunately, I have nothing to say about the [[last-scanned:item]]."
+ },
+ {
+  "idx": 1793,
+  "key": "Action.DisplayText.Text_388",
+  "en": "After recent losses, people have grown wary of thieves.\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1797,
+  "key": "Action.DisplayText.Text_389",
+  "en": "[[s:Finale.p.tarot.5.repeat.fail]] How much time have you wasted?\n[[s:lose.intelligence.2]]"
+ },
+ {
+  "idx": 1743,
+  "key": "Action.DisplayText.Text_408",
+  "en": "\"Get back to me when you're properly armed.\""
+ },
+ {
+  "idx": 1921,
+  "key": "Action.DisplayText.Text_623",
+  "en": "[[s:Finale.g.community.4.angel]]\nThe battle is won."
+ },
+ {
+  "idx": 2094,
+  "key": "Action.DisplayText.Text_754",
+  "en": "An angry mob is slowly gathering around the castle. Some look touched by the plague, and their eyes shine with madness. They're keeping their distance for now, but it still costs you some time and effort to push your way through them.\n\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 2099,
+  "key": "Action.DisplayText.Text_755",
+  "en": "The doctors accept any help they can get. It's hard work for little reward. But it's a good deed.\n\n[[s:gain.coin.1]]"
+ },
+ {
+  "idx": 2101,
+  "key": "Action.DisplayText.Text_756",
+  "en": "The work is hard, and the stench of decay is overpowering. You begin to retch and are forced to abandon your task.\n\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 2120,
+  "key": "Action.DisplayText.Text_765",
+  "en": "The Clerk is vehement. \"No! The pardon can be delivered to the recipient's hands only!\"\n\n[[s:lose.intelligence.1]]"
+ },
+ {
+  "idx": 2128,
+  "key": "Action.DisplayText.Text_766",
+  "en": "You pass an angry squire, who was just leaving. \n\"They want a tarot card!\" he vents angrily. \"What does that even mean? Be wary! Whatever you want from these charlatans, make sure you have a tarot card to give them first; that's how they mark favors to be repaid.\" He leaves, muttering \"Arcane brotherhood… Swindlers, all of them!\"\nWhatever he wanted, he clearly didn't get it."
+ },
+ {
+  "idx": 2132,
+  "key": "Action.DisplayText.Text_767",
+  "en": "The Courier leaves to conclude his shady business."
+ },
+ {
+  "idx": 2139,
+  "key": "Action.DisplayText.Text_769",
+  "en": "The walls are slippery, and you try to climb while holding a torch in one hand. That was a bad idea; you barely avoid falling in. Your torch is not so fortunate.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 2123,
+  "key": "Action.DisplayText.Text_770",
+  "en": "\"Halt!\" says the guard as you approach. \"You may not enter. Due to the plague, the Councilman has ordered to let no one enter without some sort of authorization.\" He lowers his voice to a whisper: \"I'm not one to gossip, but that must hurt his usual business.\""
+ },
+ {
+  "idx": 2126,
+  "key": "Action.DisplayText.Text_771",
+  "en": "\"I'll say no more! Leave, before I catch something from you.\"\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 2131,
+  "key": "Action.DisplayText.Text_772",
+  "en": "It turns out the guard is one to gossip after all. \"You see, my employer is a man of flexible morals. No matter what you want from him, a large sum of money will likely help you.\"\nNow that's interesting.\n\n[[s:gain.intelligence.1]]\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 2133,
+  "key": "Action.DisplayText.Text_773",
+  "en": "He discreetly yet clearly lets you know he's not interested in helping anyone for free. This will cost you.\n\n[[s:lose.intelligence.1]]"
+ },
+ {
+  "idx": 2127,
+  "key": "Action.DisplayText.Text_816",
+  "en": "Your sins weigh heavy, but in the Angel's presence, your regret is sincere."
+ },
+ {
+  "idx": 2130,
+  "key": "Action.DisplayText.Text_817",
+  "en": "The Angel's aura is soothing. You pray for strength and conviction.\n\n[[s:gain.dice.all]]"
+ },
+ {
+  "idx": 2151,
+  "key": "Action.DisplayText.Text_827",
+  "en": "For a hefty fee, he agrees to show you some techniques that greatly improve your prowess.\n\n[[s:gain.pip.power.8]]"
+ },
+ {
+  "idx": 2153,
+  "key": "Action.DisplayText.Text_828",
+  "en": "The Academy's bookshelves are very full. The fee is high, but you leave armed with knowledge of various subjects.\n\n[[s:gain.pip.intelligence.8]]"
+ },
+ {
+  "idx": 2156,
+  "key": "Action.DisplayText.Text_829",
+  "en": "In exchange for a small fortune and a vow of silence, the bandits teach you many tricks of the trade you'd never heard of before.\n\n[[s:gain.pip.dexterity.8]]"
+ },
+ {
+  "idx": 2154,
+  "key": "Action.DisplayText.Text_833",
+  "en": "\"Suit yourself,\" he says. \"But I wouldn't have left you without a reward.\""
+ },
+ {
+  "idx": 2169,
+  "key": "Action.DisplayText.Text_838",
+  "en": "They say the Plague Maiden herself is a source of arcane knowledge… if you're virtuous enough to receive it!"
+ },
+ {
+  "idx": 2185,
+  "key": "Action.DisplayText.Text_848",
+  "en": "\"Don't hesitate too long; we don't have much time before it turns ugly.\""
+ },
+ {
+  "idx": 2189,
+  "key": "Action.DisplayText.Text_849",
+  "en": "You walk toward the gallows, where the angry crowd has gathered."
+ },
+ {
+  "idx": 2175,
+  "key": "Action.DisplayText.Text_850",
+  "en": "Morbid fascination keeps you watching for a moment too long. Before you run away, you feel the virulent aura sapping your strength.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 2180,
+  "key": "Action.DisplayText.Text_851",
+  "en": "You quickly leave the scene before the grim procession comes too close.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 2188,
+  "key": "Action.DisplayText.Text_854",
+  "en": "\"You have strayed from the path of righteousness,\" says the Angel with genuine sorrow. \"You must atone for your sins before I can assist you. Tell me, do you regret your sins?\""
+ },
+ {
+  "idx": 2194,
+  "key": "Action.DisplayText.Text_855",
+  "en": "The Monk gives you a mysterious smile.\n[[s:brotherhood.ask]]"
+ },
+ {
+  "idx": 2199,
+  "key": "Action.DisplayText.Text_856",
+  "en": "The Old Man looks around nervously.\n[[s:brotherhood.ask]]"
+ },
+ {
+  "idx": 2204,
+  "key": "Action.DisplayText.Text_857",
+  "en": "The Alchemist looks at you with interest.\n[[s:brotherhood.ask]]"
+ },
+ {
+  "idx": 2208,
+  "key": "Action.DisplayText.Text_858",
+  "en": "\"I could help you with this, if you happen to help me with my legal troubles. Bring me some proper documents, and I'm yours.\""
+ },
+ {
+  "idx": 2212,
+  "key": "Action.DisplayText.Text_859",
+  "en": "\"I might have what you seek, but only if you're a holy man.\""
+ },
+ {
+  "idx": 2195,
+  "key": "Action.DisplayText.Text_860",
+  "en": "\"Comfort the poor souls I mentioned, and I will be of help.\""
+ },
+ {
+  "idx": 2200,
+  "key": "Action.DisplayText.Text_861",
+  "en": "\"Prove yourself. Help me with the riot, and I will consider backing you.\""
+ },
+ {
+  "idx": 2202,
+  "key": "Action.DisplayText.Text_862",
+  "en": "\"I'm a very influential man, and my followers are many. Bring me what was stolen, and I might lend my support.\""
+ },
+ {
+  "idx": 2207,
+  "key": "Action.DisplayText.Text_863",
+  "en": "\"I would never leave a favor unrepaid! I know much about the castle, and I command many good men.\""
+ },
+ {
+  "idx": 2213,
+  "key": "Action.DisplayText.Text_864",
+  "en": "You are conflicted and struggling, but your regret is sincere. Maybe there's hope for you.\n\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 2216,
+  "key": "Action.DisplayText.Text_865",
+  "en": "You revel in your wickedness. You might not be righteous, but you are at peace with yourself.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 2224,
+  "key": "Action.DisplayText.Text_866",
+  "en": "Bells are ringing to commemorate the Bishop's death. His faithful disperse, waiting for your plan to progress."
+ },
+ {
+  "idx": 2227,
+  "key": "Action.DisplayText.Text_867",
+  "en": "The Knight leaves to prepare for the promised battle."
+ },
+ {
+  "idx": 2223,
+  "key": "Action.DisplayText.Text_871",
+  "en": "Pyres no longer offer anything of worth to the living."
+ },
+ {
+  "idx": 2230,
+  "key": "Action.DisplayText.Text_873",
+  "en": "He's on his guard. You can't find an opening and must concede.\n\n[[s:gain.dexterity.1]]"
+ },
+ {
+  "idx": 2234,
+  "key": "Action.DisplayText.Text_874",
+  "en": "He's lost in thought. You take advantage of that, and his tome is soon in your possession.\n\n[[s:gain.occultfolio]]"
+ },
+ {
+  "idx": 2239,
+  "key": "Action.DisplayText.Text_875",
+  "en": "Has the Repentant noticed you? Your chance is wasted; you can't risk being recognized.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 2242,
+  "key": "Action.DisplayText.Text_876",
+  "en": "The Repentant is lost in his prayers. Only the statues of saints notice you taking whatever valuables you can find. There's sadness in their carved eyes.\n\n[[s:gain.chalice]]\n[[s:gain.coin.1]]"
+ },
+ {
+  "idx": 2245,
+  "key": "Action.DisplayText.Text_877",
+  "en": "They are crazed by the plague and desperate, but they are also weak and starved. You observe the Sergeant quickly dispatch his foes. His technique is admirable!\n\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 2249,
+  "key": "Action.DisplayText.Text_878",
+  "en": "As you approach the Barbican, a group of desperate men, driven insane by their sickness, attempts to break out of the city. The Sergeant guarding the gate blocks the way and prepares for a fight! He might require help!"
+ },
+ {
+  "idx": 2243,
+  "key": "Action.DisplayText.Text_881",
+  "en": "They come in strength and heavily armed. You are ushered away from the crime scene, but not before receiving a reward for your lawful behavior.\n\n[[s:gain.coin.2]]"
+ },
+ {
+  "idx": 2246,
+  "key": "Action.DisplayText.Text_882",
+  "en": "The body hasn't been picked clean yet, so you quickly take everything that might be valuable.\n\n[[s:gain.coin.1]]\n[[s:gain.chainmail]]"
+ },
+ {
+  "idx": 2250,
+  "key": "Action.DisplayText.Text_883",
+  "en": "This is the bad part of town. Respectable citizens know to avoid it. Even the Guards rarely venture here, and those that do… Well, the body of a dead guard you find in the alley is still warm."
+ },
+ {
+  "idx": 2262,
+  "key": "Action.DisplayText.Text_887",
+  "en": "You are weak. Are you sick? Is it the plague that you feel?\n\n[[s:lose.power.1]]"
+ },
+ {
+  "idx": 2267,
+  "key": "Action.DisplayText.Text_888",
+  "en": "You have protected yourself against the plague for now. But how much time do you have left? You must hurry!"
+ },
+ {
+  "idx": 2269,
+  "key": "Action.DisplayText.Text_889",
+  "en": "The plague's touch has weakened you. Do you have enough strength to finish your quest?\n\n[[s:lose.dice.1]]"
+ }
+]

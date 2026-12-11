@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 887,
+  "key": "Dialog.Confirmation.NoButtonText_46",
+  "en": "By the hands of your army."
+ },
+ {
+  "idx": 888,
+  "key": "Dialog.Confirmation.NoButtonText_47",
+  "en": "Trust the secret markings."
+ },
+ {
+  "idx": 891,
+  "key": "Dialog.Confirmation.NoButtonText_48",
+  "en": "Decline."
+ },
+ {
+  "idx": 892,
+  "key": "Dialog.Confirmation.NoButtonText_49",
+  "en": "Decline."
+ },
+ {
+  "idx": 885,
+  "key": "Dialog.Confirmation.NoButtonText_50",
+  "en": "Decline."
+ },
+ {
+  "idx": 886,
+  "key": "Dialog.Confirmation.NoButtonText_51",
+  "en": "Improvise!"
+ },
+ {
+  "idx": 889,
+  "key": "Dialog.Confirmation.NoButtonText_52",
+  "en": "From memory."
+ },
+ {
+  "idx": 890,
+  "key": "Dialog.Confirmation.NoButtonText_53",
+  "en": "Play fair."
+ },
+ {
+  "idx": 1064,
+  "key": "Dialog.Confirmation.Text_10",
+  "en": "Do you want to pay 3 [[i:coin]]?"
+ },
+ {
+  "idx": 1065,
+  "key": "Dialog.Confirmation.Text_11",
+  "en": "Do you wish to give 1 [[i:coin]]?"
+ },
+ {
+  "idx": 1066,
+  "key": "Dialog.Confirmation.Text_12",
+  "en": "Do you wish to pay 3 [[i:coin]]?"
+ },
+ {
+  "idx": 1067,
+  "key": "Dialog.Confirmation.Text_13",
+  "en": "Do you wish to pay 3 [[i:coin]]?"
+ },
+ {
+  "idx": 1068,
+  "key": "Dialog.Confirmation.Text_15",
+  "en": "Do you want to pay 3 [[i:coin]] to gain [[i:pip_pow]] at 8?"
+ },
+ {
+  "idx": 1069,
+  "key": "Dialog.Confirmation.Text_16",
+  "en": "Do you want to pay 3 [[i:coin]] to gain [[i:pip_int]] at 8?"
+ },
+ {
+  "idx": 1071,
+  "key": "Dialog.Confirmation.Text_17",
+  "en": "Do you want to pay 3 [[i:coin]] to gain [[i:pip_dex]] at 8?"
+ },
+ {
+  "idx": 894,
+  "key": "Dialog.Confirmation.YesButtonText_1",
+  "en": "Use climbing gear."
+ },
+ {
+  "idx": 895,
+  "key": "Dialog.Confirmation.YesButtonText_2",
+  "en": "With a weapon."
+ },
+ {
+  "idx": 896,
+  "key": "Dialog.Confirmation.YesButtonText_3",
+  "en": "Use a light source."
+ },
+ {
+  "idx": 897,
+  "key": "Dialog.Confirmation.YesButtonText_4",
+  "en": "Threaten him."
+ },
+ {
+  "idx": 898,
+  "key": "Dialog.Confirmation.YesButtonText_5",
+  "en": "With a sign of authority."
+ },
+ {
+  "idx": 899,
+  "key": "Dialog.Confirmation.YesButtonText_6",
+  "en": "Give her the documents."
+ },
+ {
+  "idx": 900,
+  "key": "Dialog.Confirmation.YesButtonText_7",
+  "en": "Cheat!"
+ },
+ {
+  "idx": 901,
+  "key": "Dialog.Confirmation.YesButtonText_8",
+  "en": "Show proof that you're a doctor."
+ },
+ {
+  "idx": 902,
+  "key": "Dialog.Confirmation.YesButtonText_9",
+  "en": "Use a light source."
+ },
+ {
+  "idx": 1418,
+  "key": "Dialog.Confirmation.YesButtonText_14",
+  "en": "With proper tools."
+ },
+ {
+  "idx": 1421,
+  "key": "Dialog.Confirmation.YesButtonText_16",
+  "en": "Cheat!"
+ },
+ {
+  "idx": 1426,
+  "key": "Dialog.Confirmation.YesButtonText_24",
+  "en": "Of food and drink."
+ },
+ {
+  "idx": 1432,
+  "key": "Dialog.Confirmation.YesButtonText_29",
+  "en": "Using a holy symbol."
+ },
+ {
+  "idx": 1427,
+  "key": "Dialog.Confirmation.YesButtonText_30",
+  "en": "Like plague doctors do."
+ },
+ {
+  "idx": 1428,
+  "key": "Dialog.Confirmation.YesButtonText_31",
+  "en": "Cheat."
+ },
+ {
+  "idx": 1429,
+  "key": "Dialog.Confirmation.YesButtonText_32",
+  "en": "Throw a rope!"
+ },
+ {
+  "idx": 1430,
+  "key": "Dialog.Confirmation.YesButtonText_33",
+  "en": "You have tools."
+ },
+ {
+  "idx": 1431,
+  "key": "Dialog.Confirmation.YesButtonText_34",
+  "en": "You have an assassin's weapon."
+ },
+ {
+  "idx": 1433,
+  "key": "Dialog.Confirmation.YesButtonText_35",
+  "en": "Yes."
+ },
+ {
+  "idx": 1436,
+  "key": "Dialog.Confirmation.YesButtonText_36",
+  "en": "You have the equipment."
+ },
+ {
+  "idx": 1437,
+  "key": "Dialog.Confirmation.YesButtonText_37",
+  "en": "You brought fire."
+ },
+ {
+  "idx": 1441,
+  "key": "Dialog.Confirmation.YesButtonText_38",
+  "en": "You brought fire."
+ },
+ {
+  "idx": 1444,
+  "key": "Dialog.Confirmation.YesButtonText_39",
+  "en": "You brought fire."
+ },
+ {
+  "idx": 1434,
+  "key": "Dialog.Confirmation.YesButtonText_40",
+  "en": "Hold a holy object."
+ },
+ {
+  "idx": 1435,
+  "key": "Dialog.Confirmation.YesButtonText_41",
+  "en": "Yes."
+ },
+ {
+  "idx": 1439,
+  "key": "Dialog.Confirmation.YesButtonText_42",
+  "en": "Yes."
+ },
+ {
+  "idx": 1442,
+  "key": "Dialog.Confirmation.YesButtonText_43",
+  "en": "Yes."
+ },
+ {
+  "idx": 1443,
+  "key": "Dialog.Confirmation.YesButtonText_44",
+  "en": "You are armed!"
+ },
+ {
+  "idx": 1445,
+  "key": "Dialog.Confirmation.YesButtonText_45",
+  "en": "With a symbol of authority!"
+ },
+ {
+  "idx": 1447,
+  "key": "Dialog.Confirmation.YesButtonText_46",
+  "en": "By your blade."
+ },
+ {
+  "idx": 1450,
+  "key": "Dialog.Confirmation.YesButtonText_47",
+  "en": "Light your way with fire."
+ },
+ {
+  "idx": 1453,
+  "key": "Dialog.Confirmation.YesButtonText_48",
+  "en": "Agree."
+ },
+ {
+  "idx": 1454,
+  "key": "Dialog.Confirmation.YesButtonText_49",
+  "en": "Agree."
+ },
+ {
+  "idx": 1446,
+  "key": "Dialog.Confirmation.YesButtonText_50",
+  "en": "Agree."
+ },
+ {
+  "idx": 1448,
+  "key": "Dialog.Confirmation.YesButtonText_51",
+  "en": "You've brought fire."
+ },
+ {
+  "idx": 1451,
+  "key": "Dialog.Confirmation.YesButtonText_52",
+  "en": "From an arcane tome!"
+ },
+ {
+  "idx": 1452,
+  "key": "Dialog.Confirmation.YesButtonText_53",
+  "en": "Cheat!"
+ },
+ {
+  "idx": 1355,
+  "key": "Dialog.Text_1",
+  "en": "Ask the Mysterious Monk's advice about your quest."
+ },
+ {
+  "idx": 1356,
+  "key": "Dialog.Text_2",
+  "en": "Ask the Mysterious Monk about an item."
+ },
+ {
+  "idx": 1358,
+  "key": "Dialog.Text_3",
+  "en": "Give him the card."
+ },
+ {
+  "idx": 1359,
+  "key": "Dialog.Text_4",
+  "en": "Pray for guidance."
+ },
+ {
+  "idx": 1360,
+  "key": "Dialog.Text_5",
+  "en": "Examine the wall."
+ },
+ {
+  "idx": 1361,
+  "key": "Dialog.Text_6",
+  "en": "Climb over the wall."
+ },
+ {
+  "idx": 1362,
+  "key": "Dialog.Text_8",
+  "en": "Pick his pockets."
+ },
+ {
+  "idx": 1364,
+  "key": "Dialog.Text_9",
+  "en": "Ask the Captain about your quest."
+ },
+ {
+  "idx": 697,
+  "key": "Dialog.Text_10",
+  "en": "Threaten the crowd."
+ },
+ {
+  "idx": 702,
+  "key": "Dialog.Text_11",
+  "en": "Appeal to their morals."
+ },
+ {
+  "idx": 705,
+  "key": "Dialog.Text_12",
+  "en": "Give him the tools to break free."
+ },
+ {
+  "idx": 707,
+  "key": "Dialog.Text_13",
+  "en": "Look into the empty cell."
+ },
+ {
+  "idx": 716,
+  "key": "Dialog.Text_15",
+  "en": "Listen to the whispers."
+ },
+ {
+  "idx": 720,
+  "key": "Dialog.Text_16",
+  "en": "Steal from the dead."
+ },
+ {
+  "idx": 721,
+  "key": "Dialog.Text_17",
+  "en": "Steal from the dying."
+ },
+ {
+  "idx": 724,
+  "key": "Dialog.Text_18",
+  "en": "Get past the guard."
+ },
+ {
+  "idx": 715,
+  "key": "Dialog.Text_20",
+  "en": "Bribe him with 3 [[i:coin]] to join your cause."
+ },
+ {
+  "idx": 719,
+  "key": "Dialog.Text_21",
+  "en": "Scare him away."
+ },
+ {
+  "idx": 722,
+  "key": "Dialog.Text_22",
+  "en": "Unlock the back door."
+ },
+ {
+  "idx": 725,
+  "key": "Dialog.Text_23",
+  "en": "Offer him a ward against the plague."
+ },
+ {
+  "idx": 727,
+  "key": "Dialog.Text_24",
+  "en": "Ask his advice about your quest."
+ },
+ {
+  "idx": 730,
+  "key": "Dialog.Text_25",
+  "en": "Demand entry to the castle."
+ },
+ {
+  "idx": 732,
+  "key": "Dialog.Text_26",
+  "en": "Bring the light inside."
+ },
+ {
+  "idx": 734,
+  "key": "Dialog.Text_27",
+  "en": "Look around the entrance."
+ },
+ {
+  "idx": 737,
+  "key": "Dialog.Text_28",
+  "en": "Look at his wares."
+ },
+ {
+  "idx": 739,
+  "key": "Dialog.Text_29",
+  "en": "Steal some of his wares."
+ },
+ {
+  "idx": 728,
+  "key": "Dialog.Text_30",
+  "en": "Speak on the refugees' behalf."
+ },
+ {
+  "idx": 731,
+  "key": "Dialog.Text_31",
+  "en": "Ask him about an item."
+ }
+]

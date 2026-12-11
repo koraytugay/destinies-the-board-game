@@ -1,0 +1,252 @@
+[
+ {
+  "idx": 80,
+  "key": "PoI.Name_30",
+  "en": "Saint's Statue"
+ },
+ {
+  "idx": 81,
+  "key": "PoI.Name_31",
+  "en": "Knight"
+ },
+ {
+  "idx": 84,
+  "key": "PoI.Name_32",
+  "en": "Plague Maiden"
+ },
+ {
+  "idx": 85,
+  "key": "PoI.Name_33",
+  "en": "Ask about…"
+ },
+ {
+  "idx": 88,
+  "key": "PoI.Name_34",
+  "en": "FINALE"
+ },
+ {
+  "idx": 90,
+  "key": "PoI.Name_35",
+  "en": "FINALE"
+ },
+ {
+  "idx": 91,
+  "key": "PoI.Name_36",
+  "en": "FINALE"
+ },
+ {
+  "idx": 92,
+  "key": "PoI.Name_37",
+  "en": "FINALE"
+ },
+ {
+  "idx": 93,
+  "key": "PoI.Name_38",
+  "en": "FINALE"
+ },
+ {
+  "idx": 95,
+  "key": "PoI.Name_39",
+  "en": "FINALE"
+ },
+ {
+  "idx": 89,
+  "key": "PoI.Name_40",
+  "en": ".Solo Manager"
+ },
+ {
+  "idx": 986,
+  "key": "Scenario.Name_1",
+  "en": "Such is Her Conquest"
+ },
+ {
+  "idx": 1438,
+  "key": "ScenarioDetails.Description_1",
+  "en": "The city is under siege. Not by an army, but by a force much more insidious. A plague. The death toll is terrible, and with no one to bury the dead, every day they burn on funeral pyres. Some sought a cure. Some turned to prayer. But whatever hope there was died when the plague herself started walking the streets, her form cadaverous and her scythe sharp. The plague, it was clear now, was not of this world. The noble lord ruling over the city, a man of great pride and great cruelty, has issued an order: No one shall enter his castle. The castle shall remain a safe haven for those few whom he deemed worthy of his company. By the same order, the city gates have been closed. From now on, until the plague ends, no one enters the city, and no one leaves. The city walls have become a cage, trapping the suffering populace inside. You are among them."
+ },
+ {
+  "idx": 1343,
+  "key": "Trait.Setup",
+  "en": "[tech] Choose your Trait card, as detailed in the Character Trait Module rules. [/tech]"
+ },
+ {
+  "idx": 98,
+  "key": "a.basic.setup",
+  "en": "[tech]Standard setup:\nTake 1 [[i:coin]], exhaust all your [[i:effort_die]].\n\n\nCharacter bonus:[/tech]"
+ },
+ {
+  "idx": 1097,
+  "key": "ask.deny.generic",
+  "en": "A pity. I could really use that."
+ },
+ {
+  "idx": 96,
+  "key": "ask.deny.tarot",
+  "en": "Another time, then."
+ },
+ {
+  "idx": 2002,
+  "key": "ask.generic.want",
+  "en": "That's just what I need! Would you give it to me?"
+ },
+ {
+  "idx": 461,
+  "key": "ask.guard.dice",
+  "en": "Do you play? I could really use a game; I'm bored here."
+ },
+ {
+  "idx": 530,
+  "key": "ask.item.no",
+  "en": "Keep it."
+ },
+ {
+  "idx": 431,
+  "key": "ask.item.yes",
+  "en": "Agree."
+ },
+ {
+  "idx": 22,
+  "key": "ask.tarot",
+  "en": "Ah, a card of the Brotherhood! If you give it to me, I can be of assistance."
+ },
+ {
+  "idx": 477,
+  "key": "ask.want.knight",
+  "en": "It's a fine weapon. I understand you wish to duel me?"
+ },
+ {
+  "idx": 1072,
+  "key": "brotherhood.ask",
+  "en": "\"I've heard about your quest, and I deem you sufficiently trustworthy. I am a member of the Brotherhood, and I know much about this kind of thing. Bring me a tarot card, our mark of an unrepaid favor, and I can teach you much.\""
+ },
+ {
+  "idx": 2280,
+  "key": "bug",
+  "en": "If you see this, please tell us. You shouldn't see this. Get yourself 1 [[i:exp]] as a compensation prize. Get 2 [[i:exp]] more if you actually report this bug to us -> info@luckyduckgames.com."
+ },
+ {
+  "idx": 803,
+  "key": "dice.fail1",
+  "en": "Was it bad luck, or do you lack skill? Never mind; either way, you lose!"
+ },
+ {
+  "idx": 805,
+  "key": "dice.fail2",
+  "en": "Good as you are, you need luck as well. You lose!"
+ },
+ {
+  "idx": 1325,
+  "key": "dice.win1",
+  "en": "You were lucky! You win!"
+ },
+ {
+  "idx": 1328,
+  "key": "dice.win2",
+  "en": "A player as good as you doesn't need luck. You win!"
+ },
+ {
+  "idx": 2359,
+  "key": "end.D.lose",
+  "en": "The Corruptor has been robbed of his purpose, twice a failure on both sides of the war with the plague. Some claim to have seen him leave the city, mad and rambling about the End of Days."
+ },
+ {
+  "idx": 456,
+  "key": "end.D.lose2",
+  "en": "The Plague Maiden tried many more times to assault the castle, but now that the defenses were bolstered and all paths were blocked and guarded better than ever, her conquest was denied. One known as the Corruptor was seen groveling by her side, until his disease ridden form crumbled away. In time, she likely found a new champion."
+ },
+ {
+  "idx": 964,
+  "key": "end.D.win",
+  "en": "Her conquest was complete. None could escape the plague, and neither walls nor wards could protect against her justice. The city devolved into chaos, ruled by riot, fire and murder. The Lord was no more, claimed by the disease, together with all his corrupt companions who tried to hide from God's wrath while leaving the rest to die. Soon after, the plague subsided. Many claimed that no man pure and just was touched by it, but who can know for sure, if such a man could hardly be found in the city of thieves and criminals?\nThe one known as the Corruptor? He was seen leaving the city, praising the Plague Maiden, her champion forever. There were more injustices to punish. More sinners to humble."
+ },
+ {
+  "idx": 397,
+  "key": "end.G.lose",
+  "en": "The Guardian failed in his task: the castle was infiltrated. The Lord, humiliated in his own eyes, cared little for the intruders' noble intentions. Severe punishment awaited the servants who disappointed him."
+ },
+ {
+  "idx": 1338,
+  "key": "end.G.lose2",
+  "en": "The Guardian was left with no master, purpose or hope. Some say he fruitlessly tried to organize the guard to keep some semblance of peace. Others say that in the city's last days he became a common criminal. Most, however, agreed that the plague got him in the end."
+ },
+ {
+  "idx": 20,
+  "key": "end.G.win",
+  "en": "As the city died, the castle stood proud. A beacon of purity among the filth. Protected by its walls, wards and warriors, it waited out the terrible plague raging at its feet. Inside, feasts and balls and tournaments took place, its inhabitants indulging in drink and music to forget their sins. Among them was the one known as the Guardian, now the commander of the Lord's men-at-arms. If he ever regretted abandoning the city, he never spoke of it. When the plague subsided, he lived a glorious life. Many praised his bravery and skill in the wars that followed."
+ },
+ {
+  "idx": 260,
+  "key": "end.P.lose",
+  "en": "With his last hope gone, the Savior was consumed by despair. He wandered the defiled streets, his mind unraveling and his body cursed to remain free of disease amidst the dying city."
+ },
+ {
+  "idx": 201,
+  "key": "end.P.lose2",
+  "en": "No one shall enter this castle uninvited, said the Saint once, and so it was. With all paths to the castle guarded and blocked, the Savior tried pleading and begging, but no one believed a strange man promising miraculous cures before the gate. It is said that in the end, the Plague Maiden herself claimed the one who sought to undo her work."
+ },
+ {
+  "idx": 772,
+  "key": "end.P.win",
+  "en": "As was promised, so it happened. As God promised once to save Sodom if a just man was found, one noble soul delivered the city from His wrath. Since the sacred oil touched the last untainted altar, none fell ill anymore. The Maiden was gone, and no more died of her plague. Soon, the sick regained their strength, but life didn't return to how it was. The anger that was brewing in the betrayed populace was still simmering, and with a path to the castle now open, one way or another, uprisings began. The Lord was forced, under the arbitrage of the Savior, a simple priest who once called this city his own, to relent under pressure and reduce the taxes and punishments with which he had long tormented his subjects."
+ },
+ {
+  "idx": 1366,
+  "key": "end.summary",
+  "en": "In the end, the plague came and went. Doomsayers saw it as a sign of the world's end, but few listened to them. Not when the war swept the land soon after. Few talked of the plagues and famines of yesterday. Now was the time of blood and iron."
+ },
+ {
+  "idx": 1501,
+  "key": "event..P.learn4",
+  "en": "The Saint prepared the Ward in the cavern under the castle before placing it upon the gate."
+ },
+ {
+  "idx": 1245,
+  "key": "event..P.learn.1",
+  "en": "You leave, recounting the story of Saint Andrew marking the castle's gate with a powerful Ward."
+ },
+ {
+  "idx": 1246,
+  "key": "event..P.learn.3",
+  "en": "Another old story. Any mystical power, regardless of its origin, will be repelled by the Saint's Ward. That's why the castle is safe from this dark plague!"
+ },
+ {
+  "idx": 904,
+  "key": "event.Councilman.notpriest",
+  "en": "The Councilman leaves to gather his supporters."
+ },
+ {
+  "idx": 946,
+  "key": "event.Councilman.priest",
+  "en": "The Councilman no longer accepts any visitors, content with his wealth."
+ },
+ {
+  "idx": 1415,
+  "key": "event.P.learn.2",
+  "en": "Another story. Allegedly, the Saint's Ward makes it impossible for anyone to enter the castle uninvited!"
+ },
+ {
+  "idx": 1577,
+  "key": "event.abbessleaves",
+  "en": "With the Abbess and her followers gone, the plague finally claims the church."
+ },
+ {
+  "idx": 2349,
+  "key": "event.captainleaves",
+  "en": "Duty calls! The Captain leaves to rally his men."
+ },
+ {
+  "idx": 920,
+  "key": "event.cemeterylocked",
+  "en": "The Monks have resorted to guarding the cemetery - no more breaking in!"
+ },
+ {
+  "idx": 915,
+  "key": "event.guarddead",
+  "en": "Despite its relative isolation, rumors claim the Watchtower is now crewed only by the dead. Did you bring the plague there? Or did another riot claim them?"
+ },
+ {
+  "idx": 1388,
+  "key": "event.guardhouselocked",
+  "en": "The plague has claimed the Guardhouse! The city guards frantically lock it down, not even attempting to quell the unrest in the city anymore."
+ }
+]

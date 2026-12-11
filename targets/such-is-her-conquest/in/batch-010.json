@@ -1,0 +1,247 @@
+[
+ {
+  "idx": 996,
+  "key": "Finale.g.tarot.5.sheleaves",
+  "en": "You see her hand gripping the scythe tighten in barely contained fury. Oh, those poor fools left outside…"
+ },
+ {
+  "idx": 1994,
+  "key": "Finale.g.tarot.6.fail.wake",
+  "en": "You're uncertain how much time has passed when you come back to your senses."
+ },
+ {
+  "idx": 924,
+  "key": "Finale.g.tarot.6.pure.fail",
+  "en": "You try to gather scattered memories of your good deeds. There are many of them. You lived a life of virtue. But each evil deed you did weighs heavy, and the process takes a toll on you."
+ },
+ {
+  "idx": 564,
+  "key": "Finale.g.tarot.6.pure.fail.evil",
+  "en": "Maybe you are not as virtuous as you thought? You slowly gather the scattered memories of your good deeds, but searching for them among all the wicked ones takes a toll on you."
+ },
+ {
+  "idx": 462,
+  "key": "Finale.g.tarot.6.pure.win",
+  "en": "You gather the scattered memories of your good deeds. Their light is warm and reassuring. You still feel this warmth when you come back to your senses."
+ },
+ {
+  "idx": 1082,
+  "key": "Finale.g.tarot.6.wicked",
+  "en": "You preyed upon the weak because you are strong! Too strong to fail here! You gather your proudest achievements around you…"
+ },
+ {
+  "idx": 2244,
+  "key": "Finale.g.tarot.6.wicked.fail",
+  "en": "But the light from your few scattered good deeds is blinding."
+ },
+ {
+  "idx": 1380,
+  "key": "Finale.g.tarot.6.wicked.fail.good",
+  "en": "You seek out your proudest achievements of spite and selfishness… and in surprise, you notice that your good deeds outnumber them. Instead, you spend time reconsidering your evil nature, lost in thought."
+ },
+ {
+  "idx": 808,
+  "key": "Finale.g.tarot.6.wicked.win",
+  "en": "And force yourself to consciousness."
+ },
+ {
+  "idx": 850,
+  "key": "Finale.g.tarot.7.angel",
+  "en": "\"Haven't you wrought enough ruin?\" resounds the Angel's voice, as it lands between you and the Plague Maiden, basked in heavenly light. \"There's no need for you to take them all!\""
+ },
+ {
+  "idx": 2342,
+  "key": "Finale.g.tarot.7.body.fail",
+  "en": "She's surrounded by a virulent miasma. Clouds of flies buzz around you, and screams of the dying ring in your ears. You block a blow from her scythe and are forced backward. And still she presses on!"
+ },
+ {
+  "idx": 1035,
+  "key": "Finale.g.tarot.7.body.win",
+  "en": "Mortal strength against this scythe from the cold beyond… But you are imbued with the power of the Saint himself! You block her swing. Then another. And then…"
+ },
+ {
+  "idx": 2346,
+  "key": "Finale.g.tarot.7.mind.win",
+  "en": "You raise your hand, pointing at the glowing sigil over the gate. Imbued by the Saint's power, you channel all this force into one word: \"Leave.\""
+ },
+ {
+  "idx": 529,
+  "key": "Finale.g.tarot.8.duty.fail",
+  "en": "Your service is your life!"
+ },
+ {
+  "idx": 1220,
+  "key": "Finale.g.tarot.8.duty.win",
+  "en": "You have given your word! Your service is your life now, and what better time to give it away?"
+ },
+ {
+  "idx": 1580,
+  "key": "Finale.g.tarot.8.ending",
+  "en": "You are alone on the bridge. Below you, the city is dying. Above you… Your Lord is watching! There he is, standing on the wall, saluting his most devout servant! Tears of joy flow from your eyes as the gate opens. No one uninvited can walk through the warded gate now. But you do. Weariness, worries, and indeed sickness wash away from you as you pass through."
+ },
+ {
+  "idx": 1307,
+  "key": "Finale.g.tarot.8.laststrike",
+  "en": "You gather all your power and strike at her… and she effortlessly swats your blow away. A hit from her skeletal hand sends you reeling backward. She takes a step toward you, scythe raised… and stops. She can go no further! The Ward won't let her!"
+ },
+ {
+  "idx": 1353,
+  "key": "Finale.g.tarot.8.live.fail",
+  "en": "You will not die here!"
+ },
+ {
+  "idx": 2367,
+  "key": "Finale.g.tarot.8.live.win",
+  "en": "You've come so far! You're so close to safety! Soon, you'll be in the castle, with your Lord and all the noble masters!"
+ },
+ {
+  "idx": 269,
+  "key": "Finale.g.tarot.8.sheturns",
+  "en": "She only nods to you and turns away, returning to the city."
+ },
+ {
+  "idx": 1846,
+  "key": "Finale.g.tarot.8.strike",
+  "en": "You strike at the Plague Maiden with your last desperate strength, imbued with the power of the Saint! She retaliates. You block her swing. Then another. And then…"
+ },
+ {
+  "idx": 469,
+  "key": "Finale.g.tarot.desc.3",
+  "en": "There it is! The Saint's Ward, exactly as described, carved ages ago into the stones of the Gatehouse! Time hasn't been kind to it, but it's still visible."
+ },
+ {
+  "idx": 470,
+  "key": "Finale.g.tarot.desc.4",
+  "en": "The Plague Maiden comes, and the grim procession of diseased madmen follows her, some distance behind. A silence falls. And then she speaks, with a strangely human, compassionate voice. \"You have bound your life to this castle. Why do you stand in the way of my conquest?\" An aura of pestilence surrounds her, and you struggle to stay conscious."
+ },
+ {
+  "idx": 473,
+  "key": "Finale.g.tarot.desc.5",
+  "en": "She stands before you in all her dark glory. \"There's no point in resisting,\" she says almost sympathetically. \"I will conquer all. What could you possibly do to stop it?\""
+ },
+ {
+  "idx": 474,
+  "key": "Finale.g.tarot.desc.6",
+  "en": "You float in a sea of darkness. All around you are… Are those your memories? Yes! All your deeds you can remember, noble and wicked, surround you! You've done so much! You will not end now!"
+ },
+ {
+  "idx": 475,
+  "key": "Finale.g.tarot.desc.7",
+  "en": "So it has come to this. Behind you, the Ward glows with arcane power, and you know that if you fall, it will fall as well. Before you stands the Plague Maiden, with her scythe raised. You are determined; fight her!"
+ },
+ {
+  "idx": 476,
+  "key": "Finale.g.tarot.desc.8",
+  "en": "It won't be your end! You've come so far! You've learned so much! You've mastered the arcane and fought the plague itself, and you will not be defeated in your hour of triumph!"
+ },
+ {
+  "idx": 337,
+  "key": "Finale.p.crooks.1.fire.fail",
+  "en": "The cavern is dark, and without a proper light source, you are nearly lost. The thieves start whispering about going back, but then you hear the distant sound of flowing water. You move in that direction; that must be it! You soon find a stream!"
+ },
+ {
+  "idx": 847,
+  "key": "Finale.p.crooks.1.fire.win",
+  "en": "You would never notice them yourself, but in the firelight, your criminal friends point out crude marks on the walls. They mark the path toward the underground labyrinth!"
+ },
+ {
+  "idx": 2361,
+  "key": "Finale.p.crooks.1.quick.fail",
+  "en": "You pass through winding tunnels, jump over a bottomless abyss, and climb up a narrow shaft. Your companions are confident. Maybe too confident, as suddenly you hear a scream!"
+ },
+ {
+  "idx": 18,
+  "key": "Finale.p.crooks.1.quick.win",
+  "en": "There's crawling, climbing, and even a perilous jump over a bottomless abyss, but your companions are true to their word. Following the secret markings on the walls, they lead you through."
+ },
+ {
+  "idx": 1322,
+  "key": "Finale.p.crooks.1.safe.win",
+  "en": "Your criminal friends tell you of the marks carved in stone that allegedly mark the passage toward the castle. Guided by divine providence, you manage to find the first mark, and you follow them through the underground labyrinth."
+ },
+ {
+  "idx": 992,
+  "key": "Finale.p.crooks.2.force.fail",
+  "en": "It's slow and, even worse, noisy. The lock is finally open, but you must face the fact that someone certainly knows you're coming."
+ },
+ {
+  "idx": 265,
+  "key": "Finale.p.crooks.2.force.win",
+  "en": "Together, with brute force, you force the lock open. It's quick, but also noisy. You must face the fact that someone knows you're coming."
+ },
+ {
+  "idx": 451,
+  "key": "Finale.p.crooks.2.unlock.win",
+  "en": "It only takes a short while. The lock is strong but simple, and it soon clicks open. You are free to proceed."
+ },
+ {
+  "idx": 1741,
+  "key": "Finale.p.crooks.3.distract.win",
+  "en": "The oldest trick in the book. You toss a pebble deeper into the cave. The guard moves toward it to investigate the noise, allowing your group to bypass him."
+ },
+ {
+  "idx": 938,
+  "key": "Finale.p.crooks.3.followup",
+  "en": "You soon arrive in an open space. A dark underground pond mostly fills it and reflects moonlight shining through a hole in the ceiling. A rope hangs down."
+ },
+ {
+  "idx": 1055,
+  "key": "Finale.p.crooks.3.generic.fail",
+  "en": "Outnumbered, the guard succumbs, but it's unlikely no one has heard the noise."
+ },
+ {
+  "idx": 1841,
+  "key": "Finale.p.crooks.3.kill.fail",
+  "en": "Your footsteps loudly crunch the gravel on the cavern floor."
+ },
+ {
+  "idx": 2379,
+  "key": "Finale.p.crooks.3.kill.win",
+  "en": "He dies without a sound. You ask God for forgiveness and hope He understands how many innocent lives are at stake."
+ },
+ {
+  "idx": 1238,
+  "key": "Finale.p.crooks.3.nonstealth",
+  "en": "Your companions unsheathe their blades. Whatever happens now, someone knows you're coming."
+ },
+ {
+  "idx": 0,
+  "key": "Finale.p.crooks.3.weapon.fail",
+  "en": "What was meant to be a silent takedown turns into a regular fight."
+ },
+ {
+  "idx": 1487,
+  "key": "Finale.p.crooks.4.generic.fail",
+  "en": "The scream echoes for a long time as the cold river carries the poor crook to the depths of the earth."
+ },
+ {
+  "idx": 2121,
+  "key": "Finale.p.crooks.4.genericwin",
+  "en": "It will be a good story if you all survive this."
+ },
+ {
+  "idx": 1100,
+  "key": "Finale.p.crooks.4.grab.fail",
+  "en": "You try to reach the outstretched arm, but it slips away from your grasp."
+ },
+ {
+  "idx": 2338,
+  "key": "Finale.p.crooks.4.grab.win",
+  "en": "Your other companions hold you, as you reach out toward the unfortunate crook, and you all pull with all your strength."
+ },
+ {
+  "idx": 2183,
+  "key": "Finale.p.crooks.4.ladder.win",
+  "en": "You've come prepared! Using a ladder, you create a makeshift bridge for your companion to use."
+ },
+ {
+  "idx": 428,
+  "key": "Finale.p.crooks.4.leave",
+  "en": "You have sacrificed so much already. So many lives are at stake. You turn and walk away, and your companions hesitantly follow."
+ },
+ {
+  "idx": 343,
+  "key": "Finale.p.crooks.4.rope.win",
+  "en": "You've come prepared! You throw a rope to your stranded companion, and you all pull together!"
+ }
+]

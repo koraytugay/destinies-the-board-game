@@ -1,0 +1,262 @@
+[
+ {
+  "idx": 351,
+  "key": "poi.PlagueHouses.G",
+  "en": "The Abbess declares support for your cause. She will lead her flock to assist you."
+ },
+ {
+  "idx": 355,
+  "key": "poi.PlagueHouses.P",
+  "en": "The Abbess, with a heavy heart, supports your cause. Man should not hide from God's wrath."
+ },
+ {
+  "idx": 531,
+  "key": "poi.PlagueHouses.abbesdoesntknow",
+  "en": "The house is peaceful again. You've heard that the Abbess from the church south of here cared for the sick. You should visit her and tell her of their death."
+ },
+ {
+  "idx": 46,
+  "key": "poi.PlagueHouses.abbessknows",
+  "en": "The house is peaceful again. Soon, you receive a message from the Abbess. As promised, she's willing to support you."
+ },
+ {
+  "idx": 1095,
+  "key": "poi.PlagueHouses.desc.inner",
+  "en": "The door is locked and covered with marks warning of the plague. Is it wise to enter? Strange whispers flow from inside."
+ },
+ {
+  "idx": 2276,
+  "key": "poi.PlagueHouses.desc.inside",
+  "en": "Strange whispers mix with the moans of the dying. Do what you must, and leave before the plague claims you."
+ },
+ {
+  "idx": 1414,
+  "key": "poi.PlagueHouses.desc.outer",
+  "en": "The plague rules these houses now."
+ },
+ {
+  "idx": 1163,
+  "key": "poi.PlagueHouses.entry.abbess",
+  "en": "\"The Abbess sent me!\" you proclaim. A short while later, a sickly man unlocks the door. He can barely move, and he clearly doesn't have much time left."
+ },
+ {
+  "idx": 1076,
+  "key": "poi.PlagueHouses.entry.strfail",
+  "en": "You try to force the door open, but it won't budge. \"Go away,\" says a weak voice from inside, \"there's plague in this house!\""
+ },
+ {
+  "idx": 1329,
+  "key": "poi.PlagueHouses.entry.strwin",
+  "en": "You force the door open. Weak cries of fear resound from the inside, but you quickly explain your peaceful intentions."
+ },
+ {
+  "idx": 106,
+  "key": "poi.PlagueHouses.peace.else",
+  "en": "This will not help them, but by some miracle they still cling to life."
+ },
+ {
+  "idx": 222,
+  "key": "poi.PlagueHouses.peace.food",
+  "en": "It's not much, but at least they don't spend their last moments hungry. Soon, it's all over."
+ },
+ {
+  "idx": 293,
+  "key": "poi.PlagueHouses.peace.holy",
+  "en": "They spend their last moments in prayer, eager for heaven. Soon, it's all over."
+ },
+ {
+  "idx": 460,
+  "key": "poi.PlagueHouses.peace.medicine",
+  "en": "It does little to help them, but at least it eases their pain in their last moments. Soon, it's all over."
+ },
+ {
+  "idx": 2380,
+  "key": "poi.PlagueHouses.steal.dead",
+  "en": "\"It's not like they'll need these anymore,\" you think as you pocket some coins you find in the house. At least you can put them to good use."
+ },
+ {
+  "idx": 62,
+  "key": "poi.PlagueHouses.steal.fail",
+  "en": "They are weak, but they pay close attention. There's no way to safely search the house now."
+ },
+ {
+  "idx": 1061,
+  "key": "poi.PlagueHouses.steal.win",
+  "en": "The sick don't pay much attention to their surroundings."
+ },
+ {
+  "idx": 379,
+  "key": "poi.PlagueHouses.whispers.fail",
+  "en": "Who said that?! Where do the whispers come from?! You can't discern the words, and yet they fill you with dread."
+ },
+ {
+  "idx": 1112,
+  "key": "poi.PlagueHouses.whispers.win",
+  "en": "\"The Maiden cometh, bringing such conquest with her…\" Who said that? What do the voices mean?"
+ },
+ {
+  "idx": 1264,
+  "key": "poi.PlagueMaiden.D",
+  "en": "You sense her approval."
+ },
+ {
+  "idx": 1266,
+  "key": "poi.PlagueMaiden.G",
+  "en": "She watches impassively."
+ },
+ {
+  "idx": 1267,
+  "key": "poi.PlagueMaiden.P",
+  "en": "She hesitates for a moment."
+ },
+ {
+  "idx": 1357,
+  "key": "poi.PlagueMaiden.desc.inner",
+  "en": "The Plague Maiden is followed by a procession of fanatics, mad and diseased. Strange songs praising her gifts and conquests resound as she walks. Worst of all, her retinue grows constantly, reinforced by scores of unfortunates who have already felt her touch. A virulent miasma surrounding her makes her dangerous to approach."
+ },
+ {
+  "idx": 2330,
+  "key": "poi.PlagueMaiden.desc.outer",
+  "en": "The crowd of plagued madmen surrounding her grows by the day."
+ },
+ {
+  "idx": 918,
+  "key": "poi.Plaguemaiden.baditem",
+  "en": "The dark aura overwhelms you. Fluid fills your lungs, and the pain is unbearable. You barely manage to get away. Has the sickness infected you? How much time do you have left?"
+ },
+ {
+  "idx": 216,
+  "key": "poi.Plaguemaiden.gooditem",
+  "en": "You brace yourself, armed against the plague, and approach the grim procession. The Plague Maiden's empty eye sockets gaze deep into your soul. Will you endure?"
+ },
+ {
+  "idx": 883,
+  "key": "poi.Plaguemaiden.wisdom",
+  "en": "Dark and terrible knowledge is revealed to you. You see visions of beasts and famines of the past, plagues of the present, and other… darker things. Visions of the future. The grim procession passes you, and you're left weeping under the weight of your new wisdom."
+ },
+ {
+  "idx": 539,
+  "key": "poi.Plaguemaiden.wisdomfail",
+  "en": "Despite your best precautions, you feel faint. Images flash before your eyes, terrible visions of godly punishment, but you're too weak to make sense of them. The grim procession passes you, and you're left barely conscious."
+ },
+ {
+  "idx": 846,
+  "key": "poi.PoorHouse.desc.thiefgone",
+  "en": "The inhabitants of these poor houses are close to starvation, but they won't leave their homes, fearing the plague."
+ },
+ {
+  "idx": 204,
+  "key": "poi.PoorHouse.else",
+  "en": "A brief spark of hope in their eyes returns to despair as they see your useless gift."
+ },
+ {
+  "idx": 266,
+  "key": "poi.PoorHouse.food",
+  "en": "They give nothing in return, but you brought hope where there was none. This fills you with confidence. Maybe they can survive the famine and plague after all."
+ },
+ {
+  "idx": 1760,
+  "key": "poi.PoorHouse.remove",
+  "en": "There's nothing more of interest in these houses. The Thief is gone, and the poor are fed."
+ },
+ {
+  "idx": 250,
+  "key": "poi.PoorHouses.desc.inner",
+  "en": "Among the poor inhabitants, you meet a self-proclaimed Master Thief, oddly happy to see you. She has a favor to ask of you. \"I have a contact in the Town Hall, and he was going to pardon me, but then the plague hit. I'd help you, you know? But now I'm forced to hide.\""
+ },
+ {
+  "idx": 424,
+  "key": "poi.PoorHouses.desc.outer",
+  "en": "The poor are hiding in their homes. Among them, shadier individuals find their refuge."
+ },
+ {
+  "idx": 828,
+  "key": "poi.PoorWoman.desc.angel",
+  "en": "The Angel is pure light, and even in this grim place, it radiates hope. People walk by, not even paying attention… Do they not see it?"
+ },
+ {
+  "idx": 1230,
+  "key": "poi.PoorWoman.desc.fallen",
+  "en": "\"You have strayed.\" The Angel's voice rings with regret. \"Return to me when you're back on the righteous path.\""
+ },
+ {
+  "idx": 1250,
+  "key": "poi.PoorWoman.desc.inner",
+  "en": "Desperate souls gather here sometimes to pray for his guidance. Now, only a single beggar woman sits at the statue's base, looking at you with sad but kind eyes."
+ },
+ {
+  "idx": 380,
+  "key": "poi.PoorWoman.desc.spell",
+  "en": "The weight of untold eons descends upon you, forcing you to your knees. \"Rise,\" demands the Angel."
+ },
+ {
+  "idx": 993,
+  "key": "poi.PoorWoman.giveword",
+  "en": "\"Blessed be those who console the unfortunate,\" she says, staring straight into your eyes. \"But rewards come to those who give of their own.\""
+ },
+ {
+  "idx": 1417,
+  "key": "poi.PoorWoman.highvirtue",
+  "en": "\"You give with no hope of reward,\" she says. \"You remain pure of heart when others fall into darkness.\" Suddenly, there's a burst of blinding light, and where the beggar stood there's now a creature of white light. \"See me as I am.\""
+ },
+ {
+  "idx": 837,
+  "key": "poi.PoorWoman.intfail",
+  "en": "You plead and argue, but to no avail. The Angel is not swayed by your appeals and shall remain a passive observer in your matters."
+ },
+ {
+  "idx": 2283,
+  "key": "poi.PoorWoman.intwin",
+  "en": "You lay out your motivations and plans before the Angel, and it listens with great interest. \"Your cause is worthy,\" it says. \"But are you strong enough to bear it?\""
+ },
+ {
+  "idx": 50,
+  "key": "poi.PoorWoman.lostvirtue",
+  "en": "\"Your dark deeds don't define you,\" says the Angel. \"You can still return to the path of light!\""
+ },
+ {
+  "idx": 802,
+  "key": "poi.PoorWoman.lowvirtue",
+  "en": "\"There's more to see for those pure of heart,\" says the strange woman. \"You have strayed, but when you're back on the righteous path, come see me again.\""
+ },
+ {
+  "idx": 1721,
+  "key": "poi.PoorWoman.strfail",
+  "en": "Your sins weigh heavy, and your strength fails you. The Angel sighs, with sorrow with its eyes. \"Find your strength before I can help you.\""
+ },
+ {
+  "idx": 800,
+  "key": "poi.PoorWoman.strwin",
+  "en": "You gather all your strength and break the spell holding you on your knees. You rise to your feet and look deep into the Angel's eyes. \"You've proven yourself,\" it responds. \"In your darkest hour, I'll aid you.\""
+ },
+ {
+  "idx": 2362,
+  "key": "poi.Poorwoman.desc.outer",
+  "en": "The statue commemorates miracles allegedly performed by Saint Andrew himself."
+ },
+ {
+  "idx": 994,
+  "key": "poi.Pyres.D",
+  "en": "As he leaves, the Grave Robber turns toward you once more. \"You may not take me for much,\" he says, \"but I have my ways and my passages. Once your plan proceeds, I'll be there to help. There are some who deserve the grave.\""
+ },
+ {
+  "idx": 995,
+  "key": "poi.Pyres.G",
+  "en": "As he leaves, the Grave Robber gives you a parting gift. \"I may not have much, but I have my ways. And good deeds should be rewarded, right?\" He winks and walks away."
+ },
+ {
+  "idx": 997,
+  "key": "poi.Pyres.P",
+  "en": "As he leaves, the Grave Robber turns toward you once more. \"You may not take me for much,\" he says, \"but I have my ways and my passages. Once your plan proceeds, I'll be there to help. There's still hope.\""
+ },
+ {
+  "idx": 104,
+  "key": "poi.Pyres.besttool",
+  "en": "\"Oh, this is nice! It won't replace all my equipment, but it's a start! Thank you for helping a sinner in need!\" He produces a small pouch from his pocket. Best not to dwell on its origin. \"Here, take this, too!\""
+ },
+ {
+  "idx": 1029,
+  "key": "poi.Pyres.desc.gone",
+  "en": "Corpses are still burning, and the stench of decay is overpowering. Was it wise to come this close?"
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "idx": 1253,
+  "key": "Finale.d.community.4.force.win",
+  "en": "You strike the closest wavering man, and he collapses to the ground. You leave him there, crawling in filth, while administering discipline to the others."
+ },
+ {
+  "idx": 799,
+  "key": "Finale.d.community.4.genericfail",
+  "en": "You attempt to restore their rage, but it takes time. Valuable momentum is lost. You must press on!"
+ },
+ {
+  "idx": 2214,
+  "key": "Finale.d.community.4.genericwin",
+  "en": "The rage returns around you, and it spreads fast. Soon, they all resume their assault."
+ },
+ {
+  "idx": 1636,
+  "key": "Finale.d.community.4.remind.win",
+  "en": "You intone the dirge of despair and pestilence, and your followers join in. Their spirits are restored with the Plague's dark power."
+ },
+ {
+  "idx": 1030,
+  "key": "Finale.d.community.5.attack.fail",
+  "en": "Where you fail, your horde of madmen succeeds. It's longer than you'd like, and gruesome beyond reason, but soon, no defenders are left."
+ },
+ {
+  "idx": 1319,
+  "key": "Finale.d.community.5.attack.win",
+  "en": "With the power of the plague writhing inside you, you cut down the first of them. And the next. Your horde follows and finishes the bloody job. Who else will rise to challenge you?"
+ },
+ {
+  "idx": 1005,
+  "key": "Finale.d.community.5.event.gate",
+  "en": "The gate is shattered; the Saint's Ward is gone. Nothing stops her from entering the castle now."
+ },
+ {
+  "idx": 980,
+  "key": "Finale.d.community.5.holy.win",
+  "en": "You raise the holy symbol high and feel it crumble in your hand as the plague's power writhes within you. A pestilent miasma overtakes the defenders, and none dare to stop you. As you march toward the chapel, you see the Lord himself powerless to stop you, squirming on the ground. Your followers overtake him, as well."
+ },
+ {
+  "idx": 1776,
+  "key": "Finale.d.community.6.hold.fail",
+  "en": "She stops and stands waiting. She is silent amidst the howling horde. Have you misjudged her? You quickly press on with your assault."
+ },
+ {
+  "idx": 323,
+  "key": "Finale.d.community.6.hold.win",
+  "en": "You stop. And you kneel. As she passes you, you feel the glorious plague flowing through you. The castle is hers."
+ },
+ {
+  "idx": 1079,
+  "key": "Finale.d.community.6.lead.fail",
+  "en": "You can't help but admire the defenders' valor. Assailed by madmen, in the presence of the Plague Maiden herself, they still resist! It's futile, of course, but they do slow the tide, and their every step back is marked with blood."
+ },
+ {
+  "idx": 2327,
+  "key": "Finale.d.community.6.lead.win",
+  "en": "You won't wait! You'll prepare a proper welcome for the rightful conqueror. You cut your way through the defenders and behind you, the Plague follows."
+ },
+ {
+  "idx": 122,
+  "key": "Finale.d.community.7.ending",
+  "en": "As the Plague Maiden enters the castle, all goes silent. Weapons fall out of feeble hands, and what remains of your opponents crumbles, claimed by the sickness. Her conquest is complete."
+ },
+ {
+  "idx": 854,
+  "key": "Finale.d.community.7.speak.fail",
+  "en": "You speak the words of despair and decay with so much force it almost breaks their spirits. They still try to fight, and they resist uncomfortably long, but they are no match for the sheer number of your followers."
+ },
+ {
+  "idx": 2287,
+  "key": "Finale.d.community.7.speak.win",
+  "en": "You speak the words of despair and decay with so much force it almost breaks their spirits. A wave of your followers drowns them with barely any resistance."
+ },
+ {
+  "idx": 52,
+  "key": "Finale.d.community.7.strike.fail",
+  "en": "With unnatural force flowing through your veins, you swat him away like a pest. He gets up and attempts to fight, but soon, together with his men, he falls to your mad horde's onslaught."
+ },
+ {
+  "idx": 352,
+  "key": "Finale.d.community.7.strike.win",
+  "en": "With unnatural force flowing through your veins, you swat him away like a pest. His men are drowned beneath the wave of your followers. Her followers."
+ },
+ {
+  "idx": 2306,
+  "key": "Finale.d.community.desc.1",
+  "en": "The angry mob marches forward, toward the castle. It keeps growing. There are many who would like to see the Lord's downfall, and you just might have woken the city's anger. Many bear the marks of disease, and their eyes are filled with madness. Strange hymns praising the plague resound as your veritable army advances. How will you guide them?"
+ },
+ {
+  "idx": 2308,
+  "key": "Finale.d.community.desc.2",
+  "en": "There are smaller fires around the city already, sparked by numerous riots. For your actions to be noticed, you need to burn something that matters."
+ },
+ {
+  "idx": 2309,
+  "key": "Finale.d.community.desc.3",
+  "en": "The defenses are formidable, but your diseased horde charges without fear. You have claimed many in the name of the Plague. Who will charge at the front?"
+ },
+ {
+  "idx": 2310,
+  "key": "Finale.d.community.desc.4",
+  "en": "Your army falters. And, even worse, the madness that has overtaken them starts to lose its hold. You must act fast, lest they turn and run!"
+ },
+ {
+  "idx": 2311,
+  "key": "Finale.d.community.desc.5",
+  "en": "You are inside the walls. The last of the defenders have gathered, desperate, by the chapel. Perfect. Exactly where you were going. You march, and the horde follows."
+ },
+ {
+  "idx": 2312,
+  "key": "Finale.d.community.desc.6",
+  "en": "The gate lies broken and with it, the ancient Ward that guarded the castle. There is a sudden unnatural silence… and then she arrives, in her tattered robes, with her rusty scythe, surrounded by a virulent miasma and a cloud of flies. Your horde parts before her, and she approaches the ruined gate."
+ },
+ {
+  "idx": 2313,
+  "key": "Finale.d.community.desc.7",
+  "en": "\"Not a step further!\" speaks the Lord himself, blocking your way. He's brave, you must admit. With the crazed horde chanting the hymns of decay behind you, you're more than a match for his last few warriors."
+ },
+ {
+  "idx": 1020,
+  "key": "Finale.d.crooks.2.burglar",
+  "en": "Despite his recent arrest, the Burglar knows a lot about this kind of work."
+ },
+ {
+  "idx": 1048,
+  "key": "Finale.d.crooks.2.courier",
+  "en": "You don't know who he works for, but the Courier's unseen masters are surely dangerous and command a great deal of respect."
+ },
+ {
+  "idx": 1391,
+  "key": "Finale.d.crooks.2.fail",
+  "en": "But as you name the leader, your choice proves controversial. Voices are raised, and then fists. You must calm them down!"
+ },
+ {
+  "idx": 1078,
+  "key": "Finale.d.crooks.2.fence",
+  "en": "He's widely trusted, as much as this word applies among criminals."
+ },
+ {
+  "idx": 326,
+  "key": "Finale.d.crooks.2.graverobber",
+  "en": "He doesn't command much respect. They wouldn't accept such a leader in ordinary times. But with a mission so grim, perhaps it's fitting for the Grave Robber to lead it."
+ },
+ {
+  "idx": 1788,
+  "key": "Finale.d.crooks.2.leader",
+  "en": "The obvious choice for a leader, even without taking into account that you're having this meeting in her home."
+ },
+ {
+  "idx": 1633,
+  "key": "Finale.d.crooks.2.smith",
+  "en": "He may not be the most experienced with field work, but he seems to be well liked."
+ },
+ {
+  "idx": 1470,
+  "key": "Finale.d.crooks.2.thief",
+  "en": "Not particularly liked, but certainly the most skilled."
+ },
+ {
+  "idx": 308,
+  "key": "Finale.d.crooks.2.win",
+  "en": "As you name the leader, your choice is accepted with applause."
+ },
+ {
+  "idx": 442,
+  "key": "Finale.d.crooks.4.detected",
+  "en": "It seems you've accidentally put all the city guard on high alert, and what was meant to be a stealth mission will soon turn dirty!"
+ },
+ {
+  "idx": 2288,
+  "key": "Finale.d.crooks.4.distract.fail",
+  "en": "You attempt to get a guard patrol's attention, and you succeed a bit too much. You are noticed, and they give chase. Soon, others join. A bell starts ringing somewhere nearby."
+ },
+ {
+  "idx": 2395,
+  "key": "Finale.d.crooks.4.distract.win",
+  "en": "One of your miscreants disappears into the shadows. Soon, you hear the bell ringing. You don't stop to think how it was managed so quickly. The important thing is that the guards are running toward the Redemption Church."
+ },
+ {
+  "idx": 2302,
+  "key": "Finale.d.crooks.4.event.nosneak",
+  "en": "Guards yell, the bells ring… and something bursts in the city. Where there were tensions before, now full-blown riots suddenly spark. All around the city, the poor, the sick, and the forgotten turn their attention toward the castle."
+ },
+ {
+  "idx": 939,
+  "key": "Finale.d.crooks.4.fast.fail",
+  "en": "It's not fast, nor does it avoid attention. Despite the late hour, you've been spotted!"
+ },
+ {
+  "idx": 256,
+  "key": "Finale.d.crooks.4.fast.win",
+  "en": "You execute your plan well, but the plan itself was not the best. Despite the late hour, you've been spotted!"
+ },
+ {
+  "idx": 1473,
+  "key": "Finale.d.crooks.4.fire.fail",
+  "en": "Without a proper fire source, it takes much longer than you anticipated. And even then, that's not the worst part!"
+ },
+ {
+  "idx": 1004,
+  "key": "Finale.d.crooks.4.fire.win",
+  "en": "Along the way, you set some buildings on fire. It's quick and effective, but it doesn't seem to do much to mask your approach."
+ },
+ {
+  "idx": 921,
+  "key": "Finale.d.crooks.4.letthemburn.win",
+  "en": "You swipe some torches from walls, and your criminal friends also have some, from who knows where. Soon, several buildings along your way are on fire, but it does little to mask your approach."
+ },
+ {
+  "idx": 433,
+  "key": "Finale.d.crooks.4.sneak.fail",
+  "en": "You have been spotted!"
+ },
+ {
+  "idx": 188,
+  "key": "Finale.d.crooks.4.sneak.win",
+  "en": "That's how it should be done, you feel. Your group moves like shadows; they approach the castle completely unnoticed."
+ },
+ {
+  "idx": 418,
+  "key": "Finale.d.crooks.5.climb.win",
+  "en": "You scale the wall like spiders, quickly and without sound. The castle awaits!"
+ },
+ {
+  "idx": 528,
+  "key": "Finale.d.crooks.5.drain.win",
+  "en": "The drains are small, but one of your friends knows which drain is missing its iron grate. You all manage to squeeze through."
+ },
+ {
+  "idx": 205,
+  "key": "Finale.d.crooks.5.fail",
+  "en": "The guards are here! The night fills with the sound of clashing blades. This isn't how you wanted it to go."
+ }
+]
