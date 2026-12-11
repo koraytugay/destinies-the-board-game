@@ -8,7 +8,9 @@
     "why": "'haklı bir davanın şevkiyle' adds a cause the English lacks (righteous zeal only)."
    }
   ],
-  "doubt": "Does 'haklı bir davanın şevkiyle' add a cause to 'righteous zeal'? Round 1 kept it as defensible, round 2 says it adds one."
+  "doubt": "Does 'haklı bir davanın şevkiyle' add a cause to 'righteous zeal'? Round 1 kept it as defensible, round 2 says it adds one.",
+  "text": ", haklı bir gayretle hareket ediyorlar.",
+  "choice": "own"
  },
  {
   "idx": 964,
@@ -19,7 +21,8 @@
     "why": "'champion' (her defender) is rendered 'kahraman', which reads as 'her hero'."
    }
   ],
-  "doubt": "For 'her champion', is 'onun kahramanı' (her hero) right, or 'savunucusu' (her defender)?"
+  "doubt": "For 'her champion', is 'onun kahramanı' (her hero) right, or 'savunucusu' (her defender)?",
+  "choice": "keep"
  },
  {
   "idx": 1051,
@@ -30,7 +33,8 @@
     "why": "'Onu duymuştun' means you had heard him (his voice); English is he is someone you've heard of."
    }
   ],
-  "doubt": "Does 'Onu duymuştun' (you had heard him) say what 'you had heard of him' means, or should it be 'Adını duymuştun'?"
+  "doubt": "Does 'Onu duymuştun' (you had heard him) say what 'you had heard of him' means, or should it be 'Adını duymuştun'?",
+  "choice": "keep"
  },
  {
   "idx": 2128,
@@ -41,7 +45,8 @@
     "why": "Back-translation read 'yaver' as page/aide; English 'squire' is a knight's attendant and 'yaver' (aide-de-camp) is a different role; glossary does not settle it. Pick: silahtar."
    }
   ],
-  "doubt": "Squire (the Knight's attendant): 'yaver' (aide) or 'silahtar' (arms-bearer)? Used once."
+  "doubt": "Squire (the Knight's attendant): 'yaver' (aide) or 'silahtar' (arms-bearer)? Used once.",
+  "choice": "keep"
  },
  {
   "idx": 2196,
@@ -52,7 +57,9 @@
     "why": "'zar zor bir bakış atıyor' is a broken calque; it reads as 'he glances with difficulty'. English: he barely spares you a glance."
    }
   ],
-  "doubt": "Is 'Sana zar zor bir bakış atıyor' natural for 'He barely spares you a glance'? Round 1 kept it, round 2 calls it a calque."
+  "doubt": "Is 'Sana zar zor bir bakış atıyor' natural for 'He barely spares you a glance'? Round 1 kept it, round 2 calls it a calque.",
+  "text": "Sana dönüp bakmaya tenezzül bile etmiyor. Onurunuz zedeleniyor. \n\n[[s:lose.dice.1]]",
+  "choice": "own"
  },
  {
   "idx": 2269,
@@ -63,7 +70,8 @@
     "why": "quest is rendered arayış everywhere else in the scenario (arayışını, arayışın, arayışında); görev breaks the term."
    }
   ],
-  "doubt": "Here 'your quest' is 'Görevin'; every other line says 'arayış'. Change it to match?"
+  "doubt": "Here 'your quest' is 'Görevin'; every other line says 'arayış'. Change it to match?",
+  "choice": 0
  },
  {
   "idx": 2327,
@@ -74,6 +82,8 @@
     "why": "'rightful' (the one with the right to conquer) is rendered 'gerçek' (true/real), which changes the sense; low confidence, 'gerçek' may be defensible."
    }
   ],
-  "doubt": "For 'rightful conqueror', is 'Gerçek fatih' (true conqueror) fine, or 'Hak sahibi fatih'? The reviewer was unsure."
+  "doubt": "For 'rightful conqueror', is 'Gerçek fatih' (true conqueror) fine, or 'Hak sahibi fatih'? The reviewer was unsure.",
+  "text": "Haklı fatihe layık bir karşılama hazırlayacaksın.",
+  "choice": "own"
  }
 ]
