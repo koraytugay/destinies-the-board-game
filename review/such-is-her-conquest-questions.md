@@ -62,7 +62,7 @@ English: *The noble lord ruling over the city, a man of great pride and great cr
 - A: `Şehri yöneten soylu Lord, büyük bir gurur ve büyük bir zalimlik sahibi bir adam, bir emir yayımladı: Kimse kalesine girmeyecek.` (pick)
 - B: `…soylu Bey, …`
 - C: `…soylu Efendi, …`
-Answer:
+Answer: A (user): Lord
 
 ## 9. The Barbican
 The fortified outer gate where the Sergeant stands.
