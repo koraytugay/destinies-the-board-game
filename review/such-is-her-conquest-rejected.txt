@@ -48,3 +48,4 @@
 #36: "herhangi bir şeyi" is singular, already one item
 #1456: "geri dönüş yok" is the idiomatic equivalent and matches Feast of Famine
 #1299: GLOSSARY gives the Angel "it", so "she" is the Plague Maiden; current text is right
+#1055: "sayıca az kalan" is the idiomatic Turkish for outnumbered
