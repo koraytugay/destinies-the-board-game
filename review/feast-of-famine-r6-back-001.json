@@ -1,0 +1,47 @@
+[
+ {
+  "idx": 1153,
+  "label": "mistake",
+  "category": "who",
+  "en": "She is small, weak and unarmed. She tries to fight, but you shove her away. You take the sheep with you and leave the Girl there, crying. Her curses follow you for longer than you'd imagine.\n\n[[s:gain.sheep]]",
+  "old": "Küçük, güçsüz ve silahsız. Karşı koymaya çalışıyor, ama onu itip uzaklaştırıyorsun. Koyunu yanına alıyor ve kızı orada ağlarken bırakıyorsun. Kızın lanetleri, sandığından çok daha uzun süre peşini bırakmıyor.\n\n[[s:gain.sheep]]",
+  "new": "Küçük, güçsüz ve silahsız. Karşı koymaya çalışıyor, ama onu itip uzaklaştırıyorsun. Koyunu yanına alıyorsun ve kızı orada ağlarken bırakıyorsun. Kızın lanetleri, sandığından çok daha uzun süre peşini bırakmıyor.\n\n[[s:gain.sheep]]",
+  "why": "Back-translation says 'She takes the sheep with you': 'alıyor' (3rd person) makes the Girl the subject, but the English has you take the sheep; the next verb is already 'bırakıyorsun'."
+ },
+ {
+  "idx": 1747,
+  "label": "mistake",
+  "category": "added",
+  "en": "Choose the Healer; may he serve as an example.",
+  "old": "Şifacı'yı seç; herkese örnek olsun.",
+  "new": "Şifacı'yı seç; örnek olsun.",
+  "why": "English 'may he serve as an example' has no 'to everyone'; back-translation shows 'to everyone' added."
+ },
+ {
+  "idx": 1470,
+  "label": "mistake",
+  "category": "added",
+  "en": "\"I'm a pious man! Did you have any doubts?! Of course I will help your cause! Put me at the front of your procession, so I may serve as a shining example!\"",
+  "old": "« Ben dindar bir adamım! Bundan şüphen mi vardı?! Elbette davana yardım edeceğim! Beni alayının en önüne koy da herkese parlak bir örnek olayım! »",
+  "new": "« Ben dindar bir adamım! Bundan şüphen mi vardı?! Elbette davana yardım edeceğim! Beni alayının en önüne koy da parlak bir örnek olayım! »",
+  "why": "English 'a shining example' has no 'to everyone'; back-translation shows 'to everyone' added."
+ },
+ {
+  "idx": 1051,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "\"The Farmer near the eastern fields has been looking for a new sheepdog!\"",
+  "old": "« Doğu tarlalarının yanındaki Çiftçi yeni bir çoban köpeği arıyordu! »",
+  "new": "« Doğu tarlalarının yanındaki Çiftçi yeni bir çoban köpeği arıyor! »",
+  "why": "English 'has been looking' (still looking, present perfect continuous); 'arıyordu' back-translates as 'was looking', a past that suggests it is over."
+ },
+ {
+  "idx": 1576,
+  "label": "mistake",
+  "category": "word",
+  "en": "You don't understand the words, but you know you are not welcome. They all take a step forward, entering the circle, tightening around you like a noose. Antlers on their heads cast crazed shadows. The shadows are still moving as you regain your senses in the chapel.",
+  "old": "Sözleri anlamıyorsun, ama burada istenmediğini biliyorsun. Hepsi birden bir adım öne çıkıp çembere giriyor ve bir ilmik gibi etrafında daralıyor. Başlarındaki boynuzlar çılgın gölgeler düşürüyor. Şapelde kendine geldiğinde gölgeler hâlâ kıpırdıyor.",
+  "new": "Sözleri anlamıyorsun, ama burada istenmediğini biliyorsun. Hepsi birden bir adım öne çıkıp çembere giriyor ve bir ilmik gibi etrafında daralıyor. Başlarındaki geyik boynuzları çılgın gölgeler düşürüyor. Şapelde kendine geldiğinde gölgeler hâlâ kıpırdıyor.",
+  "why": "English 'antlers'; 'boynuz' alone back-translates as 'horns' and reads as devil horns; every other antler line uses 'geyik boynuzları' (GLOSSARY)."
+ }
+]
