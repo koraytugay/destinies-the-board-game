@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 2327,
+  "label": "mistake",
+  "category": "word",
+  "en": "You won't wait! You'll prepare a proper welcome for the rightful conqueror. You cut your way through the defenders and behind you, the Plague follows.",
+  "old": "Beklemeyeceksin! Gerçek fatihe layık bir karşılama hazırlayacaksın. Savunucuları biçerek kendine yol açıyorsun ve Veba da arkandan geliyor.",
+  "new": "Beklemeyeceksin! Hak sahibi fatihe layık bir karşılama hazırlayacaksın. Savunucuları biçerek kendine yol açıyorsun ve Veba da arkandan geliyor.",
+  "why": "'rightful' (the one with the right to conquer) is rendered 'gerçek' (true/real), which changes the sense; low confidence, 'gerçek' may be defensible."
+ }
+]
