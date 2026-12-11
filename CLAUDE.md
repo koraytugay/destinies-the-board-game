@@ -7,7 +7,7 @@ The user is translating the Destinies board game app into Turkish, eventually al
 
 The game has no Turkish, so the Turkish overwrites each text's French value and the game is played set to French. **French is never a source.** The user's game and physical cards are English.
 
-**Done and in the game:** menus, core item names, Nature of the Beast, All Shall Burn, Feast of Famine. **The user names each next scenario.**
+**Done and in the game:** menus, core item names, Nature of the Beast, All Shall Burn, Feast of Famine, Such is Her Conquest. **The user names each next scenario.**
 
 ## Working with the user
 - **Don't push to translate.** While the user is working on the process, answer that; don't end replies by offering to start or continue.
