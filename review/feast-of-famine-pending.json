@@ -8,7 +8,8 @@
     "why": "EN: I'll have a steady supply now anyway. Back-translation: \"from it I will be getting this regularly\", unclear referent; bundan wrongly suggests the item she gives away is the source."
    }
   ],
-  "doubt": "bundan may suggest the item she gives you is the source of her supply."
+  "doubt": "bundan may suggest the item she gives you is the source of her supply.",
+  "choice": 0
  },
  {
   "idx": 855,
@@ -19,7 +20,8 @@
     "why": "Back-translation rendered 'çiğniyor' as 'chew'; English 'stomp' (on rats). 'çiğnemek' first means to chew, so a reader may stumble. Same sentence also in #597 (batch 009)."
    }
   ],
-  "doubt": "çiğniyor can first read as chew; the English is stomp (the same sentence is #597)."
+  "doubt": "çiğniyor can first read as chew; the English is stomp (the same sentence is #597).",
+  "choice": "keep"
  },
  {
   "idx": 989,
@@ -30,7 +32,8 @@
     "why": "Back-translation read 'bu gibi' as 'this feels like the right thing' only loosely; 'bu gibi' reads as 'such as this', so the sentence has to be read twice. 'gibi' belongs after the whole predicate."
    }
   ],
-  "doubt": "Round 1 already reworded this; the reviewer says gibi sits in the wrong place."
+  "doubt": "Round 1 already reworded this; the reviewer says gibi sits in the wrong place.",
+  "choice": "keep"
  },
  {
   "idx": 1007,
@@ -41,7 +44,8 @@
     "why": "Back-translation says 'most' for English 'a lot'; 'çoğu' = the majority, which the English does not claim."
    }
   ],
-  "doubt": "çoğu means most of them; the English only says a lot."
+  "doubt": "çoğu means most of them; the English only says a lot.",
+  "choice": "keep"
  },
  {
   "idx": 1202,
@@ -52,7 +56,8 @@
     "why": "EN: at YOUR feet. Back-translation read it as the King's feet (talisman lying at his feet); the sentence has the King as subject throughout, so a bare ayaklarının reads as his."
    }
   ],
-  "doubt": "A bare ayaklarının may read as the King's feet; the English says your feet."
+  "doubt": "A bare ayaklarının may read as the King's feet; the English says your feet.",
+  "choice": "keep"
  },
  {
   "idx": 1496,
@@ -63,7 +68,8 @@
     "why": "Back-translation 'so weak that.' shows a dangling 'öylesine … ki.' clause; English is a plain statement 'you are so very weak now'."
    }
   ],
-  "doubt": "öylesine zayıfsın ki ends on a hanging ki; the English is a plain statement."
+  "doubt": "öylesine zayıfsın ki ends on a hanging ki; the English is a plain statement.",
+  "choice": 0
  },
  {
   "idx": 1698,
@@ -74,7 +80,8 @@
     "why": "Back-translation read 'Hayaleti izle' as 'Watch the ghost'; izlemek first means watch, while the English says follow."
    }
   ],
-  "doubt": "izle can read as watch; the English button says follow."
+  "doubt": "izle can read as watch; the English button says follow.",
+  "choice": 0
  },
  {
   "idx": 1978,
@@ -85,7 +92,8 @@
     "why": "Back-translation read the sword as appearing in the player's hand: after 'sana kükrüyor' a bare 'elinde' can be taken as yours; English says 'in its hand'."
    }
   ],
-  "doubt": "A bare elinde may read as the sword appearing in your hand, not the being's."
+  "doubt": "A bare elinde may read as the sword appearing in your hand, not the being's.",
+  "choice": "keep"
  },
  {
   "idx": 2073,
@@ -96,6 +104,7 @@
     "why": "EN: I heard you ARE hunting the vermin (ongoing). The Turkish avladığını says you hunted (past); back-translation gave \"hunted\"."
    }
   ],
-  "doubt": "avladığını reads as hunted (past); the English says you are hunting now. The proposed wording may itself sound odd."
+  "doubt": "avladığını reads as hunted (past); the English says you are hunting now. The proposed wording may itself sound odd.",
+  "choice": "keep"
  }
 ]
