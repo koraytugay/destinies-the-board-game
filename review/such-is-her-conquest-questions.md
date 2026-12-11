@@ -102,7 +102,7 @@ English: *Ah, a card of the Brotherhood! If you give it to me, I can be of assis
 - A: `Ah, Kardeşlik'in bir kartı! Bana verirsen sana yardım edebilirim.` (full name `Gizli İlimler Kardeşliği`, short `Kardeşlik`) (pick)
 - B: `… Gizemli Kardeşlik …`
 - C: `… Büyücüler Kardeşliği …`
-Answer:
+Answer: A (user): Gizli İlimler Kardeşliği, short Kardeşlik
 
 ## 14. "A man of God"
 How the Bishop, the Abbess and others call the priest player.
