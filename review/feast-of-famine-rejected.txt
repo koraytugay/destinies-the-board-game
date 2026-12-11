@@ -11,3 +11,9 @@
 #1520: narrative past (sönük kalıyordu) fits the past-tense sentence before it
 #691: olanaksız bir kolaylıkla is literary but correct
 #1067: "taunt with what could help" = dangle hope; umutlandırıp vermemek is right, alay etmek is not
+#855: current line kept (user)
+#989: current line kept (user)
+#1007: current line kept (user)
+#1202: current line kept (user)
+#1978: current line kept (user)
+#2073: current line kept (user)
