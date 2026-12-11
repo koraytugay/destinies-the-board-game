@@ -1,0 +1,29 @@
+[
+ {
+  "idx": 1459,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "This must be the message for which the Bandit Leader sent you. Better go back to her.",
+  "old": "Bu, Haydut Elebaşı'nın seni gönderdiği mesaj olmalı. En iyisi ona geri dön.",
+  "new": "Haydut Elebaşı'nın seni almaya gönderdiği mesaj bu olmalı. En iyisi ona geri dön.",
+  "why": "'seni gönderdiği mesaj' is broken: the purpose ('for which') cannot be relativized this way; the back-translation could not make sense of who was sent to whom."
+ },
+ {
+  "idx": 795,
+  "label": "mistake",
+  "category": "who",
+  "en": "The Chief Gatekeeper, known to be a superstitious man, is wearing a makeshift mask and urges you to leave him in peace. The castle guards he commands laugh behind his back, despite his respectable rank.",
+  "old": "Batıl inançlı olduğu bilinen Baş Kapı Bekçisi derme çatma bir maske takmış ve ısrarla onu rahat bırakmanı istiyor. Saygın rütbesine rağmen, emrindeki kale muhafızları arkasından gülüyor.",
+  "new": "Batıl inançlı olduğu bilinen Baş Kapı Bekçisi derme çatma bir maske takmış ve ısrarla kendisini rahat bırakmanı istiyor. Saygın rütbesine rağmen, emrindeki kale muhafızları arkasından gülüyor.",
+  "why": "The person to be left alone is the sentence subject, so it must be 'kendisini'; 'onu' points to someone or something else (right after 'maske')."
+ },
+ {
+  "idx": 673,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "The Bishop raises his hands in prayer. \"It pains me that I can't do more for you, a fellow man of God. I do wish you success. Take my blessing at least; may it guide you.\" Symbolic though it is, it still fills you with strength.",
+  "old": "Piskopos ellerini duaya kaldırıyor. « Benim gibi bir din adamı olan sana daha fazlasını yapamamak içimi acıtıyor. Sana gerçekten başarı diliyorum. Hiç değilse kutsamamı al; sana yol göstersin. » Sembolik de olsa, bu kutsama seni yine de güçle dolduruyor.",
+  "new": "Piskopos ellerini duaya kaldırıyor. « Benim gibi bir din adamı olan senin için daha fazlasını yapamamak içimi acıtıyor. Sana gerçekten başarı diliyorum. Hiç değilse kutsamamı al; sana yol göstersin. » Sembolik de olsa, bu kutsama seni yine de güçle dolduruyor.",
+  "why": "'do more for you' is 'senin için daha fazlasını yapmak'; 'sana ... yapamamak' reads as doing something to you."
+ }
+]
