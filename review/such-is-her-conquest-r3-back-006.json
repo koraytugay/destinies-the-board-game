@@ -1,0 +1,56 @@
+[
+ {
+  "idx": 323,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "You stop. And you kneel. As she passes you, you feel the glorious plague flowing through you. The castle is hers.",
+  "old": "Duruyorsun. Ve diz çöküyorsun. Veba Kadını yanından geçerken o görkemli vebanın içinden akıp geçtiğini hissediyorsun. Kale onun.",
+  "new": "Duruyorsun. Ve diz çöküyorsun. Veba Kadını yanından geçerken görkemli vebanın senin içinden akıp geçtiğini hissediyorsun. Kale onun.",
+  "why": "Back-translation read 'she flows through the plague': 'o görkemli vebanın içinden akıp geçtiğini' puts the plague's interior as the place flowed through and leaves 'you' out; English: the plague flows through you."
+ },
+ {
+  "idx": 2264,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "Their once rich robes now tattered and soiled, the Councilman's followers are far gone from their once dignified look. The crowd of sickly fanatics is ready to throw themselves at the enemy.",
+  "old": "Eskiden gösterişli olan cüppeleri artık yırtık pırtık ve kirli; Meclis Üyesi'nin yandaşları o eski ağırbaşlı görünüşlerinden çok uzak. Bu hastalıklı fanatik kalabalığı, kendini düşmanın üstüne atmaya hazır.",
+  "new": "Eskiden gösterişli olan cüppeleri artık yırtık pırtık ve kirli; Meclis Üyesi'nin yandaşları o eski ağırbaşlı görünüşlerinden çok uzak. Bu hastalıklı fanatik kalabalık, kendini düşmanın üstüne atmaya hazır.",
+  "why": "Back-translation found the subject unclear: 'Bu hastalıklı fanatik kalabalığı, ... hazır' has an accusative/possessive 'kalabalığı' with no verb to govern it; a nominative subject is needed."
+ },
+ {
+  "idx": 526,
+  "label": "question",
+  "category": "who",
+  "en": "\"Bring me his head! Or I'll take yours!\" demands the Lord, thoroughly unimpressed with your words. The guards hesitate. You take a chance and simply run toward the chapel. In the ensuing chaos, their pursuit is too slow.",
+  "old": "« Getirin bana onun kellesini! Yoksa sizinkini alırım! » diye buyuruyor Lord; sözlerinden hiç etkilenmemiş. Muhafızlar duraksıyor. Şansını deneyip doğruca şapele koşuyorsun. Ardından kopan kargaşada peşine düşmekte fazla yavaş kalıyorlar.",
+  "new": "« Getirin bana onun kellesini! Yoksa sizinkini alırım! » diye buyuruyor Lord; senin sözlerinden hiç etkilenmemiş. Muhafızlar duraksıyor. Şansını deneyip doğruca şapele koşuyorsun. Ardından kopan kargaşada peşine düşmekte fazla yavaş kalıyorlar.",
+  "why": "Back-translation took 'sözlerinden' as the Lord's own words; English: unimpressed with your words. The screen has no earlier 'senin' to fix the owner."
+ },
+ {
+  "idx": 654,
+  "label": "question",
+  "category": "who",
+  "en": "Ask him about your quest.",
+  "old": "Ona arayışını sor.",
+  "new": "Ona arayışın hakkında sor.",
+  "why": "Back-translation read 'arayışını' as 'his quest' (-ını fits both his and your); English: your quest. Elsewhere (#727) 'Arayışın hakkında' is explicit; a reader of the button alone could take the wrong one."
+ },
+ {
+  "idx": 690,
+  "label": "question",
+  "category": "who",
+  "en": "Ask him about your quest.",
+  "old": "Ona arayışını sor.",
+  "new": "Ona arayışın hakkında sor.",
+  "why": "Back-translation read 'arayışını' as 'his quest' (-ını fits both his and your); English: your quest. Elsewhere (#727) 'Arayışın hakkında' is explicit; a reader of the button alone could take the wrong one."
+ },
+ {
+  "idx": 661,
+  "label": "question",
+  "category": "who",
+  "en": "Ask the clerk about your quest.",
+  "old": "Katip'e arayışını sor.",
+  "new": "Katip'e arayışın hakkında sor.",
+  "why": "Back-translation read 'arayışını' as 'his quest' (-ını fits both his and your); English: your quest. Elsewhere (#727) 'Arayışın hakkında' is explicit; a reader of the button alone could take the wrong one."
+ }
+]
