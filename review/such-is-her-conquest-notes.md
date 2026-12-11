@@ -6,3 +6,5 @@
 #2192: "the Bishop runs, regrouping his faithful" read as fleeing (`kaçıyor`).
 #2221: the Angel's "You will. In time." answers a refusal to regret: `Pişman olacaksın. Zamanla.`
 #953: "Her domain" (capital H, the Plague Maiden) = `O'nun hükmü`.
+#576/#574: *incantation of Saint Andrew* / *the spell* = `büyü sözleri` (the Savior's finale; the Saint's prayer elsewhere is `Aziz'in duası`).
+#578/#598: *You are pure* (finale choices) = `Lekesizsin`.
