@@ -13,3 +13,6 @@
 #2398: "The plague he feared" names `Kapı Bekçisi` (key gatekeeper).
 #1005: "Nothing stops her" names `Veba Kadını` (a bare `onun` after *the Saint's Ward* could read as the Saint).
 #352: *drowned beneath the wave of your followers. Her followers.* = `senin yandaşlarının dalgası altında boğuluyor. Onun müritlerinin.` (the twist: your followers are really hers; her followers = `müritler`).
+#1041: *praying for their forgiveness* (the guards you cut down) read as asking them to forgive you: `seni affetmeleri için dua ediyorsun`.
+#1299: the Angel's *It is time for you to go* is said to the Plague Maiden (she leaves); kept as `Gitme vaktin geldi`, as open as the English.
+#941/#1321/#2358/#956: *It is done.* = `Tamamlandı.`
