@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 170,
+  "label": "mistake",
+  "category": "who",
+  "en": "You notice that if you shift a few boulders near the support it should… Yes! Within moments, the rat hole fills with water. The trapped monster's shrieks are cut short as the water claims it.\n\n[[s:gain.dexterity.1]]\n\n[[s:progress.feedback.kill]]",
+  "old": "Fark ediyorsun ki, ayağın yanındaki birkaç kayayı yerinden oynatırsan… Evet! Birkaç an içinde fare deliği suyla doluyor. Sular onu yutarken, kapana kısılan canavarın çığlıkları yarıda kesiliyor.\n\n[[s:gain.dexterity.1]]\n\n[[s:progress.feedback.kill]]",
+  "new": "Fark ediyorsun ki, köprü ayağının yanındaki birkaç kayayı yerinden oynatırsan… Evet! Birkaç an içinde fare deliği suyla doluyor. Sular onu yutarken, kapana kısılan canavarın çığlıkları yarıda kesiliyor.\n\n[[s:gain.dexterity.1]]\n\n[[s:progress.feedback.kill]]",
+  "why": "Bare `ayağın yanındaki` reads as 'next to your foot'; English says the support (the bridge pier)."
+ },
+ {
+  "idx": 2064,
+  "label": "mistake",
+  "category": "who",
+  "en": "With something to soothe his soul.",
+  "old": "Ruhunu yatıştıracak bir şeyle.",
+  "new": "Onun ruhunu yatıştıracak bir şeyle.",
+  "why": "English: 'his soul'; a button's bare possessive is read as the player's own soul (TRANSLATOR rule 6)."
+ }
+]
