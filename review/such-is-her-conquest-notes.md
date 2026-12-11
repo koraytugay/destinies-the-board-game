@@ -11,3 +11,5 @@
 #1413: *turns into the largest pyre in the city* = `şehrin en büyük odun yığını gibi yanıyor` (keeps pyre = `odun yığını`; a church is not a wood pile).
 #685/#687: *the leader* (of the enemy, finale) = `lider`.
 #2398: "The plague he feared" names `Kapı Bekçisi` (key gatekeeper).
+#1005: "Nothing stops her" names `Veba Kadını` (a bare `onun` after *the Saint's Ward* could read as the Saint).
+#352: *drowned beneath the wave of your followers. Her followers.* = `senin yandaşlarının dalgası altında boğuluyor. Onun müritlerinin.` (the twist: your followers are really hers; her followers = `müritler`).
