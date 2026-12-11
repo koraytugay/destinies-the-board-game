@@ -15,3 +15,6 @@
 #62: "Güçsüzler, ama" reads fine
 #219: "elebaşları" = their leader; "diyor kadın" settles one woman
 #471: "Gerisini sen çözersin" is the idiom for "you'll figure it out"
+#998: "imkânsız görünen koşullar" is the natural Turkish for "impossible odds"
+#397: TDK: a full sentence after a colon starts with a capital
+#1097: "işime yarardı" = I could really use that
