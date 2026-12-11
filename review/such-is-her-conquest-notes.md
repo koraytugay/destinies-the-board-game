@@ -18,3 +18,8 @@
 #941/#1321/#2358/#956: *It is done.* = `Tamamlandı.`
 #85: PoI name *Ask about…* (hint giver) = `Soru sor…` (the destiny/item hints say `… hakkında soru sor`).
 #964/#456: *her champion* (the Corruptor, endings) = `onun kahramanı` (as in All Shall Burn); *wards* (plural, lowercase) = `koruma mühürleri`.
+#1412/#1161/#416/#348: the Bishop's item lines open a quote the game closes in #348 (`… varmış! »`); kept the unmatched « / » as in the English.
+#637/#1367: *Praise be.* (a fervent amen) = `Şükürler olsun.`
+#1367: *There's fever in his eyes* = `Gözleri ateşli.` (keeps fever/zeal open).
+#407: *A repentant thief* (lowercase, not the Repentant) = `Tövbe etmiş bir hırsız`.
+#929/#673: *a fellow man of God* = `benim gibi bir din adamı`.
