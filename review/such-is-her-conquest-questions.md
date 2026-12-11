@@ -22,7 +22,7 @@ English: *Savior* (alternative: *Shepherd*); starting item: *Take a Rosary as yo
 - A: `Kurtarıcı` / `Çoban` (pick)
 - B: `Kurtarıcı` / `Rehber`
 - C: `Kurtaran` / `Çoban`
-Answer:
+Answer: A (user): Kurtarıcı / Çoban
 
 ## 4. The Corruptor
 A player character who sides with the plague; the alternative name is the Afflictor.
