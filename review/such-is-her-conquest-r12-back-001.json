@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 596,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Force him out of your way.",
+  "old": "Onu zorla önünden çek.",
+  "new": "Onu zorla yolundan çek.",
+  "why": "\"önünden çek\" reads as pull him away from in front of you (a broken phrase); \"yolundan çek\" matches the English \"out of your way\" and the established \"yolundan çekil\" idiom, still a forcible push aside."
+ }
+]
