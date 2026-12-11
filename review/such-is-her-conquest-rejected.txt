@@ -13,3 +13,5 @@
 #1395: "bazı şeyler duydum" is the natural "I've heard about you"
 #2380: "sen" contrasts with "they"; natural
 #62: "Güçsüzler, ama" reads fine
+#219: "elebaşları" = their leader; "diyor kadın" settles one woman
+#471: "Gerisini sen çözersin" is the idiom for "you'll figure it out"
