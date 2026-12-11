@@ -1,0 +1,24 @@
+[
+ {
+  "idx": 1459,
+  "old": "Haydut Elebaşı'nın seni almaya gönderdiği mesaj bu olmalı. En iyisi ona geri dön.",
+  "proposals": [
+   {
+    "new": "Haydut Elebaşı'nın almak için seni gönderdiği mesaj bu olmalı. En iyisi ona geri dön.",
+    "why": "Locked (auto). 'seni almaya gönderdiği mesaj' can be read as 'sent to fetch/take you'; English says the message he sent you to get."
+   }
+  ],
+  "doubt": "\"seni almaya gönderdiği mesaj\" can be read as 'sent to fetch you', while the English means the message he sent you to get."
+ },
+ {
+  "idx": 1580,
+  "old": "Köprüde yalnızsın. Aşağıda şehir ölüyor. Yukarıda… Lord'un seni izliyor! İşte orada, surun üstünde durmuş, en bağlı hizmetkârını selamlıyor! Kapı açılırken senin gözlerinden sevinç gözyaşları akıyor. Mühürlü kapıdan artık davet edilmeyen kimse geçemez. Ama sen geçiyorsun. İçeri geçerken yorgunluk, kaygılar ve hatta hastalık senden akıp gidiyor.",
+  "proposals": [
+   {
+    "new": "Köprüde yalnızsın. Aşağıda şehir ölüyor. Yukarıda… Lord'un seni izliyor! İşte orada, surun üstünde durmuş, en bağlı hizmetkârını selamlıyor! Kapı açılırken senin gözlerinden sevinç gözyaşları akıyor. Artık mühürlü kapıdan davet edilmeyen kimse geçemez. Ama sen geçiyorsun. İçeri geçerken yorgunluk, kaygılar ve hatta hastalık senden akıp gidiyor.",
+    "why": "'artık davet edilmeyen' reads as 'no longer invited'; 'now' belongs to the whole clause (line is locked)."
+   }
+  ],
+  "doubt": "\"artık davet edilmeyen\" can be read as 'no longer invited', while the English means no uninvited person can pass now."
+ }
+]
