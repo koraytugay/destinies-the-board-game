@@ -1,2 +1,15 @@
 #456 lint: büyük olasılıkla keeps the hedge "likely"
 #407 lint: lowercase "a repentant thief", not the Repentant (Tövbekâr)
+#2250: "atanlar da…" is a clear ellipsis of "adım atanlar"
+#2196: "zar zor bir bakış atıyor" = barely spares a glance
+#591: "sessizce" carries "sneak"
+#628: "haklı bir davanın şevki" renders righteous zeal; defensible
+#657: same as #628
+#701: the employer is a man on this screen
+#1030: "deliler güruhun" is correct (your horde of madmen); proposal also truncated the line
+#1007: "Neredeyse yalnız kaldın" is the natural present state
+#1841: çatırdamak fits "loudly crunch"
+#1161: "onun" is defensible; don't swap
+#1395: "bazı şeyler duydum" is the natural "I've heard about you"
+#2380: "sen" contrasts with "they"; natural
+#62: "Güçsüzler, ama" reads fine

@@ -10,7 +10,7 @@
  },
  {
   "idx": 199,
-  "label": "mistake",
+  "label": "polish",
   "category": "added",
   "en": "After a short exchange, you manage to land a glancing blow. \"So be it!\" says the Knight, as he yields. \"God wants me to assist you!\"",
   "old": "Kısa bir kılıç alışverişinin ardından ona sıyırarak bir darbe indirmeyi başarıyorsun. « Öyle olsun! » diyor Şövalye, teslim olurken. « Tanrı sana yardım etmemi istiyor! »",
@@ -28,11 +28,11 @@
  },
  {
   "idx": 842,
-  "label": "polish",
+  "label": "mistake",
   "category": "word",
   "en": "A noble Knight lives in this household. Due to some imagined slight, he hasn't been invited to the castle.",
   "old": "Bu evde soylu bir Şövalye yaşıyor. Uydurma bir kırgınlık yüzünden kaleye davet edilmemiş.",
-  "new": "Bu evde soylu bir Şövalye yaşıyor. Sırf hayal ettiği bir hakaret yüzünden kaleye davet edilmemiş.",
+  "new": "Bu evde soylu bir Şövalye yaşıyor. Sözde bir saygısızlık yüzünden kaleye davet edilmemiş.",
   "why": "\"Uydurma\" means fabricated/false story; \"imagined slight\" is a perceived insult."
  },
  {

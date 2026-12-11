@@ -10,11 +10,11 @@
  },
  {
   "idx": 1636,
-  "label": "mistake",
+  "label": "polish",
   "category": "phrase",
   "en": "You intone the dirge of despair and pestilence, and your followers join in. Their spirits are restored with the Plague's dark power.",
   "old": "Umutsuzluğun ve salgının ağıtını söylemeye başlıyorsun; yandaşların da sana katılıyor. Veba'nın karanlık gücü morallerini yeniden yerine getiriyor.",
-  "new": "Umutsuzluğun ve salgının ağıtını söylemeye başlıyorsun; yandaşların da sana katılıyor. Veba'nın karanlık gücü morallerini yeniden yükseltiyor.",
+  "new": "Umutsuzluğun ve salgının ağıtını söylemeye başlıyorsun; yandaşların da sana katılıyor. Veba'nın karanlık gücüyle moralleri yeniden yerine geliyor.",
   "why": "`morallerini yerine getirmek` is a broken phrase (not Turkish); restored spirits = morali yükselmek."
  },
  {
