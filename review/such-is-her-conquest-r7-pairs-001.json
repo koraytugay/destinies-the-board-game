@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 2257,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "You've come into contact with the plague one too many times. You feel its dark influence enveloping you…\nYou need something to combat it, quick!",
+  "old": "Vebayla bir kez fazla temas ettin. Vebanın karanlık etkisinin seni sardığını hissediyorsun…\nOna karşı koyacak bir şeye ihtiyacın var, hem de hemen!",
+  "new": "Vebayla gereğinden fazla temas ettin. Vebanın karanlık etkisinin seni sardığını hissediyorsun…\nOna karşı koyacak bir şeye ihtiyacın var, hem de hemen!",
+  "why": "'bir kez fazla' is a word-for-word calque of 'one too many times'."
+ },
+ {
+  "idx": 1361,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Climb over the wall.",
+  "old": "Duvarın üstünden tırman.",
+  "new": "Duvarı tırmanıp aş.",
+  "why": "'Duvarın üstünden tırman' is built on English 'climb over'; in Turkish it does not say getting over to the other side (reads as climbing from the top of the wall)."
+ }
+]
