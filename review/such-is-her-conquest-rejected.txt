@@ -38,3 +38,5 @@
 #596: "önünden çek" reads fine as pulling him out of your path; "yolundan çek" is no clearer (whose path).
 #960: "önünde eğiliyor" after "yanında duruyor" reads as bowing before the player; defensible.
 #1580: current line kept (user)
+#842: "hayalî bir saygısızlık" is natural and keeps the English's open whose-imagination; proposal pins it on the Knight
+#1393: standalone "hem … da" ("üstelik") is correct spoken Turkish (TDK), not a broken pair
