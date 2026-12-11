@@ -41,3 +41,4 @@
 #842: "hayalî bir saygısızlık" is natural and keeps the English's open whose-imagination; proposal pins it on the Knight
 #1393: standalone "hem … da" ("üstelik") is correct spoken Turkish (TDK), not a broken pair
 #1918: "bir zamanların X'i" is standard Turkish ("bir zamanların ünlü şarkıcısı")
+#619: "yaptıkları" reads as her deeds next to the singular sibling buttons; idiomatic for "hasn't she done enough"
