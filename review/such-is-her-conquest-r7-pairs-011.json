@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 915,
+  "label": "mistake",
+  "category": "word",
+  "en": "Despite its relative isolation, rumors claim the Watchtower is now crewed only by the dead. Did you bring the plague there? Or did another riot claim them?",
+  "old": "Görece yalıtılmış olmasına rağmen, söylentilere göre Gözetleme Kulesi'ni artık yalnızca ölüler bekliyor. Vebayı oraya sen mi götürdün? Yoksa onları bir başka isyan mı alıp götürdü?",
+  "new": "Nispeten ücra bir yerde olmasına rağmen, söylentilere göre Gözetleme Kulesi'ni artık yalnızca ölüler bekliyor. Vebayı oraya sen mi götürdün? Yoksa onları bir başka isyan mı alıp götürdü?",
+  "why": "'Görece yalıtılmış' is a calque of 'relative isolation'; 'yalıtılmış' reads first as insulated (heat, electricity), so a reader stumbles on it for a remote watchtower."
+ }
+]
