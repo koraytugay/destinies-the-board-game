@@ -16,3 +16,5 @@
 #1041: *praying for their forgiveness* (the guards you cut down) read as asking them to forgive you: `seni affetmeleri için dua ediyorsun`.
 #1299: the Angel's *It is time for you to go* is said to the Plague Maiden (she leaves); kept as `Gitme vaktin geldi`, as open as the English.
 #941/#1321/#2358/#956: *It is done.* = `Tamamlandı.`
+#85: PoI name *Ask about…* (hint giver) = `Soru sor…` (the destiny/item hints say `… hakkında soru sor`).
+#964/#456: *her champion* (the Corruptor, endings) = `onun kahramanı` (as in All Shall Burn); *wards* (plural, lowercase) = `koruma mühürleri`.
