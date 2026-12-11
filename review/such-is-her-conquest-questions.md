@@ -78,7 +78,7 @@ English: *Word spreads that a famous Burglar has been apprehended!*
 - A: `Ünlü bir Ev Hırsızı'nın yakalandığı haberi yayılıyor!` (pick)
 - B: `Ünlü bir Soyguncu'nun yakalandığı haberi yayılıyor!`
 - C: `Ünlü bir Kasa Hırsızı'nın yakalandığı haberi yayılıyor!`
-Answer:
+Answer: A (user): Ev Hırsızı
 
 ## 11. The Shady Trader
 The fence in the south who needs legal documents; not the Smuggler of the Western Market, not the rich Merchant (`Tüccar`).
