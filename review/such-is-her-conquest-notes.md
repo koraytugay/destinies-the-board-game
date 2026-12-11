@@ -23,3 +23,6 @@
 #1367: *There's fever in his eyes* = `Gözleri ateşli.` (keeps fever/zeal open).
 #407: *A repentant thief* (lowercase, not the Repentant) = `Tövbe etmiş bir hırsız`.
 #929/#673: *a fellow man of God* = `benim gibi bir din adamı`.
+#1063: *And the other…* (Guardhouse inner description) has no context on any screen; kept literal `Ve diğeri…`.
+#842: *Due to some imagined slight* left open as to whose imagination: `Uydurma bir kırgınlık yüzünden`.
+#346: the doctor's *thank the Lord* = `Tanrı'ya şükür` (avoids `Lord`, the noble).
