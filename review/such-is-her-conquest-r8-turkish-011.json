@@ -1,0 +1,47 @@
+[
+ {
+  "idx": 215,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "No one here signed up for this! You're surrounded, and your only way to the chapel is through the armed castle guard. They won't listen to reason. You must fight.",
+  "old": "Burada kimse bunu göze alarak gelmedi! Etrafın sarılmış ve şapele giden tek yol silahlı kale muhafızlarının arasından geçiyor. Laftan anlamayacaklar. Savaşmalısın.",
+  "new": "Buraya kimse bunu göze alarak gelmedi! Etrafın sarılmış ve şapele giden tek yol silahlı kale muhafızlarının arasından geçiyor. Laftan anlamayacaklar. Savaşmalısın.",
+  "why": "'Burada ... gelmedi' yön eki yanlış; 'gelmek' burada 'buraya' ister."
+ },
+ {
+  "idx": 2355,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "You hack and slash your way through the guards. It's bloody work, and when you finally break free, you realize you're the last man standing. There's not even time to say a prayer for your fallen companions, as you hear more guards approaching. You run to the chapel.",
+  "old": "Muhafızların arasından keserek, biçerek yol açıyorsun. Kanlı bir iş ve sonunda kurtulduğunda ayakta kalan tek kişinin sen olduğunu fark ediyorsun. Daha fazla muhafızın yaklaştığını duyduğundan, düşen yoldaşların için bir dua etmeye bile vaktin yok. Şapele koşuyorsun.",
+  "new": "Muhafızları kesip biçerek kendine yol açıyorsun. Kanlı bir iş ve sonunda kurtulduğunda ayakta kalan tek kişinin sen olduğunu fark ediyorsun. Daha fazla muhafızın yaklaştığını duyduğundan, düşen yoldaşların için bir dua etmeye bile vaktin yok. Şapele koşuyorsun.",
+  "why": "'arasından keserek, biçerek' İngilizce 'hack and slash your way through' kalıbının kopyası; deyim 'kesip biçmek'."
+ },
+ {
+  "idx": 1041,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "You throw caution to the wind and cut your way through the guards, praying for their forgiveness. So much has been sacrificed already, what will a few lives more matter? The path to the chapel is clear at last.",
+  "old": "Gözünü karartıp muhafızların arasından keserek yol açıyorsun; bir yandan da seni affetmeleri için dua ediyorsun. Zaten bunca şey feda edildi; birkaç can daha ne fark eder? Şapelin yolu sonunda açık.",
+  "new": "Gözünü karartıp muhafızları kesip biçerek yol açıyorsun; bir yandan da seni affetmeleri için dua ediyorsun. Zaten bunca şey feda edildi; birkaç can daha ne fark eder? Şapelin yolu sonunda açık.",
+  "why": "'arasından keserek' kestirmeden geçmek gibi okunuyor; 'kesip biçerek' olmalı (#2355 ile aynı)."
+ },
+ {
+  "idx": 201,
+  "label": "mistake",
+  "category": "who",
+  "en": "No one shall enter this castle uninvited, said the Saint once, and so it was. With all paths to the castle guarded and blocked, the Savior tried pleading and begging, but no one believed a strange man promising miraculous cures before the gate. It is said that in the end, the Plague Maiden herself claimed the one who sought to undo her work.",
+  "old": "« Bu kaleye davetsiz kimse girmeyecek, » demişti bir zamanlar Aziz; ve öyle de oldu. Kaleye giden bütün yollar korunup kapatılınca Kurtarıcı yalvarıp yakarmayı denedi; ama kapının önünde mucizevi tedaviler vaat eden tuhaf bir adama kimse inanmadı. Söylenene göre sonunda Veba Kadını'nın ta kendisi, onun eserini bozmaya kalkışan adamı alıp götürdü.",
+  "new": "« Bu kaleye davetsiz kimse girmeyecek, » demişti bir zamanlar Aziz; ve öyle de oldu. Kaleye giden bütün yollar korunup kapatılınca Kurtarıcı yalvarıp yakarmayı denedi; ama kapının önünde mucizevi tedaviler vaat eden tuhaf bir adama kimse inanmadı. Söylenene göre sonunda Veba Kadını'nın ta kendisi, kendi eserini bozmaya kalkışan adamı alıp götürdü.",
+  "why": "Cümle Aziz'in sözüyle başlıyor ve Kurtarıcı Aziz'in mührünü bozmaya çalışıyordu; 'onun eseri' Aziz'in eseri sanılabilir, oysa 'her work' Veba Kadını'nınki."
+ },
+ {
+  "idx": 537,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Unrest grows in the city. A mob of madmen broke into the hospital, destroying everything they found. They chanted praises to the plague.",
+  "old": "Şehirde huzursuzluk büyüyor. Delilerden oluşan bir kalabalık hastaneye zorla girip bulduğu her şeyi yerle bir etti. Hep bir ağızdan vebaya övgüler söylüyorlardı.",
+  "new": "Şehirde huzursuzluk büyüyor. Delilerden oluşan bir kalabalık hastaneye zorla girip bulduğu her şeyi yerle bir etti. Hep bir ağızdan vebaya övgüler düzüyorlardı.",
+  "why": "'övgü söylemek' doğal bir eşdizim değil; 'övgü düzmek'."
+ }
+]
