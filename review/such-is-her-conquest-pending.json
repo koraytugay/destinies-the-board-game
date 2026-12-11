@@ -1,5 +1,16 @@
 [
  {
+  "idx": 201,
+  "old": "« Bu kaleye davetsiz kimse girmeyecek, » demişti bir zamanlar Aziz; ve öyle de oldu. Kaleye giden bütün yollar korunup kapatılınca Kurtarıcı yalvarıp yakarmayı denedi; ama kapının önünde mucizevi tedaviler vaat eden tuhaf bir adama kimse inanmadı. Söylenene göre sonunda Veba Kadını'nın ta kendisi, onun eserini bozmaya kalkışan adamı alıp götürdü.",
+  "proposals": [
+   {
+    "new": "« Bu kaleye davetsiz kimse girmeyecek, » demişti bir zamanlar Aziz; ve öyle de oldu. Kaleye giden bütün yollar korunup kapatılınca Kurtarıcı yalvarıp yakarmayı denedi; ama kapının önünde mucizevi tedaviler vaat eden tuhaf bir adama kimse inanmadı. Söylenene göre sonunda Veba Kadını'nın ta kendisi, kendi eserini bozmaya kalkışan adamı alıp götürdü.",
+    "why": "Cümle Aziz'in sözüyle başlıyor ve Kurtarıcı Aziz'in mührünü bozmaya çalışıyordu; 'onun eseri' Aziz'in eseri sanılabilir, oysa 'her work' Veba Kadını'nınki."
+   }
+  ],
+  "doubt": "A review already changed this line once."
+ },
+ {
   "idx": 410,
   "old": "« Ah, bir din adamı! Öyle olsun. » Tövbekâr güzel bir tarot kartı çıkarıyor. « Görümün önceden haber verdiği gibi, bunu sana vereceğim. Kardeşlik'in bir işaretidir. Vebayı başımıza getirenin onların büyüleri olduğundan eminim! Senin yerinde olsam bu kartı yakardım! »",
   "proposals": [
