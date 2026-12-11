@@ -29,3 +29,5 @@
 #349: *she enclosed a reward* (Plague Houses, D path): `o` left unnamed as in the English (likely the Abbess).
 #1250: *pray for his guidance* (at Saint Andrew's statue) named `Aziz'in rehberliği`.
 #1264/#1266/#1267: the bare *her/She* of the Plague Maiden's D/G/P reactions named `Veba Kadını` (standalone screens).
+#103: *Note that as a good deed for us up above* (bandits to the Savior priest) read as heaven's ledger: `Bunu yukarıda bizim hanemize bir iyilik olarak yazdır`.
+#325: *the Trader in the Western Market* = `Satıcı`, then *a Smuggler* = `Kaçakçı` (same person, as the English does).
