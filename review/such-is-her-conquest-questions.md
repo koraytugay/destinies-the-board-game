@@ -110,4 +110,4 @@ English: *"Ah, a man of God! So be it." The Repentant produces a beautiful tarot
 - A: `"Ah, bir din adamı! Öyle olsun."` (pick)
 - B: `"Ah, bir Tanrı adamı! Öyle olsun."`
 - C: `"Ah, Tanrı'nın bir kulu! Öyle olsun."`
-Answer:
+Answer: A (user): din adamı
