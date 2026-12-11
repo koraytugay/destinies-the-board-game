@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 347,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "In the distance, the Plague Maiden turns and walks back to the ravaged city, defeated. For now. The mob's morale is broken. The Lord himself directs a hail of bolts and arrows at them from the castle walls as they flee. He looks at you with respect and gives you an approving nod. And then, as was promised, the gate opens. And you walk through, feeling the Wards over the gate cleansing you of the plague and worries.",
+  "old": "Uzakta, Veba Kadını yenilmiş bir hâlde dönüp harap olmuş şehre geri yürüyor. Şimdilik. Kalabalığın morali çökmüş. Kaçarlarken Lord'un ta kendisi, kale surlarından üzerlerine ok ve arbalet oku yağmuru yağdırılmasını yönetiyor. Sana saygıyla bakıp onaylarcasına başını sallıyor. Ve sonra, söz verildiği gibi, kapı açılıyor. Kapının üstündeki Koruma Mühürleri'nin seni vebadan ve kaygılardan arındırdığını hissederek içeri geçiyorsun.",
+  "new": "Uzakta, Veba Kadını yenilmiş bir hâlde dönüp harap olmuş şehre geri yürüyor. Şimdilik. Kalabalığın morali çökmüş. Kaçarlarken Lord'un ta kendisi, kale surlarından üzerlerine yağdırılan ok ve arbalet oku yağmurunu yönetiyor. Sana saygıyla bakıp onaylarcasına başını sallıyor. Ve sonra, söz verildiği gibi, kapı açılıyor. Kapının üstündeki Koruma Mühürleri'nin seni vebadan ve kaygılardan arındırdığını hissederek içeri geçiyorsun.",
+  "why": "'yağmuru yağdırılmasını yönetiyor' (directs the raining of a rain) is heavy and reads as translated; the reader stumbles on it."
+ },
+ {
+  "idx": 414,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "You begin to deepen the symbol weathered by wind, rain and time.",
+  "old": "Rüzgârın, yağmurun ve zamanın aşındırdığı simgeyi derinleştirmeye başlıyorsun.",
+  "new": "Rüzgârın, yağmurun ve zamanın aşındırdığı simgenin çizgilerini derinleştirmeye başlıyorsun.",
+  "why": "'simgeyi derinleştirmek' reads as giving a symbol more depth or meaning; what is deepened is its carved lines (next result: 'With each line redefined')."
+ }
+]
