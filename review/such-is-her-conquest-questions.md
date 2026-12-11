@@ -54,7 +54,7 @@ English: *Getting inside this house won't be easy. A man of the Councilman's sta
 - A: `Bu eve girmek kolay olmayacak. Meclis Üyesi'nin konumundaki bir adam gelen herkesi kabul etmez ve muhafızına kimseyi içeri almaması söylenmiş.` (pick)
 - B: `Konsey Üyesi'nin konumundaki …`
 - C: `Ayan'ın konumundaki …`
-Answer:
+Answer: A (user): Meclis Üyesi
 
 ## 8. The Lord
 The noble who rules the city from the castle; the player serves or opposes him. `Rab` is God.
