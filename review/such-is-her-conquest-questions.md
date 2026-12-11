@@ -94,7 +94,7 @@ English: *"I've been talking to the Almighty!" The Mad Repentant greets you in f
 - A: `"Yüce Olan'la konuşuyordum!" Çılgın Tövbekâr seni kilisenin önünde karşılıyor.` (pick)
 - B: `… Deli Tövbekâr …`
 - C: `… Tövbe Eden Deli …`
-Answer:
+Answer: user: Deli Tövbekâr (short Tövbekâr)
 
 ## 13. The Arcane Brotherhood
 The secret society of scholars and alchemists whose tarot cards are tokens of a favor owed.
