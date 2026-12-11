@@ -30,7 +30,7 @@ English: *Corruptor* (alternative: *Afflictor*); starting item: *Take a Doctor's
 - A: `Yozlaştırıcı` / `Bela Getiren` (pick)
 - B: `Bozguncu` / `Musibet`
 - C: `Yozlaştıran` / `Çile Veren`
-Answer:
+Answer: A (user): Yozlaştırıcı / Bela Getiren (player names stay Turkish)
 
 ## 5. The Saint's Ward
 The protective mark the Saint carved over the castle gate; the Savior's path is to break it, and it keeps anyone uninvited out.
