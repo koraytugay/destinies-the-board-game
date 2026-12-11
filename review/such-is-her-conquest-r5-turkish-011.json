@@ -1,0 +1,56 @@
+[
+ {
+  "idx": 2281,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "You run, praying you're fast enough to reach the chapel before the guards do. You aren't. They intercept you right before the entrance; prepare to fight!",
+  "old": "Şapele muhafızlardan önce ulaşacak kadar hızlı olman için dua ederek koşuyorsun. Ama değilsin. Tam girişin önünde yolunu kesiyorlar; savaşmaya hazırlan!",
+  "new": "Şapele muhafızlardan önce ulaşacak kadar hızlı olabilmek için dua ederek koşuyorsun. Ama değilsin. Tam girişin önünde yolunu kesiyorlar; savaşmaya hazırlan!",
+  "why": "Koşan da hızlı olacak olan da 'sen'; aynı öznede '-man için' kurulmaz ('olman için dua etmek' başkasının hızlı olmasını diler gibi okunuyor)."
+ },
+ {
+  "idx": 825,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "You're nowhere near as fast as you need to be. Soon, they have you surrounded.\nHeaven is watching. Just call upon it!",
+  "old": "Olman gereken kadar hızlı olmaktan çok uzaksın. Çok geçmeden etrafını sarıyorlar.\nGökler izliyor. Seslenmen yeter!",
+  "new": "Gereken hızın yanından bile geçemiyorsun. Çok geçmeden etrafını sarıyorlar.\nGökler izliyor. Seslenmen yeter!",
+  "why": "'Olman gereken kadar hızlı olmaktan' İngilizce kurgusuyla çevrilmiş, iki kez okunuyor."
+ },
+ {
+  "idx": 830,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Smoke still lingers around the hospital. Some tried to desperately fight the disease with fire.",
+  "old": "Hastanenin çevresinde hâlâ duman dolaşıyor. Bazıları hastalıkla çaresizce ateşle savaşmaya çalıştı.",
+  "new": "Hastanenin çevresinde hâlâ duman dolaşıyor. Bazıları çaresizlik içinde hastalığa karşı ateşle savaşmaya çalıştı.",
+  "why": "'hastalıkla ... ateşle savaşmak' üst üste iki '-le' ile bozuk; kimin neyle savaştığı ilk okuyuşta anlaşılmıyor."
+ },
+ {
+  "idx": 316,
+  "label": "mistake",
+  "category": "word",
+  "en": "You smell smoke. The plague hospital has many dead to dispose of.",
+  "old": "Duman kokusu alıyorsun. Veba hastanesinin kurtulması gereken çok ölüsü var.",
+  "new": "Duman kokusu alıyorsun. Veba hastanesinde ortadan kaldırılması gereken çok ölü var.",
+  "why": "'hastanenin kurtulması gereken ölüsü' önce 'kurtarılması gereken ölüler' gibi okunuyor; 'dispose of' anlamı kayboluyor."
+ },
+ {
+  "idx": 772,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "As was promised, so it happened. As God promised once to save Sodom if a just man was found, one noble soul delivered the city from His wrath. Since the sacred oil touched the last untainted altar, none fell ill anymore. The Maiden was gone, and no more died of her plague. Soon, the sick regained their strength, but life didn't return to how it was. The anger that was brewing in the betrayed populace was still simmering, and with a path to the castle now open, one way or another, uprisings began. The Lord was forced, under the arbitrage of the Savior, a simple priest who once called this city his own, to relent under pressure and reduce the taxes and punishments with which he had long tormented his subjects.",
+  "old": "Vaat edildiği gibi de oldu. Tanrı'nın bir zamanlar adil bir insan bulunursa Sodom'u bağışlayacağına söz verdiği gibi, soylu bir ruh da şehri O'nun gazabından kurtardı. Kutsal yağ lekelenmemiş son sunağa değdiğinden beri kimse hastalanmadı. Veba Kadını gitmişti ve artık kimse onun vebasından ölmüyordu. Çok geçmeden hastalar güçlerini geri kazandı, ama hayat eski hâline dönmedi. İhanete uğramış halkın içinde biriken öfke hâlâ kaynıyordu; kaleye giden yol artık açık olduğundan, şu ya da bu şekilde ayaklanmalar başladı. Bir zamanlar bu şehri kendi şehri sayan sıradan bir rahip olan Kurtarıcı'nın arabuluculuğuyla, Lord baskı karşısında geri adım atmak ve halkına uzun zamandır eziyet ettiği vergileri ve cezaları hafifletmek zorunda kaldı.",
+  "new": "Vaat edildiği gibi de oldu. Tanrı'nın bir zamanlar adil bir insan bulunursa Sodom'u bağışlayacağına söz verdiği gibi, soylu bir ruh da şehri O'nun gazabından kurtardı. Kutsal yağ lekelenmemiş son sunağa değdiğinden beri kimse hastalanmadı. Veba Kadını gitmişti ve artık kimse onun vebasından ölmüyordu. Çok geçmeden hastalar güçlerini geri kazandı, ama hayat eski hâline dönmedi. İhanete uğramış halkın içinde biriken öfke hâlâ kaynıyordu; kaleye giden yol artık açık olduğundan, şu ya da bu şekilde ayaklanmalar başladı. Bir zamanlar bu şehri kendi şehri sayan sıradan bir rahip olan Kurtarıcı'nın arabuluculuğuyla, Lord baskı karşısında geri adım atmak ve halkını uzun zamandır inim inim inlettiği vergileri ve cezaları hafifletmek zorunda kaldı.",
+  "why": "'eziyet ettiği vergiler' bozuk: vergiler eziyet edilen şey gibi okunuyor; İngilizce 'with which he had long tormented'."
+ },
+ {
+  "idx": 1075,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "The Repentant leads a group of desperate faithful to fight the hellish attackers. Few will dare to speak about his fate, and none will try to defy her again. Will the castle fall as well? What is she waiting for?",
+  "old": "Tövbekâr, cehennemi saldırganlarla savaşmak için bir grup çaresiz inananın başına geçiyor. Onun başına gelenlerden söz etmeye pek az kişi cesaret edecek ve kimse bir daha Veba Kadını'na karşı gelmeye kalkışmayacak. Kale de düşecek mi? Veba Kadını neyi bekliyor?",
+  "new": "Tövbekâr, cehennemden çıkma saldırganlarla savaşmak için bir grup çaresiz inananın başına geçiyor. Onun başına gelenlerden söz etmeye pek az kişi cesaret edecek ve kimse bir daha Veba Kadını'na karşı gelmeye kalkışmayacak. Kale de düşecek mi? Veba Kadını neyi bekliyor?",
+  "why": "'cehennemi saldırganlarla' ilk okuyuşta 'cehennem' sözcüğünün belirtme hâli gibi okunuyor. (Bu satır daha önce bir kez değişti.)"
+ }
+]
