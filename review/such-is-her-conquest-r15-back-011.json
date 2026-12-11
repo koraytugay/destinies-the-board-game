@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 1664,
+  "label": "mistake",
+  "category": "who",
+  "en": "You jump into the water, fighting against the current, and quickly reach your stranded companion. Together, you manage to rejoin the rest of your group, but swimming through the icy water takes a great toll on you.",
+  "old": "Suya atlıyorsun, akıntıyla boğuşarak mahsur kalan yoldaşına çabucak ulaşıyorsun. Birlikte grubun geri kalanına yeniden katılmayı başarıyorsunuz, ama buz gibi suda yüzmek seni epey yıpratıyor.",
+  "new": "Akıntıyla boğuşarak suya atlıyorsun ve mahsur kalan yoldaşına çabucak ulaşıyorsun. Birlikte grubun geri kalanına yeniden katılmayı başarıyorsunuz, ama buz gibi suda yüzmek seni epey yıpratıyor.",
+  "why": "Back-translation read 'akıntıyla boğuşarak mahsur kalan yoldaşına' as the companion struggling with the current; in English you are the one fighting the current. Converb now sits with the jump."
+ },
+ {
+  "idx": 441,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "The plague claims another victim. The Marketplace is now a derelict ruin. Hopefully the Refugees managed to get enough supplies before the Smuggler's demise. Diseased scavengers scuttle among the remnants, whispering praises for the plague.",
+  "old": "Veba bir kurban daha alıyor. Pazar Yeri artık terk edilmiş bir harabe. Umarız Sığınmacılar, Kaçakçı ölmeden önce yeterince malzeme toplayabilmişlerdir. Hastalıklı yağmacılar kalıntıların arasında koşuşturuyor, vebaya övgüler fısıldıyor.",
+  "new": "Veba bir kurban daha alıyor. Pazar Yeri artık terk edilmiş bir harabe. Umarız Sığınmacılar, Kaçakçı'nın ölümünden önce yeterince malzeme toplayabilmişlerdir. Hastalıklı yağmacılar kalıntıların arasında koşuşturuyor, vebaya övgüler fısıldıyor.",
+  "why": "Back-translation took 'Sığınmacılar, Kaçakçı' as an apposition (the Refugees, the Smuggler) and made the Smuggler the one gathering supplies; English: the Refugees gather before the Smuggler dies."
+ }
+]
