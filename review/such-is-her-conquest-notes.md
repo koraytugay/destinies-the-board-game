@@ -27,3 +27,5 @@
 #842: *Due to some imagined slight* left open as to whose imagination: `Uydurma bir kırgınlık yüzünden`.
 #346: the doctor's *thank the Lord* = `Tanrı'ya şükür` (avoids `Lord`, the noble).
 #349: *she enclosed a reward* (Plague Houses, D path): `o` left unnamed as in the English (likely the Abbess).
+#1250: *pray for his guidance* (at Saint Andrew's statue) named `Aziz'in rehberliği`.
+#1264/#1266/#1267: the bare *her/She* of the Plague Maiden's D/G/P reactions named `Veba Kadını` (standalone screens).
