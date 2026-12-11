@@ -86,7 +86,7 @@ English: *"I've heard of you." says the Shady Trader. "It would benefit you to h
 - A: `"Seni duydum." diyor Şüpheli Satıcı. "Önce bana yardım etmen işine yarar."` (pick)
 - B: `… diyor Karaborsacı. …`
 - C: `… diyor Şüpheli Tüccar. …` (too close to the Merchant)
-Answer:
+Answer: user: Üçkâğıtçı Tüccar (always in full)
 
 ## 12. The Repentant
 The ex-criminal in the Redemption Church, who raves about visions.
