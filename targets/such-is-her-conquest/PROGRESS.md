@@ -8,4 +8,5 @@
 - [x] 5. questions answered: 2 (pyres changed, "It is done" kept)
 - [x] 6. answers applied: 14 lines (pyres)
 - [ ] 7. loop rounds (start with back-translation)
+  - round 3: back-translation, 10 mistakes (1 question to the review page)
 - [ ] 8. finish
