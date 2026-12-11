@@ -42,3 +42,4 @@
 #1393: standalone "hem … da" ("üstelik") is correct spoken Turkish (TDK), not a broken pair
 #1918: "bir zamanların X'i" is standard Turkish ("bir zamanların ünlü şarkıcısı")
 #619: "yaptıkları" reads as her deeds next to the singular sibling buttons; idiomatic for "hasn't she done enough"
+#441: subject comma is standard; plural verb rules out reading Sığınmacılar and Kaçakçı as one
