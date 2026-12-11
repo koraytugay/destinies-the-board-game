@@ -43,3 +43,5 @@
 #1918: "bir zamanların X'i" is standard Turkish ("bir zamanların ünlü şarkıcısı")
 #619: "yaptıkları" reads as her deeds next to the singular sibling buttons; idiomatic for "hasn't she done enough"
 #441: subject comma is standard; plural verb rules out reading Sığınmacılar and Kaçakçı as one
+#2151: on the screen (you gain power) "ustalığını" can only be yours; senin adds needless stress (rule 12)
+#2120: "kararlı bir sesle karşı çıkıyor" carries vehement's forcefulness; "öfkeli" adds anger the English doesn't state
