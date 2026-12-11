@@ -14,7 +14,7 @@ English: *"You are the Guardian! You are the voice of their Lord, and you order 
 - A: `Koruyucu` / `Nöbetçi`: `Sen Koruyucusun! Sen onların Lord'unun sesisin ve onlara yerlerinde durmalarını emrediyorsun!` (pick)
 - B: `Muhafız` / `Nöbetçi` (same word as the city guards)
 - C: `Bekçi` / `Gözcü`
-Answer:
+Answer: A (user): Koruyucu / Nöbetçi
 
 ## 3. The Savior
 A player character, a priest; the alternative name is the Shepherd.
