@@ -26,3 +26,4 @@
 #1063: *And the other…* (Guardhouse inner description) has no context on any screen; kept literal `Ve diğeri…`.
 #842: *Due to some imagined slight* left open as to whose imagination: `Uydurma bir kırgınlık yüzünden`.
 #346: the doctor's *thank the Lord* = `Tanrı'ya şükür` (avoids `Lord`, the noble).
+#349: *she enclosed a reward* (Plague Houses, D path): `o` left unnamed as in the English (likely the Abbess).
