@@ -29,3 +29,5 @@
 #605: 'savaştan kaçan bir davetli' is defensible for 'a guest running from the fight'
 #1242: 'küfür dolu ilahiler' is defensible for 'blasphemous hymns'
 #2327: the user decided this line
+#2218: current wording is defensible
+#1051: the user decided this line
