@@ -8,7 +8,9 @@
     "why": "Locked (auto). 'seni almaya gönderdiği mesaj' can be read as 'sent to fetch/take you'; English says the message he sent you to get."
    }
   ],
-  "doubt": "\"seni almaya gönderdiği mesaj\" can be read as 'sent to fetch you', while the English means the message he sent you to get."
+  "doubt": "\"seni almaya gönderdiği mesaj\" can be read as 'sent to fetch you', while the English means the message he sent you to get.",
+  "text": "Haydut Elebaşı'nın seni göndermesine sebep olan mesaj bu olmalı. En iyisi ona geri dön.",
+  "choice": "own"
  },
  {
   "idx": 1580,
@@ -19,6 +21,7 @@
     "why": "'artık davet edilmeyen' reads as 'no longer invited'; 'now' belongs to the whole clause (line is locked)."
    }
   ],
-  "doubt": "\"artık davet edilmeyen\" can be read as 'no longer invited', while the English means no uninvited person can pass now."
+  "doubt": "\"artık davet edilmeyen\" can be read as 'no longer invited', while the English means no uninvited person can pass now.",
+  "choice": "keep"
  }
 ]
