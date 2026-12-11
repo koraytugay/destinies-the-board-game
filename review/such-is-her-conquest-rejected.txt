@@ -1,0 +1,2 @@
+#456 lint: büyük olasılıkla keeps the hedge "likely"
+#407 lint: lowercase "a repentant thief", not the Repentant (Tövbekâr)
