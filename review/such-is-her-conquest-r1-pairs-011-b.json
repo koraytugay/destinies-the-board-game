@@ -1,0 +1,38 @@
+[
+ {
+  "idx": 998,
+  "label": "mistake",
+  "category": "added",
+  "en": "Despite impossible odds, you succeed. One of your companions lies dead, but you can't even see who it was in the chaos. Others are still fighting while you make a break toward the chapel. This is it!",
+  "old": "İmkânsız görünen koşullara rağmen başarıyorsun. Yoldaşlarından biri ölü yatıyor, ama bu kargaşada kim olduğunu bile göremiyorsun. Diğerleri hâlâ savaşırken sen şapele doğru atılıyorsun. İşte zamanı geldi!",
+  "new": "İmkânsız şartlara rağmen başarıyorsun. Yoldaşlarından biri ölü yatıyor, ama bu kargaşada kim olduğunu bile göremiyorsun. Diğerleri hâlâ savaşırken sen şapele doğru atılıyorsun. İşte zamanı geldi!",
+  "why": "'görünen' (seeming) is not in 'Despite impossible odds'; it adds a hedge (rule 2)."
+ },
+ {
+  "idx": 477,
+  "label": "polish",
+  "category": "consistency",
+  "en": "It's a fine weapon. I understand you wish to duel me?",
+  "old": "Sağlam bir silah. Demek benimle düello yapmak istiyorsun?",
+  "new": "Güzel bir silah. Demek benimle düello yapmak istiyorsun?",
+  "why": "Twin of #282 'A fine weapon' = 'Güzel bir silah'; 'sağlam' means sturdy, not fine."
+ },
+ {
+  "idx": 397,
+  "label": "polish",
+  "category": "comma",
+  "en": "The Guardian failed in his task: the castle was infiltrated. The Lord, humiliated in his own eyes, cared little for the intruders' noble intentions. Severe punishment awaited the servants who disappointed him.",
+  "old": "Koruyucu görevinde başarısız oldu: Kaleye sızılmıştı. Kendi gözünde küçük düşen Lord, içeri sızanların asil niyetlerini pek umursamadı. Onu hayal kırıklığına uğratan hizmetkârları ağır bir ceza bekliyordu.",
+  "new": "Koruyucu görevinde başarısız oldu: kaleye sızılmıştı. Kendi gözünde küçük düşen Lord, içeri sızanların asil niyetlerini pek umursamadı. Onu hayal kırıklığına uğratan hizmetkârları ağır bir ceza bekliyordu.",
+  "why": "After a colon a full sentence does not start with a capital in Turkish; 'kale' is not a name here."
+ },
+ {
+  "idx": 1097,
+  "label": "mistake",
+  "category": "word",
+  "en": "A pity. I could really use that.",
+  "old": "Yazık. O gerçekten işime yarardı.",
+  "new": "Yazık. Onu gerçekten isterdim.",
+  "why": "'I could really use that' = I'd love to have it (the speaker wants the item); 'işime yarardı' is the 'be useful' sense TRANSLATOR.md rule 5 flags for this kind of line."
+ }
+]
