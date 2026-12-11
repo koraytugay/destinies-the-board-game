@@ -11,6 +11,17 @@
   "doubt": "Does 'haklı bir davanın şevkiyle' add a cause to 'righteous zeal'? Round 1 kept it as defensible, round 2 says it adds one."
  },
  {
+  "idx": 2128,
+  "old": "Tam o sırada çıkmakta olan öfkeli bir yaverin yanından geçiyorsun.\n« Tarot kartı istiyorlar! » diye öfkeyle söyleniyor. « Bu da ne demek oluyor? Dikkatli ol! Bu şarlatanlardan ne istersen iste, önce onlara verecek bir tarot kartın olduğundan emin ol; karşılığı ödenecek iyilikleri böyle işaretliyorlar. » « Gizli İlimler Kardeşliği… Hepsi dolandırıcı! » diye homurdanarak uzaklaşıyor.\nNe istediyse, belli ki alamamış.",
+  "proposals": [
+   {
+    "new": "Tam o sırada çıkmakta olan öfkeli bir silahtarın yanından geçiyorsun.\n« Tarot kartı istiyorlar! » diye öfkeyle söyleniyor. « Bu da ne demek oluyor? Dikkatli ol! Bu şarlatanlardan ne istersen iste, önce onlara verecek bir tarot kartın olduğundan emin ol; karşılığı ödenecek iyilikleri böyle işaretliyorlar. » « Gizli İlimler Kardeşliği… Hepsi dolandırıcı! » diye homurdanarak uzaklaşıyor.\nNe istediyse, belli ki alamamış.",
+    "why": "Back-translation read 'yaver' as page/aide; English 'squire' is a knight's attendant and 'yaver' (aide-de-camp) is a different role; glossary does not settle it. Pick: silahtar."
+   }
+  ],
+  "doubt": "Squire (the Knight's attendant): 'yaver' (aide) or 'silahtar' (arms-bearer)? Used once."
+ },
+ {
   "idx": 2196,
   "old": "Sana zar zor bir bakış atıyor. Onurun zedeleniyor.\n\n[[s:lose.dice.1]]",
   "proposals": [
