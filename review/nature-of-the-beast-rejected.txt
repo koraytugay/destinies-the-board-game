@@ -114,3 +114,13 @@
 #1546: previous wording kept; user: round 17 proposal was a nitpick, not an error
 #1609: previous wording kept; user: round 17 proposal was a nitpick, not an error
 #1702: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#492: current line kept (user)
+#624: current line kept (user)
+#630: current line kept (user)
+#715: current line kept (user)
+#966: current line kept (user)
+#1003: current line kept (user)
+#1141: current line kept (user)
+#1278: current line kept (user)
+#1330: current line kept (user)
+#1594: current line kept (user)
