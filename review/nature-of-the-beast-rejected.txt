@@ -74,3 +74,11 @@
 #1167: user kept "tam olarak bilmiyordu" (round 7)
 #1395: current line kept (user: "yapmamıştın" was fine, maybe slightly better)
 #1461: "onu" kept; nobody would take the land as what is harnessed by magic, so the current line is defensible
+#20: 'canavarca ceset' kept for 'monstrous corpse'; defensible
+#1465: 'sesindeki güven sahte duruyor' kept; defensible
+#1476: 'kastan ve sinirden bir dağ' kept; natural for 'muscle and sinew'
+#1528: 'Aradaki ilişki tümden kopmamış' kept; defensible
+#1179: 'tuhaf bir his duyuyorsun' kept; defensible
+#1239: 'tetikte bakışları altında' kept; defensible
+#1637: 'ara' kept for 'search' a place, as in the other search buttons
+#1652: same as #1637
