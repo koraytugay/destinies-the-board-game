@@ -82,3 +82,35 @@
 #1239: 'tetikte bakışları altında' kept; defensible
 #1637: 'ara' kept for 'search' a place, as in the other search buttons
 #1652: same as #1637
+#9: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#124: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#159: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#190: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#295: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#451: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#499: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#570: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#581: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#652: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#806: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#960: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1081: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1088: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1106: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1110: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1143: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1158: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1160: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1192: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1249: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1250: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1260: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1270: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1276: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1410: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1518: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1520: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1529: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1546: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1609: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1702: previous wording kept; user: round 17 proposal was a nitpick, not an error

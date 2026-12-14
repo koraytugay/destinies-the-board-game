@@ -7,7 +7,7 @@
  "577": "Demirci'nin mallarından bir şey aşırmak için fırsat yakalıyorsun. Bunu yaparken vicdanının sesini bastırıyorsun.\n\n[tech]Demirci'nin Ticaret destesinden istediğin bir eşyayı al.[/tech]",
  "578": "Demirci meşgul, ama bu, mallarına dikkatle göz kulak olmasına engel değil. Bir süre oyalanıyorsun ama bir fırsat bulamıyorsun. Demirci'nin gözlerinde beliren şey kuşku mu yoksa?\n\n[[s:lose.dexterity.1]]\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
  "580": "Bir adım geri atıyorsun; donmuş kar ayağının altında çatırdıyor. Bir kurt uluyor. [[s:poi.lair.run]]\n\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
- "581": "« Ah, bu işte sana yardım edebilirim, » diyor parmağıyla ağacı göstererek, « sen de karşılığında şu yukarıdaki eşyalarımı almama yardım edersen. »",
+ "581": "« Sana yardım edebilirim, » diyor parmağıyla ağacı göstererek, « sen de karşılığında şu yukarıdaki eşyalarımı almama yardım edersen. »",
  "583": "Deniyorsun ama beceremiyorsun. « Gördün mü, » diyor Kız, sanki bir çocukla konuşuyormuş gibi, « sana bir kuşun daha çok işe yarayacağını söylemiştim. »\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
  "584": "« Aa, işte orada! » Kız ellerini çırpıyor. « Her yerde seni aradım! » diye azarlıyor kuşu. « Hadi! » Parmağıyla yuvayı gösteriyor ve karga havalanıyor. « Bir işe yara! »\n\n[[s:lose.last-scanned]]",
  "586": "Dua ederken mızrağının ucunda bir ışıltı gördüğüne yemin edebilirsin. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]",
