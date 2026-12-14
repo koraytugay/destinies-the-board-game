@@ -1,0 +1,65 @@
+[
+ {
+  "idx": 9,
+  "label": "mistake",
+  "category": "consistency",
+  "en": "A simple sacrifice of the Earth's gifts, as it was in the days of yore when the Standing Stones still attracted the faithful.",
+  "old": "Dünyanın armağanlarından sunulmuş sade bir kurban; tıpkı Dikili Taşlar'ın hâlâ inananları kendine çektiği o eski günlerdeki gibi.",
+  "new": "Toprağın armağanlarından sunulmuş sade bir kurban; tıpkı Dikili Taşlar'ın hâlâ inananları kendine çektiği o eski günlerdeki gibi.",
+  "why": "The Earth's gifts are the land's produce; 'Dünyanın armağanları' reads as gifts of the world, and the twin line (#21) says 'Toprağın armağanları'."
+ },
+ {
+  "idx": 20,
+  "label": "mistake",
+  "category": "word",
+  "en": "The Beast raises its clawed hand in a last futile act of defense as you end its life. Bloodied, dead tired, you stand over the monstrous corpse.",
+  "old": "Canavar, sen canını alırken, pençeli elini son, boş bir savunma çabasıyla kaldırıyor. Kanlar içinde, ölesiye yorgun, o canavarca cesedin başında dikiliyorsun.",
+  "new": "Canavar, sen canını alırken, pençeli elini son, boş bir savunma çabasıyla kaldırıyor. Kanlar içinde, ölesiye yorgun, o korkunç yaratığın cesedinin başında dikiliyorsun.",
+  "why": "'canavarca' means savagely/brutal (an act), not a corpse shaped like a monster; 'canavarca ceset' makes the reader stumble."
+ },
+ {
+  "idx": 124,
+  "label": "mistake",
+  "category": "consistency",
+  "en": "A noble abode. The grounds include a Stable, gardens, and servants' hovels. The smell of blood is in the air.",
+  "old": "Soylu bir konak. Arazisinde bir ahır, bahçeler ve hizmetkârların derme çatma kulübeleri var. Havada kan kokusu asılı.",
+  "new": "Soyluların oturduğu bir konak. Arazisinde bir ahır, bahçeler ve hizmetkârların derme çatma kulübeleri var. Havada kan kokusu asılı.",
+  "why": "User decision (GLOSSARY): a noble Manor is 'soyluların Konağı', not 'soylu Konak'; 'soylu konak' calls the building itself noble."
+ },
+ {
+  "idx": 159,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "This is it, you think, ready to end this once and for all. But something… something is wrong. Fear grips you as you realize you must have made a mistake somewhere!",
+  "old": "« İşte an geldi, » diye düşünüyorsun; bu işi bir kez ve sonsuza dek bitirmeye hazırsın. Ama bir şey… bir şey ters gidiyor. Bir yerde hata yapmış olmalısın; korku seni sarıyor!",
+  "new": "« İşte o an, » diye düşünüyorsun; bu işi bir kez ve sonsuza dek bitirmeye hazırsın. Ama bir şey… bir şey ters gidiyor. Bir yerde hata yapmış olmalısın; korku seni sarıyor!",
+  "why": "'İşte an geldi' is not an idiom; without 'o' it reads as broken. 'This is it' = 'İşte o an'."
+ },
+ {
+  "idx": 190,
+  "label": "mistake",
+  "category": "added",
+  "en": "You mastered the art of clearing your mind years ago. It should come easy to you, as it always has. But not now. Not when the stolen power burns in your veins and makes your heart race. As it threatens to break free, you breathe, concentrating on the breath alone. Slowly, very slowly, the inner calm comes. Much time has been lost.",
+  "old": "Zihnini arındırma sanatında yıllar önce ustalaştın. Her zaman olduğu gibi bu iş sana kolay gelmeli. Ama bugün değil. Çalınmış güç damarlarında yanarken, kalbini hızlandırırken değil. Güç, dizginlerinden boşanacak gibi olurken nefes alıyorsun; her şeyi unutup yalnızca soluğuna odaklanıyorsun. Yavaşça, çok yavaşça iç huzuruna kavuşuyorsun. Ama çok vakit kaybettin.",
+  "new": "Zihnini arındırma sanatında yıllar önce ustalaştın. Her zaman olduğu gibi bu iş sana kolay gelmeli. Ama bugün değil. Çalınmış güç damarlarında yanarken, kalbini hızlandırırken değil. Güç, dizginlerinden boşanacak gibi olurken nefes alıyorsun; yalnızca soluğuna odaklanıyorsun. Yavaşça, çok yavaşça iç huzuruna kavuşuyorsun. Ama çok vakit kaybettin.",
+  "why": "'her şeyi unutup' (forgetting everything) is not in the English: 'concentrating on the breath alone'."
+ },
+ {
+  "idx": 249,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "\"The Standing Stones rumble with strange power! You should go there fast! Whatever you're planning, you are ready!\"",
+  "old": "« Dikili Taşlar tuhaf bir güçle titriyor... Hemen oraya gitmelisin! Planın ne olursa olsun, hazırsın! »",
+  "new": "« Dikili Taşlar tuhaf bir güçle uğulduyor! Hemen oraya gitmelisin! Planın ne olursa olsun, hazırsın! »",
+  "why": "'rumble' is a deep sound; 'titriyor' is only trembling and loses the sound. The English also ends the sentence with '!', not '...'."
+ },
+ {
+  "idx": 295,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Their confidence crumbles as they see it waiting. A huge furry silhouette against the full moon. Despite the freezing cold, you feel heat rush through your body… \"This is it!\" you hear yourself cry. \"Kill the Beast!\"",
+  "old": "Canavar'ı kendilerini beklerken görünce özgüvenleri yerle bir oluyor. Dolunaya karşı dikilen kocaman, kürklü bir karaltı. Dondurucu soğuğa rağmen bedeninde bir sıcaklığın dalgalandığını hissediyorsun… Kendi sesinin « İşte an geldi! » diye bağırdığını duyuyorsun. « Öldürün Canavar'ı! »",
+  "new": "Canavar'ı kendilerini beklerken görünce özgüvenleri yerle bir oluyor. Dolunaya karşı dikilen kocaman, kürklü bir karaltı. Dondurucu soğuğa rağmen bedeninde bir sıcaklığın dalgalandığını hissediyorsun… Kendi sesinin « İşte o an! » diye bağırdığını duyuyorsun. « Öldürün Canavar'ı! »",
+  "why": "'İşte an geldi' is not an idiom; without 'o' it reads as broken. Word it the same as #159 ('This is it')."
+ }
+]
