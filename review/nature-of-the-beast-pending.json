@@ -8,7 +8,8 @@
     "why": "This is the wording before my change."
    }
   ],
-  "doubt": "Current is my fix; the proposal undoes it. “Rumble” is a sound, but the old “titriyor” only trembles, and it turned the “!” into “...”."
+  "doubt": "Current is my fix; the proposal undoes it. “Rumble” is a sound, but the old “titriyor” only trembles, and it turned the “!” into “...”.",
+  "choice": 0
  },
  {
   "idx": 492,
@@ -19,7 +20,8 @@
     "why": "This is the wording before my change."
    }
   ],
-  "doubt": "Current is my fix; the proposal undoes it. Without the comma the old line reads as “against this fox”."
+  "doubt": "Current is my fix; the proposal undoes it. Without the comma the old line reads as “against this fox”.",
+  "choice": "keep"
  },
  {
   "idx": 624,
@@ -30,7 +32,8 @@
     "why": "This is the wording before my change."
    }
   ],
-  "doubt": "Current is my fix; the proposal undoes it. The old “seni serbest bırakmadan” means releasing a captive; the monster only stops chasing."
+  "doubt": "Current is my fix; the proposal undoes it. The old “seni serbest bırakmadan” means releasing a captive; the monster only stops chasing.",
+  "choice": "keep"
  },
  {
   "idx": 630,
@@ -41,7 +44,8 @@
     "why": "This is the wording before my change."
    }
   ],
-  "doubt": "Current is my fix; the proposal undoes it. The old “olabildiğince mesafe” is ungrammatical, and “serbest bırakmak” means releasing a captive."
+  "doubt": "Current is my fix; the proposal undoes it. The old “olabildiğince mesafe” is ungrammatical, and “serbest bırakmak” means releasing a captive.",
+  "choice": "keep"
  },
  {
   "idx": 715,
@@ -52,7 +56,8 @@
     "why": "This is the wording before my change."
    }
   ],
-  "doubt": "Current is my fix; the proposal undoes it. The old “Milisin hazır” can read as “your militiaman is ready”."
+  "doubt": "Current is my fix; the proposal undoes it. The old “Milisin hazır” can read as “your militiaman is ready”.",
+  "choice": "keep"
  },
  {
   "idx": 966,
@@ -63,7 +68,8 @@
     "why": "This is the wording before my change."
    }
   ],
-  "doubt": "Current is my fix; the proposal undoes it. The old “Bu seni ilgilendirmez” means “none of your business”."
+  "doubt": "Current is my fix; the proposal undoes it. The old “Bu seni ilgilendirmez” means “none of your business”.",
+  "choice": "keep"
  },
  {
   "idx": 1003,
@@ -74,7 +80,8 @@
     "why": "This is the wording before my change."
    }
   ],
-  "doubt": "Current is my fix; the proposal undoes it. The old “yardım ederdi … çözersen” mixes two kinds of condition."
+  "doubt": "Current is my fix; the proposal undoes it. The old “yardım ederdi … çözersen” mixes two kinds of condition.",
+  "choice": "keep"
  },
  {
   "idx": 1079,
@@ -85,7 +92,8 @@
     "why": "This is the wording before my change."
    }
   ],
-  "doubt": "Current is my fix; the proposal undoes it. In the old sentence the carrion, not the wolves, is what stops chasing you."
+  "doubt": "Current is my fix; the proposal undoes it. In the old sentence the carrion, not the wolves, is what stops chasing you.",
+  "choice": 0
  },
  {
   "idx": 1141,
@@ -96,7 +104,8 @@
     "why": "This is the wording before my change."
    }
   ],
-  "doubt": "Current is my fix; the proposal undoes it. The old “insan bir ruh” is not how Turkish says “a human soul”."
+  "doubt": "Current is my fix; the proposal undoes it. The old “insan bir ruh” is not how Turkish says “a human soul”.",
+  "choice": "keep"
  },
  {
   "idx": 1144,
@@ -107,7 +116,8 @@
     "why": "This is the wording before my change."
    }
   ],
-  "doubt": "Current is my fix; the proposal undoes it. The old “bir karga leşi gagalıyor” can read as “pecking at a crow's carcass”."
+  "doubt": "Current is my fix; the proposal undoes it. The old “bir karga leşi gagalıyor” can read as “pecking at a crow's carcass”.",
+  "choice": 0
  },
  {
   "idx": 1278,
@@ -118,7 +128,8 @@
     "why": "This is the wording before my change."
    }
   ],
-  "doubt": "Current is my fix; the proposal undoes it. The old “Her şey hazır” says everything is ready; the English says you are ready."
+  "doubt": "Current is my fix; the proposal undoes it. The old “Her şey hazır” says everything is ready; the English says you are ready.",
+  "choice": "keep"
  },
  {
   "idx": 1330,
@@ -129,7 +140,8 @@
     "why": "This is the wording before my change."
    }
   ],
-  "doubt": "Current is my fix; the proposal undoes it. The old wording means “inhumane” (cruel), not “not human-like”."
+  "doubt": "Current is my fix; the proposal undoes it. The old wording means “inhumane” (cruel), not “not human-like”.",
+  "choice": "keep"
  },
  {
   "idx": 1594,
@@ -140,6 +152,7 @@
     "why": "This is the wording before my change."
    }
   ],
-  "doubt": "Current is my fix; the proposal undoes it. In the old order “yaptığı dallardan” reads as “from the branches they made”."
+  "doubt": "Current is my fix; the proposal undoes it. In the old order “yaptığı dallardan” reads as “from the branches they made”.",
+  "choice": "keep"
  }
 ]
