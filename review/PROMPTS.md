@@ -8,7 +8,26 @@ Rules: TRANSLATOR.md → Translation rules. Names and terms: GLOSSARY.md. The pr
 - **Screens file:** `python3 -I tool.py screens <target> <scratch>/<target>-screens.txt`, rebuilt before each round: every text as the player sees it (⟦…⟧ inserted, ⟦if: …⟧ conditional). Give agents the full path.
 - **File:** `review/<target>-r<round>-<kind>-<first batch>[-a|-b].json` (`-a`/`-b` only if two independent reviewers are asked for), a list of `{idx, label, category, en, old, new, why}`. `label` is `mistake`, `polish` or `question` (CLAUDE.md → Review rounds). `old` equals the whole current `out/` text exactly (raw, with `[[…]]` tags), never one sentence of it; `new` is the whole corrected text and keeps every tag (for a `question`, `new` is your pick). `category`: meaning | added | dropped | who | number | grammar | phrase | word | comma | order | consistency.
 - **Saving:** the reviewer writes the file after the first batch and again after each further one, and ends by saying which batches it finished. Commit the file before judging it.
-- **Every reviewer** reads TRANSLATOR.md → Translation rules and GLOSSARY.md first, judges who/whose (part B: when to add `sen`/`senin`/`o`/`onun` and when to leave them out) on the full screen, reports polish only in rounds 1–2 and only if it clears **The bar for changing existing text** (loop rounds and full reviews: `mistake` and `question` only, no polish), and skips lines in `review/<target>-rejected.txt` and `review/<target>-pending.json`. A wording that is merely not your own is not a finding. When unsure whether something is a mistake, report it; the judge decides.
+- **Every reviewer** reads TRANSLATOR.md → Translation rules and GLOSSARY.md first, judges who/whose (part B: when to add `sen`/`senin`/`o`/`onun` and when to leave them out) on the full screen, reports polish only in rounds 1–2 and only if it clears **The bar for changing existing text** (loop rounds and full reviews: `mistake` and `question` only, no polish), and skips lines in `review/<target>-rejected.txt` and `review/<target>-pending.json`. A wording that is merely not your own is not a finding. A `mistake` must pass **What counts as a mistake** (below).
+
+## What counts as a mistake
+For every reviewer and the judge; it decides over the checklists in the prompts below. A line has a `mistake` only if a Turkish player reading it once would **get something wrong** (what happens, who does it, whose it is) or **notice broken Turkish**. `why` must say which. If unsure, leave it out.
+
+Not mistakes (the user's verdicts):
+
+| Not a mistake | Example |
+|---|---|
+| A shade of meaning, or a more exact word | « titriyor » for *rumble* |
+| A grammatical point nobody would trip on | « leşler kurtların dikkatini çekiyor ve peşini bırakıyorlar » |
+| A second reading that the scene rules out | « bir karga leşi gagalıyor » |
+| A small word missing or added | *Oh*; « en saf » for *pure* |
+| A smoother or more idiomatic phrase | « İşte an geldi » → « İşte o an » |
+
+Mistakes (also the user's verdicts):
+- « canavar seni serbest bırakmadan » where the monster only stops chasing
+- « Bu seni ilgilendirmez » (= none of your business) for *This does not concern you*
+- « olabildiğince mesafe koymak » (ungrammatical)
+- « Her şey hazır » for *You are ready*
 
 ## 0. Scan (one agent, before translating)
 > Read GLOSSARY.md, TRANSLATOR.md and all of `targets/<target>/in/`. Do not translate. (1) Settle in GLOSSARY.md, under a heading for <title>, the Turkish for every recurring person, place, item and term, keyed by the English; reuse existing entries and the translated item names in `targets/items*/out/`; note who is who where two could be confused, and add each settled name to **Checked terms**. (2) Write `review/<target>-questions.md` with only the name questions: a name, title or place with more than one good Turkish form, who someone is, how they address the player. Each with the English sentence, 2–3 options and your pick. No questions from `ending.*` texts, and no question may give away an ending. Edit only GLOSSARY.md and that file. Report only the counts.
