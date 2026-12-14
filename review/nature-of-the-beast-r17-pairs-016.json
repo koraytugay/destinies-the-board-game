@@ -1,0 +1,200 @@
+[
+ {
+  "idx": 1079,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "You are in luck. The carrion still strewn around the crashed cart attracts their interest, and they abandon their pursuit.\n\n[[s:gain.dexterity.1]]",
+  "old": "Şansın yaver gidiyor. Devrilmiş arabanın çevresine saçılmış leşler kurtların dikkatini çekiyor ve peşini bırakıyorlar.\n\n[[s:gain.dexterity.1]]",
+  "new": "Şansın yaver gidiyor. Devrilmiş arabanın çevresine saçılmış leşler dikkatlerini çekince kurtlar peşini bırakıyor.\n\n[[s:gain.dexterity.1]]",
+  "why": "The subject of 'peşini bırakıyorlar' is grammatically 'leşler' (the carrion): the wolves are never made the subject."
+ },
+ {
+  "idx": 1081,
+  "label": "mistake",
+  "category": "dropped",
+  "en": "Choose your difficulty level.\n",
+  "old": "Zorluk seviyeni seç:",
+  "new": "Zorluk seviyeni seç.\n",
+  "why": "The English ends with a line break, which was dropped, and has no colon; the other targets use 'Zorluk seviyeni seç.'."
+ },
+ {
+  "idx": 1088,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "His words are meaningless, and the scene is eerily wrong. You find your mind foggy and uncertain as you try to think about what you see. The Plowman laughs.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "old": "Söyledikleri anlamsız, bütün sahne de tuhaf biçimde yanlış. Gördüklerini anlamaya çalıştıkça zihnin daha da bulanıyor. Sabancı gülüyor.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "new": "Söyledikleri anlamsız, bütün bu manzarada da tekinsiz bir terslik var. Gördüklerini anlamaya çalıştıkça zihnin daha da bulanıyor. Sabancı gülüyor.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "why": "'sahne tuhaf biçimde yanlış' is a calque of 'the scene is eerily wrong'; it reads as an incorrect (stage) scene."
+ },
+ {
+  "idx": 1092,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Then he laughs again and shows you… By God, what is that thing? A cruel amalgamation of flesh, stitched together, oozing corruption… He notices your look and waves the terrible thing at you. \"This? I noticed it at the Stones when I came here. It was too delightful to leave there. Do you want it? Planning any rituals?\"",
+  "old": "Sabancı yine gülüyor, sonra sana gösteriyor… Tanrım, o da ne? Birbirine dikilmiş etlerden oluşan, çürümüşlük sızdıran korkunç bir yığın… Senin bakışını fark edip o iğrenç şeyi sana doğru sallıyor. « Bu mu? Buraya gelirken Taşlar'da gözüme ilişti. Orada bırakamayacağım kadar sevimliydi. İster misin? Bir ritüel yapmayı düşünüyor musun yoksa? »",
+  "new": "Sabancı yine gülüyor, sonra sana gösteriyor… Tanrım, o da ne? Birbirine dikilmiş etlerden oluşan, çürük sular sızdıran korkunç bir yığın… Senin bakışını fark edip o iğrenç şeyi sana doğru sallıyor. « Bu mu? Buraya gelirken Taşlar'da gözüme ilişti. Orada bırakamayacağım kadar sevimliydi. İster misin? Bir ritüel yapmayı düşünüyor musun yoksa? »",
+  "why": "'çürümüşlük sızdırmak' is a calque of 'oozing corruption'; the abstract state of rot cannot ooze."
+ },
+ {
+  "idx": 1106,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Instead, you feel the Circle's spirits feeding upon your very essence, hungry for gifts.\nIt comes with pain, for when there's nothing else to be given, pain is often the price.",
+  "old": "Bunun yerine Çember'in sunuya aç ruhlarının doğrudan senin özünden beslendiğini hissediyorsun.\nBu da acıyla oluyor; çünkü verilecek başka bir şey kalmadığında bedel çoğu zaman acıdır.",
+  "new": "Bunun yerine Çember'in sunuya aç ruhlarının doğrudan senin özünden beslendiğini hissediyorsun.\nBu da canını yakıyor; çünkü verilecek başka bir şey kalmadığında bedel çoğu zaman acıdır.",
+  "why": "'acıyla oluyor' is built like 'it comes with pain' and reads oddly."
+ },
+ {
+  "idx": 1110,
+  "label": "mistake",
+  "category": "dropped",
+  "en": "And finally, all goes quiet. This is a ritual of peace. All is as it should be.",
+  "old": "Ve sonunda her şey sessizliğe gömülüyor. Bu bir barış ritüeli. Olması gerektiği gibi.",
+  "new": "Ve sonunda her şey sessizliğe gömülüyor. Bu bir barış ritüeli. Her şey olması gerektiği gibi.",
+  "why": "'All' dropped: after 'Bu bir barış ritüeli.' the bare phrase reads as a comment on the ritual ('as it should be'), not 'All is as it should be'."
+ },
+ {
+  "idx": 1141,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "The bonds of the curse weaken. Somewhere, a human soul fights for control.",
+  "old": "Lanetin bağları gevşiyor. Bir yerlerde insan bir ruh, kontrolü yeniden ele geçirmek için çırpınıyor.",
+  "new": "Lanetin bağları gevşiyor. Bir yerlerde bir insan ruhu, kontrolü yeniden ele geçirmek için çırpınıyor.",
+  "why": "'insan bir ruh' is a calque of 'a human soul'; Turkish says 'bir insan ruhu'."
+ },
+ {
+  "idx": 1143,
+  "label": "mistake",
+  "category": "added",
+  "en": "You don't recognize them, but looking at them feels unsettling.",
+  "old": "Onları tanımıyorsun, ama yalnızca bakmak bile içini huzursuz ediyor.",
+  "new": "Onları tanımıyorsun, ama onlara bakmak içini huzursuz ediyor.",
+  "why": "'yalnızca ... bile' (just even looking) is not in the English."
+ },
+ {
+  "idx": 1144,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "A crow, seemingly unafraid of you, is pecking at the gory remains, occasionally pausing to watch you with strangely clever eyes.",
+  "old": "Senden hiç korkmuyormuş gibi görünen bir karga leşi gagalıyor; arada bir durup tuhaf biçimde zeki gözlerle seni süzüyor.",
+  "new": "Senden korkmuyor gibi görünen bir karga, kanlı kalıntıları gagalıyor; arada bir durup tuhaf biçimde zeki gözlerle seni süzüyor.",
+  "why": "'bir karga leşi gagalıyor' reads as 'pecking at a crow's carcass'. 'hiç' and the dropped 'gory' are fixed too."
+ },
+ {
+  "idx": 1158,
+  "label": "mistake",
+  "category": "dropped",
+  "en": "Discard any Adversity Cards currently in play. \nDraw two new Adversity Cards.",
+  "old": "Oyunda olan bütün Felaket kartlarını at.\nYerlerine iki yeni kart çek.",
+  "new": "Oyunda olan bütün Felaket kartlarını at.\nYerlerine iki yeni Felaket kartı çek.",
+  "why": "'Adversity' dropped in a rule text; the card type to draw should be named."
+ },
+ {
+  "idx": 1160,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "The path inside is open. The house is dark and quiet.",
+  "old": "Yol açıldı. Ev karanlık ve sessiz.",
+  "new": "İçeri giden yol açık. Ev karanlık ve sessiz.",
+  "why": "'The path inside is open': 'inside' dropped, 'Yol açıldı' reads as a road being opened."
+ },
+ {
+  "idx": 1167,
+  "label": "mistake",
+  "category": "word",
+  "en": "People rejoiced as their hero, bloodied but triumphant, stood over the fallen Beast. Finally, he gained the admiration he craved! As the bravest of the villagers marveled at the monster's carcass, gasps of disbelief resounded! The Beast's form, no longer held by the curse that shaped it, shifted and transformed, revealing the maimed but recognizable face of the Mayor himself! No one knew what curse befell him, but they were sure of two things: his wife, the Sorceress, was to blame, and surely, the Noble was a hero, worthy of presiding over the land.\nShe was soon found, hiding in the Dark Woods, and exiled in shame. He reigned for long years, a just and brave man, beloved by his subjects.",
+  "old": "Kahramanları kanlar içinde ama zafer kazanmış bir hâlde devrilmiş Canavar'ın başında dururken halk coşkuyla bayram etti. Asil nihayet o çok özlediği hayranlığı kazanmıştı! Kasabalıların en yiğitleri canavarın leşine hayretle bakarken bir anda şaşkın çığlıklar yükseldi! Canavar'a biçim veren lanet çözülünce bedeni kıpırdayıp dönüştü ve parçalanmış ama yine de tanınabilir bir yüz ortaya çıktı: Belediye Başkanı'nın ta kendisi! Lanetin aslını kimse tam olarak bilmiyordu, ama iki şeyden emindiler: suçlu, karısı Büyücü Kadın'dı; ve Asil, kuşkusuz bu toprakları yönetmeye layık bir kahramandı.\nKadın çok geçmeden Karanlık Orman'da saklanırken bulundu ve rezil edilerek sürgüne gönderildi. Asil ise uzun yıllar boyunca, adaletine ve yiğitliğine hayran halkının sevgisi içinde hüküm sürdü.",
+  "new": "Kahramanları kanlar içinde ama zafer kazanmış bir hâlde devrilmiş Canavar'ın başında dururken halk coşkuyla bayram etti. Asil nihayet o çok arzuladığı hayranlığı kazanmıştı! Kasabalıların en yiğitleri canavarın leşine hayretle bakarken bir anda şaşkın çığlıklar yükseldi! Canavar'a biçim veren lanet çözülünce bedeni kıpırdayıp dönüştü ve parçalanmış ama yine de tanınabilir bir yüz ortaya çıktı: Belediye Başkanı'nın ta kendisi! Lanetin aslını kimse tam olarak bilmiyordu, ama iki şeyden emindiler: suçlu, karısı Büyücü Kadın'dı; ve Asil, kuşkusuz bu toprakları yönetmeye layık bir kahramandı.\nKadın çok geçmeden Karanlık Orman'da saklanırken bulundu ve rezil edilerek sürgüne gönderildi. Asil ise uzun yıllar boyunca, adaletine ve yiğitliğine hayran halkının sevgisi içinde hüküm sürdü.",
+  "why": "'özlemek' means missing something one had before; 'craved' is wanting it."
+ },
+ {
+  "idx": 1179,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "You approach the Mausoleum, noticing old but still visible footprints in the snow. Someone must have been here recently. Time has not been kind to the structure, leaving the stones crumbling and the entrance wide open. The interior was robbed and desecrated long ago; the cover of the sarcophagus is broken and cast aside. But a few forgotten coins glitter among the bones. Yet, you have a strange feeling there must be more to this place.",
+  "old": "Türbe'ye yaklaşırken karda eski ama hâlâ seçilebilen ayak izleri görüyorsun. Buraya yakın zamanda biri gelmiş olmalı. Zaman yapıya hiç acımamış: taşları ufalanıyor, girişi ardına kadar açık. İçerisi çok uzun zaman önce yağmalanmış, kutsallığı çiğnenmiş; lahdin kapağı kırılmış, bir kenara itilmiş. Ama kemiklerin arasında unutulmuş birkaç sikke parıldıyor. Yine de bu yerin başka sırlar da sakladığına dair tuhaf bir his duyuyorsun.",
+  "new": "Türbe'ye yaklaşırken karda eski ama hâlâ seçilebilen ayak izleri görüyorsun. Buraya yakın zamanda biri gelmiş olmalı. Zaman yapıya hiç acımamış: taşları ufalanıyor, girişi ardına kadar açık. İçerisi çok uzun zaman önce yağmalanmış, kutsallığı çiğnenmiş; lahdin kapağı kırılmış, bir kenara itilmiş. Ama kemiklerin arasında unutulmuş birkaç sikke parıldıyor. Yine de bu yerin başka sırlar da sakladığına dair tuhaf bir hisse kapılıyorsun.",
+  "why": "'bir his duymak' is an unidiomatic collocation; Turkish says 'bir hisse kapılmak'."
+ },
+ {
+  "idx": 1192,
+  "label": "mistake",
+  "category": "dropped",
+  "en": "\"You've done well, friend,\" you hear, as the one called the Sorceress emerges from the darkness. Hiding in the Woods for so many days has left its mark on her, but she's unharmed, and a proud smile adorns her face. \"You succeeded where I failed, and soon I will finally live free from that man's cruelty!\"\nYou smile as well. It's almost done now.",
+  "old": "« İyi iş çıkardın, dostum, » diye bir ses duyuyorsun; Büyücü Kadın diye bilinen kadın karanlığın içinden çıkıyor. Ormanda saklanarak geçen günler onda iz bırakmış, ama sağ salim; yüzünde gururla parlayan bir gülümseme var. « Benim başaramadığımı sen başardın; yakında o adamın zulmünden kurtulup nihayet özgürce yaşayacağım! »\nSen de gülümsüyorsun. Neredeyse bitti.",
+  "new": "« İyi iş çıkardın, dostum, » diye bir ses duyuyorsun; Büyücü Kadın diye bilinen kadın karanlığın içinden çıkıyor. Ormanda saklanarak geçen onca gün onda iz bırakmış, ama sağ salim; yüzünde gururla parlayan bir gülümseme var. « Benim başaramadığımı sen başardın; yakında o adamın zulmünden kurtulup nihayet özgürce yaşayacağım! »\nSen de gülümsüyorsun. Neredeyse bitti.",
+  "why": "'so many days' dropped."
+ },
+ {
+  "idx": 1239,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "The Beast was no more. The townsfolk never learned its final fate, for the Huntsman was discreet and never spoke a word about those strange events. Some suspected his role in ridding the town of the monster, for how else would he deserve the praise he received from the Mayor's wife, miraculously returned?\nThe Mayor himself was never seen again, but he was soon forgotten. One more victim of the Beast. His widow governed in his stead and proved herself effective and just. Under the Huntsman's watchful eye, men's distrust for her faded, despite the rumors of the sorceries she practiced.",
+  "old": "Canavar artık yoktu. Kasabalılar onun sonunu hiçbir zaman öğrenemedi; çünkü Avcı ağzı sıkı bir adamdı ve o tuhaf olaylar hakkında tek kelime etmedi. Bazıları canavardan kurtulmalarında onun da parmağı olduğundan şüpheleniyordu; yoksa Belediye Başkanı'nın mucize eseri geri dönen karısı onu neden böyle göklere çıkarırdı?\nBelediye Başkanı'na gelince, bir daha hiç görülmedi ve çok geçmeden unutuldu. Canavar'ın kurbanlarından biri daha. Onun yerine kasabayı dul karısı yönetti ve hem becerikli hem adil olduğunu kanıtladı. Avcı'nın tetikte bakışları altında, kadının büyücülükle uğraştığına dair söylentilere rağmen insanların ona duyduğu güvensizlik yavaş yavaş silindi.",
+  "new": "Canavar artık yoktu. Kasabalılar onun sonunu hiçbir zaman öğrenemedi; çünkü Avcı ağzı sıkı bir adamdı ve o tuhaf olaylar hakkında tek kelime etmedi. Bazıları canavardan kurtulmalarında onun da parmağı olduğundan şüpheleniyordu; yoksa Belediye Başkanı'nın mucize eseri geri dönen karısı onu neden böyle göklere çıkarırdı?\nBelediye Başkanı'na gelince, bir daha hiç görülmedi ve çok geçmeden unutuldu. Canavar'ın kurbanlarından biri daha. Onun yerine kasabayı dul karısı yönetti ve hem becerikli hem adil olduğunu kanıtladı. Avcı'nın dikkatli gözetimi altında, kadının büyücülükle uğraştığına dair söylentilere rağmen insanların ona duyduğu güvensizlik yavaş yavaş silindi.",
+  "why": "'tetikte bakışlar' is an odd collocation for 'watchful eye' ('tetikte' is a person on alert)."
+ },
+ {
+  "idx": 1249,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "It comes, bounding through the snow on all fours. This is it. You grasp your weapon tighter as you march to meet it at last… and end this once and for all. [[cs:finale.H.silver.4.desc.mob]]",
+  "old": "Canavar geliyor; dört ayak üstünde karı yararak sıçraya sıçraya geliyor. İşte an geldi. Silahını daha sıkı kavrayıp bu işi sonsuza dek bitirmek için ona doğru yürüyorsun. [[cs:finale.H.silver.4.desc.mob]]",
+  "new": "Canavar geliyor; dört ayak üstünde karı yararak sıçraya sıçraya geliyor. İşte o an geldi. Silahını daha sıkı kavrayıp bu işi sonsuza dek bitirmek için ona doğru yürüyorsun. [[cs:finale.H.silver.4.desc.mob]]",
+  "why": "'İşte an geldi' is unnatural; needs 'o an'."
+ },
+ {
+  "idx": 1250,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "They're not the hardened warriors you'd like to have by your side in a moment like this. Yes, they volunteered to follow, but now some are hesitating. Some whisper of the death that awaits you all. You must do something to encourage them!",
+  "old": "Böyle bir anda yanında olmasını isteyeceğin savaşta pişmiş savaşçılar değil bunlar. Seni izlemeye razı oldular, evet, ama şimdi bazıları tereddüt ediyor. Bazıları hepinizi ölümün beklediğini fısıldıyor. Onları yüreklendirmek için bir şeyler yapmalısın!",
+  "new": "Böyle bir anda yanında olmasını isteyeceğin savaşta pişmiş savaşçılar değil bunlar. Seni izlemeye gönüllü oldular, evet, ama şimdi bazıları tereddüt ediyor. Bazıları hepinizi ölümün beklediğini fısıldıyor. Onları yüreklendirmek için bir şeyler yapmalısın!",
+  "why": "'volunteered' is not 'razı oldular' (agreed, consented reluctantly)."
+ },
+ {
+  "idx": 1260,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "A monstrous form, reflecting a monstrous mind. Time for the curse to finish its work. Time for the final transformation. What will be the focus of your spell?",
+  "old": "Canavarca bir zihnin yansıması olan canavarca bir biçim. Lanetin işini bitirme vakti. Son dönüşümün vakti geldi. Büyün neye odaklanacak?",
+  "new": "Canavarca bir zihnin yansıması olan canavarca bir biçim. Lanetin işini tamamlama vakti. Son dönüşümün vakti geldi. Büyün neye odaklanacak?",
+  "why": "'bir şeyin işini bitirmek' means to finish it off, so it reads 'time to finish off the curse'."
+ },
+ {
+  "idx": 1270,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "It's peaceful, now. The air feels warmer than harsh winter should permit. The townsfolk, now at ease, await what comes next. Time for the third to step forward, you realize, as the dead gods whisper to you. [[cs:finale.W.recruit.5.who]]",
+  "old": "Artık her yer huzurlu. Hava, sert kışın izin vermesi gerekenden daha ılık. Artık rahatlamış kasabalılar sırada ne olacağını bekliyor. Ölü tanrılar kulağına fısıldarken, öne çıkma sırasının üçüncüye geldiğini anlıyorsun. [[cs:finale.W.recruit.5.who]]",
+  "new": "Artık her yer huzurlu. Hava, sert bir kışta olması gerekenden daha ılık. Artık rahatlamış kasabalılar sırada ne olacağını bekliyor. Ölü tanrılar kulağına fısıldarken, öne çıkma sırasının üçüncüye geldiğini anlıyorsun. [[cs:finale.W.recruit.5.who]]",
+  "why": "'kışın izin vermesi gereken' is a calque of 'than harsh winter should permit'."
+ },
+ {
+  "idx": 1276,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Spasms run through your body as the arcane imbalance threatens to tear you apart… But, you notice through the pain, there's a link between the two forces. They demand to be guided. Let them find their way to the cursed Beast.",
+  "old": "Büyünün dengesizliği seni paramparça edecek gibi olurken bedenini kasılmalar sarıyor… Ama acının içinden, iki güç arasında bir bağ olduğunu fark ediyorsun. Yönlendirilmeyi istiyorlar. Bırak, lanetli Canavar'a giden yolu bulsunlar.",
+  "new": "Büyünün dengesizliği seni paramparça edecek gibi olurken bedenini kasılmalar sarıyor… Ama bütün bu acının arasında, iki güç arasında bir bağ olduğunu fark ediyorsun. Yönlendirilmeyi istiyorlar. Bırak, lanetli Canavar'a giden yolu bulsunlar.",
+  "why": "'acının içinden fark etmek' is a calque of 'notice through the pain'."
+ },
+ {
+  "idx": 1278,
+  "label": "mistake",
+  "category": "who",
+  "en": "The ritual has reached its finale. The power is harnessed under your control. You are ready. Time to remind the cursed man who he really is.\nWill you be subtle, risking that he won't hear, or reckless, risking losing control over the magic you possess?",
+  "old": "Ritüel doruğuna ulaştı. Gücün dizginleri artık senin elinde. Her şey hazır. Lanetli adama gerçekte kim olduğunu hatırlatma vakti.\nİncelikle mi davranacaksın, duymaması pahasına; yoksa pervasızca mı, elindeki büyünün kontrolünü yitirme pahasına?",
+  "new": "Ritüel doruğuna ulaştı. Gücün dizginleri artık senin elinde. Hazırsın. Lanetli adama gerçekte kim olduğunu hatırlatma vakti.\nİncelikle mi davranacaksın, duymaması pahasına; yoksa pervasızca mı, elindeki büyünün kontrolünü yitirme pahasına?",
+  "why": "'You are ready' became 'everything is ready'."
+ },
+ {
+  "idx": 1330,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "The Plowman shrieks, a piercing inhuman sound, and runs, moving in strange inhuman leaps, quickly disappearing from sight. Where he was, a few rats remain, but they, too, scatter. The grisly trophy he was holding lies in the snow. You shudder as you touch it.",
+  "old": "Sabancı tiz, insanlıkla hiç ilgisi olmayan bir çığlık atıyor, sonra yine hiçbir insani yanı olmayan tuhaf sıçrayışlarla koşmaya başlıyor ve kısa sürede gözden kayboluyor. Durduğu yerde yalnızca birkaç fare kalıyor; onlar da dört bir yana dağılıyor. Elinde tuttuğu o tüyler ürpertici ganimet karın üstüne düşmüş. Ona dokunurken ürperiyorsun.",
+  "new": "Sabancı tiz, insana ait olmayan bir çığlık atıyor, sonra insana hiç benzemeyen tuhaf sıçrayışlarla koşmaya başlıyor ve kısa sürede gözden kayboluyor. Durduğu yerde yalnızca birkaç fare kalıyor; onlar da dört bir yana dağılıyor. Elinde tuttuğu o tüyler ürpertici ganimet karın üstüne düşmüş. Ona dokunurken ürperiyorsun.",
+  "why": "'insanlıkla ilgisi olmayan' and 'insani yanı olmayan' mean inhumane/cruel, not inhuman in sound or movement. #1070 words the leaps 'insana hiç benzemeyen sıçrayışlarla'."
+ }
+]
