@@ -1,0 +1,13 @@
+[
+ {
+  "idx": 653,
+  "old": "Selam dur!",
+  "proposals": [
+   {
+    "new": "Silahına davran!",
+    "why": "'Selam dur!' is only the drill command to salute. The button shares its dialog number with 'Fight him!', and the other numbered pairs are item-or-strength choices ('With a weapon.' / 'With your might.'), so it likely means 'show your weapon'; a player would then read 'salute' instead. The dialog's own screen is not visible, so this is inferred."
+   }
+  ],
+  "doubt": "The other button in this choice is « Onunla dövüş! » (Fight him!), so this one probably means using your weapon; « Selam dur! » tells the player to salute. The exact screen could not be found, so this is a guess from the button pair."
+ }
+]
