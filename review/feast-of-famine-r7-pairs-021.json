@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1821,
+  "label": "mistake",
+  "category": "who",
+  "en": "Some, led by the one known as the Soldier, left immediately after the bridge was rebuilt, to seek their fortunes elsewhere. Or rather, some followed the disillusioned man who had lost all will to lead, yet had no conviction left to make them leave him. No one knows their final fates.",
+  "old": "Asker diye bilinen adamın önderliğindeki bazıları, köprü yeniden yapılır yapılmaz şanslarını başka yerlerde denemek için hemen ayrıldı. Daha doğrusu bazıları, önderlik etme isteğini tümüyle yitirmiş, hayal kırıklığına uğramış adamın peşinden gitti; ama onu bırakıp gidecek kadar kararlılıkları da kalmamıştı. Sonlarının ne olduğunu kimse bilmiyor.",
+  "new": "Asker diye bilinen adamın önderliğindeki bazıları, köprü yeniden yapılır yapılmaz şanslarını başka yerlerde denemek için hemen ayrıldı. Daha doğrusu bazıları, önderlik etme isteğini tümüyle yitirmiş, ama onları yanından gönderecek kadar kararlılığı da kalmamış, hayal kırıklığına uğramış adamın peşinden gitti. Sonlarının ne olduğunu kimse bilmiyor.",
+  "why": "Who lacks the conviction is flipped: in English the man, who no longer wants to lead, also lacks the conviction to make the followers leave; the Turkish says the followers lacked the resolve to leave him."
+ }
+]
