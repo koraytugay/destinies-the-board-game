@@ -23,3 +23,7 @@
 #1470: herkese parlak bir örnek olayım, same idiom as #1747
 #1051: arıyordu in speech naturally implies he still is looking
 #937: 'yeri soymak' kept; the scene settles that it is the place just robbed, nobody reads it as the floor
+#139: current line kept (user)
+#911: current line kept (user)
+#1710: current line kept (user)
+#1821: current line kept (user)
