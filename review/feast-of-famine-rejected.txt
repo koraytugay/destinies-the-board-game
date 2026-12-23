@@ -22,3 +22,4 @@
 #1747: herkese örnek olsun is the natural idiom for "may he serve as an example"
 #1470: herkese parlak bir örnek olayım, same idiom as #1747
 #1051: arıyordu in speech naturally implies he still is looking
+#937: 'yeri soymak' kept; the scene settles that it is the place just robbed, nobody reads it as the floor
