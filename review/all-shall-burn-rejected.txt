@@ -33,3 +33,4 @@
 #976: ruhlarını imzalayıp ona devrediyor kept (user)
 #1705: "Masumiyetin ve saflığın … özlemini çekiyor" kept; a normal genitive, the current line is defensible
 #982: 'kadını sarıyor' kept for 'surround'; the same sentence says they dare not touch her, so nobody is misled
+#653: current line kept (user)
