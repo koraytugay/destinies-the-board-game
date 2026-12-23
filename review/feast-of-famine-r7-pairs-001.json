@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 911,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "You need a Ritual artifact to destroy here.",
+  "old": "Burayı yok etmek için bir Ritüel eşyasına ihtiyacın var.",
+  "new": "Burada yok etmek için bir Ritüel eşyasına ihtiyacın var.",
+  "why": "Gets what happens wrong: the Turkish says you need a Ritual artifact to destroy this place itself; the English says you need one to destroy at this spot."
+ },
+ {
+  "idx": 937,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Despite robbing the place in darkness, you still found a respectable number of coins, too.\n\n[[s:gain.coin.3]]",
+  "old": "Yeri karanlıkta soymuş olsan da, epey para da bulmuşsun.\n\n[[s:gain.coin.3]]",
+  "new": "Konağı karanlıkta soymuş olsan da, epey para da bulmuşsun.\n\n[[s:gain.coin.3]]",
+  "why": "Broken Turkish: 'yeri soymak' reads first as peeling/stripping the floor (yer = ground); the player stumbles. The place robbed is the mansion."
+ }
+]
