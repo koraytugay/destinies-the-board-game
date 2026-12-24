@@ -116,7 +116,6 @@ One line per English word that always has the same Turkish: `` - `english` → `
 - `Pilgrim` → `Hacı`
 - `Fishermen` → `Balıkçı`
 - `Woodcutters` → `Oduncu`
-- `Townsmen` → `Şehir Halk`
 - `Sacred Spring` → `Kutsal Kaynak|Kutsal Kaynağ`
 
 ## Rule text ([tech]…[/tech])
