@@ -35,7 +35,7 @@ The Wise is `Bilge`, so this needs another word.
 - A: `Bilgin` (pick)
 - B: `Arif`
 - C: `Âlim`
-Answer:
+Answer: B (user): Arif
 
 ## 6. Joan of Arc (the name on the map, 1 line; `Joan` everywhere else, as in All Shall Burn)
 - A: `Joan of Arc` (pick)
