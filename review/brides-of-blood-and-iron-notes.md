@@ -31,3 +31,6 @@
 #1863: "the church" as the institution = `Kilise`.
 #984: "deaf years" read as *deaf ears*.
 #1353: "might have made some exceptions" taken as: he may have let some people through before, not a hypothetical.
+#613: the quote ends with a comma, since `diyor X ağırbaşlı bir sesle.` (#795, #589, #1500, #886, #1912) always follows it.
+#1167: "the powers that be" taken as the higher powers you pray to = `yüce güçler`.
+#1395: "the symbol of faith" = `inancın simgesi`; the English doesn't say which item.
