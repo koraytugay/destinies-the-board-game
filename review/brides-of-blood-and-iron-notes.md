@@ -43,3 +43,6 @@
 #293: the unnamed "he" (Bishop, Deacon, Inquisitor or an unknown priest) left without a name, since `Bu, X.` comes before it.
 #1313: "So does the Trader" taken as joining the words or the symbol that burn (#860, #289) = `Tüccar da yanıyor`.
 #1584: "slip past them" worded as `aradan sıyrılıp`, past both the knights and the beast.
+#1469: "carry it" taken as Joan's banner; left as `Onu`.
+#1534: "the other one" = one of the two other women = `öteki` (#1536 *the others* = `ötekiler`).
+#1438: "versed in the arcane" = `gizli ilimlerden anlayan`.
