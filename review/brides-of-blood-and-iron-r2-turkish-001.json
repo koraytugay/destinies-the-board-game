@@ -1,0 +1,65 @@
+[
+ {
+  "idx": 1778,
+  "label": "polish",
+  "category": "phrase",
+  "en": "The holy power stored within is insufficient. \"We've tried with holy water, rosaries, and such,\" says the Village Elder. \"What is needed is something much less… common.\"",
+  "old": "İçinde saklı kutsal güç yetersiz. « Kutsal suyu, tespihleri, bu tür şeyleri denedik, » diyor Köyün Yaşlısı. « Gereken, çok daha az… sıradan bir şey. »",
+  "new": "Eşyada saklı kutsal güç yetersiz. « Kutsal suyu, tespihleri, bu tür şeyleri denedik, » diyor Köyün Yaşlısı. « Gereken, çok daha az… sıradan bir şey. »",
+  "why": "Öncülsüz « İçinde » ilk okuyuşta « senin içinde » gibi anlaşılabiliyor; kastedilen eşyanın içindeki güç."
+ },
+ {
+  "idx": 1710,
+  "label": "polish",
+  "category": "phrase",
+  "en": "\"I can't imagine a better choice by Joan. Or by God, if he's the one really deciding here. And if what you say is true… well, I couldn't hope for a better last adventure than the one you promise me.\"\n\n[[s:progress.feedback.knight]]",
+  "old": "« Joan'un bundan daha iyi bir seçim yapabileceğini düşünemiyorum. Ya da Tanrı'nın, burada asıl karar veren oysa. Eğer söylediklerin doğruysa… son maceram için bana vadettiğinden daha iyisini umamazdım. »\n\n[[s:progress.feedback.knight]]",
+  "new": "« Joan'un bundan daha iyi bir seçim yapabileceğini düşünemiyorum. Ya da Tanrı'nın, tabii burada asıl kararı O veriyorsa. Eğer söylediklerin doğruysa… son maceram için bana vadettiğinden daha iyisini umamazdım. »\n\n[[s:progress.feedback.knight]]",
+  "why": "« veren oysa », « oysa » (halbuki) sözcüğü gibi okunup okuru duraksatıyor."
+ },
+ {
+  "idx": 1789,
+  "label": "polish",
+  "category": "order",
+  "en": "\"We're nobody, just like you were, and still, you helped our suffering friend,\" they say, declaring their eternal gratitude. You feel their time of fighting is over, and when the time comes, they'll be there to help you.\n\n[[s:progress.feedback.common]]",
+  "old": "« Biz de bir zamanlar senin olduğun gibi önemsiz insanlarız; yine de acı çeken arkadaşımıza yardım ettin, » diyorlar ve sana sonsuz minnettarlıklarını bildiriyorlar. Onlar için savaş devrinin kapandığını ve zamanı geldiğinde sana yardım etmek için orada olacaklarını hissediyorsun.\n\n[[s:progress.feedback.common]]",
+  "new": "« Biz de senin bir zamanlar olduğun gibi önemsiz insanlarız; yine de acı çeken arkadaşımıza yardım ettin, » diyorlar ve sana sonsuz minnettarlıklarını bildiriyorlar. Onlar için savaş devrinin kapandığını ve zamanı geldiğinde sana yardım etmek için orada olacaklarını hissediyorsun.\n\n[[s:progress.feedback.common]]",
+  "why": "« Biz de bir zamanlar … insanlarız » zaman uyuşmazlığı gibi okunuyor; « bir zamanlar » oyuncuya ait."
+ },
+ {
+  "idx": 1811,
+  "label": "mistake",
+  "category": "comma",
+  "en": "\"Be wary of the cruel man!\" whispers the Peasant as you hand back his property. \"He's angry since the Maid refused to let him carry her banner. His greed knows no bounds, and he desires a holy relic to call his own!\"\n\n[[s:gain.exp.1]]",
+  "old": "« O zalim adama dikkat et! » diye fısıldıyor Köylü, sen eşyasını ona geri verirken. « Savaş Kadını sancağını taşımasına izin vermediğinden beri öfkeli. Açgözlülüğünün sınırı yok; kendine ait bir kutsal emaneti olsun istiyor! »\n\n[[s:gain.exp.1]]",
+  "new": "« O zalim adama dikkat et! » diye fısıldıyor Köylü, sen eşyasını ona geri verirken. « Savaş Kadını, sancağını taşımasına izin vermediğinden beri öfkeli. Açgözlülüğünün sınırı yok; kendine ait bir kutsal emaneti olsun istiyor! »\n\n[[s:gain.exp.1]]",
+  "why": "Virgül olmadan « Savaş Kadını sancağı » tek bir tamlama gibi okunuyor ve kimin izin vermediği kayboluyor."
+ },
+ {
+  "idx": 1829,
+  "label": "polish",
+  "category": "phrase",
+  "en": "You call out. Is the river bound by man's plague and famine? Is it not free to give as it sees fit? You feel its ancient heartbeat. You feel its presence, incomprehensibly vast, beyond the reach of mere mortals.",
+  "old": "Nehre sesleniyorsun. O, insanların vebasına ve kıtlığına bağlı mı ki? Dilediğince vermekte özgür değil mi? Kadim kalp atışını hissediyorsun. Akıl almaz ölçüde engin varlığını hissediyorsun; sıradan ölümlülerin erişemeyeceği bir varlık.",
+  "new": "Nehre sesleniyorsun. Irmak, insanların vebasına ve kıtlığına mahkûm mu ki? Dilediğince vermekte özgür değil mi? Kadim kalp atışını hissediyorsun. Akıl almaz ölçüde engin varlığını hissediyorsun; sıradan ölümlülerin erişemeyeceği bir varlık.",
+  "why": "« vebasına bağlı mı » « vebasından mı kaynaklanıyor / ona mı bağımlı » gibi okunuyor ve çeviri kokuyor."
+ },
+ {
+  "idx": 1830,
+  "label": "polish",
+  "category": "phrase",
+  "en": "\"Yes! After all this time, it is mine!\" rejoices the Foreign Knight.\n\n[[s:lose.last-scanned]]",
+  "old": "« Evet! Bunca zaman sonra, o benim! » diye seviniyor Yabancı Şövalye.\n\n[[s:lose.last-scanned]]",
+  "new": "« Evet! Bunca zaman sonra, artık benim! » diye seviniyor Yabancı Şövalye.\n\n[[s:lose.last-scanned]]",
+  "why": "« o benim » ilk okuyuşta « o kişi benim » gibi anlaşılabiliyor; kastedilen eşyanın artık onun olması."
+ },
+ {
+  "idx": 1859,
+  "label": "polish",
+  "category": "phrase",
+  "en": "You move out, quickly treading the path between half-ruined fortifications. The foreigners yell at you from a distance, and a few stray arrows and bolts almost hit you, but you manage to make your way far enough that they cease to be a threat. The Nuns pray, relieved.\n\n[[s:gain.dice.1]]",
+  "old": "Yarı yıkık tahkimatların arasındaki yolda hızla ilerleyerek yola koyuluyorsunuz. Yabancılar uzaktan size bağırıyor, birkaç başıboş ok az kalsın size isabet ediyor; ama artık bir tehdit olmaktan çıkacakları kadar uzaklaşmayı başarıyorsunuz. Rahibeler rahatlamış, dua ediyor.\n\n[[s:gain.dice.1]]",
+  "new": "Yarı yıkık tahkimatların arasındaki yolda hızlı adımlarla ilerlemeye başlıyorsunuz. Yabancılar uzaktan size bağırıyor, birkaç başıboş ok az kalsın size isabet ediyor; ama artık bir tehdit olmaktan çıkacakları kadar uzaklaşmayı başarıyorsunuz. Rahibeler rahatlamış, dua ediyor.\n\n[[s:gain.dice.1]]",
+  "why": "Aynı cümlede « yolda … yola » yinelemesi kulak tırmalıyor."
+ }
+]

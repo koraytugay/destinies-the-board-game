@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "idx": 1187,
+  "label": "mistake",
+  "category": "who",
+  "en": "Why is he looking at Joan? Ask him.",
+  "old": "Neden Joan'a bakıyor? Ona sor.",
+  "new": "Neden Joan'a bakıyor? Adama sor.",
+  "why": "Joan'dan hemen sonra gelen « Ona » Joan diye okunuyor; oyuncu bakan adama değil Joan'a soracağını sanar."
+ },
+ {
+  "idx": 1323,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "You've touched minds with your power before in recent days, but never on such a scale and never in the middle of a battle. You cause them more pain than necessary, and before they even realize what's happening, valuable time is lost. With some resentment over your methods, finally, your champions pay full attention to you.",
+  "old": "Son günlerde gücünle zihinlere daha önce de dokundun, ama hiç bu kadar çok kişiye birden ve hiç bir çarpışmanın ortasında dokunmadın. Onlara gereğinden fazla acı veriyorsun ve daha ne olduğunu anlamalarına kalmadan değerli bir zaman yitip gidiyor. Sonunda en seçkin savaşçıların, yöntemlerine biraz kızsa da bütün dikkatini sana veriyor.",
+  "new": "Son günlerde gücünle zihinlere daha önce de dokundun, ama ne bu kadar çok kişiye birden dokundun ne de bir çarpışmanın ortasında. Onlara gereğinden fazla acı veriyorsun ve daha ne olduğunu anlamalarına kalmadan değerli bir zaman yitip gidiyor. Sonunda en seçkin savaşçıların, yöntemlerine biraz kızsa da bütün dikkatini sana veriyor.",
+  "why": "Ayrı yazılmış « hiç bir » yazım hatası (« hiçbir ») gibi görünüyor ve cümleyi iki kez okutuyor."
+ },
+ {
+  "idx": 1046,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "Howling cries of vengeance, they march forward, spectral and implacable. Broken blades and torn armor form a mass of steel, strong enough to defeat any foe. On the other shore, the enemy responds, forming ordered ranks, despite the panic starting to creep over their camp. The chill of death reaches them before your forces do.",
+  "old": "İntikam çığlıkları atarak, hayaletimsi ve amansız, ilerliyorlar. Kırık kılıçlarla parçalanmış zırhlar, her düşmanı yenebilecek güçte bir çelik yığını oluşturuyor. Karşı kıyıda düşman, kampını sarmaya başlayan paniğe rağmen buna düzenli saflar kurarak karşılık veriyor. Ölümün soğuğu onlara senin kuvvetlerinden önce ulaşıyor.",
+  "new": "İntikam çığlıkları atarak, hayaletimsi ve amansız, ilerliyorlar. Kırık kılıçlar ve parçalanmış zırhlar, her düşmanı yenebilecek güçte bir çelik yığını oluşturuyor. Karşı kıyıda düşman, kampını sarmaya başlayan paniğe rağmen buna düzenli saflar kurarak karşılık veriyor. Ölümün soğuğu onlara senin kuvvetlerinden önce ulaşıyor.",
+  "why": "Oyuncu « kırık kılıçlarla parçalanmış zırhlar »ı kılıçların parçaladığı zırhlar diye okur; İngilizce iki ayrı şey sayıyor."
+ },
+ {
+  "idx": 103,
+  "label": "polish",
+  "category": "grammar",
+  "en": "They could hold no longer. Invigorated by your words of power, your followers break through the guards. The last defenders flee. The priests are nowhere to be seen.",
+  "old": "Artık dayanamadılar. Güç dolu sözlerinle canlanan müritlerin, muhafızları yarıp geçiyor. Son savunanlar kaçıyor. Rahipler ortalıkta görünmüyor.",
+  "new": "Daha fazla dayanamıyorlar. Güç dolu sözlerinle canlanan müritlerin, muhafızları yarıp geçiyor. Son savunanlar kaçıyor. Rahipler ortalıkta görünmüyor.",
+  "why": "« Artık » geçmiş zamanla aksıyor ve anlatı şimdiki zamanda; ekranın geri kalanı da öyle."
+ }
+]
