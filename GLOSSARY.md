@@ -113,6 +113,7 @@ One line per English word that always has the same Turkish: `` - `english` → `
 - `Old Knight` → `Yaşlı Şövalye`
 - `Foreign Knight` → `Yabancı Şövalye`
 - `Deacon` → `Diyakoz`
+- `War Maiden` → `Savaş Kadın`
 - `Pilgrim` → `Hacı`
 - `Fishermen` → `Balıkçı`
 - `Woodcutters` → `Oduncu`
@@ -255,7 +256,7 @@ A besieged city, Joan's army on one shore, foreign besiegers on the other. Three
 - Player characters, all women: the Righteous = `Erdemli` (noble-born; alt. the Highborn = `Soylu`); the Humble = `Alçakgönüllü` (a commoner; alt. the Meek: question 4); the Wise = `Bilge` (called a witch; alt. the Sage: question 5). First three as in All Shall Burn. The player is a woman: `kadın`, `Azize`, never `adam` or `Aziz`.
 - The prophecy: the One Foretold = `Kehanetteki Kadın` (as in All Shall Burn; the bare *the One*: question 2); Chosen One = `Seçilmiş Kişi`; Destined One (Joan's greeting) = `Kaderi Yazılan`; prophecy = `kehanet`; prophet = `peygamber`, False Prophet = `Sahte Peygamber`; saint (the player) = `azize`, False Saint = `Sahte Azize`; saint (a relic's, unnamed) = `aziz`; miracle worker = `mucize yaratan`; the End of Days = `Kıyamet Günleri`; Judgement = `Yargı`; *All shall burn* = `Her şey yanacak`.
 - **Purity here is moral** (your powers grow with good deeds, sink with sin): *pure of heart* = `yüreği temiz`, purity = `temizlik` / `saflık`, virtue = `erdem`, virtuous = `erdemli`. Never `iffet`, `namus` or `bakire`.
-- Joan (war leader and prophetess) keeps `Joan`; her titles: question 1. Banner = `sancak` (item Sacred Banner = `Kutsal Sancak`; War Banner = `Savaş Sancağı`).
+- Joan (war leader and prophetess) keeps `Joan`; the War Maiden, the Maiden of War and the Maid = `Savaş Kadını` (user). Banner = `sancak` (item Sacred Banner = `Kutsal Sancak`; War Banner = `Savaş Sancağı`).
 - Knights: Cruel / Cowardly / Faithless Knight = `Zalim / Korkak / İnançsız Şövalye` (the Faithless Knight is a **woman**, in the Watchtower; the Cruel Knight, a man, is in the castle; the Cowardly Knight, a man, by the Cathedral); Old Knight = `Yaşlı Şövalye` (guards the Bridge); Foreign Knight = `Yabancı Şövalye` (enemy camp).
 - Clergy, all different people: Bishop = `Piskopos` (hates Joan; retinue = `yanındakiler`, aide / head attendant = `yardımcı` / `başyardımcı`); Deacon = `Diyakoz` (Cathedral); Inquisitor (question 7; his men = `adamları`); Chaplain (question 8; foreign, enemy camp); Hermit (question 10; a priest living alone by the Spring); Monk = `Keşiş` (teaches in the village); Nuns = `Rahibeler` (*Stranded Nuns* = `Mahsur Kalan Rahibeler`); priest = `rahip`.
 - Common folk: Townsmen = `Şehir Halkı`; Fishermen = `Balıkçılar`; Woodcutters = `Oduncular` (the gruff one is the pagan = `putperest`); Village Elder(s) = `Köyün Yaşlısı` / `Köyün Yaşlıları`; villagers = `köylüler`; peasant = `köylü`; Soldiers = `Askerler`; Quartermaster (question 9); Sappers (question 12); commoners / common men = `halk` / `sıradan insanlar`; nobles = `soylular`; the meek = `ezilenler`; retinue = `yanındakiler`; the invaders / attackers = `istilacılar` / `saldıranlar`, defenders = `savunanlar`.

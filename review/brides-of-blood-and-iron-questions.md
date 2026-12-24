@@ -6,7 +6,7 @@ English: *"The War Maiden shall prevail!" say the Soldiers.* / *"Could you reall
 - A: `Savaş Kadını`, for both: `« Savaş Kadını galip gelecek! » diyor Askerler.` / `« Savaş Kadını'nın sözünü ettiği Seçilmiş Kişi gerçekten sen olabilir misin? »` (pick)
 - B: `Savaşçı Kız`, short `Kız`: `« Savaşçı Kız galip gelecek! »` / `« Kız'ın sözünü ettiği Seçilmiş Kişi… »`
 - C: `Savaşın Kızı`, for both: `« Savaşın Kızı galip gelecek! »` / `« Savaşın Kızı'nın sözünü ettiği Seçilmiş Kişi… »`
-Answer:
+Answer: A (user): Savaş Kadını, for both
 
 ## 2. "The One" (about 30 lines)
 Short for the One Foretold, `Kehanetteki Kadın`.
