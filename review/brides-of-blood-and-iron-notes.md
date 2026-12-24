@@ -26,3 +26,6 @@
 #1489: "Yours is the destiny. Not blood. Not iron." kept literal: `Senin olan kaderdir. Kan değil. Demir değil.`
 #769: "One of them steps forth" (key `nun`) left as `İçlerinden biri`, since the English doesn't say who.
 #594: "on the field behind" taken as the open ground behind the barricades, not the whole Battlefield.
+#138: worded `Hepinizin içinde.`; #297, #948: `« İkiniz de. »` / `« Hepiniz de. »`, as suggested for #1939 and #1951.
+#1474: "a new living idol and vessel of God's might" = `yeni, yaşayan bir put`, who carries God's might in her body.
+#1863: "the church" as the institution = `Kilise`.
