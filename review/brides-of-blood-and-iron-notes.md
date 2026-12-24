@@ -14,3 +14,5 @@
 #2178: "he" who has shed enough blood could be the Old Knight, the deserter or another; left without a name.
 #2114: the speaker who gives the way to the dark tree left as `adam` (Woodcutter or Soldier, as in #1885).
 #1369: *followers* (the player's own, in the finale) = `müritler`, as in the Avoid list.
+#66, #93: *holy focus* (the item your power is gathered in) = `Gücünü kutsal bir eşyada topla.`; #110 *conduit of holy power* = `kutsal güce aracılık eden bir eşya`.
+#1418, #115: "her name / her banner" taken as Joan's; left as `Onun`, since the English doesn't name her.
