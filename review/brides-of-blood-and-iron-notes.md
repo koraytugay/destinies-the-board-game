@@ -46,3 +46,7 @@
 #1469: "carry it" taken as Joan's banner; left as `Onu`.
 #1534: "the other one" = one of the two other women = `öteki` (#1536 *the others* = `ötekiler`).
 #1438: "versed in the arcane" = `gizli ilimlerden anlayan`.
+#1337, #1351: the Deacon's *mind* and gaze: "their reflections of his mind" kept literal = `zihninin yansımaları`.
+#988: "the one she has foretold" (she = Joan) left as `Onun kehanette bildirdiği kişi`.
+#1434: "you would do such a thing?" taken as the help you have already given = `böyle bir şey mi yaptın?`
+#1503: "Scavengers, both animal and human" = `leş yiyen hayvanlar ve ölü soyan insanlar`.
