@@ -12,8 +12,8 @@
 - [x] 1c. Name questions answered: 12 of 12 (`review/brides-of-blood-and-iron-questions.md`)
 - [x] 2. Draft: 27 of 27 batches, lint settled (#58 is a false alarm: *can't seem to* = `bir türlü`)
 - [x] 3. round 1: side-by-side, 19 mistakes, 29 polish (3 rejected)
-- [ ] 4. Round 2: Turkish only
-- [ ] 5. Questions answered
-- [ ] 6. Answers applied
+- [x] 4. round 2: Turkish only, 12 mistakes, 13 polish
+- [x] 5. Questions: 8 word questions put on the review page (their notes start with WORD QUESTION); not waiting for the answers. The choice then applies to every line with that word: 1057 followers, 785 Townsmen, 683 Village Elder(s), 1446 Deacon, 576 Likely Devil, 1576 Saracen, 1233 Wisp, 697 Ruined Fort / River Fort
+- [ ] 6. Answers applied (after the user has answered on the review page)
 - [ ] 7. Loop rounds, starting with back-translation
 - [ ] 8. Finish. **Before the first `apply`:** `in/` was built from the Mac App Store copy (file 7cf4ba10…), not the Steam file in `targets.json` (192d7f7d…). `apply` goes by idx and does not compare the English, so first check that every idx, key and English text is the same in the Steam file.

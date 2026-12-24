@@ -1,0 +1,114 @@
+[
+ {
+  "idx": 576,
+  "old": "Muhtemel Şeytan",
+  "proposals": [
+   {
+    "new": "Şeytan Olabilir",
+    "why": "says 'could be the Devil'"
+   },
+   {
+    "new": "Şeytan Şüphelisi",
+    "why": "says 'suspected of being the Devil'"
+   }
+  ],
+  "doubt": "WORD QUESTION (2 lines): the name on the map for a person who is probably the Devil in disguise. Now: Muhtemel Şeytan."
+ },
+ {
+  "idx": 683,
+  "old": "Köyün Yaşlıları",
+  "proposals": [
+   {
+    "new": "Köyün İhtiyarları",
+    "why": "closest to the traditional village council of elders, but also just 'old people'"
+   },
+   {
+    "new": "Köyün İleri Gelenleri",
+    "why": "the leading people of the village; clearer role, longer; one of them = Köyün İleri Geleni"
+   }
+  ],
+  "doubt": "WORD QUESTION (6 lines): the Village Elders, who speak for the villagers. Now: Köyün Yaşlıları, one of them Köyün Yaşlısı. Your choice will be used everywhere."
+ },
+ {
+  "idx": 697,
+  "old": "Yıkık Hisar",
+  "proposals": [
+   {
+    "new": "Yıkık Kale",
+    "why": "kale is the more usual word, but the castle in the city is already Kale"
+   },
+   {
+    "new": "Yıkık Tabya",
+    "why": "tabya = a fortified position; exact but less known"
+   }
+  ],
+  "doubt": "WORD QUESTION (7 lines): the Ruined Fort by the river. Now: Yıkık Hisar, so it is not confused with the city's castle (Kale). Your choice will be used everywhere."
+ },
+ {
+  "idx": 785,
+  "old": "Toplanan Şehir Halkı yaklaşan savaştan kaygılı, ama neşeleri biraz olsun geri gelmiş.",
+  "proposals": [
+   {
+    "new": "Toplanan Şehirliler yaklaşan savaştan kaygılı, ama neşeleri biraz olsun geri gelmiş.",
+    "why": "shorter, and clearly several people"
+   }
+  ],
+  "doubt": "WORD QUESTION (11 lines): the Townsmen, the people of the besieged city. Now: Şehir Halkı. Your choice will be used everywhere, also as the name on the map."
+ },
+ {
+  "idx": 1057,
+  "old": "Müritlerin toplanıyor.",
+  "proposals": [
+   {
+    "new": "Yandaşların toplanıyor.",
+    "why": "neutral word for supporters, as for the player's own followers in Such is Her Conquest"
+   },
+   {
+    "new": "Sana inananlar toplanıyor.",
+    "why": "stresses their faith in you, without a religious-order word"
+   }
+  ],
+  "doubt": "WORD QUESTION (about 16 lines): what to call your followers. Now: müritler, which suggests disciples of a religious leader. Your choice will be used in all these lines."
+ },
+ {
+  "idx": 1233,
+  "old": "Cin Feneri'ni sal.",
+  "proposals": [
+   {
+    "new": "Kayıp ruhu sal.",
+    "why": "says what it is: the wandering spirit you caught; the item card itself stays Cin Feneri"
+   },
+   {
+    "new": "Işığı sal.",
+    "why": "short, and matches the light you see when you find it"
+   }
+  ],
+  "doubt": "WORD QUESTION (3 lines): the Will-o'-the-Wisp when the text treats it as a spirit. Now: Cin Feneri, the item's name, which can sound like a real lantern."
+ },
+ {
+  "idx": 1446,
+  "old": "Diyakoz öne çıkıyor.",
+  "proposals": [
+   {
+    "new": "Papaz Yardımcısı öne çıkıyor.",
+    "why": "understood by everyone, but longer and less exact"
+   }
+  ],
+  "doubt": "WORD QUESTION (14 lines): the Deacon, a church official ranking below the priests, who serves in the Cathedral. Now: Diyakoz, the exact church word. Your choice will be used everywhere."
+ },
+ {
+  "idx": 1576,
+  "old": "Tuhaf bir adam, yabancı bir soydan. Bir Sarazen, belki? Sana kuşku uyandıracak kadar aç gözlerle bakarken hâlinde bir gariplik var. « Gel, bir göz at! İhtiyacın olan hiçbir şey bulamazsın, ama belki… istediğin bir şey vardır! »",
+  "proposals": [
+   {
+    "new": "Tuhaf bir adam, yabancı bir soydan. Bir Arap, belki? Sana kuşku uyandıracak kadar aç gözlerle bakarken hâlinde bir gariplik var. « Gel, bir göz at! İhtiyacın olan hiçbir şey bulamazsın, ama belki… istediğin bir şey vardır! »",
+    "why": "known to every reader; medieval Europeans called Arabs and Muslims Saracens"
+   },
+   {
+    "new": "Tuhaf bir adam, yabancı bir soydan. Bir Müslüman, belki? Sana kuşku uyandıracak kadar aç gözlerle bakarken hâlinde bir gariplik var. « Gel, bir göz at! İhtiyacın olan hiçbir şey bulamazsın, ama belki… istediğin bir şey vardır! »",
+    "why": "the other sense of Saracen"
+   }
+  ],
+  "doubt": "WORD QUESTION (this line only): Saracen, the medieval European word for Arabs and Muslims. Now: Sarazen, which is exact but little known."
+ }
+]
