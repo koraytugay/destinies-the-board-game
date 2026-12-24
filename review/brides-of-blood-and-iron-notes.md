@@ -50,3 +50,8 @@
 #988: "the one she has foretold" (she = Joan) left as `Onun kehanette bildirdiği kişi`.
 #1434: "you would do such a thing?" taken as the help you have already given = `böyle bir şey mi yaptın?`
 #1503: "Scavengers, both animal and human" = `leş yiyen hayvanlar ve ölü soyan insanlar`.
+#119: "a man of God" said by the Foreign Knight, who isn't a priest = `Tanrı'nın bir kulu`, not `din adamı`.
+#830, #144: the unnamed "she" who foretold your coming = Joan; named, with `buraya` / `çıkıp` added, since a bare `geleceğini` also reads as "your future".
+#1354: "Again." taken as following "you've recognized me" (#1410, #1324) = `Yine.`
+#1588: "War" with a capital kept as a name = `Savaş'ın dehşeti`.
+#1576: *Saracen* = `Sarazen`.
