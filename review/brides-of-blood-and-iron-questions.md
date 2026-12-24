@@ -56,7 +56,7 @@ English: *"The Chaplain deserts his post. He'll be on your side now."*
 - A: `Ordu Rahibi`: `Ordu Rahibi görev yerini terk ediyor. Artık senin tarafında olacak.` (pick)
 - B: `Papaz`: `Papaz görev yerini terk ediyor. …`
 - C: `Şapel Rahibi`: `Şapel Rahibi görev yerini terk ediyor. …`
-Answer:
+Answer: A (user): Ordu Rahibi
 
 ## 9. The Quartermaster (13 lines)
 In charge of the defenders' food and supplies.
