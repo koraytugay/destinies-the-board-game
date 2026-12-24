@@ -11,7 +11,7 @@
 - [x] 1b. Scan: names and terms settled in GLOSSARY.md; 12 name questions written
 - [x] 1c. Name questions answered: 12 of 12 (`review/brides-of-blood-and-iron-questions.md`)
 - [x] 2. Draft: 27 of 27 batches, lint settled (#58 is a false alarm: *can't seem to* = `bir türlü`)
-- [ ] 3. Round 1: side-by-side
+- [x] 3. round 1: side-by-side, 19 mistakes, 29 polish (3 rejected)
 - [ ] 4. Round 2: Turkish only
 - [ ] 5. Questions answered
 - [ ] 6. Answers applied
