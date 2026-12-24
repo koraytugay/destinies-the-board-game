@@ -12,3 +12,5 @@
 #1893, #1897, #1902, #1913–#1922: the unnamed pagan woodcutter left as `Adam`, as in #1915.
 #1890: "the spirit dissolves, harmlessly" taken as: the arrow does the wisp no harm.
 #2178: "he" who has shed enough blood could be the Old Knight, the deserter or another; left without a name.
+#2114: the speaker who gives the way to the dark tree left as `adam` (Woodcutter or Soldier, as in #1885).
+#1369: *followers* (the player's own, in the finale) = `müritler`, as in the Avoid list.
