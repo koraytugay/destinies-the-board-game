@@ -8,7 +8,8 @@
     "why": "Virgül olmadan \"tarlaların içine girilmez\" (tarlalara girilmez) diye okunuyor; oyuncu cümleyi baştan okumak zorunda kalıyor."
    }
   ],
-  "doubt": "'tarlaların içine girilmez' reads at first as 'the fields must not be entered'; it is the forest that is impenetrable."
+  "doubt": "'tarlaların içine girilmez' reads at first as 'the fields must not be entered'; it is the forest that is impenetrable.",
+  "choice": 0
  },
  {
   "idx": 1463,
@@ -19,7 +20,8 @@
     "why": "Broken Turkish: the idiom 'kendine gelmek' is split, so the bare 'gelirken' reads as 'while coming (somewhere)'."
    }
   ],
-  "doubt": "'Kendine geliyorsun ve gelirken' splits the idiom kendine gelmek, so 'gelirken' alone reads as 'while coming from somewhere'."
+  "doubt": "'Kendine geliyorsun ve gelirken' splits the idiom kendine gelmek, so 'gelirken' alone reads as 'while coming from somewhere'.",
+  "choice": 0
  },
  {
   "idx": 2001,
@@ -30,6 +32,7 @@
     "why": "\"haşaratla ateşle\" üst üste iki -la eki yüzünden \"haşarat ve ateşle\" gibi okunuyor, bozuk bir Türkçe olarak fark ediliyor."
    }
   ],
-  "doubt": "'haşaratla ateşle savaşmaya' has two -la endings in a row and reads as 'fight vermin and fire'; fire is the weapon."
+  "doubt": "'haşaratla ateşle savaşmaya' has two -la endings in a row and reads as 'fight vermin and fire'; fire is the weapon.",
+  "choice": 0
  }
 ]
