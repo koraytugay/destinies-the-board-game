@@ -24,3 +24,5 @@
 #1236: "Tell him" taken as the Inquisitor, who asks for the prisoner's crimes; named.
 #630, #1578: "her fate / her banner" in the Knights' finale = Joan's; named `Joan` in #630, `Onun` in #1578.
 #1489: "Yours is the destiny. Not blood. Not iron." kept literal: `Senin olan kaderdir. Kan değil. Demir değil.`
+#769: "One of them steps forth" (key `nun`) left as `İçlerinden biri`, since the English doesn't say who.
+#594: "on the field behind" taken as the open ground behind the barricades, not the whole Battlefield.
