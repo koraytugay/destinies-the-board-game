@@ -1,0 +1,227 @@
+[
+ {
+  "idx": 1914,
+  "key": "Action.DisplayText.Text_1271",
+  "en": "\"Interesting,\" says the Inquisitor. \"Could you really be the Chosen One, of whom the Maid speaks? If so, with all the war she brings, your goals seem to be at odds with hers. You've proven yourself, Humble One. You have my blessing and support.\"\n\n[[s:progress.feedback.priest]]"
+ },
+ {
+  "idx": 1920,
+  "key": "Action.DisplayText.Text_1272",
+  "en": "He takes a deep breath. \"I stand for truth, and I stand for justice. And, as I now see clearly, you are an instrument of both. Receive this blessing, and may your path remain true.\" His goons watch disapprovingly, but you know you have his support.\n\n[[s:progress.feedback.priest]]"
+ },
+ {
+  "idx": 1923,
+  "key": "Action.DisplayText.Text_1273",
+  "en": "Her eyes and her soul are impossibly bright. She smiles. \"There's too much to explain about the power you've been granted. No words will ever do it justice. But know this: purity of heart is the key. Any time you wish to make use of your gifts, your virtue will fuel you. The more good you do, the easier the power will come to you.\""
+ },
+ {
+  "idx": 1925,
+  "key": "Action.DisplayText.Text_1274",
+  "en": "The banner is white, bright beyond the human eye's endurance. It burns. Embroidered faces shift and move. You raise it high as she smiles. \"As I have foreseen!\"\n\n[[s:gain.sacredbanner]]"
+ },
+ {
+  "idx": 1931,
+  "key": "Action.DisplayText.Text_1275",
+  "en": "You peer into the condemned man's soul and see darkness. He's certainly guilty of something, but you can barely look at him without feeling nausea. You recoil in disgust.\n\n[[s:lose.power.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1935,
+  "key": "Action.DisplayText.Text_1276",
+  "en": "You see the darkness in his soul. You see blood, and dark spells fueled by demonic pacts. As if in a trance, you speak about what you see, describing his heinous, ritual murder of his kin.\n\n\"Witch!\" scream the Inquisitor's men, but he orders them to keep quiet.\n\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 1939,
+  "key": "Action.DisplayText.Text_1277",
+  "en": "The air crackles with static. Dark clouds are gathering. You feel a strange power resonating through you. [[cs:event.apparition.youall]]\n\n[tech]All players [[s:gain.power.1]], [[s:gain.dexterity.1]].[/tech]"
+ },
+ {
+  "idx": 1945,
+  "key": "Action.DisplayText.Text_1278",
+  "en": "Lightning flashes, blindingly bright, but silent. Sparks of energy dance on your fingers. In the distance, a woman raises a flaming cup.\n\n[tech]All players [[s:gain.intelligence.1]], [[s:gain.power.1]].[/tech]"
+ },
+ {
+  "idx": 1948,
+  "key": "Action.DisplayText.Text_1279",
+  "en": "Thunder and lightning rule the sky, illuminating the land in blinding flashes. There's no rain. The air is heavy and smells of ash.\n\n[tech]All players [[s:gain.dice.1]], [[s:gain.exp.1]].[/tech]"
+ },
+ {
+  "idx": 1929,
+  "key": "Action.DisplayText.Text_1280",
+  "en": "You grasp the banner's staff and struggle to free it from the soft earth. It's immovable, held there by some unnatural force.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1936,
+  "key": "Action.DisplayText.Text_1281",
+  "en": "\"Maybe you are not yet ready,\" she shakes her head, disappointed. \"Maybe I was wrong about you. It's all smoke and shadows…\" Her voice trails off."
+ },
+ {
+  "idx": 1940,
+  "key": "Action.DisplayText.Text_1282",
+  "en": "\"I see you've come carrying Iron. And it is well, because Iron shall follow you on your quest, for we live in dark times. Come,\" she gestures toward her banner, planted in the ground nearby. \"Your trial awaits!\""
+ },
+ {
+  "idx": 1942,
+  "key": "Action.DisplayText.Text_1283",
+  "en": "\"Silver is fine,\" she smiles, somewhat mischievously, \"but only Iron will get you to the Trial. Trials are not meant to be easy!\""
+ },
+ {
+  "idx": 1949,
+  "key": "Action.DisplayText.Text_1284",
+  "en": "\"I see you've come carrying Iron. And it is well, because Iron shall follow you on your quest, for we live in dark times. Come,\" she gestures toward her banner, planted in the ground nearby. \"Your trial awaits!\""
+ },
+ {
+  "idx": 1951,
+  "key": "Action.DisplayText.Text_1285",
+  "en": "\"Come see me before you work your miracles.\" Joan smiles. [[cs:event.joan.both]] She beckons for you to follow her as she walks north to the defenders' camp. A halo of light surrounds her."
+ },
+ {
+  "idx": 1957,
+  "key": "Action.DisplayText.Text_1287",
+  "en": "The Sappers desert their post to join you later when you need them."
+ },
+ {
+  "idx": 1964,
+  "key": "Action.DisplayText.Text_1288",
+  "en": "The Ruined Fort is quiet. There's nothing left there."
+ },
+ {
+  "idx": 1968,
+  "key": "Action.DisplayText.Text_1289",
+  "en": "The Nuns leave, to the safety of the city. They will join you when the time is right."
+ },
+ {
+  "idx": 1952,
+  "key": "Action.DisplayText.Text_1290",
+  "en": "The Inquisitor leaves to prepare. His men disperse, angry at his seeming betrayal."
+ },
+ {
+  "idx": 1954,
+  "key": "Action.DisplayText.Text_1291",
+  "en": "The Bishop's men disappear. Probably busy preparing a funeral."
+ },
+ {
+  "idx": 1960,
+  "key": "Action.DisplayText.Text_1292",
+  "en": "The Cruel Knight leaves, to gleefully prepare for battle."
+ },
+ {
+  "idx": 1961,
+  "key": "Action.DisplayText.Text_1293",
+  "en": "The Cowardly Knight disappears somewhere, to enjoy a moment of peace before the fight."
+ },
+ {
+  "idx": 1965,
+  "key": "Action.DisplayText.Text_1294",
+  "en": "The Monk leaves to pray. He will join you when needed."
+ },
+ {
+  "idx": 1972,
+  "key": "Action.DisplayText.Text_1295",
+  "en": "The Chaplain deserts his post. He'll be on your side now."
+ },
+ {
+  "idx": 1977,
+  "key": "Action.DisplayText.Text_1296",
+  "en": "The Foreign Knight leaves his camp to prepare for battle… on your side."
+ },
+ {
+  "idx": 1884,
+  "key": "Action.DisplayText.Text_1303",
+  "en": "The Soldiers desert their side to support you when needed!"
+ },
+ {
+  "idx": 1893,
+  "key": "Action.DisplayText.Text_1306",
+  "en": "\"This?\" he sneers. \"This is what you'd bargain with, False Saint?\" He raises his axe!"
+ },
+ {
+  "idx": 1897,
+  "key": "Action.DisplayText.Text_1307",
+  "en": "He accepts your gift. \"This is, believe it or not, exactly what I came for. Nothing binds me any longer to this land and these men.\" His harsh tone is gone as he adds, \"You will not see me again.\"\n\nAnd he leaves, just like that, leaving the other Woodcutters confused.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1902,
+  "key": "Action.DisplayText.Text_1308",
+  "en": "He reaches for an amulet of some sort, but as he does, it turns to dust. \"No,\" you say. \"Not in my presence.\"\n\n[[s:poi.woodcutter.pagan.curse]]"
+ },
+ {
+  "idx": 1906,
+  "key": "Action.DisplayText.Text_1309",
+  "en": "With nothing you can send ahead to scout, you are forced to go in blind. [[s:poi.bandit.arrow]]\n\n[[s:lose.power.2]]\n[[s:lose.dexterity.1]]"
+ },
+ {
+  "idx": 1890,
+  "key": "Action.DisplayText.Text_1310",
+  "en": "The wisp floats forward, lighting the path in eerie illumination. You hear the sound of a bowstring being released, and then a gasp of shock. The spirit dissolves, harmlessly. [[s:poi.bandit.comeout]]\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1894,
+  "key": "Action.DisplayText.Text_1311",
+  "en": "Only a moment after you release it, the animal groans and dies, its heart pierced by an arrow! But the sacrifice was not in vain. [[s:poi.bandit.comeout]]\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1898,
+  "key": "Action.DisplayText.Text_1312",
+  "en": "The path is dark, but you find your way forward. [[s:poi.bandit.watched]]"
+ },
+ {
+  "idx": 1904,
+  "key": "Action.DisplayText.Text_1314",
+  "en": "You choose the path the Woodcutters told you about, and the forest soon turns dark. Twisted thorns suffocate the vegetation, and the birds are silent. You must be getting close."
+ },
+ {
+  "idx": 1909,
+  "key": "Action.DisplayText.Text_1315",
+  "en": "You choose the path the Soldiers told you about. The woods are green and alive with birdsong, but you feel like you are being watched."
+ },
+ {
+  "idx": 1913,
+  "key": "Action.DisplayText.Text_1316",
+  "en": "You follow him for a short while, as inconspicuous as you can possibly be. Still angry, he walks to the edge of the woods, where he kneels before the… What is this? Some kind of a pagan shrine carved into a tree?\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1918,
+  "key": "Action.DisplayText.Text_1317",
+  "en": "Only then, he notices you. \"What do you want, False Saint?\" he asks. \"I have no quarrel with you, but my quest here is crucial. I'm looking for a ritual artifact, if you must know. Leave me to my search; this doesn't concern you.\""
+ },
+ {
+  "idx": 1922,
+  "key": "Action.DisplayText.Text_1318",
+  "en": "He notices you following him! Without raising any fuss, he simply joins a group of other Woodcutters in meaningless conversation. You catch his gaze through the crowd.\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1928,
+  "key": "Action.DisplayText.Text_1319",
+  "en": "The Hermit will be happy to hear that the pagan influence is gone."
+ },
+ {
+  "idx": 1910,
+  "key": "Action.DisplayText.Text_1320",
+  "en": "Someone will likely be happy to hear that you got rid of the pagan. It's just a matter of finding out who."
+ },
+ {
+  "idx": 1916,
+  "key": "Action.DisplayText.Text_1321",
+  "en": "He blocks your blow with his axe, but as the weapons touch, his turns to dust. \"No,\" you say. \"Not in my presence.\"\n\n[[s:poi.woodcutter.pagan.curse]]"
+ },
+ {
+  "idx": 1924,
+  "key": "Action.DisplayText.Text_1323",
+  "en": "[[s:poi.woods.border]]\n\nYou gather some herbs along the way.\n\n[[s:gain.herbs]]"
+ },
+ {
+  "idx": 1930,
+  "key": "Action.DisplayText.Text_1325",
+  "en": "It burns, and hellish screams fill the air. Thorns wither. Light returns. Flowers bloom. You breathe in relief, feeling the weight lifted from your shoulders.\n\nAmidst the ash lies a sickle, ancient but thrumming with power in your hands.\n\n[[s:gain.coppersickle]]"
+ },
+ {
+  "idx": 1934,
+  "key": "Action.DisplayText.Text_1326",
+  "en": "You set the tree ablaze. [[s:poi.woods.burn]]\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1937,
+  "key": "Action.DisplayText.Text_1327",
+  "en": "You touch the ancient bark, and it blackens where you touch it, as if exposed to fire. [[s:poi.woods.burn]]"
+ }
+]

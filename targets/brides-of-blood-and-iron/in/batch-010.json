@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 1411,
+  "key": "Dialog.Confirmation.NoButtonText_79",
+  "en": "\"Be gone!\""
+ },
+ {
+  "idx": 1405,
+  "key": "Dialog.Confirmation.NoButtonText_81",
+  "en": "Banish the spirit from within the tree."
+ },
+ {
+  "idx": 1407,
+  "key": "Dialog.Confirmation.NoButtonText_82",
+  "en": "Navigate the path."
+ },
+ {
+  "idx": 1409,
+  "key": "Dialog.Confirmation.NoButtonText_83",
+  "en": "You are desperate!"
+ },
+ {
+  "idx": 1412,
+  "key": "Dialog.Confirmation.NoButtonText_84",
+  "en": "With your own might."
+ },
+ {
+  "idx": 1414,
+  "key": "Dialog.Confirmation.NoButtonText_85",
+  "en": "Your own power shall be enough."
+ },
+ {
+  "idx": 1417,
+  "key": "Dialog.Confirmation.NoButtonText_86",
+  "en": "No."
+ },
+ {
+  "idx": 1418,
+  "key": "Dialog.Confirmation.NoButtonText_87",
+  "en": "Let her name be heard."
+ },
+ {
+  "idx": 1548,
+  "key": "Dialog.Confirmation.Text_10",
+  "en": "Do you want to pay 2 [[i:coin]] to gain [[i:pip_pow]] at 8?"
+ },
+ {
+  "idx": 1550,
+  "key": "Dialog.Confirmation.Text_11",
+  "en": "Do you want to pay 2 [[i:coin]] to gain [[i:pip_dex]] at 8?"
+ },
+ {
+  "idx": 1551,
+  "key": "Dialog.Confirmation.Text_12",
+  "en": "Do you want to pay 2 [[i:coin]] to gain [[i:pip_int]] at 8?"
+ },
+ {
+  "idx": 1552,
+  "key": "Dialog.Confirmation.Text_13",
+  "en": "This is unlikely to make him help you, but you feel it might have some other positive outcome."
+ },
+ {
+  "idx": 1553,
+  "key": "Dialog.Confirmation.Text_14",
+  "en": "Do you wish to pay 2 [[i:coin]] to secure your future access to the camp?"
+ },
+ {
+  "idx": 1555,
+  "key": "Dialog.Confirmation.Text_15",
+  "en": "Do you wish to pay 2 [[i:coin]] to secure your future access to the camp?"
+ },
+ {
+  "idx": 1558,
+  "key": "Dialog.Confirmation.Text_16",
+  "en": "Do you wish to pay 2 [[i:coin]] to secure your future access to the camp?"
+ },
+ {
+  "idx": 1559,
+  "key": "Dialog.Confirmation.Text_17",
+  "en": "Do you wish to spend 2 [[i:coin]] for a horse?"
+ },
+ {
+  "idx": 1563,
+  "key": "Dialog.Confirmation.Text_18",
+  "en": "Are you willing to pay 2 [[i:coin]] just for the bells to ring?"
+ },
+ {
+  "idx": 61,
+  "key": "Dialog.Confirmation.YesButtonText_31",
+  "en": "Channel your power into a symbol."
+ },
+ {
+  "idx": 62,
+  "key": "Dialog.Confirmation.YesButtonText_36",
+  "en": "Bless a weapon."
+ },
+ {
+  "idx": 64,
+  "key": "Dialog.Confirmation.YesButtonText_38",
+  "en": "Feed the hungry."
+ },
+ {
+  "idx": 68,
+  "key": "Dialog.Confirmation.YesButtonText_48",
+  "en": "Enchant a weapon."
+ },
+ {
+  "idx": 71,
+  "key": "Dialog.Confirmation.YesButtonText_49",
+  "en": "Use a holy symbol."
+ },
+ {
+  "idx": 65,
+  "key": "Dialog.Confirmation.YesButtonText_50",
+  "en": "Numb the pain."
+ },
+ {
+  "idx": 66,
+  "key": "Dialog.Confirmation.YesButtonText_51",
+  "en": "Use a holy focus."
+ },
+ {
+  "idx": 67,
+  "key": "Dialog.Confirmation.YesButtonText_52",
+  "en": "Make a loud noise."
+ },
+ {
+  "idx": 69,
+  "key": "Dialog.Confirmation.YesButtonText_53",
+  "en": "Enchant a weapon."
+ },
+ {
+  "idx": 70,
+  "key": "Dialog.Confirmation.YesButtonText_54",
+  "en": "Show them a sacred relic."
+ },
+ {
+  "idx": 74,
+  "key": "Dialog.Confirmation.YesButtonText_55",
+  "en": "With a fiery sermon."
+ },
+ {
+  "idx": 75,
+  "key": "Dialog.Confirmation.YesButtonText_56",
+  "en": "With kind words."
+ },
+ {
+  "idx": 77,
+  "key": "Dialog.Confirmation.YesButtonText_57",
+  "en": "Enchant a symbol."
+ },
+ {
+  "idx": 80,
+  "key": "Dialog.Confirmation.YesButtonText_58",
+  "en": "Use a weapon."
+ },
+ {
+  "idx": 82,
+  "key": "Dialog.Confirmation.YesButtonText_59",
+  "en": "Bless your weapon."
+ },
+ {
+  "idx": 72,
+  "key": "Dialog.Confirmation.YesButtonText_60",
+  "en": "Agree."
+ },
+ {
+  "idx": 76,
+  "key": "Dialog.Confirmation.YesButtonText_61",
+  "en": "Agree."
+ },
+ {
+  "idx": 78,
+  "key": "Dialog.Confirmation.YesButtonText_62",
+  "en": "Agree."
+ },
+ {
+  "idx": 79,
+  "key": "Dialog.Confirmation.YesButtonText_63",
+  "en": "Purify the earth."
+ },
+ {
+  "idx": 81,
+  "key": "Dialog.Confirmation.YesButtonText_64",
+  "en": "With a weapon."
+ },
+ {
+  "idx": 83,
+  "key": "Dialog.Confirmation.YesButtonText_65",
+  "en": "With a holy symbol."
+ },
+ {
+  "idx": 86,
+  "key": "Dialog.Confirmation.YesButtonText_66",
+  "en": "Use the light of a holy candle."
+ },
+ {
+  "idx": 91,
+  "key": "Dialog.Confirmation.YesButtonText_67",
+  "en": "Pay anyway."
+ },
+ {
+  "idx": 93,
+  "key": "Dialog.Confirmation.YesButtonText_68",
+  "en": "Use a holy focus."
+ },
+ {
+  "idx": 96,
+  "key": "Dialog.Confirmation.YesButtonText_69",
+  "en": "With a gift."
+ },
+ {
+  "idx": 84,
+  "key": "Dialog.Confirmation.YesButtonText_70",
+  "en": "Show him a holy item you're carrying."
+ },
+ {
+  "idx": 88,
+  "key": "Dialog.Confirmation.YesButtonText_71",
+  "en": "Show him a weapon you're carrying."
+ },
+ {
+  "idx": 89,
+  "key": "Dialog.Confirmation.YesButtonText_72",
+  "en": "Ring the bell."
+ },
+ {
+  "idx": 94,
+  "key": "Dialog.Confirmation.YesButtonText_73",
+  "en": "Feed him."
+ },
+ {
+  "idx": 97,
+  "key": "Dialog.Confirmation.YesButtonText_74",
+  "en": "Yes."
+ },
+ {
+  "idx": 98,
+  "key": "Dialog.Confirmation.YesButtonText_75",
+  "en": "Yes."
+ },
+ {
+  "idx": 100,
+  "key": "Dialog.Confirmation.YesButtonText_76",
+  "en": "Yes."
+ },
+ {
+  "idx": 102,
+  "key": "Dialog.Confirmation.YesButtonText_77",
+  "en": "Yes."
+ },
+ {
+  "idx": 107,
+  "key": "Dialog.Confirmation.YesButtonText_78",
+  "en": "You have proper tools."
+ },
+ {
+  "idx": 109,
+  "key": "Dialog.Confirmation.YesButtonText_79",
+  "en": "\"Die by the blade!\""
+ },
+ {
+  "idx": 99,
+  "key": "Dialog.Confirmation.YesButtonText_81",
+  "en": "You came prepared."
+ },
+ {
+  "idx": 104,
+  "key": "Dialog.Confirmation.YesButtonText_82",
+  "en": "Light your way!"
+ },
+ {
+  "idx": 106,
+  "key": "Dialog.Confirmation.YesButtonText_83",
+  "en": "You are armed!"
+ },
+ {
+  "idx": 108,
+  "key": "Dialog.Confirmation.YesButtonText_84",
+  "en": "With a weapon."
+ },
+ {
+  "idx": 110,
+  "key": "Dialog.Confirmation.YesButtonText_85",
+  "en": "You still carry a conduit of holy power."
+ },
+ {
+  "idx": 112,
+  "key": "Dialog.Confirmation.YesButtonText_86",
+  "en": "Yes."
+ },
+ {
+  "idx": 115,
+  "key": "Dialog.Confirmation.YesButtonText_87",
+  "en": "Let her banner fly."
+ },
+ {
+  "idx": 1058,
+  "key": "Dialog.Text_129",
+  "en": "The Knights have gathered their forces."
+ },
+ {
+  "idx": 1053,
+  "key": "Dialog.Text_130",
+  "en": "The priests await you."
+ },
+ {
+  "idx": 1054,
+  "key": "Dialog.Text_131",
+  "en": "Your protectors are waiting."
+ },
+ {
+  "idx": 1055,
+  "key": "Dialog.Text_132",
+  "en": "The crowds are gathering."
+ },
+ {
+  "idx": 1057,
+  "key": "Dialog.Text_133",
+  "en": "Your followers are gathering."
+ },
+ {
+  "idx": 1059,
+  "key": "Dialog.Text_134",
+  "en": "The priests are waiting."
+ },
+ {
+  "idx": 1062,
+  "key": "Dialog.Text_137",
+  "en": "\"As was foretold, ours is the rage.\""
+ },
+ {
+  "idx": 1064,
+  "key": "Dialog.Text_138",
+  "en": "\"As was foretold, ours is the holy purpose.\""
+ },
+ {
+  "idx": 1060,
+  "key": "Dialog.Text_141",
+  "en": "\"Fight, or face judgement!\""
+ },
+ {
+  "idx": 1063,
+  "key": "Dialog.Text_142",
+  "en": "\"Fight, and claim your salvation!\""
+ },
+ {
+  "idx": 1068,
+  "key": "Dialog.Text_148",
+  "en": "Encourage them. Just one last push."
+ },
+ {
+  "idx": 1071,
+  "key": "Dialog.Text_149",
+  "en": "Lead. None can harm you."
+ },
+ {
+  "idx": 1065,
+  "key": "Dialog.Text_151",
+  "en": "Ignore the suffering."
+ },
+ {
+  "idx": 1066,
+  "key": "Dialog.Text_152",
+  "en": "Let your power heal you."
+ },
+ {
+  "idx": 1069,
+  "key": "Dialog.Text_153",
+  "en": "You have been chosen. This victory is yours alone."
+ },
+ {
+  "idx": 1070,
+  "key": "Dialog.Text_154",
+  "en": "Invoke Joan's name. She deserves this victory."
+ },
+ {
+  "idx": 1074,
+  "key": "Dialog.Text_161",
+  "en": "Approach them. How could they stop you?"
+ },
+ {
+  "idx": 1077,
+  "key": "Dialog.Text_162",
+  "en": "Let the Knights disperse them."
+ },
+ {
+  "idx": 1080,
+  "key": "Dialog.Text_163",
+  "en": "Their minds are not their own! Don't hurt them!"
+ },
+ {
+  "idx": 1082,
+  "key": "Dialog.Text_164",
+  "en": "There's no stopping now; cut your way through them."
+ },
+ {
+  "idx": 1086,
+  "key": "Dialog.Text_167",
+  "en": "Why should a Devil care?"
+ }
+]

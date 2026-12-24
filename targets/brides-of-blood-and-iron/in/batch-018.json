@@ -1,0 +1,277 @@
+[
+ {
+  "idx": 48,
+  "key": "finale.H.Priests.1.result",
+  "en": "You walk toward the river. Behind you come the priests, united in prayer. Further still, a growing mass of people."
+ },
+ {
+  "idx": 2222,
+  "key": "finale.H.Priests.2.ask.deacon",
+  "en": "Even the stern Deacon."
+ },
+ {
+  "idx": 1047,
+  "key": "finale.H.Priests.2.ask.hermit",
+  "en": "Even the gruff Hermit."
+ },
+ {
+  "idx": 1492,
+  "key": "finale.H.Priests.2.ask.inquisitor",
+  "en": "Even the grim Inquisitor."
+ },
+ {
+  "idx": 777,
+  "key": "finale.H.Priests.2.ask.monk",
+  "en": "Even the humble Monk."
+ },
+ {
+  "idx": 1167,
+  "key": "finale.H.Priests.2.ask.win",
+  "en": "You are not one to give orders. You humbly ask the powers that be to assist you. To end the bloodshed. The priests follow."
+ },
+ {
+  "idx": 884,
+  "key": "finale.H.Priests.2.begins",
+  "en": "And then it begins."
+ },
+ {
+  "idx": 1528,
+  "key": "finale.H.Priests.2.chaplain",
+  "en": "Even the stern Chaplain."
+ },
+ {
+  "idx": 759,
+  "key": "finale.H.Priests.2.demand.fail",
+  "en": "You reach out to the river and… You certainly achieve some form of communion with the elemental power. A mass of cold water overwhelms your mind, with only a small light of holy power staying afloat.\n\nWords can't express how you talk to the river itself. Later on, terrified priests will confess that they thought you gone. But for now… the water listens."
+ },
+ {
+  "idx": 121,
+  "key": "finale.H.Priests.2.demand.win",
+  "en": "You are the one destined to end this conflict. You are the one the prophecy names. The land itself is bound to assist you. As you speak your orders, as the priests rain further blessings upon you, it begins."
+ },
+ {
+  "idx": 252,
+  "key": "finale.H.Priests.2.result",
+  "en": "The water starts to rise. Waves crowned with white cover the surface, and a deep distant rumble can be heard. Whispers of miracles spread through the crowd."
+ },
+ {
+  "idx": 561,
+  "key": "finale.H.Priests.3.banner",
+  "en": "The War Maiden's banner is raised high, and even her staunch opponents are in awe."
+ },
+ {
+  "idx": 545,
+  "key": "finale.H.Priests.3.fail",
+  "en": "You attempt to gather your power, but it eludes you. Has it forsaken you? Were you too eager to claim it as your own? A glimmer of steel from the other shore reminds you that your time is running out."
+ },
+ {
+  "idx": 1426,
+  "key": "finale.H.Priests.3.flower.1",
+  "en": "For a moment, you admire the dried petals. It has been with you since the beginning of your quest. You feel it's somehow bound to your soul and destiny."
+ },
+ {
+  "idx": 1427,
+  "key": "finale.H.Priests.3.flower.2",
+  "en": "You are not certain how you learned what you now do, but somehow, you direct all your holy power into the simple object. Though dead, for a moment it regains a semblance of life and a celestial light breaks through its delicate surface."
+ },
+ {
+  "idx": 1429,
+  "key": "finale.H.Priests.3.flower.3",
+  "en": "You toss it into the water, and it floats, slowly, toward the Bridge. And as it reaches it…"
+ },
+ {
+  "idx": 1431,
+  "key": "finale.H.Priests.3.flower.4",
+  "en": "It's as if it were hit by a battering ram. The stones crack and splinter, and the wood shatters. An explosion of power throws water droplets even to where you stand, and everyone watches in amazement.\n\nThe Bridge is gone. On both shores, an awestruck silence falls."
+ },
+ {
+  "idx": 320,
+  "key": "finale.H.Priests.3.plead",
+  "en": "You reach out to the Spring with your newfound power."
+ },
+ {
+  "idx": 639,
+  "key": "finale.H.Priests.3.relic",
+  "en": "You raise the sacred relic high."
+ },
+ {
+  "idx": 580,
+  "key": "finale.H.Priests.3.result",
+  "en": "The Spring, ever blessed, obeys and pours its holy waters generously. The river rises, more akin to a raging sea.\n\nYour companions are awestruck. The gathered crowd weeps for salvation. Thunder rumbles as the water assaults the Bridge with a might that no structure could bear for long."
+ },
+ {
+  "idx": 1591,
+  "key": "finale.H.Priests.3.spring.know",
+  "en": "You remember the Sacred Spring well."
+ },
+ {
+  "idx": 1391,
+  "key": "finale.H.Priests.3.spring.notknow",
+  "en": "You've never seen the Sacred Spring, and yet, here it is in your mind's eye."
+ },
+ {
+  "idx": 416,
+  "key": "finale.H.Priests.3.strike",
+  "en": "You strike the water with all your might, reminding the elemental forces of your power."
+ },
+ {
+  "idx": 1395,
+  "key": "finale.H.Priests.3.symbol",
+  "en": "You raise the symbol of faith high."
+ },
+ {
+  "idx": 959,
+  "key": "finale.H.Priests.4.argue.fail",
+  "en": "Your initial argument fails to sway the beast. \"And tell me,\" it asks, \"what really drives you? Why go to such lengths?\""
+ },
+ {
+  "idx": 887,
+  "key": "finale.H.Priests.4.attack",
+  "en": "Before you can react, the Devil attacks, and its claws cut deep. You fall to your knees, into the raging water. The beast prepares to deal a final blow."
+ },
+ {
+  "idx": 641,
+  "key": "finale.H.Priests.4.die",
+  "en": "\"So… human of you,\" laughs the Devil. \"You will die in any case, you know? Either by the prophecy, if you even believe it, or by my hand.\""
+ },
+ {
+  "idx": 1386,
+  "key": "finale.H.Priests.4.peace",
+  "en": "\"Ah, peace. Yes, they will drop their arms and, oh, how they will adore you,\" the Devil laughs, \"but what meaning does it have? What use is your peace, if bringing it will fulfill the prophecy? They will all burn! And so will we!\""
+ },
+ {
+  "idx": 1568,
+  "key": "finale.H.Priests.4.reject",
+  "en": "You tear your contract to shreds, and the Devil hisses in fear. You feel like a spark of light has been reignited inside your soul."
+ },
+ {
+  "idx": 1311,
+  "key": "finale.H.Priests.4.reject.fail",
+  "en": "Have you lost your contract? Without it, the pact cannot be broken! You hope the sway over your soul you've granted Hell will not be your undoing!"
+ },
+ {
+  "idx": 1347,
+  "key": "finale.H.Priests.5.fail",
+  "en": "You don't know how long you're immersed in your desperate prayer. You drown out the shouts and clashing of steel, willing to give all to prevent this needless bloodshed."
+ },
+ {
+  "idx": 34,
+  "key": "finale.H.Priests.5.generic",
+  "en": "You plead and beg. Why would this power be given unto you, if it all proves futile? Is it not right to simply try and save lives? As tears flow down your face, you raise your hands to the heavens."
+ },
+ {
+  "idx": 1278,
+  "key": "finale.H.Priests.5.praisebe",
+  "en": "The crowd cries and sings their praises unto the heavens. \"The Saint!\" cry out the priests. \"Watch her strike down the Devil! Watch her end the battle!\" You rise, luminous and glorious, and look upon the river once again. The Bridge is gone. The battle's over."
+ },
+ {
+  "idx": 976,
+  "key": "finale.H.Priests.5.win",
+  "en": "And finally, it happens. The waters start rising, with strength almost guaranteed to soon break the Bridge's supports."
+ },
+ {
+  "idx": 53,
+  "key": "finale.H.Priests.6.defiant.win",
+  "en": "You stand proud, daring it to strike you. It tries, with all its might, but this time, it's different. It howls in pain."
+ },
+ {
+  "idx": 775,
+  "key": "finale.H.Priests.6.ending",
+  "en": "All over the other shore, men are dropping their weapons and falling to their knees, enemies fall into one another's embrace, and all over the land your name is praised."
+ },
+ {
+  "idx": 866,
+  "key": "finale.H.Priests.6.humble.win",
+  "en": "You bow your head and submit. What is your fate compared to all those poor souls dying in the war? The Devil strikes again and… you hear its howl of pain."
+ },
+ {
+  "idx": 1360,
+  "key": "finale.H.Priests.6.win",
+  "en": "The hand about to touch you crumbles to dust, and after a short thrashing panic, the beast's entire body disintegrates.\n\nWhat are the powers of Hell compared to your sacrifice? What is a mere monster compared to the one ascending as the prophecy foretold?"
+ },
+ {
+  "idx": 613,
+  "key": "finale.H.Priests.desc.1",
+  "en": "They've gathered here, awaiting your arrival. \"Blessings upon you.\""
+ },
+ {
+  "idx": 868,
+  "key": "finale.H.Priests.desc.1.b",
+  "en": "You know what to do next, but the growing crowd pushes on, blocking your way. So many want to see you; some even try to touch the fabric of your dress."
+ },
+ {
+  "idx": 795,
+  "key": "finale.H.Priests.desc.1.chaplain",
+  "en": "intones the Chaplain."
+ },
+ {
+  "idx": 589,
+  "key": "finale.H.Priests.desc.1.deacon",
+  "en": "intones the Deacon."
+ },
+ {
+  "idx": 762,
+  "key": "finale.H.Priests.desc.1.followup",
+  "en": "The others follow, and as they do, more and more people gather, eager to see the one of such humble origin being anointed."
+ },
+ {
+  "idx": 1500,
+  "key": "finale.H.Priests.desc.1.hermit",
+  "en": "intones the Hermit."
+ },
+ {
+  "idx": 886,
+  "key": "finale.H.Priests.desc.1.inquisitor",
+  "en": "intones the Inquisitor."
+ },
+ {
+  "idx": 1912,
+  "key": "finale.H.Priests.desc.1.monk",
+  "en": "intones the Monk."
+ },
+ {
+  "idx": 614,
+  "key": "finale.H.Priests.desc.2",
+  "en": "Townsmen, Soldiers, and others, all waiting for the miracle to end the bloodshed. The water is cold as you stand knee-deep in the river. You can feel its primordial power. Power that responds to God alone. The time of the prophecy has come. It shall respond to you as well."
+ },
+ {
+  "idx": 615,
+  "key": "finale.H.Priests.desc.3",
+  "en": "No. There will be no more bloodshed today."
+ },
+ {
+  "idx": 1570,
+  "key": "finale.H.Priests.desc.3.battle",
+  "en": "Standing in the rumbling water, feeling its cold mass rising and growing, you see warring sides already spilling blood on the far shore."
+ },
+ {
+  "idx": 808,
+  "key": "finale.H.Priests.desc.3.nobattle",
+  "en": "Standing in the rumbling water, feeling its cold mass rising and growing, you see the enemies gathering on the other shore."
+ },
+ {
+  "idx": 616,
+  "key": "finale.H.Priests.desc.4",
+  "en": "\"Why?\" You hear a voice, and the stench of sulfur assaults your senses. \"Why work for the End of Days?\" asks a horned beast treading water right beside you.\n\nThe priests are frozen in terror. In the crowd, panic arises. It's up to you to solve this. You turn toward the Devil."
+ },
+ {
+  "idx": 617,
+  "key": "finale.H.Priests.desc.5",
+  "en": "Despite the raging water, the Bridge holds."
+ },
+ {
+  "idx": 42,
+  "key": "finale.H.Priests.desc.5.battle",
+  "en": "On the far shore, the battle rages, and you fear you don't have long until it spills across the Bridge and floods the city once again."
+ },
+ {
+  "idx": 101,
+  "key": "finale.H.Priests.desc.5.nobattle",
+  "en": "With forces amassed on both shores, you fear you won't have much time until violence reigns again."
+ },
+ {
+  "idx": 619,
+  "key": "finale.H.Priests.desc.6",
+  "en": "\"It's hopeless, don't you see?\" asks the Devil, with what seems to be genuine concern. \"Let the world live.\" It points its clawed finger at your heart. \"If you will just let go of this foolish quest, all will be well. If not… there's no sacrifice too great for me. You may yet bring forth the end. But I will not let you live.\""
+ }
+]

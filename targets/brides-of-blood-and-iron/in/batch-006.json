@@ -1,0 +1,182 @@
+[
+ {
+  "idx": 1847,
+  "key": "Action.DisplayText.Text_1234",
+  "en": "\"It's something,\" sighs the Quartermaster, \"but I won't be able to feed the men with such a small amount. Unless you're able to magically summon more, it still doesn't help us much…\"\n\n[[s:lose.last-scanned]]\n[[s:gain.coin.1]]\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 1850,
+  "key": "Action.DisplayText.Text_1235",
+  "en": "\"We have our own problems to solve!\" they say. \"And if you help us, we'll follow you to whatever goal you wish!\""
+ },
+ {
+  "idx": 1855,
+  "key": "Action.DisplayText.Text_1236",
+  "en": "\"The woods are to the south. Beware; they are dangerous! If you don't know where you're going, you will surely wander in vain!\" You strain your memory as he describes the path to you, and as he finishes, you're sure you'll be able to find the dark tree.\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1858,
+  "key": "Action.DisplayText.Text_1237",
+  "en": "You look at the meager supplies you've brought. You reach deep inside, to the source of the power you've been blessed with. It would take a miracle, they said… and the power slips away. What have you done wrong?\n\n[[s:lose.intelligence.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1864,
+  "key": "Action.DisplayText.Text_1238",
+  "en": "\"Truly, you must be blessed,\" says the Quartermaster. \"Why else would one so noble take pity upon common men? I know we can't do much to help you, for we are not the warriors of your prophecy. But you have our eternal gratitude.\"\n\n[[s:gain.exp.2]]\n[[s:gain.dice.all]]"
+ },
+ {
+  "idx": 1868,
+  "key": "Action.DisplayText.Text_1239",
+  "en": "\"We are but common men caught up in events much grander than us… just as you are. This was never our war, and we are tired of wars.\" Many Soldiers nod in agreement. \"We will walk with you when the time comes.\"\n\n[[s:progress.feedback.common]]"
+ },
+ {
+  "idx": 1851,
+  "key": "Action.DisplayText.Text_1240",
+  "en": "\"We have been fighting for a long time,\" he says, and many Soldiers nod in agreement. \"We have seen many cities, and in them many temples. And none of them held power such as you do. When you need us, we'll go with you.\"\n\n[[s:progress.feedback.common]]"
+ },
+ {
+  "idx": 1854,
+  "key": "Action.DisplayText.Text_1241",
+  "en": "The war has severely reduced their supplies, but coin is always in demand.\n\n[info]Use the Quartermaster's Trade Stack.[/info]"
+ },
+ {
+  "idx": 1861,
+  "key": "Action.DisplayText.Text_1242",
+  "en": "You look at the meager supplies you've brought. You reach deep inside, to the source of the power you've been blessed with. It would take a miracle, they said…"
+ },
+ {
+  "idx": 1862,
+  "key": "Action.DisplayText.Text_1243",
+  "en": "You breathe deep and lay your hands upon those earthly goods… And you take a portion and give it to a Soldier. And then another. And many, many more, as the food seems endless. They whisper of saints and miracles. Tired, you give them a weak smile.\n\n[[s:lose.power.1]]"
+ },
+ {
+  "idx": 1869,
+  "key": "Action.DisplayText.Text_1244",
+  "en": "\"We're running very low on food. Any help is appreciated.\""
+ },
+ {
+  "idx": 1871,
+  "key": "Action.DisplayText.Text_1245",
+  "en": "\"It's something,\" sighs the Quartermaster, \"but I won't be able to feed all the men with such a small amount. Unless you're able to magically summon more, it still doesn't help us much…\"\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1878,
+  "key": "Action.DisplayText.Text_1246",
+  "en": "\"I understand. None of us has very much.\""
+ },
+ {
+  "idx": 1885,
+  "key": "Action.DisplayText.Text_1248",
+  "en": "\"The path is dark, and the devil is powerful. I will not have anyone risk their life in vain. I will not show you the path unless you have a fire with you.\""
+ },
+ {
+  "idx": 1888,
+  "key": "Action.DisplayText.Text_1249",
+  "en": "His goons notice you watching. You leave before they take further interest in you.\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1874,
+  "key": "Action.DisplayText.Text_1250",
+  "en": "Interesting: the Inquisitor, despite his angry facade, is oddly compassionate to his prisoners. His servants seem to be the real brutes. You breathe in relief. Gaining his approval may yet be possible.\n\n[[s:gain.dice.1]]\n[[s:gain.dexterity.1]]"
+ },
+ {
+  "idx": 1877,
+  "key": "Action.DisplayText.Text_1251",
+  "en": "That night, you dream of the dead. They surround you, grasping with their cold hands, tearing down crests and banners. You still feel their chill as you wake.\n\n[[cs:events.dreams.echo]]"
+ },
+ {
+  "idx": 1881,
+  "key": "Action.DisplayText.Text_1252",
+  "en": "That night, you dream of steel. You wade through a field of blood, surrounded by shields, their crests covered in gore. You can still smell it even after you wake.\n\n[[cs:events.dreams.echo]]"
+ },
+ {
+  "idx": 1882,
+  "key": "Action.DisplayText.Text_1253",
+  "en": "That night, you dream of water. It washes over you in a great wave that crushes stones and breaks spears. You wake up drenched in sweat.\n\n[[cs:events.dreams.echo]]"
+ },
+ {
+  "idx": 1887,
+  "key": "Action.DisplayText.Text_1254",
+  "en": "That night, you dream of a crowd, vast beyond imagining, standing in awestruck silence. They surround you on all sides, holding various crests and sigils, watching you with adoration. It's quiet when you wake up.\n\n[[cs:events.dreams.echo]]"
+ },
+ {
+  "idx": 1891,
+  "key": "Action.DisplayText.Text_1255",
+  "en": "That night, you dream of ruins. Banners bearing colorful crests wave over them, and you stand above them all, your dress billowing in the wind. You can still feel its touch as you wake.\n\n[[cs:events.dreams.echo]]"
+ },
+ {
+  "idx": 1892,
+  "key": "Action.DisplayText.Text_1256",
+  "en": "That night you dream of altars and towers, dead and hollow. You walk through an empty temple, while outside an unseen crowd chants your name. You can still hear them as you wake up.\n\n[[cs:events.dreams.echo]]"
+ },
+ {
+  "idx": 1899,
+  "key": "Action.DisplayText.Text_1257",
+  "en": "You seem to be well on your path, child. If you wish to change it, there's still time, but hurry!\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1900,
+  "key": "Action.DisplayText.Text_1258",
+  "en": "There are two paths before you, and you are trying to walk along both. Perhaps it is time to choose your fate.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1905,
+  "key": "Action.DisplayText.Text_1259",
+  "en": "\"Oh, the Righteous one! You've found me again.\" She smiles at you, and her eyes are like pools of liquid fire. Are you the only one seeing this? \"May you find your destiny!\"\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1889,
+  "key": "Action.DisplayText.Text_1260",
+  "en": "\"Hello, my Humble kin!\" she smiles. A halo of light surrounds her, but no one seems to notice. \"I felt you'd be the one to make it here.\"\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1895,
+  "key": "Action.DisplayText.Text_1261",
+  "en": "\"There are ruins in your future, Wise one. Make of that what you will,\" she says… or rather, you hear her voice. You don't think she moved her mouth. \"Good luck on your journey.\"\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1896,
+  "key": "Action.DisplayText.Text_1262",
+  "en": "\"Where I am, there you will be. Victory will be yours, and you will be called the savior as I disappear into smoke. Go, walk your path. Blood and iron follow you.\"\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1903,
+  "key": "Action.DisplayText.Text_1263",
+  "en": "\"Where you go, peace will bloom. By your light, brothers shall embrace. No blood. Only water, rising in a great tide. Go, walk your path. Blood and iron follow you.\"\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1907,
+  "key": "Action.DisplayText.Text_1264",
+  "en": "\"Where you go, the steeples of faith will turn to ash. Fires of rage will claim them, and you will stand in their stead. Go, walk your path. Blood and iron follow you.\"\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1908,
+  "key": "Action.DisplayText.Text_1265",
+  "en": "She smiles. \"If that's what you seek, I am right here, willing to lend my banner. Tell me: are you armed?\""
+ },
+ {
+  "idx": 1915,
+  "key": "Action.DisplayText.Text_1266",
+  "en": "He roars, raising his axe. His attack is relentless! You try to strike back, but your power won't manifest. There's a strange, dark aura around him, ancient beyond belief. The others watch, but don't intervene. You must retreat in shame!\n\n[[s:lose.power.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1919,
+  "key": "Action.DisplayText.Text_1267",
+  "en": "\"If you really are the One, I may not be of much help, but I've been observing the Maid for quite some time, and she speaks some… interesting wisdom.\" He gives you something confiscated from a witch, hoping you'll put it to better use.\nHis goons watch disapprovingly.\n\n[[s:gain.herbs]]\n[[s:gain.exp.2]]"
+ },
+ {
+  "idx": 1921,
+  "key": "Action.DisplayText.Text_1268",
+  "en": "You speak of his vile crimes, as you heard in the Village, and the Inquisitor is impressed. \"Either you read thoughts,\" he jokes in a slightly nervous voice, \"or you have an aptitude for my calling.\"\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1926,
+  "key": "Action.DisplayText.Text_1269",
+  "en": "[[cs:poi.inquisitor.crosier]]\nSeeing you touch a holy symbol, he calms down immediately. \"I'm sorry for my outburst,\" he says. \"You wouldn't believe how many demons and witches have sprung up nowadays… It's as if Hell has opened its gates. Dark times, dark times…\""
+ },
+ {
+  "idx": 1911,
+  "key": "Action.DisplayText.Text_1270",
+  "en": "He points a finger at you, and his goons give chase. You run before they get their hands on you, but you're exhausted, and your dignity suffers.\n\n[[s:lose.dice.1]]"
+ }
+]

@@ -1,0 +1,272 @@
+[
+ {
+  "idx": 654,
+  "key": "poi.bandit.comeout",
+  "en": "You notice a shadow lurking near the path. \"Come out!\" you command."
+ },
+ {
+  "idx": 766,
+  "key": "poi.bandit.expect",
+  "en": "Perhaps he didn't expect you to put up a fight!"
+ },
+ {
+  "idx": 337,
+  "key": "poi.bandit.fail",
+  "en": "He still has the advantage!\nHe shoots another arrow, barely missing, and you're forced to run! But it was not all fruitless. You now know it's not a ghost, but a regular man."
+ },
+ {
+  "idx": 1502,
+  "key": "poi.bandit.watched",
+  "en": "You're uncertain whether it's by a natural or a miraculous sense, but you're sure you're being watched."
+ },
+ {
+  "idx": 1722,
+  "key": "poi.bandits.desc.inner",
+  "en": "The thicket seems utterly impenetrable. Should you really be here? Where do the forest paths lead?"
+ },
+ {
+  "idx": 188,
+  "key": "poi.bandits.desc.outer",
+  "en": "The woods are dark and dangerous."
+ },
+ {
+  "idx": 1503,
+  "key": "poi.battlefield.desc.inner",
+  "en": "The dead of both sides lie at peace, their discarded weapons strewn around. Scavengers, both animal and human, prowl the shadows."
+ },
+ {
+  "idx": 6,
+  "key": "poi.battlefield.desc.outer",
+  "en": "What was once a verdant field now lies covered by blood and iron."
+ },
+ {
+  "idx": 518,
+  "key": "poi.battlefield.monk.arrive",
+  "en": "The Monk arrives soon after word of your deed reaches him. He's breathing heavily; he must have run the entire way!"
+ },
+ {
+  "idx": 1356,
+  "key": "poi.battlefield.stealing",
+  "en": "Sometimes, stealing from the dead is profitable."
+ },
+ {
+  "idx": 2079,
+  "key": "poi.bishop.desc.inner",
+  "en": "His eyes fix on a single point. You don't need a prophecy to know he's watching Joan rally her troops in the distance. \"You're the witch they speak of,\" he greets you as you approach. \"Know that I'm a real miracle worker, and I don't take kindly to false ones.\" His entourage of priests nods in agreement."
+ },
+ {
+  "idx": 318,
+  "key": "poi.bishop.desc.outer",
+  "en": "The Bishop watches the camp from the battlements."
+ },
+ {
+  "idx": 1611,
+  "key": "poi.bishop.faithoff.1.generic",
+  "en": "He strikes the stones beneath his feet with his staff, and the stones shake."
+ },
+ {
+  "idx": 1361,
+  "key": "poi.bishop.faithoff.1.item",
+  "en": "You raise your hand holding the focus of your power, and it burns with light too bright to look upon. The Bishop takes several shaky steps back, reaching the edge of the wall. You follow."
+ },
+ {
+  "idx": 1590,
+  "key": "poi.bishop.faithoff.1.win",
+  "en": "You simply look at him, and your gaze is of light and fire. He takes several shaky steps back, reaching the edge of the wall. You follow."
+ },
+ {
+  "idx": 626,
+  "key": "poi.bishop.faithoff.2.fail",
+  "en": "You take a step toward him, and yet you can't approach him, as if there was a wall between you! \"Begone, False Prophet!\" he screams."
+ },
+ {
+  "idx": 1535,
+  "key": "poi.bishop.faithoff.2.power",
+  "en": "You reach out toward him and he, as if struck by a battering ram, takes one more step back. It's all that's needed. He takes one more step back, trips, and goes flying far, far down."
+ },
+ {
+  "idx": 120,
+  "key": "poi.bishop.faithoff.2.shove",
+  "en": "You approach him and, without even expending your powers, simply push him. It's all that's needed. He takes one more step back, trips, and goes flying far, far down."
+ },
+ {
+  "idx": 599,
+  "key": "poi.bishop.faithoff.2.win.staff",
+  "en": "Only his staff remains. Terrified silence surrounds you."
+ },
+ {
+  "idx": 2253,
+  "key": "poi.bishop.faithoff.fail",
+  "en": "You call upon your power and… nothing happens. Has it forsaken you? The Bishop strikes the stones beneath his feet with his staff. You are sent reeling back as he laughs.\n\nHis retinue looks at you with pity."
+ },
+ {
+  "idx": 611,
+  "key": "poi.bishop.faithoff.win.H",
+  "en": "\"Arrogant, as he always was,\" sighs the aide, \"and defeated by one so humble. We lack the Bishop's authority, but nonetheless accept this blessing. May it help you bring the peace you crave.\""
+ },
+ {
+  "idx": 621,
+  "key": "poi.bishop.faithoff.win.R",
+  "en": "\"And so his arrogance is punished,\" sighs the aide. \"None of us have the Bishop's authority, but nonetheless accept this blessing, Noble One. May it guide you on your path to victory.\""
+ },
+ {
+  "idx": 624,
+  "key": "poi.bishop.faithoff.win.W",
+  "en": "\"I don't know whether you're the One,\" he whispers, \"but it will be best if you leave.\""
+ },
+ {
+  "idx": 3,
+  "key": "poi.bishop.item",
+  "en": "\"This can certainly prove that you are a saint!\" they whisper. \"No witch would dare to touch this!\""
+ },
+ {
+  "idx": 1459,
+  "key": "poi.bishop.joan.fail",
+  "en": "\"Why would I talk to you, False Prophet?\" he sneers and shoves you away with his staff. You trip, and both your body and dignity suffer."
+ },
+ {
+  "idx": 551,
+  "key": "poi.bishop.joan.win",
+  "en": "\"The time will come,\" he says absently, barely paying attention to you, \"for her to go. Too long have we tolerated all this witchcraft.\" He finally notices that it was you asking the question.\n\"You! You're no better than her; leave and repent, lest I smite you!\" One of his aides apologetically puts a small gift into your hand."
+ },
+ {
+  "idx": 58,
+  "key": "poi.bishop.retinue.fail",
+  "en": "The Bishop's retinue is beckoning you with subtle gestures, but you can't seem to find a moment when he's distracted enough for you to slip by him to reach them."
+ },
+ {
+  "idx": 1497,
+  "key": "poi.bishop.retinue.win",
+  "en": "You sneak behind him as he's busy staring hatefully at Joan, and you manage to steal a short whispered conversation with his retinue of priests. \"Chosen one or not, you're unlikely to get his help,\" says his head attendant, \"unless you show him a miracle here and now. And even then, he'll require some convincing on my part.\""
+ },
+ {
+  "idx": 865,
+  "key": "poi.boatmen.desc.inner",
+  "en": "Some rugged men tend to their boats on the shore. They seem grim and unwelcoming when you approach them, and their spirits drop even further when one of them pulls up an empty net from the water. \"No fish for days,\" one says. \"Are we to starve?\""
+ },
+ {
+  "idx": 1249,
+  "key": "poi.boatmen.desc.outer",
+  "en": "Boats along the shore suggest the Fishermen's camp."
+ },
+ {
+  "idx": 1561,
+  "key": "poi.bridge.desc.inner",
+  "en": "The Bridge is the only way to the enemy territory."
+ },
+ {
+  "idx": 543,
+  "key": "poi.bridge.desc.inner.nothing",
+  "en": "The eerie presence is gone."
+ },
+ {
+  "idx": 2172,
+  "key": "poi.bridge.desc.inner.presence",
+  "en": "An eerie presence can be felt when you arrive."
+ },
+ {
+  "idx": 40,
+  "key": "poi.bridge.desc.outer",
+  "en": "If the attackers took over the Bridge, it would be a disaster."
+ },
+ {
+  "idx": 987,
+  "key": "poi.cathedral.H",
+  "en": "The Deacon approaches you, admiration on his face. \"Could one of such humble origins truly be the One Foretold? I had my doubts, but I see the well is purified as if… by a miracle!\" He breathes in the air, cleansed of its stench. \"Take this blessing, Humble One. May it guide you.\""
+ },
+ {
+  "idx": 988,
+  "key": "poi.cathedral.R",
+  "en": "The Deacon approaches you. \"Truly, you must be the one she has foretold! The well is clean again, as if… as if by a miracle!\" In his eyes, no longer fearful, you see true admiration. \"Be blessed, Noble One!\""
+ },
+ {
+  "idx": 991,
+  "key": "poi.cathedral.W",
+  "en": "The Deacon approaches you, still fearful. \"They call you a witch,\" he says \"And while I know your destiny is not bound to mine, I don't think they are right. Have faith, and stay true to your course.\""
+ },
+ {
+  "idx": 273,
+  "key": "poi.cathedral.ask.destiny",
+  "en": "\"If you want to prove you are the One, you need to seek no further than in this very Cathedral!\""
+ },
+ {
+  "idx": 1337,
+  "key": "poi.cathedral.ask.fail",
+  "en": "You look into the Deacon's eyes, but his gaze reveals nothing. You only see the reflection of your own, uncertain, face.\n\n\"Just as I thought,\" he says. \"Another fraud.\""
+ },
+ {
+  "idx": 1430,
+  "key": "poi.cathedral.ask.item.well.active",
+  "en": "\"This could be just what we need here! Are you willing to drop it down the well?\""
+ },
+ {
+  "idx": 888,
+  "key": "poi.cathedral.ask.item.well.deny",
+  "en": "\"A pity. Are we to drink poison?\""
+ },
+ {
+  "idx": 673,
+  "key": "poi.cathedral.ask.item.well.inactive",
+  "en": "\"This could be useful if you were interested in helping us!\""
+ },
+ {
+  "idx": 1351,
+  "key": "poi.cathedral.ask.win.1",
+  "en": "You look deep into his eyes and see in them the reflections of his mind. And you understand. A vile poison has polluted the water of the well nearby."
+ },
+ {
+  "idx": 1352,
+  "key": "poi.cathedral.ask.win.2",
+  "en": "If you were truly a saint, a holy object you'd drop into the well would surely purify it. You give the Deacon a knowing smile. He recoils."
+ },
+ {
+  "idx": 961,
+  "key": "poi.cathedral.desc.inner.after",
+  "en": "The Cathedral is silent. A murmur of prayers dies down as you enter."
+ },
+ {
+  "idx": 184,
+  "key": "poi.cathedral.drop.fail",
+  "en": "You realize you need something holy to purify the water. You stand over the well, looking a bit helpless, until the gathering crowd's hushed laughs drive you away."
+ },
+ {
+  "idx": 627,
+  "key": "poi.cathedral.drop.holy",
+  "en": "You drop the holy item into the dark water while murmuring a short prayer. The gathered watch in anticipation."
+ },
+ {
+  "idx": 37,
+  "key": "poi.cathedral.drop.relic",
+  "en": "You drop the priceless relic into the dark water, and the gathered crowd gasps."
+ },
+ {
+  "idx": 2254,
+  "key": "poi.cathedral.drop.result",
+  "en": "There's a burst of light, and the putrid stench hanging over the well becomes a sweet fragrance."
+ },
+ {
+  "idx": 137,
+  "key": "poi.cathedral.pray.high",
+  "en": "You pray for guidance and strength. Your heart is pure, and you feel secure on your path."
+ },
+ {
+  "idx": 540,
+  "key": "poi.cathedral.pray.low",
+  "en": "You pray, but you feel the weight of your sins. You must return to the path of light if you wish to control your power."
+ },
+ {
+  "idx": 1425,
+  "key": "poi.chaplain.H",
+  "en": "\"What meaning can petty wars have in comparison to God's will? I'm bound to Him more than to any mortal conflict. I'll be there when you need me.\""
+ },
+ {
+  "idx": 1433,
+  "key": "poi.chaplain.R",
+  "en": "\"You require much of me,\" he sighs. \"But alas, you've been chosen by God, and it is to Him that my loyalty belongs, more than to any kings.\""
+ },
+ {
+  "idx": 1434,
+  "key": "poi.chaplain.W",
+  "en": "\"I am your enemy and not even involved in the fate you were promised. And still, you would do such a thing? I can't help you much, but I wish you luck and bless you upon your quest.\""
+ }
+]

@@ -1,0 +1,227 @@
+[
+ {
+  "idx": 984,
+  "key": "finale.H.4.peace.fail",
+  "en": "You plead, and your words fall upon deaf years. You explain your quest and your pure intentions, and you are ignored. At this point, you can no longer restrain your followers."
+ },
+ {
+  "idx": 1495,
+  "key": "finale.H.4.peace.knight",
+  "en": "The guard doesn't know you, and yet he makes his choice."
+ },
+ {
+  "idx": 1565,
+  "key": "finale.H.4.peace.old",
+  "en": "The Old Knight makes his choice."
+ },
+ {
+  "idx": 47,
+  "key": "finale.H.4.peace.trust",
+  "en": "He places his trust in the one who gathered such a crowd through her humility."
+ },
+ {
+  "idx": 1598,
+  "key": "finale.H.4.peace.win",
+  "en": "You plead, and by divine will, it's impossible for them to see your intentions as anything other than pure."
+ },
+ {
+  "idx": 1039,
+  "key": "finale.H.4.result",
+  "en": "Your flock of faithful crosses the river, entering the land now held by the enemy. Your true challenge awaits. Can you, with your faith alone, make them forsake their life of war?"
+ },
+ {
+  "idx": 1620,
+  "key": "finale.H.4.storm.fail",
+  "en": "The battle is long and bloody, and you cry over this unnecessary loss of life. Maybe you're not the one destined to fulfill the prophecy?"
+ },
+ {
+  "idx": 595,
+  "key": "finale.H.4.storm.generic",
+  "en": "You don't need to ask. The crowd, filled with zealous fervor, storms the gate, and the guards, few in number, are powerless to stop them."
+ },
+ {
+  "idx": 586,
+  "key": "finale.H.4.storm.win",
+  "en": "The fight is short and bloodless, as your opponents quickly surrender."
+ },
+ {
+  "idx": 1357,
+  "key": "finale.H.5.break.generic",
+  "en": "Then, with strength granted to you by the divine, you break it in half. Now they listen."
+ },
+ {
+  "idx": 1358,
+  "key": "finale.H.5.fail",
+  "en": "But it's not enough. Whatever sway you may have over their souls, they fear their leaders too much to consider a change of heart."
+ },
+ {
+  "idx": 640,
+  "key": "finale.H.5.gifts.win",
+  "en": "Hands bearing gifts confront those clutching weapons. Many tales will be told of this moment, no doubt. Finally, they're willing to listen."
+ },
+ {
+  "idx": 801,
+  "key": "finale.H.5.int.win",
+  "en": "You speak of the devastation already wrought. Of the horrors of war, and how the squabbles of lords and ladies hurt the ordinary men. Men such as themselves."
+ },
+ {
+  "idx": 638,
+  "key": "finale.H.5.reaction",
+  "en": "Some of the foreign warriors are hesitating, maybe willing to accept your words."
+ },
+ {
+  "idx": 880,
+  "key": "finale.H.5.shield",
+  "en": "You take the shield and weigh it in your hands."
+ },
+ {
+  "idx": 816,
+  "key": "finale.H.5.speak",
+  "en": "You speak of peace brought by the Lord. You speak of the prophecy, that you are to be the one to end the war, and that going against you is going against God's Will."
+ },
+ {
+  "idx": 1368,
+  "key": "finale.H.5.understand",
+  "en": "They understand you, somehow. Or do you speak in their language?"
+ },
+ {
+  "idx": 1574,
+  "key": "finale.H.5.weapon",
+  "en": "You take the weapon and weigh it in your hands."
+ },
+ {
+  "idx": 542,
+  "key": "finale.H.5.win",
+  "en": "The Soldiers fear their masters, that is true, but they fear God even more. After a long pause, one man drops his weapon."
+ },
+ {
+  "idx": 778,
+  "key": "finale.H.5.win.reaction.win",
+  "en": "You speak of how you're all brothers and sisters under the Divine light, and of how the prophecy foretells the end of senseless bloodshed."
+ },
+ {
+  "idx": 879,
+  "key": "finale.H.6.fight.fail",
+  "en": "A blade is raised, ready to end your life; then it falls, dropped from the hesitant hand. Would an impostor really give her life for a quest that seems so pure?"
+ },
+ {
+  "idx": 1581,
+  "key": "finale.H.6.fight.win",
+  "en": "You stand proud and defiant in the face of death. His crest and tongue are foreign, but his intent is clear. He raises his blade high. You don't flinch, but he hesitates, admiring your conviction. Others, closing in to attack your flock, stop in their tracks as well, and lower their weapons."
+ },
+ {
+  "idx": 56,
+  "key": "finale.H.6.humble.fail",
+  "en": "You lower your head, ready for the final blow. Gone are your brief dreams of greatness. Perhaps it's your hubris being punished?\n\nThe strike never comes. You hear sobbing, and a sound of steel hitting the ground. As you raise your eyes, you realize the foreign warrior could not, in this fateful moment, compel himself to end an innocent life."
+ },
+ {
+  "idx": 1583,
+  "key": "finale.H.6.humble.followup",
+  "en": "All around, others follow, and soon, where the battle once raged, oaths of brotherhood are exchanged between the defenders and invaders. Between the noble and the poor.\n\nAll praise their saint. One who saw the good in their hearts and with her holy power, brought it to the light. You don't seek their applause. You never did."
+ },
+ {
+  "idx": 1496,
+  "key": "finale.H.6.humble.win",
+  "en": "In this moment of violence, you radiate peace and humility, and no man of conscience could bear to end your life.\nThe one about to execute you starts weeping."
+ },
+ {
+  "idx": 797,
+  "key": "finale.H.Common.1.generic.fail",
+  "en": "For a long while, it's too much to bear. The wails of the sick and injured, the desperate pleas… and you, their miracle worker, unable to do anything for them. For a moment, you forget about your quest, and you give words of encouragement, the only thing you have."
+ },
+ {
+  "idx": 925,
+  "key": "finale.H.Common.1.help.fail",
+  "en": "You try, and fail, to bring them any kind of solace."
+ },
+ {
+  "idx": 750,
+  "key": "finale.H.Common.1.help.win",
+  "en": "Ever humble, even in the eve of her triumph. That's how they will speak of the moment when you paused in your quest to assist the sick, hungry and injured. They followed you before. Now they truly adore you. The time you lost is easily regained as the enthusiastic crowd rushes forward."
+ },
+ {
+  "idx": 1653,
+  "key": "finale.H.Common.1.leave.fail",
+  "en": "You attempt to head out, but the thick crowd is impenetrable."
+ },
+ {
+  "idx": 810,
+  "key": "finale.H.Common.1.leave.win",
+  "en": "Time is of the essence. You must reach your destination as soon as you can, and the weak can't delay you. Some are left behind, but most of the crowd follows, easily keeping up, and even getting ahead of you. The weakest? They will be denied witnessing what is to come. You silence your compassion."
+ },
+ {
+  "idx": 196,
+  "key": "finale.H.Common.desc.1",
+  "en": "They have gathered here in large numbers, eager to help you to bring the peace you promised."
+ },
+ {
+  "idx": 198,
+  "key": "finale.H.Common.desc.2",
+  "en": "Strange is this army of yours. A colorful crowd of the poor and humble, united in their purpose and their faith… faith in you. Is it not miraculous enough that you brought them together? No. More is to be done. On the other shore, more lost souls await."
+ },
+ {
+  "idx": 201,
+  "key": "finale.H.Common.desc.3",
+  "en": "They are restless. They are losing their zeal. You worked so hard to get them together. Is it so easy to lose them?\nYou weigh your next words carefully."
+ },
+ {
+  "idx": 202,
+  "key": "finale.H.Common.desc.4",
+  "en": "On this sacred quest, a mundane obstacle blocks your way. The gate has been locked and barred, those manning it afraid of you and your followers."
+ },
+ {
+  "idx": 1353,
+  "key": "finale.H.Common.desc.4.Old",
+  "en": "The Old Knight might have made some exceptions, but he can't be swayed to let through a crowd so large."
+ },
+ {
+  "idx": 208,
+  "key": "finale.H.Common.desc.5",
+  "en": "Bristling with steel, an army stands ahead. They shout in a foreign tongue, raising their weapons."
+ },
+ {
+  "idx": 52,
+  "key": "finale.H.Common.desc.5.battle",
+  "en": "The battle rages on the other shore, but your group has caused concern to the fighting forces. Soon, an armed unit rushes to intercept you."
+ },
+ {
+  "idx": 1619,
+  "key": "finale.H.Common.desc.5.followup",
+  "en": "You fear it won't be easy to sway them to the path of peace. It would take… a miracle?"
+ },
+ {
+  "idx": 1320,
+  "key": "finale.H.Common.desc.5.traitors",
+  "en": "You understand enough. They see their own brothers among your followers, and they condemn them as traitors."
+ },
+ {
+  "idx": 209,
+  "key": "finale.H.Common.desc.6",
+  "en": "They still don't trust you. They still fear their masters more than they believe in you. What nefarious purpose could they possibly see in you? Armed men approach, ready to slaughter your followers."
+ },
+ {
+  "idx": 2140,
+  "key": "finale.H.Common.desc.intro",
+  "en": "The poor, the meek, and the lowest have heeded your call. Many bear the cruel marks of war, plague and famine, and turn to you for further help. Their saint, they call you. Their symbol of hope."
+ },
+ {
+  "idx": 1944,
+  "key": "finale.H.Priests.1.force.fail",
+  "en": "The crowd presses, surrounding you tightly in a suffocating wave. They want to touch the miracle worker, give praise to her and her retinue. When you finally break free, you are exhausted and aching. Your escort of priests had to resort to brute force, but you are through."
+ },
+ {
+  "idx": 1050,
+  "key": "finale.H.Priests.1.force.win",
+  "en": "They part before you, recoiling from your aura of majesty. Few would call you the Humble now. What has become of you?"
+ },
+ {
+  "idx": 1042,
+  "key": "finale.H.Priests.1.nice.fail",
+  "en": "They called you the Humble. Now, who could say, seeing you surrounded by the adoring crowd. Despite the priests' objections, you lack the willpower to leave their admiring praise. They hold you and your companions in place, eager to touch the ones so holy. It takes a long time to break through the crowd, still leaving many disappointed."
+ },
+ {
+  "idx": 1435,
+  "key": "finale.H.Priests.1.nice.win",
+  "en": "They called you the Humble. Even now, as celestial power flows through you, you still don't rise above those who just wanted to witness something great. You let them greet you, even touch you, and they let you through. The priests scoff at the masses at first, but soon follow your example."
+ }
+]

@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 1092,
+  "key": "Dialog.Text_168",
+  "en": "Have the Knights remove it."
+ },
+ {
+  "idx": 1094,
+  "key": "Dialog.Text_169",
+  "en": "Banish the creature."
+ },
+ {
+  "idx": 1085,
+  "key": "Dialog.Text_171",
+  "en": "Command the Cathedral to crumble."
+ },
+ {
+  "idx": 1089,
+  "key": "Dialog.Text_172",
+  "en": "Strike the stones. Bring it all down."
+ },
+ {
+  "idx": 1095,
+  "key": "Dialog.Text_175",
+  "en": "Force your way through."
+ },
+ {
+  "idx": 1099,
+  "key": "Dialog.Text_176",
+  "en": "Be kind. You want peace."
+ },
+ {
+  "idx": 1109,
+  "key": "Dialog.Text_179",
+  "en": "It's trying to trick you! Banish the beast."
+ },
+ {
+  "idx": 1097,
+  "key": "Dialog.Text_180",
+  "en": "You do what you must. Explain your actions."
+ },
+ {
+  "idx": 1101,
+  "key": "Dialog.Text_181",
+  "en": "You made a dark deal once. Reject it."
+ },
+ {
+  "idx": 1104,
+  "key": "Dialog.Text_182",
+  "en": "Demand the river's obedience."
+ },
+ {
+  "idx": 1110,
+  "key": "Dialog.Text_184",
+  "en": "Strike the water! Make sure it understands!"
+ },
+ {
+  "idx": 1112,
+  "key": "Dialog.Text_185",
+  "en": "Reach out to the Spring and plead."
+ },
+ {
+  "idx": 1114,
+  "key": "Dialog.Text_186",
+  "en": "Speak to the water; let it redouble its efforts."
+ },
+ {
+  "idx": 1116,
+  "key": "Dialog.Text_187",
+  "en": "Speak to the Bridge; can its stones bear such cruelty?"
+ },
+ {
+  "idx": 1117,
+  "key": "Dialog.Text_188",
+  "en": "Maybe you are to perish after all. Offer your life freely."
+ },
+ {
+  "idx": 1119,
+  "key": "Dialog.Text_189",
+  "en": "Be defiant. It must be lying."
+ },
+ {
+  "idx": 1067,
+  "key": "Dialog.Text_203",
+  "en": "Press on! You have them outnumbered!"
+ },
+ {
+  "idx": 1072,
+  "key": "Dialog.Text_205",
+  "en": "Peace! You won't be the one to start the bloodshed!"
+ },
+ {
+  "idx": 1073,
+  "key": "Dialog.Text_210",
+  "en": "Order the crowd to destroy the Cathedral."
+ },
+ {
+  "idx": 1075,
+  "key": "Dialog.Text_211",
+  "en": "No need for help. Command the Cathedral to crumble."
+ },
+ {
+  "idx": 1076,
+  "key": "Dialog.Text_212",
+  "en": "Show him the light that will come if you triumph."
+ },
+ {
+  "idx": 1079,
+  "key": "Dialog.Text_213",
+  "en": "Show him the darkness that will come if you fail."
+ },
+ {
+  "idx": 1081,
+  "key": "Dialog.Text_214",
+  "en": "Let it be gone; you are the new light of faith."
+ },
+ {
+  "idx": 1083,
+  "key": "Dialog.Text_215",
+  "en": "Reduce it to rubble; you are wrath and ruin."
+ },
+ {
+  "idx": 1087,
+  "key": "Dialog.Text_217",
+  "en": "They picked their side. Break through."
+ },
+ {
+  "idx": 1091,
+  "key": "Dialog.Text_218",
+  "en": "It's not too late! Appeal to their conscience!"
+ },
+ {
+  "idx": 1098,
+  "key": "Dialog.Text_226",
+  "en": "You are but a guide. The power of faith is within them."
+ },
+ {
+  "idx": 1102,
+  "key": "Dialog.Text_227",
+  "en": "You have been chosen. Show them a true miracle."
+ },
+ {
+  "idx": 1103,
+  "key": "Dialog.Text_232",
+  "en": "You are on a mission of peace. Plead with the guards."
+ },
+ {
+  "idx": 1106,
+  "key": "Dialog.Text_233",
+  "en": "Have your followers storm the gate."
+ },
+ {
+  "idx": 1113,
+  "key": "Dialog.Text_236",
+  "en": "Bring the message of brotherhood."
+ },
+ {
+  "idx": 1115,
+  "key": "Dialog.Text_237",
+  "en": "Proclaim the time of Divine Peace."
+ },
+ {
+  "idx": 1118,
+  "key": "Dialog.Text_238",
+  "en": "By blood and iron you will ascend. Die fighting."
+ },
+ {
+  "idx": 1120,
+  "key": "Dialog.Text_239",
+  "en": "You want nothing. If they ask for your life… so be it."
+ },
+ {
+  "idx": 1129,
+  "key": "Dialog.Text_248",
+  "en": "He made his choice. Bury the priest in the rubble."
+ },
+ {
+  "idx": 1130,
+  "key": "Dialog.Text_249",
+  "en": "Hold your blow. Beg him to escape."
+ },
+ {
+  "idx": 1121,
+  "key": "Dialog.Text_250",
+  "en": "The Bridge awaits."
+ },
+ {
+  "idx": 1126,
+  "key": "Dialog.Text_251",
+  "en": "What is the river to these specters? Send them over the water."
+ },
+ {
+  "idx": 1135,
+  "key": "Dialog.Text_257",
+  "en": "\"Stand back or die.\""
+ },
+ {
+  "idx": 1140,
+  "key": "Dialog.Text_258",
+  "en": "\"Open your hearts to the truth.\""
+ },
+ {
+  "idx": 1142,
+  "key": "Dialog.Text_264",
+  "en": "\"You cannot fight death! Yield!\""
+ },
+ {
+  "idx": 1145,
+  "key": "Dialog.Text_265",
+  "en": "\"Your lives are forfeit. The dead will have justice!\""
+ },
+ {
+  "idx": 1154,
+  "key": "Dialog.Text_268",
+  "en": "Send the dead first."
+ },
+ {
+  "idx": 1157,
+  "key": "Dialog.Text_269",
+  "en": "Lead. Let the dead follow."
+ },
+ {
+  "idx": 1143,
+  "key": "Dialog.Text_270",
+  "en": "Offer them forgiveness."
+ },
+ {
+  "idx": 1148,
+  "key": "Dialog.Text_271",
+  "en": "You are their end."
+ },
+ {
+  "idx": 1151,
+  "key": "Dialog.Text_272",
+  "en": "\"We do what we must. Prepare for sacrifices.\""
+ },
+ {
+  "idx": 1153,
+  "key": "Dialog.Text_273",
+  "en": "\"We're on a holy mission. You are safe with me.\""
+ },
+ {
+  "idx": 1158,
+  "key": "Dialog.Text_275",
+  "en": "Help the weak."
+ },
+ {
+  "idx": 1162,
+  "key": "Dialog.Text_276",
+  "en": "No time. They'll have to keep up."
+ },
+ {
+  "idx": 1165,
+  "key": "Dialog.Text_277",
+  "en": "\"Be at ease. No evil can harm those who work for peace.\""
+ },
+ {
+  "idx": 1168,
+  "key": "Dialog.Text_278",
+  "en": "\"The saint is speaking. You will listen!\""
+ },
+ {
+  "idx": 1172,
+  "key": "Dialog.Text_279",
+  "en": "Order the Knights to silence him."
+ },
+ {
+  "idx": 1159,
+  "key": "Dialog.Text_280",
+  "en": "Ignore him. Pass him by."
+ },
+ {
+  "idx": 1161,
+  "key": "Dialog.Text_281",
+  "en": "You made a dark deal once. Reject it."
+ },
+ {
+  "idx": 1164,
+  "key": "Dialog.Text_282",
+  "en": "Force them to listen!"
+ },
+ {
+  "idx": 1169,
+  "key": "Dialog.Text_283",
+  "en": "Get their attention!"
+ },
+ {
+  "idx": 1173,
+  "key": "Dialog.Text_284",
+  "en": "Guide the crowd across the Bridge."
+ },
+ {
+  "idx": 1176,
+  "key": "Dialog.Text_285",
+  "en": "Just walk. Let them follow."
+ },
+ {
+  "idx": 1181,
+  "key": "Dialog.Text_286",
+  "en": "Ask for the river's help."
+ },
+ {
+  "idx": 1186,
+  "key": "Dialog.Text_287",
+  "en": "Take some of its holy water."
+ },
+ {
+  "idx": 1192,
+  "key": "Dialog.Text_288",
+  "en": "Let him take a look at your possessions."
+ },
+ {
+  "idx": 1193,
+  "key": "Dialog.Text_289",
+  "en": "Browse his wares."
+ },
+ {
+  "idx": 1177,
+  "key": "Dialog.Text_290",
+  "en": "There's something off about him…"
+ },
+ {
+  "idx": 1179,
+  "key": "Dialog.Text_291",
+  "en": "Force him to speak of Hell."
+ },
+ {
+  "idx": 1183,
+  "key": "Dialog.Text_292",
+  "en": "Buy a secret of strength for 2 [[i:coin]]. [info](Gain an extra [[i:pip_pow]].)[/info]"
+ },
+ {
+  "idx": 1188,
+  "key": "Dialog.Text_293",
+  "en": "Buy a secret of grace for 2 [[i:coin]]. [info](Gain an extra [[i:pip_dex]].)[/info]"
+ },
+ {
+  "idx": 1195,
+  "key": "Dialog.Text_294",
+  "en": "Buy a secret of wisdom for 2 [[i:coin]]. [info](Gain an extra [[i:pip_int]].)[/info]"
+ },
+ {
+  "idx": 1198,
+  "key": "Dialog.Text_295",
+  "en": "Inquire about her motivation."
+ },
+ {
+  "idx": 1204,
+  "key": "Dialog.Text_296",
+  "en": "Demand entry."
+ },
+ {
+  "idx": 1206,
+  "key": "Dialog.Text_297",
+  "en": "Give her the relic she wants."
+ },
+ {
+  "idx": 1209,
+  "key": "Dialog.Text_298",
+  "en": "Take a look at her collection."
+ },
+ {
+  "idx": 1213,
+  "key": "Dialog.Text_299",
+  "en": "Ask her about an item."
+ },
+ {
+  "idx": 1122,
+  "key": "Dialog.Text_300",
+  "en": "Loot the dead."
+ },
+ {
+  "idx": 1124,
+  "key": "Dialog.Text_301",
+  "en": "Pray for the wandering souls."
+ },
+ {
+  "idx": 1127,
+  "key": "Dialog.Text_302",
+  "en": "Fight off the Revenant!"
+ },
+ {
+  "idx": 1128,
+  "key": "Dialog.Text_303",
+  "en": "Search the dead for valuables."
+ },
+ {
+  "idx": 1132,
+  "key": "Dialog.Text_305",
+  "en": "Purify the well."
+ },
+ {
+  "idx": 1134,
+  "key": "Dialog.Text_306",
+  "en": "Learn what ails him."
+ },
+ {
+  "idx": 1137,
+  "key": "Dialog.Text_307",
+  "en": "Ask him about your quest."
+ }
+]

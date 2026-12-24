@@ -1,0 +1,207 @@
+[
+ {
+  "idx": 1853,
+  "key": "Action.DisplayText.Text_1191",
+  "en": "You speak of destiny. Of your mission, and how, out of all the alleged miracle workers roaming the land, you are the One who was foretold. And you speak from your heart, truly believing what you say.\nThe Angel nods."
+ },
+ {
+  "idx": 1859,
+  "key": "Action.DisplayText.Text_1192",
+  "en": "You move out, quickly treading the path between half-ruined fortifications. The foreigners yell at you from a distance, and a few stray arrows and bolts almost hit you, but you manage to make your way far enough that they cease to be a threat. The Nuns pray, relieved.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 1866,
+  "key": "Action.DisplayText.Text_1193",
+  "en": "Wild beasts, starved and weak, are no match for a proper weapon. You might not be a fighter, but the power inside you instills their hearts with fear. Soon, they run."
+ },
+ {
+  "idx": 1867,
+  "key": "Action.DisplayText.Text_1194",
+  "en": "You defend your charges against the half-starved beasts. You might not be a fighter, but the power inside you instills their hearts with fear. Soon, they run.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 1872,
+  "key": "Action.DisplayText.Text_1195",
+  "en": "\"You may not think much of us common folk. A noble saint on your path to destiny, you nonetheless helped us in our plight, and so come whatever may, you have our gratitude.\" Their gifts are simple, but you know better than to complain.\n\n[[s:gain.food]]\n[[s:gain.alcohol]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1876,
+  "key": "Action.DisplayText.Text_1196",
+  "en": "\"Miracle worker, the One Foretold. And yet, you are one of us. It will take a miracle to achieve what you plan, but when the time comes, we shall help you.\"\n\n[[s:progress.feedback.common]]"
+ },
+ {
+  "idx": 1879,
+  "key": "Action.DisplayText.Text_1197",
+  "en": "\"Long have we worshiped temples of stone and gold, more than the one who stood behind them. If the One Foretold orders us to change our ways, we will be there to help her.\"\n\n[[s:progress.feedback.common]]"
+ },
+ {
+  "idx": 1883,
+  "key": "Action.DisplayText.Text_1198",
+  "en": "Some of the villagers weep, helpless. Starvation looms."
+ },
+ {
+  "idx": 1886,
+  "key": "Action.DisplayText.Text_1199",
+  "en": "The villagers gather around you, rejoicing. They cheer, and some praise you as a saint. Finally, the Village Elder speaks.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1778,
+  "key": "Action.DisplayText.Text_1200",
+  "en": "The holy power stored within is insufficient. \"We've tried with holy water, rosaries, and such,\" says the Village Elder. \"What is needed is something much less… common.\""
+ },
+ {
+  "idx": 1780,
+  "key": "Action.DisplayText.Text_1201",
+  "en": "You bury it under the soil, where the hooves have defiled it. You concentrate hard, feeling the latent life still present in the trampled crops, and they spring back to life! The villagers cheer!\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1784,
+  "key": "Action.DisplayText.Text_1202",
+  "en": "\"You'll need to bury it in the soil,\" says the Village Elder. \"It looks priceless; would you really sacrifice so much for us simple folk?\""
+ },
+ {
+  "idx": 1790,
+  "key": "Action.DisplayText.Text_1203",
+  "en": "This is not what they need, and with more time wasted, the closer the ghost of famine approaches."
+ },
+ {
+  "idx": 1804,
+  "key": "Action.DisplayText.Text_1206",
+  "en": "\"Ha! There's no chance you'll be able to help us if you're not even armed,\" they laugh, \"saint or not!\""
+ },
+ {
+  "idx": 1808,
+  "key": "Action.DisplayText.Text_1207",
+  "en": "\"You've come armed! Maybe you'd be willing to assist us common Soldiers in our plight?\""
+ },
+ {
+  "idx": 1809,
+  "key": "Action.DisplayText.Text_1208",
+  "en": "Suit yourself, then."
+ },
+ {
+  "idx": 1816,
+  "key": "Action.DisplayText.Text_1209",
+  "en": "You learn of a godless spirit preying upon their convoys at night and disappearing into the woods southeast from here. They think themselves cursed, and only the one sent by God can help them.\n\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 1798,
+  "key": "Action.DisplayText.Text_1210",
+  "en": "Despite their uncertainty whether you really are the One, they are willing to do much to help you. To ease your journey, they lend you a horse that once belonged to a now-dead comrade.\n\n[[s:gain.horse]]"
+ },
+ {
+  "idx": 1801,
+  "key": "Action.DisplayText.Text_1211",
+  "en": "\"So be it,\" says the Chaplain. [[s:poi.soldiers.secure]]"
+ },
+ {
+  "idx": 1805,
+  "key": "Action.DisplayText.Text_1212",
+  "en": "\"So be it,\" says one of the Soldiers. [[s:poi.soldiers.secure]]"
+ },
+ {
+  "idx": 1810,
+  "key": "Action.DisplayText.Text_1213",
+  "en": "The guards patrolling the camp don't bother you. They must have been informed that you're allowed to pass."
+ },
+ {
+  "idx": 1814,
+  "key": "Action.DisplayText.Text_1214",
+  "en": "You are exhausted, but you've left them behind. You think you should solve this problem somehow if you intend to visit the camp more often.\n\n[[s:lose.dice.1]]\n[[s:gain.dexterity.1]]"
+ },
+ {
+  "idx": 1819,
+  "key": "Action.DisplayText.Text_1215",
+  "en": "The guards catch you and in a very indelicate manner throw you out of the camp. You think you should solve this problem somehow if you intend to visit the camp more often.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1820,
+  "key": "Action.DisplayText.Text_1216",
+  "en": "\"It could help us,\" says the Village Elder, \"but…\" He sighs. \"You'll need to bury it in the soil. It looks priceless; would you really sacrifice so much for us simple folk?\""
+ },
+ {
+  "idx": 1824,
+  "key": "Action.DisplayText.Text_1217",
+  "en": "\"This could be what we need!\" the Village Elder rejoices. \"You'll need to bury it in the field, where the horses have trampled it!\""
+ },
+ {
+  "idx": 1828,
+  "key": "Action.DisplayText.Text_1218",
+  "en": "You don't know what you're looking for, so you concentrate on the darkness such a man would carry in his soul. But you fail. Life has hurt many of the poor folks here, and their pain drowns out your senses.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1831,
+  "key": "Action.DisplayText.Text_1219",
+  "en": "You don't know what you're looking for, so you concentrate on the darkness such a man would carry in his soul. And there he is, a man apathetic and broken, staring into the water.\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1817,
+  "key": "Action.DisplayText.Text_1220",
+  "en": "\"A warrior's attribute,\" he says, after a long silence. \"Are they searching for me already? Have I been condemned?\"\n[[cs:poi.fishermen.deserter]]\nHe relents.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1822,
+  "key": "Action.DisplayText.Text_1221",
+  "en": "\"You must be a miracle worker,\" he whispers, \"because no mortal soul could persuade me to go back.\"\n\n[[cs:poi.fishermen.chaplain]]"
+ },
+ {
+  "idx": 1825,
+  "key": "Action.DisplayText.Text_1222",
+  "en": "You shout as loud as you can, demanding that the fish return. Nothing happens. The Fishermen look at you as if you are insane.\nInside, your power flickers, ever elusive.\n\n[[s:lose.intelligence.1]]\n[[s:lose.power.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1829,
+  "key": "Action.DisplayText.Text_1223",
+  "en": "You call out. Is the river bound by man's plague and famine? Is it not free to give as it sees fit? You feel its ancient heartbeat. You feel its presence, incomprehensibly vast, beyond the reach of mere mortals."
+ },
+ {
+  "idx": 1832,
+  "key": "Action.DisplayText.Text_1224",
+  "en": "But you've become something more, and with the same power that grants you insight into men's minds, the same power that binds spirits and makes miracles, you call forth a reaction. The water boils, teeming with life. The fish are back!"
+ },
+ {
+  "idx": 1834,
+  "key": "Action.DisplayText.Text_1225",
+  "en": "The fish are nimble and slippery. They swarm around you, but elude your attempts to catch them. The Fishermen, still awestruck by your miracle, don't assist you.\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1839,
+  "key": "Action.DisplayText.Text_1226",
+  "en": "\"One of the high and mighty, yet still willing to feed the poor. Truly, it is a time of miracles!\" exclaim the Fishermen. \"We can't give you much except for our gratitude, but be well on your quest!\"\n\n[[s:gain.exp.2]]\n[[s:gain.food]]"
+ },
+ {
+  "idx": 1842,
+  "key": "Action.DisplayText.Text_1227",
+  "en": "\"We are glad you haven't forgotten your roots, Humble One,\" say the Fishermen during the celebratory feast. \"What you want is noble and pure, but if you truly are the One, you will succeed. And when the time comes, we'll be with you.\"\n\n[[s:progress.feedback.common]]"
+ },
+ {
+  "idx": 1844,
+  "key": "Action.DisplayText.Text_1228",
+  "en": "\"We are not men of temples and castles. We believe in men and their deeds. When the time is right, Wise One, we'll be there to make others think so as well.\"\n\n[[s:progress.feedback.common]]"
+ },
+ {
+  "idx": 1848,
+  "key": "Action.DisplayText.Text_1229",
+  "en": "\"If you wish to help, seek no further. With the fish gone, we're desperate.\""
+ },
+ {
+  "idx": 1835,
+  "key": "Action.DisplayText.Text_1230",
+  "en": "You cast your net, and as you pull it out, it's brimming with fish. The men assist you - the load is too heavy for you alone to manage! Soon, the camp is overflowing with the silvery, thrashing bounty.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1838,
+  "key": "Action.DisplayText.Text_1231",
+  "en": "The fish are so plentiful, you can catch them with your bare hands. The men join in, laughing! Soon, the camp is overflowing with the silvery, thrashing bounty."
+ },
+ {
+  "idx": 1841,
+  "key": "Action.DisplayText.Text_1232",
+  "en": "Even in times of war, the forest still gives out some of its bounty. They're willing to share.\n\n[info]Use the Woodcutters' Trade Stack.[/info]"
+ },
+ {
+  "idx": 1845,
+  "key": "Action.DisplayText.Text_1233",
+  "en": "\"Food may be scarce,\" he complains, \"but still, Soldiers won't eat that.\""
+ }
+]

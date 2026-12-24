@@ -1,0 +1,282 @@
+[
+ {
+  "idx": 1943,
+  "key": "Action.DisplayText.Text_1328",
+  "en": "You touch the ancient bark. The aura of darkness it emanates terrifies you to the core, and you recoil. Are you not strong enough?\n\n[[s:lose.power.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1946,
+  "key": "Action.DisplayText.Text_1329",
+  "en": "The instructions you were given don't help you much in the darkness of the forest. You wander in circles for a long time before you find your way back.\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1933,
+  "key": "Action.DisplayText.Text_1331",
+  "en": "The path is dark, but in the firelight you find your way forward. [[s:poi.bandit.watched]]"
+ },
+ {
+  "idx": 1938,
+  "key": "Action.DisplayText.Text_1332",
+  "en": "[[s:poi.bandit.expect]] With desperate strength, you leap onto him and throw him to the ground. A rock grabbed from the forest path finishes the job.\n[[s:poi.bandit.bloody]]"
+ },
+ {
+  "idx": 1947,
+  "key": "Action.DisplayText.Text_1334",
+  "en": "[[s:poi.bandit.expect]] Your blade makes short work of the surprised bandit. [[s:poi.bandit.bloody]]"
+ },
+ {
+  "idx": 1950,
+  "key": "Action.DisplayText.Text_1335",
+  "en": "He screams and holds his head, screaming about fire and light burning him for his many sins. You look into his eyes, and he collapses into a whimpering heap. It's unlikely he will be a danger to anyone soon."
+ },
+ {
+  "idx": 1962,
+  "key": "Action.DisplayText.Text_1338",
+  "en": "She bows her head, as if defeated.\n\"The future is uncertain, but there are things that can't be avoided. If you are the One, you will replace me in the hearts of men, and I shall be cast out. And as I burn, so will the world heed this prophecy: all shall burn.\"\n\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 1953,
+  "key": "Action.DisplayText.Text_1340",
+  "en": "Your support among the commoners is great. Head to the Bridge to finish this!"
+ },
+ {
+  "idx": 1955,
+  "key": "Action.DisplayText.Text_1341",
+  "en": "The commoners are giving you all the praise you require. The Cathedral awaits."
+ },
+ {
+  "idx": 1958,
+  "key": "Action.DisplayText.Text_1342",
+  "en": "The Knights are with you! You don't need any more!"
+ },
+ {
+  "idx": 1963,
+  "key": "Action.DisplayText.Text_1343",
+  "en": "There are no more Knights willing to support you. You must seek your destiny elsewhere."
+ },
+ {
+  "idx": 1966,
+  "key": "Action.DisplayText.Text_1344",
+  "en": "No more priests are willing to lend their support. You must find another path."
+ },
+ {
+  "idx": 1971,
+  "key": "Action.DisplayText.Text_1345",
+  "en": "No more priests are willing to accept you as the One. You must follow the other path."
+ },
+ {
+  "idx": 1976,
+  "key": "Action.DisplayText.Text_1346",
+  "en": "You have been blessed enough. The Battlefield awaits."
+ },
+ {
+  "idx": 1978,
+  "key": "Action.DisplayText.Text_1347",
+  "en": "You have enough priests' blessings. The Bridge awaits."
+ },
+ {
+  "idx": 1985,
+  "key": "Action.DisplayText.Text_1348",
+  "en": "There are no more relics in the land."
+ },
+ {
+  "idx": 1988,
+  "key": "Action.DisplayText.Text_1349",
+  "en": "No one has heard of any more relics in the land."
+ },
+ {
+  "idx": 1970,
+  "key": "Action.DisplayText.Text_1350",
+  "en": "Enough relics have been given. The Battlefield awaits."
+ },
+ {
+  "idx": 1975,
+  "key": "Action.DisplayText.Text_1351",
+  "en": "No need to seek more relics. The Cathedral awaits."
+ },
+ {
+  "idx": 2016,
+  "key": "Action.DisplayText.Text_1415",
+  "en": "A ragged and disheveled man approaches you. \"My kind lady!\" he says, and you recognize him. \"I can't thank you enough for your kindness. The Cruel Knight would surely have me killed! I can't help you on your path, but I do hope you're the one prophecies speak about. Take this!\"\n\n[[s:gain.bell]]"
+ },
+ {
+  "idx": 2038,
+  "key": "Action.DisplayText.Text_1424",
+  "en": "The Woodcutters approach to admire your work."
+ },
+ {
+  "idx": 2047,
+  "key": "Action.DisplayText.Text_1425",
+  "en": "The bell tolls. Once, then twice. And then you feel the heat. You hear the roar of flames. And she stands before you, floating above the water, a flaming chalice in her hands. Her face… You can't avert your gaze from her flaming eyes. Why is her face familiar?"
+ },
+ {
+  "idx": 2054,
+  "key": "Action.DisplayText.Text_1426",
+  "en": "For a small donation, they agree to ring the bells for you. It is said their sound attracts friendly spirits!\n\n[[s:gain.dice.all]]\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 2048,
+  "key": "Action.DisplayText.Text_1430",
+  "en": "\"It's just what I want! Would you give it to me?\""
+ },
+ {
+  "idx": 2049,
+  "key": "Action.DisplayText.Text_1431",
+  "en": "\"A shame. Perhaps you should leave our camp.\""
+ },
+ {
+  "idx": 2059,
+  "key": "Action.DisplayText.Text_1432",
+  "en": "After the string of desertions and strange occurrences, the foreign attackers guard their camp well. There is no way to enter it anymore.\n\n[tech]Move all player miniatures from [[mt:ArmyCamp]] to [[mt:BattlefieldWest]].[/tech]"
+ },
+ {
+  "idx": 2065,
+  "key": "Action.DisplayText.Text_1433",
+  "en": "Enemy Soldiers stop you! In crude words, they demand that you leave, but they make it known, rather unsubtly, that for a bribe they will let this transgression slip, just this once."
+ },
+ {
+  "idx": 2067,
+  "key": "Action.DisplayText.Text_1434",
+  "en": "Happy with the bribe, they allow you to pass through. However, you're afraid they might be a persistent problem.\n\n[[s:lose.coin.1]]"
+ },
+ {
+  "idx": 2075,
+  "key": "Action.DisplayText.Text_1435",
+  "en": "You run, and they don't care enough to give a proper chase. But by the time you lose them and enter the camp from the other direction, you're utterly exhausted.\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 2080,
+  "key": "Action.DisplayText.Text_1436",
+  "en": "\"You ask much of me.\" Is his voice shaking? \"But if you are the One, it is all much greater than my wars. I shall stand with you, and your side is now mine.\"\n\n[[s:progress.feedback.knight]]"
+ },
+ {
+  "idx": 2086,
+  "key": "Action.DisplayText.Text_1437",
+  "en": "\"What do you have to gain by giving it to me?\" he asks. \"You yourself say I'm not a part of your destiny; is this done out of the goodness of your heart? No matter. I'll have you rewarded beyond your station.\"\n\n[[s:gain.coin.3]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 2094,
+  "key": "Action.DisplayText.Text_1438",
+  "en": "\"If you will accept an enemy as your defender, I'm yours to command,\" he says. \"If you truly are the One, all our wars pale in comparison to what you represent.\"\n\n[[s:progress.feedback.knight]]"
+ },
+ {
+  "idx": 2102,
+  "key": "Action.DisplayText.Text_1439",
+  "en": "Rumor has it that Joan is preparing a counterassault. In a few days, her force will cross the Bridge and attack! \"The War Maiden shall prevail!\" say the Soldiers."
+ },
+ {
+  "idx": 2077,
+  "key": "Action.DisplayText.Text_1440",
+  "en": "There's activity on the other shore. The foreign forces are preparing for the War Maiden's assault."
+ },
+ {
+  "idx": 2084,
+  "key": "Action.DisplayText.Text_1441",
+  "en": "Repelled but unbroken, Joan returns to her camp. For now."
+ },
+ {
+  "idx": 2092,
+  "key": "Action.DisplayText.Text_1442",
+  "en": "As the blessed salt touches its bark, the tree burns.\n[[s:poi.woods.burn]]\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 2097,
+  "key": "Action.DisplayText.Text_1443",
+  "en": "Blessed salt purifies and sanctifies whatever it touches.\nThe sense of unease you felt has been lifted for now. It seems that the dead rest in peace.\n\n[[s:lose.last-scanned]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 2099,
+  "key": "Action.DisplayText.Text_1444",
+  "en": "Set up the Faithless Knight's Trade Stack with:\n\n[[itm:Chalice]]\n[[itm:Crucifix]]\n[[itm:Rosary]]\n[[itm:Rosary]]\n[[itm:VotiveCandle]]\n[[itm:Alcohol]]"
+ },
+ {
+  "idx": 2108,
+  "key": "Action.DisplayText.Text_1445",
+  "en": "Set up the Townsmen's Trade Stack with:\n\n[[itm:Horse]]\n[[itm:Medicine]]\n[[itm:Spade]]\n[[itm:VotiveCandle]]\n[[itm:Lantern]]\n[[itm:Salt]]"
+ },
+ {
+  "idx": 2112,
+  "key": "Action.DisplayText.Text_1446",
+  "en": "Set up the Quartermaster's Trade Stack with:\n\n[[itm:Shield]]\n[[itm:Medicine]]\n[[itm:Alcohol]]\n[[itm:Sword]]\n[[itm:Spade]]\n[[itm:Flail]]"
+ },
+ {
+  "idx": 2117,
+  "key": "Action.DisplayText.Text_1447",
+  "en": "Set up the Villagers' Trade Stack with:\n\n[[itm:Horse]]\n[[itm:Food]] x2\n[[itm:Herbs]] x2\n[[itm:Alcohol]]\n[[itm:Spade]]"
+ },
+ {
+  "idx": 2119,
+  "key": "Action.DisplayText.Text_1448",
+  "en": "Set up the Woodcutters' Trade Stack with:\n\n[[itm:Food]]\n[[itm:Herbs]]\n[[itm:Medicine]]\n[[itm:Torch]]"
+ },
+ {
+  "idx": 2124,
+  "key": "Action.DisplayText.Text_1449",
+  "en": "Set up the Exotic Trader's Trade Stack with:\n\n[[itm:TarotCardPopess]]\n[[itm:TarotCardFool]]\n[[itm:TarotCardDeath]]\n[[itm:TarotCardWorld]]\n[[itm:TarotCardJudgement]]\n[[itm:TarotCardMoon]]"
+ },
+ {
+  "idx": 2105,
+  "key": "Action.DisplayText.Text_1450",
+  "en": "She shudders, as if waking up from sleep. [[cs:poi.joan.howmany]]"
+ },
+ {
+  "idx": 2134,
+  "key": "Action.DisplayText.Text_1457",
+  "en": "Blood flows. The War Maiden's relief force has attempted a counterattack against the fortifications on the western shore. The battle was short and brutal, yet there was no winner to speak of.\n\nAs her troops return to their camp, she stands, battered and bloodied, looking wistfully at the field."
+ },
+ {
+  "idx": 2137,
+  "key": "Action.DisplayText.Text_1458",
+  "en": "Defeated but unbroken, Joan returns to her camp. For now."
+ },
+ {
+  "idx": 2148,
+  "key": "Action.DisplayText.Text_1470",
+  "en": "And they listen. Their fight was brave, but now, bereft of hope, they finally lay down their arms. Victory is yours."
+ },
+ {
+  "idx": 2171,
+  "key": "Action.DisplayText.Text_1483",
+  "en": "The Exotic Trader mysteriously disappears, his business in the city finished."
+ },
+ {
+  "idx": 2178,
+  "key": "Action.DisplayText.Text_1485",
+  "en": "\"I've shed enough blood,\" he says, \"while I only wanted to protect.\""
+ },
+ {
+  "idx": 2180,
+  "key": "Action.DisplayText.Text_1486",
+  "en": "The Old Knight must prepare for what may be his last battle."
+ },
+ {
+  "idx": 2185,
+  "key": "Action.DisplayText.Text_1487",
+  "en": "Even if you hadn't known about him, you would feel his despair, strong enough to pinpoint his location. And there he is, a man apathetic and broken, staring into the water."
+ },
+ {
+  "idx": 2190,
+  "key": "Action.DisplayText.Text_1488",
+  "en": "A group of foreign Soldiers approaches you soon after. Long enough has this elusive bandit terrorized them."
+ },
+ {
+  "idx": 2192,
+  "key": "Action.DisplayText.Text_1489",
+  "en": "The Chaplain deserts his post. He'll be on your side now."
+ },
+ {
+  "idx": 2177,
+  "key": "Action.DisplayText.Text_1490",
+  "en": "The Soldiers desert their side to support you when needed!"
+ },
+ {
+  "idx": 2181,
+  "key": "Action.DisplayText.Text_1491",
+  "en": "The Monk leaves to pray. He will join you when needed."
+ },
+ {
+  "idx": 2183,
+  "key": "Action.DisplayText.Text_1492",
+  "en": "You realize that if you truly want to fulfill your destiny, the answers lie on the other shore. You must leave the safety of friendly territory."
+ }
+]

@@ -1,0 +1,257 @@
+[
+ {
+  "idx": 782,
+  "key": "finale.H.priests.6.death",
+  "en": "So this is it. Your final fate. You bow your head, preparing for death, but then…"
+ },
+ {
+  "idx": 1513,
+  "key": "finale.N.Priests.desc.1",
+  "en": "You stand upon the empty Battlefield, breathing in the stench of death. The metallic smell of blood and iron. The men of the church have gathered around you, waiting. For the miracle that was promised? Or for your mistake?"
+ },
+ {
+  "idx": 1514,
+  "key": "finale.N.Priests.desc.2",
+  "en": "Their faces pale and gaunt, their eyes burning with hatred, the dead march forward, eager to exact vengeance. As they approach the river, the first ranks stop, awaiting your command. You make your way through the spectral force, and they let you through. The gaggle of terrified priests follows."
+ },
+ {
+  "idx": 1515,
+  "key": "finale.N.Priests.desc.3",
+  "en": "It's quiet, the priests unsure as to what's happening. And then someone laughs. It's not a pleasant sound. \"Get her,\" says one of them, and armed men rush toward you. You turn to face them. They hesitate."
+ },
+ {
+  "idx": 1516,
+  "key": "finale.N.Priests.desc.4",
+  "en": "The two forces face each other. On the far side of the field, the living. Behind you, the vengeful dead. Are you really on the righteous side? You quell your doubts. Your purpose is holy, and your deeds were foretold. The enemies stand in silence. Everybody's looking at you. Do they expect you to say something?"
+ },
+ {
+  "idx": 1517,
+  "key": "finale.N.Priests.desc.5",
+  "en": "They fight with a sort of bravery that can only come from desperation. Fortified behind their palisades and pavises, they hold off the tide of the dead to the best of their ability, and you realize they may yet succeed… But no. None can stand in your way. You order another group of the specters to reinforce the assault."
+ },
+ {
+  "idx": 1518,
+  "key": "finale.N.Priests.desc.6",
+  "en": "The last of the enemies are making their final stand around the chapel, perhaps believing its power will somehow deter the spectral host. How could it? Isn't it your holy power that brought them here?"
+ },
+ {
+  "idx": 583,
+  "key": "finale.N.Priests.desc.6.chaplain.foe",
+  "en": "A lone priest encourages them to fight on. Clearly, he disagrees."
+ },
+ {
+  "idx": 2088,
+  "key": "finale.N.Priests.desc.6.chaplain.friend",
+  "en": "Seeing their own Chaplain following you, their hopes are crushed. And yet, they fight."
+ },
+ {
+  "idx": 43,
+  "key": "finale.R.Knights.1.desc",
+  "en": "They've gathered, waiting, surrounded by their retainers and loyal soldiers. Clad in steel, under bright banners, they've all answered your call. Their reasons are diverse, be it faith or greed, but you care not. Destiny is calling. You will be the one who brings forth the flame. This is the moment of your ascension."
+ },
+ {
+  "idx": 1490,
+  "key": "finale.R.Knights.2.desc",
+  "en": "You walk, unimpeded by the battle, surrounded by a luminous halo. Your knights redouble their efforts and rush forward. Holy rage is on your side, but your opponents are fierce. Despite your best efforts, your initial assault is repelled. Failing to gain ground, the knights seek your guidance."
+ },
+ {
+  "idx": 993,
+  "key": "finale.R.Knights.3.desc",
+  "en": "The resistance is strong, driven partly by desperation. None wish to yield against such a fanatical enemy, and they repel the initial assault. Those closest to you remain determined, basking in your holy aura, but the others? Something must be done."
+ },
+ {
+  "idx": 767,
+  "key": "finale.R.Knights.4.desc",
+  "en": "You are not a fighter, and putting yourself in the way of danger, heroic as it might have been, proves almost fatal. The wounds you've received are bleeding profusely, and you fall to your knees. The knights witness your fall in terror. Will it all end here? Is this the blood and iron you were trying to escape?"
+ },
+ {
+  "idx": 142,
+  "key": "finale.R.Knights.5.desc",
+  "en": "Your forces flood the camp, breaking through the last line of defense."
+ },
+ {
+  "idx": 789,
+  "key": "finale.R.Knights.cond1",
+  "en": "A single knight tries to rally the defenders, but he too must fall."
+ },
+ {
+  "idx": 790,
+  "key": "finale.R.Knights.cond2",
+  "en": "With their leader turned traitor, they stand no chance."
+ },
+ {
+  "idx": 1350,
+  "key": "finale.R.Knights.desc.6",
+  "en": "Before you, the enemy is forming ranks while your own forces are still a disordered mob. Some look to you for guidance, while others are too busy yelling orders at each other. You must regain control! Do you hear the invaders laughing at the false saint? This will not stand!"
+ },
+ {
+  "idx": 702,
+  "key": "finale.R.Knights.desc.followup",
+  "en": "The last of the enemies surrender. It's your moment of triumph. The knights chant your name, and joy quickly spreads over the river, to the camp, then the city… You've won. But is it truly only your own victory?"
+ },
+ {
+  "idx": 1941,
+  "key": "finale.R.Knights.opening",
+  "en": "The knights you've chosen are here, each leading their forces. Many others have gathered as well, allured by the promise of glory."
+ },
+ {
+  "idx": 1624,
+  "key": "finale.R.Knights.opening.commoner",
+  "en": "Among them, you also see the common Soldiers you've swayed, ready to do their part."
+ },
+ {
+  "idx": 758,
+  "key": "finale.R.Knights.opening.followup",
+  "en": "This is it. You take a deep breath as the forces of destiny turn their eye toward you."
+ },
+ {
+  "idx": 814,
+  "key": "finale.R.Knights.opening.foreign",
+  "en": "Some, you recognize, served the other side until you came. The others tolerate them, respecting your will."
+ },
+ {
+  "idx": 1362,
+  "key": "finale.R.Knights.opening.traitor",
+  "en": "No longer traitors to their side. Now they're all united by a common purpose. Your purpose."
+ },
+ {
+  "idx": 1728,
+  "key": "finale.R.Priests.opening.1",
+  "en": "You arrive at the Battlefield and see several robed figures awaiting you. As they promised. \"Where is the army you will lead to victory?\""
+ },
+ {
+  "idx": 1736,
+  "key": "finale.R.Priests.opening.2",
+  "en": "Is it really not here? You've seen it in your dreams. Your army already surrounds you. Time to bring it forth."
+ },
+ {
+  "idx": 2256,
+  "key": "finale.R.Priests.opening.chaplain",
+  "en": "asks the Chaplain, no longer the enemy."
+ },
+ {
+  "idx": 977,
+  "key": "finale.R.Priests.opening.deacon",
+  "en": "asks the Deacon."
+ },
+ {
+  "idx": 567,
+  "key": "finale.R.Priests.opening.hermit",
+  "en": "asks the Hermit."
+ },
+ {
+  "idx": 1623,
+  "key": "finale.R.Priests.opening.inquisitor",
+  "en": "asks the Inquisitor, no longer accompanied by his brutes."
+ },
+ {
+  "idx": 803,
+  "key": "finale.R.Priests.opening.other",
+  "en": "you hear someone asking."
+ },
+ {
+  "idx": 889,
+  "key": "finale.W.Common.1.Generic",
+  "en": "Common men and women."
+ },
+ {
+  "idx": 0,
+  "key": "finale.W.Common.1.PTS",
+  "en": "Peasants, Townsmen, Soldiers."
+ },
+ {
+  "idx": 1,
+  "key": "finale.W.Common.1.PWF",
+  "en": "Peasants, Woodcutters, Fishermen."
+ },
+ {
+  "idx": 5,
+  "key": "finale.W.Common.1.PWS",
+  "en": "Peasants, Woodcutters, Soldiers."
+ },
+ {
+  "idx": 19,
+  "key": "finale.W.Common.1.STP",
+  "en": "Soldiers, Townsmen, Peasants."
+ },
+ {
+  "idx": 21,
+  "key": "finale.W.Common.1.SWF",
+  "en": "Soldiers, Woodcutters, Fishermen."
+ },
+ {
+  "idx": 608,
+  "key": "finale.W.Common.1.desc",
+  "en": "All are uncertain what will come if they follow, but ready to follow nonetheless. Their fates are in your hands They await your words.\n\nIn the distance, the Cathedral beckons. Your destiny."
+ },
+ {
+  "idx": 653,
+  "key": "finale.W.Common.1.fail",
+  "en": "Still, some are afraid and uncertain. You speak further, spending hours retelling old parables and tales. You speak of the prophecy and their role in it. They listen. As you move out, so does the crowd, rushing toward the city."
+ },
+ {
+  "idx": 1310,
+  "key": "finale.W.Common.1.open",
+  "en": "The city gates offer no resistance. The eager crowd opens them for you before you even get close. The Cathedral awaits."
+ },
+ {
+  "idx": 634,
+  "key": "finale.W.Common.1.win",
+  "en": "There's more than wisdom in your words. There's a subtle power, quelling their fears and doubts."
+ },
+ {
+  "idx": 593,
+  "key": "finale.W.Common.1.win.sacrifice",
+  "en": "With grim determination, they heed your wisdom. Realizing they are taking part in something unfathomably grand, they are prepared to give their lives, if need be."
+ },
+ {
+  "idx": 1123,
+  "key": "finale.W.Common.2.Blood",
+  "en": "Blood flows."
+ },
+ {
+  "idx": 705,
+  "key": "finale.W.Common.2.attack.fail",
+  "en": "You point toward your goal. The crowd crashes into the line of guards like a wave, but their shields are like immovable stones. You call for greater effort, and your words carry your newfound power. After a long, desperate defense, the shield wall is forced to take a step back. Then another. And then… someone screams."
+ },
+ {
+  "idx": 877,
+  "key": "finale.W.Common.2.attack.win",
+  "en": "All you have to do is point toward your goal. The crowd crashes into the guards like a rolling wave. The guards desperately try to keep control. Someone screams."
+ },
+ {
+  "idx": 1312,
+  "key": "finale.W.Common.2.bishop",
+  "en": "It's the Bishop."
+ },
+ {
+  "idx": 2241,
+  "key": "finale.W.Common.2.deacon",
+  "en": "It's the Deacon."
+ },
+ {
+  "idx": 843,
+  "key": "finale.W.Common.2.desc.1",
+  "en": "\"The saint has arrived!\" proclaims the crowd, loud enough for all to hear. At least you don't need to worry that your deeds will go unnoticed. You reach the Cathedral."
+ },
+ {
+  "idx": 844,
+  "key": "finale.W.Common.2.desc.2",
+  "en": "The huge crowd of spectators is barely restrained by the guards, equally determined to keep them at bay and not to let you in. The priests, ever hostile, watch over this commotion, ever eager to humiliate you in public. Your followers won't be contained easily. Already they're lashing out at the thin line of men standing between them and your goal."
+ },
+ {
+  "idx": 1274,
+  "key": "finale.W.Common.2.inquisitor",
+  "en": "It's the Inquisitor."
+ },
+ {
+  "idx": 972,
+  "key": "finale.W.Common.2.peace.fail",
+  "en": "They're reluctant to listen. Your own followers, eager to fight in your name, don't make the situation any calmer. But you try nonetheless, and despite the priests' objections, some of the guards start to see your wisdom. They split their ranks to let you pass… then someone screams."
+ },
+ {
+  "idx": 1423,
+  "key": "finale.W.Common.2.peace.win",
+  "en": "Some listen. Some drop their weapons. The crowd stares in amazement. And then someone screams."
+ }
+]

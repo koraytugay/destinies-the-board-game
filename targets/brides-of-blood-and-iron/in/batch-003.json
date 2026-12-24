@@ -1,0 +1,182 @@
+[
+ {
+  "idx": 1760,
+  "key": "Action.DisplayText.Text_1085",
+  "en": "[[s:poi.battlefield.stealing]] Not this time, though. Someone clearly had the same idea before you.\n\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 1762,
+  "key": "Action.DisplayText.Text_1086",
+  "en": "You search among the dead, but fail to find anything of worth. Thieves before you have already picked the place clean.\n\n[[s:lose.dice.1]]\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1765,
+  "key": "Action.DisplayText.Text_1087",
+  "en": "Listening to his parables again, you don't learn anything new, but his soothing voice helps you regain some much-needed energy.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 1768,
+  "key": "Action.DisplayText.Text_1088",
+  "en": "You face the deathless warrior, and as it wails its challenge to you, you stand firm. Your blades clash once, then again, and when the third blow comes, the wraith's weapon breaks. Your next swing strikes the skull from your opponent's shoulders. Its empty armor falls to the bloodied ground.\n\n[[s:gain.chainmail]]"
+ },
+ {
+  "idx": 1774,
+  "key": "Action.DisplayText.Text_1089",
+  "en": "He speaks of prophecies, repentance, and the end of days. Despite the dark subject, his voice is soothing, and despite your personal experience with the subject, you learn much.\n\nThe villagers listen in awe, except for a small group consumed with whispered gossip.\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1758,
+  "key": "Action.DisplayText.Text_1090",
+  "en": "You are too tired to think clearly, and his soothing voice almost puts you to sleep. Your head is foggy, but at least you got some rest.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1761,
+  "key": "Action.DisplayText.Text_1091",
+  "en": "\"Go to the Battlefield and see for yourself!\" he says, a bit mistrustful. \"If you truly are the one you claim to be, you won't need my help!\"\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1767,
+  "key": "Action.DisplayText.Text_1092",
+  "en": "[[s:poi.monk.souls]] He hands you a censer and instructs you: \"Its smoke should take care of it, at least in the hands of the One… Otherwise, beware the vengeful dead!\"\n\n[[s:gain.censer]]"
+ },
+ {
+  "idx": 1769,
+  "key": "Action.DisplayText.Text_1093",
+  "en": "You tell him the story of how you defeated the restless dead. He's clearly impressed."
+ },
+ {
+  "idx": 1771,
+  "key": "Action.DisplayText.Text_1094",
+  "en": "[[s:poi.monk.souls]] \"The holy censer's smoke should work well, at least in the One's hands, but…\" he shrugs. \"I've already given it away. You must do without it.\"\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1782,
+  "key": "Action.DisplayText.Text_1096",
+  "en": "\"It's an honor to be in your presence,\" he says. \"God has chosen well, it seems. Accept this blessing, and may it guide it on your journey. I wish you well, Noble One.\"\n\n[[s:progress.feedback.priest]]"
+ },
+ {
+  "idx": 1783,
+  "key": "Action.DisplayText.Text_1097",
+  "en": "\"More often than we think, God chooses from among the meek. Accept this blessing, and may it keep you safe on your journey.\"\n\n[[s:progress.feedback.priest]]"
+ },
+ {
+  "idx": 1788,
+  "key": "Action.DisplayText.Text_1098",
+  "en": "\"In other times, I'd call you a witch. Beware, because so would many others,\" he says. \"But if you truly are the one they speak of… I wish you well on your travels. We both know I have no large part in your destiny's path, but take this, at least.\"\n\n[[s:gain.rosary]]\n[[s:gain.coin.1]]\n[[s:gain.exp.2]]"
+ },
+ {
+  "idx": 1685,
+  "key": "Action.DisplayText.Text_1101",
+  "en": "They fall silent as soon as they notice you listening in. You must have stumbled upon some delicate subject!\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1686,
+  "key": "Action.DisplayText.Text_1102",
+  "en": "The Old Knight shakes his head. \"There's not much that I want at my age. Bring me a relic, and we'll talk.\""
+ },
+ {
+  "idx": 1689,
+  "key": "Action.DisplayText.Text_1103",
+  "en": "The Old Knight takes your gift. \"Oh, this is interesting! It's been years since I saw anything similar…\" He ponders for a moment, examining the relic. \"It seems I owe you something.\"\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1693,
+  "key": "Action.DisplayText.Text_1104",
+  "en": "\"Listen to me well, poor girl,\" he sighs. \"If you truly are the one you claim to be, there's not much I can do to help you. And let me warn you: for someone of your station, don't expect an easy path.\""
+ },
+ {
+  "idx": 1698,
+  "key": "Action.DisplayText.Text_1105",
+  "en": "He rummages in his things for a moment, then presents you with a gift.\n\"But take this; I feel you will find it useful in your quest. And remember that as long as I'm here, the path across this Bridge is always open for you!\"\n\n[[s:gain.medicine]]\n[[s:gain.coin.2]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1701,
+  "key": "Action.DisplayText.Text_1106",
+  "en": "\"Well, if that's your path, I seem like a good candidate. Bring me a relic, and you'll have my loyalty!\""
+ },
+ {
+  "idx": 1712,
+  "key": "Action.DisplayText.Text_1109",
+  "en": "\"No!\" he says. \"It's for your own good. I will not allow an innocent woman to wander among the enemies!\"\n\n[[s:lose.power.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1697,
+  "key": "Action.DisplayText.Text_1110",
+  "en": "\"No!\" he says. \"It's for your own good. I will not allow an innocent woman to wander among the enemies!\"\n\n[[s:lose.power.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1705,
+  "key": "Action.DisplayText.Text_1112",
+  "en": "\"It will be an honor to serve you, Noble One,\" he smiles. \"What good fortune, to have a chance for one more heroic adventure before age claims me!\"\n\n[[s:progress.feedback.knight]]"
+ },
+ {
+  "idx": 1710,
+  "key": "Action.DisplayText.Text_1113",
+  "en": "\"I can't imagine a better choice by Joan. Or by God, if he's the one really deciding here. And if what you say is true… well, I couldn't hope for a better last adventure than the one you promise me.\"\n\n[[s:progress.feedback.knight]]"
+ },
+ {
+  "idx": 1714,
+  "key": "Action.DisplayText.Text_1114",
+  "en": "For a while, nothing happens. His companions shake their heads, ready to leave. Then, suddenly, he greedily consumes your gift, and then thanks you as the others stare in disbelief.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1717,
+  "key": "Action.DisplayText.Text_1115",
+  "en": "His companions look at him without hope as you approach him. No wonder; he seems completely lost in his own world of terror. So you do the best thing you can and slap him in the face.\nMiraculously, he reacts and regains his senses!"
+ },
+ {
+  "idx": 1737,
+  "key": "Action.DisplayText.Text_1119",
+  "en": "The sound of flowing water is calming, but you fail to hear anything out of the ordinary. How long have you stood here, lost in thought?\n\n[[s:lose.intelligence.1]]\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 1719,
+  "key": "Action.DisplayText.Text_1120",
+  "en": "You concentrate on the sound of flowing water, and for a while you hear nothing more. And then… you feel the river as an ancient presence, somehow resonating with your gifts. It speaks to you with no words, but the meanings carry the weight of eons.\n\n[[s:gain.dice.all]]"
+ },
+ {
+  "idx": 1724,
+  "key": "Action.DisplayText.Text_1121",
+  "en": "They say famine and plague took the fish from the rivers. It might be true, you think, as you retrieve a net from the water, possibly cast there by a fisherman consumed with despair after another futile attempt.\n\n[[s:gain.net]]"
+ },
+ {
+  "idx": 1725,
+  "key": "Action.DisplayText.Text_1122",
+  "en": "A strange light is dancing before you. It's cold, but somehow welcoming. You beckon it to come closer, and, in some strange kinship with your power, it does. You feel a tinge of sadness for the many wandering spirits this war must have created as you cradle it in your hands.\n\n[[s:gain.willowisp]]"
+ },
+ {
+  "idx": 1733,
+  "key": "Action.DisplayText.Text_1124",
+  "en": "You release the lost spirit onto the silent Battlefield. You can feel its gratitude as you subtly guide it where it belongs. What pain has stranded it here? How many others are there?\n\nThe feeling of unease is gone. So is the spirit.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1739,
+  "key": "Action.DisplayText.Text_1125",
+  "en": "\"It is you, then? And you don't seek my blessing.\" He thinks for a moment. \"Well, you're walking a dangerous path, my child. They call you wise, but there's still more wisdom for you to gain.\" You spend hours with him, learning of faith, angels and devils.\n\n[[s:gain.exp.2]]\n[[s:gain.dice.all]]"
+ },
+ {
+  "idx": 1742,
+  "key": "Action.DisplayText.Text_1126",
+  "en": "\"Ha!\" He laughs. \"I was hoping it would be you. Sometimes, God chooses the meek to remind us of the folly of our fortunes. Come, child, be blessed!\"\n\n[[s:progress.feedback.priest]]"
+ },
+ {
+  "idx": 1748,
+  "key": "Action.DisplayText.Text_1127",
+  "en": "\"So it is truly you!\" He seems a little surprised. \"Whatever a blessing from this simple man might mean to you, I will give it freely.\"\n\n[[s:progress.feedback.priest]]"
+ },
+ {
+  "idx": 1743,
+  "key": "Action.DisplayText.Text_1131",
+  "en": "\"This might help our poor comrade!\" they suggest. \"Will you try?\""
+ },
+ {
+  "idx": 1746,
+  "key": "Action.DisplayText.Text_1132",
+  "en": "\"Useless foreigners! Be on your way, then.\""
+ },
+ {
+  "idx": 1750,
+  "key": "Action.DisplayText.Text_1133",
+  "en": "After the losses they suffered, they have more horses than men. They are willing to part with one, as long as you take good care of it.\n\n[[s:gain.horse]]"
+ }
+]

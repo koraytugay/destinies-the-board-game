@@ -1,0 +1,267 @@
+[
+ {
+  "idx": 809,
+  "key": "poi.chaplain.desc.inner",
+  "en": "A priest is praying silently at the makeshift altar. He pauses as he sees you. \"I've heard of you!\" His accent is foreign, but there's genuine joy in his voice. \"If you truly are sent by God, please, help me save his misguided children! But…\" a doubt creeps over his face, \"what if you are lying? How can I know I can trust you?\""
+ },
+ {
+  "idx": 989,
+  "key": "poi.chaplain.desc.outer",
+  "en": "A foreign priest is praying at a makeshift altar."
+ },
+ {
+  "idx": 1588,
+  "key": "poi.chaplain.friend",
+  "en": "\"My friend, once a brave warrior, now hurt too much by War's horrors, has deserted the camp. Soon, our lords will realize he's gone.\""
+ },
+ {
+  "idx": 1501,
+  "key": "poi.chaplain.win.generic",
+  "en": "\"You have helped a man with no hope left. Because of this, I believe you're the One.\" He pauses."
+ },
+ {
+  "idx": 1447,
+  "key": "poi.cowardlyknight.defend.fail",
+  "en": "You try to berate them for mocking one of noble birth, but they just make you their new target for a while. You gain nothing, but learn several new details about your private life."
+ },
+ {
+  "idx": 2013,
+  "key": "poi.cowardlyknight.defend.win",
+  "en": "\"You dare mock one of noble birth?\" you ask the crowd, and some of them retreat in shame. The knight, barely acknowledging your support, tosses you a coin."
+ },
+ {
+  "idx": 233,
+  "key": "poi.cowardlyknight.desc.inner",
+  "en": "\"A coward,\" folks whisper when he can't hear. As you pass the crowd to reach him, you hear rumors of the relics he's searching to prove himself while not risking his life. Despite the mockery, sadly, he still holds much power amidst the nobles."
+ },
+ {
+  "idx": 656,
+  "key": "poi.cowardlyknight.desc.outer",
+  "en": "A knight hiding behind the city walls?"
+ },
+ {
+  "idx": 1316,
+  "key": "poi.cowardlyknight.give",
+  "en": "He quickly grabs your gift, greedily clutching it close to his body. \"Mine at last, as Joan told me it would be!\""
+ },
+ {
+  "idx": 1451,
+  "key": "poi.cowardlyknight.listen.fail",
+  "en": "Your power eludes you, burdened by the weight of your sins. Are you worthy of being the One foretold?\n\nThe mocking crowd drowns out your thoughts."
+ },
+ {
+  "idx": 2069,
+  "key": "poi.cowardlyknight.listen.win",
+  "en": "As you focus your power, you feel the veil of time tearing before you, and you see him, in a world of flame, facing a… not a woman. A specter, bloody and famished. Where has his fear gone?"
+ },
+ {
+  "idx": 609,
+  "key": "poi.cowardlyknight.mock.fail",
+  "en": "Should you really be focusing on such trifles?\nYou stop, mid-insult. This is not behavior suitable for the One. He barely notices."
+ },
+ {
+  "idx": 871,
+  "key": "poi.cowardlyknight.mock.win",
+  "en": "You may have gained nothing, but mocking him for hiding when brave men fight is oddly reinvigorating."
+ },
+ {
+  "idx": 139,
+  "key": "poi.cowardlyknight.win.H",
+  "en": "\"You?\" The Cowardly Knight laughs. \"You can't be the One; no one this common would ever be chosen. But let no one think a knight doesn't show his gratitude!\" He hands you a bundle of gifts, leaving you feeling mildly insulted."
+ },
+ {
+  "idx": 141,
+  "key": "poi.cowardlyknight.win.R",
+  "en": "\"Are you the One? I don't really care, you know? But I've given my Knight's word, so I'll follow you when you need me. If it's not too dangerous, at least.\""
+ },
+ {
+  "idx": 144,
+  "key": "poi.cowardlyknight.win.W",
+  "en": "The Cowardly Knight raises his eyes from the relic and looks at you with fear. \"She said you'd come! So you're the One? So be it. You have my support.\""
+ },
+ {
+  "idx": 861,
+  "key": "poi.cowardlyknight.wrong",
+  "en": "\"Why would you waste my time?!\" yells the Cowardly Knight as the mocking crowd laughs."
+ },
+ {
+  "idx": 1061,
+  "key": "poi.cruelknight.desc.inner",
+  "en": "He is known for his cruelty, that one. He joined Joan's army not for righteousness, but as one more reason to spill blood. Now he looks from the high walls at the ravaged Battlefield, clearly content. \"Do you have it?\" he asks, before realizing you're not the person he expected. \"Who the hell are you?\""
+ },
+ {
+  "idx": 1456,
+  "key": "poi.cruelknight.desc.outer",
+  "en": "The knight walking the walls is rightly feared."
+ },
+ {
+  "idx": 830,
+  "key": "poi.deacon.desc.inner",
+  "en": "The Cathedral falls dead silent as you enter. Priests watch you with a mix of awe and fear. \"She has spoken of your arrival,\" says the Deacon, breaking the silence. \"Are you here to perform miracles?\""
+ },
+ {
+  "idx": 1041,
+  "key": "poi.deacon.desc.outer",
+  "en": "The Cathedral towers over the city."
+ },
+ {
+  "idx": 827,
+  "key": "poi.desc.monk.inner",
+  "en": "Some villagers have turned to faith, and Monks from a nearby cloister happily provide guidance. This one was just teaching his flock about God's Judgement. When he sees you, he pleads, \"I've heard of you! If you are the one you claim to be, you must help me! One such as you would certainly be able to send the restless dead to sleep!\""
+ },
+ {
+  "idx": 556,
+  "key": "poi.desc.woodcutters.desc.inner",
+  "en": "A gruff man clad in furs blocks your way as you approach the camp. \"What do you want, false prophet?\" he asks, his tone clearly hostile. So he's heard of you. \"Leave her be!\" someone else says, a kind bearded fellow carrying a heavy axe. \"Be hospitable to a fellow Christian!\" he adds in a mocking tone. The first man growls."
+ },
+ {
+  "idx": 119,
+  "key": "poi.enemy.desc.inner",
+  "en": "\"I may be an enemy, but I'm also a man of God,\" he says. \"If you truly are the saint you claim to be, bring me a holy relic to prove it. If you prove yourself, I will set aside my enmity and aid you in any way I can.\""
+ },
+ {
+  "idx": 601,
+  "key": "poi.enemy.desc.outer",
+  "en": "A knight wearing the enemy's colors seems willing to talk."
+ },
+ {
+  "idx": 1576,
+  "key": "poi.exotictrader.desc.inner",
+  "en": "A strange fellow, of a foreign kind. A Saracen, maybe? There's something odd about his demeanor as he looks at you with suspiciously hungry eyes. \"Here, take a look! You will not find anything you need, but maybe… something you want!\""
+ },
+ {
+  "idx": 59,
+  "key": "poi.exotictrader.desc.outer",
+  "en": "A strange trader selling exotic wares has arrived in the city. Where did he come from?"
+ },
+ {
+  "idx": 966,
+  "key": "poi.exotictrader.hell.fail",
+  "en": "He laughs. \"You may know my identity, but I'm neither willing nor allowed to divulge anything more. Are you buying?\""
+ },
+ {
+  "idx": 1593,
+  "key": "poi.exotictrader.hell.win",
+  "en": "\"I'm not allowed to talk much,\" he… the Devil… admits. \"I'm just here to lead folks astray. Collect souls. You know how it is.\" You, for the most part, don't, but he doesn't seem to mind. \"Whatever change you might bring will probably make my life harder. So. Are you buying anything?\""
+ },
+ {
+  "idx": 132,
+  "key": "poi.exotictrader.pip.dex",
+  "en": "You feel… faster? More graceful?"
+ },
+ {
+  "idx": 1449,
+  "key": "poi.exotictrader.pip.generic",
+  "en": "\"Oh, good, good!\" he says with delight. \"Just sign here!\" He hands you what looks like a blank sheet of paper. It burns as you touch it. You sign it, then stash it away. \"Remember! No refunds without your contract!\""
+ },
+ {
+  "idx": 241,
+  "key": "poi.exotictrader.pip.int",
+  "en": "Your mind feels clearer."
+ },
+ {
+  "idx": 549,
+  "key": "poi.exotictrader.pip.pow",
+  "en": "You feel… stronger? More confident?"
+ },
+ {
+  "idx": 1354,
+  "key": "poi.exotictrader.sense.again",
+  "en": "Again."
+ },
+ {
+  "idx": 1448,
+  "key": "poi.exotictrader.sense.fail",
+  "en": "You look at him apprehensively, certain that something about him is wrong. He wordlessly returns your stare. The stand-off lasts for a while, until you're forced to concede. Maybe you were mistaken."
+ },
+ {
+  "idx": 1410,
+  "key": "poi.exotictrader.sense.high.1",
+  "en": "His eyes glow yellow as he looks at you, startled. \"Oh, all right, you've recognized me.\""
+ },
+ {
+  "idx": 1413,
+  "key": "poi.exotictrader.sense.high.2",
+  "en": "\"I know you humans. None of you are as pure as you claim to be, so I'll just assume you're open to making a good trade. If not, leave me be. I'm bothering no one.\""
+ },
+ {
+  "idx": 1324,
+  "key": "poi.exotictrader.sense.low.1",
+  "en": "His eyes glow yellow as he smiles. \"Oh all right, you've recognized me.\""
+ },
+ {
+  "idx": 1325,
+  "key": "poi.exotictrader.sense.low.2",
+  "en": "\"I know you're not as pure as you might claim to be, so let's call a truce. I leave the folks in peace, you let me be. And I offer you some premium prices!\""
+ },
+ {
+  "idx": 941,
+  "key": "poi.exotictrader.trade",
+  "en": "\"Nothing you need in my wares, but maybe something you want? You know, there exist cards that hold the secrets of one's destiny! Maybe they know yours? Or maybe not… but it's worth a try!\""
+ },
+ {
+  "idx": 982,
+  "key": "poi.faithlessknight.desc.dead",
+  "en": "Several dead bodies, remnants of the last clash, lie strewn around the entrance."
+ },
+ {
+  "idx": 829,
+  "key": "poi.faithlessknight.desc.inner",
+  "en": "The gate is barred, and the lady who lives there, the one who fancies herself a knight, will not receive you without a good reason."
+ },
+ {
+  "idx": 962,
+  "key": "poi.faithlessknight.desc.inner.2",
+  "en": "Inside is an odd collection of holy objects, likely false relics and remnants of last night's heavy drinking."
+ },
+ {
+  "idx": 1040,
+  "key": "poi.faithlessknight.desc.outer",
+  "en": "A tower overlooks the river."
+ },
+ {
+  "idx": 2113,
+  "key": "poi.fishermen.chaplain.no",
+  "en": "Soon, a foreign priest finds you, introducing himself as a Chaplain to the attackers."
+ },
+ {
+  "idx": 819,
+  "key": "poi.fishermen.chaplain.yes",
+  "en": "Soon, the Chaplain finds you."
+ },
+ {
+  "idx": 362,
+  "key": "poi.fishermen.desc.deserter",
+  "en": "You feel a strange sadness in the air, as if a broken man had been crying out for your help."
+ },
+ {
+  "idx": 587,
+  "key": "poi.fishermen.deserter.chaplainsentyou",
+  "en": "You tell him about the Chaplain's suffering and worries. You remind him of his duty."
+ },
+ {
+  "idx": 1734,
+  "key": "poi.fishermen.shield.no",
+  "en": "He looks like a warrior. What could he want?"
+ },
+ {
+  "idx": 707,
+  "key": "poi.fishermen.shield.yes",
+  "en": "Give the deserter his shield."
+ },
+ {
+  "idx": 1532,
+  "key": "poi.fishermendeserter.onyourown",
+  "en": "You speak of virtue, valor and duty. You see his hope returning."
+ },
+ {
+  "idx": 811,
+  "key": "poi.forest.desc.soldiers.1",
+  "en": "The path is dark. Is this where the Soldiers wanted you to go?"
+ },
+ {
+  "idx": 812,
+  "key": "poi.forest.desc.soldiers.2",
+  "en": "\"Not a step farther!\" says… not a spirit, that's for sure. A bandit, no longer hidden, aims his bow at you."
+ }
+]

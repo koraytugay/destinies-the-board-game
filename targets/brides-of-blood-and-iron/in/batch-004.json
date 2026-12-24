@@ -1,0 +1,202 @@
+[
+ {
+  "idx": 1753,
+  "key": "Action.DisplayText.Text_1134",
+  "en": "Their language is foreign, but as you reach into their souls, you somehow understand. And you respond.\n\nImpressed, they tell you of their plight.\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1757,
+  "key": "Action.DisplayText.Text_1135",
+  "en": "You try to understand what they're saying; although you see their distress, their minds are barred to you. It's hard to concentrate amid the stench of death.\n\n[[s:lose.intelligence.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1766,
+  "key": "Action.DisplayText.Text_1137",
+  "en": "You pray among the foreign invaders, and for a short while, faith unites you all. It soothes your soul.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 1770,
+  "key": "Action.DisplayText.Text_1138",
+  "en": "Among the foreign invaders, still honest in their faith, you feel your own sins weighing heavy upon your soul. On a path such as yours, you have no choice but to regret them.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 1772,
+  "key": "Action.DisplayText.Text_1139",
+  "en": "He peers deep into your eyes and, you can feel it, deep into your soul. \"You are not yet ready,\" he says. \"Return when you're back on the path of the righteous.\" He smiles, seeing your confusion. \"Do some good deeds, and then return.\""
+ },
+ {
+  "idx": 1759,
+  "key": "Action.DisplayText.Text_1140",
+  "en": "Its aura is calm and soothing. It radiates light and warmth, filling you with strength and determination.\n\n[[s:gain.dice.all]]"
+ },
+ {
+  "idx": 1763,
+  "key": "Action.DisplayText.Text_1141",
+  "en": "You feel your sins gradually burning away as you stand in its presence. There's still hope for you, if you stay on the path of virtue."
+ },
+ {
+  "idx": 1773,
+  "key": "Action.DisplayText.Text_1144",
+  "en": "\"Oh, I could surely give you my blessings, as soon as you prove yourself!\""
+ },
+ {
+  "idx": 1775,
+  "key": "Action.DisplayText.Text_1145",
+  "en": "\"We're just common Soldiers. Your enemies, even. And yet, you come here and help a stranger in pain. We've heard rumors of this prophecy, and who else but you could it be about? We'll be there when you need us.\"\n\n[[s:progress.feedback.common]]"
+ },
+ {
+  "idx": 1781,
+  "key": "Action.DisplayText.Text_1146",
+  "en": "\"You help a suffering enemy. We are sorry we can't do more to help you in your quest, but we can promise we'll never raise arms against you and yours.\" It turns out they can also teach you much about the camp's defenses. This will certainly be useful later.\n\n[[s:gain.exp.2]]"
+ },
+ {
+  "idx": 1786,
+  "key": "Action.DisplayText.Text_1147",
+  "en": "As they leave, you find some of their discarded tools.\n\n[[s:gain.spade]]"
+ },
+ {
+  "idx": 1789,
+  "key": "Action.DisplayText.Text_1148",
+  "en": "\"We're nobody, just like you were, and still, you helped our suffering friend,\" they say, declaring their eternal gratitude. You feel their time of fighting is over, and when the time comes, they'll be there to help you.\n\n[[s:progress.feedback.common]]"
+ },
+ {
+  "idx": 1794,
+  "key": "Action.DisplayText.Text_1149",
+  "en": "They don't pay much attention to you, but they are wary as you retreat. You trip over a fallen warrior as you back away in a comedic, if morbid, fashion. They don't laugh.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1776,
+  "key": "Action.DisplayText.Text_1150",
+  "en": "You raise your hands, signaling you're not a threat, and as they stare suspiciously, you retreat to a safer distance."
+ },
+ {
+  "idx": 1793,
+  "key": "Action.DisplayText.Text_1154",
+  "en": "You spend hours wandering the shore, and she's nowhere to be found. Who… what is she? [[s:poi.apparition.face]]\n\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1799,
+  "key": "Action.DisplayText.Text_1155",
+  "en": "The bell tolls. Once, then twice. And then you feel the heat. [[s:poi.apparition.summon]] [[s:poi.apparition.face]]"
+ },
+ {
+  "idx": 1802,
+  "key": "Action.DisplayText.Text_1156",
+  "en": "You stand over the water and scream, as loud as you can, calling her to show herself. And then you feel the heat. [[s:poi.apparition.summon]] [[s:poi.apparition.face]]"
+ },
+ {
+  "idx": 1806,
+  "key": "Action.DisplayText.Text_1157",
+  "en": "You reach out with your mind, trying to find this strange being. What is she? And then you feel the heat. [[s:poi.apparition.summon]] [[s:poi.apparition.face]]"
+ },
+ {
+  "idx": 1812,
+  "key": "Action.DisplayText.Text_1158",
+  "en": "\"Those are dark times, my child,\" he remarks as you go for a short walk. \"Some turn from God, and, believe it or not, there are entire towns that have embraced their pagan ways again. There's talk of demons and rituals…\""
+ },
+ {
+  "idx": 1815,
+  "key": "Action.DisplayText.Text_1159",
+  "en": "\"And if you are truly the One, if you want my priestly blessing, you will not allow this to happen here! There are pagans among the Woodcutters in the south. Find them for me, and rid this place of them!\"\n\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 1796,
+  "key": "Action.DisplayText.Text_1160",
+  "en": "\"How can I trust you?\" asks the Hermit. \"So many false prophets around these days… How can I be sure you are not one of them?\"\n\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1800,
+  "key": "Action.DisplayText.Text_1161",
+  "en": "Entering the castle, you see a man in peasant's clothes leave, whimpering. His back is bloody, bearing the obvious marks of a whipping. As you pass him, a rosary falls out of his trembling hands. Would you steal a possession from a poor, wounded man?"
+ },
+ {
+  "idx": 1807,
+  "key": "Action.DisplayText.Text_1162",
+  "en": "You might need this on your path toward destiny. You turn a blind eye to his suffering. Is this really a path you want to take?\n\n[[s:gain.rosary]]\n[[s:lose.dice.all]]\n[[s:lose.power.1]]"
+ },
+ {
+  "idx": 1811,
+  "key": "Action.DisplayText.Text_1163",
+  "en": "\"Be wary of the cruel man!\" whispers the Peasant as you hand back his property. \"He's angry since the Maid refused to let him carry her banner. His greed knows no bounds, and he desires a holy relic to call his own!\"\n\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1813,
+  "key": "Action.DisplayText.Text_1164",
+  "en": "\"No.\" He shakes his head in disappointment. \"Maybe my hope was false. Maybe his soul is forsaken.\"\n\n[[s:lose.intelligence.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1818,
+  "key": "Action.DisplayText.Text_1165",
+  "en": "He ignores you and your gift, wordlessly staring into the water. What demons haunt him?"
+ },
+ {
+  "idx": 1821,
+  "key": "Action.DisplayText.Text_1166",
+  "en": "\"So be it,\" says the Foreign Knight. [[s:poi.soldiers.secure]]"
+ },
+ {
+  "idx": 1823,
+  "key": "Action.DisplayText.Text_1167",
+  "en": "\"This is not what I seek! Are you trying to deceive me?\""
+ },
+ {
+  "idx": 1830,
+  "key": "Action.DisplayText.Text_1168",
+  "en": "\"Yes! After all this time, it is mine!\" rejoices the Foreign Knight.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1826,
+  "key": "Action.DisplayText.Text_1172",
+  "en": "\"I may have no choice but to trust you,\" he admits. [[s:poi.chaplain.friend]] He hands you a shield. \"Please find him, and give it to him. It was his, and perhaps it will restore his sense of duty. He has been seen around the Fishermen's camp.\"\n\n[[s:gain.shield]]"
+ },
+ {
+  "idx": 1827,
+  "key": "Action.DisplayText.Text_1173",
+  "en": "[[s:poi.chaplain.friend]] He sighs. \"A warrior's shield would certainly restore his sense of duty. Sadly, I've already given his away. He has been seen around the Fishermen's camp.\""
+ },
+ {
+  "idx": 1833,
+  "key": "Action.DisplayText.Text_1174",
+  "en": "\"And good riddance!\" he rejoices. \"This is a Christian land, unlike some!\""
+ },
+ {
+  "idx": 1836,
+  "key": "Action.DisplayText.Text_1175",
+  "en": "For a while, nothing happens. His companions shake their heads, ready to leave. Then, suddenly, he greedily consumes your gift and then thanks you, as they stare in disbelief.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1837,
+  "key": "Action.DisplayText.Text_1176",
+  "en": "Their goods are fairly simple and consist of what neither warring side has commandeered, but they still might be of use.\n\n[info]Use the Villagers' Trade Stack.[/info]"
+ },
+ {
+  "idx": 1840,
+  "key": "Action.DisplayText.Text_1177",
+  "en": "They are discussing a murder! A man, a member of the army, has murdered his cousin in cold blood, claiming to need his blood for some demonic spell! Reportedly, some grim-looking priest has taken him into custody!\n\nYou're uncertain what to do with this information.\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1843,
+  "key": "Action.DisplayText.Text_1183",
+  "en": "Despite your best efforts, they're still hesitant. They want to stay in the safety of the ruins for now.\n[[s:gain.dexterity.1]]"
+ },
+ {
+  "idx": 1846,
+  "key": "Action.DisplayText.Text_1184",
+  "en": "There are too many! You are forced to fall back to a more easily defensible position in the fortifications. The pack circles around you.\n\n[[s:gain.power.1]]"
+ },
+ {
+  "idx": 1852,
+  "key": "Action.DisplayText.Text_1185",
+  "en": "Tired from running, not all of them are ready for this last push. You do your best, with encouraging words and also by subtly nudging their thoughts, but human exhaustion proves stronger.\n\n[[s:gain.dexterity.1]]"
+ },
+ {
+  "idx": 1856,
+  "key": "Action.DisplayText.Text_1186",
+  "en": "A last desperate dash across the hostile ground. You hear shouting from behind. Is it the enemy? Bandits? You don't know; you urge the Nuns to run faster. Finally, utterly exhausted, they reach the safety of the Bridge.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 1849,
+  "key": "Action.DisplayText.Text_1190",
+  "en": "\"No matter,\" you say with determination. \"I am the One.\" Suddenly, a flash of lightning blinds you, and when your sight recovers, a luminous being stands before you."
+ }
+]

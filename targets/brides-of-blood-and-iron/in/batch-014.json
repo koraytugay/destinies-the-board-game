@@ -1,0 +1,227 @@
+[
+ {
+  "idx": 1441,
+  "key": "Finale.R.Knights.6.dex.win",
+  "en": "The remains of an old fort serve your purpose well. You quickly dash up the ruined stairs and stand high over the Battlefield."
+ },
+ {
+  "idx": 2226,
+  "key": "Finale.R.Knights.6.item.fail",
+  "en": "This will not help you make a sound. Even with your voice amplified by your holy power, it still takes a long time to finally restore order. The enemy's ranks are fully formed by then."
+ },
+ {
+  "idx": 1601,
+  "key": "Finale.R.Knights.6.order",
+  "en": "Order is quickly restored."
+ },
+ {
+  "idx": 1323,
+  "key": "Finale.R.Knights.6.power.fail",
+  "en": "You've touched minds with your power before in recent days, but never on such a scale and never in the middle of a battle. You cause them more pain than necessary, and before they even realize what's happening, valuable time is lost. With some resentment over your methods, finally, your champions pay full attention to you."
+ },
+ {
+  "idx": 975,
+  "key": "Finale.R.Knights.6.power.win",
+  "en": "The time for subtlety is over. With your newfound power, you force your orders into your champions' minds. The process is unpleasant, but they have no other choice but to obey."
+ },
+ {
+  "idx": 981,
+  "key": "Finale.R.Knights.6.sound",
+  "en": "Even over the clamor of the Battlefield, you are loud. Amplified by your miraculous power, the sound of your message carries over the land and water, and the arguing knights quickly turn to look at you."
+ },
+ {
+  "idx": 802,
+  "key": "Finale.R.Priests.1.deadrise",
+  "en": "And then it happens. A tormented sigh rolls over the field. Ghostly lights dance among the blasted remains. And then, causing your entourage to cry out in fear, the dead start moving. Bloodied hands grasp broken iron again, and they rise. Their ruined visages look to you for orders. Your army has arrived."
+ },
+ {
+  "idx": 274,
+  "key": "Finale.R.Priests.1.give",
+  "en": "They expected you to work miracles, and you call out to them, \"I grant unto you the power to bring forth victory.\""
+ },
+ {
+  "idx": 439,
+  "key": "Finale.R.Priests.1.give.fail",
+  "en": "They hesitate. Was their faith lacking? Or did that unexpected task just take them by surprise? Nothing happens."
+ },
+ {
+  "idx": 704,
+  "key": "Finale.R.Priests.1.goons",
+  "en": "You notice the Inquisitor's men watching you from some distance. Seeing you struggling, they approach fast, screaming heresy and witchcraft."
+ },
+ {
+  "idx": 1365,
+  "key": "Finale.R.Priests.1.inquisitor",
+  "en": "Their former master's presence will not help you now; they clearly deem him not much better than you."
+ },
+ {
+  "idx": 1366,
+  "key": "Finale.R.Priests.1.power",
+  "en": "You calm your mind and reach to the newfound power that's been given to you."
+ },
+ {
+  "idx": 870,
+  "key": "Finale.R.Priests.1.power.fail",
+  "en": "You call out to the Battlefield. Nothing. Dead silence, befitting this desolate place. The priests you've gathered look around, uncertain, doubtful."
+ },
+ {
+  "idx": 2219,
+  "key": "Finale.R.Priests.1.uncertain",
+  "en": "They look uncertain. And then, subtly guided by your power, they reach out to the Battlefield."
+ },
+ {
+  "idx": 859,
+  "key": "Finale.R.Priests.2.bridge",
+  "en": "The gate offers no resistance against the dead."
+ },
+ {
+  "idx": 574,
+  "key": "Finale.R.Priests.2.chaplain",
+  "en": "The Chaplain steps forth."
+ },
+ {
+  "idx": 1446,
+  "key": "Finale.R.Priests.2.deacon",
+  "en": "The Deacon steps forth."
+ },
+ {
+  "idx": 1458,
+  "key": "Finale.R.Priests.2.dies",
+  "en": "Whatever his role in the prophecy might have been, he has clearly played it. Death's chill claims him as soon as he tries to impose authority on them. No time to mourn."
+ },
+ {
+  "idx": 1473,
+  "key": "Finale.R.Priests.2.fail",
+  "en": "How does one command a horde of the dead? Their presence alone is chilling and unsettling, and in their spectral imitation of life they barely follow your orders. Your companions try to help you impose your will on the horde, but to no avail."
+ },
+ {
+  "idx": 592,
+  "key": "Finale.R.Priests.2.fail.result",
+  "en": "Somehow, this sacrifice placates the unruly dead. They march forth as you command. On the other shore, the enemies have been given plenty of time to prepare, frightened as they are."
+ },
+ {
+  "idx": 799,
+  "key": "Finale.R.Priests.2.hermit",
+  "en": "The Hermit steps forth."
+ },
+ {
+  "idx": 1308,
+  "key": "Finale.R.Priests.2.inquisitor",
+  "en": "The Inquisitor steps forth."
+ },
+ {
+  "idx": 1046,
+  "key": "Finale.R.Priests.2.march",
+  "en": "Howling cries of vengeance, they march forward, spectral and implacable. Broken blades and torn armor form a mass of steel, strong enough to defeat any foe. On the other shore, the enemy responds, forming ordered ranks, despite the panic starting to creep over their camp. The chill of death reaches them before your forces do."
+ },
+ {
+  "idx": 148,
+  "key": "Finale.R.Priests.2.monk",
+  "en": "The Monk steps forth."
+ },
+ {
+  "idx": 769,
+  "key": "Finale.R.Priests.2.nun",
+  "en": "One of them steps forth."
+ },
+ {
+  "idx": 503,
+  "key": "Finale.R.Priests.2.water",
+  "en": "The water is no obstacle to the dead. The chill surrounding them freezes the water solid where they step, and they walk across. You follow, surrounded by incredulous priests."
+ },
+ {
+  "idx": 612,
+  "key": "Finale.R.Priests.3.fail.dead",
+  "en": "You feel your anger rising, and with it, your power."
+ },
+ {
+  "idx": 1056,
+  "key": "Finale.R.Priests.3.fail.generic",
+  "en": "They pay no heed to your words, nor to your companions'."
+ },
+ {
+  "idx": 550,
+  "key": "Finale.R.Priests.3.fail.inquisitor",
+  "en": "The Inquisitor steps forth to stop them, but they cut him down mercilessly."
+ },
+ {
+  "idx": 1595,
+  "key": "Finale.R.Priests.3.fail.priest",
+  "en": "One of the priests steps forth to stop them, but they cut him down mercilessly."
+ },
+ {
+  "idx": 1530,
+  "key": "Finale.R.Priests.3.fail.result",
+  "en": "\"By the blood unjustly spilled, you will heed my words,\" you say, and you put so much power into your words that you feel your mouth burning. This time, clutching their bloodied weapons, they listen. They drop their blades and run, their shame following them.\n\nIt is calm again. And again, you find the calm inside your soul and repeat your summons."
+ },
+ {
+  "idx": 2250,
+  "key": "Finale.R.Priests.3.win.angry",
+  "en": "Fear fills their hearts, and they await your judgement, resigned to their fates. You ignore them. There are more important matters."
+ },
+ {
+  "idx": 841,
+  "key": "Finale.R.Priests.3.win.generic",
+  "en": "There's a power in your voice that simply can't be refused. The men drop their arms and fall to their knees."
+ },
+ {
+  "idx": 607,
+  "key": "Finale.R.Priests.3.win.nice",
+  "en": "They understand now. As the veil of time is torn before you, you know that after all this is over, they will spread your word far and wide, repentant."
+ },
+ {
+  "idx": 945,
+  "key": "Finale.R.Priests.4.epicwin",
+  "en": "Someone drops their weapon. Others follow. Who are they to fight against a foe so terrible? Who are they to stand against a miracle? Commanders attempt to restore order for a while, but soon they, too, yield. With no blows exchanged, the victory is yours."
+ },
+ {
+  "idx": 761,
+  "key": "Finale.R.Priests.4.fail",
+  "en": "Your words are met only with defiant war cries. Was it a whisper of admiration you heard from your companions? If it was, you are inclined to agree; anyone willing to hold fast against an army such as yours deserves respect. You've given them a chance. Now it's time to order the revenant army to attack."
+ },
+ {
+  "idx": 1335,
+  "key": "Finale.R.Priests.4.win",
+  "en": "Shaken by your words, they no longer seem fearless. As the dead advance, even at a distance you can see terror in the eyes of the living. The battle begins, and your foes start dying.\nYour companions, even now, pray for their salvation. Soon, despite their admirable bravery, the enemy must give ground."
+ },
+ {
+  "idx": 1539,
+  "key": "Finale.R.Priests.5.badweapon",
+  "en": "A mundane blade cannot bear the strain of holding your power. It shatters into splinters, startling your companions and enemies alike and leaving you shaken to the core.\nYou must take a moment to regain your thoughts, as the living, step by step, must give ground to the dead."
+ },
+ {
+  "idx": 1051,
+  "key": "Finale.R.Priests.5.generic.fail",
+  "en": "Still, you press on. Your companions, repeating their blessings, don't leave your side, even as one is felled by a foreign blade. Who was it? You had no time to look… Onward!"
+ },
+ {
+  "idx": 805,
+  "key": "Finale.R.Priests.5.goodweapon",
+  "en": "Your trusted weapon, bound to your soul, is now filed with holy power. For a moment, your every blow fells several mighty warriors. Around you, the apocalyptic prayers of your companions terrify your opponents to the core. The dead have no mercy, and the living must yield. Again, you offer them a chance to surrender, your voice mighty beyond the Battlefield noise."
+ },
+ {
+  "idx": 628,
+  "key": "Finale.R.Priests.5.int.fail",
+  "en": "As the living valiantly fight off the dead, you feel your grasp upon the dead souls weakening. You concentrate again, pouring your power into the revenants, but their moves are sluggish and their progress minimal."
+ },
+ {
+  "idx": 1326,
+  "key": "Finale.R.Priests.5.int.win",
+  "en": "The living are not a match for the dead. Their blades barely hurt the specters you have summoned, and with the dead's chilling touch, the enemy's strength and morale both fall quickly."
+ },
+ {
+  "idx": 757,
+  "key": "Finale.R.Priests.5.result",
+  "en": "Step by step, your force pushes forward. The enemy's morale melts away."
+ },
+ {
+  "idx": 594,
+  "key": "Finale.R.Priests.5.result.followup",
+  "en": "They fight on the barricades. Then on the field behind. Finally, slowly but steadily pushed back, in their own camp. Their lines are increasingly broken.\n\nNow, as the dead flood the camp, the outcome seems inevitable."
+ },
+ {
+  "idx": 788,
+  "key": "Finale.R.Priests.5.str.fail",
+  "en": "You lead, but you are not a fighter. Despite all your power, you fear your specters waste their time to protect you."
+ }
+]

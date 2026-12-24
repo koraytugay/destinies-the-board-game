@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 2189,
+  "key": "Action.DisplayText.Text_1493",
+  "en": "She has no more words nor gifts for you. You stare at her in a desperate attempt to pierce the fog that clouds your mind every time you concentrate on her visage. You fail, but you still feel her power supplementing your own.\n\n[[s:gain.dice.all]]"
+ },
+ {
+  "idx": 2193,
+  "key": "Action.DisplayText.Text_1494",
+  "en": "Whatever her task, it's clearly done now. The strange apparition is gone. Somehow, you feel you will see her again."
+ },
+ {
+  "idx": 2198,
+  "key": "Action.DisplayText.Text_1496",
+  "en": "\"My men and I could help if you prove yourself. Do some miracles and feed us.\""
+ },
+ {
+  "idx": 2114,
+  "key": "Action.DisplayText.Text_1501",
+  "en": "\"I have my doubts about you,\" he says, \"but I'll give you a chance to prove yourself.\" He smiles, but there's a hint of fear in his eyes. \"There's a tree, a dark thing, said to be the devil's home. We dare not approach it. Burn it for us, proving you have no fear. If you carry fire, I can show you the way.\""
+ },
+ {
+  "idx": 2184,
+  "key": "Action.DisplayText.Text_1542",
+  "en": "The woods are quiet, unmoved by mortal affairs."
+ },
+ {
+  "idx": 2187,
+  "key": "Action.DisplayText.Text_1543",
+  "en": "The Fishermen have made their choice. Now they wait for events to unfold."
+ },
+ {
+  "idx": 2194,
+  "key": "Action.DisplayText.Text_1544",
+  "en": "It is said that holy smoke calms angry spirits."
+ },
+ {
+  "idx": 2196,
+  "key": "Action.DisplayText.Text_1545",
+  "en": "By what witchcraft did you summon it?! Some claim to have seen such ghosts seeking out the Battlefield!"
+ },
+ {
+  "idx": 2203,
+  "key": "Action.DisplayText.Text_1548",
+  "en": "Word of your deeds spreads, calming the souls eager for war.\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 2206,
+  "key": "Action.DisplayText.Text_1549",
+  "en": "Word of your miracles spreads. Thoughts of war grow more distant.\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 2195,
+  "key": "Action.DisplayText.Text_1550",
+  "en": "Your name can be heard in prayers. Men once eager for battle now await your miracles.\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 2199,
+  "key": "Action.DisplayText.Text_1551",
+  "en": "Sermons resound, speaking of peace. It is not the time for battle. Yet.\n[[s:solo.extratime.2]]"
+ },
+ {
+  "idx": 2200,
+  "key": "Action.DisplayText.Text_1552",
+  "en": "Some ask if battle is the only possible outcome. They await your miracles.\n[[s:solo.extratime.3]]"
+ },
+ {
+  "idx": 2204,
+  "key": "Action.DisplayText.Text_1553",
+  "en": "Many believe it will be you that grants them victory. They will wait for you to lead them.\n[[s:solo.extratime.3]]"
+ },
+ {
+  "idx": 2212,
+  "key": "Action.DisplayText.Text_1556",
+  "en": "You take a deep breath. The other shore smells of blood, but as you walk through the field, you're certain your destiny requires you to be here. A glint of gold in the mud catches your attention… Your decision has already been rewarded!\n\n[[s:gain.coin.1]]"
+ },
+ {
+  "idx": 2214,
+  "key": "Action.DisplayText.Text_1557",
+  "en": "This is not the lost spirit. If the Wisp is released here, you know it will find peace."
+ },
+ {
+  "idx": 2215,
+  "key": "Action.DisplayText.Text_1558",
+  "en": "The Monk arrives soon after word of your deed reaches him. He's breathing heavily; he must have run the entire way!"
+ },
+ {
+  "idx": 2217,
+  "key": "Action.DisplayText.Text_1559",
+  "en": "The Battlefield is now free of the wandering spirits. Someone will certainly be happy to reward you for this, but who?\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 2210,
+  "key": "Action.DisplayText.Text_1560",
+  "en": "The Battlefield is now free of the wandering spirits. Someone will certainly be happy to reward you for this, but who?\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 2211,
+  "key": "Action.DisplayText.Text_1561",
+  "en": "I don't think anyone around here would need this as a gift, but you can earn good money with hard work!"
+ },
+ {
+  "idx": 2213,
+  "key": "Action.DisplayText.Text_1562",
+  "en": "Something from another time. Only a pagan would be interested in this."
+ },
+ {
+  "idx": 2216,
+  "key": "Action.DisplayText.Text_1563",
+  "en": "[info]Place your character's miniature on the tile [[mt:Crossing]].[/info]"
+ },
+ {
+  "idx": 2218,
+  "key": "Action.DisplayText.Text_1564",
+  "en": "You assess the situation. First, a run through the Battlefield. Then, last dash toward the Bridge. Two bursts of effort. Use your strength carefully!"
+ },
+ {
+  "idx": 2223,
+  "key": "Action.DisplayText.Text_1565",
+  "en": "The lost soul flickers and fades, overwhelmed by the magnitude of the task. A glimmer of steel from the other shore reminds you your time is running out.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 2230,
+  "key": "Action.DisplayText.Text_1568",
+  "en": "You disturb the dead's peace and dare to speak of the holy?\nThe wraith lets out a blood-curdling wail and rushes toward you, raising its rusty blade. You must defend yourself. But those old bones are surprisingly agile, and you are forced to run.\n\n[[s:lose.power.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 2221,
+  "key": "Action.DisplayText.Text_1570",
+  "en": "This mundane thing will not do.\n[[s:poi.cathedral.drop.fail]]\n\n\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 2224,
+  "key": "Action.DisplayText.Text_1571",
+  "en": "This trinket of spirits and old ways holds no power here.\n[[s:poi.cathedral.drop.fail]]"
+ },
+ {
+  "idx": 2227,
+  "key": "Action.DisplayText.Text_1572",
+  "en": "You order your familiar to hunt, and so it does, returning again and again. The men join in, laughing! Soon, the camp is overflowing with the silvery, thrashing bounty.\nWith this bounty of food available, your companion chooses to stay with the fishermen.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 2229,
+  "key": "Action.DisplayText.Text_1573",
+  "en": "Mere sight of the holy relic reassures them that you are not a witch tricking them into leaving their hideout, and after a short prayer they are ready to move out."
+ },
+ {
+  "idx": 2232,
+  "key": "Action.DisplayText.Text_1574",
+  "en": "\"Meat is meat,\" sighs the Quartermaster as the animal is slaughtered \"but I won't be able to feed the men with such a small amount. Unless you're able to magically summon more, it still doesn't help us much…\"\n\n[[s:lose.last-scanned]]\n[[s:gain.coin.1]]\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 2233,
+  "key": "Action.DisplayText.Text_1575",
+  "en": "\"Food may be scarce,\" he complains, \"but no man can subsist on salt alone\"."
+ },
+ {
+  "idx": 2235,
+  "key": "Action.DisplayText.Text_1577",
+  "en": "You shine the light upon the gathered crowd, but nothing happens. Only a light of a votive candle can help you seek out the devil."
+ },
+ {
+  "idx": 2236,
+  "key": "Action.DisplayText.Text_1578",
+  "en": "You get some suspicious looks as you produce your distinctly non-christian charm. But most villagers, familiar with the old ways, are willing to accept any help."
+ },
+ {
+  "idx": 2237,
+  "key": "Action.DisplayText.Text_1579",
+  "en": "Choose your difficulty level."
+ },
+ {
+  "idx": 620,
+  "key": "Action.DisplayText.YesButtonText_1",
+  "en": "I don't want to die."
+ },
+ {
+  "idx": 622,
+  "key": "Action.DisplayText.YesButtonText_2",
+  "en": "Yes."
+ },
+ {
+  "idx": 623,
+  "key": "Action.DisplayText.YesButtonText_3",
+  "en": "Give."
+ },
+ {
+  "idx": 874,
+  "key": "Action.SetPoIDescription.Description_1",
+  "en": "The Nuns, hiding throughout the clash, are still on the field."
+ },
+ {
+  "idx": 875,
+  "key": "Action.SetPoIDescription.Description_2",
+  "en": "It's so bright…"
+ },
+ {
+  "idx": 751,
+  "key": "Action.SetPoIDialogDescription.Description_63",
+  "en": "The Cathedral is devoid of life. Somewhere else, great things are transpiring."
+ },
+ {
+  "idx": 754,
+  "key": "Action.SetPoIDialogDescription.Description_64",
+  "en": "The Cathedral is devoid of life. Somewhere else, great things are transpiring."
+ },
+ {
+  "idx": 575,
+  "key": "Action.SetPoIName.Name_1",
+  "en": "Likely Devil"
+ },
+ {
+  "idx": 576,
+  "key": "Action.SetPoIName.Name_2",
+  "en": "Likely Devil"
+ },
+ {
+  "idx": 577,
+  "key": "Action.SetPoIName.Name_3",
+  "en": "Faithless Knight"
+ },
+ {
+  "idx": 578,
+  "key": "Action.SetPoIName.Name_4",
+  "en": "Old Knight"
+ },
+ {
+  "idx": 579,
+  "key": "Action.SetPoIName.Name_5",
+  "en": "Angel"
+ },
+ {
+  "idx": 1367,
+  "key": "Dialog.Confirmation.NoButtonText_31",
+  "en": "With your will alone."
+ },
+ {
+  "idx": 1369,
+  "key": "Dialog.Confirmation.NoButtonText_36",
+  "en": "Send in your followers."
+ },
+ {
+  "idx": 1370,
+  "key": "Dialog.Confirmation.NoButtonText_38",
+  "en": "Heal the sick."
+ },
+ {
+  "idx": 1374,
+  "key": "Dialog.Confirmation.NoButtonText_48",
+  "en": "Your power will suffice."
+ },
+ {
+  "idx": 1376,
+  "key": "Dialog.Confirmation.NoButtonText_49",
+  "en": "Words alone will suffice."
+ },
+ {
+  "idx": 1371,
+  "key": "Dialog.Confirmation.NoButtonText_50",
+  "en": "Endure the pain."
+ },
+ {
+  "idx": 1372,
+  "key": "Dialog.Confirmation.NoButtonText_51",
+  "en": "Let your power heal you."
+ },
+ {
+  "idx": 1373,
+  "key": "Dialog.Confirmation.NoButtonText_52",
+  "en": "Get to higher ground."
+ },
+ {
+  "idx": 1375,
+  "key": "Dialog.Confirmation.NoButtonText_53",
+  "en": "Fight with all your might."
+ },
+ {
+  "idx": 1377,
+  "key": "Dialog.Confirmation.NoButtonText_54",
+  "en": "Calm them with your power."
+ },
+ {
+  "idx": 1378,
+  "key": "Dialog.Confirmation.NoButtonText_55",
+  "en": "By breaking a tool of war."
+ },
+ {
+  "idx": 1380,
+  "key": "Dialog.Confirmation.NoButtonText_56",
+  "en": "With gifts for the soul."
+ },
+ {
+  "idx": 1382,
+  "key": "Dialog.Confirmation.NoButtonText_57",
+  "en": "Reach it with your mind."
+ },
+ {
+  "idx": 1384,
+  "key": "Dialog.Confirmation.NoButtonText_58",
+  "en": "Strike empty-handed."
+ },
+ {
+  "idx": 1390,
+  "key": "Dialog.Confirmation.NoButtonText_59",
+  "en": "Your might will suffice."
+ },
+ {
+  "idx": 1379,
+  "key": "Dialog.Confirmation.NoButtonText_60",
+  "en": "Decline."
+ },
+ {
+  "idx": 1381,
+  "key": "Dialog.Confirmation.NoButtonText_61",
+  "en": "Decline."
+ },
+ {
+  "idx": 1383,
+  "key": "Dialog.Confirmation.NoButtonText_62",
+  "en": "Decline."
+ },
+ {
+  "idx": 1385,
+  "key": "Dialog.Confirmation.NoButtonText_63",
+  "en": "Say a prayer."
+ },
+ {
+  "idx": 1389,
+  "key": "Dialog.Confirmation.NoButtonText_64",
+  "en": "With all your might."
+ },
+ {
+  "idx": 1393,
+  "key": "Dialog.Confirmation.NoButtonText_65",
+  "en": "With your power."
+ },
+ {
+  "idx": 1394,
+  "key": "Dialog.Confirmation.NoButtonText_66",
+  "en": "Use your power to sense it."
+ },
+ {
+  "idx": 1398,
+  "key": "Dialog.Confirmation.NoButtonText_67",
+  "en": "Reconsider."
+ },
+ {
+  "idx": 1399,
+  "key": "Dialog.Confirmation.NoButtonText_68",
+  "en": "Unleash your power."
+ },
+ {
+  "idx": 1402,
+  "key": "Dialog.Confirmation.NoButtonText_69",
+  "en": "With kind words."
+ },
+ {
+  "idx": 1392,
+  "key": "Dialog.Confirmation.NoButtonText_70",
+  "en": "Be stern and unyielding."
+ },
+ {
+  "idx": 1396,
+  "key": "Dialog.Confirmation.NoButtonText_71",
+  "en": "Be kind and humble."
+ },
+ {
+  "idx": 1397,
+  "key": "Dialog.Confirmation.NoButtonText_72",
+  "en": "Shout as loud as you can."
+ },
+ {
+  "idx": 1400,
+  "key": "Dialog.Confirmation.NoButtonText_73",
+  "en": "Shake reason into him."
+ },
+ {
+  "idx": 1401,
+  "key": "Dialog.Confirmation.NoButtonText_74",
+  "en": "No."
+ },
+ {
+  "idx": 1403,
+  "key": "Dialog.Confirmation.NoButtonText_75",
+  "en": "No."
+ },
+ {
+  "idx": 1404,
+  "key": "Dialog.Confirmation.NoButtonText_76",
+  "en": "No."
+ },
+ {
+  "idx": 1406,
+  "key": "Dialog.Confirmation.NoButtonText_77",
+  "en": "No."
+ },
+ {
+  "idx": 1408,
+  "key": "Dialog.Confirmation.NoButtonText_78",
+  "en": "Improvise!"
+ }
+]

@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 1545,
+  "key": "hint.destiny.C.5",
+  "en": "The Quartermaster in the defenders' camp holds sway over the Soldiers. He could help you."
+ },
+ {
+  "idx": 1546,
+  "key": "hint.destiny.C.6",
+  "en": "If you're not above dealing with those foreigners, the Sappers on the western shore might be worth visiting."
+ },
+ {
+  "idx": 1547,
+  "key": "hint.destiny.C.7",
+  "en": "Soldiers are the same on both sides. Visit the enemy camp, but be careful!"
+ },
+ {
+  "idx": 1330,
+  "key": "hint.destiny.K.deliver.1",
+  "en": "You should visit the castle. But be wary of the man you'll find there!"
+ },
+ {
+  "idx": 1331,
+  "key": "hint.destiny.K.deliver.2",
+  "en": "A woman lives in the tower overlooking the Battlefield; she could be the one you seek."
+ },
+ {
+  "idx": 1332,
+  "key": "hint.destiny.K.deliver.3",
+  "en": "The man guarding the Bridge would very much like to see this!"
+ },
+ {
+  "idx": 1333,
+  "key": "hint.destiny.K.deliver.4",
+  "en": "That coward by the Cathedral would like to have it… if you can tolerate him."
+ },
+ {
+  "idx": 1334,
+  "key": "hint.destiny.K.deliver.5",
+  "en": "If all else fails, there's a man in the enemy camp who is said to be looking for exactly that."
+ },
+ {
+  "idx": 1247,
+  "key": "hint.destiny.K.gather.1",
+  "en": "You should talk to Joan herself. She has what you want."
+ },
+ {
+  "idx": 1250,
+  "key": "hint.destiny.K.gather.2",
+  "en": "Visit the Sacred Spring on the western shore, and you'll find what you seek. Or so the story goes."
+ },
+ {
+  "idx": 1256,
+  "key": "hint.destiny.K.gather.3",
+  "en": "Some have seen a ghost, a woman holding a chalice of flame. Who if not her would have what you seek?"
+ },
+ {
+  "idx": 1261,
+  "key": "hint.destiny.K.gather.4",
+  "en": "It might benefit you to visit the Ruined Fort on the western shore."
+ },
+ {
+  "idx": 1268,
+  "key": "hint.destiny.K.gather.5",
+  "en": "A Pilgrim has just arrived in the village in the west. He claims to have what you seek!"
+ },
+ {
+  "idx": 1740,
+  "key": "hint.destiny.P.1",
+  "en": "Pay a visit to the castle, but don't expect a friendly welcome."
+ },
+ {
+  "idx": 1745,
+  "key": "hint.destiny.P.2",
+  "en": "Be careful with the man in the defenders' camp. He might take you for a witch!"
+ },
+ {
+  "idx": 1749,
+  "key": "hint.destiny.P.3",
+  "en": "The Cathedral seems like an obvious place to visit."
+ },
+ {
+  "idx": 1751,
+  "key": "hint.destiny.P.4",
+  "en": "There's one who chose a Hermit's life. He lives by the Sacred Spring."
+ },
+ {
+  "idx": 1755,
+  "key": "hint.destiny.P.5",
+  "en": "The field west of the Bridge is held by the enemy, but I heard there's someone there who could use your help."
+ },
+ {
+  "idx": 1756,
+  "key": "hint.destiny.P.6",
+  "en": "Visit the village to the west. Find the one who teaches the villagers."
+ },
+ {
+  "idx": 1764,
+  "key": "hint.destiny.P.7",
+  "en": "If you're willing to talk with the enemy, there's someone in their camp who might need your help."
+ },
+ {
+  "idx": 11,
+  "key": "hint.item.alcohol",
+  "en": "The last solace for a broken mind."
+ },
+ {
+  "idx": 1675,
+  "key": "hint.item.bell",
+  "en": "It will bring you attention, but some say a tolling bell repels evil spirits."
+ },
+ {
+  "idx": 1493,
+  "key": "hint.item.candle",
+  "en": "It wards against spirits and darkness alike."
+ },
+ {
+  "idx": 570,
+  "key": "hint.item.chalice",
+  "en": "No evil can touch a sacred chalice."
+ },
+ {
+  "idx": 547,
+  "key": "hint.item.crosier",
+  "en": "\"The Bishop's staff! How did you come upon this?\""
+ },
+ {
+  "idx": 862,
+  "key": "hint.item.crucifix",
+  "en": "No witch would be able to touch that!"
+ },
+ {
+  "idx": 1438,
+  "key": "hint.item.familiar",
+  "en": "Is that your familiar? Someone versed in the arcane could probably tell you more!"
+ },
+ {
+  "idx": 2238,
+  "key": "hint.item.flail",
+  "en": "A fine weapon, useful in this time of war."
+ },
+ {
+  "idx": 1600,
+  "key": "hint.item.flower",
+  "en": "It is said that things like this can be imbued with magic!"
+ },
+ {
+  "idx": 283,
+  "key": "hint.item.food",
+  "en": "In times of war, many go hungry. After the recent famine, don't underestimate its value!"
+ },
+ {
+  "idx": 555,
+  "key": "hint.item.herbs",
+  "en": "These have healing properties, both for body and mind."
+ },
+ {
+  "idx": 1569,
+  "key": "hint.item.holywater",
+  "en": "Its mere touch would burn a witch or a devil!"
+ },
+ {
+  "idx": 893,
+  "key": "hint.item.horse",
+  "en": "In some sieges, both sides have resorted to eating horses. Poor things."
+ },
+ {
+  "idx": 804,
+  "key": "hint.item.lantern",
+  "en": "In the dark woods, a lantern could be worth more than gold!"
+ },
+ {
+  "idx": 798,
+  "key": "hint.item.medicine",
+  "en": "There are rumors of a plague. Hold on to this; you might need it!"
+ },
+ {
+  "idx": 839,
+  "key": "hint.item.music",
+  "en": "Music is said to affect even the souls of the dead."
+ },
+ {
+  "idx": 986,
+  "key": "hint.item.net",
+  "en": "It is said plague and famine took the fish from the river. It would take a miracle to catch any fish now."
+ },
+ {
+  "idx": 33,
+  "key": "hint.item.parchments",
+  "en": "What language is this? Is this written in blood? What sort of unholy text is this?!"
+ },
+ {
+  "idx": 974,
+  "key": "hint.item.rosary",
+  "en": "These are usually carried by the faithful. Some claim they grant protection."
+ },
+ {
+  "idx": 845,
+  "key": "hint.item.salt",
+  "en": "It is rumored to ward you against any dark power."
+ },
+ {
+  "idx": 1537,
+  "key": "hint.item.sheep",
+  "en": "It might not be much for you, but for a hungry peasant, it could be the difference between life and death."
+ },
+ {
+  "idx": 1706,
+  "key": "hint.item.shield",
+  "en": "A warrior's shield is a symbol of his duty. Few would leave it behind."
+ },
+ {
+  "idx": 1454,
+  "key": "hint.item.silverdagger",
+  "en": "Some knights claim that weapons like this are bound to their owner's soul!"
+ },
+ {
+  "idx": 806,
+  "key": "hint.item.sword",
+  "en": "A tool of war, useful in this cruel time."
+ },
+ {
+  "idx": 1572,
+  "key": "hint.item.tarot",
+  "en": "Some claim there are cards that hold the key to your destiny. Who knows - maybe this is one of them!"
+ },
+ {
+  "idx": 776,
+  "key": "hint.notdestiny",
+  "en": "Ask about DESTINY."
+ },
+ {
+  "idx": 147,
+  "key": "hint.nothanks",
+  "en": "Not now."
+ },
+ {
+  "idx": 1318,
+  "key": "hint.notitem",
+  "en": "Ask about an ITEM."
+ },
+ {
+  "idx": 1616,
+  "key": "lose.coin.1",
+  "en": "[tech]Lose 1 [[i:coin]].[/tech]\n[info]If you don't have any, nothing happens.[/info]"
+ },
+ {
+  "idx": 116,
+  "key": "lose.dexterity.1",
+  "en": "[tech]Lose [[i:pip_dex]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 971,
+  "key": "lose.dice.1",
+  "en": "[tech]Exhaust 1 of your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 1625,
+  "key": "lose.dice.all",
+  "en": "[tech]Exhaust all your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 980,
+  "key": "lose.intelligence.1",
+  "en": "[tech]Lose [[i:pip_int]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 1432,
+  "key": "lose.last-scanned",
+  "en": "[tech]Discard the [[last-scanned:item]].[/tech]"
+ },
+ {
+  "idx": 29,
+  "key": "lose.power.1",
+  "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 30,
+  "key": "lose.power.2",
+  "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]].[/tech]"
+ },
+ {
+  "idx": 1044,
+  "key": "miracle.andyet",
+  "en": "And yet…"
+ },
+ {
+  "idx": 38,
+  "key": "miracle.easy.1",
+  "en": "With your soul shining bright, it's getting easier to summon your power. [[cs:miracle.andyet.easy]]"
+ },
+ {
+  "idx": 39,
+  "key": "miracle.easy.2",
+  "en": "Your virtue attracts miraculous power. [[cs:miracle.andyet.easy]]"
+ },
+ {
+  "idx": 41,
+  "key": "miracle.easy.3",
+  "en": "Driven by virtue, you work your miracles with increasing ease. [[cs:miracle.andyet.easy]]"
+ },
+ {
+  "idx": 872,
+  "key": "miracle.easy.win",
+  "en": "Your heart is pure, and miracles come easy for you. [[cs:miracle.andyet.easy]]"
+ },
+ {
+  "idx": 552,
+  "key": "miracle.hard.1",
+  "en": "Your sins weigh heavy. You struggle to summon miraculous powers. [[cs:miracle.andyet.hard]]"
+ },
+ {
+  "idx": 553,
+  "key": "miracle.hard.2",
+  "en": "You are far from purity. Miracles don't come easy to you. [[cs:miracle.andyet.hard]]"
+ },
+ {
+  "idx": 554,
+  "key": "miracle.hard.3",
+  "en": "Your soul is darkened by your past deeds. It's hard to grasp your power. [[cs:miracle.andyet.hard]]"
+ },
+ {
+  "idx": 964,
+  "key": "miracle.hard.fail",
+  "en": "Burdened by sin, you find it hard to access your holy power. [[cs:miracle.andyet.hard]]"
+ },
+ {
+  "idx": 853,
+  "key": "miracle.medium.1",
+  "en": "You were doing your best to stay on the path of virtue. Will it be enough to control your power?"
+ },
+ {
+  "idx": 855,
+  "key": "miracle.medium.2",
+  "en": "The path of virtue is difficult, but you tried to walk it. Will it be enough?"
+ },
+ {
+  "idx": 856,
+  "key": "miracle.medium.3",
+  "en": "You know that virtue is the key to unlocking your powers. Are you pure enough?"
+ },
+ {
+  "idx": 1469,
+  "key": "poi.Joan.desc.2",
+  "en": "You will need strength of both body and soul to carry it. Are you willing to try?"
+ },
+ {
+  "idx": 1470,
+  "key": "poi.Joan.desc.3",
+  "en": "\"Hello, Destined One,\" she smiles. \"How can I help you?\""
+ },
+ {
+  "idx": 1533,
+  "key": "poi.Joan.howmany.1",
+  "en": "\"You may be the only one to visit me, but you must still hurry!\""
+ },
+ {
+  "idx": 1534,
+  "key": "poi.Joan.howmany.2",
+  "en": "\"…the other one! It's all so unclear; where is the other one? I must talk to her as well.\""
+ },
+ {
+  "idx": 1536,
+  "key": "poi.Joan.howmany.3",
+  "en": "\"Where are the others; have they come too?\""
+ },
+ {
+  "idx": 1579,
+  "key": "poi.apparition.desc.inner.1",
+  "en": "As you approach the place where you saw her… she's no longer there. You feel her lingering presence. An odd sense of… familiarity? How could this be?"
+ },
+ {
+  "idx": 1580,
+  "key": "poi.apparition.desc.inner.2",
+  "en": "A hooded woman, spectral and exuding an aura of power. Not a creature of this world. Her face… where have you seen her face before?"
+ },
+ {
+  "idx": 603,
+  "key": "poi.apparition.face",
+  "en": "Why is her face familiar?"
+ },
+ {
+  "idx": 605,
+  "key": "poi.apparition.fail",
+  "en": "She radiates fire, and her gaze is like fire. You try to look at her face… why is it so familiar? You can't hear her words over the roar of flames."
+ },
+ {
+  "idx": 842,
+  "key": "poi.apparition.summon",
+  "en": "You hear the roar of flames. And she stands before you, floating above the water, holding a flaming chalice in her hands. Her face… You can't avert your gaze from her flaming eyes."
+ },
+ {
+  "idx": 2,
+  "key": "poi.bandit.arrow",
+  "en": "You take but a few steps before an arrow grazes your shoulder. You would have surely been killed, if you hadn't tripped over a root at that moment, thanks to providence!"
+ },
+ {
+  "idx": 604,
+  "key": "poi.bandit.bloody",
+  "en": "You breathe heavily, unused to the bloody work."
+ }
+]

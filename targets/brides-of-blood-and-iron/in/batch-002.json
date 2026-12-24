@@ -1,0 +1,182 @@
+[
+ {
+  "idx": 1663,
+  "key": "Action.DisplayText.Text_1028",
+  "en": "\"You are not a fighter,\" it says, \"but as one of noble birth, you deserve a protector. Here. Give this to the one you deem worthy.\"\n\n[[s:gain.divinesword]]"
+ },
+ {
+  "idx": 1665,
+  "key": "Action.DisplayText.Text_1029",
+  "en": "\"Many may not trust you, but I see through the skeins of your fate and know you will need a strong arm to fight for you. I grant you this blade for you to bestow upon whomever you select.\"\n\n[[s:gain.divinesword]]"
+ },
+ {
+  "idx": 1657,
+  "key": "Action.DisplayText.Text_1030",
+  "en": "He gazes deep into your eyes and, you feel it clearly, your soul.\n\"Your heart is pure,\" he says, \"but is your courage enough? Do you not lack strength?\""
+ },
+ {
+  "idx": 1659,
+  "key": "Action.DisplayText.Text_1031",
+  "en": "You reach under the surface. The water is cold and refreshing, but you find nothing. However, the strange presence drills into your mind.\n\n[[s:lose.intelligence.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1664,
+  "key": "Action.DisplayText.Text_1033",
+  "en": "There is certainly something in here. In the cold darkness of the water, you sense warmth and light, but its source eludes you. How long did you spend kneeling over the Spring?\n\n[[s:lose.intelligence.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1667,
+  "key": "Action.DisplayText.Text_1035",
+  "en": "You can almost touch it! Its aura burns your fingers as you reach out to it, and you can't get a proper hold on it. But it's there, waiting!\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1670,
+  "key": "Action.DisplayText.Text_1036",
+  "en": "You reach toward the source of the power you felt, and your fingers feel the touch of smooth bone. You grab it and retrieve… an old skull?"
+ },
+ {
+  "idx": 1673,
+  "key": "Action.DisplayText.Text_1037",
+  "en": "No. It's not an ordinary thing; as you look into its empty eye sockets, you sense a strange kinship with this long dead person. Visions of miracles and martyrdom race through your mind, as you realize you're holding a relic of a saint.\n\n[[s:gain.skullofsaint]]"
+ },
+ {
+  "idx": 1676,
+  "key": "Action.DisplayText.Text_1038",
+  "en": "[[s:poi.exotictrader.trade]]\n\n[info]Use the Exotic Trader's Trade Stack.[/info]"
+ },
+ {
+  "idx": 1690,
+  "key": "Action.DisplayText.Text_1053",
+  "en": "It's strange to see their thoughts, and stranger still to put them to rest. And yet, your presence alone visibly encourages these frightened women. They ready themselves to move out.\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1694,
+  "key": "Action.DisplayText.Text_1054",
+  "en": "You radiate power, that is true, but the Nuns, unsure of its source, could easily mistake you for a witch. If anything, you made the already nervous group even more frightened.\n\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1696,
+  "key": "Action.DisplayText.Text_1055",
+  "en": "You try, but they are clearly unprepared for War's horrors. You waste valuable time, while not making the situation any better.\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1700,
+  "key": "Action.DisplayText.Text_1056",
+  "en": "Sometimes, a shaken soul needs a gift for the body. The reinvigorated group expresses their gratitude and prepares to move out.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1704,
+  "key": "Action.DisplayText.Text_1057",
+  "en": "Such a holy gift reassures them that you are not a witch tricking them into leaving their hideout, and after a short prayer they are ready to move out.\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 1709,
+  "key": "Action.DisplayText.Text_1058",
+  "en": "You offer them a short prayer and words of reassurance. Now certain that you are not a witch trying to trick them into leaving, they ready themselves to move out.\n\n[[s:gain.intelligence.1]]"
+ },
+ {
+  "idx": 1711,
+  "key": "Action.DisplayText.Text_1059",
+  "en": "You pry the box from the cold fingers. They release it easily, as if willingly… You don't need to open it to feel the holy power radiating from within.\n\n[[s:gain.ashesofsaint]]"
+ },
+ {
+  "idx": 1695,
+  "key": "Action.DisplayText.Text_1060",
+  "en": "Instead of relying on your divine sense, you methodically search through the ruins. [[s:poi.fort.corpse]]"
+ },
+ {
+  "idx": 1699,
+  "key": "Action.DisplayText.Text_1061",
+  "en": "You search through the ruin, but the siege has hit it hard. You find it impossible to reach one section, now buried in rubble, from which you think this strange emanation originates. While searching a path, you only end up bruised.\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1703,
+  "key": "Action.DisplayText.Text_1062",
+  "en": "Still relatively new to you, your power eludes you… and so does the source of this strange emanation you're feeling. You waste time wandering around the ruins, straining both your body and mind.\n\n[[s:lose.power.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1707,
+  "key": "Action.DisplayText.Text_1063",
+  "en": "You concentrate hard, trying to pinpoint what exactly you're feeling, and here it is… something draws you deeper into the Ruined Fort. [[s:poi.fort.corpse]]"
+ },
+ {
+  "idx": 1715,
+  "key": "Action.DisplayText.Text_1064",
+  "en": "The dead man holds it tight, and his stiff fingers won't let go. Do you hear an echo of laughter? Are his dead eyes full of contempt? A section of wall collapses as you run. You'll need to find another path.\n\n[[s:lose.dice.all]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1718,
+  "key": "Action.DisplayText.Text_1065",
+  "en": "\"Go away!\" You hear a woman's voice from inside. You try to force the door open, which only results in mocking laughter.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1720,
+  "key": "Action.DisplayText.Text_1066",
+  "en": "You feel a rush of power as you break the door down. \"Impressive,\" says the armor-clad woman inside. \"If I believed in that sort of thing, I'd say it was beyond your physical strength.\" She shrugs. \"But as you're already inside, what do you want?\""
+ },
+ {
+  "idx": 1727,
+  "key": "Action.DisplayText.Text_1067",
+  "en": "\"Get out, then. Return when you change your mind.\""
+ },
+ {
+  "idx": 1731,
+  "key": "Action.DisplayText.Text_1068",
+  "en": "\"Let me tell you this,\" she says. \"I don't know how you came into possession of something like this, but someone of your station should not have it. You're much better off leaving it with me. But I have a selection of other trinkets more befitting your… level.\"\n\n[info]Take any one item from the Faithless Knight's Trade Stack.[/info]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1732,
+  "key": "Action.DisplayText.Text_1069",
+  "en": "\"Frankly,\" she says, \"I don't entirely believe you, but I do like a proper noble woman making waves in the world around her. You have my support. It's hard enough for us as it is. I'll gather my men.\"\n\n[[s:progress.feedback.knight]]"
+ },
+ {
+  "idx": 1716,
+  "key": "Action.DisplayText.Text_1070",
+  "en": "\"Frankly,\" she says, \"I don't really believe you. But if by any chance what you plan is true, I wouldn't want to miss it. Ha! Imagine that.\"\n\n[[s:progress.feedback.knight]]"
+ },
+ {
+  "idx": 1721,
+  "key": "Action.DisplayText.Text_1071",
+  "en": "\"This. This is something I'd very much like to have.\" She extends her hand."
+ },
+ {
+  "idx": 1726,
+  "key": "Action.DisplayText.Text_1072",
+  "en": "\"Frankly,\" she says, \"I don't entirely believe you, but I do like a proper noble woman making waves in the world around her. You have my support, It's hard enough for us as it is. I'll gather my men.\"\n\n[[s:progress.feedback.knight]]"
+ },
+ {
+  "idx": 1730,
+  "key": "Action.DisplayText.Text_1073",
+  "en": "\"Let me tell you this,\" she says. \"I don't know how you came into possession of something like this, but someone of your station should not have it. You're much better off leaving it with me. But I have a selection of other trinkets more befitting your… level.\"\n\n[info]Take any one item from the Faithless Knight's Trade Stack.[/info]"
+ },
+ {
+  "idx": 1735,
+  "key": "Action.DisplayText.Text_1074",
+  "en": "\"Frankly,\" she says, \"I don't really believe you. But if by any chance what you plan is true, I wouldn't want to miss it. Ha! Imagine that.\"\n\n[[s:progress.feedback.knight]]"
+ },
+ {
+  "idx": 1744,
+  "key": "Action.DisplayText.Text_1076",
+  "en": "The wraith lets out a blood-curdling wail and rushes toward you, raising its rusty blade. You must defend yourself. But those old bones are surprisingly agile, and you are forced to run.\n\n[[s:lose.power.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1747,
+  "key": "Action.DisplayText.Text_1077",
+  "en": "[[s:poi.battlefield.stealing]] A glint of a surprisingly well-preserved blade catches your attention.\n\n[[s:gain.sword]]\n[[s:gain.coin.1]]"
+ },
+ {
+  "idx": 1754,
+  "key": "Action.DisplayText.Text_1079",
+  "en": "Holy smoke from the censer has, as the Monk promised, an oddly calming effect on the Battlefield. The sense of unease you felt has been lifted for now. It seems that the dead rest in peace. Alas, the sacred smoke is spent.\n\n[[s:lose.last-scanned]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1738,
+  "key": "Action.DisplayText.Text_1080",
+  "en": "You've angered the restless dead. A ghostly apparition clutching a rusted blade now stands between you and the shrine, hissing a challenge in a foreign tongue.\n\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1752,
+  "key": "Action.DisplayText.Text_1084",
+  "en": "As you pray, an angry spirit manifests before you! A ghostly shape clutching a rusty sword shrieks and moves toward you, clearly intent on stopping you. But the prayer has had some effect, it seems. Its form is foggy, as if barely holding onto existence.\n\n[[s:gain.power.1]]"
+ }
+]

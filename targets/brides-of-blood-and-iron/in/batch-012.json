@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 1138,
+  "key": "Dialog.Text_308",
+  "en": "Ask him about an item."
+ },
+ {
+  "idx": 1131,
+  "key": "Dialog.Text_310",
+  "en": "It's somewhere here. Find it."
+ },
+ {
+  "idx": 1133,
+  "key": "Dialog.Text_311",
+  "en": "Give him the relic he wants."
+ },
+ {
+  "idx": 1136,
+  "key": "Dialog.Text_312",
+  "en": "Reach for it!"
+ },
+ {
+  "idx": 1139,
+  "key": "Dialog.Text_313",
+  "en": "Sense the source of power."
+ },
+ {
+  "idx": 1141,
+  "key": "Dialog.Text_314",
+  "en": "Search under the surface."
+ },
+ {
+  "idx": 1144,
+  "key": "Dialog.Text_315",
+  "en": "Pray."
+ },
+ {
+  "idx": 1147,
+  "key": "Dialog.Text_316",
+  "en": "Join the mocking crowd."
+ },
+ {
+  "idx": 1150,
+  "key": "Dialog.Text_317",
+  "en": "They have no right to speak like this. Defend him!"
+ },
+ {
+  "idx": 1152,
+  "key": "Dialog.Text_318",
+  "en": "It's here! Banish it!"
+ },
+ {
+  "idx": 1155,
+  "key": "Dialog.Text_319",
+  "en": "There are merchants among them. Look at their wares."
+ },
+ {
+  "idx": 1146,
+  "key": "Dialog.Text_320",
+  "en": "Ask them for advice."
+ },
+ {
+  "idx": 1149,
+  "key": "Dialog.Text_321",
+  "en": "Ask them about an item."
+ },
+ {
+  "idx": 1156,
+  "key": "Dialog.Text_324",
+  "en": "Ask for details."
+ },
+ {
+  "idx": 1171,
+  "key": "Dialog.Text_329",
+  "en": "Give him the relic he asked you for."
+ },
+ {
+  "idx": 1160,
+  "key": "Dialog.Text_330",
+  "en": "Ask him about your quest."
+ },
+ {
+  "idx": 1163,
+  "key": "Dialog.Text_331",
+  "en": "Meditate by the river."
+ },
+ {
+  "idx": 1166,
+  "key": "Dialog.Text_332",
+  "en": "Give him the relic he wants."
+ },
+ {
+  "idx": 1170,
+  "key": "Dialog.Text_333",
+  "en": "You sense Fate watches him closely. Why?"
+ },
+ {
+  "idx": 1174,
+  "key": "Dialog.Text_334",
+  "en": "Take a moment to pray."
+ },
+ {
+  "idx": 1178,
+  "key": "Dialog.Text_335",
+  "en": "Pay the poor man's debt of 3 [[i:coin]]."
+ },
+ {
+  "idx": 1182,
+  "key": "Dialog.Text_336",
+  "en": "Confront him about the poor man."
+ },
+ {
+  "idx": 1184,
+  "key": "Dialog.Text_337",
+  "en": "There's something more here. You can sense it."
+ },
+ {
+  "idx": 1190,
+  "key": "Dialog.Text_338",
+  "en": "Show him a vision of the End."
+ },
+ {
+  "idx": 1196,
+  "key": "Dialog.Text_339",
+  "en": "Just push him off the wall."
+ },
+ {
+  "idx": 1175,
+  "key": "Dialog.Text_340",
+  "en": "Discreetly speak with his retinue."
+ },
+ {
+  "idx": 1180,
+  "key": "Dialog.Text_341",
+  "en": "Ask his retinue about an item."
+ },
+ {
+  "idx": 1185,
+  "key": "Dialog.Text_342",
+  "en": "Challenge him to a contest of miracles."
+ },
+ {
+  "idx": 1187,
+  "key": "Dialog.Text_343",
+  "en": "Why is he looking at Joan? Ask him."
+ },
+ {
+  "idx": 1194,
+  "key": "Dialog.Text_344",
+  "en": "Rise."
+ },
+ {
+  "idx": 1199,
+  "key": "Dialog.Text_345",
+  "en": "Speak to it about your quest."
+ },
+ {
+  "idx": 1202,
+  "key": "Dialog.Text_346",
+  "en": "Reach into their minds to soothe them."
+ },
+ {
+  "idx": 1208,
+  "key": "Dialog.Text_347",
+  "en": "Calm them down."
+ },
+ {
+  "idx": 1210,
+  "key": "Dialog.Text_348",
+  "en": "Escape from the fort."
+ },
+ {
+  "idx": 1214,
+  "key": "Dialog.Text_349",
+  "en": "Scare them off."
+ },
+ {
+  "idx": 1197,
+  "key": "Dialog.Text_350",
+  "en": "This is it! The last effort! Run to the Bridge!"
+ },
+ {
+  "idx": 1201,
+  "key": "Dialog.Text_351",
+  "en": "Search for the source of the disturbance."
+ },
+ {
+  "idx": 1207,
+  "key": "Dialog.Text_352",
+  "en": "There's something in here. You can feel it."
+ },
+ {
+  "idx": 1212,
+  "key": "Dialog.Text_353",
+  "en": "Tear it from the dead hands."
+ },
+ {
+  "idx": 1221,
+  "key": "Dialog.Text_356",
+  "en": "Ask him about an item."
+ },
+ {
+  "idx": 1223,
+  "key": "Dialog.Text_357",
+  "en": "Tell him the Battlefield has been cleansed."
+ },
+ {
+  "idx": 1229,
+  "key": "Dialog.Text_358",
+  "en": "Discreetly listen to villagers' gossip."
+ },
+ {
+  "idx": 1231,
+  "key": "Dialog.Text_359",
+  "en": "Persuade the Old Knight to let you through."
+ },
+ {
+  "idx": 1217,
+  "key": "Dialog.Text_360",
+  "en": "Demand to be let through."
+ },
+ {
+  "idx": 1220,
+  "key": "Dialog.Text_361",
+  "en": "Help him come to his senses."
+ },
+ {
+  "idx": 1224,
+  "key": "Dialog.Text_362",
+  "en": "Understand their language."
+ },
+ {
+  "idx": 1227,
+  "key": "Dialog.Text_363",
+  "en": "Is there something in the water?"
+ },
+ {
+  "idx": 1233,
+  "key": "Dialog.Text_364",
+  "en": "Release the Wisp."
+ },
+ {
+  "idx": 1237,
+  "key": "Dialog.Text_365",
+  "en": "Call out to her."
+ },
+ {
+  "idx": 1240,
+  "key": "Dialog.Text_366",
+  "en": "Summon her with your power."
+ },
+ {
+  "idx": 1248,
+  "key": "Dialog.Text_367",
+  "en": "Ask them about an item."
+ },
+ {
+  "idx": 1253,
+  "key": "Dialog.Text_368",
+  "en": "They're enemies. Back away slowly."
+ },
+ {
+  "idx": 1257,
+  "key": "Dialog.Text_369",
+  "en": "Ask him about your quest."
+ },
+ {
+  "idx": 1238,
+  "key": "Dialog.Text_370",
+  "en": "Ask him about an item."
+ },
+ {
+  "idx": 1241,
+  "key": "Dialog.Text_371",
+  "en": "Tell him news of the pagan."
+ },
+ {
+  "idx": 1244,
+  "key": "Dialog.Text_372",
+  "en": "Ask about his plight."
+ },
+ {
+  "idx": 1251,
+  "key": "Dialog.Text_373",
+  "en": "Secure your future passage to the attackers' camp for 2 [[i:coin]]."
+ },
+ {
+  "idx": 1260,
+  "key": "Dialog.Text_375",
+  "en": "Give him the relic he wants."
+ },
+ {
+  "idx": 1265,
+  "key": "Dialog.Text_376",
+  "en": "Persuade him to tell you more."
+ },
+ {
+  "idx": 1270,
+  "key": "Dialog.Text_377",
+  "en": "Pray in the field chapel."
+ },
+ {
+  "idx": 1273,
+  "key": "Dialog.Text_378",
+  "en": "Confront her. What does she want?"
+ },
+ {
+  "idx": 1279,
+  "key": "Dialog.Text_379",
+  "en": "She's still here; why?"
+ },
+ {
+  "idx": 1263,
+  "key": "Dialog.Text_380",
+  "en": "What else is there?"
+ },
+ {
+  "idx": 1264,
+  "key": "Dialog.Text_381",
+  "en": "Ask him about an item."
+ },
+ {
+  "idx": 1271,
+  "key": "Dialog.Text_382",
+  "en": "Listen to his teachings."
+ },
+ {
+  "idx": 1281,
+  "key": "Dialog.Text_385",
+  "en": "Ask them about an item."
+ },
+ {
+  "idx": 1286,
+  "key": "Dialog.Text_386",
+  "en": "They have some wares for sale. Take a look at them."
+ },
+ {
+  "idx": 1288,
+  "key": "Dialog.Text_387",
+  "en": "Go down the path."
+ },
+ {
+  "idx": 1293,
+  "key": "Dialog.Text_388",
+  "en": "Send an animal scout forward."
+ },
+ {
+  "idx": 1284,
+  "key": "Dialog.Text_391",
+  "en": "Present him with a fire."
+ },
+ {
+  "idx": 1292,
+  "key": "Dialog.Text_393",
+  "en": "Look at what they've got for sale."
+ },
+ {
+  "idx": 1295,
+  "key": "Dialog.Text_394",
+  "en": "Ask them about your destiny."
+ },
+ {
+  "idx": 1300,
+  "key": "Dialog.Text_395",
+  "en": "Ask them about an item."
+ },
+ {
+  "idx": 1301,
+  "key": "Dialog.Text_396",
+  "en": "Search for the source of sadness."
+ },
+ {
+  "idx": 1306,
+  "key": "Dialog.Text_399",
+  "en": "What are the trials he speaks of?"
+ },
+ {
+  "idx": 1200,
+  "key": "Dialog.Text_400",
+  "en": "Bask in its light."
+ },
+ {
+  "idx": 1203,
+  "key": "Dialog.Text_401",
+  "en": "Restore the field with a rare holy object."
+ },
+ {
+  "idx": 1205,
+  "key": "Dialog.Text_402",
+  "en": "Ask them about an item."
+ },
+ {
+  "idx": 1211,
+  "key": "Dialog.Text_403",
+  "en": "Secure your future passage to the attackers' camp for 2 [[i:coin]]."
+ },
+ {
+  "idx": 1215,
+  "key": "Dialog.Text_404",
+  "en": "Secure your future passage to the attackers' camp for 2 [[i:coin]]."
+ }
+]

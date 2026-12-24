@@ -1,0 +1,307 @@
+[
+ {
+  "idx": 764,
+  "key": "Action.DisplaySkillTest.Text_1",
+  "en": "A guard patrol notices you wandering around the camp! Run!"
+ },
+ {
+  "idx": 1478,
+  "key": "Action.DisplayText.CustomButton1Text_1",
+  "en": "Take the rosary."
+ },
+ {
+  "idx": 1480,
+  "key": "Action.DisplayText.CustomButton1Text_2",
+  "en": "Agree."
+ },
+ {
+  "idx": 1481,
+  "key": "Action.DisplayText.CustomButton1Text_3",
+  "en": "Bury it."
+ },
+ {
+  "idx": 1482,
+  "key": "Action.DisplayText.CustomButton1Text_4",
+  "en": "Bury it."
+ },
+ {
+  "idx": 1483,
+  "key": "Action.DisplayText.CustomButton1Text_5",
+  "en": "Bury it."
+ },
+ {
+  "idx": 1484,
+  "key": "Action.DisplayText.CustomButton1Text_6",
+  "en": "Yes."
+ },
+ {
+  "idx": 1485,
+  "key": "Action.DisplayText.CustomButton1Text_7",
+  "en": "Give it to him."
+ },
+ {
+  "idx": 1486,
+  "key": "Action.DisplayText.CustomButton1Text_8",
+  "en": "Pay 1 [[i:coin]]."
+ },
+ {
+  "idx": 891,
+  "key": "Action.DisplayText.CustomButton1Text_10",
+  "en": "Agree."
+ },
+ {
+  "idx": 935,
+  "key": "Action.DisplayText.CustomButton1Text_52",
+  "en": "Easy"
+ },
+ {
+  "idx": 1084,
+  "key": "Action.DisplayText.CustomButton2Text_1",
+  "en": "Give it back to the man."
+ },
+ {
+  "idx": 1088,
+  "key": "Action.DisplayText.CustomButton2Text_2",
+  "en": "Refuse."
+ },
+ {
+  "idx": 1090,
+  "key": "Action.DisplayText.CustomButton2Text_3",
+  "en": "Keep it."
+ },
+ {
+  "idx": 1093,
+  "key": "Action.DisplayText.CustomButton2Text_4",
+  "en": "Keep it."
+ },
+ {
+  "idx": 1096,
+  "key": "Action.DisplayText.CustomButton2Text_5",
+  "en": "Keep it."
+ },
+ {
+  "idx": 1100,
+  "key": "Action.DisplayText.CustomButton2Text_6",
+  "en": "No."
+ },
+ {
+  "idx": 1105,
+  "key": "Action.DisplayText.CustomButton2Text_7",
+  "en": "Keep it."
+ },
+ {
+  "idx": 1107,
+  "key": "Action.DisplayText.CustomButton2Text_8",
+  "en": "No."
+ },
+ {
+  "idx": 1111,
+  "key": "Action.DisplayText.CustomButton2Text_9",
+  "en": "Run!"
+ },
+ {
+  "idx": 990,
+  "key": "Action.DisplayText.CustomButton2Text_10",
+  "en": "Decline."
+ },
+ {
+  "idx": 992,
+  "key": "Action.DisplayText.CustomButton2Text_11",
+  "en": "Medium"
+ },
+ {
+  "idx": 835,
+  "key": "Action.DisplayText.CustomButton3Text_1",
+  "en": "Hard"
+ },
+ {
+  "idx": 779,
+  "key": "Action.DisplayText.NoButtonText_1",
+  "en": "My purpose is holy."
+ },
+ {
+  "idx": 780,
+  "key": "Action.DisplayText.NoButtonText_2",
+  "en": "Refuse."
+ },
+ {
+  "idx": 151,
+  "key": "Action.DisplayText.Text_325",
+  "en": "This? Unfortunately, I have nothing to say about the [[last-scanned:item]]."
+ },
+ {
+  "idx": 157,
+  "key": "Action.DisplayText.Text_333",
+  "en": "There are no more common men willing to join you!"
+ },
+ {
+  "idx": 286,
+  "key": "Action.DisplayText.Text_725",
+  "en": "[[s:finale.H.Priests.4.reject]]\n\n[[s:lose.last-scanned]]\n\n[tech]Remove 1 [[i:pip]] from your player board.[/tech]"
+ },
+ {
+  "idx": 488,
+  "key": "Action.DisplayText.Text_898",
+  "en": "[[s:Finale.devil.reject.win]]\n\n[[s:lose.last-scanned]]\n[tech]Remove 1 [[i:pip]] from your player board.[/tech]"
+ },
+ {
+  "idx": 486,
+  "key": "Action.DisplayText.Text_953",
+  "en": "\"This…\" she says, looking at it closely. \"This looks genuine. It could make me a fortune!\"\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 491,
+  "key": "Action.DisplayText.Text_954",
+  "en": "\"Have you seen my collection?\" She laughs. \"Why would you think I'd need this? Bring me a genuine relic, and we'll talk. Or at least, as genuine as they come; most of them are just expensive fakes.\"\n\n\n[[s:lose.power.1]]"
+ },
+ {
+  "idx": 492,
+  "key": "Action.DisplayText.Text_955",
+  "en": "\"Have you seen the world lately?\" she sighs, pouring you a drink. \"Monsters. Famine. Plague. War. False prophets roam the land, each with their band of devout fools. Clearly, there's no god. So what's the problem with stealing his treasures? There's money to be made, even in this crazy world.\"\n\n[[s:gain.alcohol]]"
+ },
+ {
+  "idx": 496,
+  "key": "Action.DisplayText.Text_957",
+  "en": "\"And why would you care?\" she snarls. \"I do what I do. Now get out! Prophet or not, don't make me angry.\"\n\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 500,
+  "key": "Action.DisplayText.Text_958",
+  "en": "She's protective of her collection, but for the right price, she will part with some of it. As long as you don't ask how she got all this.\n\n[info]Use the Faithless Knight's Trade Stack.[/info]"
+ },
+ {
+  "idx": 502,
+  "key": "Action.DisplayText.Text_959",
+  "en": "Among the corpses lying around the entrance, you find a shield in good condition. Its unfortunate user evidently didn't use it properly.\n\n[[s:gain.shield]]"
+ },
+ {
+  "idx": 493,
+  "key": "Action.DisplayText.Text_960",
+  "en": "You look around, searching for something valuable among the dead littering the entrance. You find nothing except self-loathing.\n\n[[s:lose.dice.1]]\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 527,
+  "key": "Action.DisplayText.Text_986",
+  "en": "[[s:poi.townsman.trade]]\n\n[info]Use the Townsmen's Trade Stack.[/info]"
+ },
+ {
+  "idx": 532,
+  "key": "Action.DisplayText.Text_994",
+  "en": "[[s:poi.townsman.win.R]]\n\n[info]Take any one item from the Townsmen's Trade Stack.[/info]"
+ },
+ {
+  "idx": 536,
+  "key": "Action.DisplayText.Text_997",
+  "en": "An unexpected blow sends you reeling backwards. \"That's not what I want!\" he snarls. \"I don't care who you are; if you want help from your betters, you need to work for it.\"\n\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 537,
+  "key": "Action.DisplayText.Text_998",
+  "en": "He almost tears it from your hands. \"Yes!\" he roars, clutching the relic. \"I knew I was worthy!\"\n\n[[s:lose.last-scanned]]"
+ },
+ {
+  "idx": 538,
+  "key": "Action.DisplayText.Text_999",
+  "en": "\"There's no way a peasant would ever be chosen, even by…\" He glances contemptuously toward the distant figure of Joan: \"…her. One is enough.\" He pushes a gift into your hands. \"But you clearly possess some power, and I won't be indebted to you.\"\n\n[[s:gain.sword]]\n[[s:gain.coin.2]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1626,
+  "key": "Action.DisplayText.Text_1000",
+  "en": "\"Amid all this disaster, at least our chosen one is of proper birth,\" he laughs. \"A small grace. You've helped me; I'll help you. I've killed for many causes; I might as well do it for you.\"\n\n[[s:progress.feedback.knight]]"
+ },
+ {
+  "idx": 1627,
+  "key": "Action.DisplayText.Text_1001",
+  "en": "\"So you're the One, huh?\" He gives you a joyless smile. \"Not sure what I expected. But you gave me a great treasure, so I'll help when you need me. You say it was a part of some prophecy? All the better.\"\n\n[[s:progress.feedback.knight]]"
+ },
+ {
+  "idx": 1628,
+  "key": "Action.DisplayText.Text_1002",
+  "en": "\"Why would you pay for such a wretch?\" he asks, genuinely surprised. \"They should make you a saint for this alone.\" He laughs at his own joke, pocketing the money.\n\n[[s:gain.dice.1]]"
+ },
+ {
+  "idx": 1629,
+  "key": "Action.DisplayText.Text_1003",
+  "en": "\"I'm not interested in your opinion, regardless who you might be.\" He shows you a whip he's still holding, making you reconsider your plans. \"This wretch deserved what he got. Don't earn the same treatment.\"\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1630,
+  "key": "Action.DisplayText.Text_1004",
+  "en": "You quickly approach him and, voicing your opinion on his treatment of a common man, strike him with an open palm. Clearly too shocked to retaliate, he first takes a step back, and then laughs. \"You! You have some spirit! Make no mistake, that man had it coming, but I respect what you did!\"\n\n[[s:gain.power.1]]\n[[s:gain.dexterity.1]]"
+ },
+ {
+  "idx": 1631,
+  "key": "Action.DisplayText.Text_1005",
+  "en": "Some say fish have disappeared from many rivers and lakes, making the spreading famines worse. You don't know whether that's true, but you've certainly failed to catch anything.\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1634,
+  "key": "Action.DisplayText.Text_1006",
+  "en": "There's a strange, chilling presence here, but its source eludes you. You spend hours searching on and under the Bridge, but you find nothing. And you feel like you're being watched.\n\n[[s:lose.intelligence.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1636,
+  "key": "Action.DisplayText.Text_1007",
+  "en": "You spend hours wandering the shore, but she's nowhere to be found. Who… what is she? [[s:poi.apparition.face]]\n\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1639,
+  "key": "Action.DisplayText.Text_1008",
+  "en": "\"A heart will bleed as the soul will burn,\" she says, and you see before you… yes, it's a human heart, encased in gold. You feel pain in your chest and dare not look down. \"Take it, for it won't be freely given a second time.\" You can't focus on her face, no matter how hard you try. [[s:poi.apparition.face]]\n\n[[s:gain.heartofsaint]]"
+ },
+ {
+  "idx": 1640,
+  "key": "Action.DisplayText.Text_1009",
+  "en": "Your hands are burdened with steel. \"Accept this gift, and forgive me for it. It is a time of blood, and only iron can protect you. I'm sorry for what is yet to come.\"\nHer face… [[s:poi.apparition.face]]\n\n[[s:gain.sword]]"
+ },
+ {
+  "idx": 1633,
+  "key": "Action.DisplayText.Text_1010",
+  "en": "\"Fire burns away filth and darkness. Go, carry fire before you, like it will be carried before the one who judges the Earth.\" You realize you're holding a flame. You were too busy concentrating on her face to notice. [[s:poi.apparition.face]]\n\n[[s:gain.votivecandle]]"
+ },
+ {
+  "idx": 1635,
+  "key": "Action.DisplayText.Text_1011",
+  "en": "[[s:poi.spring.water]] The soothing aura of the Spring dims slightly.\n\n[[s:gain.holywater]]"
+ },
+ {
+  "idx": 1637,
+  "key": "Action.DisplayText.Text_1012",
+  "en": "[[s:poi.spring.water]] You pour some of the water into a flask. The Spring's aura dims. How long until it returns?\n\n[[s:gain.holywater]]"
+ },
+ {
+  "idx": 1647,
+  "key": "Action.DisplayText.Text_1017",
+  "en": "He looks at you with hollow eyes, and you see the horrors of battle reflected in them. For now, you're powerless to help him.\n\n[[s:lose.intelligence.1]]\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1646,
+  "key": "Action.DisplayText.Text_1022",
+  "en": "You spend a while praying for guidance on your quest.\n\nDoubts beset you as you do. Are you truly worthy?\n\n[[s:lose.dice.1]]"
+ },
+ {
+  "idx": 1650,
+  "key": "Action.DisplayText.Text_1023",
+  "en": "You spend a short while praying for guidance.\n\nYou think yourself pure and worthy of ascension. You must press on.\n\n[[s:gain.dice.all]]"
+ },
+ {
+  "idx": 1652,
+  "key": "Action.DisplayText.Text_1024",
+  "en": "You plead, but the Angel is unmoved. \"Your quest is noble, and you are pure,\" it explains, \"but I need more of you. Many must follow you. Prove to me you can sway them.\"\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
+ },
+ {
+  "idx": 1658,
+  "key": "Action.DisplayText.Text_1025",
+  "en": "You struggle, but are found wanting. \"Come back when you are ready,\" says the Angel in a tone that sounds almost sympathetic. The invisible shackles restraining you disappear, and you are free to leave.\n\n[[s:lose.power.1]]\n[[s:lose.dice.1]]\n[[cs:gain.exp.cond]]"
+ },
+ {
+  "idx": 1660,
+  "key": "Action.DisplayText.Text_1026",
+  "en": "You gather all your strength, struggling against the shackles holding you down. You summon all your determination… and you rise. The Angel smiles as you stand tall before it. \"You've proven yourself to be pure of heart and strong of will.\""
+ },
+ {
+  "idx": 1661,
+  "key": "Action.DisplayText.Text_1027",
+  "en": "\"What assistance I'm allowed to give you,\" it says further, \"you must use well. Know this: I am forbidden to interfere. But as enemies beset you, you had better be able to protect yourself.\"\n\n[[s:gain.divinesword]]"
+ }
+]

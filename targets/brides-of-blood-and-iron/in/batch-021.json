@@ -1,0 +1,322 @@
+[
+ {
+  "idx": 950,
+  "key": "finale.W.Knights.3.bird",
+  "en": "You look into your familiar's eyes and impart your power upon it. Before the Devil realizes what's happening, your familiar is already on the Cathedral stairs. Where its feet touch, the stones crack and splinter."
+ },
+ {
+  "idx": 978,
+  "key": "finale.W.Knights.3.desc",
+  "en": "A slow clap resounds, and the Exotic Trader comes into view, mockingly applauding. His eyes are yellow. He reeks of sulfur.\n\n\"Are you so determined to hasten the end of days?\" he asks. \"Because this is what you're doing. And I can't let you.\""
+ },
+ {
+  "idx": 1313,
+  "key": "finale.W.Knights.3.generic.win",
+  "en": "So does the Trader, now clearly visible for what he really is, hoofed and horned. The creature recoils in pain, shrieking curses, but unable to come any closer. The path is clear."
+ },
+ {
+  "idx": 289,
+  "key": "finale.W.Knights.3.item.win",
+  "en": "You imbue the symbol with power. It burns within your hand."
+ },
+ {
+  "idx": 1582,
+  "key": "finale.W.Knights.3.knights.fail.1",
+  "en": "A knight, you can't see clearly which one, lies dead or unconscious. Another is barely standing."
+ },
+ {
+  "idx": 1584,
+  "key": "finale.W.Knights.3.knights.fail.2",
+  "en": "They strike again, more to distract the beast. You attempt to slip past them, but its claws reach you, sending you flying toward the Cathedral steps. As you touch them, the Devil shrieks! Touching the cold stones, you are filled with new power. Your destiny is so close!"
+ },
+ {
+  "idx": 122,
+  "key": "finale.W.Knights.3.knights.win.1",
+  "en": "Confident from their kills, they attack what they take for a human opponent. They are gravely mistaken, as it swats them aside with unholy strength."
+ },
+ {
+  "idx": 123,
+  "key": "finale.W.Knights.3.knights.win.2",
+  "en": "You direct your will toward them, mending their wounds and filling them with new vigor."
+ },
+ {
+  "idx": 124,
+  "key": "finale.W.Knights.3.knights.win.3",
+  "en": "They strike again, forcing the beast, now clearly visible for what it is, to give ground. The fight still rages on as you pass by them."
+ },
+ {
+  "idx": 1339,
+  "key": "finale.W.Knights.3.power.fail",
+  "en": "Concentrating as hard as you can, you try to keep the beast at bay. Still its claws reach you, sending you flying toward the Cathedral steps. As you touch them, the Devil shrieks! Touching the cold stones, you are filled with new power. Your destiny is so close!"
+ },
+ {
+  "idx": 17,
+  "key": "finale.W.Knights.3.story",
+  "en": "\"I don't want the world to end! And for that matter, neither should you! It's not all that pleasant after you move on! The things you call angels? I've seen their darkness. Their venom and their blades of fire… They're using you!\" The Trader gives you a truly devilish smile. \"No matter. I don't think you can fly past me.\""
+ },
+ {
+  "idx": 756,
+  "key": "finale.W.Knights.4.desc",
+  "en": "Who else would oppose you? As the goons run, a crowd of townsfolk gathers, armed with torches, hatchets and knives. Their eyes are hollow and their movements oddly stiff. Behind them, a figure hides in the shadows, its eyes glowing yellow."
+ },
+ {
+  "idx": 55,
+  "key": "finale.W.Knights.4.fail.end",
+  "en": "After a long desperate struggle, the tone of the insane screams changes. Less angry, more painful. More human. As the knights, no longer trapped beneath the tangle of bodies, methodically slaughter their way through the crowd, some of the assailants seem to regain their senses. Some flee. Many perish. You weep over the innocent lives lost."
+ },
+ {
+  "idx": 1457,
+  "key": "finale.W.Knights.4.fight.win",
+  "en": "The knights use that opening and subdue the most aggressive of the assailants. The crowd gradually disperses, and you can head to the Cathedral."
+ },
+ {
+  "idx": 1669,
+  "key": "finale.W.Knights.4.generic",
+  "en": "The mindless mob crashes into your knights who, despite their martial skill, can't stop the human wave for long."
+ },
+ {
+  "idx": 773,
+  "key": "finale.W.Knights.4.kill.win",
+  "en": "The knights use that opening and slaughter their way toward the Cathedral as the crowd disperses. You follow."
+ },
+ {
+  "idx": 1571,
+  "key": "finale.W.Knights.4.mind.fail",
+  "en": "You try to reach into their crazed minds, but something dark prevents you from doing so. Sounds of clashing steel and slashed flesh block your futile attempts to concentrate."
+ },
+ {
+  "idx": 1465,
+  "key": "finale.W.Knights.4.mind.win",
+  "en": "You reach out into the minds of their assailants, and as you do, you feel something dark escaping, leaving them weaker and confused."
+ },
+ {
+  "idx": 127,
+  "key": "finale.W.Knights.5.desc",
+  "en": "The Devil shrieks as the holy aura burns its flesh. It can come no closer, and you are free to finish your work. There will be no temples. No idols and icons. When the time comes, the symbols of faith will be of flesh and blood. As it was foretold, so it shall be."
+ },
+ {
+  "idx": 150,
+  "key": "finale.W.Knights.5.fail",
+  "en": "The walls and pillars crack. The entire structure groans under an impossible strain, and trickles of dust rain from the high ceiling. Your every step is marked with splinters of stone shooting up from the floor. You walk toward the altar as the venerable building starts to fall apart."
+ },
+ {
+  "idx": 610,
+  "key": "finale.W.Knights.5.holy",
+  "en": "The symbol burns and melts in your hand, yet you feel no pain."
+ },
+ {
+  "idx": 1860,
+  "key": "finale.W.Knights.5.int",
+  "en": "You speak with the voice of heaven, telling the temple its time is over. And as was foretold, it listens."
+ },
+ {
+  "idx": 25,
+  "key": "finale.W.Knights.5.str",
+  "en": "You strike a stone column with all your might. No mortal could have hoped for any results, yet a crack appears on the polished surface. Then another."
+ },
+ {
+  "idx": 36,
+  "key": "finale.W.Knights.5.weapon",
+  "en": "The weapon shatters on the stone, but as it does, a spider web of cracks spreads on the column."
+ },
+ {
+  "idx": 32,
+  "key": "finale.W.Knights.5.win",
+  "en": "The stones crumble. The pillars break. Spires topple and fall. And amid the clouds of dust and the rumble of the falling giant, you stand untouched. Bloodied and battered, the knights who brought you here give you a salute, and a quickly gathering crowd of onlookers cheer as they witness the saint performing her miracles."
+ },
+ {
+  "idx": 1512,
+  "key": "finale.W.Knights.6.desc",
+  "en": "Amidst the broken pillars, the altar still stands under the crumbling roof. A priest, his robes covered in dust and blood, is cowering underneath it, gazing at you with fear and hate. You gather your power to bring down what remains."
+ },
+ {
+  "idx": 131,
+  "key": "finale.W.Knights.6.end",
+  "en": "Touching the crumbling stones, you release your power and let destiny run its course."
+ },
+ {
+  "idx": 92,
+  "key": "finale.W.Knights.6.kill",
+  "en": "With a heavy heart, you do what must be done."
+ },
+ {
+  "idx": 1575,
+  "key": "finale.W.Knights.6.kill.followup",
+  "en": "Maybe in his last moments, he'll recognize a miracle when he sees it."
+ },
+ {
+  "idx": 135,
+  "key": "finale.W.Knights.6.mercy",
+  "en": "Even now, you find time for mercy. You ask him to run; there's no need for bloodshed. Enough blood has already been spilled to get you where you are."
+ },
+ {
+  "idx": 1245,
+  "key": "finale.W.Knights.6.mercy.fail",
+  "en": "He refuses, cursing the false saint. Like they all do."
+ },
+ {
+  "idx": 772,
+  "key": "finale.W.Knights.6.mercy.win",
+  "en": "He hesitates, and listens, scampering away. Maybe this one will not condemn you afterwards? One can hope."
+ },
+ {
+  "idx": 293,
+  "key": "finale.W.common.2.fight",
+  "en": "Seeing his warriors lose their spirit, he grabs a discarded halberd and buries it deep into one of the faithful's chest. Violence erupts."
+ },
+ {
+  "idx": 90,
+  "key": "finale.confirm",
+  "en": "There is no stopping now."
+ },
+ {
+  "idx": 629,
+  "key": "finale.endbutton",
+  "en": "As it always was."
+ },
+ {
+  "idx": 585,
+  "key": "finale.no",
+  "en": "Not yet…"
+ },
+ {
+  "idx": 985,
+  "key": "finale.yes",
+  "en": "It is time."
+ },
+ {
+  "idx": 635,
+  "key": "gain.coin.1",
+  "en": "[tech]Gain 1 [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 636,
+  "key": "gain.coin.2",
+  "en": "[tech]Gain 2 [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 637,
+  "key": "gain.coin.3",
+  "en": "[tech]Gain 3 [[i:coin]].[/tech]"
+ },
+ {
+  "idx": 2240,
+  "key": "gain.dexterity.1",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_dex]].[/tech]"
+ },
+ {
+  "idx": 1567,
+  "key": "gain.dice.1",
+  "en": "[tech]Refresh 1 of your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 800,
+  "key": "gain.dice.all",
+  "en": "[tech]Refresh all your [[i:effort_die]].[/tech]"
+ },
+ {
+  "idx": 940,
+  "key": "gain.exp.1",
+  "en": "[tech]Gain 1 [[i:exp]].[/tech]"
+ },
+ {
+  "idx": 942,
+  "key": "gain.exp.2",
+  "en": "[tech]Gain 2 [[i:exp]].[/tech]"
+ },
+ {
+  "idx": 133,
+  "key": "gain.intelligence.1",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_int]].[/tech]"
+ },
+ {
+  "idx": 1577,
+  "key": "gain.item",
+  "en": "Gain"
+ },
+ {
+  "idx": 1713,
+  "key": "gain.pip.dexterity.8",
+  "en": "[tech] Place a new [[i:pip_dex]] at 8. If you already have a Skill Marker there, place the new one on the first empty space to the right.[/tech]"
+ },
+ {
+  "idx": 667,
+  "key": "gain.pip.intelligence.8",
+  "en": "[tech] Place a new [[i:pip_int]] at 8. If you already have a Skill Marker there, place the new one on the first empty space to the right.[/tech]"
+ },
+ {
+  "idx": 1461,
+  "key": "gain.pip.power.8",
+  "en": "[tech] Place a new [[i:pip_pow]] at 8. If you already have a Skill Marker there, place the new one on the first empty space to the right.[/tech]"
+ },
+ {
+  "idx": 1422,
+  "key": "gain.power.1",
+  "en": "[tech]Gain [[i:pip_gain]] [[i:pip_pow]].[/tech]"
+ },
+ {
+  "idx": 563,
+  "key": "hint.Clergy.vague.1",
+  "en": "You will likely have more luck asking in the Cathedral."
+ },
+ {
+  "idx": 564,
+  "key": "hint.Clergy.vague.2",
+  "en": "The Fishermen seem more like the religious type."
+ },
+ {
+  "idx": 566,
+  "key": "hint.Clergy.vague.3",
+  "en": "Have you asked Joan herself?"
+ },
+ {
+  "idx": 631,
+  "key": "hint.Common.vague.1",
+  "en": "Try asking among the Townsmen."
+ },
+ {
+  "idx": 632,
+  "key": "hint.Common.vague.2",
+  "en": "Maybe you should ask in the Village in the west?"
+ },
+ {
+  "idx": 633,
+  "key": "hint.Common.vague.3",
+  "en": "Have you asked Joan herself?"
+ },
+ {
+  "idx": 817,
+  "key": "hint.Knights.vague.1",
+  "en": "The Hermit by the Spring seems knowledgeable about this sort of thing."
+ },
+ {
+  "idx": 818,
+  "key": "hint.Knights.vague.2",
+  "en": "Ask the Quartermaster in the defenders' camp."
+ },
+ {
+  "idx": 820,
+  "key": "hint.Knights.vague.3",
+  "en": "Have you asked Joan herself?"
+ },
+ {
+  "idx": 1541,
+  "key": "hint.destiny.C.1",
+  "en": "There are some people by the Cathedral; they might be the ones you seek."
+ },
+ {
+  "idx": 1542,
+  "key": "hint.destiny.C.2",
+  "en": "There's a village to the west. Folks there could be helpful."
+ },
+ {
+  "idx": 1543,
+  "key": "hint.destiny.C.3",
+  "en": "You should visit the Fishermen by the river."
+ },
+ {
+  "idx": 1544,
+  "key": "hint.destiny.C.4",
+  "en": "Consider the Woodcutters' camp by the forest. But be careful; they're a strange folk."
+ }
+]

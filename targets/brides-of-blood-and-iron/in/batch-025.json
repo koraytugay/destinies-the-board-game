@@ -1,0 +1,262 @@
+[
+ {
+  "idx": 146,
+  "key": "poi.forest.desc.tree.2",
+  "en": "The tree is dead and surrounded by an aura of dread. You hear echoes of voices, mocking and cursing you. Seems like you've found the right place."
+ },
+ {
+  "idx": 1043,
+  "key": "poi.fort.corpse",
+  "en": "It doesn't take long until you find the bloodied corpse of a knight, still clutching a silver box in his hands."
+ },
+ {
+  "idx": 1346,
+  "key": "poi.fort.desc.inner",
+  "en": "There's something else here. You can feel it. An odd, warming presence…"
+ },
+ {
+  "idx": 771,
+  "key": "poi.hermit.desc.inner",
+  "en": "The priest, who looks like a biblical prophet, is leading a Hermit's life. \"You're not one of those pagans, are you?\" he asks. \"If you truly are the one foretold, you'll rid the land of them!\""
+ },
+ {
+  "idx": 939,
+  "key": "poi.hermit.desc.outer",
+  "en": "A lone priest has made his home here."
+ },
+ {
+  "idx": 1610,
+  "key": "poi.inquisitor.crosier",
+  "en": "\"How did you even come into possession of… Never mind, these are strange times.\""
+ },
+ {
+  "idx": 1488,
+  "key": "poi.inquisitor.desc.2",
+  "en": "The Inquisitor is silent, awaiting your words. His retinue remains remarkably unfriendly. [[cs:poi.inquisitor.prisoner]]"
+ },
+ {
+  "idx": 526,
+  "key": "poi.inquisitor.desc.inner",
+  "en": "\"You!\" shouts the Inquisitor. \"You who are said to be chosen by God! Either prove yourself, or be branded an apostate!\" His armed entourage watches you warily as he continues, and you notice they're dragging several chained prisoners. \"It is said that no servant of Hell can touch a holy symbol! Show me!\""
+ },
+ {
+  "idx": 755,
+  "key": "poi.inquisitor.desc.outer",
+  "en": "A famed hunter of witches is visiting the camp."
+ },
+ {
+  "idx": 1452,
+  "key": "poi.inquisitor.prisoner",
+  "en": "Finally, he presents you with a chained prisoner. \"Tell me, prophet. What are this man's crimes?\""
+ },
+ {
+  "idx": 1276,
+  "key": "poi.joan.desc.inner",
+  "en": "\"We meet again, Destined One.\" Joan's voice is calm and quiet, yet filled with incredible power. \"Are you to be chosen, or do blood and iron await you?\" She closes her bright eyes for a moment. \"I can not yet discern. But here, look.\" She points toward her banner, planted in the ground. \"The War Banner can be yours to carry… If you can protect it. Are you armed for war? Do you carry iron with you?\""
+ },
+ {
+  "idx": 1468,
+  "key": "poi.joan.desc.outer",
+  "en": "The lone figure of Joan stands at the edge of the Battlefield. Waiting."
+ },
+ {
+  "idx": 1440,
+  "key": "poi.monk.desc.outer",
+  "en": "A kind Monk is preaching to a group of villagers."
+ },
+ {
+  "idx": 708,
+  "key": "poi.monk.souls",
+  "en": "\"Some souls are not resting in peace on the Battlefield!\" he says. \"If you put them to rest, I'll believe you!\""
+ },
+ {
+  "idx": 832,
+  "key": "poi.nun.H",
+  "en": "\"You saved us from certain doom! If you seek a Christian blessing, it's the least we could do!\""
+ },
+ {
+  "idx": 836,
+  "key": "poi.nun.R",
+  "en": "\"You are as virtuous as you are noble! Is a blessing all you require? So be it, then. And you can count on us when the time comes!\""
+ },
+ {
+  "idx": 838,
+  "key": "poi.nun.W",
+  "en": "\"You have saved our lives,\" says the group's leader. \"You may be a witch, for all I care. I know you don't need my blessing, but the world is cruel enough to wise women. I will not work against you.\" She hands you a gift as you part ways."
+ },
+ {
+  "idx": 606,
+  "key": "poi.nun.desc.inner",
+  "en": "A small group of Nuns is hiding in a Ruined Fort overlooking the Battlefield, after fruitlessly seeking any survivors to aid. Their leader greets you and asks whether you could help them cross the still dangerous Battlefield."
+ },
+ {
+  "idx": 657,
+  "key": "poi.nun.desc.inner.2",
+  "en": "As you run through the field, you catch the attention of feral dogs feasting upon the fallen. They give chase!"
+ },
+ {
+  "idx": 658,
+  "key": "poi.nun.desc.inner.3",
+  "en": "One final dash. The Bridge looms in the distance."
+ },
+ {
+  "idx": 825,
+  "key": "poi.nun.desc.outer",
+  "en": "The Nuns have done their best to bring peace to the dying."
+ },
+ {
+  "idx": 590,
+  "key": "poi.oldknight.desc.inner",
+  "en": "\"None shall pass,\" proclaims the Old Knight guarding the Bridge. \"If you're the Chosen One they speak of, you will prove it to me. Show me a proof of faith, and I'll let you through. Bring me a true relic, and I will help in your quest to the best of my ability.\""
+ },
+ {
+  "idx": 597,
+  "key": "poi.oldknight.desc.inner.2",
+  "en": "The Old Knight sits at his post, waiting. He's willing to let you pass."
+ },
+ {
+  "idx": 793,
+  "key": "poi.oldknight.desc.outer",
+  "en": "The Bridge is in the defenders' hands for now."
+ },
+ {
+  "idx": 541,
+  "key": "poi.oldknight.pass",
+  "en": "\"It's dangerous, you know? Going among the enemies!\" he says with concern. \"But if your quest truly is holy, who is this old man to stop you?\" The gates are open and you can pass. A wind from the far shore smells of blood."
+ },
+ {
+  "idx": 618,
+  "key": "poi.pilgrim.desc.inner",
+  "en": "\"I'm looking for the living saint the Maid foretold,\" he says. \"Maybe you are the one God has told her about? Are you willing to pass the trials?\""
+ },
+ {
+  "idx": 881,
+  "key": "poi.pilgrim.desc.inner.2",
+  "en": "The Angel is light and hope. Its mere presence assures you your path is right."
+ },
+ {
+  "idx": 831,
+  "key": "poi.pilgrim.desc.outer",
+  "en": "A Pilgrim said to be carrying a sacred treasure has arrived in the village."
+ },
+ {
+  "idx": 828,
+  "key": "poi.quartermaster.desc.inner",
+  "en": "The Quartermaster's face looks perpetually worried. \"You're the miracle worker? Just what I need. It would take a miracle to get us all the provisions we need.\" His laughter is bitter. \"Do you have, by any chance, a cartload of food you're willing to lend my men?\""
+ },
+ {
+  "idx": 943,
+  "key": "poi.quartermaster.desc.inner.2",
+  "en": "A small pile of food lies between you and the Quartermaster. He dares not ask, but you know what he expects of you."
+ },
+ {
+  "idx": 944,
+  "key": "poi.quartermaster.desc.inner.3",
+  "en": "The Quartermaster is no longer so afflicted, and the spirits of the common Soldiers are raised."
+ },
+ {
+  "idx": 1038,
+  "key": "poi.quartermaster.desc.outer",
+  "en": "The Quartermaster is overwhelmed with work."
+ },
+ {
+  "idx": 1453,
+  "key": "poi.sapper.desc.inner",
+  "en": "A group of Sappers, their language foreign and unpleasant, is attempting to hastily reinforce the fortifications. When they see you, a short, whispered conversation ensues."
+ },
+ {
+  "idx": 1632,
+  "key": "poi.sapper.desc.outer",
+  "en": "Sappers are hastily reinforcing the defenses."
+ },
+ {
+  "idx": 2255,
+  "key": "poi.sappers.desc.inner.2",
+  "en": "They lead you to a place nearby where one of their number sits, trembling and unresponsive. They explain how the cruelty of the recent fighting broke his spirit."
+ },
+ {
+  "idx": 672,
+  "key": "poi.soldier.H",
+  "en": "\"Even if you weren't some kind of a saint, we are so tired of all this… If you want to stop it, we're with you.\""
+ },
+ {
+  "idx": 692,
+  "key": "poi.soldier.R",
+  "en": "\"We are just common men, enemies at that, so we can't do much in exchange for your help, but you are clearly the One.\" They hand you a token of their gratitude."
+ },
+ {
+  "idx": 701,
+  "key": "poi.soldier.W",
+  "en": "\"Will you accept help from the enemy? If you're willing to look beyond this war… we're with you.\""
+ },
+ {
+  "idx": 1299,
+  "key": "poi.soldier.desc.inner",
+  "en": "A group of wounded Soldiers have returned to the camp. Strange; the hostilities are ceased for now; what happened to them? \"It's too dangerous,\" they answer when you ask. \"You would need to be well armed to help.\""
+ },
+ {
+  "idx": 1472,
+  "key": "poi.soldier.desc.outer",
+  "en": "A patrol of Soldiers is returning to the camp."
+ },
+ {
+  "idx": 1319,
+  "key": "poi.soldiers.secure",
+  "en": "\"I'll pull some strings, and you won't have to worry about the guards anymore. Not unless it turns out you're spying on us!\""
+ },
+ {
+  "idx": 2242,
+  "key": "poi.spring.desc.inner",
+  "en": "This serene Spring is said to be blessed."
+ },
+ {
+  "idx": 983,
+  "key": "poi.spring.desc.inner.2",
+  "en": "The Spring radiates peace. A group of pilgrims, joined in silent prayer, surrounds the clear water, said to possess miraculous properties."
+ },
+ {
+  "idx": 1108,
+  "key": "poi.spring.reach",
+  "en": "You reach into the cold water and find… something. Strange warmth emanates from between some rocks and with it, a warm glow. You could probably reach inside if you tried hard enough."
+ },
+ {
+  "idx": 794,
+  "key": "poi.spring.water",
+  "en": "You pour some of the water into a flask."
+ },
+ {
+  "idx": 1037,
+  "key": "poi.townsman.banish.fail",
+  "en": "It roars, and its voice is clearly inhuman. And so are the claws, raking at you before you can react. As you regain your focus, it's gone, blending back into the crowd under some new guise."
+ },
+ {
+  "idx": 1460,
+  "key": "poi.townsman.banish.item",
+  "en": "It shrieks and runs, unable to bear the holy sign. Wherever it went, it's gone now."
+ },
+ {
+  "idx": 288,
+  "key": "poi.townsman.banish.win",
+  "en": "You gaze into its eyes with your own, burning bright with the light of heavens. It shrieks and runs, faster than any man could."
+ },
+ {
+  "idx": 544,
+  "key": "poi.townsman.desc.inner",
+  "en": "Where they felt the nobles failed them, the community prevailed. Their chosen leader greets you as you approach. \"You're the miracle worker!\" he says. \"I'm afraid you're the only one who can help us. A hellish beast in the guise of a man is preying upon us, leading good folks astray!\""
+ },
+ {
+  "idx": 760,
+  "key": "poi.townsman.desc.outer",
+  "en": "The folk have begun to organize under the siege."
+ },
+ {
+  "idx": 507,
+  "key": "poi.townsman.destiny",
+  "en": "\"Do you seek to prove yourself? Look no further! There's a devilish beast hiding among us, under the guise of a man! Find it and banish it, as only the One would be able to!\""
+ },
+ {
+  "idx": 1329,
+  "key": "poi.townsman.find.candle",
+  "en": "You light the candle and hold it high, letting its light shine on all the gathered. And here he is! A man flinching when confronted with holy fire, desperately trying to back away from you."
+ }
+]

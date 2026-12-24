@@ -1,0 +1,277 @@
+[
+ {
+  "idx": 85,
+  "key": "poi.townsman.find.fail",
+  "en": "Is it really here? Maybe they are only mocking you, making you look for a nonexistent evil? No. They are truly scared; you just can't find the elusive devil! You spend a long time pushing through the crowd, to no avail."
+ },
+ {
+  "idx": 1592,
+  "key": "poi.townsman.find.magic",
+  "en": "You reach out with your strange gift, peering into the minds of the gathered Townsmen. And there it is: a blot of darkness among their shining souls. You see a man, flinching from you, trying to escape."
+ },
+ {
+  "idx": 1573,
+  "key": "poi.townsman.find.sulfur",
+  "en": "Coins scatter as he takes a step back. You smell sulfur."
+ },
+ {
+  "idx": 1499,
+  "key": "poi.townsman.trade",
+  "en": "There are many craftsmen and traders gathered here. Might be worth it to look at their wares."
+ },
+ {
+  "idx": 23,
+  "key": "poi.townsman.win.H",
+  "en": "\"Are you truly the One? You do work miracles, but we never expected a commoner like us could be chosen… You have our full support, whatever fate may bring!\""
+ },
+ {
+  "idx": 24,
+  "key": "poi.townsman.win.R",
+  "en": "As the Devil runs, some of the Townsmen gather around to express their gratitude. \"Help from us common men may not mean much to you, but if you truly are the One, accept this, at least.\""
+ },
+ {
+  "idx": 26,
+  "key": "poi.townsman.win.W",
+  "en": "\"You work true miracles… clearly, you are the One Foretold. When the time comes, we'll stand with you. The high and the mighty might be reluctant, but we know a saint when she presents herself!\""
+ },
+ {
+  "idx": 784,
+  "key": "poi.townsmen.desc.inner.2",
+  "en": "A crowd gathers as the Deacon guides you to the well. Silence falls. They await your failure."
+ },
+ {
+  "idx": 785,
+  "key": "poi.townsmen.desc.inner.3",
+  "en": "The gathered Townsmen are worried about the coming battle, but some joy has returned."
+ },
+ {
+  "idx": 1540,
+  "key": "poi.village.desc.inner",
+  "en": "The war has pressed the villagers hard. In desperation, they call for your help. \"Please, if you truly are the one who works miracles, help us! Soldiers' horses have trampled our field, and war's poison is killing our crops! A wise priest told us that only a holy object of great rarity buried under the soil will restore it!\""
+ },
+ {
+  "idx": 1345,
+  "key": "poi.village.desc.inner.2",
+  "en": "The village still lives in fear of pillaging soldiers, but the verdant field has restored some of their hope."
+ },
+ {
+  "idx": 35,
+  "key": "poi.village.desc.outer",
+  "en": "The Village seems largely untouched by the siege."
+ },
+ {
+  "idx": 1615,
+  "key": "poi.woodcutter.pagan.curse",
+  "en": "\"Be cursed,\" he snarls as he runs. You're certain he won't be bothering you anymore."
+ },
+ {
+  "idx": 1019,
+  "key": "poi.woodcutters.H",
+  "en": "\"Truly, you know no fear. If you really are the One, we will be there to walk with you. Your task is dangerous, but we will not falter.\""
+ },
+ {
+  "idx": 1035,
+  "key": "poi.woodcutters.R",
+  "en": "\"You have proven yourself, despite not needing us humble men. Have you so much power to spare, or was it for our sake? No matter. Accept our gratitude.\""
+ },
+ {
+  "idx": 1036,
+  "key": "poi.woodcutters.W",
+  "en": "\"You work miracles, as you said. We are free men. We care not for kings and lords. But you… you we shall follow.\""
+ },
+ {
+  "idx": 600,
+  "key": "poi.woodcutters.desc.inner.2",
+  "en": "The Woodcutters are mostly busy with work. It seems both sides of the conflict make use of their work. You're not even certain who controls the camp right now."
+ },
+ {
+  "idx": 1437,
+  "key": "poi.woodcutters.desc.outer",
+  "en": "Woodcutters have a camp at the Wood's edge."
+ },
+ {
+  "idx": 787,
+  "key": "poi.woods.border",
+  "en": "The woods are beautiful, if somewhat ominous. But you're pressed for time. You know you shouldn't wander deeper without a good reason. Maybe if someone taught you some of the forest paths…"
+ },
+ {
+  "idx": 1450,
+  "key": "poi.woods.burn",
+  "en": "For a while, it feels like it resists the flame's touch, but it doesn't last long."
+ },
+ {
+  "idx": 266,
+  "key": "poi.woods.wander",
+  "en": "Wander the edge of the woods."
+ },
+ {
+  "idx": 956,
+  "key": "progress.H.Common.1",
+  "en": "The first group of common folk has declared you the One. You feel a strange power rising inside you."
+ },
+ {
+  "idx": 957,
+  "key": "progress.H.Common.2",
+  "en": "With the common folk's devotion, your power grows as well. Is the prophecy yours to fulfill?"
+ },
+ {
+  "idx": 958,
+  "key": "progress.H.Common.3",
+  "en": "Crowds have gathered by the Bridge, awaiting the arrival of their saint. You must go there, fast, before the holy power overwhelms you."
+ },
+ {
+  "idx": 960,
+  "key": "progress.H.Common.4",
+  "en": "The crowds are getting restless; you must meet them at the Bridge!"
+ },
+ {
+  "idx": 1648,
+  "key": "progress.H.Priests.1",
+  "en": "The first priest has accepted you as the One. As you feel your power growing, you wonder if you are truly worthy."
+ },
+ {
+  "idx": 1649,
+  "key": "progress.H.Priests.2",
+  "en": "Holy power surges inside you as you receive your second blessing. Are you truly the One?"
+ },
+ {
+  "idx": 1654,
+  "key": "progress.H.Priests.3",
+  "en": "You can barely contain the power now. You must go to the Bridge, where your destiny will be fulfilled."
+ },
+ {
+  "idx": 1656,
+  "key": "progress.H.Priests.4",
+  "en": "The power flows through you. You must go to the Bridge, lest the power consume you!"
+ },
+ {
+  "idx": 953,
+  "key": "progress.R.Knights.1",
+  "en": "The first noble knight has declared support for you. With the prophecy coming closer to being fulfilled, your power grows."
+ },
+ {
+  "idx": 954,
+  "key": "progress.R.Knights.2",
+  "en": "The second knight has pledged support for you. Already their forces are gathering on the Battlefield. You must go there and fulfill your destiny."
+ },
+ {
+  "idx": 955,
+  "key": "progress.R.Knights.3",
+  "en": "Your warriors are waiting on the Battlefield. As holy power surges through your veins, you know you must go meet them."
+ },
+ {
+  "idx": 1475,
+  "key": "progress.R.Priests.1",
+  "en": "The first member of the church has blessed you, as was foreseen. Your power grows."
+ },
+ {
+  "idx": 1476,
+  "key": "progress.R.Priests.2",
+  "en": "With your second blessing, your power rises, yearning to break free."
+ },
+ {
+  "idx": 1477,
+  "key": "progress.R.Priests.3",
+  "en": "Your third blessing! The voices of the dead resound to you from the Battlefield as you barely contain your power. You must go there, fast."
+ },
+ {
+  "idx": 1479,
+  "key": "progress.R.Priests.4",
+  "en": "The dead call out to you! You must go to the Battlefield, soon!"
+ },
+ {
+  "idx": 125,
+  "key": "progress.W.Common.1",
+  "en": "The first group of common folk has accepted you as the One. With their faith, your power rises."
+ },
+ {
+  "idx": 126,
+  "key": "progress.W.Common.2",
+  "en": "A second group of commoners has accepted you. Inside, your power rises."
+ },
+ {
+  "idx": 128,
+  "key": "progress.W.Common.3",
+  "en": "With the third group of commoners granting their faith to you, the prophecy is coming to a close. Go to the Cathedral, lest your power leave you."
+ },
+ {
+  "idx": 129,
+  "key": "progress.W.Common.4",
+  "en": "The crowds are waiting for you at the Cathedral. You must join them!"
+ },
+ {
+  "idx": 850,
+  "key": "progress.W.Knights.1",
+  "en": "As was foretold, you've found your first defender. A strange power rises inside you."
+ },
+ {
+  "idx": 851,
+  "key": "progress.W.Knights.2",
+  "en": "You've gathered your defenders, as the prophecy foretold. You must meet them by the Cathedral before the power consumes you."
+ },
+ {
+  "idx": 852,
+  "key": "progress.W.Knights.3",
+  "en": "Your defenders are growing impatient. You must meet them by the Cathedral. The power is overwhelming."
+ },
+ {
+  "idx": 1317,
+  "key": "solo.daysremain",
+  "en": "Days remaining: [[wv:SOLO.days_remaining]]"
+ },
+ {
+  "idx": 715,
+  "key": "solo.daysremain.1",
+  "en": "Only 1 day remains."
+ },
+ {
+  "idx": 1741,
+  "key": "solo.ending.H",
+  "en": "[[s:solo.ending.intro]]\nWhatever the result was, the one known as the Humble never got to witness it. As the War Maiden left, so did the forces of destiny, taking with them the miraculous powers they once granted. The fate of the poor woman with neither position nor authority in this ravaged land remains unknown, but likely she soon perished, forgotten and worthless.\n[[s:solo.ending.followup]]"
+ },
+ {
+  "idx": 1777,
+  "key": "solo.ending.R",
+  "en": "[[s:solo.ending.intro]]\nThe one known as the Righteous never got to see the end, whatever it might have been. Unable to bring the victory she promised, she quickly lost her good standing and, as the War Maiden's force left, she soon realized her miraculous powers were gone as well. Did the forces of destiny abandon her? Without status or power to protect her, she soon perished in the war-torn land.\n[[s:solo.ending.followup]]"
+ },
+ {
+  "idx": 1795,
+  "key": "solo.ending.W",
+  "en": "[[s:solo.ending.intro]]\nCruel fate did not allow the one known as the Wise to witness the end, whatever it might have been. As the War Maiden left, so did the forces of destiny, taking with them the miraculous powers they once granted. It didn't take long for the vengeful priests, ever eager to brand her a witch, to notice.\n[[s:solo.ending.followup]]"
+ },
+ {
+  "idx": 807,
+  "key": "solo.ending.followup",
+  "en": "And what of the One who was Foretold, you might ask? Did Joan find her, in some other place, in some other battle? Who can know for sure? It is often so with omens and prophecies."
+ },
+ {
+  "idx": 565,
+  "key": "solo.ending.intro",
+  "en": "And so, the prophecy did not come to pass in the City of Lilies. Did this failure spell doom for the world?"
+ },
+ {
+  "idx": 1529,
+  "key": "solo.extratime.hard.less",
+  "en": "[info]You gain 2 extra days.[/info]"
+ },
+ {
+  "idx": 1684,
+  "key": "solo.extratime.hard.more",
+  "en": "[info]You gain 3 extra days.[/info]"
+ },
+ {
+  "idx": 833,
+  "key": "solo.extratime.nothard.less",
+  "en": "[info]You gain 3 extra days.[/info]"
+ },
+ {
+  "idx": 951,
+  "key": "solo.extratime.nothard.more",
+  "en": "[info]You gain 4 extra days.[/info]"
+ },
+ {
+  "idx": 1614,
+  "key": "solo.finale.fail.H",
+  "en": "With a great cry and ringing of steel, the armies clashed once again, and this time Joan was victorious. Strangely sad she was during her triumph, as if she expected a different outcome. Alas, you did not deliver it."
+ }
+]

@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 1218,
+  "key": "Dialog.Text_405",
+  "en": "They have some spare horses. Buy one for 2 [[i:coin]]."
+ },
+ {
+  "idx": 1222,
+  "key": "Dialog.Text_406",
+  "en": "Show them you're armed."
+ },
+ {
+  "idx": 1225,
+  "key": "Dialog.Text_407",
+  "en": "Bring him the food he needs."
+ },
+ {
+  "idx": 1228,
+  "key": "Dialog.Text_408",
+  "en": "It would take a miracle."
+ },
+ {
+  "idx": 1232,
+  "key": "Dialog.Text_409",
+  "en": "Ask him about your quest."
+ },
+ {
+  "idx": 1216,
+  "key": "Dialog.Text_410",
+  "en": "Ask him about an item."
+ },
+ {
+  "idx": 1219,
+  "key": "Dialog.Text_411",
+  "en": "He'll part with some of his supplies for a price."
+ },
+ {
+  "idx": 1230,
+  "key": "Dialog.Text_413",
+  "en": "Ask the Fishermen about your quest."
+ },
+ {
+  "idx": 1234,
+  "key": "Dialog.Text_414",
+  "en": "The fish are back! Catch them!"
+ },
+ {
+  "idx": 1235,
+  "key": "Dialog.Text_415",
+  "en": "Call out to the river."
+ },
+ {
+  "idx": 1239,
+  "key": "Dialog.Text_416",
+  "en": "Rid this place of the pagan!"
+ },
+ {
+  "idx": 1243,
+  "key": "Dialog.Text_417",
+  "en": "Hold a holy object."
+ },
+ {
+  "idx": 1255,
+  "key": "Dialog.Text_418",
+  "en": "Watch the Inquisitor from a distance."
+ },
+ {
+  "idx": 1259,
+  "key": "Dialog.Text_419",
+  "en": "Reach into the condemned man's soul."
+ },
+ {
+  "idx": 1236,
+  "key": "Dialog.Text_420",
+  "en": "You've heard of his crimes in the village. Tell him."
+ },
+ {
+  "idx": 1242,
+  "key": "Dialog.Text_421",
+  "en": "Ask about your dreams."
+ },
+ {
+  "idx": 1246,
+  "key": "Dialog.Text_422",
+  "en": "She requires a weapon of iron."
+ },
+ {
+  "idx": 1254,
+  "key": "Dialog.Text_423",
+  "en": "Pull her banner free."
+ },
+ {
+  "idx": 1258,
+  "key": "Dialog.Text_424",
+  "en": "She seems to know of your dreams!"
+ },
+ {
+  "idx": 1262,
+  "key": "Dialog.Text_425",
+  "en": "So you meet again."
+ },
+ {
+  "idx": 1266,
+  "key": "Dialog.Text_426",
+  "en": "Ask her about miracles."
+ },
+ {
+  "idx": 1269,
+  "key": "Dialog.Text_427",
+  "en": "Talk about your destiny."
+ },
+ {
+  "idx": 1275,
+  "key": "Dialog.Text_428",
+  "en": "Ask her about an item."
+ },
+ {
+  "idx": 1277,
+  "key": "Dialog.Text_429",
+  "en": "By faith, salt, and fire, destroy the Dark Tree."
+ },
+ {
+  "idx": 1267,
+  "key": "Dialog.Text_431",
+  "en": "Give the pagan what he wants."
+ },
+ {
+  "idx": 1272,
+  "key": "Dialog.Text_433",
+  "en": "Take the path described by the Soldiers."
+ },
+ {
+  "idx": 1283,
+  "key": "Dialog.Text_435",
+  "en": "Go in blindly."
+ },
+ {
+  "idx": 1285,
+  "key": "Dialog.Text_436",
+  "en": "Break his mind."
+ },
+ {
+  "idx": 1289,
+  "key": "Dialog.Text_437",
+  "en": "Fight him!"
+ },
+ {
+  "idx": 1294,
+  "key": "Dialog.Text_438",
+  "en": "There's something suspicious about the rude man."
+ },
+ {
+  "idx": 1282,
+  "key": "Dialog.Text_440",
+  "en": "Take the path described by the Woodcutters."
+ },
+ {
+  "idx": 1287,
+  "key": "Dialog.Text_441",
+  "en": "Make a donation of 2 [[i:coin]] so the Cathedral bells will ring."
+ },
+ {
+  "idx": 1290,
+  "key": "Dialog.Text_442",
+  "en": "The bells are ringing. Wait."
+ },
+ {
+  "idx": 1291,
+  "key": "Dialog.Text_443",
+  "en": "Ask him about an item."
+ },
+ {
+  "idx": 1296,
+  "key": "Dialog.Text_444",
+  "en": "Ask about your destiny."
+ },
+ {
+  "idx": 1298,
+  "key": "Dialog.Text_445",
+  "en": "Ask about an item."
+ },
+ {
+  "idx": 1302,
+  "key": "Dialog.Text_446",
+  "en": "Search for the man the Chaplain told you about."
+ },
+ {
+  "idx": 1304,
+  "key": "Dialog.Text_447",
+  "en": "She looks so familiar. Where have you seen her before?"
+ },
+ {
+  "idx": 1305,
+  "key": "Dialog.Text_448",
+  "en": "Speak with the kind man."
+ },
+ {
+  "idx": 572,
+  "key": "Event.1st",
+  "en": "Draw two Adversity Cards,\nas detailed in the Adversity Mode rules."
+ },
+ {
+  "idx": 598,
+  "key": "Event.Next",
+  "en": "Discard any Adversity Cards currently in play.\nDraw two new Adversity Cards."
+ },
+ {
+  "idx": 1078,
+  "key": "Finale.R.Knights.1.anger",
+  "en": "The Knights angrily rush toward the Bridge."
+ },
+ {
+  "idx": 930,
+  "key": "Finale.R.Knights.1.fail",
+  "en": "Zeal overtakes the Knights, and they rush forward as an unorganized mob. Alas, the Bridge is narrow and hampers their progress, and soon enough, horns resound. The enemy knows you're coming, and uses the time they've been given to reinforce their positions on the field."
+ },
+ {
+  "idx": 878,
+  "key": "Finale.R.Knights.1.generic",
+  "en": "Your words have the desired effect."
+ },
+ {
+  "idx": 1314,
+  "key": "Finale.R.Knights.1.holy",
+  "en": "The Knights move toward the Bridge, in a wave of holy fervor."
+ },
+ {
+  "idx": 1589,
+  "key": "Finale.R.Knights.1.win",
+  "en": "They work as one, assuming a tight formation and quickly crossing the Bridge. The enemy, given little time to prepare, gives ground immediately and prepares to defend themselves behind their barricades."
+ },
+ {
+  "idx": 1464,
+  "key": "Finale.R.Knights.2.coward",
+  "en": "The Cowardly Knight breaks and flees, true to his nature."
+ },
+ {
+  "idx": 979,
+  "key": "Finale.R.Knights.2.fail.end",
+  "en": "After long hours of bloodshed, the field is yours. The enemy retreats to the barricades."
+ },
+ {
+  "idx": 815,
+  "key": "Finale.R.Knights.2.faithless",
+  "en": "With the risks clearly outweighing the potential rewards, the Faithless Knight, never truly devoted to your cause, retreats."
+ },
+ {
+  "idx": 310,
+  "key": "Finale.R.Knights.2.fightstart",
+  "en": "And again, your forces crash into the enemy's, led by your champions. It's a bloody affair."
+ },
+ {
+  "idx": 821,
+  "key": "Finale.R.Knights.2.hope",
+  "en": "You speak of hope and light. Of salvation awaiting them if the prophecy comes to pass. They strike again, filled with holy fervor."
+ },
+ {
+  "idx": 1594,
+  "key": "Finale.R.Knights.2.judgement",
+  "en": "You speak of fire and brimstone. Of the end of days and of the foretold judgement. They fear you. But it drives them forward."
+ },
+ {
+  "idx": 20,
+  "key": "Finale.R.Knights.2.old",
+  "en": "The Old Knight who pledged himself to you meets his end this day."
+ },
+ {
+  "idx": 13,
+  "key": "Finale.R.Knights.2.somedie",
+  "en": "Not everyone will see today's victory, you think, looking at the carnage."
+ },
+ {
+  "idx": 1613,
+  "key": "Finale.R.Knights.2.unknown",
+  "en": "Many noble knights meet their end this day."
+ },
+ {
+  "idx": 569,
+  "key": "Finale.R.Knights.2.win.end",
+  "en": "With your holy power driving your force forward, the resistance is broken. The enemy runs to the barricades."
+ },
+ {
+  "idx": 1428,
+  "key": "Finale.R.Knights.3.divine",
+  "en": "The sword burns with heavenly light, searing the flesh of all who approach too close."
+ },
+ {
+  "idx": 1494,
+  "key": "Finale.R.Knights.3.encourage.fail",
+  "en": "The battle is grueling and bloody, but after many long hours, the desperate defense is defeated."
+ },
+ {
+  "idx": 1587,
+  "key": "Finale.R.Knights.3.encourage.generic",
+  "en": "They are invaders, on foreign soil, already beaten once. What match are they for your righteous warriors? Much blood is spilled as they make a valiant effort, but in the end, they can't win this. Not when a Saint leads their enemies."
+ },
+ {
+  "idx": 2220,
+  "key": "Finale.R.Knights.3.encourage.win",
+  "en": "The enemies drop their weapons and flee when you, appearing to them as a being of light and fire, cross their broken barricades."
+ },
+ {
+  "idx": 140,
+  "key": "Finale.R.Knights.3.goodweapon",
+  "en": "You walk on, unimpeded as the enemies run and your friends follow."
+ },
+ {
+  "idx": 698,
+  "key": "Finale.R.Knights.3.lead.fail",
+  "en": "But despite all the power you now possess, you are not a fighter. A particularly fearless opponent blocks your way, and soon you find yourself forced to give ground. You're not even sure when his blade finds its way to your body."
+ },
+ {
+  "idx": 495,
+  "key": "Finale.R.Knights.3.lead.generic",
+  "en": "Your army parts before you as you pass to the front, your holy power reinvigorating them and steeling their morale. For the first time in this battle, you spill blood yourself. Enemies scatter where you go, with only the bravest daring to stand against you."
+ },
+ {
+  "idx": 1549,
+  "key": "Finale.R.Knights.3.lead.win",
+  "en": "As you kill another one, you feel the warmth of blood running down your body. Your own blood. When did that happen?"
+ },
+ {
+  "idx": 568,
+  "key": "Finale.R.Knights.3.mundane",
+  "en": "The weapon shatters, unable to bear the strain of so much power. Steel splinters slice your closest opponents, but now you have only your own might to rely upon."
+ },
+ {
+  "idx": 1617,
+  "key": "Finale.R.Knights.3.silver",
+  "en": "Your trusted weapon burns bright and sears the flesh of all that approach too close."
+ },
+ {
+  "idx": 1612,
+  "key": "Finale.R.Knights.4.holy.item",
+  "en": "Through faith and light, you rise."
+ },
+ {
+  "idx": 1489,
+  "key": "Finale.R.Knights.4.pain.fail",
+  "en": "You feel your life slipping away. Your knights surround you, pushed back in an increasingly desperate defense… and then, as the darkness starts to claim you… No! It will not end like this. Yours is the destiny. Not blood. Not iron. You force yourself awake. Your bloodied knights cheer."
+ },
+ {
+  "idx": 1388,
+  "key": "Finale.R.Knights.4.pain.generic",
+  "en": "You don't look down at your wounds, but it feels like they're no longer there. You walk forward. The knights cheer for their saint."
+ },
+ {
+  "idx": 10,
+  "key": "Finale.R.Knights.4.pain.item",
+  "en": "Through skill and craft, you rise."
+ },
+ {
+  "idx": 792,
+  "key": "Finale.R.Knights.4.pain.will",
+  "en": "Through sheer force of will, you rise."
+ },
+ {
+  "idx": 1578,
+  "key": "Finale.R.Knights.5.banner",
+  "en": "You raise her banner, as luminous as the halo that surrounds you. All watch in awe."
+ },
+ {
+  "idx": 822,
+  "key": "Finale.R.Knights.5.end",
+  "en": "Cheers of victory. Moans of the dying. The air smells of blood and iron. You have the triumph that was foretold. Driven by a strange impulse, you turn toward the river."
+ },
+ {
+  "idx": 703,
+  "key": "Finale.R.Knights.5.joan.fail",
+  "en": "The army's morale wavers, even in this triumphant moment: did they fail her by following you? But these doubts do not last long; the victory is theirs, after all! The time for reflection will come later."
+ },
+ {
+  "idx": 630,
+  "key": "Finale.R.Knights.5.joan.generic",
+  "en": "Her fate might be sealed, but she deserves your act of defiant solidarity. This is her war, and let all praise her name!"
+ },
+ {
+  "idx": 87,
+  "key": "Finale.R.Knights.5.joan.win",
+  "en": "Your army cheers, some already plotting vengeance on those who wronged her."
+ },
+ {
+  "idx": 602,
+  "key": "Finale.R.Knights.5.you.fail",
+  "en": "Somehow, it feels hollow. Your army pauses for a moment, not sure whether they should cheer, having fought under Joan for so long, but soon, they declare you the victor. Their saint. The one who was foretold."
+ },
+ {
+  "idx": 1322,
+  "key": "Finale.R.Knights.5.you.win",
+  "en": "The War Maiden's time is over. Victory is yours, as she foretold. And her fate? She has foreseen that too, and accepted it. Who are you to deny it?"
+ },
+ {
+  "idx": 813,
+  "key": "Finale.R.Knights.6.attention",
+  "en": "Now you finally get the attention of your army."
+ },
+ {
+  "idx": 1336,
+  "key": "Finale.R.Knights.6.dex.fail",
+  "en": "The remains of an old fort! If you could get there, they would all certainly see you! However, climbing to the top takes time. The old stairs are ruined and perilous, and you can't avoid some bruises from the crumbling architecture. But, finally, you can be seen clearly."
+ }
+]

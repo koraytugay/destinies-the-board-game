@@ -1,0 +1,242 @@
+[
+ {
+  "idx": 57,
+  "key": "finale.W.Common.2.prace.common",
+  "en": "You reach out to the guards, offering them words of wisdom. Will they risk their lives for those who would gladly throw away their lives in meaningless wars? Or will they submit to the forces of destiny?"
+ },
+ {
+  "idx": 18,
+  "key": "finale.W.Common.2.unknown",
+  "en": "It's a priest you don't know."
+ },
+ {
+  "idx": 946,
+  "key": "finale.W.Common.3.desc.1",
+  "en": "All around you, chaos. What started as a brawl between your followers and the guards quickly turned into a battle, and then a riot gradually engulfing the city.\nYou look toward the Cathedral's entrance."
+ },
+ {
+  "idx": 947,
+  "key": "finale.W.Common.3.desc.2",
+  "en": "He meets your gaze and shouts curses through the crowd. A well-disciplined line of guards surrounds him, blocking entry."
+ },
+ {
+  "idx": 299,
+  "key": "finale.W.Common.3.desc.bishop",
+  "en": "You see the Bishop."
+ },
+ {
+  "idx": 873,
+  "key": "finale.W.Common.3.desc.deacon",
+  "en": "You see the Deacon."
+ },
+ {
+  "idx": 857,
+  "key": "finale.W.Common.3.desc.inquisitor",
+  "en": "You see the Inquisitor."
+ },
+ {
+  "idx": 837,
+  "key": "finale.W.Common.3.desc.unknown",
+  "en": "You see a grim-looking priest."
+ },
+ {
+  "idx": 1723,
+  "key": "finale.W.Common.3.plead.fail",
+  "en": "Your words carry power to sway even your sworn enemies, but with the battle raging around you, few can even take notice of you."
+ },
+ {
+  "idx": 4,
+  "key": "finale.W.Common.3.plead.win",
+  "en": "The priest looks with terror in his eyes as his followers, one by one, drop their weapons and, weeping, are welcomed into the ranks of your army. Such was the strange power of your words that few could avoid being swayed."
+ },
+ {
+  "idx": 573,
+  "key": "finale.W.Common.4.alone.generic",
+  "en": "You give the order. Everyone falls silent, as if the world held its breath, waiting."
+ },
+ {
+  "idx": 591,
+  "key": "finale.W.Common.4.crowd.generic",
+  "en": "They look incredulously, weighing the meager tools in their hands. But trusting in you, they try. And their hands carry your power. Their blows resound in the great hall."
+ },
+ {
+  "idx": 973,
+  "key": "finale.W.Common.4.desc",
+  "en": "The Cathedral is dark and unwelcoming. The crowd goes silent, some still closely following, some waiting. Their admiration is almost tangible.\nYou feel your destiny so close. A strange power surges through you, a sense of authority. As if the world itself is ready to heed your orders."
+ },
+ {
+  "idx": 548,
+  "key": "finale.W.Common.4.generic.fail",
+  "en": "And then, the mighty structure trembles. You feel omnipotent as divine power courses through your body, yet also so exhausted… As the temple shakes, your followers start to run."
+ },
+ {
+  "idx": 854,
+  "key": "finale.W.Common.4.generic.win",
+  "en": "The mighty pillars start to collapse, and with a thunderous rumble, the monumental temple shatters and falls. As was foretold."
+ },
+ {
+  "idx": 14,
+  "key": "finale.W.Common.5.darkness",
+  "en": "Driven by fear, he orders, his voice shaking, the Cathedral to turn to rubble."
+ },
+ {
+  "idx": 714,
+  "key": "finale.W.Common.5.desc",
+  "en": "Some of the priests have found refuge in the darkness of the Cathedral. A particularly brave one blocks your path. You don't recognize him. \"If you doubt me,\" you hear your own voice say, \"I lend my power to you. See that it is pure. See what I see.\""
+ },
+ {
+  "idx": 770,
+  "key": "finale.W.Common.5.fail",
+  "en": "He falls to his knees, overwhelmed by the vision you granted him. You repeat your order, partly to assure yourself that it was really you who said it, but he responds only with weeping.\n\nFinally, having broken through the resistance, your followers pour in."
+ },
+ {
+  "idx": 763,
+  "key": "finale.W.Common.5.light",
+  "en": "With hope in his voice, he orders the Cathedral to crumble. To let you become the new symbol of faith."
+ },
+ {
+  "idx": 1566,
+  "key": "finale.W.Common.5.win",
+  "en": "He is awestruck by the vision you granted him. When he turns toward you again, you know he will never doubt your role in the prophecy again - he, who once called you a witch."
+ },
+ {
+  "idx": 46,
+  "key": "finale.W.Common.6.dark",
+  "en": "Your words are of fire and brimstone. Is it a sign of things to come? None of the gathered realize this yet, but their hope took a blow this day. Maybe rightly so, you think, as the veils of time are torn before you, and you witness what comes next. No matter. You did what had to be done."
+ },
+ {
+  "idx": 73,
+  "key": "finale.W.Common.6.desc",
+  "en": "There are cracks in the stones. The great temple crumbles and shakes in its death throes. It will turn to ruin, as she predicted, and only you will remain."
+ },
+ {
+  "idx": 1599,
+  "key": "finale.W.Common.6.end",
+  "en": "The skies shatter, torn apart by lightning. Cloaks and banners billow in the mighty wind. The air smells of fire. Before you, the apparition manifests again. In her hands, a burning chalice. Her eyes are inhumanly bright. She has a familiar face. Yours. As it always was."
+ },
+ {
+  "idx": 145,
+  "key": "finale.W.Common.6.fail",
+  "en": "All around the Cathedral, people run. As spires fall, many innocent lives are lost under the rubble. You led them here. Even now, surrounded by death, they listen as you start to speak."
+ },
+ {
+  "idx": 425,
+  "key": "finale.W.Common.6.light",
+  "en": "Your words are of hope and light. Veils of time have been torn apart before you, and you witnessed the world burning under the dark wings, but amid all this, you saw a chance. Even in the darkest time, humanity is still given a chance to reverse this dark fate, and when this time comes… you will be there to help."
+ },
+ {
+  "idx": 31,
+  "key": "finale.W.Common.6.win",
+  "en": "The old stones were barely holding together, and as you touch them and force all your power into them, they shatter apart. Untouched by the destruction, you start to speak."
+ },
+ {
+  "idx": 558,
+  "key": "finale.W.Knights.1.bishop.dead",
+  "en": "You move on, as what remains of the Bishop burns to nothing."
+ },
+ {
+  "idx": 1307,
+  "key": "finale.W.Knights.1.continue",
+  "en": "You continue toward the Cathedral."
+ },
+ {
+  "idx": 28,
+  "key": "finale.W.Knights.1.desc",
+  "en": "Not with your status and wealth, but with your wisdom and miracles you persuaded the noble knights to aid you. Some compare you to the enchantresses from their songs and poems. Others call you blessed."
+ },
+ {
+  "idx": 1348,
+  "key": "finale.W.Knights.1.desc.bishop",
+  "en": "It's the Bishop, not one to allow his authority to be undermined."
+ },
+ {
+  "idx": 45,
+  "key": "finale.W.Knights.1.desc.cond",
+  "en": "Others still… well, their motivations may not be so noble, but they will help nonetheless."
+ },
+ {
+  "idx": 27,
+  "key": "finale.W.Knights.1.desc.deacon",
+  "en": "It's the Deacon himself, ready to stop you."
+ },
+ {
+  "idx": 1504,
+  "key": "finale.W.Knights.1.desc.followup",
+  "en": "They ask for their Wise Lady's wish. You know what you need. The Cathedral's spires tower over the city… That is where you will ascend."
+ },
+ {
+  "idx": 1596,
+  "key": "finale.W.Knights.1.desc.followup.2",
+  "en": "He threatens both you and your knights with curses and hellfire, but you know better. The power of the divine shines inside you now with its full force."
+ },
+ {
+  "idx": 1189,
+  "key": "finale.W.Knights.1.desc.inner",
+  "en": "As you march toward the Cathedral, a priest blocks your way."
+ },
+ {
+  "idx": 768,
+  "key": "finale.W.Knights.1.desc.inquisitor",
+  "en": "It's the Inquisitor, always eager to call you a witch."
+ },
+ {
+  "idx": 596,
+  "key": "finale.W.Knights.1.desc.unknown",
+  "en": "You don't recognize him."
+ },
+ {
+  "idx": 1439,
+  "key": "finale.W.Knights.1.generic.fail",
+  "en": "He tries to restrain you, and as he does, his hands blister and burn! Roaring in pain and anger, he still holds on, until a mailed gauntlet grabs his shoulder and drags him away. A knight, no longer hesitant, gestures for you to follow."
+ },
+ {
+  "idx": 1032,
+  "key": "finale.W.Knights.1.ignore.fail",
+  "en": "You attempt to simply pass by him, but he blocks your way. Given your powers and armed escort, you at least admire his courage."
+ },
+ {
+  "idx": 765,
+  "key": "finale.W.Knights.1.ignore.win",
+  "en": "You pay no heed to his ramblings. Even more so, you force his words completely out of your mind. The knights stare in amazement as the priest suddenly stops speaking, looking around with panicked eyes, his mouth contorted in a silent scream."
+ },
+ {
+  "idx": 1349,
+  "key": "finale.W.Knights.1.order.fail",
+  "en": "You point your finger toward the one who opposes you, but the knights are hesitant. They may recognize your sainthood, but some loyalty to the church still rests within them."
+ },
+ {
+  "idx": 539,
+  "key": "finale.W.Knights.1.order.win",
+  "en": "You point your finger to the one who dares to oppose you, and holy rage fills your followers. \nWhatever loyalty to the church they might have felt earlier, when a real saint gives an order, they obey. The priest is mercilessly shoved aside."
+ },
+ {
+  "idx": 1463,
+  "key": "finale.W.Knights.2.desc",
+  "en": "They expected you to come. A mob of armed vigilantes stands before the Cathedral's entrance. A gaggle of hostile-looking priests encourages them to stand firm against the false saint and her minions."
+ },
+ {
+  "idx": 1973,
+  "key": "finale.W.Knights.2.generic.fail",
+  "en": "The fight lasts longer than you expected; despite their skill, the outnumbered knights face serious resistance. Around you, townsfolk gather in silence. Something is wrong."
+ },
+ {
+  "idx": 9,
+  "key": "finale.W.Knights.2.generic.win",
+  "en": "The priests scatter, hurling curses unbecoming to their status."
+ },
+ {
+  "idx": 642,
+  "key": "finale.W.Knights.2.knights.win",
+  "en": "You stop, letting the knights move forward. Fanatical as these goons might be, they are no fighters. Even outnumbered, the knights, fueled by your holy power, quickly disperse them."
+ },
+ {
+  "idx": 1986,
+  "key": "finale.W.Knights.2.power.win",
+  "en": "What are they to your power? You just keep walking, and despite their leaders' orders, the mob parts before you, then drops their weapons, and finally runs."
+ },
+ {
+  "idx": 860,
+  "key": "finale.W.Knights.3.banish.win",
+  "en": "You speak the words of banishment, and as the power flows through you, the words burn."
+ }
+]

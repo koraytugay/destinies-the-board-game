@@ -1,0 +1,252 @@
+[
+ {
+  "idx": 690,
+  "key": "PoI.Name_63",
+  "en": "FINALE"
+ },
+ {
+  "idx": 694,
+  "key": "PoI.Name_64",
+  "en": "FINALE"
+ },
+ {
+  "idx": 695,
+  "key": "PoI.Name_65",
+  "en": "FINALE"
+ },
+ {
+  "idx": 696,
+  "key": "PoI.Name_66",
+  "en": "Townsmen"
+ },
+ {
+  "idx": 697,
+  "key": "PoI.Name_67",
+  "en": "Ruined Fort"
+ },
+ {
+  "idx": 700,
+  "key": "PoI.Name_68",
+  "en": "Solo Manager"
+ },
+ {
+  "idx": 1491,
+  "key": "Scenario.Name_1",
+  "en": "The Brides of Blood and Iron"
+ },
+ {
+  "idx": 63,
+  "key": "ScenarioDetails.Description_1",
+  "en": "As bloody conflict tears the land apart, in many stories one name often appears: Joan. The War Maiden. The one with the gift of prophecy, leading the faithful to victory. But as her force breaks the siege of the City of Lilies, and prepares to remove the invaders for good, she has another, hidden goal: she is awaiting the One Foretold. A woman who will channel the divine power and ascend beyond mortality to bring forth the final judgement. But Joan's prophecies are unclear and contradictory, and with each conflicting vision, she grows more uncertain.\nThere will be signs surrounding the One, but what will they be? Many miracle makers have revealed themselves in these strange days, so how to recognize the truth among the falsehoods? \nThe Maiden of War has no answers, but she is certain that only one will prevail. For all the others, only blood and iron await."
+ },
+ {
+  "idx": 8,
+  "key": "Trait.Setup",
+  "en": "[tech] Choose your Trait card, as detailed in the Character Trait Module rules. [/tech]"
+ },
+ {
+  "idx": 699,
+  "key": "a.basic.setup",
+  "en": "[tech]Standard setup:\nTake 1 [[i:coin]], exhaust all your [[i:effort_die]].\n\n\nCharacter bonus:[/tech]"
+ },
+ {
+  "idx": 214,
+  "key": "ask.familiar",
+  "en": "\"What devilish familiar is that? You use it to carry your spells?\""
+ },
+ {
+  "idx": 498,
+  "key": "bug",
+  "en": "If you see this, please tell us. You shouldn't see this. Get yourself 1 [[i:exp]] as a compensation prize. Get 2 [[i:exp]] more if you actually report this bug to us -> info@luckyduckgames.com."
+ },
+ {
+  "idx": 1467,
+  "key": "ending.H",
+  "en": "Word spread far and wide of the one who, as war threatened to turn the City of Lilies to ruin, awakened peace and compassion in men's hearts."
+ },
+ {
+  "idx": 1443,
+  "key": "ending.H.fail.vs.R",
+  "en": "Of the one known as the Humble, little is known in the dark times that ensued. Named a false prophet, with neither craft nor status to protect her, she likely perished at the hands of those who scorned her low birth."
+ },
+ {
+  "idx": 1444,
+  "key": "ending.H.fail.vs.W",
+  "en": "The one known as the Humble? Seeing the true chosen one rise above the ruins, she accepted her fate. As obscure as she was before this fateful time, so she became once again, just another nameless victim of the dark days that ensued."
+ },
+ {
+  "idx": 781,
+  "key": "ending.H.followup",
+  "en": "She lowered her head as the chalice of flame lit her way, as humble now as she was in another life."
+ },
+ {
+  "idx": 1471,
+  "key": "ending.R",
+  "en": "Word spread far and wide of the one who, through the power of God-given miracles, brought forth victory for the City of Lilies."
+ },
+ {
+  "idx": 1049,
+  "key": "ending.R.fail.vs.H",
+  "en": "For once, noble birth was of no help to the one once called the Righteous. Seeing one so low elevated beyond any mortal, stripped of her powers, and broken in spirit, she did not defend herself when the mob, eager to rid the world of the false prophet, claimed her."
+ },
+ {
+  "idx": 1052,
+  "key": "ending.R.fail.vs.W",
+  "en": "And of the Righteous? No strength of arms could compare to the one standing on the ruined temple. Likely the zealous mob claimed her, as was the fate of many false prophets. Neither knights nor clergy paid heed to her fate, as just this once, her noble birth counted for nothing."
+ },
+ {
+  "idx": 1424,
+  "key": "ending.R.followup",
+  "en": "She carried the chalice of flame proudly – the echo of her nobility in another life."
+ },
+ {
+  "idx": 1474,
+  "key": "ending.W",
+  "en": "Word spread far and wide of the one who brought down the temple and stood atop its ruin, a new living idol and vessel of God's might."
+ },
+ {
+  "idx": 965,
+  "key": "ending.W.fail.vs.H",
+  "en": "To bring peace in a time of war? Many wonders have been wrought by the one called the Wise, but she could not compete with this. Now called a false prophet, nothing could defend her against those all too eager to brand her a witch."
+ },
+ {
+  "idx": 967,
+  "key": "ending.W.fail.vs.R",
+  "en": "In the time of war, no wonder performed by the one who once called herself the Wise could compete with that miraculous victory. Some, eager to brand her a witch, have waited for this moment. Few dared mention the fate they prepared for her."
+ },
+ {
+  "idx": 1585,
+  "key": "ending.W.followup",
+  "en": "The chalice in her hands burned with arcane fire, her lips speaking secrets beyond any she learned in life."
+ },
+ {
+  "idx": 1436,
+  "key": "ending.followup",
+  "en": "And in the darkness, the One who was Foretold walked."
+ },
+ {
+  "idx": 1309,
+  "key": "ending.grimdark",
+  "en": "And so the prophecy has come to pass, and the One who was Foretold ascended beyond any mortal… Dreadful was her visage as she raised a flaming chalice, and in the echo of all the darkness she carried in her soul while she lived, the darkness covered the land. Men wept, begging the heavens for salvation, but for most, it was too late."
+ },
+ {
+  "idx": 2239,
+  "key": "ending.main",
+  "en": "People who lived through monsters, famines, plagues, and wars now openly preached the End of Days. As the sky rained fire, first the crops, then the woods, and finally hope, all turned to ash."
+ },
+ {
+  "idx": 1321,
+  "key": "ending.noblebright",
+  "en": "And so the prophecy has come to pass, and the One who was Foretold ascended beyond any mortal… She shone like a second sun as she raised the flaming chalice high above. Men wept in adoration as the darkness covered the sky, leaving her the sole beacon of light."
+ },
+ {
+  "idx": 138,
+  "key": "event.apparition.youall",
+  "en": "Through you all."
+ },
+ {
+  "idx": 588,
+  "key": "event.campremove.longway",
+  "en": "[tech]Move all player miniatures from [[mt:ArmyCamp]] to [[mt:Village]].[/tech]"
+ },
+ {
+  "idx": 1045,
+  "key": "event.campremove.normal",
+  "en": "[tech]Move all player miniatures from [[mt:ArmyCamp]] to [[mt:BattlefieldWest]].[/tech]"
+ },
+ {
+  "idx": 295,
+  "key": "event.dreams.echo.1",
+  "en": "Was this a vision of things to come?"
+ },
+ {
+  "idx": 296,
+  "key": "event.dreams.echo.2",
+  "en": "Is this to be your fate?"
+ },
+ {
+  "idx": 948,
+  "key": "event.joan.all",
+  "en": "\"All of you.\""
+ },
+ {
+  "idx": 1863,
+  "key": "event.joan.arrest",
+  "en": "With victory clearly within your grasp, they come for her. \"You will burn, Witch.\" The church has no use for two prophets, and many have long waited for this opportunity. When armed men come to arrest her, Joan goes peacefully."
+ },
+ {
+  "idx": 1340,
+  "key": "event.joan.arrest.prophecy.1",
+  "en": "There were words clearly left unspoken, and you feel there will never be another chance to talk to her."
+ },
+ {
+  "idx": 1342,
+  "key": "event.joan.arrest.prophecy.2",
+  "en": "\"As I burn, so will the world,\" she once said. \"Heed this last prophecy: all shall burn.\" As they take her away, few who heard her fateful words realize that they will soon come to pass."
+ },
+ {
+  "idx": 297,
+  "key": "event.joan.both",
+  "en": "\"Both of you.\""
+ },
+ {
+  "idx": 858,
+  "key": "finale.H.2.guide.fail",
+  "en": "Many disparate groups, up until now divided by their ways of life and convictions. It's an ordeal, putting them into order, and despite your calming presence, it takes you much longer than you'd like. But finally…"
+ },
+ {
+  "idx": 1359,
+  "key": "finale.H.2.guide.win",
+  "en": "On the other shore, enemies await, and it is up to you to make them abandon their life of bloodshed. You turn your followers' attention toward the Bridge and, encouraged, they rush forward."
+ },
+ {
+  "idx": 846,
+  "key": "finale.H.2.result",
+  "en": "Your ragtag army is on the move."
+ },
+ {
+  "idx": 130,
+  "key": "finale.H.2.walk.fail",
+  "en": "You walk forward, and the crowd stands in place, confused and scared. In a somewhat undignified manner, you're forced to return to them and once again plead for them to follow. But in the end, they know better than to leave you."
+ },
+ {
+  "idx": 834,
+  "key": "finale.H.2.walk.win",
+  "en": "You leave them with their doubts and walk quickly toward the Bridge. You smile as the crowd catches up to you. How could they choose to miss witnessing something so grand? You promised to end the battle. They know better than to leave you."
+ },
+ {
+  "idx": 557,
+  "key": "finale.H.3.fail",
+  "en": "Your army is a ponderous beast. It takes them time to spread your word to everyone, organize, and finally, march. Your quest has made quite an impact on the local society, gathering crowds from far and wide."
+ },
+ {
+  "idx": 22,
+  "key": "finale.H.3.harsh.win",
+  "en": "Maybe you were too kind before? You rise high and loudly let your will be known. You feel something divine seeping from your voice, and see that it's clearly working. They finally listen and prepare to go where you require them."
+ },
+ {
+  "idx": 774,
+  "key": "finale.H.3.nice.win",
+  "en": "You don't give orders; you merely ask and explain. Yet, your words carry power, and finally they listen. Soothed by your calm wisdom, they rejoice and prepare to go where you require them."
+ },
+ {
+  "idx": 949,
+  "key": "finale.H.3.result",
+  "en": "Finally, they march."
+ },
+ {
+  "idx": 1618,
+  "key": "finale.H.4.gate.break",
+  "en": "The gate breaks and falls, letting the crowd through."
+ },
+ {
+  "idx": 1554,
+  "key": "finale.H.4.gate.open",
+  "en": "The gate opens, letting the crowd through."
+ },
+ {
+  "idx": 54,
+  "key": "finale.H.4.guards",
+  "en": "The Guards are nowhere to be seen… Ah, but did you just catch a glimpse of their uniforms among your followers? You smile, and cross the river."
+ }
+]

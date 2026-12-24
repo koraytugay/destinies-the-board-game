@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 136,
+  "key": "Finale.R.Priests.5.str.win",
+  "en": "You lead, channeling all your power. The enemies are fierce, but they must give ground to the Saint and her spectral army."
+ },
+ {
+  "idx": 786,
+  "key": "Finale.R.Priests.6.death.fail",
+  "en": "Cries for mercy dig into your soul uncomfortably long. But in time, they are silenced as well."
+ },
+ {
+  "idx": 882,
+  "key": "Finale.R.Priests.6.death.generic",
+  "en": "Too late for repentance. With a brief gesture, you order the dead to finish it. The living sell their lives dearly, but in the end, what can they do against the inevitable?"
+ },
+ {
+  "idx": 655,
+  "key": "Finale.R.Priests.6.death.win",
+  "en": "You watch, cold and cruel, as the last vestiges of resistance are snuffed out. Victory is yours."
+ },
+ {
+  "idx": 1125,
+  "key": "Finale.R.Priests.6.forgiveness.fail",
+  "en": "They are defiant. Their deaths weigh on your conscience. Could they have been avoided? Still, bitter it might be, but the victory is yours."
+ },
+ {
+  "idx": 890,
+  "key": "Finale.R.Priests.6.forgiveness.generic",
+  "en": "They fought bravely. They fought honorably. And they lost. At the very end, you offer them a chance to surrender. They deserve to be treated well."
+ },
+ {
+  "idx": 968,
+  "key": "Finale.R.Priests.6.forgiveness.win",
+  "en": "They listen. One blade is dropped, and others soon follow. Victory is yours."
+ },
+ {
+  "idx": 105,
+  "key": "Finale.W.Common.3.breakthrough",
+  "en": "The door is open. You walk into the cold twilight of the Cathedral."
+ },
+ {
+  "idx": 952,
+  "key": "Finale.W.Common.3.exhausted",
+  "en": "Utterly exhausted, you reach the relative calm of the stairs leading to the entrance. You leave the sounds of battle behind you as you enter the Cathedral alone.\n\n\"No!\" someone cries."
+ },
+ {
+  "idx": 1338,
+  "key": "Finale.W.Common.3.fail.result",
+  "en": "Only after several futile attempts, you manage to gather a small force and slowly break through the crowd. They buy you enough time to slip through."
+ },
+ {
+  "idx": 706,
+  "key": "Finale.W.Common.3.fight.fail",
+  "en": "The crowd is determined, but the guards hold fast. Even as their ranks finally break, the chaos only escalates, and you find yourself with no way to reach the Cathedral alone."
+ },
+ {
+  "idx": 12,
+  "key": "Finale.W.Common.3.fight.weapon",
+  "en": "You look at the blade, and it burns with impossibly bright flames. You lead your army forward, cutting your way through the opposition. They don't dare oppose you any longer."
+ },
+ {
+  "idx": 103,
+  "key": "Finale.W.Common.3.fight.win",
+  "en": "They could hold no longer. Invigorated by your words of power, your followers break through the guards. The last defenders flee. The priests are nowhere to be seen."
+ },
+ {
+  "idx": 869,
+  "key": "Finale.W.Common.opening",
+  "en": "In this time of blood and iron, you helped the meek. While the high and mighty were ready to sacrifice them for their bloody goals, you gave them hope. Some call you a saint. Others just want to repay the favor."
+ },
+ {
+  "idx": 393,
+  "key": "Finale.desc.generic.missing",
+  "en": "You notice that it's strangely empty here, as if most people have left. Somewhere else great things are transpiring."
+ },
+ {
+  "idx": 652,
+  "key": "Finale.devil.reject.fail",
+  "en": "Have you lost your contract? Without it, the pact cannot be broken! You hope the sway over your soul you've granted Hell will not be your undoing!"
+ },
+ {
+  "idx": 1327,
+  "key": "Finale.devil.reject.win",
+  "en": "You tear your contract to shreds, and the Devil hisses in fear. You feel like a spark of light has been reignited inside your soul."
+ },
+ {
+  "idx": 1505,
+  "key": "MapTile.Description_3",
+  "en": "The city is allowed a breath of relief, if only for a short while."
+ },
+ {
+  "idx": 1506,
+  "key": "MapTile.Description_4",
+  "en": "The mighty walls have resisted the siege long enough."
+ },
+ {
+  "idx": 1507,
+  "key": "MapTile.Description_5",
+  "en": "In any other time, the small village would feel idyllic."
+ },
+ {
+  "idx": 1508,
+  "key": "MapTile.Description_6",
+  "en": "This peaceful meadow is somehow untouched by the war."
+ },
+ {
+  "idx": 1509,
+  "key": "MapTile.Description_7",
+  "en": "The sound of axes chopping wood is heard in the otherwise peaceful woods."
+ },
+ {
+  "idx": 1510,
+  "key": "MapTile.Description_8",
+  "en": "The defenders are busy preparing for a counterattack."
+ },
+ {
+  "idx": 1511,
+  "key": "MapTile.Description_9",
+  "en": "The attacking force has been pushed back for now. The camp is frantic with activity."
+ },
+ {
+  "idx": 1341,
+  "key": "MapTile.Description_10",
+  "en": "Hastily raised fortifications bear the scars of battle."
+ },
+ {
+  "idx": 1343,
+  "key": "MapTile.Description_11",
+  "en": "The defenders have managed to keep control of the Bridge. For now."
+ },
+ {
+  "idx": 1344,
+  "key": "MapTile.Description_12",
+  "en": "The field is scarred by fire and soaked in blood."
+ },
+ {
+  "idx": 2243,
+  "key": "MapTile.UnexploredDescription_1",
+  "en": "Peasants' huts are scattered among the green fields."
+ },
+ {
+  "idx": 2244,
+  "key": "MapTile.UnexploredDescription_2",
+  "en": "The sound of flowing water suggests a Spring nearby."
+ },
+ {
+  "idx": 2245,
+  "key": "MapTile.UnexploredDescription_3",
+  "en": "The besiegers' camp lies that way."
+ },
+ {
+  "idx": 2246,
+  "key": "MapTile.UnexploredDescription_4",
+  "en": "The Battlefield stretches to the other shore."
+ },
+ {
+  "idx": 2247,
+  "key": "MapTile.UnexploredDescription_5",
+  "en": "Ancient woods lie in this direction."
+ },
+ {
+  "idx": 2248,
+  "key": "MapTile.UnexploredDescription_6",
+  "en": "The Bridge you see in the distance is the only safe crossing for miles."
+ },
+ {
+  "idx": 2249,
+  "key": "MapTile.UnexploredDescription_7",
+  "en": "The keep stands in stark contrast against the blue sky."
+ },
+ {
+  "idx": 2252,
+  "key": "MapTile.UnexploredDescription_9",
+  "en": "The Cathedral's spires rise high above the walls."
+ },
+ {
+  "idx": 840,
+  "key": "MapTile.UnexploredDescription_10",
+  "en": "There are colorful tents in the distance. The camp of the relief force."
+ },
+ {
+  "idx": 823,
+  "key": "Player.AlternativeName_1",
+  "en": "The Highborn"
+ },
+ {
+  "idx": 824,
+  "key": "Player.AlternativeName_2",
+  "en": "The Meek"
+ },
+ {
+  "idx": 826,
+  "key": "Player.AlternativeName_3",
+  "en": "The Sage"
+ },
+ {
+  "idx": 559,
+  "key": "Player.AlternativeSetupText_1",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:SilverSpear]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 560,
+  "key": "Player.AlternativeSetupText_2",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:MagicFlower]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 562,
+  "key": "Player.AlternativeSetupText_3",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Dog]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 1792,
+  "key": "Player.Name_1",
+  "en": "The Righteous"
+ },
+ {
+  "idx": 1797,
+  "key": "Player.Name_2",
+  "en": "The Humble"
+ },
+ {
+  "idx": 1803,
+  "key": "Player.Name_3",
+  "en": "The Wise"
+ },
+ {
+  "idx": 581,
+  "key": "Player.SetupText_1",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:SilverDagger]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 582,
+  "key": "Player.SetupText_2",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:HarvestWreath]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 584,
+  "key": "Player.SetupText_3",
+  "en": "[[cs:Trait.CS]]\n\n[[s:a.basic.setup]]\n[tech]Take a [[itm:Crow]] as your starting item.[/tech]"
+ },
+ {
+  "idx": 2070,
+  "key": "PoI.Description_53",
+  "en": "A strange ghost has been seen wandering the shore."
+ },
+ {
+  "idx": 2118,
+  "key": "PoI.Description_66",
+  "en": "Ruins stand forgotten over the field of battle."
+ },
+ {
+  "idx": 659,
+  "key": "PoI.Name_33",
+  "en": "Ask about…"
+ },
+ {
+  "idx": 660,
+  "key": "PoI.Name_34",
+  "en": "Apparition"
+ },
+ {
+  "idx": 661,
+  "key": "PoI.Name_35",
+  "en": "Cruel Knight"
+ },
+ {
+  "idx": 663,
+  "key": "PoI.Name_36",
+  "en": "Bishop"
+ },
+ {
+  "idx": 665,
+  "key": "PoI.Name_37",
+  "en": "Exotic Trader"
+ },
+ {
+  "idx": 668,
+  "key": "PoI.Name_38",
+  "en": "Cathedral"
+ },
+ {
+  "idx": 671,
+  "key": "PoI.Name_39",
+  "en": "Cowardly Knight"
+ },
+ {
+  "idx": 662,
+  "key": "PoI.Name_40",
+  "en": "Battlefield"
+ },
+ {
+  "idx": 664,
+  "key": "PoI.Name_41",
+  "en": "Watchtower"
+ },
+ {
+  "idx": 666,
+  "key": "PoI.Name_42",
+  "en": "Quartermaster"
+ },
+ {
+  "idx": 669,
+  "key": "PoI.Name_43",
+  "en": "Inquisitor"
+ },
+ {
+  "idx": 670,
+  "key": "PoI.Name_44",
+  "en": "Joan of Arc"
+ },
+ {
+  "idx": 674,
+  "key": "PoI.Name_45",
+  "en": "Bridge"
+ },
+ {
+  "idx": 676,
+  "key": "PoI.Name_46",
+  "en": "River Fort"
+ },
+ {
+  "idx": 678,
+  "key": "PoI.Name_47",
+  "en": "Foreign Knight"
+ },
+ {
+  "idx": 680,
+  "key": "PoI.Name_48",
+  "en": "Patrol"
+ },
+ {
+  "idx": 682,
+  "key": "PoI.Name_49",
+  "en": "Woodcutters' Camp"
+ },
+ {
+  "idx": 675,
+  "key": "PoI.Name_50",
+  "en": "Overgrown Path"
+ },
+ {
+  "idx": 677,
+  "key": "PoI.Name_51",
+  "en": "Fishing Boats"
+ },
+ {
+  "idx": 679,
+  "key": "PoI.Name_52",
+  "en": "Chaplain"
+ },
+ {
+  "idx": 681,
+  "key": "PoI.Name_53",
+  "en": "Traveling Pilgrim"
+ },
+ {
+  "idx": 683,
+  "key": "PoI.Name_54",
+  "en": "Village Elders"
+ },
+ {
+  "idx": 684,
+  "key": "PoI.Name_55",
+  "en": "Sacred Spring"
+ },
+ {
+  "idx": 687,
+  "key": "PoI.Name_56",
+  "en": "Hermit"
+ },
+ {
+  "idx": 688,
+  "key": "PoI.Name_57",
+  "en": "Stranded Nuns"
+ },
+ {
+  "idx": 691,
+  "key": "PoI.Name_58",
+  "en": "Sappers"
+ },
+ {
+  "idx": 693,
+  "key": "PoI.Name_59",
+  "en": "Monk"
+ },
+ {
+  "idx": 685,
+  "key": "PoI.Name_60",
+  "en": "FINALE"
+ },
+ {
+  "idx": 686,
+  "key": "PoI.Name_61",
+  "en": "FINALE"
+ },
+ {
+  "idx": 689,
+  "key": "PoI.Name_62",
+  "en": "FINALE"
+ }
+]
