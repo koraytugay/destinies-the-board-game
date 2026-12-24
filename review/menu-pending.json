@@ -1,0 +1,13 @@
+[
+ {
+  "idx": 82,
+  "old": "Yıl 1390; Berberi Haçlı Seferi başlamak üzere. Sen de sefere katıl ve haçlı ordusuyla birlikte Akdeniz'i aş. Gizemli Sarazen kıyıları seni bekliyor... Bu macera seni nerelere sürükleyecek, kim bilir?",
+  "proposals": [
+   {
+    "new": "Yıl 1390; Berberi Haçlı Seferi başlamak üzere. Sen de sefere katıl ve haçlı ordusuyla birlikte Akdeniz'i aş. Gizemli Arap kıyıları seni bekliyor... Bu macera seni nerelere sürükleyecek, kim bilir?",
+    "why": "same word as your choice in The Brides of Blood and Iron"
+   }
+  ],
+  "doubt": "You chose 'Arap' for Saracen in The Brides of Blood and Iron. The menu text of another scenario, the Barbary Crusade, still says 'Sarazen'."
+ }
+]
