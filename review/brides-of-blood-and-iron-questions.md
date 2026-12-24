@@ -41,7 +41,7 @@ Answer: B (user): Arif
 - A: `Joan of Arc` (pick)
 - B: `Jeanne d'Arc` on the map, `Joan` in the text
 - C: `Jeanne d'Arc` / `Jeanne` everywhere, All Shall Burn too
-Answer:
+Answer: A (user): Joan of Arc / Joan
 
 ## 7. The Inquisitor (18 lines)
 English: *"A famed hunter of witches is visiting the camp."* / *"The Inquisitor is silent, awaiting your words."*
