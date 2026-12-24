@@ -28,7 +28,7 @@ The Humble is `Alçakgönüllü`, so this needs another word.
 - A: `Mütevazı` (pick)
 - B: `Uysal`
 - C: `Gösterişsiz`
-Answer:
+Answer: B (user): Uysal
 
 ## 5. The Sage (the Wise's alternative player name)
 The Wise is `Bilge`, so this needs another word.
