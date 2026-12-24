@@ -55,3 +55,8 @@
 #1354: "Again." taken as following "you've recognized me" (#1410, #1324) = `Yine.`
 #1588: "War" with a capital kept as a name = `Savaş'ın dehşeti`.
 #1576: *Saracen* = `Sarazen`.
+#1610: "How did you even come into possession of…" (the Crosier) cut off as `Bu senin eline nasıl…`.
+#1037, #1460, #288: the unnamed "it" hiding among the Townsmen named `Canavar` (the *beast* of #544, #507); only #24 calls it `Şeytan`, as the English does.
+#544: "the community prevailed" taken as: the people held together and got by.
+#1319: "I'll pull some strings" = `Birkaç tanıdığımı devreye sokarım`; it follows the Foreign Knight, the Chaplain or a Soldier.
+#708: "he says" = the Monk; named, since the inserting screens (#1767, #1771) open on it.
