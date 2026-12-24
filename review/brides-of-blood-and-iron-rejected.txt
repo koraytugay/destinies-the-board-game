@@ -1,3 +1,9 @@
 #827: "uykularına göndermek" is clear; the proposal ("uykuya yatırmak") is what one does with a child
 #1834: "büyülenmiş" for awestruck reads well here; a matter of taste
 #789: "düşmek" = to fall in battle is good Turkish; a matter of taste
+#576: current line kept (user)
+#683: current line kept (user)
+#697: current line kept (user)
+#785: current line kept (user)
+#1057: current line kept (user)
+#1233: current line kept (user)
