@@ -128,7 +128,8 @@
     "why": "The back-translation read it as 'nearly hit you', but the Turkish is broken: « az kalsın » takes a past form (isabet ediyordu), never the present « ediyor ». In the present-tense narration it should be « neredeyse size isabet edecek »."
    }
   ],
-  "doubt": "Round 2 already changed this line, so a second change is yours to decide. 'az kalsın … isabet ediyor' mixes a past expression with the present tense; the proposal says the arrows just miss you."
+  "doubt": "Round 2 already changed this line, so a second change is yours to decide. 'az kalsın … isabet ediyor' mixes a past expression with the present tense; the proposal says the arrows just miss you.",
+  "choice": 0
  },
  {
   "idx": 1896,
@@ -143,6 +144,7 @@
     "why": "stronger: will not leave you alone"
    }
   ],
-  "doubt": "WORD QUESTION (3 lines; the similar 'Iron shall follow you' is on 2 more): Blood and iron follow you. Now: seni izliyor, which can also be read as 'are watching you'. Your choice will be used in all these lines."
+  "doubt": "WORD QUESTION (3 lines; the similar 'Iron shall follow you' is on 2 more): Blood and iron follow you. Now: seni izliyor, which can also be read as 'are watching you'. Your choice will be used in all these lines.",
+  "choice": 0
  }
 ]
