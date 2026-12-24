@@ -1,10 +1,10 @@
 # The Brides of Blood and Iron: progress
 
-**Preparation only for now** (user, 2026-12-24): step 1, then stop. Don't draft until the user says "Translate" or "Continue".
+**Preparation done** (user, 2026-12-24: only step 1 for now). Don't draft until the user says "Translate" or "Continue".
 
 - [x] 1a. Setup: 1493 texts, 27 batches
 - [x] 1b. Scan: names and terms settled in GLOSSARY.md; 12 name questions written
-- [ ] 1c. Name questions answered (`review/brides-of-blood-and-iron-questions.md`)
+- [x] 1c. Name questions answered: 12 of 12 (`review/brides-of-blood-and-iron-questions.md`)
 - [ ] 2. Draft (27 batches), then lint
 - [ ] 3. Round 1: side-by-side
 - [ ] 4. Round 2: Turkish only

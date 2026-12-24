@@ -87,4 +87,4 @@ English: *"Sappers are hastily reinforcing the defenses."*
 - A: `İstihkâmcılar`: `İstihkâmcılar savunmayı alelacele güçlendiriyor.` (pick)
 - B: `Lağımcılar`: `Lağımcılar savunmayı alelacele güçlendiriyor.`
 - C: `Siper Ustaları`: `Siper Ustaları savunmayı alelacele güçlendiriyor.`
-Answer:
+Answer: A (user): İstihkâmcılar
