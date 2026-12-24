@@ -79,7 +79,7 @@ English: *"A strange trader selling exotic wares has arrived in the city."*
 - A: `Egzotik Tüccar` (pick)
 - B: `Uzak Diyarların Tüccarı`
 - C: `Tuhaf Tüccar`
-Answer:
+Answer: A (user): Egzotik Tüccar
 
 ## 12. The Sappers (5 lines)
 Soldiers who dig and build fortifications for the besiegers.
