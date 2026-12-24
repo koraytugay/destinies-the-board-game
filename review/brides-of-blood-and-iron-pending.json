@@ -110,5 +110,31 @@
    }
   ],
   "doubt": "WORD QUESTION (this line only): Saracen, the medieval European word for Arabs and Muslims. Now: Sarazen, which is exact but little known."
+ },
+ {
+  "idx": 1859,
+  "old": "Yarı yıkık tahkimatların arasındaki yolda hızlı adımlarla ilerlemeye başlıyorsunuz. Yabancılar uzaktan size bağırıyor, birkaç başıboş ok az kalsın size isabet ediyor; ama artık bir tehdit olmaktan çıkacakları kadar uzaklaşmayı başarıyorsunuz. Rahibeler rahatlamış, dua ediyor.\n\n[[s:gain.dice.1]]",
+  "proposals": [
+   {
+    "new": "Yarı yıkık tahkimatların arasındaki yolda hızlı adımlarla ilerlemeye başlıyorsunuz. Yabancılar uzaktan size bağırıyor, birkaç başıboş ok sizi kıl payı ıskalıyor; ama artık bir tehdit olmaktan çıkacakları kadar uzaklaşmayı başarıyorsunuz. Rahibeler rahatlamış, dua ediyor.\n\n[[s:gain.dice.1]]",
+    "why": "The back-translation read it as 'nearly hit you', but the Turkish is broken: « az kalsın » takes a past form (isabet ediyordu), never the present « ediyor ». In the present-tense narration it should be « neredeyse size isabet edecek »."
+   }
+  ],
+  "doubt": "Round 2 already changed this line, so a second change is yours to decide. 'az kalsın … isabet ediyor' mixes a past expression with the present tense; the proposal says the arrows just miss you."
+ },
+ {
+  "idx": 1896,
+  "old": "« Ben neredeysem sen de orada olacaksın. Zafer senin olacak ve ben dumanların içinde yok olurken sana kurtarıcı diyecekler. Git, yolunda yürü. Kan ve demir seni izliyor. »\n\n[[s:gain.exp.1]]",
+  "proposals": [
+   {
+    "new": "« Ben neredeysem sen de orada olacaksın. Zafer senin olacak ve ben dumanların içinde yok olurken sana kurtarıcı diyecekler. Git, yolunda yürü. Kan ve demir peşinden geliyor. »\n\n[[s:gain.exp.1]]",
+    "why": "cannot be read as watching"
+   },
+   {
+    "new": "« Ben neredeysem sen de orada olacaksın. Zafer senin olacak ve ben dumanların içinde yok olurken sana kurtarıcı diyecekler. Git, yolunda yürü. Kan ve demir peşini bırakmıyor. »\n\n[[s:gain.exp.1]]",
+    "why": "stronger: will not leave you alone"
+   }
+  ],
+  "doubt": "WORD QUESTION (3 lines; the similar 'Iron shall follow you' is on 2 more): Blood and iron follow you. Now: seni izliyor, which can also be read as 'are watching you'. Your choice will be used in all these lines."
  }
 ]

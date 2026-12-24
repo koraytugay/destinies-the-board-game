@@ -56,7 +56,7 @@
  "1647": "Adam sana boş gözlerle bakıyor; onlara yansıyan savaşın dehşetini görüyorsun. Şimdilik ona yardım etmek elinden gelmiyor.\n\n[[s:lose.intelligence.1]]\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]",
  "1646": "Arayışında sana yol gösterilmesi için bir süre dua ediyorsun.\n\nDua ederken içini şüpheler kemiriyor. Gerçekten layık mısın?\n\n[[s:lose.dice.1]]",
  "1650": "Yol gösterilmesi için kısa bir süre dua ediyorsun.\n\nKendini temiz ve yükselmeye layık görüyorsun. Yoluna devam etmelisin.\n\n[[s:gain.dice.all]]",
- "1652": "Yalvarıyorsun, ama Melek'i etkileyemiyorsun. « Arayışın soylu, sen de temizsin, » diye açıklıyor, « ama senden daha fazlası gerek. Pek çok kişi seni izlemeli. Onları ikna edebileceğini bana kanıtla. »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+ "1652": "Yalvarıyorsun, ama Melek'i etkileyemiyorsun. « Arayışın soylu, sen de temizsin, » diye açıklıyor, « ama senden daha fazlası gerek. Pek çok kişi peşinden gelmeli. Onları ikna edebileceğini bana kanıtla. »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
  "1658": "Çırpınıyorsun, ama gücün yetmiyor. « Hazır olduğunda geri gel, » diyor Melek, neredeyse anlayışlı gelen bir sesle. Seni tutan görünmez zincirler yok oluyor; gitmekte özgürsün.\n\n[[s:lose.power.1]]\n[[s:lose.dice.1]]\n[[cs:gain.exp.cond]]",
  "1660": "Bütün gücünü toplayıp seni yere bağlayan zincirlere karşı mücadele ediyorsun. Bütün kararlılığını seferber ediyorsun… ve ayağa kalkıyorsun. Karşısında dimdik dururken Melek gülümsüyor. « Yüreğinin temiz, iradenin güçlü olduğunu kanıtladın. »",
  "1661": "« Sana etmeme izin verilen yardımı, » diye sürdürüyor Melek, « iyi kullanmalısın. Şunu bil: Müdahale etmem yasak. Ama düşmanlar seni kuşatırken kendini koruyabilsen iyi olur. »\n\n[[s:gain.divinesword]]"

@@ -1,0 +1,83 @@
+[
+ {
+  "idx": 1652,
+  "label": "mistake",
+  "category": "word",
+  "en": "You plead, but the Angel is unmoved. \"Your quest is noble, and you are pure,\" it explains, \"but I need more of you. Many must follow you. Prove to me you can sway them.\"\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "old": "Yalvarıyorsun, ama Melek'i etkileyemiyorsun. « Arayışın soylu, sen de temizsin, » diye açıklıyor, « ama senden daha fazlası gerek. Pek çok kişi seni izlemeli. Onları ikna edebileceğini bana kanıtla. »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "new": "Yalvarıyorsun, ama Melek'i etkileyemiyorsun. « Arayışın soylu, sen de temizsin, » diye açıklıyor, « ama senden daha fazlası gerek. Pek çok kişi peşinden gelmeli. Onları ikna edebileceğini bana kanıtla. »\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]",
+  "why": "follow: \"izlemek\" reads as watching"
+ },
+ {
+  "idx": 1157,
+  "label": "mistake",
+  "category": "word",
+  "en": "Lead. Let the dead follow.",
+  "old": "Öne geç. Ölüler seni izlesin.",
+  "new": "Öne geç. Ölüler peşinden gelsin.",
+  "why": "follow: \"izlemek\" reads as watching"
+ },
+ {
+  "idx": 1176,
+  "label": "mistake",
+  "category": "word",
+  "en": "Just walk. Let them follow.",
+  "old": "Yalnızca yürü. Bırak, onlar seni izlesin.",
+  "new": "Yalnızca yürü. Bırak, onlar peşinden gelsin.",
+  "why": "follow: \"izlemek\" reads as watching"
+ },
+ {
+  "idx": 703,
+  "label": "mistake",
+  "category": "word",
+  "en": "The army's morale wavers, even in this triumphant moment: did they fail her by following you? But these doubts do not last long; the victory is theirs, after all! The time for reflection will come later.",
+  "old": "Ordunun morali bu zafer anında bile sarsılıyor: Seni izleyerek onu yarı yolda mı bıraktılar? Ama bu kuşkular uzun sürmüyor; ne de olsa zafer onların! Düşünmenin zamanı sonra gelecek.",
+  "new": "Ordunun morali bu zafer anında bile sarsılıyor: Senin peşinden giderek onu yarı yolda mı bıraktılar? Ama bu kuşkular uzun sürmüyor; ne de olsa zafer onların! Düşünmenin zamanı sonra gelecek.",
+  "why": "follow: \"izlemek\" reads as watching"
+ },
+ {
+  "idx": 750,
+  "label": "mistake",
+  "category": "word",
+  "en": "Ever humble, even in the eve of her triumph. That's how they will speak of the moment when you paused in your quest to assist the sick, hungry and injured. They followed you before. Now they truly adore you. The time you lost is easily regained as the enthusiastic crowd rushes forward.",
+  "old": "Zaferinin arifesinde bile hep alçakgönüllü. Hastalara, yaralılara ve açlara yardım etmek için arayışına ara verdiğin andan işte böyle söz edecekler. Daha önce seni izliyorlardı. Şimdi sana gerçekten tapıyorlar. Coşkulu kalabalık ileri atılırken, kaybettiğin zaman kolayca geri kazanılıyor.",
+  "new": "Zaferinin arifesinde bile hep alçakgönüllü. Hastalara, yaralılara ve açlara yardım etmek için arayışına ara verdiğin andan işte böyle söz edecekler. Daha önce peşinden geliyorlardı. Şimdi sana gerçekten tapıyorlar. Coşkulu kalabalık ileri atılırken, kaybettiğin zaman kolayca geri kazanılıyor.",
+  "why": "follow: \"izlemek\" reads as watching"
+ },
+ {
+  "idx": 810,
+  "label": "mistake",
+  "category": "word",
+  "en": "Time is of the essence. You must reach your destination as soon as you can, and the weak can't delay you. Some are left behind, but most of the crowd follows, easily keeping up, and even getting ahead of you. The weakest? They will be denied witnessing what is to come. You silence your compassion.",
+  "old": "Zaman çok önemli. Varacağın yere bir an önce ulaşmalısın; zayıfların seni geciktirmesine izin veremezsin. Bazıları geride kalıyor, ama kalabalığın çoğu seni izliyor, sana kolayca ayak uyduruyor, hatta önüne geçiyor. En zayıflar mı? Onlar olacaklara tanık olmaktan yoksun kalacak. Merhametini susturuyorsun.",
+  "new": "Zaman çok önemli. Varacağın yere bir an önce ulaşmalısın; zayıfların seni geciktirmesine izin veremezsin. Bazıları geride kalıyor, ama kalabalığın çoğu peşinden geliyor, sana kolayca ayak uyduruyor, hatta önüne geçiyor. En zayıflar mı? Onlar olacaklara tanık olmaktan yoksun kalacak. Merhametini susturuyorsun.",
+  "why": "follow: \"izlemek\" reads as watching"
+ },
+ {
+  "idx": 608,
+  "label": "mistake",
+  "category": "word",
+  "en": "All are uncertain what will come if they follow, but ready to follow nonetheless. Their fates are in your hands They await your words.\n\nIn the distance, the Cathedral beckons. Your destiny.",
+  "old": "Hiçbiri seni izlerse ne olacağından emin değil, ama yine de hepsi izlemeye hazır. Yazgıları senin ellerinde. Sözlerini bekliyorlar.\n\nUzakta Katedral seni çağırıyor. Kaderin.",
+  "new": "Hiçbiri peşinden gelirse ne olacağından emin değil, ama yine de hepsi gelmeye hazır. Yazgıları senin ellerinde. Sözlerini bekliyorlar.\n\nUzakta Katedral seni çağırıyor. Kaderin.",
+  "why": "follow: \"izlemek\" reads as watching"
+ },
+ {
+  "idx": 773,
+  "label": "mistake",
+  "category": "word",
+  "en": "The knights use that opening and slaughter their way toward the Cathedral as the crowd disperses. You follow.",
+  "old": "Şövalyeler bu fırsatı değerlendirip önlerine geleni kılıçtan geçirerek Katedral'e doğru yol açarken kalabalık dağılıyor. Sen de onları izliyorsun.",
+  "new": "Şövalyeler bu fırsatı değerlendirip önlerine geleni kılıçtan geçirerek Katedral'e doğru yol açarken kalabalık dağılıyor. Sen de arkalarından gidiyorsun.",
+  "why": "follow: \"izlemek\" reads as watching"
+ },
+ {
+  "idx": 973,
+  "label": "mistake",
+  "category": "word",
+  "en": "The Cathedral is dark and unwelcoming. The crowd goes silent, some still closely following, some waiting. Their admiration is almost tangible.\nYou feel your destiny so close. A strange power surges through you, a sense of authority. As if the world itself is ready to heed your orders.",
+  "old": "Katedral karanlık ve soğuk yüzlü. Kalabalık sessizleşiyor; kimileri hâlâ seni yakından izliyor, kimileri bekliyor. Hayranlıkları neredeyse elle tutulur gibi.\nKaderini öyle yakında hissediyorsun ki. İçinden tuhaf bir güç yükseliyor, bir buyurma duygusu. Sanki dünyanın kendisi buyruklarına uymaya hazır.",
+  "new": "Katedral karanlık ve soğuk yüzlü. Kalabalık sessizleşiyor; kimileri hâlâ hemen arkandan geliyor, kimileri bekliyor. Hayranlıkları neredeyse elle tutulur gibi.\nKaderini öyle yakında hissediyorsun ki. İçinden tuhaf bir güç yükseliyor, bir buyurma duygusu. Sanki dünyanın kendisi buyruklarına uymaya hazır.",
+  "why": "follow: \"izlemek\" reads as watching"
+ }
+]

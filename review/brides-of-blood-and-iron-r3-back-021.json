@@ -14,7 +14,7 @@
   "category": "grammar",
   "en": "Your virtue attracts miraculous power. [[cs:miracle.andyet.easy]]",
   "old": "Erdemin mucizevi gücü kendine çekiyor. [[cs:miracle.andyet.easy]]",
-  "new": "Sahip olduğun erdem, mucizevi güçleri kendine çekiyor. [[cs:miracle.andyet.easy]]",
+  "new": "Erdemin, mucizevi gücü kendine çekiyor. [[cs:miracle.andyet.easy]]",
   "why": "Back-translation was garbled: « Erdemin mucizevi gücü » reads as 'the miraculous power of virtue', so the sentence loses its subject and says virtue's power is being drawn."
  },
  {
