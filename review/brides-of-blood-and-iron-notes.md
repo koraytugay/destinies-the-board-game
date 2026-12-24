@@ -29,3 +29,5 @@
 #138: worded `Hepinizin içinde.`; #297, #948: `« İkiniz de. »` / `« Hepiniz de. »`, as suggested for #1939 and #1951.
 #1474: "a new living idol and vessel of God's might" = `yeni, yaşayan bir put`, who carries God's might in her body.
 #1863: "the church" as the institution = `Kilise`.
+#984: "deaf years" read as *deaf ears*.
+#1353: "might have made some exceptions" taken as: he may have let some people through before, not a hypothetical.
