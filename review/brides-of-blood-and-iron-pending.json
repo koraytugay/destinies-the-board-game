@@ -88,7 +88,8 @@
     "why": "short, and matches the light you see when you find it"
    }
   ],
-  "doubt": "WORD QUESTION (3 lines): the Will-o'-the-Wisp when the text treats it as a spirit. Now: Cin Feneri, the item's name, which can sound like a real lantern."
+  "doubt": "WORD QUESTION (3 lines): the Will-o'-the-Wisp when the text treats it as a spirit. Now: Cin Feneri, the item's name, which can sound like a real lantern.",
+  "choice": "keep"
  },
  {
   "idx": 1446,
@@ -99,7 +100,8 @@
     "why": "understood by everyone, but longer and less exact"
    }
   ],
-  "doubt": "WORD QUESTION (14 lines): the Deacon, a church official ranking below the priests, who serves in the Cathedral. Now: Diyakoz, the exact church word. Your choice will be used everywhere."
+  "doubt": "WORD QUESTION (14 lines): the Deacon, a church official ranking below the priests, who serves in the Cathedral. Now: Diyakoz, the exact church word. Your choice will be used everywhere.",
+  "choice": 0
  },
  {
   "idx": 1576,
@@ -114,7 +116,8 @@
     "why": "the other sense of Saracen"
    }
   ],
-  "doubt": "WORD QUESTION (this line only): Saracen, the medieval European word for Arabs and Muslims. Now: Sarazen, which is exact but little known."
+  "doubt": "WORD QUESTION (this line only): Saracen, the medieval European word for Arabs and Muslims. Now: Sarazen, which is exact but little known.",
+  "choice": 0
  },
  {
   "idx": 1859,

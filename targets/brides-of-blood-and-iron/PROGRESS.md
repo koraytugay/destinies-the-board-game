@@ -20,5 +20,6 @@
 - [x] round 5: Turkish only, 9 mistakes, 0 polish
 - [x] round 6: back-translation, 1 mistake, 0 polish
 - [x] round 7: side-by-side, 0 mistakes: clean. Extra rounds follow while there is usage to spare (the user's wish)
+- [x] round 8: Turkish only, 1 mistake. No further rounds until the user's review page answers are applied
 - [ ] 7. Loop rounds, starting with back-translation
 - [ ] 8. Finish. **Before the first `apply`:** `in/` was built from the Mac App Store copy (file 7cf4ba10…), not the Steam file in `targets.json` (192d7f7d…). `apply` goes by idx and does not compare the English, so first check that every idx, key and English text is the same in the Steam file.
