@@ -12,7 +12,8 @@
     "why": "says 'suspected of being the Devil'"
    }
   ],
-  "doubt": "WORD QUESTION (2 lines): the name on the map for a person who is probably the Devil in disguise. Now: Muhtemel Şeytan."
+  "doubt": "WORD QUESTION (2 lines): the name on the map for a person who is probably the Devil in disguise. Now: Muhtemel Şeytan.",
+  "choice": "keep"
  },
  {
   "idx": 683,
@@ -27,7 +28,8 @@
     "why": "the leading people of the village; clearer role, longer; one of them = Köyün İleri Geleni"
    }
   ],
-  "doubt": "WORD QUESTION (6 lines): the Village Elders, who speak for the villagers. Now: Köyün Yaşlıları, one of them Köyün Yaşlısı. Your choice will be used everywhere."
+  "doubt": "WORD QUESTION (6 lines): the Village Elders, who speak for the villagers. Now: Köyün Yaşlıları, one of them Köyün Yaşlısı. Your choice will be used everywhere.",
+  "choice": "keep"
  },
  {
   "idx": 697,
@@ -42,7 +44,8 @@
     "why": "tabya = a fortified position; exact but less known"
    }
   ],
-  "doubt": "WORD QUESTION (7 lines): the Ruined Fort by the river. Now: Yıkık Hisar, so it is not confused with the city's castle (Kale). Your choice will be used everywhere."
+  "doubt": "WORD QUESTION (7 lines): the Ruined Fort by the river. Now: Yıkık Hisar, so it is not confused with the city's castle (Kale). Your choice will be used everywhere.",
+  "choice": "keep"
  },
  {
   "idx": 785,
@@ -53,7 +56,8 @@
     "why": "shorter, and clearly several people"
    }
   ],
-  "doubt": "WORD QUESTION (11 lines): the Townsmen, the people of the besieged city. Now: Şehir Halkı. Your choice will be used everywhere, also as the name on the map."
+  "doubt": "WORD QUESTION (11 lines): the Townsmen, the people of the besieged city. Now: Şehir Halkı. Your choice will be used everywhere, also as the name on the map.",
+  "choice": "keep"
  },
  {
   "idx": 1057,
@@ -68,7 +72,8 @@
     "why": "stresses their faith in you, without a religious-order word"
    }
   ],
-  "doubt": "WORD QUESTION (about 16 lines): what to call your followers. Now: müritler, which suggests disciples of a religious leader. Your choice will be used in all these lines."
+  "doubt": "WORD QUESTION (about 16 lines): what to call your followers. Now: müritler, which suggests disciples of a religious leader. Your choice will be used in all these lines.",
+  "choice": "keep"
  },
  {
   "idx": 1233,
