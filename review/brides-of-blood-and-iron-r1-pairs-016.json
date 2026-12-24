@@ -1,0 +1,65 @@
+[
+ {
+  "idx": 52,
+  "label": "mistake",
+  "category": "comma",
+  "en": "The battle rages on the other shore, but your group has caused concern to the fighting forces. Soon, an armed unit rushes to intercept you.",
+  "old": "Karşı kıyıda savaş bütün şiddetiyle sürüyor, ama topluluğun çarpışan kuvvetleri kaygılandırdı. Çok geçmeden silahlı bir birlik yolunu kesmek için koşuyor.",
+  "new": "Karşı kıyıda savaş bütün şiddetiyle sürüyor, ama topluluğun, çarpışan kuvvetleri kaygılandırdı. Çok geçmeden silahlı bir birlik yolunu kesmek için koşuyor.",
+  "why": "Without a comma 'topluluğun çarpışan kuvvetleri' reads as 'the fighting forces of your group', so the player takes the forces to be their own instead of the ones the group worries."
+ },
+ {
+  "idx": 789,
+  "label": "polish",
+  "category": "phrase",
+  "en": "A single knight tries to rally the defenders, but he too must fall.",
+  "old": "Tek bir şövalye savunanları toparlamaya çalışıyor, ama o da düşmek zorunda.",
+  "new": "Tek bir şövalye savunanları toparlamaya çalışıyor, ama o da yenilmeye mahkûm.",
+  "why": "'düşmek zorunda' is a calque of 'must fall' and reads as 'has to drop'."
+ },
+ {
+  "idx": 1431,
+  "label": "polish",
+  "category": "word",
+  "en": "It's as if it were hit by a battering ram. The stones crack and splinter, and the wood shatters. An explosion of power throws water droplets even to where you stand, and everyone watches in amazement.\n\nThe Bridge is gone. On both shores, an awestruck silence falls.",
+  "old": "Köprü'ye sanki bir koçbaşı çarpıyor. Taşlar çatlayıp kıymıklara ayrılıyor, ahşap paramparça oluyor. Bir güç patlaması su damlalarını senin durduğun yere kadar savuruyor ve herkes şaşkınlıkla izliyor.\n\nKöprü artık yok. İki kıyıya da huşu dolu bir sessizlik çöküyor.",
+  "new": "Köprü'ye sanki bir koçbaşı çarpıyor. Taşlar çatlayıp parçalanıyor, ahşap paramparça oluyor. Bir güç patlaması su damlalarını senin durduğun yere kadar savuruyor ve herkes şaşkınlıkla izliyor.\n\nKöprü artık yok. İki kıyıya da huşu dolu bir sessizlik çöküyor.",
+  "why": "'kıymık' is a wood splinter; stones splitting into kıymık reads oddly, and the wood comes right after."
+ },
+ {
+  "idx": 1599,
+  "label": "mistake",
+  "category": "who",
+  "en": "The skies shatter, torn apart by lightning. Cloaks and banners billow in the mighty wind. The air smells of fire. Before you, the apparition manifests again. In her hands, a burning chalice. Her eyes are inhumanly bright. She has a familiar face. Yours. As it always was.",
+  "old": "Gökyüzü şimşeklerle yarılıp paramparça oluyor. Pelerinler ve sancaklar kudretli rüzgârda dalgalanıyor. Hava ateş kokuyor. Hayalet bir kez daha karşında beliriyor. Ellerinde yanan bir kadeh var. Gözleri insanüstü bir parlaklıkta. Yüzü tanıdık. Senin yüzün. Her zaman olduğu gibi.",
+  "new": "Gökyüzü şimşeklerle yarılıp paramparça oluyor. Pelerinler ve sancaklar kudretli rüzgârda dalgalanıyor. Hava ateş kokuyor. Hayalet bir kez daha karşında beliriyor. Onun ellerinde yanan bir kadeh var. Gözleri insanüstü bir parlaklıkta. Yüzü tanıdık. Senin yüzün. Her zaman olduğu gibi.",
+  "why": "Right after 'karşında', bare 'Ellerinde' reads as 'in your hands'; the English says the apparition holds the chalice."
+ },
+ {
+  "idx": 714,
+  "label": "polish",
+  "category": "word",
+  "en": "Some of the priests have found refuge in the darkness of the Cathedral. A particularly brave one blocks your path. You don't recognize him. \"If you doubt me,\" you hear your own voice say, \"I lend my power to you. See that it is pure. See what I see.\"",
+  "old": "Rahiplerden bazıları Katedral'in karanlığına sığınmış. Aralarından özellikle cesur biri yolunu kesiyor. Onu tanımıyorsun. « Benden kuşku duyuyorsan, » dediğini duyuyorsun kendi sesinin, « gücümü sana ödünç veriyorum. Saf olduğunu gör. Benim gördüğümü gör. »",
+  "new": "Rahiplerden bazıları Katedral'in karanlığına sığınmış. Aralarından özellikle cesur biri yolunu kesiyor. Onu tanımıyorsun. « Benden kuşku duyuyorsan, » dediğini duyuyorsun kendi sesinin, « gücümü sana ödünç veriyorum. Onun ne kadar temiz olduğunu gör. Benim gördüğümü gör. »",
+  "why": "Bare 'Saf olduğunu gör' can be heard as 'see that you are naive'; 'it' is the lent power."
+ },
+ {
+  "idx": 1504,
+  "label": "mistake",
+  "category": "who",
+  "en": "They ask for their Wise Lady's wish. You know what you need. The Cathedral's spires tower over the city… That is where you will ascend.",
+  "old": "Bilge Kadın'a dileğini soruyorlar. Neye ihtiyacın olduğunu biliyorsun. Katedral'in kuleleri şehrin üstünde yükseliyor… İşte orada yükseleceksin.",
+  "new": "« Dileğin nedir, Bilge Kadın? » diye soruyorlar. Neye ihtiyacın olduğunu biliyorsun. Katedral'in kuleleri şehrin üstünde yükseliyor… İşte orada yükseleceksin.",
+  "why": "In second-person narration 'Bilge Kadın'a dileğini soruyorlar' reads as if they ask some other woman; the Wise Lady is the player."
+ },
+ {
+  "idx": 1463,
+  "label": "polish",
+  "category": "phrase",
+  "en": "They expected you to come. A mob of armed vigilantes stands before the Cathedral's entrance. A gaggle of hostile-looking priests encourages them to stand firm against the false saint and her minions.",
+  "old": "Geleceğini tahmin etmişler. Katedral'in girişinin önünde, adaleti kendi eline almış silahlı bir güruh duruyor. Düşmanca bakan bir küme rahip, sahte azize ile uşaklarına karşı sağlam durmaları için onları yüreklendiriyor.",
+  "new": "Buraya geleceğini tahmin etmişler. Katedral'in girişinin önünde, adaleti kendi eline almış silahlı bir güruh duruyor. Düşmanca bakan bir küme rahip, sahte azize ile uşaklarına karşı sağlam durmaları için onları yüreklendiriyor.",
+  "why": "Bare 'Geleceğini tahmin etmişler' also reads as 'they guessed your future' (same fix as made for #830)."
+ }
+]

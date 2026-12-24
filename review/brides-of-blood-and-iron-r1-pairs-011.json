@@ -61,5 +61,23 @@
   "old": "Engizisyoncu'nun adamlarının seni belli bir uzaklıktan izlediğini fark ediyorsun. Zorlandığını görünce, sapkınlıktan ve büyücülükten dem vurup bağırarak hızla yaklaşıyorlar.",
   "new": "Engizisyoncu'nun adamlarının seni belli bir uzaklıktan izlediğini fark ediyorsun. Zorlandığını görünce, « Sapkınlık! Büyücülük! » diye bağırarak hızla yaklaşıyorlar.",
   "why": "'dem vurmak' means to talk on about something, not to scream an accusation."
+ },
+ {
+  "idx": 706,
+  "label": "polish",
+  "category": "meaning",
+  "en": "The crowd is determined, but the guards hold fast. Even as their ranks finally break, the chaos only escalates, and you find yourself with no way to reach the Cathedral alone.",
+  "old": "Kalabalık kararlı, ama muhafızlar yerlerini koruyor. Sonunda safları dağılsa bile kargaşa daha da büyüyor ve Katedral'e tek başına ulaşmanın hiçbir yolu kalmıyor.",
+  "new": "Kalabalık kararlı, ama muhafızlar yerlerini koruyor. Sonunda safları dağılırken bile kargaşa yalnızca büyüyor ve Katedral'e tek başına ulaşmanın hiçbir yolu kalmıyor.",
+  "why": "'dağılsa bile' reads as a hypothetical ('even if their ranks break'); in the English the ranks do break."
+ },
+ {
+  "idx": 652,
+  "label": "polish",
+  "category": "comma",
+  "en": "Have you lost your contract? Without it, the pact cannot be broken! You hope the sway over your soul you've granted Hell will not be your undoing!",
+  "old": "Sözleşmeni kaybettin mi? O olmadan bu anlaşma bozulamaz! Cehennem'e ruhun üstünde tanıdığın hâkimiyetin sonun olmamasını umuyorsun!",
+  "new": "Sözleşmeni kaybettin mi? O olmadan bu anlaşma bozulamaz! Cehennem'e ruhun üstünde tanıdığın hâkimiyetin, sonun olmamasını umuyorsun!",
+  "why": "Without a comma 'hâkimiyetin sonun' first reads as one phrase ('the end of the sway'), so the sentence has to be read twice."
  }
 ]

@@ -115,5 +115,50 @@
   "old": "Bir süre hiçbir şey olmuyor. Arkadaşları başlarını sallıyor, gitmeye hazırlar. Sonra adam birden armağanını iştahla mideye indiriyor, diğerleri gözlerine inanamayarak bakarken de sana teşekkür ediyor.\n\n[[s:lose.last-scanned]]",
   "new": "Bir süre hiçbir şey olmuyor. Arkadaşları başlarını iki yana sallıyor, gitmeye hazırlar. Sonra adam birden armağanını iştahla mideye indiriyor, diğerleri gözlerine inanamayarak bakarken de sana teşekkür ediyor.\n\n[[s:lose.last-scanned]]",
   "why": "« başlarını sallıyor » reads as nodding; here they shake their heads (giving up). Same as #1714."
+ },
+ {
+  "idx": 1853,
+  "label": "polish",
+  "category": "phrase",
+  "en": "You speak of destiny. Of your mission, and how, out of all the alleged miracle workers roaming the land, you are the One who was foretold. And you speak from your heart, truly believing what you say.\nThe Angel nods.",
+  "old": "Kaderden söz ediyorsun. Görevinden ve bu topraklarda dolaşan bütün sözde mucize yaratanların arasında, geleceği önceden bildirilen Kehanetteki Kadın'ın nasıl sen olduğundan. Söylediklerine gerçekten inanarak, yürekten konuşuyorsun.\nMelek başını sallıyor.",
+  "new": "Kaderden söz ediyorsun. Görevinden ve bu topraklarda dolaşan bütün sözde mucize yaratanların arasında, Kehanetteki Kadın'ın nasıl sen olduğundan. Söylediklerine gerçekten inanarak, yürekten konuşuyorsun.\nMelek başını sallıyor.",
+  "why": "« geleceği önceden bildirilen Kehanetteki Kadın » says *foretold* twice, and « geleceği » can first be read as 'future'."
+ },
+ {
+  "idx": 1790,
+  "label": "polish",
+  "category": "comma",
+  "en": "This is not what they need, and with more time wasted, the closer the ghost of famine approaches.",
+  "old": "İhtiyaçları olan bu değil; boşa harcanan her an kıtlığın hayaleti biraz daha yaklaşıyor.",
+  "new": "İhtiyaçları olan bu değil; boşa harcanan her an, kıtlığın hayaleti biraz daha yaklaşıyor.",
+  "why": "Without a comma « her an kıtlığın » runs together."
+ },
+ {
+  "idx": 1816,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "You learn of a godless spirit preying upon their convoys at night and disappearing into the woods southeast from here. They think themselves cursed, and only the one sent by God can help them.\n\n[[s:gain.power.1]]",
+  "old": "Geceleri kafilelerini avlayan ve buranın güneydoğusundaki ormanda gözden kaybolan tanrısız bir ruhu öğreniyorsun. Askerler lanetlendiklerini düşünüyor; onlara yalnızca Tanrı'nın gönderdiği kişi yardım edebilir.\n\n[[s:gain.power.1]]",
+  "new": "Geceleri kafilelerini avlayan ve buranın güneydoğusundaki ormanda gözden kaybolan tanrısız bir ruhtan haberdar oluyorsun. Askerler lanetlendiklerini düşünüyor; onlara yalnızca Tanrı'nın gönderdiği kişi yardım edebilir.\n\n[[s:gain.power.1]]",
+  "why": "« bir ruhu öğrenmek » is broken Turkish for *learn of a spirit*."
+ },
+ {
+  "idx": 1798,
+  "label": "mistake",
+  "category": "order",
+  "en": "Despite their uncertainty whether you really are the One, they are willing to do much to help you. To ease your journey, they lend you a horse that once belonged to a now-dead comrade.\n\n[[s:gain.horse]]",
+  "old": "Gerçekten Kehanetteki Kadın olup olmadığından emin olamasalar da sana yardım etmek için çok şey yapmaya razılar. Yolculuğunu kolaylaştırmak için sana, bir zamanlar artık hayatta olmayan bir yoldaşlarına ait olan atı ödünç veriyorlar.\n\n[[s:gain.horse]]",
+  "new": "Gerçekten Kehanetteki Kadın olup olmadığından emin olamasalar da sana yardım etmek için çok şey yapmaya razılar. Yolculuğunu kolaylaştırmak için sana, artık hayatta olmayan bir yoldaşlarının atını ödünç veriyorlar.\n\n[[s:gain.horse]]",
+  "why": "« bir zamanlar artık hayatta olmayan » reads as 'once no longer alive'; broken Turkish."
+ },
+ {
+  "idx": 1834,
+  "label": "polish",
+  "category": "consistency",
+  "en": "The fish are nimble and slippery. They swarm around you, but elude your attempts to catch them. The Fishermen, still awestruck by your miracle, don't assist you.\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]",
+  "old": "Balıklar çevik ve kaygan. Etrafında kaynaşıyorlar, ama onları yakalama çabalarını boşa çıkarıyorlar. Mucizen karşısında hâlâ büyülenmiş olan Balıkçılar sana yardım etmiyor.\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]",
+  "new": "Balıklar çevik ve kaygan. Etrafında kaynaşıyorlar, ama onları yakalama çabalarını boşa çıkarıyorlar. Mucizen karşısında hâlâ huşu içinde olan Balıkçılar sana yardım etmiyor.\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]",
+  "why": "Glossary: *awestruck* = « huşu içinde »; « büyülenmiş » also suggests being bewitched."
  }
 ]
