@@ -14,7 +14,7 @@ English: *"Are you truly the One?"* / *"I am the One."*
 - A: `Kehanetteki Kadın` here too: `« Kehanetteki Kadın gerçekten sen misin? »` / `« Kehanetteki Kadın benim. »` (pick)
 - B: `Beklenen Kişi`: `« Beklenen Kişi gerçekten sen misin? »` / `« Beklenen Kişi benim. »`
 - C: `O Kişi`: `« O Kişi gerçekten sen misin? »` / `« O Kişi benim. »`
-Answer:
+Answer: A (user): Kehanetteki Kadın
 
 ## 3. Noble One / Humble One / Wise One (how people address you, 9 lines)
 English: *"Be blessed, Noble One!"* / *"Take this blessing, Humble One."* / *"When the time is right, Wise One, we'll be there."*
