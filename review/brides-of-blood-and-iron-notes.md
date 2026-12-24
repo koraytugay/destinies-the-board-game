@@ -60,3 +60,7 @@
 #544: "the community prevailed" taken as: the people held together and got by.
 #1319: "I'll pull some strings" = `Birkaç tanıdığımı devreye sokarım`; it follows the Foreign Knight, the Chaplain or a Soldier.
 #708: "he says" = the Monk; named, since the inserting screens (#1767, #1771) open on it.
+#1475: "the first member of the church" = `Kilise'den ilk kişi`, since the priest may be any of the clergy.
+#850, #851, #852: *defenders* (your own knights) = `koruyucular`, as in #2094; the city's *defenders* stay `savunanlar`.
+#954: "their forces" taken as the knights' forces; named.
+#1777: "Without status or power" = without rank or her miraculous power.
