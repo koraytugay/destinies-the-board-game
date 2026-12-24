@@ -19,3 +19,5 @@
 #1099: "You want peace" kept as a statement about you (`Sen barış istiyorsun`).
 #1183, #1188, #1195: the Trader's secrets of strength / grace / wisdom = `güç / zarafet / bilgelik sırrı`.
 #1198: "her motivation" (the Faithless Knight) = why she collects stolen relics.
+#1201: "the disturbance" taken as unease, not a sound = `huzursuzluk`.
+#1217: "Demand to be let through" worded without naming who, since it may be the Old Knight or his guards.
