@@ -21,7 +21,7 @@ English: *"Be blessed, Noble One!"* / *"Take this blessing, Humble One."* / *"Wh
 - A: with `Kadın`: `« Kutsanmış ol, Soylu Kadın! »` / `« Bu kutsamayı kabul et, Alçakgönüllü Kadın. »` / `« Zamanı geldiğinde, Bilge Kadın, orada olacağız. »` (pick)
 - B: bare: `« Kutsanmış ol, Soylu! »` / `« …Alçakgönüllü. »` / `« …Bilge… »`
 - C: with `Kişi`: `« Kutsanmış ol, Soylu Kişi! »` / `« …Alçakgönüllü Kişi. »` / `« …Bilge Kişi… »`
-Answer:
+Answer: A (user): Soylu / Alçakgönüllü / Bilge Kadın
 
 ## 4. The Meek (the Humble's alternative player name)
 The Humble is `Alçakgönüllü`, so this needs another word.
@@ -34,7 +34,7 @@ Answer:
 The Wise is `Bilge`, so this needs another word.
 - A: `Bilgin` (pick)
 - B: `Arif`
-- C: `Bilge Kadın` (only if 3 is not A)
+- C: `Âlim`
 Answer:
 
 ## 6. Joan of Arc (the name on the map, 1 line; `Joan` everywhere else, as in All Shall Burn)
