@@ -72,7 +72,7 @@ English: *"There's one who chose a Hermit's life. He lives by the Sacred Spring.
 - A: `Münzevi`: `Münzevi hayatını seçmiş biri var. Kutsal Kaynak'ın yanında yaşıyor.` (pick)
 - B: `Yalnız Rahip`: `Yalnız Rahip olmayı seçmiş biri var. …`
 - C: `İnziva Rahibi`: `İnzivaya çekilmiş bir rahip var. …`
-Answer:
+Answer: A (user): Münzevi
 
 ## 11. The Exotic Trader (5 lines)
 English: *"A strange trader selling exotic wares has arrived in the city."*
