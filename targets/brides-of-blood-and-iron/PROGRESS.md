@@ -1,6 +1,11 @@
 # The Brides of Blood and Iron: progress
 
-**Preparation done** (user, 2026-12-24: only step 1 for now). Don't draft until the user says "Translate" or "Continue".
+**Started** (user, Thursday 2026-12-24). This run's instructions from the user, which override CLAUDE.md where they differ:
+- Work as much as possible until the usage reset at 21:00. If still working after 21:00, finish the round in progress, save and stop.
+- Don't wait at step 5: use the pick, put each question on the review page (`ask`, one example line, the note naming the other lines it affects) and go on. More than 15 questions is fine, real doubts only.
+- Run several review rounds. If a loop round is clean before 21:00, run more with fresh reviewers. Doubtful findings go on the review page.
+- Don't `apply`: the result stays in the repo.
+- If time is left after that: review rounds on the four finished scenarios, changing no text, findings on the review page.
 
 - [x] 1a. Setup: 1493 texts, 27 batches
 - [x] 1b. Scan: names and terms settled in GLOSSARY.md; 12 name questions written
