@@ -16,3 +16,6 @@
 #1369: *followers* (the player's own, in the finale) = `müritler`, as in the Avoid list.
 #66, #93: *holy focus* (the item your power is gathered in) = `Gücünü kutsal bir eşyada topla.`; #110 *conduit of holy power* = `kutsal güce aracılık eden bir eşya`.
 #1418, #115: "her name / her banner" taken as Joan's; left as `Onun`, since the English doesn't name her.
+#1099: "You want peace" kept as a statement about you (`Sen barış istiyorsun`).
+#1183, #1188, #1195: the Trader's secrets of strength / grace / wisdom = `güç / zarafet / bilgelik sırrı`.
+#1198: "her motivation" (the Faithless Knight) = why she collects stolen relics.
