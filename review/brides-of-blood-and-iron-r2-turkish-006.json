@@ -1,0 +1,38 @@
+[
+ {
+  "idx": 1940,
+  "label": "mistake",
+  "category": "comma",
+  "en": "\"I see you've come carrying Iron. And it is well, because Iron shall follow you on your quest, for we live in dark times. Come,\" she gestures toward her banner, planted in the ground nearby. \"Your trial awaits!\"",
+  "old": "« Demir taşıyarak geldiğini görüyorum. İyi de ettin, çünkü Demir arayışında seni izleyecek; karanlık zamanlarda yaşıyoruz. Gel, » diyor Joan, yakında toprağa dikili duran sancağını göstererek. « Sınavın seni bekliyor! »",
+  "new": "« Demir taşıyarak geldiğini görüyorum. İyi de ettin, çünkü Demir, arayışında seni izleyecek; karanlık zamanlarda yaşıyoruz. Gel, » diyor Joan, yakında toprağa dikili duran sancağını göstererek. « Sınavın seni bekliyor! »",
+  "why": "Virgülsüz « Demir arayışında » tek öbek gibi (demir arama sırasında) okunuyor; seni izleyecek olanın Demir olduğu kayboluyor."
+ },
+ {
+  "idx": 1949,
+  "label": "mistake",
+  "category": "comma",
+  "en": "\"I see you've come carrying Iron. And it is well, because Iron shall follow you on your quest, for we live in dark times. Come,\" she gestures toward her banner, planted in the ground nearby. \"Your trial awaits!\"",
+  "old": "« Demir taşıyarak geldiğini görüyorum. İyi de ettin, çünkü Demir arayışında seni izleyecek; karanlık zamanlarda yaşıyoruz. Gel, » diyor Joan, yakında toprağa dikili duran sancağını göstererek. « Sınavın seni bekliyor! »",
+  "new": "« Demir taşıyarak geldiğini görüyorum. İyi de ettin, çünkü Demir, arayışında seni izleyecek; karanlık zamanlarda yaşıyoruz. Gel, » diyor Joan, yakında toprağa dikili duran sancağını göstererek. « Sınavın seni bekliyor! »",
+  "why": "Virgülsüz « Demir arayışında » tek öbek gibi (demir arama sırasında) okunuyor; seni izleyecek olanın Demir olduğu kayboluyor."
+ },
+ {
+  "idx": 1894,
+  "label": "polish",
+  "category": "order",
+  "en": "Only a moment after you release it, the animal groans and dies, its heart pierced by an arrow! But the sacrifice was not in vain. [[s:poi.bandit.comeout]]\n\n[[s:lose.last-scanned]]",
+  "old": "Onu saldıktan yalnızca bir an sonra hayvan inliyor ve ölüyor, kalbini bir ok delmiş! Ama bu fedakârlık boşa gitmedi. [[s:poi.bandit.comeout]]\n\n[[s:lose.last-scanned]]",
+  "new": "Hayvan, sen onu saldıktan yalnızca bir an sonra inliyor ve ölüyor, kalbini bir ok delmiş! Ama bu fedakârlık boşa gitmedi. [[s:poi.bandit.comeout]]\n\n[[s:lose.last-scanned]]",
+  "why": "Zamir adından önce geliyor (kural 14); adı başa almak ilk okumayı kolaylaştırır."
+ },
+ {
+  "idx": 1951,
+  "label": "polish",
+  "category": "phrase",
+  "en": "\"Come see me before you work your miracles.\" Joan smiles. [[cs:event.joan.both]] She beckons for you to follow her as she walks north to the defenders' camp. A halo of light surrounds her.",
+  "old": "« Mucizelerini gerçekleştirmeden önce beni görmeye gel. » Joan gülümsüyor. [[cs:event.joan.both]] Kuzeye, savunanların kampına doğru yürürken onu izlemeni işaret ediyor. Çevresini ışıktan bir hale sarıyor.",
+  "new": "« Mucizelerini gerçekleştirmeden önce beni görmeye gel. » Joan gülümsüyor. [[cs:event.joan.both]] Kuzeye, savunanların kampına doğru yürürken peşinden gelmeni işaret ediyor. Çevresini ışıktan bir hale sarıyor.",
+  "why": "« Yürürken onu izlemeni » « yürüyüşünü seyret » diye de okunuyor; İngilizce « follow her » diyor."
+ }
+]
