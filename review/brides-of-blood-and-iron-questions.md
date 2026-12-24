@@ -48,7 +48,7 @@ English: *"A famed hunter of witches is visiting the camp."* / *"The Inquisitor 
 - A: `Engizisyoncu`: `Engizisyoncu sessiz, senin konuşmanı bekliyor.` (pick)
 - B: `Engizitör`: `Engizitör sessiz, senin konuşmanı bekliyor.`
 - C: `Sorgucu`: `Sorgucu sessiz, senin konuşmanı bekliyor.`
-Answer:
+Answer: A (user): Engizisyoncu
 
 ## 8. The Chaplain (13 lines)
 The foreign army's priest.
