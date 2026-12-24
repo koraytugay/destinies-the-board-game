@@ -1,0 +1,29 @@
+[
+ {
+  "idx": 771,
+  "label": "polish",
+  "category": "phrase",
+  "en": "The priest, who looks like a biblical prophet, is leading a Hermit's life. \"You're not one of those pagans, are you?\" he asks. \"If you truly are the one foretold, you'll rid the land of them!\"",
+  "old": "Kutsal Kitap'tan çıkmış bir peygambere benzeyen rahip, Münzevi yaşamı sürüyor. « Sen şu putperestlerden değilsin, değil mi? » diye soruyor. « Gerçekten Kehanetteki Kadın'san, bu toprakları onlardan kurtaracaksın! »",
+  "new": "Kutsal Kitap'tan çıkmış bir peygambere benzeyen rahip, münzevi bir yaşam sürüyor. « Sen şu putperestlerden değilsin, değil mi? » diye soruyor. « Gerçekten Kehanetteki Kadın'san, bu toprakları onlardan kurtaracaksın! »",
+  "why": "Büyük harfli 'Münzevi yaşamı' İngilizceden kalmış gibi; 'belli bir Münzevi'nin hayatını yaşıyor' diye de okunuyor. Doğal söyleyiş 'münzevi bir yaşam sürmek'."
+ },
+ {
+  "idx": 1592,
+  "label": "polish",
+  "category": "comma",
+  "en": "You reach out with your strange gift, peering into the minds of the gathered Townsmen. And there it is: a blot of darkness among their shining souls. You see a man, flinching from you, trying to escape.",
+  "old": "Tuhaf yeteneğinle uzanıp toplanan Şehir Halkının zihinlerine bakıyorsun. Ve işte orada: parlayan ruhlarının arasında bir karanlık lekesi. Senden irkilen, kaçmaya çalışan bir adam görüyorsun.",
+  "new": "Tuhaf yeteneğinle uzanıp, toplanan Şehir Halkının zihinlerine bakıyorsun. Ve işte orada: parlayan ruhlarının arasında bir karanlık lekesi. Senden irkilen, kaçmaya çalışan bir adam görüyorsun.",
+  "why": "'uzanıp toplanan' yan yana gelince uzanıp toplananlar Şehir Halkıymış gibi okunuyor; virgül 'uzanıp' eylemini 'sen'e bağlıyor."
+ },
+ {
+  "idx": 1622,
+  "label": "polish",
+  "category": "comma",
+  "en": "It was as you feared. Another devastating counterattack from Joan's forces broke the enemy army. Taking her forces with her, she pursued what remained of it, leaving the City of Lilies. As she left, you saw her looking back, despondent, as if still waiting for a miracle to happen. Alas, it was too late.",
+  "old": "Korktuğun gibi oldu. Joan'un kuvvetlerinin yıkıcı bir karşı saldırısı daha düşman ordusunu çökertti. Joan, kuvvetlerini yanına alıp bu ordudan geriye kalanların peşine düştü ve Zambaklar Şehri'nden ayrıldı. Giderken dönüp arkasına baktığını gördün; umutsuzdu, sanki hâlâ bir mucize bekliyordu. Ne yazık ki artık çok geçti.",
+  "new": "Korktuğun gibi oldu. Joan'un kuvvetlerinin yıkıcı bir karşı saldırısı daha, düşman ordusunu çökertti. Joan, kuvvetlerini yanına alıp bu ordudan geriye kalanların peşine düştü ve Zambaklar Şehri'nden ayrıldı. Giderken dönüp arkasına baktığını gördün; umutsuzdu, sanki hâlâ bir mucize bekliyordu. Ne yazık ki artık çok geçti.",
+  "why": "'daha düşman ordusunu' ilk okuyuşta 'more hostile army' gibi okunup takılıyor; uzun özneden sonra virgül gerekiyor."
+ }
+]
