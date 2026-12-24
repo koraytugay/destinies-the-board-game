@@ -1,0 +1,38 @@
+[
+ {
+  "idx": 127,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "The Devil shrieks as the holy aura burns its flesh. It can come no closer, and you are free to finish your work. There will be no temples. No idols and icons. When the time comes, the symbols of faith will be of flesh and blood. As it was foretold, so it shall be.",
+  "old": "Kutsal aura etini yakarken Şeytan çığlık atıyor. Daha fazla yaklaşamıyor; artık işini bitirmekte özgürsün. Tapınaklar olmayacak. Putlar ve ikonalar olmayacak. Zamanı geldiğinde inancın simgeleri etten ve kandan olacak. Kehanette nasıl bildirildiyse öyle olacak.",
+  "new": "Kutsal aura etini yakarken Şeytan çığlık atıyor. Daha fazla yaklaşamıyor; artık işini tamamlayabilirsin. Tapınaklar olmayacak. Putlar ve ikonalar olmayacak. Zamanı geldiğinde inancın simgeleri etten ve kandan olacak. Kehanette nasıl bildirildiyse öyle olacak.",
+  "why": "Back-translation flagged it: right after the Devil screams, « işini bitirmek » reads as 'you are free to finish him off', not 'finish your work'."
+ },
+ {
+  "idx": 39,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "Your virtue attracts miraculous power. [[cs:miracle.andyet.easy]]",
+  "old": "Erdemin mucizevi gücü kendine çekiyor. [[cs:miracle.andyet.easy]]",
+  "new": "Sahip olduğun erdem, mucizevi güçleri kendine çekiyor. [[cs:miracle.andyet.easy]]",
+  "why": "Back-translation was garbled: « Erdemin mucizevi gücü » reads as 'the miraculous power of virtue', so the sentence loses its subject and says virtue's power is being drawn."
+ },
+ {
+  "idx": 2069,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "As you focus your power, you feel the veil of time tearing before you, and you see him, in a world of flame, facing a… not a woman. A specter, bloody and famished. Where has his fear gone?",
+  "old": "Gücünü odakladığında zamanın perdesinin önünde yırtıldığını hissediyor ve onu görüyorsun; alevden bir dünyada, karşısında bir… hayır, kadın değil. Kanlar içinde, açlıktan kıvranan bir hayalet. Korkusu nereye gitmiş?",
+  "new": "Gücünü odakladığında önünde zamanın perdesinin yırtıldığını hissediyor ve onu görüyorsun; alevden bir dünyada, karşısında bir… hayır, kadın değil. Kanlar içinde, açlıktan kıvranan bir hayalet. Korkusu nereye gitmiş?",
+  "why": "« zamanın perdesinin önünde yırtıldığını » reads as something tearing 'in front of the veil of time'; the veil itself tears before you."
+ },
+ {
+  "idx": 707,
+  "label": "mistake",
+  "category": "who",
+  "en": "Give the deserter his shield.",
+  "old": "Asker kaçağına kalkanını ver.",
+  "new": "Asker kaçağına kalkanını geri ver.",
+  "why": "Back-translation read it as 'Give your shield to the deserter'; the English says it is his own shield."
+ }
+]

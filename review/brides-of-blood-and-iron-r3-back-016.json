@@ -1,0 +1,11 @@
+[
+ {
+  "idx": 1583,
+  "label": "mistake",
+  "category": "word",
+  "en": "All around, others follow, and soon, where the battle once raged, oaths of brotherhood are exchanged between the defenders and invaders. Between the noble and the poor.\n\nAll praise their saint. One who saw the good in their hearts and with her holy power, brought it to the light. You don't seek their applause. You never did.",
+  "old": "Dört bir yanda ötekiler de onu izliyor; çok geçmeden, az önce savaşın kudurduğu yerde savunanlarla istilacılar arasında kardeşlik yeminleri ediliyor. Soylularla yoksullar arasında.\n\nHerkes azizesini övüyor. Yüreklerindeki iyiliği gören ve kutsal gücüyle onu gün ışığına çıkaran kadını. Sen onların alkışlarının peşinde değilsin. Hiçbir zaman olmadın.",
+  "new": "Dört bir yanda ötekiler de aynısını yapıyor; çok geçmeden, az önce savaşın kudurduğu yerde savunanlarla istilacılar arasında kardeşlik yeminleri ediliyor. Soylularla yoksullar arasında.\n\nHerkes azizesini övüyor. Yüreklerindeki iyiliği gören ve kutsal gücüyle onu gün ışığına çıkaran kadını. Sen onların alkışlarının peşinde değilsin. Hiçbir zaman olmadın.",
+  "why": "Back-translation read 'others also follow him'; right after the weeping executioner, « ötekiler de onu izliyor » reads as 'the others are watching him', while the English means they do as he did (follow suit)."
+ }
+]
