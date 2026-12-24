@@ -37,3 +37,6 @@
 #1515: "says one of them" taken as one of the armed newcomers, not a priest; left as `içlerinden biri`.
 #608: "in your hands They" has a missing full stop in the English; written as two sentences.
 #1516: "the righteous side" = `haklı taraf`, not `erdemli`.
+#573, #763, #14: the order to the Cathedral = `yıkılmasını buyuruyor`; the frightened variant (*turn to rubble*) = `moloz yığınına dönmesini buyuruyor`.
+#73: "as she predicted" taken as the apparition, not Joan = `O kadının önceden bildirdiği gibi`.
+#1463: *armed vigilantes* = `adaleti kendi eline almış silahlı bir güruh`.
