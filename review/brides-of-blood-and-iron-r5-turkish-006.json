@@ -1,0 +1,29 @@
+[
+ {
+  "idx": 1548,
+  "label": "mistake",
+  "category": "consistency",
+  "en": "Do you want to pay 2 [[i:coin]] to gain [[i:pip_pow]] at 8?",
+  "old": "2 [[i:coin]] ödeyip 8'de [[i:pip_pow]] kazanmak istiyor musun?",
+  "new": "8'e yeni bir [[i:pip_pow]] almak için 2 [[i:coin]] ödemek istiyor musun?",
+  "why": "«8'de … kazanmak» is a calque that does not say a new marker goes to 8 (it reads as winning something 'at 8'); the same question in Feast of Famine and Such is Her Conquest is «8'e yeni bir … almak için …»."
+ },
+ {
+  "idx": 1550,
+  "label": "mistake",
+  "category": "consistency",
+  "en": "Do you want to pay 2 [[i:coin]] to gain [[i:pip_dex]] at 8?",
+  "old": "2 [[i:coin]] ödeyip 8'de [[i:pip_dex]] kazanmak istiyor musun?",
+  "new": "8'e yeni bir [[i:pip_dex]] almak için 2 [[i:coin]] ödemek istiyor musun?",
+  "why": "«8'de … kazanmak» is a calque that does not say a new marker goes to 8 (it reads as winning something 'at 8'); the same question in Feast of Famine and Such is Her Conquest is «8'e yeni bir … almak için …»."
+ },
+ {
+  "idx": 1551,
+  "label": "mistake",
+  "category": "consistency",
+  "en": "Do you want to pay 2 [[i:coin]] to gain [[i:pip_int]] at 8?",
+  "old": "2 [[i:coin]] ödeyip 8'de [[i:pip_int]] kazanmak istiyor musun?",
+  "new": "8'e yeni bir [[i:pip_int]] almak için 2 [[i:coin]] ödemek istiyor musun?",
+  "why": "«8'de … kazanmak» is a calque that does not say a new marker goes to 8 (it reads as winning something 'at 8'); the same question in Feast of Famine and Such is Her Conquest is «8'e yeni bir … almak için …»."
+ }
+]

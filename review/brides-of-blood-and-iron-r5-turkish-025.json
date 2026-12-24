@@ -1,0 +1,20 @@
+[
+ {
+  "idx": 85,
+  "label": "mistake",
+  "category": "who",
+  "en": "Is it really here? Maybe they are only mocking you, making you look for a nonexistent evil? No. They are truly scared; you just can't find the elusive devil! You spend a long time pushing through the crowd, to no avail.",
+  "old": "Gerçekten burada mı? Belki de seninle yalnızca alay ediyor, sana var olmayan bir kötülüğü aratıyorlar? Hayır. Gerçekten korkuyorlar; sen bu ele geçmez şeytanı bulamıyorsun, o kadar! Uzun süre kalabalığı yara yara dolaşıyorsun, ama boşuna.",
+  "new": "Gerçekten burada mı? Belki de seninle yalnızca alay ediyorlar, sana var olmayan bir kötülüğü aratıyorlar? Hayır. Gerçekten korkuyorlar; sen bu ele geçmez şeytanı bulamıyorsun, o kadar! Uzun süre kalabalığı yara yara dolaşıyorsun, ama boşuna.",
+  "why": "After 'Gerçekten burada mı?' the singular « alay ediyor » reads as the devil mocking you; the English says they (the crowd) are mocking you."
+ },
+ {
+  "idx": 955,
+  "label": "mistake",
+  "category": "comma",
+  "en": "Your warriors are waiting on the Battlefield. As holy power surges through your veins, you know you must go meet them.",
+  "old": "Savaşçıların Savaş Alanı'nda bekliyor. Kutsal güç damarlarında çağlarken, gidip onlarla buluşman gerektiğini biliyorsun.",
+  "new": "Savaşçıların, Savaş Alanı'nda bekliyor. Kutsal güç damarlarında çağlarken, gidip onlarla buluşman gerektiğini biliyorsun.",
+  "why": "Without a comma « Savaşçıların Savaş Alanı'nda » reads as one phrase, 'on the warriors' Battlefield', instead of 'your warriors are waiting on the Battlefield'."
+ }
+]
