@@ -8,3 +8,6 @@
 #1888, #1919, #1911, #1920: the Inquisitor's *goons* = `zorbaları` (his *men* stay `adamları`).
 #1855, #1885: the speaker who gives the way to the dark tree (Woodcutters or Soldiers) left unnamed.
 #1915: "He roars, raising his axe" = the gruff pagan woodcutter; left as `Adam`, since the player may not know yet that he is the pagan.
+#1939, #1951: worded to fit the inserted pieces `event.apparition.youall` (#138, suggested `Hepinizin içinde.`) and `event.joan.both` / `.all` (#297, #948, suggested `« İkiniz de. »` / `« Hepiniz de. »`).
+#1893, #1897, #1902, #1913–#1922: the unnamed pagan woodcutter left as `Adam`, as in #1915.
+#1890: "the spirit dissolves, harmlessly" taken as: the arrow does the wisp no harm.
