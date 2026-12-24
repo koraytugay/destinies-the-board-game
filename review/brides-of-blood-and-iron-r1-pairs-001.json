@@ -1,0 +1,83 @@
+[
+ {
+  "idx": 491,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "\"Have you seen my collection?\" She laughs. \"Why would you think I'd need this? Bring me a genuine relic, and we'll talk. Or at least, as genuine as they come; most of them are just expensive fakes.\"\n\n\n[[s:lose.power.1]]",
+  "old": "« Koleksiyonumu gördün mü? » İnançsız Şövalye gülüyor. « Buna ihtiyacım olduğunu nereden çıkardın? Bana hakiki bir kutsal emanet getir, o zaman konuşuruz. Ya da en azından ne kadar hakiki olabilirse; çoğu pahalı birer sahte, o kadar. »\n\n\n[[s:lose.power.1]]",
+  "new": "« Koleksiyonumu gördün mü? » İnançsız Şövalye gülüyor. « Buna ihtiyacım olduğunu nereden çıkardın? Bana hakiki bir kutsal emanet getir, o zaman konuşuruz. Ya da en azından bulunabilecek en hakikisini; çoğu pahalı birer sahte, o kadar. »\n\n\n[[s:lose.power.1]]",
+  "why": "« en azından ne kadar hakiki olabilirse » is an unfinished, ungrammatical calque of 'at least, as genuine as they come'; the player notices broken Turkish."
+ },
+ {
+  "idx": 1639,
+  "label": "polish",
+  "category": "phrase",
+  "en": "\"A heart will bleed as the soul will burn,\" she says, and you see before you… yes, it's a human heart, encased in gold. You feel pain in your chest and dare not look down. \"Take it, for it won't be freely given a second time.\" You can't focus on her face, no matter how hard you try. [[s:poi.apparition.face]]\n\n[[s:gain.heartofsaint]]",
+  "old": "« Ruh yanarken bir yürek kanayacak, » diyor kadın ve önünde bir şey görüyorsun… evet, altın içine alınmış bir insan yüreği bu. Göğsünde bir acı hissediyorsun ve aşağı bakmaya cesaret edemiyorsun. « Al onu, çünkü ikinci kez karşılıksız verilmeyecek. » Ne kadar uğraşırsan uğraş, bakışlarını kadının yüzünde toplayamıyorsun. [[s:poi.apparition.face]]\n\n[[s:gain.heartofsaint]]",
+  "new": "« Ruh yanarken bir yürek kanayacak, » diyor kadın ve önünde bir şey görüyorsun… evet, altın içine alınmış bir insan yüreği bu. Göğsünde bir acı hissediyorsun ve aşağı bakmaya cesaret edemiyorsun. « Al onu, çünkü ikinci kez karşılıksız verilmeyecek. » Ne kadar uğraşırsan uğraş, kadının yüzüne bir türlü odaklanamıyorsun. [[s:poi.apparition.face]]\n\n[[s:gain.heartofsaint]]",
+  "why": "« bakışlarını bir yerde toplamak » is not a natural collocation."
+ },
+ {
+  "idx": 1699,
+  "label": "polish",
+  "category": "word",
+  "en": "You search through the ruin, but the siege has hit it hard. You find it impossible to reach one section, now buried in rubble, from which you think this strange emanation originates. While searching a path, you only end up bruised.\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]",
+  "old": "Harabeyi baştan başa arıyorsun, ama kuşatma onu ağır vurmuş. Bu tuhaf yayılımın geldiğini düşündüğün bölüm artık molozların altında, oraya ulaşman imkânsız. Bir yol ararken elde ettiğin tek şey çürükler oluyor.\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]",
+  "new": "Harabeyi baştan başa arıyorsun, ama kuşatma onu ağır vurmuş. Bu tuhaf gücün yayıldığını düşündüğün bölüm artık molozların altında, oraya ulaşman imkânsız. Bir yol ararken elde ettiğin tek şey çürükler oluyor.\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]",
+  "why": "« yayılım » for *emanation* means spread or propagation and reads as a calque."
+ },
+ {
+  "idx": 1703,
+  "label": "polish",
+  "category": "word",
+  "en": "Still relatively new to you, your power eludes you… and so does the source of this strange emanation you're feeling. You waste time wandering around the ruins, straining both your body and mind.\n\n[[s:lose.power.1]]\n[[cs:gain.exp.cond]]",
+  "old": "Senin için hâlâ oldukça yeni olan gücün elinden kaçıyor… hissettiğin bu tuhaf yayılımın kaynağı da öyle. Harabelerde dolaşarak zaman harcıyor, bedenini de zihnini de yoruyorsun.\n\n[[s:lose.power.1]]\n[[cs:gain.exp.cond]]",
+  "new": "Senin için hâlâ oldukça yeni olan gücün elinden kaçıyor… hissettiğin bu yayılan tuhaf gücün kaynağı da öyle. Harabelerde dolaşarak zaman harcıyor, bedenini de zihnini de yoruyorsun.\n\n[[s:lose.power.1]]\n[[cs:gain.exp.cond]]",
+  "why": "Same calque as #1699 (« yayılım » for *emanation*)."
+ },
+ {
+  "idx": 1761,
+  "label": "polish",
+  "category": "word",
+  "en": "\"Go to the Battlefield and see for yourself!\" he says, a bit mistrustful. \"If you truly are the one you claim to be, you won't need my help!\"\n\n[[s:gain.intelligence.1]]",
+  "old": "« Savaş Alanı'na git de kendin gör! » diyor Keşiş, biraz güvensizce. « Gerçekten olduğunu söylediğin kişiysen benim yardımıma ihtiyacın olmaz! »\n\n[[s:gain.intelligence.1]]",
+  "new": "« Savaş Alanı'na git de kendin gör! » diyor Keşiş, biraz kuşkuyla. « Gerçekten olduğunu söylediğin kişiysen benim yardımıma ihtiyacın olmaz! »\n\n[[s:gain.intelligence.1]]",
+  "why": "« güvensizce » reads as unsure of himself; he is mistrustful of the player."
+ },
+ {
+  "idx": 1685,
+  "label": "polish",
+  "category": "phrase",
+  "en": "They fall silent as soon as they notice you listening in. You must have stumbled upon some delicate subject!\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]",
+  "old": "Kulak misafiri olduğunu fark eder etmez susuyorlar. Hassas bir konunun üstüne gelmiş olmalısın!\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]",
+  "new": "Kulak misafiri olduğunu fark eder etmez susuyorlar. Hassas bir konuya denk gelmiş olmalısın!\n\n[[s:lose.dexterity.1]]\n[[cs:gain.exp.cond]]",
+  "why": "« bir konunun üstüne gelmek » is not idiomatic for *stumble upon*."
+ },
+ {
+  "idx": 1701,
+  "label": "polish",
+  "category": "phrase",
+  "en": "\"Well, if that's your path, I seem like a good candidate. Bring me a relic, and you'll have my loyalty!\"",
+  "old": "« Yolun buysa, ben iyi bir adaya benziyorum. Bana bir kutsal emanet getir, sadakatim senin olsun! »",
+  "new": "« Yolun buysa, görünüşe göre ben iyi bir adayım. Bana bir kutsal emanet getir, sadakatim senin olsun! »",
+  "why": "« bir adaya benziyorum » can first be read as 'I look like an island' and is stiff."
+ },
+ {
+  "idx": 1714,
+  "label": "mistake",
+  "category": "word",
+  "en": "For a while, nothing happens. His companions shake their heads, ready to leave. Then, suddenly, he greedily consumes your gift, and then thanks you as the others stare in disbelief.\n\n[[s:lose.last-scanned]]",
+  "old": "Bir süre hiçbir şey olmuyor. Arkadaşları başlarını sallıyor, gitmeye hazırlar. Sonra adam birden armağanını iştahla mideye indiriyor, diğerleri gözlerine inanamayarak bakarken de sana teşekkür ediyor.\n\n[[s:lose.last-scanned]]",
+  "new": "Bir süre hiçbir şey olmuyor. Arkadaşları başlarını iki yana sallıyor, gitmeye hazırlar. Sonra adam birden armağanını iştahla mideye indiriyor, diğerleri gözlerine inanamayarak bakarken de sana teşekkür ediyor.\n\n[[s:lose.last-scanned]]",
+  "why": "« başlarını sallıyor » reads as nodding; here they shake their heads (giving up), so the player gets their reaction wrong."
+ },
+ {
+  "idx": 1725,
+  "label": "polish",
+  "category": "phrase",
+  "en": "A strange light is dancing before you. It's cold, but somehow welcoming. You beckon it to come closer, and, in some strange kinship with your power, it does. You feel a tinge of sadness for the many wandering spirits this war must have created as you cradle it in your hands.\n\n[[s:gain.willowisp]]",
+  "old": "Karşında tuhaf bir ışık dans ediyor. Soğuk, ama bir biçimde davetkâr. Onu yanına çağırıyorsun ve ışık, gücünle arasındaki tuhaf bir yakınlıktan ötürü geliyor. Onu ellerinin arasında tutarken, bu savaşın yaratmış olması gereken pek çok başıboş ruh için hafif bir hüzün duyuyorsun.\n\n[[s:gain.willowisp]]",
+  "new": "Karşında tuhaf bir ışık dans ediyor. Soğuk, ama bir biçimde davetkâr. Onu yanına çağırıyorsun ve ışık, gücünle arasındaki tuhaf bir yakınlıktan ötürü geliyor. Onu ellerinin arasında tutarken, bu savaşın kim bilir ne çok başıboş ruh yarattığını düşünüp hafif bir hüzne kapılıyorsun.\n\n[[s:gain.willowisp]]",
+  "why": "« yaratmış olması gereken » for *must have created* reads as 'ought to have created'; translated-sounding."
+ }
+]
