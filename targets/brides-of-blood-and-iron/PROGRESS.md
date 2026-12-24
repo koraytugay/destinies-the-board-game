@@ -16,5 +16,6 @@
 - [x] 5. Questions: 8 word questions put on the review page (their notes start with WORD QUESTION); not waiting for the answers. The choice then applies to every line with that word: 1057 followers, 785 Townsmen, 683 Village Elder(s), 1446 Deacon, 576 Likely Devil, 1576 Saracen, 1233 Wisp, 697 Ruined Fort / River Fort
 - [ ] 6. Answers applied (after the user has answered on the review page)
 - [x] round 3: back-translation, 14 mistakes (9 of them my own sweep of follow = izlemek), 0 polish; 2 more items on the review page (1896: Blood and iron follow you, also 1903, 1907, 1940, 1949)
+- [x] round 4: side-by-side, 2 mistakes, 0 polish
 - [ ] 7. Loop rounds, starting with back-translation
 - [ ] 8. Finish. **Before the first `apply`:** `in/` was built from the Mac App Store copy (file 7cf4ba10…), not the Steam file in `targets.json` (192d7f7d…). `apply` goes by idx and does not compare the English, so first check that every idx, key and English text is the same in the Steam file.
