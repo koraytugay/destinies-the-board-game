@@ -34,3 +34,6 @@
 #613: the quote ends with a comma, since `diyor X ağırbaşlı bir sesle.` (#795, #589, #1500, #886, #1912) always follows it.
 #1167: "the powers that be" taken as the higher powers you pray to = `yüce güçler`.
 #1395: "the symbol of faith" = `inancın simgesi`; the English doesn't say which item.
+#1515: "says one of them" taken as one of the armed newcomers, not a priest; left as `içlerinden biri`.
+#608: "in your hands They" has a missing full stop in the English; written as two sentences.
+#1516: "the righteous side" = `haklı taraf`, not `erdemli`.
