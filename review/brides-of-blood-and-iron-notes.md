@@ -21,3 +21,6 @@
 #1198: "her motivation" (the Faithless Knight) = why she collects stolen relics.
 #1201: "the disturbance" taken as unease, not a sound = `huzursuzluk`.
 #1217: "Demand to be let through" worded without naming who, since it may be the Old Knight or his guards.
+#1236: "Tell him" taken as the Inquisitor, who asks for the prisoner's crimes; named.
+#630, #1578: "her fate / her banner" in the Knights' finale = Joan's; named `Joan` in #630, `Onun` in #1578.
+#1489: "Yours is the destiny. Not blood. Not iron." kept literal: `Senin olan kaderdir. Kan değil. Demir değil.`
