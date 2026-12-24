@@ -1,0 +1,35 @@
+[
+ {
+  "idx": 1295,
+  "old": "Şifacı'nın Kulübesi, tarlaların içine girilmez ormanla buluştuğu yerde. Kapısı hep açık. Şifacı seni karşılarken kendi eşiğinde tökezleyip düşüyor. « Cadı'nın suçu! » diye açıklıyor. « Kıskançlığından beni lanetledi! »",
+  "proposals": [
+   {
+    "new": "Şifacı'nın Kulübesi, tarlaların geçit vermez ormanla buluştuğu yerde. Kapısı hep açık. Şifacı seni karşılarken kendi eşiğinde tökezleyip düşüyor. « Cadı'nın suçu! » diye açıklıyor. « Kıskançlığından beni lanetledi! »",
+    "why": "Virgül olmadan \"tarlaların içine girilmez\" (tarlalara girilmez) diye okunuyor; oyuncu cümleyi baştan okumak zorunda kalıyor."
+   }
+  ],
+  "doubt": "'tarlaların içine girilmez' reads at first as 'the fields must not be entered'; it is the forest that is impenetrable."
+ },
+ {
+  "idx": 1463,
+  "old": "« Burası senin alanın değil! » diye kükrüyor toprağın gümbürtüsüyle bir olan ses. « Ve bu kişi senin yargılayacağın biri değil! » Işık sönüyor. Kendine geliyorsun ve gelirken önünde, geyik boynuzlarıyla taçlanmış bir adamın silueti yükseliyor. Sana bir şans verildi!",
+  "proposals": [
+   {
+    "new": "« Burası senin alanın değil! » diye kükrüyor toprağın gümbürtüsüyle bir olan ses. « Ve bu kişi senin yargılayacağın biri değil! » Işık sönüyor. Sen kendine gelirken önünde, geyik boynuzlarıyla taçlanmış bir adamın silueti yükseliyor. Sana bir şans verildi!",
+    "why": "Broken Turkish: the idiom 'kendine gelmek' is split, so the bare 'gelirken' reads as 'while coming (somewhere)'."
+   }
+  ],
+  "doubt": "'Kendine geliyorsun ve gelirken' splits the idiom kendine gelmek, so 'gelirken' alone reads as 'while coming from somewhere'."
+ },
+ {
+  "idx": 2001,
+  "old": "Fareler geldiğinde, biri haşaratla ateşle savaşmaya kalkışınca bu yoksul bölge ağır darbe aldı.",
+  "proposals": [
+   {
+    "new": "Fareler geldiğinde, biri haşaratı ateşle yok etmeye kalkışınca bu yoksul bölge ağır darbe aldı.",
+    "why": "\"haşaratla ateşle\" üst üste iki -la eki yüzünden \"haşarat ve ateşle\" gibi okunuyor, bozuk bir Türkçe olarak fark ediliyor."
+   }
+  ],
+  "doubt": "'haşaratla ateşle savaşmaya' has two -la endings in a row and reads as 'fight vermin and fire'; fire is the weapon."
+ }
+]
