@@ -43,5 +43,23 @@
   "old": "Onlar yabancı topraklarda, daha önce bir kez yenilmiş istilacılar. Senin erdemli savaşçılarınla nasıl boy ölçüşebilirler? Yiğitçe çabalarken çok kan dökülüyor, ama sonunda bunu kazanamazlar. Düşmanlarına bir Azize önderlik ederken kazanamazlar.",
   "new": "Onlar yabancı topraklarda, daha önce bir kez yenilmiş istilacılar. Senin erdemli savaşçılarınla nasıl boy ölçüşebilirler? Yiğitçe çabalarken çok kan dökülüyor, ama sonunda bu savaşı kazanamazlar. Düşmanlarına bir Azize önderlik ederken kazanamazlar.",
   "why": "'bunu kazanamazlar' is built like English 'can't win this'."
+ },
+ {
+  "idx": 503,
+  "label": "mistake",
+  "category": "meaning",
+  "en": "The water is no obstacle to the dead. The chill surrounding them freezes the water solid where they step, and they walk across. You follow, surrounded by incredulous priests.",
+  "old": "Su, ölülere engel değil. Onları saran soğuk, bastıkları yerde suyu kaskatı donduruyor ve karşıya yürüyorlar. Sen de gözlerine inanamayan rahiplerin arasında onları izliyorsun.",
+  "new": "Su, ölülere engel değil. Onları saran soğuk, bastıkları yerde suyu kaskatı donduruyor ve karşıya yürüyorlar. Sen de gözlerine inanamayan rahiplerin arasında arkalarından gidiyorsun.",
+  "why": "'You follow' (across the water) turned into 'onları izliyorsun', which next to 'gözlerine inanamayan' reads as 'you watch them'; the player would think they stay on the shore."
+ },
+ {
+  "idx": 704,
+  "label": "polish",
+  "category": "phrase",
+  "en": "You notice the Inquisitor's men watching you from some distance. Seeing you struggling, they approach fast, screaming heresy and witchcraft.",
+  "old": "Engizisyoncu'nun adamlarının seni belli bir uzaklıktan izlediğini fark ediyorsun. Zorlandığını görünce, sapkınlıktan ve büyücülükten dem vurup bağırarak hızla yaklaşıyorlar.",
+  "new": "Engizisyoncu'nun adamlarının seni belli bir uzaklıktan izlediğini fark ediyorsun. Zorlandığını görünce, « Sapkınlık! Büyücülük! » diye bağırarak hızla yaklaşıyorlar.",
+  "why": "'dem vurmak' means to talk on about something, not to scream an accusation."
  }
 ]

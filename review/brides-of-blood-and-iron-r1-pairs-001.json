@@ -79,5 +79,41 @@
   "old": "Karşında tuhaf bir ışık dans ediyor. Soğuk, ama bir biçimde davetkâr. Onu yanına çağırıyorsun ve ışık, gücünle arasındaki tuhaf bir yakınlıktan ötürü geliyor. Onu ellerinin arasında tutarken, bu savaşın yaratmış olması gereken pek çok başıboş ruh için hafif bir hüzün duyuyorsun.\n\n[[s:gain.willowisp]]",
   "new": "Karşında tuhaf bir ışık dans ediyor. Soğuk, ama bir biçimde davetkâr. Onu yanına çağırıyorsun ve ışık, gücünle arasındaki tuhaf bir yakınlıktan ötürü geliyor. Onu ellerinin arasında tutarken, bu savaşın kim bilir ne çok başıboş ruh yarattığını düşünüp hafif bir hüzne kapılıyorsun.\n\n[[s:gain.willowisp]]",
   "why": "« yaratmış olması gereken » for *must have created* reads as 'ought to have created'; translated-sounding."
+ },
+ {
+  "idx": 1770,
+  "label": "mistake",
+  "category": "phrase",
+  "en": "Among the foreign invaders, still honest in their faith, you feel your own sins weighing heavy upon your soul. On a path such as yours, you have no choice but to regret them.\n\n[[s:gain.dice.1]]",
+  "old": "İnançlarında hâlâ samimi olan yabancı istilacıların arasında, kendi günahlarının ruhuna ağır bastığını hissediyorsun. Seninki gibi bir yolda, pişmanlık duymaktan başka çaren yok.\n\n[[s:gain.dice.1]]",
+  "new": "İnançlarında hâlâ samimi olan yabancı istilacıların arasında, kendi günahlarının ruhuna ağır geldiğini hissediyorsun. Seninki gibi bir yolda, pişmanlık duymaktan başka çaren yok.\n\n[[s:gain.dice.1]]",
+  "why": "« ağır basmak » means to outweigh or prevail, not to weigh heavily; broken Turkish."
+ },
+ {
+  "idx": 1775,
+  "label": "mistake",
+  "category": "grammar",
+  "en": "\"We're just common Soldiers. Your enemies, even. And yet, you come here and help a stranger in pain. We've heard rumors of this prophecy, and who else but you could it be about? We'll be there when you need us.\"\n\n[[s:progress.feedback.common]]",
+  "old": "« Biz sıradan Askerleriz, o kadar. Hatta senin düşmanlarınız. Yine de buraya gelip acı çeken bir yabancıya yardım ediyorsun. Şu kehanetle ilgili söylentileri duyduk; bu, senden başka kim olabilir ki? Bize ihtiyacın olduğunda orada olacağız. »\n\n[[s:progress.feedback.common]]",
+  "new": "« Biz sıradan Askerleriz, o kadar. Hatta sana düşmanız. Yine de buraya gelip acı çeken bir yabancıya yardım ediyorsun. Şu kehanetle ilgili söylentileri duyduk; bu, senden başka kim olabilir ki? Bize ihtiyacın olduğunda orada olacağız. »\n\n[[s:progress.feedback.common]]",
+  "why": "« senin düşmanlarınız » reads as an agreement error (sen with -nız), as if 'your enemies' with no verb."
+ },
+ {
+  "idx": 1813,
+  "label": "polish",
+  "category": "phrase",
+  "en": "\"No.\" He shakes his head in disappointment. \"Maybe my hope was false. Maybe his soul is forsaken.\"\n\n[[s:lose.intelligence.1]]\n[[cs:gain.exp.cond]]",
+  "old": "« Hayır. » Ordu Rahibi hayal kırıklığıyla başını iki yana sallıyor. « Belki de umudum boştu. Belki de onun ruhu terk edilmiş. »\n\n[[s:lose.intelligence.1]]\n[[cs:gain.exp.cond]]",
+  "new": "« Hayır. » Ordu Rahibi hayal kırıklığıyla başını iki yana sallıyor. « Belki de umudum boştu. Belki de Tanrı onun ruhundan vazgeçmiştir. »\n\n[[s:lose.intelligence.1]]\n[[cs:gain.exp.cond]]",
+  "why": "« ruhu terk edilmiş » reads translated; *forsaken* means given up by God."
+ },
+ {
+  "idx": 1836,
+  "label": "mistake",
+  "category": "word",
+  "en": "For a while, nothing happens. His companions shake their heads, ready to leave. Then, suddenly, he greedily consumes your gift and then thanks you, as they stare in disbelief.\n\n[[s:lose.last-scanned]]",
+  "old": "Bir süre hiçbir şey olmuyor. Arkadaşları başlarını sallıyor, gitmeye hazırlar. Sonra adam birden armağanını iştahla mideye indiriyor, diğerleri gözlerine inanamayarak bakarken de sana teşekkür ediyor.\n\n[[s:lose.last-scanned]]",
+  "new": "Bir süre hiçbir şey olmuyor. Arkadaşları başlarını iki yana sallıyor, gitmeye hazırlar. Sonra adam birden armağanını iştahla mideye indiriyor, diğerleri gözlerine inanamayarak bakarken de sana teşekkür ediyor.\n\n[[s:lose.last-scanned]]",
+  "why": "« başlarını sallıyor » reads as nodding; here they shake their heads (giving up). Same as #1714."
  }
 ]
