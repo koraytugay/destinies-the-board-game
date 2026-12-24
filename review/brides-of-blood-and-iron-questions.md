@@ -64,7 +64,7 @@ English: *"The Quartermaster is overwhelmed with work."*
 - A: `Levazımcı`: `Levazımcı işten başını kaldıramıyor.` (pick)
 - B: `Erzak Sorumlusu`: `Erzak Sorumlusu işten başını kaldıramıyor.`
 - C: `Levazım Subayı`: `Levazım Subayı işten başını kaldıramıyor.`
-Answer:
+Answer: A (user): Levazımcı
 
 ## 10. The Hermit (10 lines)
 A priest living alone by the Sacred Spring. `Keşiş` is the Monk.
