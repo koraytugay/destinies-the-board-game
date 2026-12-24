@@ -40,3 +40,6 @@
 #573, #763, #14: the order to the Cathedral = `yıkılmasını buyuruyor`; the frightened variant (*turn to rubble*) = `moloz yığınına dönmesini buyuruyor`.
 #73: "as she predicted" taken as the apparition, not Joan = `O kadının önceden bildirdiği gibi`.
 #1463: *armed vigilantes* = `adaleti kendi eline almış silahlı bir güruh`.
+#293: the unnamed "he" (Bishop, Deacon, Inquisitor or an unknown priest) left without a name, since `Bu, X.` comes before it.
+#1313: "So does the Trader" taken as joining the words or the symbol that burn (#860, #289) = `Tüccar da yanıyor`.
+#1584: "slip past them" worded as `aradan sıyrılıp`, past both the knights and the beast.
