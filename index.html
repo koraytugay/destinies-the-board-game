@@ -5,33 +5,119 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Destinies: cards per scenario</title>
 <style>
-:root { color-scheme: light dark; --bg: #f4f1ea; --panel: #fffdf8; --ink: #26221b; --line: #d8d0c0; }
-@media (prefers-color-scheme: dark) { :root { --bg: #171512; --panel: #211e19; --ink: #ece5d8; --line: #3b362d; } }
-body { margin: 0 auto; max-width: 760px; padding: 24px 16px 48px; background: var(--bg); color: var(--ink); font: 17px/1.5 system-ui, sans-serif; }
-h1, h2 { font-family: Georgia, serif; line-height: 1.2; }
-h1 { margin: 0; font-size: 1.9rem; }
-h2 { margin: 28px 0 12px; font-size: 1.5rem; }
-h3 { margin: 20px 0 8px; font-size: 1rem; }
-ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
-li { min-width: 32px; padding: 6px 8px; text-align: center; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; font-size: 1.2rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+:root { color-scheme: light dark; --bg: #e9e2d3; --panel: #fbf7ee; --ink: #2a231a; --dim: #74684f; --line: #cfc3a9; --red: #7d2a1c; --on: #fff6e8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #14110d; --panel: #211c16; --ink: #eee5d3; --dim: #a99b80; --line: #42392c; --red: #8f3523; --on: #fff1df; } }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.4 system-ui, sans-serif; }
+header { background: var(--red); color: var(--on); padding: 32px 16px 28px; text-align: center; }
+h1, h2 { font-family: "Palatino Linotype", Palatino, Georgia, serif; font-weight: 700; line-height: 1.15; }
+h1 { margin: 0 0 18px; font-size: 2.6rem; letter-spacing: .04em; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+nav a { padding: 9px 14px; border: 1px solid currentColor; border-radius: 6px; color: inherit; text-decoration: none; }
+nav a:hover, nav a:focus-visible { background: var(--on); color: var(--red); }
+main { max-width: 820px; margin: 0 auto; padding: 24px 16px 48px; }
+section { margin-bottom: 24px; padding: 22px 24px 26px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; scroll-margin-top: 16px; }
+h2 { margin: 0; font-size: 1.75rem; }
+h3 { margin: 20px 0 8px; font-size: .95rem; color: var(--dim); }
+ul { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; padding: 0; list-style: none; }
+li { min-width: 26px; padding: 6px 7px; text-align: center; border: 1px solid var(--line); border-radius: 6px; font-size: 1.15rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+b { font-size: .85rem; color: var(--dim); }
 .grid { display: grid; grid-template-columns: repeat(15, 1fr); }
 .grid li { min-width: 0; padding: 6px 0; }
-@media (max-width: 700px) { .grid { grid-template-columns: repeat(10, 1fr); gap: 5px; } .grid li { font-size: 1.05rem; } }
+.tiles li { background: var(--red); border-color: var(--red); color: var(--on); }
+.stacks { display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; margin-top: 22px; border-top: 1px solid var(--line); }
+.maybe { border-style: dashed; border-color: var(--dim); }
+p { margin: 8px 0 0; font-size: .9rem; color: var(--dim); }
+@media (max-width: 700px) {
+  h1 { font-size: 2.1rem; }
+  main { padding: 12px 8px 32px; }
+  section { padding: 18px 12px 20px; margin-bottom: 12px; }
+  .grid { grid-template-columns: repeat(10, 1fr); gap: 5px; }
+  .grid li { font-size: 1.05rem; }
+  .stacks { grid-template-columns: 1fr; }
+}
 </style>
 </head>
 <body>
-<h1>Destinies: cards per scenario</h1>
-
+<header>
+<h1>Destinies</h1>
+<nav><a href="#nature-of-the-beast">Nature of the Beast</a>
+<a href="#all-shall-burn">All Shall Burn</a>
+<a href="#feast-of-famine">Feast of Famine</a>
+<a href="#such-is-her-conquest">Such is Her Conquest</a>
+<a href="#brides-of-blood-and-iron">The Brides of Blood and Iron</a></nav>
+</header>
+<main>
+<section id="nature-of-the-beast">
 <h2>Nature of the Beast</h2>
 <h3>Location tiles</h3>
-<ul class="grid"><li>02<li>04<li>10<li>11<li>16<li>23<li>24<li>25<li>34<li>42<li>52<li>54</ul>
+<ul class="grid tiles"><li>02<li>04<li>10<li>11<li>16<li>23<li>24<li>25<li>34<li>42<li>52<li>54</ul>
 <h3>Items</h3>
 <ul class="grid"><li>01<li>02<li>04<li>05<li>06<li>07<li>09<li>10<li>11<li>12<li>14<li>15<li>16<li>17<li>25<li>26<li>27<li>29<li>30<li>32<li>33<li>34<li>35<li>36<li>37<li>38<li>39<li>40<li>41<li>42<li>43<li>44<li>57<li>59<li>61<li>66<li>68<li>72</ul>
-<h3>Stack 1</h3>
-<ul><li>04<li>15<li>16 ×2<li>17<li>72</ul>
-<h3>Stack 2</h3>
-<ul><li>05 ×2<li>10 ×2<li>14 ×2<li>16<li>27</ul>
-<h3>Stack 3</h3>
-<ul><li>01<li>12 ×2<li>15<li>34</ul>
+<div class="stacks">
+<div><h3>Stack 1</h3><ul><li>04<li>15<li>16 <b>×2</b><li>17<li>72</ul></div>
+<div><h3>Stack 2</h3><ul><li>05 <b>×2</b><li>10 <b>×2</b><li>14 <b>×2</b><li>16<li>27</ul></div>
+<div><h3>Stack 3</h3><ul><li>01<li>12 <b>×2</b><li>15<li>34</ul></div>
+</div>
+</section>
+
+<section id="all-shall-burn">
+<h2>All Shall Burn</h2>
+<h3>Location tiles</h3>
+<ul class="grid tiles"><li>05<li>13<li>15<li>29<li>30<li>31<li>41<li>53<li>58<li>60<li>64</ul>
+<h3>Items</h3>
+<ul class="grid"><li>02<li>03<li>07<li>08<li>12<li>13<li>14<li>15<li>20<li>21<li>22<li>25<li>27<li>28<li>29<li>30<li>31<li>33<li>34<li>35<li>36<li>37<li>39<li>40<li>41<li>42<li>45<li>46<li>48<li>49<li>50<li>51<li>53<li>55<li>64<li>65<li>66<li>69<li>70<li>71<li>73<li>74<li>75<li>76</ul>
+<div class="stacks">
+<div><h3>Stack 1</h3><ul><li>12<li>13<li>21 <b>×2</b><li>55</ul></div>
+<div><h3>Stack 2</h3><ul><li>03<li>08<li>14<li>20<li>30<li>34</ul></div>
+<div><h3>Stack 3</h3><ul><li>13<li>20<li>31<li>50</ul></div>
+</div>
+</section>
+
+<section id="feast-of-famine">
+<h2>Feast of Famine</h2>
+<h3>Location tiles</h3>
+<ul class="grid tiles"><li>01<li>14<li>17<li>19<li>27<li>28<li>37<li>39<li>40<li>43<li>47<li>62<li>65</ul>
+<h3>Items</h3>
+<ul class="grid"><li>02<li>05<li>06<li>07<li>08<li>09<li>10<li>11<li>12<li>13<li>14<li>15<li>16<li>17<li>18<li>26<li>30<li>37<li>45<li>46<li>47<li>48<li>50<li>51<li>52<li>53<li>54<li>55<li>63</ul>
+<div class="stacks">
+<div><h3>Stack 1</h3><ul><li>05<li>10<li>14 <b>×2</b></ul></div>
+<div><h3>Stack 2</h3><ul><li>05<li>15<li>17</ul></div>
+<div><h3>Stack 3</h3><ul><li>11<li>12<li>13<li>15</ul></div>
+<div><h3>Stack 4</h3><ul><li>08 <b>×2</b><li>15<li>17<li class="maybe">16<li class="maybe">47</ul><p>Dashed: only if the app lists it</p></div>
+</div>
+</section>
+
+<section id="such-is-her-conquest">
+<h2>Such is Her Conquest</h2>
+<h3>Location tiles</h3>
+<ul class="grid tiles"><li>03<li>06<li>08<li>09<li>21<li>32<li>33<li>38<li>45<li>49<li>50<li>55<li>63<li>66</ul>
+<h3>Items</h3>
+<ul class="grid"><li>07<li>08<li>09<li>10<li>11<li>12<li>13<li>14<li>15<li>17<li>19<li>20<li>21<li>23<li>25<li>30<li>32<li>33<li>34<li>38<li>42<li>44<li>46<li>47<li>55<li>56<li>57<li>58<li>59<li>60<li>61<li>62<li>63<li>64</ul>
+<div class="stacks">
+<div><h3>Stack 1</h3><ul><li>09<li>11<li>12<li>13</ul></div>
+<div><h3>Stack 2</h3><ul><li>17<li>21<li>23<li>56</ul></div>
+<div><h3>Stack 3</h3><ul><li>14 <b>×2</b><li>20 <b>×2</b><li>55</ul></div>
+<div><h3>Stack 4</h3><ul><li>08<li>17<li>34<li>63</ul></div>
+<div><h3>Stack 5</h3><ul><li>07 <b>×2</b><li>11<li>17<li>47</ul></div>
+</div>
+</section>
+
+<section id="brides-of-blood-and-iron">
+<h2>The Brides of Blood and Iron</h2>
+<h3>Location tiles</h3>
+<ul class="grid tiles"><li>07<li>12<li>20<li>22<li>46<li>51<li>56<li>59<li>61<li>67</ul>
+<h3>Items</h3>
+<ul class="grid"><li>01<li>03<li>07<li>08<li>09<li>11<li>12<li>13<li>14<li>15<li>20<li>22<li>24<li>25<li>26<li>28<li>30<li>33<li>34<li>41<li>42<li>46<li>49<li>51<li>52<li>54<li>55<li>57<li>58<li>59<li>60<li>61<li>62<li>64<li>65<li>66<li>67<li>68<li>69<li>70<li>71<li>72</ul>
+<div class="stacks">
+<div><h3>Stack 1</h3><ul><li>08 <b>×2</b><li>13<li>22<li>30<li>33</ul></div>
+<div><h3>Stack 2</h3><ul><li>01<li>12<li>20<li>22<li>34<li>68</ul></div>
+<div><h3>Stack 3</h3><ul><li>03<li>12<li>13<li>14<li>20<li>55</ul></div>
+<div><h3>Stack 4</h3><ul><li>01<li>07 <b>×2</b><li>11 <b>×2</b><li>13<li>20</ul></div>
+<div><h3>Stack 5</h3><ul><li>07<li>11<li>12<li>15</ul></div>
+<div><h3>Stack 6</h3><ul><li>57<li>58<li>59<li>60<li>61<li>62</ul></div>
+</div>
+</section>
+</main>
 </body>
 </html>
