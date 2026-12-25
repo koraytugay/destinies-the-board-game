@@ -74,7 +74,8 @@ Change a term by searching the **English**, never the Turkish (a Turkish search 
 - **Revert:** re-download the scenario in the game. No copy of the originals is kept.
 
 ## Game facts
-- **Only tool.py touches game files** (protobuf without a schema; an ad-hoc encoder once broke the conditional entries). Entries are addressed by idx, because keys are not unique. Only downloaded data files are edited, never the app. The game gets no updates: don't warn about them.
+- **Only tool.py touches game files** (protobuf without a schema; an ad-hoc encoder once broke the conditional entries). Entries are addressed by idx, because keys are not unique. Only downloaded data files are edited, never the app.
+- **A game update can replace a data file** (new hash, entries reordered; it happened to the menu). Sign: the game shows French while `apply --dry-run` says "same as game file", because the old file stays on disk unused. Find the new file in `cas/cache/data` (newest; its hash is in `versions/current/*.datamanifest`) and match its entries to `in/` by key + English. Renumber idx in `in/`, `out/` and `review/<target>-*`, put the new hash in `targets.json`, then `lint`, `apply`, commit. Texts whose English changed or is new need translating. Don't warn about updates beforehand.
 - **French-only screens** (errata popups for the French cards; their English is a label like "FRENCH ERRATA TEXT FOR…") must not appear: the translator writes `[[empty]]` and `apply` switches off the "language is French" condition. Watch for them in every scenario.
 - Headings and buttons use a small-caps font that drops the dot of `i`; `apply` fixes the keys in `SMALLCAPS`. If the user shows another heading without dots, add its key.
 - Text baked into the app's layout can't be translated.
