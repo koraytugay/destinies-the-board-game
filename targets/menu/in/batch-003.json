@@ -1,56 +1,56 @@
 [
  {
-  "idx": 161,
+  "idx": 85,
   "key": "Label.EnterCommunityScenarioCodeDescription",
   "en": "Enter private scenario Sharing Key."
  },
  {
-  "idx": 162,
+  "idx": 86,
   "key": "StartTurn.Label.YourTurn",
   "en": "It's your turn,"
  },
  {
-  "idx": 163,
+  "idx": 87,
   "key": "Scenario.Error.OnlineAvailability",
   "en": "Network error. Failed getting scenario download manifest."
  },
  {
-  "idx": 164,
+  "idx": 88,
   "key": "Camera.Permission.OpenSettings.Rationale",
   "en": "It looks like you denied the app permission to access your camera. Therefore, the game cannot work properly, and you can't play! \n \nTo fix it, please go to your device settings, find the \"Destinies\" app, and change its permission. Or reinstall the app to be prompted with the permission message again."
  },
  {
-  "idx": 165,
+  "idx": 89,
   "key": "EndScenario.Label.YouWin",
   "en": "You Win"
  },
  {
-  "idx": 166,
+  "idx": 90,
   "key": "Box.SoS.Scenario.TheSiegeOfMahdia.Description",
   "en": "The vast crusader army and fleet lays siege to the pirate fortress of Mahdia, which stands on an inaccessible sea peninsula. Will your actions lead the city to fall, or does your Destiny lead elsewhere?"
  },
  {
-  "idx": 167,
+  "idx": 91,
   "key": "SelectGameMode.Button.Challenge",
   "en": "Challenger\n[small]Solo[/small]"
  },
  {
-  "idx": 168,
+  "idx": 92,
   "key": "Profiles.Button.CreateNewProfile",
   "en": "New profile"
  },
  {
-  "idx": 169,
+  "idx": 93,
   "key": "StartTurn.Label.RefreshDie",
   "en": "Refresh an effort die [[i:effort_die]]"
  },
  {
-  "idx": 170,
+  "idx": 94,
   "key": "CharacterSelection.Challenge.Error.CharacterCount",
   "en": "Select your character."
  },
  {
-  "idx": 171,
+  "idx": 95,
   "key": "Summon.Teammate.RetrieveActionMarker",
   "en": "Retrieve your Action Marker."
  }

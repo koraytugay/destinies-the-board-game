@@ -1,401 +1,401 @@
 [
  {
-  "idx": 80,
+  "idx": 4,
   "key": "Settings.Label.ScreenResolution",
   "en": "Resolution"
  },
  {
-  "idx": 81,
+  "idx": 5,
   "key": "CharacterSetup.Label.TeamName.Orange",
   "en": "Orange"
  },
  {
-  "idx": 82,
+  "idx": 6,
   "key": "Box.SoS.Description",
   "en": "The year is 1390, and the Barbary Crusade is about to start. Join it and sail across the Mediterranean Sea together with the crusader forces. The unknown Saracens' coast awaits you, and who knows how much further this adventure will take you?"
  },
  {
-  "idx": 83,
+  "idx": 7,
   "key": "Box.SoS.Scenario.TheCityOfSecrets.Title",
   "en": "The City of Secrets"
  },
  {
-  "idx": 84,
+  "idx": 8,
   "key": "Box.WW.Scenario.ToCatchTheFlame.Title",
   "en": "To Catch the Flame"
  },
  {
-  "idx": 85,
+  "idx": 9,
   "key": "Button.Yes",
   "en": "Yes"
  },
  {
-  "idx": 86,
+  "idx": 10,
   "key": "Box.WW.Description",
   "en": "The land of ancient magic, and ancient pacts, where forest creatures watch your every step, waiting for you to stray from the path. Venture into the darkness beneath the trees and discover what lurks in Witchwood’s heart."
  },
  {
-  "idx": 87,
+  "idx": 11,
   "key": "Button.Cancel",
   "en": "Cancel"
  },
  {
-  "idx": 88,
+  "idx": 12,
   "key": "Camera.Permission.Rationale",
   "en": "You denied permission to access your camera. The app requires camera access to scan the QR codes. If you don't allow the app to access your camera, then you won't be able to play! \n \nPlease make sure to allow the app access to your camera."
  },
  {
-  "idx": 89,
+  "idx": 13,
   "key": "Box.SoS.Scenario.TheCityOfSecrets.Description",
   "en": "You're trapped within the besieged city of Mahdia. The defenders are exhausted, and the fortress might fall at any moment, to be left at the mercy of the crusader army! Will you uncover the city's numerous secrets and fulfill your Destiny before it is too late?"
  },
  {
-  "idx": 90,
+  "idx": 14,
   "key": "CharacterSetup.Label.TeamName.Cyan",
   "en": "Cyan"
  },
  {
-  "idx": 91,
+  "idx": 15,
   "key": "Box.MaF.Title",
   "en": "Myth and Folklore"
  },
  {
-  "idx": 92,
+  "idx": 16,
   "key": "Profiles.DefaultName",
   "en": "Default"
  },
  {
-  "idx": 93,
+  "idx": 17,
   "key": "EndScenario.Button.EndScenario",
   "en": "End Scenario"
  },
  {
-  "idx": 94,
+  "idx": 18,
   "key": "Box.WW.Scenario.ToCatchTheFlame.Description",
   "en": "The celebrations are over. The Firebird has returned. Following its trail, strangers arrive, lured by its power."
  },
  {
-  "idx": 95,
+  "idx": 19,
   "key": "MapSetup.Label.PlaceMapTile.FaceUp",
   "en": "Place tile [[mt:{0}]] face up as indicated."
  },
  {
-  "idx": 96,
+  "idx": 20,
   "key": "FilterGameMode.Any",
   "en": "All"
  },
  {
-  "idx": 97,
+  "idx": 21,
   "key": "CommunityScenarioErrorCode.CodeTooShort",
   "en": "Code is too short"
  },
  {
-  "idx": 98,
+  "idx": 22,
   "key": "Cellular.Download.Warning",
   "en": "You are about to download {0}MB of data over your mobile network. Are you sure?"
  },
  {
-  "idx": 99,
+  "idx": 23,
   "key": "Box.CS.Description",
   "en": "You are now accessing a scenario designed by a community contributor. Making the Destinies Community Editor tools publicly available allows for us to expand content for all users, but, because community standards vary and individuals sometimes may not comply with our policies and guidelines, in the process of using community created content, there is a risk of being exposed to content that you find objectionable. In accessing these materials, users accept that risk, however, users are encouraged to bring any material they deem offensive or objectionable to the attention of content moderators by using the ‘Report an Issue’ feature, available at all times during the scenario by clicking the flag icon in the top right corner of the screen."
  },
  {
-  "idx": 100,
+  "idx": 24,
   "key": "Settings.Label.EnableCommunityScenarios",
   "en": "Enable Community Scenarios"
  },
  {
-  "idx": 101,
+  "idx": 25,
   "key": "CharacterSetup.Button.OK.Prompt",
   "en": "Did every player take starting items and set their skills?"
  },
  {
-  "idx": 102,
+  "idx": 26,
   "key": "AppLoading.Button.NewVersionAvailable",
   "en": "New version available"
  },
  {
-  "idx": 103,
+  "idx": 27,
   "key": "Label.Module.Adversity",
   "en": "Adversity"
  },
  {
-  "idx": 104,
+  "idx": 28,
   "key": "Label.ShowOnlyCurrentLanguageScenarios",
   "en": "Show only scenarios for current language"
  },
  {
-  "idx": 105,
+  "idx": 29,
   "key": "Label.FilterByComponent",
   "en": "Filter by components:"
  },
  {
-  "idx": 106,
+  "idx": 30,
   "key": "Label.RequiredComponent",
   "en": "Required components:"
  },
  {
-  "idx": 107,
+  "idx": 31,
   "key": "Box.CoreBox.Scenario.NatureOfTheBeast.Description",
   "en": "In the dead of winter, a monster preys on the town. Among whispers of curses and dark magic, there are a few who will not cower and hide, but go into the night to face the Beast. What fate awaits them?"
  },
  {
-  "idx": 108,
+  "idx": 32,
   "key": "CharacterSelection.Explore.Error.CharacterCount",
   "en": "Select your character."
  },
  {
-  "idx": 109,
+  "idx": 33,
   "key": "SkillTest.Label.EnterSuccesses",
   "en": "Enter number of successes:"
  },
  {
-  "idx": 110,
+  "idx": 34,
   "key": "Label.AppRequiresBoardGameAtGExpansion",
   "en": "You need both Witchwood and All That Glitters expansions."
  },
  {
-  "idx": 111,
+  "idx": 35,
   "key": "AppLoading.Label.CheckingForUpdate",
   "en": "Checking for update…"
  },
  {
-  "idx": 112,
+  "idx": 36,
   "key": "CharacterSelection.2v2.Error.CharacterCount",
   "en": "Select two teams."
  },
  {
-  "idx": 113,
+  "idx": 37,
   "key": "CommunityScenarioErrorCode.CodeNotFound",
   "en": "Invalid code"
  },
  {
-  "idx": 114,
+  "idx": 38,
   "key": "TopMenu.Button.Home.Prompt",
   "en": "Exit to Main Menu?"
  },
  {
-  "idx": 115,
+  "idx": 39,
   "key": "Box.MaF.Scenario.TheEnemyWithin.Title",
   "en": "The Enemy Within"
  },
  {
-  "idx": 116,
+  "idx": 40,
   "key": "Button.Create",
   "en": "Create"
  },
  {
-  "idx": 117,
+  "idx": 41,
   "key": "ConfirmSuccesses.Prompt",
   "en": "Successes entered: {0}.\nIs this correct?"
  },
  {
-  "idx": 118,
+  "idx": 42,
   "key": "MapSetup.Label.FlipMapTile.FaceUp",
   "en": "Flip tile [[mt:{0}]] face up as indicated."
  },
  {
-  "idx": 119,
+  "idx": 43,
   "key": "Profiles.Prompt.Delete",
   "en": "Delete profile \"{0}\"?"
  },
  {
-  "idx": 120,
+  "idx": 44,
   "key": "Profiles.Label.SelectProfile",
   "en": "Select a profile"
  },
  {
-  "idx": 121,
+  "idx": 45,
   "key": "Button.Open.CreatorsDashboard",
   "en": "Creator's Dashboard"
  },
  {
-  "idx": 122,
+  "idx": 46,
   "key": "Box.SoS.Title",
   "en": "Sea of Sand"
  },
  {
-  "idx": 123,
+  "idx": 47,
   "key": "SelectGameMode.Button.ResumeLastGame",
   "en": "Resume last game"
  },
  {
-  "idx": 124,
+  "idx": 48,
   "key": "Label.RateThisScenario",
   "en": "Rate this scenario!"
  },
  {
-  "idx": 125,
+  "idx": 49,
   "key": "Box.MaF.Scenario.TheLostCathedral.Descriptionitle",
   "en": "The ancient conflict around the legendary Lost Cathedral was rekindled with your arrival in this God-forsaken part of Brittany. Which side will you take in this mythical struggle? Or perhaps you will shape your own Destiny?"
  },
  {
-  "idx": 126,
+  "idx": 50,
   "key": "EndTurn.Prompt",
   "en": "End turn?"
  },
  {
-  "idx": 127,
+  "idx": 51,
   "key": "Credits.Text.Localization",
   "en": "[header]ENGLISH VERSION[/header]\n\n[header]Editing[/header]\nRuss Williams\nBree Goldman\n\n[header]Voice-overs[/header]\nTim Wells"
  },
  {
-  "idx": 128,
+  "idx": 52,
   "key": "Url.Buy.SoS",
   "en": "https://links.luckyduckgames.com/dl/destinies-app-get-the-board-game-sos"
  },
  {
-  "idx": 129,
+  "idx": 53,
   "key": "Button.Buy.Destinies",
   "en": "Get the Board Game"
  },
  {
-  "idx": 130,
+  "idx": 54,
   "key": "Button.Scenario.Download",
   "en": "Download"
  },
  {
-  "idx": 131,
+  "idx": 55,
   "key": "Box.WW.Scenario.HutThatWalks.Title",
   "en": "Hut-That-Walks"
  },
  {
-  "idx": 132,
+  "idx": 56,
   "key": "Button.Buy.Expansion",
   "en": "Get the expansion"
  },
  {
-  "idx": 133,
+  "idx": 57,
   "key": "SkillTest.Button.Confirm",
   "en": "Confirm"
  },
  {
-  "idx": 134,
+  "idx": 58,
   "key": "SelectGameMode.Button.Explore",
   "en": "Explorer\n[small]Solo[/small]"
  },
  {
-  "idx": 135,
+  "idx": 59,
   "key": "GameBoxNotTranslatedForCurrentLanguage.Message",
   "en": "This expansion is not available in the selected language. Scenarios will be loaded in English instead."
  },
  {
-  "idx": 136,
+  "idx": 60,
   "key": "MapSetup.Label.ReplacePoI",
   "en": "Replace [[i:poi]] {0} as indicated."
  },
  {
-  "idx": 137,
+  "idx": 61,
   "key": "SelectGameMode.ResumeLastGame.Error",
   "en": "Failed to resume the last game."
  },
  {
-  "idx": 138,
+  "idx": 62,
   "key": "Button.OK",
   "en": "OK"
  },
  {
-  "idx": 139,
+  "idx": 63,
   "key": "Box.MaF.Description",
   "en": "France is an ancient land and its myths and folklore have far older origins than the Christian kingdom of the Franks. Take part in adventures of the chosen few, whose Destinies have been woven with the Destinies of the primal powers ruling these domains since the dawn of creation."
  },
  {
-  "idx": 140,
+  "idx": 64,
   "key": "AppLoading.Label.DownloadingProgress",
   "en": "Downloading: {0}{1}. Remaining @ {2}{3}/s"
  },
  {
-  "idx": 141,
+  "idx": 65,
   "key": "MapSetup.Label.RemoveMapTile",
   "en": "Remove tile [[mt:{0}]]."
  },
  {
-  "idx": 142,
+  "idx": 66,
   "key": "MapSetup.Button.HideMiniature",
   "en": "Hide the miniature"
  },
  {
-  "idx": 143,
+  "idx": 67,
   "key": "Box.WW.Scenario.HutThatWalks.Description",
   "en": "Baba Yaga has returned. The old pacts are no more. But perhaps, she can still be stopped."
  },
  {
-  "idx": 144,
+  "idx": 68,
   "key": "Box.MaF.Scenario.ThePassionOfThorns.Title",
   "en": "The Passion of Thorns"
  },
  {
-  "idx": 145,
+  "idx": 69,
   "key": "Box.CoreBox.Scenario.TheBridesOfBloodAndIron.Description",
   "en": "Prophecies of the world's end ring as the flames of war scorch the land. Armies clash on the bloodied fields and amidst the bloodshed, a chosen few are blessed with miraculous powers. What role do they have to play?"
  },
  {
-  "idx": 146,
+  "idx": 70,
   "key": "Box.AtG.Scenario.AtG.Description",
   "en": "They say something lurks in the mine, carrying a ghostly lantern. Some say it’s the Treasurer, a protector spirit of the mines, but many fear something more sinister has taken its guise to prey on human greed."
  },
  {
-  "idx": 147,
+  "idx": 71,
   "key": "Label.SelectReportReason",
   "en": "Select Report Reason"
  },
  {
-  "idx": 148,
+  "idx": 72,
   "key": "Url.Buy.MaF",
   "en": "https://links.luckyduckgames.com/dl/destinies-app-get-the-board-game-maf"
  },
  {
-  "idx": 149,
+  "idx": 73,
   "key": "Label.AppRequiresBoardGame",
   "en": "You need the board game to use this app."
  },
  {
-  "idx": 150,
+  "idx": 74,
   "key": "Box.WW.Title",
   "en": "Witchwood"
  },
  {
-  "idx": 151,
+  "idx": 75,
   "key": "SaveGame.Popup",
   "en": "Game saved."
  },
  {
-  "idx": 152,
+  "idx": 76,
   "key": "Url.CreatorsDashboard",
   "en": "https://csd.luckyduckgames.com"
  },
  {
-  "idx": 153,
+  "idx": 77,
   "key": "Box.CoreBox.Scenario.NatureOfTheBeast.Title",
   "en": "Nature of the Beast"
  },
  {
-  "idx": 154,
+  "idx": 78,
   "key": "Settings.Label.ConfirmEverySkillTest",
   "en": "Skill test confirmation"
  },
  {
-  "idx": 156,
+  "idx": 80,
   "key": "Button.DestinyCardsPDF",
   "en": "Destiny Cards' PDF"
  },
  {
-  "idx": 157,
+  "idx": 81,
   "key": "Camera.Scanning.TouchAndHoldToScan",
   "en": "Touch & hold to scan"
  },
  {
-  "idx": 158,
+  "idx": 82,
   "key": "Label.Module.CharacterTraits",
   "en": "Character Traits"
  },
  {
-  "idx": 159,
+  "idx": 83,
   "key": "Placeholder.CommunityScenarioCode",
   "en": "Enter Key"
  },
  {
-  "idx": 160,
+  "idx": 84,
   "key": "Button.No",
   "en": "No"
  }

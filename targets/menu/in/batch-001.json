@@ -1,401 +1,401 @@
 [
  {
-  "idx": 0,
+  "idx": 96,
   "key": "Box.CoreBox.Scenario.AllShallBurn.Description",
   "en": "Death walks the earth. The hungry void consumes what little light remains. As was foretold, the End of Days has come. Surely, the world is beyond saving. And yet, a few, marked by fate, persevere. The ancient powers are watching; can they still be swayed in their judgement?"
  },
  {
-  "idx": 1,
+  "idx": 97,
   "key": "AskAboutSharingEnjoyment.Prompt",
   "en": "Did you enjoy playing Destinies?"
  },
  {
-  "idx": 2,
+  "idx": 98,
   "key": "Url.Buy.AtG",
   "en": "https://quack.at/destinies-app-get-the-board-game-atg"
  },
  {
-  "idx": 3,
+  "idx": 99,
   "key": "Settings.Label.Sounds",
   "en": "Sound & Music"
  },
  {
-  "idx": 4,
+  "idx": 100,
   "key": "CharacterSetup.TopMenu.Button.Back.Prompt",
   "en": "Return to character selection?"
  },
  {
-  "idx": 5,
+  "idx": 101,
   "key": "Profiles.Error.EmptyName",
   "en": "Profile needs a name."
  },
  {
-  "idx": 6,
+  "idx": 102,
   "key": "Url.Buy.Destinies",
   "en": "https://links.luckyduckgames.com/dl/destinies-app-get-the-board-game"
  },
  {
-  "idx": 7,
+  "idx": 103,
   "key": "Box.SoS.Scenario.TheFateOfSahara.Description",
   "en": "The powerful Ifrit has returned to its ancient kingdom in the Saharan desert. What changes will be brought to this land by its destructive rage? Will it be your Destiny to shape the fate of this land and its people?"
  },
  {
-  "idx": 8,
+  "idx": 104,
   "key": "SelectGameMode.Label.Continue",
   "en": "Continue"
  },
  {
-  "idx": 9,
+  "idx": 105,
   "key": "CharacterSelection.TopMenu.Button.Back.Prompt",
   "en": "Return to the introduction?"
  },
  {
-  "idx": 10,
+  "idx": 106,
   "key": "MapSetup.Label.ReplaceMapTile",
   "en": "Replace tile [[mt:{0}]] as indicated."
  },
  {
-  "idx": 11,
+  "idx": 107,
   "key": "Box.WW.Scenario.SomethingWicked.Description",
   "en": "An ancient power stirs in its sleep. Shadows grow darker. Monsters prowl the once safe paths."
  },
  {
-  "idx": 12,
+  "idx": 108,
   "key": "Label.AppRequiresBoardGameSoSExpansion",
   "en": "You need the Sea of Sand expansion to play these scenarios."
  },
  {
-  "idx": 13,
+  "idx": 109,
   "key": "Scenario.Description.Campaign",
   "en": "Campaign: {0}/{1}"
  },
  {
-  "idx": 14,
+  "idx": 110,
   "key": "EndScenario.Label.YouLost",
   "en": "You Lose"
  },
  {
-  "idx": 15,
+  "idx": 111,
   "key": "Button.NotNow",
   "en": "Not Now"
  },
  {
-  "idx": 16,
+  "idx": 112,
   "key": "Button.Scenario.Update",
   "en": "Update"
  },
  {
-  "idx": 17,
+  "idx": 113,
   "key": "ScenarioIntro.TopMenu.Button.Back.Prompt",
   "en": "Return to the game mode selection?"
  },
  {
-  "idx": 18,
+  "idx": 114,
   "key": "Button.SummonTeammate",
   "en": "Summon\n[small]Teammate[/small]"
  },
  {
-  "idx": 19,
+  "idx": 115,
   "key": "Label.ReportReason.Bug",
   "en": "Bug"
  },
  {
-  "idx": 20,
+  "idx": 116,
   "key": "MapSetup.Label.PlaceMapTile.FaceDown",
   "en": "Place tile [[mt:{0}]] face down as indicated."
  },
  {
-  "idx": 21,
+  "idx": 117,
   "key": "MapSetup.Label.RemovePoI",
   "en": "Remove [[i:poi]] {0}."
  },
  {
-  "idx": 22,
+  "idx": 118,
   "key": "AppLoading.Label.MissingFilesError",
   "en": "Essential files are missing. Enable the Internet and restart the app."
  },
  {
-  "idx": 23,
+  "idx": 119,
   "key": "Box.CoreBox.Title",
   "en": "Destinies"
  },
  {
-  "idx": 24,
+  "idx": 120,
   "key": "Label.AppRequiresBoardGameMaFExpansion",
   "en": "You need the Myth and Folklore expansion to play these scenarios."
  },
  {
-  "idx": 25,
+  "idx": 121,
   "key": "Box.CoreBox.Scenario.FeastOfFamine.Title",
   "en": "Feast of Famine"
  },
  {
-  "idx": 26,
+  "idx": 122,
   "key": "Box.CoreBox.Scenario.SuchIsHerConquest.Title",
   "en": "Such is Her Conquest"
  },
  {
-  "idx": 27,
+  "idx": 123,
   "key": "Label.CommunityScenarios.WarningText",
   "en": "[[s:Box.CS.Description]]\n\nDo you want to continue?"
  },
  {
-  "idx": 28,
+  "idx": 124,
   "key": "Box.CS.Title",
   "en": "Community Scenarios"
  },
  {
-  "idx": 29,
+  "idx": 125,
   "key": "CharacterSelection.Label.Title",
   "en": "Choose your characters"
  },
  {
-  "idx": 30,
+  "idx": 126,
   "key": "Settings.Label.VoiceOther",
   "en": "Intro voice-over"
  },
  {
-  "idx": 31,
+  "idx": 127,
   "key": "Box.AtG.Scenario.AtG.Title",
   "en": "All That Glitters"
  },
  {
-  "idx": 32,
+  "idx": 128,
   "key": "CharacterSetup.Label.Power",
   "en": "Power"
  },
  {
-  "idx": 33,
+  "idx": 129,
   "key": "Box.CoreBox.Scenario.TheBridesOfBloodAndIron.Title",
   "en": "The Brides of Blood and Iron"
  },
  {
-  "idx": 34,
+  "idx": 130,
   "key": "YoutTurnEnds.Prompt",
   "en": "Your turn ends."
  },
  {
-  "idx": 35,
+  "idx": 131,
   "key": "AskAboutSharingToBGG.Prompt",
   "en": "Please consider rating Destinies on BoardGameGeek.\nRatings help us massively and we always want your feedback!"
  },
  {
-  "idx": 36,
+  "idx": 132,
   "key": "Label.DownloadingPdf",
   "en": "Downloading PDF please wait…"
  },
  {
-  "idx": 37,
+  "idx": 133,
   "key": "MapSetup.Button.ShowMiniature",
   "en": "Show the miniature"
  },
  {
-  "idx": 38,
+  "idx": 134,
   "key": "CharacterSelection.NormalMode.Error.CharacterCount",
   "en": "Select at least two characters."
  },
  {
-  "idx": 39,
+  "idx": 135,
   "key": "Box.AtG.Description",
   "en": "They say something lurks in the mine, carrying a ghostly lantern. Some say it’s the Treasurer, a protector spirit of the mines, but many fear something more sinister has taken its guise to prey on human greed."
  },
  {
-  "idx": 40,
+  "idx": 136,
   "key": "Box.WW.Scenario.SomethingWicked.Title",
   "en": "Something Wicked"
  },
  {
-  "idx": 41,
+  "idx": 137,
   "key": "MapSetup.Label.PlacePoI",
   "en": "Place [[i:poi]] {0} as indicated."
  },
  {
-  "idx": 42,
+  "idx": 138,
   "key": "Box.MaF.Scenario.TheEnemyWithin.Description",
   "en": "The island of Mont-Saint-Michel has always been an extraordinary place, but the number of miraculous events occurring here in recent days exceeds anything in the history of Christendom. What force really lies behind these events?"
  },
  {
-  "idx": 43,
+  "idx": 139,
   "key": "VisitPoI.Prompt",
   "en": "Visit the {0}?"
  },
  {
-  "idx": 44,
+  "idx": 140,
   "key": "Profiles.Error.AlreadyExists",
   "en": "A profile with this name already exists."
  },
  {
-  "idx": 45,
+  "idx": 141,
   "key": "Box.WW.Scenario.MidsummerRites.Title",
   "en": "Midsummer Rites"
  },
  {
-  "idx": 46,
+  "idx": 142,
   "key": "CharacterSetup.Label.Dexterity",
   "en": "Dexterity"
  },
  {
-  "idx": 47,
+  "idx": 143,
   "key": "Credits.Text.LDG",
   "en": "[header]Game Design[/header]\nMichał Gołębiowski\nFilip Miłuński\n\n[header]Writing[/header]\nKarol Górniak\nRafał Wojda-Wołkowycki\nRafał Sadowski\nMichał Gołębiowski\n\n[header]Art Direction[/header]\nMateusz Komada\n\n[header]Illustrations[/header]\nMagdalena Leszczyńska\nKarolina Higa Nakazato\nJoanna Kozioł\nPiotr Arendzikowski\nMateusz Komada\nMatijos Gebreselassie\nKatarzyna Kosobucka\nDa Yu\nMythic Games team\n\n[header]Graphic Design[/header]\nKatarzyna Kosobucka\nMateusz Komada\n\n[header]Game Development[/header]\nMichał Gołębiowski\n\n[header]Game Direction[/header]\nMichał Gołębiowski\n\n[header]Creative Direction[/header]\nFilip Miłuński\n\n[header]Lead Programming[/header]\nMarcin Musiał\n\n[header]Additional Programming[/header]\nKrzysztof Szymanowski\n\n[header]Sculpts[/header]\nIreneusz Zieliński\nHexy Studio team\nMythic Games team\n\n[header]Technical 3D Arts[/header]\nMarcin Musiał\n\n[header]Producer[/header]\nVincent Vergonjeanne\n\n[header]Project Management[/header]\nHubert Czerski\nPrzemek Dołęgowski\n\n[header]Playtest Management[/header]\nTomasz Napierała\n\n[header]Playtesting[/header]\nTomasz Napierała\nWojciech Giżyński\n\n[header]Sound Effects[/header]\nBarry Doublet & The Balance Of Power"
  },
  {
-  "idx": 48,
+  "idx": 144,
   "key": "Box.MaF.Scenario.TheLostCathedral.Title",
   "en": "The Lost Cathedral"
  },
  {
-  "idx": 49,
+  "idx": 145,
   "key": "ExploreMapTile.Prompt",
   "en": "Explore tile [[mt:{0}]]?"
  },
  {
-  "idx": 50,
+  "idx": 146,
   "key": "Url.Buy.WW",
   "en": "https://quack.at/destinies-app-get-the-board-game-ww"
  },
  {
-  "idx": 51,
+  "idx": 147,
   "key": "Button.Scenario.Play",
   "en": "Play"
  },
  {
-  "idx": 52,
+  "idx": 148,
   "key": "Box.CoreBox.Description",
   "en": "Take part in the stories of the fated few, chosen to shape the events leading to the Final Judgement. Embrace your destiny and, maybe, find salvation."
  },
  {
-  "idx": 53,
+  "idx": 149,
   "key": "Label.ReportReason.Abuse",
   "en": "Abuse"
  },
  {
-  "idx": 54,
+  "idx": 150,
   "key": "Box.CoreBox.Scenario.AllShallBurn.Title",
   "en": "All Shall Burn"
  },
  {
-  "idx": 55,
+  "idx": 151,
   "key": "Label.Scenario.Rating",
   "en": "Ratings: {0}"
  },
  {
-  "idx": 56,
+  "idx": 152,
   "key": "Box.MaF.Scenario.ThePassionOfThorns.Description",
   "en": "Melusine and Bittergale - two creatures of myth hold their sway over the beautiful land of Occitania. How will the humans' Destinies entwine with the ancient magical order?"
  },
  {
-  "idx": 57,
+  "idx": 153,
   "key": "Box.SoS.Scenario.TheFateOfSahara.Title",
   "en": "The Fate of the Sahara"
  },
  {
-  "idx": 58,
+  "idx": 154,
   "key": "CharacterSetup.Label.Intelligence",
   "en": "Intelligence"
  },
  {
-  "idx": 59,
+  "idx": 155,
   "key": "Box.AtG.Title",
   "en": "All That Glitters"
  },
  {
-  "idx": 60,
+  "idx": 156,
   "key": "Profiles.Button.DeleteProfile",
   "en": "Delete current profile"
  },
  {
-  "idx": 61,
+  "idx": 157,
   "key": "Button.Credits",
   "en": "Credits"
  },
  {
-  "idx": 62,
+  "idx": 158,
   "key": "SummonTeammate.Prompt",
   "en": "Summon your teammate?\nThey must be within travel distance from you."
  },
  {
-  "idx": 63,
+  "idx": 159,
   "key": "Box.WW.Scenario.MidsummerRites.Description",
   "en": "Fires burn bright. The Fern Flower has bloomed. In the darkness of the Forest, your destiny awaits."
  },
  {
-  "idx": 64,
+  "idx": 160,
   "key": "CharacterSetup.Label.Team",
   "en": "Team: {0}"
  },
  {
-  "idx": 65,
+  "idx": 161,
   "key": "SelectGameMode.Button.Normal",
   "en": "Normal\n[small]2-3 players[/small]"
  },
  {
-  "idx": 66,
+  "idx": 162,
   "key": "Label.AppRequiresBoardGameWWExpansion",
   "en": "You need the Witchwood expansion to play these scenarios."
  },
  {
-  "idx": 67,
+  "idx": 163,
   "key": "Label.Day",
   "en": "Day {0}"
  },
  {
-  "idx": 68,
+  "idx": 164,
   "key": "Label.EnterReportDescriptionPlaceholder",
   "en": "Enter report description…"
  },
  {
-  "idx": 69,
+  "idx": 165,
   "key": "Profiles.Create.NamePlaceholder",
   "en": "Enter profile name"
  },
  {
-  "idx": 70,
+  "idx": 166,
   "key": "SaveGame.GeneralInfo",
   "en": "Game progress is saved automatically at the start of each in game day.\nSaved games can be loaded by selecting a previously played scenario and pressing \"[[s:SelectGameMode.Button.ResumeLastGame]]\"."
  },
  {
-  "idx": 71,
+  "idx": 167,
   "key": "SelectGameMode.Button.2v2",
   "en": "Bound by Fate\n[small]2 vs 2[/small]"
  },
  {
-  "idx": 72,
+  "idx": 168,
   "key": "Profiles.Error.DeletingLastProfile",
   "en": "At least one profile must remain."
  },
  {
-  "idx": 73,
+  "idx": 169,
   "key": "Box.SoS.Scenario.TheSiegeOfMahdia.Title",
   "en": "The Siege of Mahdia"
  },
  {
-  "idx": 74,
+  "idx": 170,
   "key": "SelectGameMode.Label.NewGame",
   "en": "Choose game mode"
  },
  {
-  "idx": 75,
+  "idx": 171,
   "key": "MapSetup.Label.FlipMapTile.FaceDown",
   "en": "Flip tile [[mt:{0}]] face down as indicated."
  },
  {
-  "idx": 76,
+  "idx": 0,
   "key": "Button.EndTurn",
   "en": "End\n[small]Turn[/small]"
  },
  {
-  "idx": 77,
+  "idx": 1,
   "key": "AppLoading.Label.Initializing",
   "en": "Initializing…"
  },
  {
-  "idx": 78,
+  "idx": 2,
   "key": "Box.CoreBox.Scenario.FeastOfFamine.Description",
   "en": "The rats have arrived in vast numbers, devouring all in their path. Unless they can be stopped, starvation looms as the food stores dwindle under the swarm's relentless assault. What dark force brought the vermin to the land? What mortal can stand against such an enemy?"
  },
  {
-  "idx": 79,
+  "idx": 3,
   "key": "Box.CoreBox.Scenario.SuchIsHerConquest.Description",
   "en": "The walls, once a guarantee of safety, become a cage when the city is beset by the plague. No one will be spared from her touch, and prophets of doom spread the word of divine punishment. Maybe they're right? Or maybe there's still hope?"
  }
