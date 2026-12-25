@@ -1,351 +1,351 @@
 [
  {
-  "idx": 1710,
+  "idx": 184,
   "key": "Dialog.Text_44",
   "en": "Ask him what he's doing alone in the wilderness."
  },
  {
-  "idx": 1711,
+  "idx": 185,
   "key": "Dialog.Text_45",
   "en": "Ask the Monk about your destiny."
  },
  {
-  "idx": 1712,
+  "idx": 186,
   "key": "Dialog.Text_50",
   "en": "Search the cart for lost valuables."
  },
  {
-  "idx": 1713,
+  "idx": 187,
   "key": "finale.W.recruit.2.correct",
   "en": "As it should be."
  },
  {
-  "idx": 1714,
+  "idx": 188,
   "key": "Dialog.Text_46",
   "en": "Search for a good stick."
  },
  {
-  "idx": 1715,
+  "idx": 189,
   "key": "Dialog.Text_51",
   "en": "Run!"
  },
  {
-  "idx": 1716,
+  "idx": 192,
   "key": "Dialog.Text_52",
   "en": "Time to track down the Beast."
  },
  {
-  "idx": 1717,
+  "idx": 191,
   "key": "finale.N.Recruit.2.weapon.fail",
   "en": "Are there not enough weapons for all? Everyone armed themselves as best they could, but now, their confidence crumbles…"
  },
  {
-  "idx": 1718,
+  "idx": 190,
   "key": "Dialog.Text_47",
   "en": "Help him brave the snow."
  },
  {
-  "idx": 1719,
+  "idx": 193,
   "key": "Dialog.Text_48",
   "en": "Catch the crow."
  },
  {
-  "idx": 1720,
+  "idx": 194,
   "key": "Dialog.Text_53",
   "en": "You can't leave without a blessing."
  },
  {
-  "idx": 1721,
+  "idx": 195,
   "key": "Dialog.Text_54",
   "en": "Set a trap."
  },
  {
-  "idx": 1722,
+  "idx": 196,
   "key": "finale.N.Silver.2.settrap",
   "en": "You set your trap; it's too weak to stop a monster of this size, but maybe it's strong enough to slow it down."
  },
  {
-  "idx": 1723,
+  "idx": 197,
   "key": "Dialog.Text_49",
   "en": "Take a look at the tracks."
  },
  {
-  "idx": 1724,
+  "idx": 198,
   "key": "Dialog.Text_55",
   "en": "Follow the tracks."
  },
  {
-  "idx": 1725,
+  "idx": 199,
   "key": "Dialog.Text_60",
   "en": "Pursue it!"
  },
  {
-  "idx": 1726,
+  "idx": 200,
   "key": "Dialog.Text_56",
   "en": "Call out to the Beast."
  },
  {
-  "idx": 1727,
+  "idx": 201,
   "key": "Dialog.Text_61",
   "en": "Throw your spear!"
  },
  {
-  "idx": 1728,
+  "idx": 202,
   "key": "Dialog.Text_62",
   "en": "End this. With joy."
  },
  {
-  "idx": 1729,
+  "idx": 203,
   "key": "Dialog.Text_57",
   "en": "Lure it with blood."
  },
  {
-  "idx": 1730,
+  "idx": 204,
   "key": "Dialog.Text_63",
   "en": "End this. With pity."
  },
  {
-  "idx": 1731,
+  "idx": 205,
   "key": "Dialog.Text_58",
   "en": "Be careful. Concentrate on defense."
  },
  {
-  "idx": 1732,
+  "idx": 206,
   "key": "Dialog.Text_59",
   "en": "This is your moment of glory. Attack!"
  },
  {
-  "idx": 1733,
+  "idx": 207,
   "key": "Dialog.Text_64",
   "en": "Promise to protect her."
  },
  {
-  "idx": 1734,
+  "idx": 208,
   "key": "Dialog.Text_65",
   "en": "Track down the Beast."
  },
  {
-  "idx": 1735,
+  "idx": 209,
   "key": "Dialog.Text_70",
   "en": "Call upon the Beast's curse!"
  },
  {
-  "idx": 1736,
+  "idx": 210,
   "key": "Dialog.Text_71",
   "en": "Fight the Beast!"
  },
  {
-  "idx": 1737,
+  "idx": 211,
   "key": "Dialog.Text_66",
   "en": "Give her herbs."
  },
  {
-  "idx": 1738,
+  "idx": 212,
   "key": "Dialog.Text_67",
   "en": "Give her your blood."
  },
  {
-  "idx": 1739,
+  "idx": 213,
   "key": "Dialog.Text_72",
   "en": "Get its attention!"
  },
  {
-  "idx": 1740,
+  "idx": 214,
   "key": "Dialog.Text_68",
   "en": "Convince the Sorceress to call the Beast's name."
  },
  {
-  "idx": 1741,
+  "idx": 215,
   "key": "Dialog.Text_73",
   "en": "Stab it in the back!"
  },
  {
-  "idx": 1742,
+  "idx": 216,
   "key": "Dialog.Text_74",
   "en": "Long have you waited to do this…"
  },
  {
-  "idx": 1743,
+  "idx": 217,
   "key": "Dialog.Text_69",
   "en": "Lure the Beast with some bait."
  },
  {
-  "idx": 1744,
+  "idx": 218,
   "key": "Dialog.Text_80",
   "en": "Join their celebrations."
  },
  {
-  "idx": 1745,
+  "idx": 219,
   "key": "Dialog.Text_75",
   "en": "It brings no joy. But it must be done."
  },
  {
-  "idx": 1746,
+  "idx": 220,
   "key": "Dialog.Text_81",
   "en": "Challenge the King in arm wrestling."
  },
  {
-  "idx": 1747,
+  "idx": 221,
   "key": "Dialog.Text_76",
   "en": "Search the den."
  },
  {
-  "idx": 1748,
+  "idx": 222,
   "key": "Dialog.Text_77",
   "en": "Destroy the den."
  },
  {
-  "idx": 1749,
+  "idx": 223,
   "key": "Dialog.Text_82",
   "en": "Ask for his help."
  },
  {
-  "idx": 1750,
+  "idx": 224,
   "key": "Dialog.Text_78",
   "en": "Set a trap."
  },
  {
-  "idx": 1751,
+  "idx": 225,
   "key": "Dialog.Text_83",
   "en": "Meet the Beast's gaze."
  },
  {
-  "idx": 1752,
+  "idx": 226,
   "key": "Dialog.Text_84",
   "en": "Run."
  },
  {
-  "idx": 1753,
+  "idx": 227,
   "key": "Dialog.Text_90",
   "en": "A reward for the first to land a blow! (4 [[i:coin]].)"
  },
  {
-  "idx": 1754,
+  "idx": 228,
   "key": "Dialog.Text_85",
   "en": "Give a living sacrifice for the Beast to devour."
  },
  {
-  "idx": 1755,
+  "idx": 229,
   "key": "Dialog.Text_86",
   "en": "Prove you've killed the wolves."
  },
  {
-  "idx": 1756,
+  "idx": 230,
   "key": "Dialog.Text_91",
   "en": "Glory for all of us!"
  },
  {
-  "idx": 1757,
+  "idx": 231,
   "key": "finale.H.Silver.4.blade",
   "en": "The silver blade sinks into the Beast's heart. With an unnervingly human gasp, the monster falls to its knees, baring its fangs in a last desperate attempt, but too weak to attack again."
  },
  {
-  "idx": 1758,
+  "idx": 232,
   "key": "Dialog.Text_92",
   "en": "The light will give them courage."
  },
  {
-  "idx": 1759,
+  "idx": 233,
   "key": "Dialog.Text_87",
   "en": "You must pray first."
  },
  {
-  "idx": 1760,
+  "idx": 234,
   "key": "Dialog.Text_88",
   "en": "Set out. The hunt awaits."
  },
  {
-  "idx": 1761,
+  "idx": 235,
   "key": "Dialog.Text_93",
   "en": "You will prevail, you swear on your honor."
  },
  {
-  "idx": 1762,
+  "idx": 236,
   "key": "Dialog.Text_89",
   "en": "A fine weapon for the best hunter!"
  },
  {
-  "idx": 1763,
+  "idx": 237,
   "key": "Dialog.Text_94",
   "en": "Prepare barricades."
  },
  {
-  "idx": 1764,
+  "idx": 238,
   "key": "Dialog.Text_95",
   "en": "Prepare a trap."
  },
  {
-  "idx": 1765,
+  "idx": 239,
   "key": "Dialog.Text_96",
   "en": "Face the Beast!"
  },
  {
-  "idx": 1766,
+  "idx": 240,
   "key": "Dialog.Text_97",
   "en": "Restore order!"
  },
  {
-  "idx": 1767,
+  "idx": 241,
   "key": "Dialog.Text_98",
   "en": "Kill it. You deserve the final blow."
  },
  {
-  "idx": 1768,
+  "idx": 242,
   "key": "Dialog.Text_99",
   "en": "Let the militia kill it. They earned it."
  },
  {
-  "idx": 1769,
+  "idx": 243,
   "key": "poi.church.desc.inner.bishop",
   "en": "The Bishop has taken over and made the Church his own. So far, no one has earned his reward."
  },
  {
-  "idx": 1770,
+  "idx": 244,
   "key": "finale.W.recruit.6.skin",
   "en": "The Beast's form shrinks. Fur falls away, revealing human skin."
  },
  {
-  "idx": 1771,
+  "idx": 245,
   "key": "finale.N.Recruit.6.doctor",
   "en": "The Doctor approaches the Beast, raising the spear."
  },
  {
-  "idx": 1772,
+  "idx": 246,
   "key": "finale.H.Ritual.4.fire",
   "en": "The flame burns bright, but the blackness quickly consumes it, feeding on the stolen warmth."
  },
  {
-  "idx": 1773,
+  "idx": 247,
   "key": "finale.N.Recruit.4.beast.perish",
   "en": "It is but a beast, and like a beast it will perish. In its frenzy, it charges right into your trap."
  },
  {
-  "idx": 1774,
+  "idx": 248,
   "key": "finale.W.Ritual.1.break.win",
   "en": "The dark magic you've consumed. The power of the stone keepers. Both intermingled into one arcane tempest you now hold in your body. Will it be enough to break the curse?"
  },
  {
-  "idx": 1775,
+  "idx": 249,
   "key": "finale.W.recruit.5.confused.unity",
   "en": "This is a moment of unity. The community is gathered together to forgive the one who, against his will, brought them fear and suffering.\nThe Stones whisper no more, as mortal voices take over. Soon, the curse will be broken."
  },
  {
-  "idx": 1776,
+  "idx": 250,
   "key": "poi.king.agree.H",
   "en": "\"I hope this gift will be of use to you. You're a brave man and your task is dangerous.\" He hands you an object wrapped in cloth."
  },
  {
-  "idx": 1777,
+  "idx": 251,
   "key": "poi.king.agree.N",
   "en": "\"I will help in your hunt.\""
  },
  {
-  "idx": 1778,
+  "idx": 252,
   "key": "finale.W.recruit.4.dire",
   "en": "You respond with an ancient prayer of dire power, not spoken aloud for ages. The old powers listen in their sleep."
  },
  {
-  "idx": 1779,
+  "idx": 253,
   "key": "poi.king.agree.W",
   "en": "\"I will help with your spells.\""
  }

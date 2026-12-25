@@ -1,401 +1,401 @@
 [
  {
-  "idx": 1589,
+  "idx": 1361,
   "key": "Action.DisplayText.Text_619",
   "en": "The physical shield does little to protect you, and you're forced to make up for it in determination. Ravaged by her virulent miasma, you close the distance. [[s:poi.maiden.shield.followup]]\n\n[[s:lose.last-scanned]]\n[[s:lose.power.2]]"
  },
  {
-  "idx": 1583,
+  "idx": 1351,
   "key": "Action.DisplayText.Text_622",
   "en": "\"Memories of our many lives awaken at this sight,\" speaks the Martyr. \"Are you willing to sacrifice it for your judgement?\""
  },
  {
-  "idx": 1587,
+  "idx": 1355,
   "key": "Action.DisplayText.Text_623",
   "en": "I have nothing to say about [[last-scanned:item]]."
  },
  {
-  "idx": 1588,
+  "idx": 1362,
   "key": "Action.DisplayText.Text_624",
   "en": "Sacred soulbound relic, reduced to blood that once flowed through it. Was it wise to sacrifice it so?\n[[s:poi.bob.blood.followup]]\n\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 1593,
+  "idx": 1364,
   "key": "Action.DisplayText.Text_625",
   "en": "\"A familiar, bound to the one who once brought down a house of God…\" [[s:poi.corruptor.dark.win]]\n\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 1597,
+  "idx": 1366,
   "key": "Action.DisplayText.Text_626",
   "en": "\"A soulbound relic, freely given\" he hesitates [[s:poi.savior.remind.win]]\n\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 1598,
+  "idx": 1370,
   "key": "Action.DisplayText.Text_627",
   "en": "\"A soulboud relic, an innocent gift from a sinner…\" [[s:poi.witch.innocent.followup]]\n\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 1600,
+  "idx": 1372,
   "key": "Action.DisplayText.Text_628",
   "en": "Choose your difficulty level."
  },
  {
-  "idx": 1720,
+  "idx": 1491,
   "key": "Dialog.Confirmation.NoButtonText_1",
   "en": "No."
  },
  {
-  "idx": 1721,
+  "idx": 1492,
   "key": "Dialog.Confirmation.NoButtonText_2",
   "en": "Not yet."
  },
  {
-  "idx": 1724,
+  "idx": 1495,
   "key": "Dialog.Confirmation.NoButtonText_3",
   "en": "By your might."
  },
  {
-  "idx": 1725,
+  "idx": 1496,
   "key": "Dialog.Confirmation.NoButtonText_4",
   "en": "Smite them."
  },
  {
-  "idx": 1726,
+  "idx": 1497,
   "key": "Dialog.Confirmation.NoButtonText_5",
   "en": "With your might."
  },
  {
-  "idx": 1727,
+  "idx": 1498,
   "key": "Dialog.Confirmation.NoButtonText_6",
   "en": "Resign."
  },
  {
-  "idx": 1728,
+  "idx": 1499,
   "key": "Dialog.Confirmation.NoButtonText_7",
   "en": "Fight him!"
  },
  {
-  "idx": 641,
+  "idx": 412,
   "key": "Dialog.Confirmation.NoButtonText_14",
   "en": "You have your fury."
  },
  {
-  "idx": 642,
+  "idx": 413,
   "key": "Dialog.Confirmation.NoButtonText_15",
   "en": "Force its hand open."
  },
  {
-  "idx": 643,
+  "idx": 414,
   "key": "Dialog.Confirmation.NoButtonText_16",
   "en": "No."
  },
  {
-  "idx": 234,
+  "idx": 5,
   "key": "Dialog.Confirmation.Text_1",
   "en": "The world is burning. Is this a time to wait?"
  },
  {
-  "idx": 235,
+  "idx": 6,
   "key": "Dialog.Confirmation.Text_2",
   "en": "Do you wish to pay 6 [[i:coin]]?"
  },
  {
-  "idx": 236,
+  "idx": 7,
   "key": "Dialog.Confirmation.Text_3",
   "en": "This will end badly for you, and there might be permanent consequences."
  },
  {
-  "idx": 780,
+  "idx": 551,
   "key": "Dialog.Confirmation.Text_10",
   "en": "Do you wish to spend 6 [[i:coin]]?"
  },
  {
-  "idx": 647,
+  "idx": 418,
   "key": "Dialog.Confirmation.YesButtonText_1",
   "en": "Yes."
  },
  {
-  "idx": 648,
+  "idx": 419,
   "key": "Dialog.Confirmation.YesButtonText_2",
   "en": "Sacrifice."
  },
  {
-  "idx": 649,
+  "idx": 420,
   "key": "Dialog.Confirmation.YesButtonText_3",
   "en": "By the blade."
  },
  {
-  "idx": 650,
+  "idx": 421,
   "key": "Dialog.Confirmation.YesButtonText_4",
   "en": "Burn them."
  },
  {
-  "idx": 651,
+  "idx": 422,
   "key": "Dialog.Confirmation.YesButtonText_5",
   "en": "With a weapon."
  },
  {
-  "idx": 652,
+  "idx": 423,
   "key": "Dialog.Confirmation.YesButtonText_6",
   "en": "Proceed."
  },
  {
-  "idx": 653,
+  "idx": 424,
   "key": "Dialog.Confirmation.YesButtonText_7",
   "en": "Present arms!"
  },
  {
-  "idx": 1081,
+  "idx": 852,
   "key": "Dialog.Confirmation.YesButtonText_14",
   "en": "You have a blade."
  },
  {
-  "idx": 1082,
+  "idx": 853,
   "key": "Dialog.Confirmation.YesButtonText_15",
   "en": "Cut yourself out."
  },
  {
-  "idx": 1083,
+  "idx": 854,
   "key": "Dialog.Confirmation.YesButtonText_16",
   "en": "Yes."
  },
  {
-  "idx": 1041,
+  "idx": 812,
   "key": "Dialog.Text_1",
   "en": "Ask her about your destiny."
  },
  {
-  "idx": 1042,
+  "idx": 813,
   "key": "Dialog.Text_2",
   "en": "Ask her about an item."
  },
  {
-  "idx": 1044,
+  "idx": 815,
   "key": "Dialog.Text_3",
   "en": "Let her speak of the Judge."
  },
  {
-  "idx": 1045,
+  "idx": 816,
   "key": "Dialog.Text_4",
   "en": "Let her speak of her sisters' monstrous fate."
  },
  {
-  "idx": 1047,
+  "idx": 818,
   "key": "Dialog.Text_5",
   "en": "Ask about the judgement."
  },
  {
-  "idx": 1049,
+  "idx": 820,
   "key": "Dialog.Text_6",
   "en": "Approach her to be judged."
  },
  {
-  "idx": 1050,
+  "idx": 821,
   "key": "Dialog.Text_7",
   "en": "Sacrifice earthly riches. (6 [[i:coin]])"
  },
  {
-  "idx": 1051,
+  "idx": 822,
   "key": "Dialog.Text_8",
   "en": "Silence her forever."
  },
  {
-  "idx": 1052,
+  "idx": 823,
   "key": "Dialog.Text_9",
   "en": "Hear her words."
  },
  {
-  "idx": 490,
+  "idx": 261,
   "key": "Dialog.Text_10",
   "en": "Ask her about your destiny."
  },
  {
-  "idx": 491,
+  "idx": 262,
   "key": "Dialog.Text_11",
   "en": "It's blood she wants. You've brought blood."
  },
  {
-  "idx": 492,
+  "idx": 263,
   "key": "Dialog.Text_12",
   "en": "Break one of her thralls free."
  },
  {
-  "idx": 493,
+  "idx": 264,
   "key": "Dialog.Text_13",
   "en": "Ask her about your destiny."
  },
  {
-  "idx": 494,
+  "idx": 265,
   "key": "Dialog.Text_14",
   "en": "Proceed with the judgement."
  },
  {
-  "idx": 496,
+  "idx": 266,
   "key": "Dialog.Text_15",
   "en": "Ask the Martyr about your destiny."
  },
  {
-  "idx": 497,
+  "idx": 269,
   "key": "Dialog.Text_16",
   "en": "Ask the Martyr about an item."
  },
  {
-  "idx": 499,
+  "idx": 271,
   "key": "Dialog.Text_17",
   "en": "Sacrifice the Holy."
  },
  {
-  "idx": 502,
+  "idx": 272,
   "key": "Dialog.Text_18",
   "en": "Ask about the judgement."
  },
  {
-  "idx": 504,
+  "idx": 274,
   "key": "Dialog.Text_19",
   "en": "Maybe the rats missed something of value?"
  },
  {
-  "idx": 495,
+  "idx": 267,
   "key": "Dialog.Text_20",
   "en": "Stand in its way."
  },
  {
-  "idx": 498,
+  "idx": 268,
   "key": "Dialog.Text_21",
   "en": "Destroy the swarm."
  },
  {
-  "idx": 500,
+  "idx": 270,
   "key": "Dialog.Text_22",
   "en": "Charm the rats."
  },
  {
-  "idx": 501,
+  "idx": 273,
   "key": "Dialog.Text_23",
   "en": "Maybe the rats missed something of value?"
  },
  {
-  "idx": 503,
+  "idx": 275,
   "key": "Dialog.Text_24",
   "en": "Shield yourself from the plague."
  },
  {
-  "idx": 506,
+  "idx": 276,
   "key": "Dialog.Text_25",
   "en": "Strike her down!"
  },
  {
-  "idx": 508,
+  "idx": 278,
   "key": "Dialog.Text_26",
   "en": "Listen to their dark hymns."
  },
  {
-  "idx": 510,
+  "idx": 281,
   "key": "Dialog.Text_27",
   "en": "Talk to her followers."
  },
  {
-  "idx": 512,
+  "idx": 284,
   "key": "Dialog.Text_28",
   "en": "Draw its attention."
  },
  {
-  "idx": 515,
+  "idx": 285,
   "key": "Dialog.Text_29",
   "en": "Kill it with a silver blade!"
  },
  {
-  "idx": 505,
+  "idx": 277,
   "key": "Dialog.Text_30",
   "en": "Ask it for forgiveness."
  },
  {
-  "idx": 507,
+  "idx": 279,
   "key": "Dialog.Text_31",
   "en": "End its torment."
  },
  {
-  "idx": 509,
+  "idx": 282,
   "key": "Dialog.Text_32",
   "en": "Fight it!"
  },
  {
-  "idx": 513,
+  "idx": 283,
   "key": "Dialog.Text_33",
   "en": "Search around the camp."
  },
  {
-  "idx": 514,
+  "idx": 286,
   "key": "Dialog.Text_34",
   "en": "Devil it might be, but it's willing to trade."
  },
  {
-  "idx": 516,
+  "idx": 288,
   "key": "Dialog.Text_35",
   "en": "Speak with the desperate clients."
  },
  {
-  "idx": 518,
+  "idx": 290,
   "key": "Dialog.Text_36",
   "en": "Buy back their souls. (6 [[i:coin]])"
  },
  {
-  "idx": 520,
+  "idx": 292,
   "key": "Dialog.Text_37",
   "en": "Exchange your soul for theirs."
  },
  {
-  "idx": 522,
+  "idx": 294,
   "key": "Dialog.Text_38",
   "en": "Cut it down!"
  },
  {
-  "idx": 525,
+  "idx": 296,
   "key": "Dialog.Text_39",
   "en": "Overcome its hold and cut it down."
  },
  {
-  "idx": 517,
+  "idx": 287,
   "key": "Dialog.Text_40",
   "en": "Arm him."
  },
  {
-  "idx": 519,
+  "idx": 289,
   "key": "Dialog.Text_41",
   "en": "Fight him!"
  },
  {
-  "idx": 521,
+  "idx": 291,
   "key": "Dialog.Text_42",
   "en": "Ask him about your destiny."
  },
  {
-  "idx": 523,
+  "idx": 293,
   "key": "Dialog.Text_43",
   "en": "Track the monster for him."
  },
  {
-  "idx": 524,
+  "idx": 295,
   "key": "Dialog.Text_44",
   "en": "Raise his spirit."
  },
  {
-  "idx": 526,
+  "idx": 297,
   "key": "Dialog.Text_45",
   "en": "Ask him for a weapon."
  },
  {
-  "idx": 530,
+  "idx": 301,
   "key": "Dialog.Text_46",
   "en": "Give her something innocent."
  },
  {
-  "idx": 532,
+  "idx": 303,
   "key": "Dialog.Text_47",
   "en": "Look at the carvings."
  },
  {
-  "idx": 536,
+  "idx": 307,
   "key": "Dialog.Text_48",
   "en": "Look at the blood."
  }

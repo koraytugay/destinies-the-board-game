@@ -1,401 +1,401 @@
 [
  {
-  "idx": 1829,
+  "idx": 593,
   "key": "Dialog.Text_261",
   "en": "Storm the convent's supplies!"
  },
  {
-  "idx": 1831,
+  "idx": 598,
   "key": "Dialog.Text_262",
   "en": "Choose the Blacksmith, a skilled craftsman."
  },
  {
-  "idx": 1838,
+  "idx": 605,
   "key": "Dialog.Text_263",
   "en": "Choose the Farmer; he claims to be a natural leader."
  },
  {
-  "idx": 1841,
+  "idx": 608,
   "key": "Dialog.Text_264",
   "en": "Choose the Merchant; he must know something about tools."
  },
  {
-  "idx": 1843,
+  "idx": 613,
   "key": "Dialog.Text_265",
   "en": "Choose the Orphan Girl; she deserves a position of authority for once…"
  },
  {
-  "idx": 1847,
+  "idx": 616,
   "key": "Dialog.Text_266",
   "en": "Choose the Healer; people trust him."
  },
  {
-  "idx": 1852,
+  "idx": 617,
   "key": "Dialog.Text_267",
   "en": "Choose the Carpenter; he knows how to build."
  },
  {
-  "idx": 1855,
+  "idx": 620,
   "key": "Dialog.Text_268",
   "en": "Choose the Gardener; she's not afraid of hard work."
  },
  {
-  "idx": 1856,
+  "idx": 625,
   "key": "Dialog.Text_269",
   "en": "Exterminate the rats!"
  },
  {
-  "idx": 1845,
+  "idx": 611,
   "key": "Dialog.Text_270",
   "en": "Restore their resolve!"
  },
  {
-  "idx": 1872,
+  "idx": 639,
   "key": "Dialog.Text_290",
   "en": "Challenge the Rat King!"
  },
  {
-  "idx": 1875,
+  "idx": 642,
   "key": "Dialog.Text_291",
   "en": "Break down the door!"
  },
  {
-  "idx": 1881,
+  "idx": 648,
   "key": "Dialog.Text_292",
   "en": "Look for its tracks."
  },
  {
-  "idx": 1885,
+  "idx": 652,
   "key": "Dialog.Text_293",
   "en": "Kill it! Kill it now!"
  },
  {
-  "idx": 1890,
+  "idx": 657,
   "key": "Dialog.Text_294",
   "en": "Ambush it!"
  },
  {
-  "idx": 1895,
+  "idx": 662,
   "key": "Dialog.Text_296",
   "en": "Chase it down!"
  },
  {
-  "idx": 1896,
+  "idx": 663,
   "key": "Dialog.Text_297",
   "en": "Make it quick."
  },
  {
-  "idx": 1804,
+  "idx": 571,
   "key": "Dialog.Text_300",
   "en": "Fight it!"
  },
  {
-  "idx": 1809,
+  "idx": 576,
   "key": "Dialog.Text_301",
   "en": "Retrieve the idol."
  },
  {
-  "idx": 1812,
+  "idx": 579,
   "key": "Dialog.Text_302",
   "en": "Contemplate the ruin."
  },
  {
-  "idx": 1816,
+  "idx": 583,
   "key": "Dialog.Text_303",
   "en": "Sing your praise."
  },
  {
-  "idx": 1819,
+  "idx": 586,
   "key": "Dialog.Text_304",
   "en": "A life must be offered."
  },
  {
-  "idx": 1824,
+  "idx": 588,
   "key": "Dialog.Text_305",
   "en": "Say the prayers."
  },
  {
-  "idx": 1828,
+  "idx": 594,
   "key": "Dialog.Text_306",
   "en": "Strike it down!"
  },
  {
-  "idx": 1833,
+  "idx": 600,
   "key": "Dialog.Text_307",
   "en": "Is this enough?"
  },
  {
-  "idx": 1836,
+  "idx": 603,
   "key": "Dialog.Text_308",
   "en": "Scream in defiance."
  },
  {
-  "idx": 1842,
+  "idx": 609,
   "key": "Dialog.Text_309",
   "en": "Call out the name!"
  },
  {
-  "idx": 1823,
+  "idx": 589,
   "key": "Dialog.Text_310",
   "en": "Spill your blood."
  },
  {
-  "idx": 1827,
+  "idx": 595,
   "key": "Dialog.Text_311",
   "en": "Speak the words."
  },
  {
-  "idx": 1832,
+  "idx": 599,
   "key": "Dialog.Text_312",
   "en": "Fight it!"
  },
  {
-  "idx": 1835,
+  "idx": 602,
   "key": "Dialog.Text_313",
   "en": "Take time to prepare."
  },
  {
-  "idx": 1840,
+  "idx": 607,
   "key": "Dialog.Text_314",
   "en": "Banish them!"
  },
  {
-  "idx": 1844,
+  "idx": 612,
   "key": "Dialog.Text_315",
   "en": "Offer your weapon."
  },
  {
-  "idx": 1848,
+  "idx": 615,
   "key": "Dialog.Text_316",
   "en": "Draw more blood."
  },
  {
-  "idx": 1851,
+  "idx": 618,
   "key": "Dialog.Text_317",
   "en": "There's no time - move to the town!"
  },
  {
-  "idx": 1854,
+  "idx": 621,
   "key": "Dialog.Text_318",
   "en": "Coordinate their efforts."
  },
  {
-  "idx": 1858,
+  "idx": 623,
   "key": "Dialog.Text_319",
   "en": "Lead by example!"
  },
  {
-  "idx": 1846,
+  "idx": 610,
   "key": "Dialog.Text_320",
   "en": "Let the Blacksmith distract it!"
  },
  {
-  "idx": 1849,
+  "idx": 614,
   "key": "Dialog.Text_321",
   "en": "It's your moment of glory. Attack alone."
  },
  {
-  "idx": 1850,
+  "idx": 619,
   "key": "Dialog.Text_322",
   "en": "Let the Farmer distract it!"
  },
  {
-  "idx": 1853,
+  "idx": 622,
   "key": "Dialog.Text_323",
   "en": "Let the Merchant distract it!"
  },
  {
-  "idx": 1857,
+  "idx": 624,
   "key": "Dialog.Text_324",
   "en": "Let the Orphan distract it!"
  },
  {
-  "idx": 1859,
+  "idx": 627,
   "key": "Dialog.Text_325",
   "en": "Let the Healer distract it!"
  },
  {
-  "idx": 1862,
+  "idx": 629,
   "key": "Dialog.Text_326",
   "en": "Let the Carpenter distract it!"
  },
  {
-  "idx": 1865,
+  "idx": 631,
   "key": "Dialog.Text_327",
   "en": "Let the Gardener distract it!"
  },
  {
-  "idx": 1867,
+  "idx": 633,
   "key": "Dialog.Text_328",
   "en": "Listen."
  },
  {
-  "idx": 1869,
+  "idx": 635,
   "key": "Dialog.Text_329",
   "en": "Fight cautiously."
  },
  {
-  "idx": 1860,
+  "idx": 626,
   "key": "Dialog.Text_330",
   "en": "Challenge it!"
  },
  {
-  "idx": 1863,
+  "idx": 628,
   "key": "Dialog.Text_331",
   "en": "Follow it. It must tire eventually."
  },
  {
-  "idx": 1864,
+  "idx": 632,
   "key": "Dialog.Text_332",
   "en": "Take time to gloat."
  },
  {
-  "idx": 1866,
+  "idx": 634,
   "key": "Dialog.Text_333",
   "en": "Have you failed in your task? Pray for assistance."
  },
  {
-  "idx": 1868,
+  "idx": 636,
   "key": "Dialog.Text_334",
   "en": "Too late they came to pray! Repent!"
  },
  {
-  "idx": 1873,
+  "idx": 638,
   "key": "Dialog.Text_335",
   "en": "Pray together!"
  },
  {
-  "idx": 1876,
+  "idx": 643,
   "key": "Dialog.Text_336",
   "en": "Call upon the Angel!"
  },
  {
-  "idx": 1880,
+  "idx": 647,
   "key": "Dialog.Text_337",
   "en": "They can't be saved! Strike them down!"
  },
  {
-  "idx": 1884,
+  "idx": 651,
   "key": "Dialog.Text_338",
   "en": "Inspire their faith!"
  },
  {
-  "idx": 1889,
+  "idx": 656,
   "key": "Dialog.Text_339",
   "en": "Plead."
  },
  {
-  "idx": 1871,
+  "idx": 640,
   "key": "Dialog.Text_340",
   "en": "Demand."
  },
  {
-  "idx": 1877,
+  "idx": 644,
   "key": "Dialog.Text_341",
   "en": "It rests upon you."
  },
  {
-  "idx": 1879,
+  "idx": 646,
   "key": "Dialog.Text_342",
   "en": "Restore the shrine with a Ritual artifact."
  },
  {
-  "idx": 1883,
+  "idx": 650,
   "key": "Dialog.Text_343",
   "en": "Ask her about your quest."
  },
  {
-  "idx": 1888,
+  "idx": 655,
   "key": "Dialog.Text_344",
   "en": "Ask the Widow about an item."
  },
  {
-  "idx": 1892,
+  "idx": 659,
   "key": "Dialog.Text_350",
   "en": "Get the Warden to help you climb."
  },
  {
-  "idx": 1897,
+  "idx": 664,
   "key": "Dialog.Text_352",
   "en": "Kill it while it's down!"
  },
  {
-  "idx": 1901,
+  "idx": 668,
   "key": "Dialog.Text_353",
   "en": "Catch the devil!"
  },
  {
-  "idx": 1905,
+  "idx": 672,
   "key": "Dialog.Text_354",
   "en": "Save what remains."
  },
  {
-  "idx": 1908,
+  "idx": 675,
   "key": "Dialog.Text_355",
   "en": "Strike it down!"
  },
  {
-  "idx": 1912,
+  "idx": 679,
   "key": "Dialog.Text_357",
   "en": "Lead your people in the fight!"
  },
  {
-  "idx": 1917,
+  "idx": 684,
   "key": "Dialog.Text_358",
   "en": "Charge savagely!"
  },
  {
-  "idx": 1909,
+  "idx": 676,
   "key": "Dialog.Text_360",
   "en": "Let him teach you to be more agile for [[s:price.pip]][[i:coin]]. [info](Gain an extra [[i:pip_dex]])[/info]"
  },
  {
-  "idx": 1914,
+  "idx": 681,
   "key": "Dialog.Text_362",
   "en": "Let him share his wisdom for [[s:price.pip]][[i:coin]]. [info](Gain an extra [[i:pip_int]])[/info]"
  },
  {
-  "idx": 1915,
+  "idx": 682,
   "key": "Dialog.Text_363",
   "en": "Who is she? What does she want?"
  },
  {
-  "idx": 1918,
+  "idx": 685,
   "key": "Dialog.Text_364",
   "en": "Confront it!"
  },
  {
-  "idx": 1920,
+  "idx": 687,
   "key": "Dialog.Text_365",
   "en": "It's voracious. Feed it."
  },
  {
-  "idx": 1921,
+  "idx": 688,
   "key": "Dialog.Text_366",
   "en": "Break free and run!"
  },
  {
-  "idx": 1923,
+  "idx": 690,
   "key": "Dialog.Text_367",
   "en": "Learn the secrets of invigorating herbs for [[s:price.pip]][[i:coin]]. [info](Gain an extra [[i:pip_pow]])[/info]"
  },
  {
-  "idx": 1924,
+  "idx": 691,
   "key": "Dialog.Text_368",
   "en": "Force your way through the thicket."
  },
  {
-  "idx": 1254,
+  "idx": 21,
   "key": "Event.1st",
   "en": "Draw two Adversity Cards,\nas detailed in the Adversity Mode rules."
  },
  {
-  "idx": 1283,
+  "idx": 50,
   "key": "Event.Next",
   "en": "Discard any Adversity Cards currently in play.\nDraw two new Adversity Cards."
  },
  {
-  "idx": 637,
+  "idx": 1506,
   "key": "ID_SCENARIO_DESCRIPTION_1",
   "en": "The year was lean, and all the signs pointed toward a harsh winter. Nonetheless, people from the town of Sceau gathered at a humble feast, knowing all too well that even their meager harvest was worthy of joyful celebration – it was enough for them to survive. Some gave their thanks to God. Some, quietly, to powers older than that, who were said to watch over the valley since the ages long forgotten. Some praised the work of men – those who manage to win their survival by their toil alone. But even this short moment of rejoicing was to be torn away from them.\n\nFirst came the storm that scattered the animals and razed the granaries, leaving them exposed to the elements. High water took away the bridge, leaving the valley cut away from the world… And then came the rats. In great swarms, they descended upon the remnants of the celebratory feast, devouring all in their path, ravaging the winter stores. Amidst the chaos, a few saw a demonic figure commanding the swarm, with lesser devils as its heralds. You are those few."
  }

@@ -1,181 +1,181 @@
 [
  {
-  "idx": 535,
+  "idx": 789,
   "key": "Action.DisplayText.Text_157",
   "en": "The fat Miller with a badly wounded leg doesn't notice when you take his entire purse! He probably won't survive anyway, so he doesn't need the coins anymore, does he…? Still, your conscience weighs heavy.\n\n[[s:gain.coin.1]]"
  },
  {
-  "idx": 536,
+  "idx": 790,
   "key": "Action.DisplayText.Text_208",
   "en": "\"Ha! I used to be quite a good shot back in my day!\" he laughs, seeing your offering, \"but now my sight is not what it used to be…\" He sighs."
  },
  {
-  "idx": 537,
+  "idx": 791,
   "key": "Action.DisplayText.Text_213",
   "en": "\"How hard can it be to find a piece of wood in a forest?\" you ask yourself, as you waste what feels like hours… to no avail."
  },
  {
-  "idx": 538,
+  "idx": 792,
   "key": "Action.DisplayText.Text_163",
   "en": "\"What you speak of is dangerous,\" he says, \"but I'm no stranger to blood, and you've gone out of your way to help others. I'm with you.\"\n\n[[s:progress.Recruit]]"
  },
  {
-  "idx": 539,
+  "idx": 793,
   "key": "Action.DisplayText.Text_158",
   "en": "The blood, the pus, the viscera and screams… Oh, those screams. It's too much for you. You run out of the Town Hall in horror.\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 540,
+  "idx": 794,
   "key": "Action.DisplayText.Text_209",
   "en": "\"What use is this old man without his horse or hound?\" the Old Pathfinder sighs, staring into the distance."
  },
  {
-  "idx": 541,
+  "idx": 795,
   "key": "Action.DisplayText.Text_159",
   "en": "You help enough to make a difference. A little hope brought to the suffering folk. You leave tired, but confident.\n\n[[s:gain.exp.1]]\n[[s:gain.dice.all]]\n[[s:gain.coin.1]]"
  },
  {
-  "idx": 542,
+  "idx": 796,
   "key": "Action.DisplayText.Text_214",
   "en": "Soon, you return with a proper, sturdy stick. Shocked, you see the Monk is no longer there! You look around. Nothing. Not even footprints in the snow. There is no trace of the Jolly Monk, just a silver cross lying in the snow. You would swear you hear his laughter as you touch the crucifix.\n\n[[s:gain.crucifix]]"
  },
  {
-  "idx": 543,
+  "idx": 797,
   "key": "Action.DisplayText.Text_164",
   "en": "\"I don't know much about this town of yours, and I don't care about all the local plots and schemes, but I know this: people are suffering, and you have helped. You deserve a reward.\"\n\n[[s:gain.coin.2]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 544,
+  "idx": 798,
   "key": "Action.DisplayText.Text_165",
   "en": "\"I could help you. Your quest sounds noble enough,\" says the Doctor, \"but not before I can leave this place properly supplied with medicine.\""
  },
  {
-  "idx": 545,
+  "idx": 799,
   "key": "Action.DisplayText.Text_170",
   "en": "He rummages in his chest for a while. \"Your quest is a lonely one, and I can't offer much help, but at least take this with you.\"\n\n[[s:gain.bow]]\n[[s:gain.exp.2]]"
  },
  {
-  "idx": 546,
+  "idx": 800,
   "key": "Action.DisplayText.Text_220",
   "en": "The Monk is gone without a trace. What a strange man…"
  },
  {
-  "idx": 547,
+  "idx": 801,
   "key": "Action.DisplayText.Text_215",
   "en": "He is so short that the snow almost reaches his waist, and his bulk makes it difficult for him to move through the thick snow. You attempt to clear a path for him, but progress is very slow. Soon you must both rest."
  },
  {
-  "idx": 548,
+  "idx": 802,
   "key": "Action.DisplayText.Text_171",
   "en": "\"You seem like a brave man after all, good sir.\" He points to the antlers adorning the wall. \"I was quite a hunter once. I will help you.\"\n\n[[s:progress.Recruit]]"
  },
  {
-  "idx": 549,
+  "idx": 803,
   "key": "Action.DisplayText.Text_221",
   "en": "There's something odd about this bird. It's clearly used to the presence of humans, and after you bribe it with some tasty morsels, it quickly decides to accompany you.\n\n[[s:lose.last-scanned]]\n[[s:gain.crow]]"
  },
  {
-  "idx": 550,
+  "idx": 804,
   "key": "Action.DisplayText.Text_216",
   "en": "The snow is deep, and the Monk is short. After making slow progress for a while, you decide to clear the way for him, at least until you reach a proper path. You're both cold and tired as you reach friendlier terrain, but you succeed!"
  },
  {
-  "idx": 551,
+  "idx": 806,
   "key": "Action.DisplayText.Text_222",
   "en": "You move slowly and quietly, staying still when the bird raises its head. Soon, you're close enough to reach it, and you quickly grab it. It doesn't put up a fight.\n\n[[s:gain.crow]]"
  },
  {
-  "idx": 552,
+  "idx": 807,
   "key": "Action.DisplayText.Text_217",
   "en": "The Monk sits down on a fallen tree trunk, catching his breath. \"Tell me,\" he says, \"do you believe in fate?\""
  },
  {
-  "idx": 553,
+  "idx": 808,
   "key": "Action.DisplayText.Text_167",
   "en": "\"That will do it!\" he exclaims. \"How kind of you to pay another man's debt! I wonder what happened to that poor fellow…\" The Innkeeper sighs and looks at the many hunting trophies adorning the walls."
  },
  {
-  "idx": 554,
+  "idx": 805,
   "key": "Action.DisplayText.Text_172",
   "en": "\"You have a good heart, and maybe that's what we need now,\" he smiles. \"I will help in this witchcraft of yours.\"\n\n[[s:progress.Recruit]]"
  },
  {
-  "idx": 555,
+  "idx": 812,
   "key": "Action.DisplayText.Text_173",
   "en": "\"Bring any silver you can find to me, and I'll prepare what you need.\" He thinks for a moment."
  },
  {
-  "idx": 556,
+  "idx": 811,
   "key": "Action.DisplayText.Text_223",
   "en": "The crow caws, as if offended, and hops several steps away, not afraid, but cautious."
  },
  {
-  "idx": 557,
+  "idx": 810,
   "key": "Action.DisplayText.Text_218",
   "en": "\"Wise!\" he laughs. \"Many threads of destiny are being spun right now, waiting to be entangled. Or woven into a new tapestry? Keep an eye on yours!\""
  },
  {
-  "idx": 558,
+  "idx": 809,
   "key": "Action.DisplayText.Text_168",
   "en": "The food is hearty and filling. Your resolve strengthens as you prepare to resume your quest. You save some leftovers for later.\n\n[[s:gain.dice.all]]\n[[s:gain.food]]"
  },
  {
-  "idx": 559,
+  "idx": 815,
   "key": "Action.DisplayText.Text_174",
   "en": "\"It's made of silver! You've brought this to the right place!\""
  },
  {
-  "idx": 560,
+  "idx": 814,
   "key": "Action.DisplayText.Text_219",
   "en": "\"Maybe it's for the best,\" he sighs. \"Destiny doesn't care whether you believe in it.\""
  },
  {
-  "idx": 561,
+  "idx": 813,
   "key": "Action.DisplayText.Text_169",
   "en": "\"I could help you,\" ponders the Innkeeper, \"but I can't leave my business before my money problem is solved…\""
  },
  {
-  "idx": 562,
+  "idx": 819,
   "key": "Action.DisplayText.Text_180",
   "en": "\"You're not one of those Beast hunters, are you?\" he asks. \"I have a long line of clients waiting for silver charms and amulets. I'll give you a good price for that.\"\n\n[[s:lose.last-scanned]]\n[[s:gain.coin.3]]\n[[s:gain.power.1]]"
  },
  {
-  "idx": 563,
+  "idx": 818,
   "key": "Action.DisplayText.Text_230",
   "en": "Searching the den, you find remnants of their previous victim. Some valuables remain.\n\n[[s:gain.coin.2]]"
  },
  {
-  "idx": 564,
+  "idx": 817,
   "key": "Action.DisplayText.Text_175",
   "en": "The Smith is a master of his craft, and his goods are of top quality.\n\n[tech]Use the Smith's Trade Stack.[/tech]"
  },
  {
-  "idx": 565,
+  "idx": 816,
   "key": "Action.DisplayText.Text_225",
   "en": "The snow is bloodied and trampled. You have no idea what you're looking at, but it's certain that something gruesome happened here. Was it the Beast?"
  },
  {
-  "idx": 566,
+  "idx": 823,
   "key": "Action.DisplayText.Text_181",
   "en": "On your guard, you go where you think the animal is. Soon, you stumble upon a set of tracks, too small for a wolf. Fighting your way through the snow and bushes, you follow. A warm welcome awaits you as a hunting dog, clearly lost, jumps toward you, overjoyed to see a human. It doesn't take much to convince it to follow you.\n\n[[s:gain.dog]]"
  },
  {
-  "idx": 567,
+  "idx": 822,
   "key": "Action.DisplayText.Text_231",
   "en": "There is nothing to be found here, you reckon, after a moment of digging through bones.\n\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 568,
+  "idx": 821,
   "key": "Action.DisplayText.Text_226",
   "en": "You pry open some of the crates, and among the frozen and damaged goods you find quite a large sum of money.\n[[cs:poi.cart.coins]]\n\n[[s:gain.coin.4]]"
  },
  {
-  "idx": 569,
+  "idx": 820,
   "key": "Action.DisplayText.Text_176",
   "en": "\"Pure silver!\" the Smith says, quickly evaluating your finding."
  },
  {
-  "idx": 570,
+  "idx": 827,
   "key": "Action.DisplayText.Text_182",
   "en": "You try to locate the animal by sound, but the wind's howling grows louder. You barely find your way back to the signpost in the rising blizzard.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
  }

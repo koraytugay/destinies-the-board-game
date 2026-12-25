@@ -1,401 +1,401 @@
 [
  {
-  "idx": 1539,
+  "idx": 13,
   "key": "ending.W.win",
   "en": "The Mayor returned, and he brought a tale of treachery! The townsfolk did not react kindly to the story of his wife's betrayal. Only at his behest, she found herself exiled, a sentence too lenient in the opinion of many. Was it kindness on his part, or was sentencing her to wandering in poverty a more cruel punishment in the end?\nThe Witch proudly watched her son regain his rightful place, and for many years to come she helped him guide the town toward a brighter future. Some called her a miracle worker, claiming no witchcraft could be used for good. In return, she offered only mysterious smiles."
  },
  {
-  "idx": 1540,
+  "idx": 14,
   "key": "finale.N.Recruit.2.fail",
   "en": "They leave the Church wary and jumping at shadows, not really the fighting force you imagined. The howl echoes somewhere in the darkness."
  },
  {
-  "idx": 1541,
+  "idx": 15,
   "key": "solo.extra.W.Ritual",
   "en": "Some claim to have seen the Beast gazing longingly at the village. Does people's compassion calm its rage?"
  },
  {
-  "idx": 1542,
+  "idx": 16,
   "key": "poi.fortuneteller.priest.present",
   "en": "You notice the Priest some distance away, deep in conversation with the Romani."
  },
  {
-  "idx": 1543,
+  "idx": 17,
   "key": "poi.abandoned.desc.inner.inside",
   "en": "Quiet darkness. A faint smell of herbs and dust. Neither the Mayor nor his wife, the Sorceress, are here. Books and ledgers lie on the table, along with some coins. The walls and the floor are decorated with animal hides."
  },
  {
-  "idx": 1545,
+  "idx": 19,
   "key": "Dialog.Text_100",
   "en": "Draw the final sigil."
  },
  {
-  "idx": 1546,
+  "idx": 20,
   "key": "finale.N.Recruit.4.beast.trap",
   "en": "Its limbs become entangled, and it falls flat on its face, bellowing in rage. Before it regains its footing, the militiamen are upon it, hacking at its flesh with swords and axes, stabbing with knives and spears… When you get close, it's already heavily wounded. It lets out one more mournful howl that sends the men reeling back, but you can clearly see its time is coming to an end. It tries to run, staggering back into darkness, breaking its bonds… You will find it soon enough."
  },
  {
-  "idx": 1547,
+  "idx": 21,
   "key": "Dialog.Text_101",
   "en": "Make a sacrifice of blood."
  },
  {
-  "idx": 1548,
+  "idx": 22,
   "key": "Dialog.Text_102",
   "en": "Curse the body; it's still half human."
  },
  {
-  "idx": 1549,
+  "idx": 23,
   "key": "Dialog.Text_103",
   "en": "Curse the soul; it's still fighting."
  },
  {
-  "idx": 1550,
+  "idx": 24,
   "key": "Dialog.Text_104",
   "en": "All is set. Finish the ritual."
  },
  {
-  "idx": 1552,
+  "idx": 25,
   "key": "Dialog.Text_105",
   "en": "All is set. Finish the ritual."
  },
  {
-  "idx": 1555,
+  "idx": 27,
   "key": "finale.W.recruit.5.confused.stableman",
   "en": "The Stableman looks around, confused."
  },
  {
-  "idx": 1563,
+  "idx": 36,
   "key": "Dialog.Text_120",
   "en": "Guide them to the Circle."
  },
  {
-  "idx": 1564,
+  "idx": 39,
   "key": "Dialog.Text_116",
   "en": "Draw the power from charms."
  },
  {
-  "idx": 1565,
+  "idx": 38,
   "key": "Dialog.Text_121",
   "en": "Call out to them."
  },
  {
-  "idx": 1566,
+  "idx": 41,
   "key": "Dialog.Text_117",
   "en": "Fire. Fire will fuel the curse!"
  },
  {
-  "idx": 1567,
+  "idx": 40,
   "key": "Dialog.Text_122",
   "en": "Choose the Innkeeper."
  },
  {
-  "idx": 1568,
+  "idx": 44,
   "key": "Dialog.Text_123",
   "en": "Choose the Old Pathfinder."
  },
  {
-  "idx": 1569,
+  "idx": 43,
   "key": "Dialog.Text_118",
   "en": "Break the final sigil, with devotion."
  },
  {
-  "idx": 1570,
+  "idx": 42,
   "key": "finale.W.Ritual.1.waste",
   "en": "You've performed many such ceremonies in your lifetime, but never with stakes as high as now. You stumble, you forget, you second-guess your actions… before the Standing Stones are restored, you waste so much time…"
  },
  {
-  "idx": 1571,
+  "idx": 46,
   "key": "Dialog.Text_119",
   "en": "Break the final sigil, with joy."
  },
  {
-  "idx": 1572,
+  "idx": 45,
   "key": "Dialog.Text_124",
   "en": "Choose the Romani King."
  },
  {
-  "idx": 1573,
+  "idx": 47,
   "key": "Dialog.Text_130",
   "en": "Choose the Old Pathfinder."
  },
  {
-  "idx": 1574,
+  "idx": 48,
   "key": "Dialog.Text_125",
   "en": "Choose the Poor Farmer."
  },
  {
-  "idx": 1575,
+  "idx": 49,
   "key": "Dialog.Text_131",
   "en": "Choose the Romani King."
  },
  {
-  "idx": 1576,
+  "idx": 50,
   "key": "Dialog.Text_126",
   "en": "Choose the Stableman."
  },
  {
-  "idx": 1577,
+  "idx": 51,
   "key": "poi.inn.desc.inner.money",
   "en": "The Innkeeper seems distraught. When you ask, he explains that his trading partner, carrying a substantial amount of coin, is days late. \"The path through the woods is growing dangerous,\" he explains. \"And I'm not sure about the Inn's future if I don't get the money soon…\""
  },
  {
-  "idx": 1578,
+  "idx": 52,
   "key": "Dialog.Text_132",
   "en": "Choose the Poor Farmer."
  },
  {
-  "idx": 1579,
+  "idx": 53,
   "key": "Dialog.Text_127",
   "en": "Choose the Priest."
  },
  {
-  "idx": 1580,
+  "idx": 54,
   "key": "Dialog.Text_133",
   "en": "Choose the Stableman."
  },
  {
-  "idx": 1581,
+  "idx": 55,
   "key": "Dialog.Text_128",
   "en": "Choose the Doctor."
  },
  {
-  "idx": 1582,
+  "idx": 56,
   "key": "Dialog.Text_129",
   "en": "Choose the Innkeeper."
  },
  {
-  "idx": 1583,
+  "idx": 57,
   "key": "Dialog.Text_134",
   "en": "Choose the Priest."
  },
  {
-  "idx": 1584,
+  "idx": 58,
   "key": "Dialog.Text_135",
   "en": "Choose the Doctor."
  },
  {
-  "idx": 1585,
+  "idx": 59,
   "key": "Dialog.Text_140",
   "en": "Speak the words of forgiveness."
  },
  {
-  "idx": 1586,
+  "idx": 60,
   "key": "Dialog.Text_136",
   "en": "Calm the old powers."
  },
  {
-  "idx": 1587,
+  "idx": 61,
   "key": "Dialog.Text_141",
   "en": "Call your son by his name."
  },
  {
-  "idx": 1588,
+  "idx": 62,
   "key": "Dialog.Text_142",
   "en": "Prepare to pray to the old gods."
  },
  {
-  "idx": 1589,
+  "idx": 63,
   "key": "Dialog.Text_137",
   "en": "Calm the townsfolk. The ritual must continue."
  },
  {
-  "idx": 1590,
+  "idx": 64,
   "key": "Dialog.Text_138",
   "en": "Let all join in prayer."
  },
  {
-  "idx": 1591,
+  "idx": 65,
   "key": "Dialog.Text_143",
   "en": "Prepare to make a sacrifice."
  },
  {
-  "idx": 1592,
+  "idx": 66,
   "key": "Dialog.Text_139",
   "en": "Let all form a circle."
  },
  {
-  "idx": 1593,
+  "idx": 67,
   "key": "Dialog.Text_144",
   "en": "You are ready. Break the curse."
  },
  {
-  "idx": 1594,
+  "idx": 68,
   "key": "finale.W.Ritual.3.othercharm",
   "en": "Not a charm of yarn and twigs like the ones that men once crafted to adorn the Stones, but a charm nonetheless. You place it in the Circle for the old gods to see."
  },
  {
-  "idx": 1595,
+  "idx": 69,
   "key": "Dialog.Text_150",
   "en": "Guide the power to the wolf."
  },
  {
-  "idx": 1596,
+  "idx": 70,
   "key": "Dialog.Text_145",
   "en": "You are ready. Break the curse."
  },
  {
-  "idx": 1597,
+  "idx": 71,
   "key": "Dialog.Text_200",
   "en": "Calm him down."
  },
  {
-  "idx": 1598,
+  "idx": 72,
   "key": "Dialog.Text_146",
   "en": "The Stones demand a sacrifice."
  },
  {
-  "idx": 1599,
+  "idx": 73,
   "key": "Dialog.Text_151",
   "en": "Guide the power to the man."
  },
  {
-  "idx": 1600,
+  "idx": 74,
   "key": "Dialog.Text_201",
   "en": "Take a closer look. Something is wrong."
  },
  {
-  "idx": 1601,
+  "idx": 75,
   "key": "Dialog.Text_147",
   "en": "Restore the old carvings."
  },
  {
-  "idx": 1602,
+  "idx": 76,
   "key": "Dialog.Text_202",
   "en": "Decipher the notes you found."
  },
  {
-  "idx": 1603,
+  "idx": 77,
   "key": "Dialog.Text_152",
   "en": "Scream his name."
  },
  {
-  "idx": 1604,
+  "idx": 78,
   "key": "Dialog.Text_148",
   "en": "Use a talisman to commune with the old powers."
  },
  {
-  "idx": 1605,
+  "idx": 79,
   "key": "Dialog.Text_153",
   "en": "Whisper his name."
  },
  {
-  "idx": 1606,
+  "idx": 80,
   "key": "Dialog.Text_203",
   "en": "Tell him of the Beast."
  },
  {
-  "idx": 1607,
+  "idx": 81,
   "key": "Dialog.Text_204",
   "en": "n recruit"
  },
  {
-  "idx": 1608,
+  "idx": 82,
   "key": "Dialog.Text_149",
   "en": "Speak the words of an old prayer."
  },
  {
-  "idx": 1609,
+  "idx": 83,
   "key": "Dialog.Text_154",
   "en": "Speak to the man inside. He must take control."
  },
  {
-  "idx": 1610,
+  "idx": 84,
   "key": "Dialog.Text_205",
   "en": "w ritual"
  },
  {
-  "idx": 1611,
+  "idx": 85,
   "key": "Dialog.Text_155",
   "en": "You can do nothing more. Surrender yourself to the Beast."
  },
  {
-  "idx": 1612,
+  "idx": 86,
   "key": "Dialog.Text_160",
   "en": "Ask the Fortuneteller about the Clever Girl."
  },
  {
-  "idx": 1613,
+  "idx": 87,
   "key": "Dialog.Text_210",
   "en": "Ask what troubles him."
  },
  {
-  "idx": 1614,
+  "idx": 88,
   "key": "Dialog.Text_161",
   "en": "Let the Fortuneteller divine your fate for 1 [[i:coin]]."
  },
  {
-  "idx": 1615,
+  "idx": 89,
   "key": "Dialog.Text_206",
   "en": "n silver"
  },
  {
-  "idx": 1616,
+  "idx": 90,
   "key": "Dialog.Text_156",
   "en": "Open the door."
  },
  {
-  "idx": 1617,
+  "idx": 91,
   "key": "Dialog.Text_157",
   "en": "Search the house."
  },
  {
-  "idx": 1618,
+  "idx": 92,
   "key": "Dialog.Text_162",
   "en": "Ask the Fortuneteller about your destiny."
  },
  {
-  "idx": 1619,
+  "idx": 93,
   "key": "Dialog.Text_207",
   "en": "w recruit"
  },
  {
-  "idx": 1620,
+  "idx": 96,
   "key": "Dialog.Text_163",
   "en": "Ask the Fortuneteller about an item."
  },
  {
-  "idx": 1621,
+  "idx": 95,
   "key": "Dialog.Text_158",
   "en": "Look around outside."
  },
  {
-  "idx": 1622,
+  "idx": 94,
   "key": "Dialog.Text_208",
   "en": "h silver"
  },
  {
-  "idx": 1623,
+  "idx": 98,
   "key": "Dialog.Text_209",
   "en": "h ritual"
  },
  {
-  "idx": 1624,
+  "idx": 97,
   "key": "Dialog.Text_164",
   "en": "Let the Romani purify a ritual item."
  },
  {
-  "idx": 1625,
+  "idx": 99,
   "key": "Dialog.Text_165",
   "en": "Sell a ritual item to the Romani."
  },
  {
-  "idx": 1626,
+  "idx": 100,
   "key": "Dialog.Text_170",
   "en": "Ask the Poor Farmer about an item."
  },
  {
-  "idx": 1627,
+  "idx": 101,
   "key": "Action.DisplayText.CustomButton2Text_1",
   "en": "Take the chalice, but leave an offering in return. (2 [[i:coin]].)"
  },
  {
-  "idx": 1628,
+  "idx": 102,
   "key": "Dialog.Text_166",
   "en": "Speak in defense of the Priest."
  },
  {
-  "idx": 1629,
+  "idx": 103,
   "key": "Dialog.Text_171",
   "en": "See what he has to sell."
  }

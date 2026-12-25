@@ -1,126 +1,126 @@
-#1279 lint: peşindekiler is "pursuers" here, not followers
-#1140 lint: "seem familiar" = Tanıdık geliyorlar
-#665: Tanrı'nın kulları kept (user: either is fine, original probably better)
-#1134: current line kept (user: original is better than naming the pain)
-#447: not worth changing; the two 'Lure it with food' buttons (#68, #447) may differ (user)
-#30: current wording judged as good as the proposal
-#165: current wording judged as good as the proposal
-#290: current wording judged as good as the proposal
-#297: current wording judged as good as the proposal
-#402: current wording judged as good as the proposal
-#407: current wording judged as good as the proposal
-#443: current wording judged as good as the proposal
-#476: current wording judged as good as the proposal
-#548: current wording judged as good as the proposal
-#679: current wording judged as good as the proposal
-#682: current wording judged as good as the proposal
-#953: current wording judged as good as the proposal
-#1016: current wording judged as good as the proposal
-#1033: current wording judged as good as the proposal
-#1092: current wording judged as good as the proposal
-#1316: current wording judged as good as the proposal
-#1409: current wording judged as good as the proposal
-#1613: current wording judged as good as the proposal
-#293: 'herkese duyuruyorsun' kept (make your presence known; villagers gather)
-#606: 'Ancak gerektiği kadarını' already means just enough
-#1026: 'Beni öldürsen bile hiçbir şey değişmez' renders 'in any way that matters'
-#1742: 'uzun zamandır bekliyordun' natural for 'Long have you waited'
-#1667: 'ancak uzaktan tanık olduğun' natural for 'only barely witnessed'
-#1176: 'Hem anlatacak öyle bir hikâyesi var ki!' natural spoken Turkish
-#1495: no comma needed in 'kasabalılara sana güvenmeleri için'
-#408: 'duruyordu' kept (user: either is fine)
-#1358: 'toplantınızda' kept (user)
-#1352: word order kept (user: original is better)
-#1167: 'parçalanmış' kept (user)
-#1043: 'çabucak kendine getiriyor' kept; 'şaşırtıcı derecede etkili' is a calque
-#506: 'Canavar mı kaçırdı?' kept; kaçırmak fits a beast carrying off
-#35: 'Kararlılığın yeter.' kept; a No button: your resolve will do (user)
-#465: "karın içinde yatıyor" kept; user judged it fine (full review 3)
-#373: "kasabalıların alayları arasında" kept; user judged it fine (full review 3)
-#601: "Ne o tekinsiz hava ne de ... yardım ediyor" kept; user judged it fine (full review 3)
-#1209: "gülmeye başlıyor" kept; user judged it fine (full review 3)
-#1440: "gözlerini kaplayan" and missing "unsteady" kept; user judged it fine (full review 3)
-#1315: "Canını ... alıyorsun" kept; user judged it fine (full review 3)
-#1170: 'biliyordur' kept; 'will know' can be a guess; user judged it fine (full review 3)
-#344: 'ılık' kept for 'warm to the touch'; consistent with #465 (user, full review 3)
-#1398: 'Demirci bu işlerden anlar.' kept for 'should know'; hint line (user, full review 3)
-#1473: 'hayırlı arayış' kept for 'righteous quests' (user, full review 3)
-#975: 'Büyücü Kadın diyor' kept (present tense gossip) for 'some called her' (user, full review 3)
-#127: 'sokaklar' kept for 'the street' (user, full review 3)
-#157: 'bakışlarını' kept for 'gaze' (user, full review 3)
-#1460: 'parşömen parçaları, ... tılsımlar' kept (user, full review 3)
-#1252: 'hiç yoktan' kept for 'out of nowhere' (user, full review 3)
-#660: 'hak ettin' kept for 'you deserve' (user, full review 3)
-#1356: 'cesaretlendirip' and 'çok geçmeden' kept (user, full review 3)
-#1487: 'savrulduğunda' kept for 'was cast' (user, full review 3)
-#1536: 'o doymak bilmez' and the two 'artık' kept (user, full review 3)
-#1670: 'bir insandı' kept for 'a man' (user, full review 3)
-#1757: 'bir soluk vererek' kept for 'gasp' (user, full review 3)
-#1413: 'birbirinden karanlık patikalar' kept for 'pitch black paths' (user, full review 3)
-#484: 'atana dek ... almış oluyorsun bile' kept (user, full review 3)
-#237: 'o lanet Canavar'ı' kept for 'unholy Beast' (user, full review 3)
-#238: same as #237
-#636: 'Burada oyalanmamak gerektiğini bilecek kadar akıllısın' and 'ulumasının' kept (user, full review 3)
-#989: 'Roman Kampı'nın Ticaret destesi' kept; same stack as #952 (user, full review 3)
-#1177: 'anlatırken Taşlar sözlerini yankılıyor' kept (user, full review 3 round 3)
-#536: 'teklifine bakıp' kept for 'seeing your offering' (user, full review 3 round 3)
-#248: user kept "onu" (round 5, back-translation)
-#1540: user kept "Kilise'den tedirgin ... değildi" (round 5)
-#345: user kept "lanet pençesini tümüyle geçirecek" (round 6)
-#551: user kept "donup kalarak ... ilerliyorsun" (round 6)
-#963: user kept "göze alıyormuşsun gibi hissediyorsun" (round 6)
-#1306: user kept "yakında bulduğun" (round 6)
-#11: user kept "bulması zordur" (round 7)
-#1167: user kept "tam olarak bilmiyordu" (round 7)
-#1395: current line kept (user: "yapmamıştın" was fine, maybe slightly better)
-#1461: "onu" kept; nobody would take the land as what is harnessed by magic, so the current line is defensible
-#20: 'canavarca ceset' kept for 'monstrous corpse'; defensible
-#1465: 'sesindeki güven sahte duruyor' kept; defensible
-#1476: 'kastan ve sinirden bir dağ' kept; natural for 'muscle and sinew'
-#1528: 'Aradaki ilişki tümden kopmamış' kept; defensible
-#1179: 'tuhaf bir his duyuyorsun' kept; defensible
-#1239: 'tetikte bakışları altında' kept; defensible
-#1637: 'ara' kept for 'search' a place, as in the other search buttons
-#1652: same as #1637
-#9: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#124: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#159: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#190: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#295: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#451: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#499: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#570: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#581: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#652: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#806: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#960: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1081: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1088: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1106: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1110: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1143: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1158: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1160: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1192: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1249: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1250: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1260: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1270: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1276: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1410: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1518: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1520: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1529: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1546: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1609: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#1702: previous wording kept; user: round 17 proposal was a nitpick, not an error
-#492: current line kept (user)
-#624: current line kept (user)
-#630: current line kept (user)
-#715: current line kept (user)
-#966: current line kept (user)
-#1003: current line kept (user)
-#1141: current line kept (user)
-#1278: current line kept (user)
-#1330: current line kept (user)
-#1594: current line kept (user)
+#1533 lint: peşindekiler is "pursuers" here, not followers
+#1394 lint: "seem familiar" = Tanıdık geliyorlar
+#919: Tanrı'nın kulları kept (user: either is fine, original probably better)
+#1388: current line kept (user: original is better than naming the pain)
+#700: not worth changing; the two 'Lure it with food' buttons (#322, #700) may differ (user)
+#284: current wording judged as good as the proposal
+#419: current wording judged as good as the proposal
+#544: current wording judged as good as the proposal
+#551: current wording judged as good as the proposal
+#656: current wording judged as good as the proposal
+#661: current wording judged as good as the proposal
+#696: current wording judged as good as the proposal
+#732: current wording judged as good as the proposal
+#802: current wording judged as good as the proposal
+#933: current wording judged as good as the proposal
+#936: current wording judged as good as the proposal
+#1207: current wording judged as good as the proposal
+#1270: current wording judged as good as the proposal
+#1287: current wording judged as good as the proposal
+#1346: current wording judged as good as the proposal
+#1570: current wording judged as good as the proposal
+#1663: current wording judged as good as the proposal
+#87: current wording judged as good as the proposal
+#547: 'herkese duyuruyorsun' kept (make your presence known; villagers gather)
+#859: 'Ancak gerektiği kadarını' already means just enough
+#1280: 'Beni öldürsen bile hiçbir şey değişmez' renders 'in any way that matters'
+#216: 'uzun zamandır bekliyordun' natural for 'Long have you waited'
+#142: 'ancak uzaktan tanık olduğun' natural for 'only barely witnessed'
+#1430: 'Hem anlatacak öyle bir hikâyesi var ki!' natural spoken Turkish
+#1749: no comma needed in 'kasabalılara sana güvenmeleri için'
+#662: 'duruyordu' kept (user: either is fine)
+#1612: 'toplantınızda' kept (user)
+#1606: word order kept (user: original is better)
+#1421: 'parçalanmış' kept (user)
+#1297: 'çabucak kendine getiriyor' kept; 'şaşırtıcı derecede etkili' is a calque
+#759: 'Canavar mı kaçırdı?' kept; kaçırmak fits a beast carrying off
+#290: 'Kararlılığın yeter.' kept; a No button: your resolve will do (user)
+#720: "karın içinde yatıyor" kept; user judged it fine (full review 3)
+#627: "kasabalıların alayları arasında" kept; user judged it fine (full review 3)
+#855: "Ne o tekinsiz hava ne de ... yardım ediyor" kept; user judged it fine (full review 3)
+#1463: "gülmeye başlıyor" kept; user judged it fine (full review 3)
+#1694: "gözlerini kaplayan" and missing "unsteady" kept; user judged it fine (full review 3)
+#1569: "Canını ... alıyorsun" kept; user judged it fine (full review 3)
+#1424: 'biliyordur' kept; 'will know' can be a guess; user judged it fine (full review 3)
+#598: 'ılık' kept for 'warm to the touch'; consistent with #720 (user, full review 3)
+#1652: 'Demirci bu işlerden anlar.' kept for 'should know'; hint line (user, full review 3)
+#1727: 'hayırlı arayış' kept for 'righteous quests' (user, full review 3)
+#1229: 'Büyücü Kadın diyor' kept (present tense gossip) for 'some called her' (user, full review 3)
+#381: 'sokaklar' kept for 'the street' (user, full review 3)
+#411: 'bakışlarını' kept for 'gaze' (user, full review 3)
+#1714: 'parşömen parçaları, ... tılsımlar' kept (user, full review 3)
+#1506: 'hiç yoktan' kept for 'out of nowhere' (user, full review 3)
+#914: 'hak ettin' kept for 'you deserve' (user, full review 3)
+#1609: 'cesaretlendirip' and 'çok geçmeden' kept (user, full review 3)
+#1741: 'savrulduğunda' kept for 'was cast' (user, full review 3)
+#10: 'o doymak bilmez' and the two 'artık' kept (user, full review 3)
+#144: 'bir insandı' kept for 'a man' (user, full review 3)
+#231: 'bir soluk vererek' kept for 'gasp' (user, full review 3)
+#1667: 'birbirinden karanlık patikalar' kept for 'pitch black paths' (user, full review 3)
+#740: 'atana dek ... almış oluyorsun bile' kept (user, full review 3)
+#490: 'o lanet Canavar'ı' kept for 'unholy Beast' (user, full review 3)
+#493: same as #490
+#888: 'Burada oyalanmamak gerektiğini bilecek kadar akıllısın' and 'ulumasının' kept (user, full review 3)
+#1243: 'Roman Kampı'nın Ticaret destesi' kept; same stack as #1206 (user, full review 3)
+#1431: 'anlatırken Taşlar sözlerini yankılıyor' kept (user, full review 3 round 3)
+#790: 'teklifine bakıp' kept for 'seeing your offering' (user, full review 3 round 3)
+#503: user kept "onu" (round 5, back-translation)
+#14: user kept "Kilise'den tedirgin ... değildi" (round 5)
+#599: user kept "lanet pençesini tümüyle geçirecek" (round 6)
+#806: user kept "donup kalarak ... ilerliyorsun" (round 6)
+#1217: user kept "göze alıyormuşsun gibi hissediyorsun" (round 6)
+#1560: user kept "yakında bulduğun" (round 6)
+#265: user kept "bulması zordur" (round 7)
+#1421: user kept "tam olarak bilmiyordu" (round 7)
+#1649: current line kept (user: "yapmamıştın" was fine, maybe slightly better)
+#1715: "onu" kept; nobody would take the land as what is harnessed by magic, so the current line is defensible
+#274: 'canavarca ceset' kept for 'monstrous corpse'; defensible
+#1719: 'sesindeki güven sahte duruyor' kept; defensible
+#1730: 'kastan ve sinirden bir dağ' kept; natural for 'muscle and sinew'
+#2: 'Aradaki ilişki tümden kopmamış' kept; defensible
+#1433: 'tuhaf bir his duyuyorsun' kept; defensible
+#1493: 'tetikte bakışları altında' kept; defensible
+#111: 'ara' kept for 'search' a place, as in the other search buttons
+#127: same as #111
+#263: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#378: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#413: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#444: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#548: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#705: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#754: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#827: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#832: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#905: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1062: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1214: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1335: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1342: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1360: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1364: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1397: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1412: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1414: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1446: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1503: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1504: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1514: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1524: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1530: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1664: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1772: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#1774: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#3: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#20: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#83: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#178: previous wording kept; user: round 17 proposal was a nitpick, not an error
+#745: current line kept (user)
+#881: current line kept (user)
+#884: current line kept (user)
+#969: current line kept (user)
+#1220: current line kept (user)
+#1257: current line kept (user)
+#1395: current line kept (user)
+#1532: current line kept (user)
+#1583: current line kept (user)
+#68: current line kept (user)

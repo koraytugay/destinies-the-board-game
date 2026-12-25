@@ -1,401 +1,401 @@
 [
  {
-  "idx": 567,
+  "idx": 2068,
   "key": "Dialog.Text_131",
   "en": "Begin the ritual."
  },
  {
-  "idx": 568,
+  "idx": 2069,
   "key": "Dialog.Text_132",
   "en": "The criminals are waiting."
  },
  {
-  "idx": 569,
+  "idx": 2070,
   "key": "Dialog.Text_133",
   "en": "The followers are ready. Begin."
  },
  {
-  "idx": 570,
+  "idx": 2071,
   "key": "Dialog.Text_134",
   "en": "Your friends are waiting."
  },
  {
-  "idx": 573,
+  "idx": 2074,
   "key": "Dialog.Text_137",
   "en": "Make the sacrifice."
  },
  {
-  "idx": 576,
+  "idx": 2077,
   "key": "Dialog.Text_138",
   "en": "Speak the incantation of Saint Andrew."
  },
  {
-  "idx": 572,
+  "idx": 2073,
   "key": "Dialog.Text_141",
   "en": "Spill more blood."
  },
  {
-  "idx": 574,
+  "idx": 2075,
   "key": "Dialog.Text_142",
   "en": "Speak the spell perfectly."
  },
  {
-  "idx": 575,
+  "idx": 2076,
   "key": "Dialog.Text_143",
   "en": "Spill your blood."
  },
  {
-  "idx": 585,
+  "idx": 2086,
   "key": "Dialog.Text_148",
   "en": "You've learned much. Use your arcane knowledge."
  },
  {
-  "idx": 586,
+  "idx": 2087,
   "key": "Dialog.Text_149",
   "en": "You've endured much. Resist it."
  },
  {
-  "idx": 578,
+  "idx": 2079,
   "key": "Dialog.Text_150",
   "en": "You are pure. And you're not alone."
  },
  {
-  "idx": 579,
+  "idx": 2080,
   "key": "Dialog.Text_151",
   "en": "Trick her!"
  },
  {
-  "idx": 582,
+  "idx": 2083,
   "key": "Dialog.Text_152",
   "en": "Lie to her!"
  },
  {
-  "idx": 583,
+  "idx": 2084,
   "key": "Dialog.Text_153",
   "en": "Speak the words of power."
  },
  {
-  "idx": 588,
+  "idx": 2089,
   "key": "Dialog.Text_154",
   "en": "Strike down the gate."
  },
  {
-  "idx": 600,
+  "idx": 2101,
   "key": "Dialog.Text_159",
   "en": "Restore the carving."
  },
  {
-  "idx": 589,
+  "idx": 2090,
   "key": "Dialog.Text_160",
   "en": "Imbue the carving with power."
  },
  {
-  "idx": 594,
+  "idx": 2095,
   "key": "Dialog.Text_161",
   "en": "Protect yourself!"
  },
  {
-  "idx": 595,
+  "idx": 2096,
   "key": "Dialog.Text_162",
   "en": "Endure it."
  },
  {
-  "idx": 598,
+  "idx": 2099,
   "key": "Dialog.Text_163",
   "en": "You are pure, and you will remain so."
  },
  {
-  "idx": 603,
+  "idx": 2104,
   "key": "Dialog.Text_164",
   "en": "You are pure, and you will remain so."
  },
  {
-  "idx": 604,
+  "idx": 2105,
   "key": "Dialog.Text_165",
   "en": "You are proud of your wickedness."
  },
  {
-  "idx": 607,
+  "idx": 2108,
   "key": "Dialog.Text_166",
   "en": "You are proud of your wickedness."
  },
  {
-  "idx": 615,
+  "idx": 2116,
   "key": "Dialog.Text_167",
   "en": "Bargain. Maybe there's something she wants."
  },
  {
-  "idx": 619,
+  "idx": 2120,
   "key": "Dialog.Text_168",
   "en": "Plead. Hasn't she done enough?"
  },
  {
-  "idx": 621,
+  "idx": 2122,
   "key": "Dialog.Text_169",
   "en": "Or maybe… she's willing to play a game of dice?"
  },
  {
-  "idx": 606,
+  "idx": 2107,
   "key": "Dialog.Text_170",
   "en": "You were given a promise, once."
  },
  {
-  "idx": 610,
+  "idx": 2111,
   "key": "Dialog.Text_171",
   "en": "You will fight mentally."
  },
  {
-  "idx": 612,
+  "idx": 2113,
   "key": "Dialog.Text_172",
   "en": "You will fight bodily."
  },
  {
-  "idx": 622,
+  "idx": 2123,
   "key": "Dialog.Text_175",
   "en": "Follow the longer, safer path."
  },
  {
-  "idx": 626,
+  "idx": 2127,
   "key": "Dialog.Text_176",
   "en": "Follow the quick, perilous path."
  },
  {
-  "idx": 635,
+  "idx": 2135,
   "key": "Dialog.Text_179",
   "en": "Lift them up!"
  },
  {
-  "idx": 624,
+  "idx": 2125,
   "key": "Dialog.Text_180",
   "en": "Jump into the water!"
  },
  {
-  "idx": 625,
+  "idx": 2126,
   "key": "Dialog.Text_181",
   "en": "It's not worth the risk. Leave them."
  },
  {
-  "idx": 630,
+  "idx": 2131,
   "key": "Dialog.Text_182",
   "en": "Force it open!"
  },
  {
-  "idx": 633,
+  "idx": 2134,
   "key": "Dialog.Text_183",
   "en": "Unlock it!"
  },
  {
-  "idx": 634,
+  "idx": 2136,
   "key": "Dialog.Text_184",
   "en": "Kill him!"
  },
  {
-  "idx": 636,
+  "idx": 2139,
   "key": "Dialog.Text_185",
   "en": "Distract him!"
  },
  {
-  "idx": 639,
+  "idx": 2142,
   "key": "Dialog.Text_186",
   "en": "You're close. Sneak to the chapel."
  },
  {
-  "idx": 643,
+  "idx": 2144,
   "key": "Dialog.Text_187",
   "en": "Forget about stealth! Run to the chapel!"
  },
  {
-  "idx": 645,
+  "idx": 2148,
   "key": "Dialog.Text_188",
   "en": "Run to the chapel!"
  },
  {
-  "idx": 648,
+  "idx": 2152,
   "key": "Dialog.Text_189",
   "en": "Fight your way to the chapel!"
  },
  {
-  "idx": 638,
+  "idx": 2137,
   "key": "Dialog.Text_190",
   "en": "Heaven is watching. Just call upon it!"
  },
  {
-  "idx": 640,
+  "idx": 2141,
   "key": "Dialog.Text_191",
   "en": "Sacrifice your companions!"
  },
  {
-  "idx": 642,
+  "idx": 2145,
   "key": "Dialog.Text_192",
   "en": "Break through!"
  },
  {
-  "idx": 655,
+  "idx": 2158,
   "key": "Dialog.Text_196",
   "en": "The Grave Robber knows many secret paths through the city."
  },
  {
-  "idx": 659,
+  "idx": 2160,
   "key": "Dialog.Text_197",
   "en": "The Courier knows how to remain unseen."
  },
  {
-  "idx": 664,
+  "idx": 2165,
   "key": "Dialog.Text_198",
   "en": "The Smith is well liked; he'll be easily accepted."
  },
  {
-  "idx": 668,
+  "idx": 2169,
   "key": "Dialog.Text_199",
   "en": "The criminals know the Shady Trader well."
  },
  {
-  "idx": 577,
+  "idx": 2078,
   "key": "Dialog.Text_200",
   "en": "The Burglar is perfect for this kind of job, but he is not well respected."
  },
  {
-  "idx": 580,
+  "idx": 2081,
   "key": "Dialog.Text_201",
   "en": "Everyone knows the Master Thief's skills."
  },
  {
-  "idx": 581,
+  "idx": 2082,
   "key": "Dialog.Text_202",
   "en": "The Bandit Leader commands respect among the criminals."
  },
  {
-  "idx": 584,
+  "idx": 2085,
   "key": "Dialog.Text_203",
   "en": "You need a diversion. Distract the guards!"
  },
  {
-  "idx": 587,
+  "idx": 2088,
   "key": "Dialog.Text_204",
   "en": "You need a diversion! Set buildings on fire!"
  },
  {
-  "idx": 591,
+  "idx": 2092,
   "key": "Dialog.Text_205",
   "en": "Sneak slowly through the hidden passages."
  },
  {
-  "idx": 592,
+  "idx": 2093,
   "key": "Dialog.Text_206",
   "en": "Go fast, but try to avoid attention."
  },
  {
-  "idx": 597,
+  "idx": 2098,
   "key": "Dialog.Text_208",
   "en": "Call upon the Heavens!"
  },
  {
-  "idx": 602,
+  "idx": 2103,
   "key": "Dialog.Text_209",
   "en": "Leave everyone behind and run to the chapel!"
  },
  {
-  "idx": 590,
+  "idx": 2091,
   "key": "Dialog.Text_210",
   "en": "Fight your way to the chapel!"
  },
  {
-  "idx": 593,
+  "idx": 2094,
   "key": "Dialog.Text_211",
   "en": "Sneak toward the chapel, unseen."
  },
  {
-  "idx": 596,
+  "idx": 2097,
   "key": "Dialog.Text_212",
   "en": "Force him out of your way."
  },
  {
-  "idx": 599,
+  "idx": 2100,
   "key": "Dialog.Text_213",
   "en": "Demand to be let through."
  },
  {
-  "idx": 601,
+  "idx": 2102,
   "key": "Dialog.Text_214",
   "en": "Everyone can be bought. Pay 3 [[i:coin]] for his silence."
  },
  {
-  "idx": 605,
+  "idx": 2106,
   "key": "Dialog.Text_215",
   "en": "Abandon your dignity and pretend to be a guest running from the fight."
  },
  {
-  "idx": 611,
+  "idx": 2112,
   "key": "Dialog.Text_216",
   "en": "Crawl in through a drain!"
  },
  {
-  "idx": 613,
+  "idx": 2114,
   "key": "Dialog.Text_217",
   "en": "Climb the walls!"
  },
  {
-  "idx": 618,
+  "idx": 2119,
   "key": "Dialog.Text_218",
   "en": "Fight your way through the gate!"
  },
  {
-  "idx": 609,
+  "idx": 2110,
   "key": "Dialog.Text_221",
   "en": "The craftsmen from the refugee camp are strong and determined."
  },
  {
-  "idx": 614,
+  "idx": 2115,
   "key": "Dialog.Text_222",
   "en": "The Gatekeeper and his men have been defending this gate for years."
  },
  {
-  "idx": 617,
+  "idx": 2118,
   "key": "Dialog.Text_223",
   "en": "The Abbess's followers are selfless and ready for sacrifices."
  },
  {
-  "idx": 620,
+  "idx": 2121,
   "key": "Dialog.Text_224",
   "en": "The Captain's guards are hardened fighters."
  },
  {
-  "idx": 623,
+  "idx": 2124,
   "key": "Dialog.Text_225",
   "en": "The Councilman brought many allies."
  },
  {
-  "idx": 628,
+  "idx": 2129,
   "key": "Dialog.Text_226",
   "en": "The late Bishop's followers are driven by righteous zeal."
  },
  {
-  "idx": 629,
+  "idx": 2130,
   "key": "Dialog.Text_227",
   "en": "The Knight has been waiting a long time for a chance to prove himself."
  },
  {
-  "idx": 627,
+  "idx": 2128,
   "key": "Dialog.Text_231",
   "en": "Speak with the voice of Heaven."
  },
  {
-  "idx": 631,
+  "idx": 2132,
   "key": "Dialog.Text_232",
   "en": "Force their obedience."
  },
  {
-  "idx": 632,
+  "idx": 2133,
   "key": "Dialog.Text_233",
   "en": "Guide their righteous path."
  },
  {
-  "idx": 641,
+  "idx": 2140,
   "key": "Dialog.Text_236",
   "en": "Lead, and let her follow!"
  },
  {
-  "idx": 644,
+  "idx": 2143,
   "key": "Dialog.Text_237",
   "en": "Hold. Hers is the conquest."
  }

@@ -1,166 +1,166 @@
 [
  {
-  "idx": 723,
+  "idx": 977,
   "key": "Action.DisplayText.Text_404",
   "en": "With calm efficiency that no one, including yourself, would suspect of you, you craft order from the surrounding chaos. Men flank the monster while you, unwilling to put anyone else in such danger, take the central position. As expected, monstrous claws soon cut your skin, despite your best effort to dodge them."
  },
  {
-  "idx": 730,
+  "idx": 984,
   "key": "Action.DisplayText.Text_406",
   "en": "[[s:finale.N.Recruit.5.youlie]] [[s:finale.N.Recruit.5.inspired]] It tries to run, scattering the opposing militiamen, but judging by the trail of blood, you will catch up to it soon enough."
  },
  {
-  "idx": 736,
+  "idx": 990,
   "key": "Action.DisplayText.Text_407",
   "en": "You do the best thing you can think of. You stand at the center of the surrounding chaos, making yourself a target that you hope the Beast will notice, giving your men time to regroup. [[s:finale.N.Recruit.5.graze]]"
  },
  {
-  "idx": 786,
+  "idx": 1037,
   "key": "Action.DisplayText.Text_390",
   "en": "[[s:finale.N.Recruit.5.youlie]] [[s:finale.N.Recruit.5.inspired]] It tries to run, scattering the opposing militiamen, but judging by the trail of blood, you will catch up to it soon enough."
  },
  {
-  "idx": 802,
+  "idx": 1059,
   "key": "Action.DisplayText.Text_395",
   "en": "[[s:finale.N.Recruit.4.howl]] The Beast moves in the darkness, straight through the path you've set. Get ready![[s:finale.N.Recruit.4.workfast]] [[s:finale.N.Recruit.4.settrap]] [[s:finale.N.Recruit.4.bait]]"
  },
  {
-  "idx": 806,
+  "idx": 1062,
   "key": "Action.DisplayText.Text_501",
   "en": "The Stones, bathed in the pale moonlight, are silent. You know the path leading here well, but few venture onto this rocky hill, especially in the winter."
  },
  {
-  "idx": 809,
+  "idx": 1066,
   "key": "Action.DisplayText.Text_397",
   "en": "[[s:finale.N.Recruit.4.workfast]] [[s:finale.N.Recruit.4.settrap]] [[s:finale.N.Recruit.4.bait]] [[s:finale.N.Recruit.4.howl]] And then the Beast comes."
  },
  {
-  "idx": 813,
+  "idx": 1070,
   "key": "Action.DisplayText.Text_398",
   "en": "[[s:finale.N.Recruit.4.beast.perish]] [[s:finale.N.Recruit.4.beast.trap]] It won't run far in this state."
  },
  {
-  "idx": 885,
+  "idx": 1141,
   "key": "finale.N.Recruit.4.fail",
   "en": "As the men move out to prepare, someone screams in the dark! Blood splashes on the snow. Something huge moves just outside the circle of light… The militia huddles around you in the center of the square, desperately peering into the blackness. But the Beast is gone, again. How can something so large move so quietly? No time for any more preparations. It will soon return."
  },
  {
-  "idx": 908,
+  "idx": 1161,
   "key": "Action.DisplayText.Text_601",
   "en": "You wake up the next morning with vague memories of drinking and gambling, but the details are hazy. After a quick check, you notice that your coin purse feels noticeably heavier.\n\n[[s:gain.coin.1]]"
  },
  {
-  "idx": 910,
+  "idx": 1167,
   "key": "Action.DisplayText.Text_602",
   "en": "You wake up the next morning with no recollection of last night's events. Your coin purse feels lighter, and everyone is much friendlier.\n\n[[s:lose.coin.1]]"
  },
  {
-  "idx": 925,
+  "idx": 1176,
   "key": "Action.DisplayText.Text_605",
   "en": "[[s:poi.fortuneteller.priest.followup]] \"Believe it or not, you were of much help to me.\""
  },
  {
-  "idx": 928,
+  "idx": 1181,
   "key": "Action.DisplayText.Text_606",
   "en": "You walk into the blackness, doing your best not to lose your way. Unsure what you're searching for, you notice unknown sigils carved into the trees, marking a path! [[s:poi.woods.heart]]"
  },
  {
-  "idx": 931,
+  "idx": 1186,
   "key": "Action.DisplayText.Text_607",
   "en": "You walk into the blackness, with no plan or preparation. Hours later, tired and cold, you count yourself lucky for even finding your way back…\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 937,
+  "idx": 1188,
   "key": "Action.DisplayText.Text_613",
   "en": "The Clever Girl walks South, toward the Romani Camp."
  },
  {
-  "idx": 938,
+  "idx": 1192,
   "key": "Action.DisplayText.Text_614",
   "en": "The Lair is no more. Will the woods be safer now?"
  },
  {
-  "idx": 943,
+  "idx": 1197,
   "key": "Action.DisplayText.Text_615",
   "en": "The Mayor's House offers nothing more to find."
  },
  {
-  "idx": 944,
+  "idx": 1198,
   "key": "Action.DisplayText.Text_620",
   "en": "The prayer goes unanswered. The Stones are dead and silent. Sadness permeates this place.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 945,
+  "idx": 1199,
   "key": "Action.DisplayText.Text_570",
   "en": "This is not a genuine ritual item. Your offer is rejected. \"Should you really be meddling in matters beyond your understanding?\" asks the Fortuneteller. The old women laugh."
  },
  {
-  "idx": 947,
+  "idx": 1201,
   "key": "Action.DisplayText.Text_621",
   "en": "You pray to the gods long forgotten. Forgotten, but not dead. You feel a presence, ancient beyond measure, accompanying you among the old Stones.\nYou know, somehow, that it's neither the right time nor the place for it to awaken, but as it fades, it leaves something behind…\n\n[[s:gain.talisman]]"
  },
  {
-  "idx": 948,
+  "idx": 1202,
   "key": "Action.DisplayText.Text_616",
   "en": "The woods are dangerous. There are no more reasons to risk approaching the cart."
  },
  {
-  "idx": 951,
+  "idx": 1205,
   "key": "Action.DisplayText.Text_622",
   "en": "The Stones have shown all there was to show. They are silent now, waiting.\n\n[[s:gain.dice.all]]"
  },
  {
-  "idx": 952,
+  "idx": 1206,
   "key": "Action.DisplayText.Text_572",
   "en": "[[s:poi.fortuneteller.trade]]\n\n[tech]Use the Romani Camp's Trade Stack.[/tech]"
  },
  {
-  "idx": 953,
+  "idx": 1207,
   "key": "Action.DisplayText.Text_617",
   "en": "You close your eyes, touching the icy rock, feeling the traces of ages on it. There's a darkness in this place, brought here by a vile ritual, disrupting your meditation. Glimpses of visions cross your mind. Rats feast, scythe and sword rise. Flames consume all. You understand nothing but the terror.\nYou leave in a hurry, with a lingering feeling there's more to be seen here.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]\n[[s:lose.dice.all]]"
  },
  {
-  "idx": 955,
+  "idx": 1209,
   "key": "Action.DisplayText.Text_623",
   "en": "Many tracks - unusual for this place that's usually deserted. Drops of dried blood. Marks of flame on stone and earth. Remnants of a protective salt circle still remain, albeit broken. You manage to salvage some.\n\n[[s:gain.salt]]"
  },
  {
-  "idx": 956,
+  "idx": 1210,
   "key": "Action.DisplayText.Text_618",
   "en": "You close your eyes, touching the icy rock, feeling the traces of ages on it. Minutes pass, maybe hours, as disjointed visions assault your mind. You strain your will to remember what you've seen, but when you open your eyes, all that remains are cryptic glimpses."
  },
  {
-  "idx": 957,
+  "idx": 1211,
   "key": "event.road.feedback.2",
   "en": "And another one. You feel buzzing in your ears as its power flows to you."
  },
  {
-  "idx": 959,
+  "idx": 1213,
   "key": "Action.DisplayText.Text_619",
   "en": "A life, both innocent and sinful, to be sacrificed. An error. A spell, half-cast. The sacrifice escapes, carrying the horned visage. Something comes from beyond, tearing through the tapestry of fate; the first seal is broken. She runs. A howl pierces the night, snapping you back to consciousness. Was it just another vision, or did you really hear it? You leave in a hurry.\n\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 960,
+  "idx": 1214,
   "key": "Action.DisplayText.Text_624",
   "en": "There are human tracks here, unusual for this place, but you can't discern anything from them. Someone was here recently. What for?\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 961,
+  "idx": 1215,
   "key": "Action.DisplayText.Text_574",
   "en": "\"Your time is running out, Witch,\" warns the Fortuneteller. \"I can help you, but only if you bring me a ritual item.\""
  },
  {
-  "idx": 962,
+  "idx": 1216,
   "key": "Action.DisplayText.Text_630",
   "en": "The Priest was seen traveling East, toward the Crossroads, burdened by some troubling dilemma."
  },
  {
-  "idx": 963,
+  "idx": 1217,
   "key": "event.road.feedback.3",
   "en": "Enough! You feel like you are risking the dark magic overwhelming you!"
  },
  {
-  "idx": 964,
+  "idx": 1218,
   "key": "Action.DisplayText.Text_625",
   "en": "Walking back from the Abbey, you find a patch of fresh herbs growing from a sun-lit patch of ground. You take it as a good sign.\n\n[[s:gain.herbs]]"
  }

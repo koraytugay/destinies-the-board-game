@@ -1,386 +1,386 @@
 [
  {
-  "idx": 0,
+  "idx": 254,
   "key": "solo.daysremain",
   "en": "Days remaining: [[wv:SoloDaysRemaining]]"
  },
  {
-  "idx": 1,
+  "idx": 255,
   "key": "finale.H.Ritual.2.soul.warning",
   "en": "As long as the soul persists, the body may heal. Your work is not yet done."
  },
  {
-  "idx": 2,
+  "idx": 256,
   "key": "poi.church.notwitch",
   "en": "\"Friend, I have a dilemma,\""
  },
  {
-  "idx": 3,
+  "idx": 257,
   "key": "hint.notitem",
   "en": "Ask about an ITEM."
  },
  {
-  "idx": 4,
+  "idx": 258,
   "key": "finale.W.Ritual.4.affection",
   "en": "You remember how he was before the curse struck, letting the aimless power search for the shards of his spirit left within the Beast."
  },
  {
-  "idx": 5,
+  "idx": 259,
   "key": "finale.H.ritual.6.calm",
   "en": "It's so calm, looking at both of you with neither fear nor recognition."
  },
  {
-  "idx": 6,
+  "idx": 260,
   "key": "finale.N.Recruit.5.attackagain",
   "en": "It's not enough to stop you, and you attack again. Blood flows from the many wounds you've suffered, and your arms are weak, when suddenly, the monster cries out in pain, struck in the flank by a spear. And again, from behind, an axe falls!"
  },
  {
-  "idx": 7,
+  "idx": 261,
   "key": "finale.N.Recruit.6.theykill",
   "en": "The Beast, struck with the deadly blade, gives out its last breath. Cheers resound."
  },
  {
-  "idx": 9,
+  "idx": 263,
   "key": "finale.W.Ritual.2.earth",
   "en": "A simple sacrifice of the Earth's gifts, as it was in the days of yore when the Standing Stones still attracted the faithful."
  },
  {
-  "idx": 11,
+  "idx": 265,
   "key": "finale.W.recruit.1.path",
   "en": "The way to the Standing Stones, steep and treacherous even in the best weather, is difficult to navigate for the uninitiated."
  },
  {
-  "idx": 12,
+  "idx": 266,
   "key": "MapTile.Description_10",
   "en": "An old road skirts the forest's edge."
  },
  {
-  "idx": 13,
+  "idx": 267,
   "key": "MapTile.Description_11",
   "en": "There are wolves in these woods. Is it wise to venture alone?"
  },
  {
-  "idx": 14,
+  "idx": 268,
   "key": "MapTile.Description_12",
   "en": "The Romani Camp is warm and welcoming. Are they not afraid of the Beast?"
  },
  {
-  "idx": 15,
+  "idx": 269,
   "key": "poi.stables.desc.inner.1",
   "en": "The place looks as if it's been attacked not by a monster, but a tempest. The Stable gates are torn from their hinges; the snow is trampled and blood-soaked. Most of the horse carcasses have been cleared away already, but the stench of death remains."
  },
  {
-  "idx": 16,
+  "idx": 270,
   "key": "poi.stables.desc.inner.2",
   "en": "\"All gone!\" cries the Stableman, \"dead or run away - I lost all the horses! And no matter about the lesser ones - when my masters learn I lost their prized Stallion, they'll have my head!\""
  },
  {
-  "idx": 17,
+  "idx": 271,
   "key": "poi.woods.amulets",
   "en": "Amulets, scrolls and less savory things beyond your understanding of magic."
  },
  {
-  "idx": 19,
+  "idx": 273,
   "key": "finale.W.recruit.5.priest",
   "en": "The Priest steps forth."
  },
  {
-  "idx": 20,
+  "idx": 274,
   "key": "finale.N.Silver.6.joy",
   "en": "The Beast raises its clawed hand in a last futile act of defense as you end its life. Bloodied, dead tired, you stand over the monstrous corpse."
  },
  {
-  "idx": 21,
+  "idx": 275,
   "key": "finale.W.recruit.4.earth",
   "en": "The gifts of the earth, an offering suited to more peaceful times."
  },
  {
-  "idx": 23,
+  "idx": 277,
   "key": "poi.woods.heart",
   "en": "You follow into what must be the forest's cold heart."
  },
  {
-  "idx": 24,
+  "idx": 278,
   "key": "finale.W.recruit.2.incorrect",
   "en": "Not as it should be. You hope this will not disrupt the ceremony."
  },
  {
-  "idx": 25,
+  "idx": 279,
   "key": "finale.H.Silver.5.silver",
   "en": "The silver blade strikes true, piercing its skin and lodging itself deep between its ribs. The monster cries out in pain and staggers back, bleeding… With a final, human, moan, it falls to its knees."
  },
  {
-  "idx": 26,
+  "idx": 280,
   "key": "Dialog.Confirmation.NoButtonText_10",
   "en": "Spill your own."
  },
  {
-  "idx": 27,
+  "idx": 281,
   "key": "Dialog.Confirmation.NoButtonText_11",
   "en": "Catch the dog you heard."
  },
  {
-  "idx": 28,
+  "idx": 282,
   "key": "Dialog.Confirmation.NoButtonText_12",
   "en": "Fight the wolves."
  },
  {
-  "idx": 29,
+  "idx": 283,
   "key": "Dialog.Confirmation.NoButtonText_13",
   "en": "Improvise."
  },
  {
-  "idx": 30,
+  "idx": 284,
   "key": "Dialog.Confirmation.NoButtonText_14",
   "en": "Find some."
  },
  {
-  "idx": 31,
+  "idx": 286,
   "key": "Dialog.Confirmation.NoButtonText_20",
   "en": "Help them haul the material."
  },
  {
-  "idx": 32,
+  "idx": 285,
   "key": "Dialog.Confirmation.NoButtonText_15",
   "en": "Say your prayers."
  },
  {
-  "idx": 33,
+  "idx": 288,
   "key": "Dialog.Confirmation.NoButtonText_16",
   "en": "Build a pyre."
  },
  {
-  "idx": 34,
+  "idx": 287,
   "key": "Dialog.Confirmation.NoButtonText_21",
   "en": "Use your own."
  },
  {
-  "idx": 35,
+  "idx": 290,
   "key": "Dialog.Confirmation.NoButtonText_17",
   "en": "You have your resolve."
  },
  {
-  "idx": 36,
+  "idx": 289,
   "key": "Dialog.Confirmation.NoButtonText_22",
   "en": "Craft a charm."
  },
  {
-  "idx": 37,
+  "idx": 292,
   "key": "Dialog.Confirmation.NoButtonText_23",
   "en": "Light a fire."
  },
  {
-  "idx": 38,
+  "idx": 291,
   "key": "Dialog.Confirmation.NoButtonText_18",
   "en": "No."
  },
  {
-  "idx": 39,
+  "idx": 294,
   "key": "Dialog.Confirmation.NoButtonText_19",
   "en": "Find a good spot for a trap."
  },
  {
-  "idx": 40,
+  "idx": 293,
   "key": "Dialog.Confirmation.NoButtonText_24",
   "en": "With spells and prayers."
  },
  {
-  "idx": 41,
+  "idx": 297,
   "key": "Dialog.Confirmation.NoButtonText_30",
   "en": "No."
  },
  {
-  "idx": 42,
+  "idx": 296,
   "key": "Dialog.Confirmation.NoButtonText_25",
   "en": "Remind of your past offerings."
  },
  {
-  "idx": 43,
+  "idx": 295,
   "key": "finale.W.Ritual.4.flesh",
   "en": "Flesh and blood, taken in bloody struggle. Strange kinship with the Beast's own violent form."
  },
  {
-  "idx": 44,
+  "idx": 299,
   "key": "Dialog.Confirmation.NoButtonText_31",
   "en": "Go in blind."
  },
  {
-  "idx": 45,
+  "idx": 298,
   "key": "Dialog.Confirmation.NoButtonText_26",
   "en": "Craft a talisman."
  },
  {
-  "idx": 47,
+  "idx": 301,
   "key": "Dialog.Confirmation.NoButtonText_27",
   "en": "With a memory of a wolf."
  },
  {
-  "idx": 48,
+  "idx": 302,
   "key": "Dialog.Confirmation.NoButtonText_28",
   "en": "With memory of your affection."
  },
  {
-  "idx": 50,
+  "idx": 304,
   "key": "Dialog.Confirmation.NoButtonText_29",
   "en": "Force it open."
  },
  {
-  "idx": 51,
+  "idx": 305,
   "key": "Dialog.Confirmation.NoButtonText_40",
   "en": "Speak kind words."
  },
  {
-  "idx": 53,
+  "idx": 307,
   "key": "finale.N.Recruit.2.gold",
   "en": "All cheer at the sight of the shining gold, ready for great feats of valor."
  },
  {
-  "idx": 54,
+  "idx": 308,
   "key": "Dialog.Confirmation.NoButtonText_41",
   "en": "No."
  },
  {
-  "idx": 58,
+  "idx": 312,
   "key": "Dialog.Confirmation.NoButtonText_39",
   "en": "Approach it."
  },
  {
-  "idx": 59,
+  "idx": 313,
   "key": "poi.priest.dilemma.priestdone",
   "en": "\"Hello, friend. Did you have a chance to talk to the Fortuneteller on my behalf yet?\""
  },
  {
-  "idx": 60,
+  "idx": 314,
   "key": "poi.fortuneteller.girl",
   "en": "\"Have you met her?\" the Fortuneteller laughs. \"She's a wise one! I thought she'd take my place some day, but there's a much grander destiny before her.\" You see the Girl not far away, laughing at something some old women are telling her."
  },
  {
-  "idx": 61,
+  "idx": 315,
   "key": "poi.tree.desc.inner",
   "en": "A red-headed Girl in Romani clothes stands beneath the dead tree, looking at something high up. \"See that?\" She points at a gnarled branch high up, right next to the old hangman's noose. She doesn't even turn toward you. You realize she's showing you a bird's nest. \"I had a crow,\" she explains, \"and she found all sorts of treasures for me. She stashed some real valuable things up there and left.\" Finally, the Girl looks at you. \"Maybe you could help me?\""
  },
  {
-  "idx": 62,
+  "idx": 316,
   "key": "Dialog.Confirmation.YesButtonText_1",
   "en": "Pry it open."
  },
  {
-  "idx": 63,
+  "idx": 317,
   "key": "Dialog.Confirmation.YesButtonText_2",
   "en": "Unlock it."
  },
  {
-  "idx": 64,
+  "idx": 318,
   "key": "Dialog.Confirmation.YesButtonText_3",
   "en": "With a weapon!"
  },
  {
-  "idx": 65,
+  "idx": 319,
   "key": "Dialog.Confirmation.YesButtonText_4",
   "en": "Scare it off with fire."
  },
  {
-  "idx": 66,
+  "idx": 320,
   "key": "Dialog.Confirmation.YesButtonText_5",
   "en": "You came prepared."
  },
  {
-  "idx": 67,
+  "idx": 321,
   "key": "Dialog.Confirmation.YesButtonText_6",
   "en": "Yes."
  },
  {
-  "idx": 68,
+  "idx": 322,
   "key": "Dialog.Confirmation.YesButtonText_7",
   "en": "Lure it with food."
  },
  {
-  "idx": 69,
+  "idx": 323,
   "key": "Dialog.Confirmation.YesButtonText_8",
   "en": "Use a holy symbol."
  },
  {
-  "idx": 70,
+  "idx": 324,
   "key": "Dialog.Confirmation.YesButtonText_9",
   "en": "You are prepared."
  },
  {
-  "idx": 71,
+  "idx": 325,
   "key": "finale.W.Ritual.5.alldone",
   "en": "You have done all that could have been done. Now you wait."
  },
  {
-  "idx": 72,
+  "idx": 326,
   "key": "gain.power.1",
   "en": "[tech]Gain [[i:pip_gain]] [[i:pip_pow]].[/tech]"
  },
  {
-  "idx": 73,
+  "idx": 327,
   "key": "gain.power.2",
   "en": "[tech]Gain [[i:pip_gain]] [[i:pip_pow]], [[i:pip_gain]] [[i:pip_pow]].[/tech]"
  },
  {
-  "idx": 74,
+  "idx": 328,
   "key": "finale.W.recruit.4.restored",
   "en": "All let out a breath of relief as harmony is restored."
  },
  {
-  "idx": 76,
+  "idx": 330,
   "key": "finale.W.Ritual.2.nothing.fail",
   "en": "You come empty-handed. Nothing you bring is accepted for the sacrifice."
  },
  {
-  "idx": 77,
+  "idx": 331,
   "key": "finale.H.Silver.3.ablood",
   "en": "Animal blood paints the snow, its smell clear in the frozen air."
  },
  {
-  "idx": 78,
+  "idx": 332,
   "key": "finale.W.recruit.5.confused.doctor",
   "en": "The Doctor looks around, confused."
  },
  {
-  "idx": 79,
+  "idx": 333,
   "key": "poi.woods.crumbs",
   "en": "As in the tales of old, you mark your way with breadcrumbs, wandering the dark paths. Unsure what you're searching for, you notice someone has adorned the trees with sigils you don't recognize, marking the way."
  },
  {
-  "idx": 80,
+  "idx": 334,
   "key": "lose.last-scanned",
   "en": "[tech]Discard the [[last-scanned:item]].[/tech]"
  },
  {
-  "idx": 81,
+  "idx": 335,
   "key": "finale.N.Silver.4.trap",
   "en": "Its attention entirely on you, it overlooks your trap and stumbles right into it with a surprised roar. Now's your chance!"
  },
  {
-  "idx": 82,
+  "idx": 336,
   "key": "poi.king.magic",
   "en": "\"I can lend you my will,\" the King says, suddenly serious."
  },
  {
-  "idx": 83,
+  "idx": 337,
   "key": "poi.crossroads.dog",
   "en": "In the distance, you hear a sad howl. The Beast? No. Not even a wolf. Something smaller."
  },
  {
-  "idx": 84,
+  "idx": 338,
   "key": "ending.followup",
   "en": "Soon the winter ended, and with it, the memory of this bloody time. As spring came, celebrations were held, as survivors of the winter days feasted, merry and eager to leave the darkness behind. Little did they know that their predicament was but the beginning of something much grander."
  },
  {
-  "idx": 85,
+  "idx": 339,
   "key": "poi.lair.firewin",
   "en": "They're mere animals; they can't win against fire. Some try to fight, but soon fall. Others cower in their lair, and the flames reach them there, too. You feel no pride in your victory, but the deed is done."
  },
  {
-  "idx": 86,
+  "idx": 340,
   "key": "finale.W.recruit.6.end",
   "en": "The familiar face looks around, in shock and confusion, at all the people gathered to bring salvation to the cursed man.\nThe town's Mayor, your son, has returned."
  },
  {
-  "idx": 87,
+  "idx": 341,
   "key": "poi.lair.trapwin",
   "en": "The trap works, catching one and weakening their assault. The pack falls into chaos, and you fight, knowing all too well there might be no escape. You pay with blood for every fallen wolf, but eventually, bloodied, you prevail."
  }

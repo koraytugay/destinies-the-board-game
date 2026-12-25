@@ -1,321 +1,321 @@
 [
  {
-  "idx": 302,
+  "idx": 556,
   "key": "Player.Name_3",
   "en": "Huntsman"
  },
  {
-  "idx": 304,
+  "idx": 558,
   "key": "finale.W.recruit.1.ritual",
   "en": "The ritual can commence."
  },
  {
-  "idx": 305,
+  "idx": 559,
   "key": "poi.woods.husk",
   "en": "A dead husk of a large tree stands before you, a door-like opening within its roots. Dark symbols are carved into its bark. You step in."
  },
  {
-  "idx": 306,
+  "idx": 560,
   "key": "finale.H.Ritual.2.knife",
   "en": "The Knife, meant to spill blood."
  },
  {
-  "idx": 307,
+  "idx": 561,
   "key": "finale.W.recruit.4.calm.fail",
   "en": "They are afraid. Someone cowers behind a stone pillar. And yet, through the chaos and discord, you persevere with the power of an ancient prayer on your lips."
  },
  {
-  "idx": 308,
+  "idx": 562,
   "key": "finale.H.Ritual.2.correct",
   "en": "It sings to the cursed body, twisted to a beastly form."
  },
  {
-  "idx": 309,
+  "idx": 563,
   "key": "PoI.Description_10",
   "en": "The horse is managing to evade the wolf, for now."
  },
  {
-  "idx": 310,
+  "idx": 564,
   "key": "PoI.Description_11",
   "en": "What's happening here? A strange man seems to be plowing the field in the middle of winter!"
  },
  {
-  "idx": 311,
+  "idx": 565,
   "key": "PoI.Description_12",
   "en": "A small farm stands at the edge of the town."
  },
  {
-  "idx": 312,
+  "idx": 566,
   "key": "PoI.Description_13",
   "en": "The Stable by the Manor suffered greatly in the Beast's attack."
  },
  {
-  "idx": 313,
+  "idx": 567,
   "key": "PoI.Description_14",
   "en": "The Manor towers over the land, its walls safe from the monster's ravages."
  },
  {
-  "idx": 314,
+  "idx": 568,
   "key": "PoI.Description_20",
   "en": "The Mayor's House stands empty. What happened here?"
  },
  {
-  "idx": 315,
+  "idx": 570,
   "key": "PoI.Description_21",
   "en": "Ropes hang from the gnarled branches. The Hanging Tree stands as a warning to those who would break the law."
  },
  {
-  "idx": 316,
+  "idx": 569,
   "key": "PoI.Description_16",
   "en": "The Town Hall is open, albeit in a different function."
  },
  {
-  "idx": 317,
+  "idx": 572,
   "key": "PoI.Description_22",
   "en": "Two roads meet here. Some claim that Crossroads are places of power."
  },
  {
-  "idx": 318,
+  "idx": 571,
   "key": "PoI.Description_17",
   "en": "In these days of cold and blood, the Church is a beacon of hope."
  },
  {
-  "idx": 319,
+  "idx": 574,
   "key": "PoI.Description_23",
   "en": "A small hut stands among the trees. This is where the Old Pathfinder lives."
  },
  {
-  "idx": 320,
+  "idx": 573,
   "key": "PoI.Description_18",
   "en": "Many find comfort in the Inn, always warm and welcoming."
  },
  {
-  "idx": 321,
+  "idx": 576,
   "key": "PoI.Description_19",
   "en": "The workshop radiates heat. The Smith is hard at work."
  },
  {
-  "idx": 322,
+  "idx": 575,
   "key": "PoI.Description_24",
   "en": "Something dark stirs in the Woods. It's pitch black beneath the trees."
  },
  {
-  "idx": 323,
+  "idx": 579,
   "key": "finale.W.Ritual.6.return.wound",
   "en": "Your son, although bruised and bloodied, has returned to you."
  },
  {
-  "idx": 325,
+  "idx": 577,
   "key": "PoI.Description_25",
   "en": "A fat Monk slowly makes his way through the thick snow."
  },
  {
-  "idx": 327,
+  "idx": 580,
   "key": "PoI.Description_26",
   "en": "An overturned wagon. Crows circle above. You smell blood."
  },
  {
-  "idx": 328,
+  "idx": 583,
   "key": "PoI.Description_32",
   "en": "A place of old worship, now rarely visited."
  },
  {
-  "idx": 329,
+  "idx": 582,
   "key": "PoI.Description_27",
   "en": "A wolf den. Few would dare approach it unprepared."
  },
  {
-  "idx": 330,
+  "idx": 585,
   "key": "PoI.Description_28",
   "en": "The wagon belongs to the Romani King, always surrounded by celebration."
  },
  {
-  "idx": 331,
+  "idx": 584,
   "key": "PoI.Description_33",
   "en": "The Beast is still lurking nearby. Beware!"
  },
  {
-  "idx": 333,
+  "idx": 586,
   "key": "PoI.Description_29",
   "en": "The camp where trading takes place and where the Fortuneteller resides."
  },
  {
-  "idx": 334,
+  "idx": 588,
   "key": "finale.N.Silver.4.vision",
   "en": "As your vision blurs, you lose sight of it!"
  },
  {
-  "idx": 335,
+  "idx": 589,
   "key": "poi.abandoned.money.no",
   "en": "You reach for the coins but hesitate. You'll manage without them, and without greed."
  },
  {
-  "idx": 336,
+  "idx": 590,
   "key": "finale.W.Ritual.5.scream",
   "en": "You release the spell with a great shout that rolls over the land like a tempest. A name, so dear to you, resounds over the woods and the town, forcing a memory into the cursed soul."
  },
  {
-  "idx": 337,
+  "idx": 591,
   "key": "finale.H.Ritual.2.paw",
   "en": "The Accursed Paw, a vile thing created in darkness."
  },
  {
-  "idx": 338,
+  "idx": 592,
   "key": "finale.W.recruit.5.doctor",
   "en": "The Doctor steps forth."
  },
  {
-  "idx": 339,
+  "idx": 594,
   "key": "poi.abandoned.door.fail",
   "en": "Raw strength may not be enough to break down this well-made door. You might need an alternate approach."
  },
  {
-  "idx": 340,
+  "idx": 593,
   "key": "finale.H.Ritual.1.fail1",
   "en": "Branches creak in the wind, echoing your spells. Unfamiliar with the dark arts, you work slowly and meticulously, avoiding any mistakes in the incomprehensible words and carved sigils. The air grows colder, and the Woods grow darker."
  },
  {
-  "idx": 341,
+  "idx": 595,
   "key": "finale.H.Ritual.1.fail2",
   "en": "Again, you put the greatest care into your spell. There is much you don't know about sorceries such as these, but you've been warned that mistakes may be deadly. The darkness is like pitch seeping from the dead trees."
  },
  {
-  "idx": 342,
+  "idx": 596,
   "key": "gain.dexterity.1",
   "en": "[tech]Gain [[i:pip_gain]] [[i:pip_dex]].[/tech]"
  },
  {
-  "idx": 343,
+  "idx": 597,
   "key": "gain.dexterity.2",
   "en": "[tech]Gain [[i:pip_gain]] [[i:pip_dex]], [[i:pip_gain]] [[i:pip_dex]].[/tech]"
  },
  {
-  "idx": 344,
+  "idx": 598,
   "key": "poi.spring.desc.inner",
   "en": "Despite the freezing cold, a small Spring flows from between the moss-covered rocks. The townsfolk believe that this is a holy fountain; they call it Saint Simon's Spring. The rocks are warm to the touch, and so is the water. Barely visible footprints dot the snow around."
  },
  {
-  "idx": 345,
+  "idx": 599,
   "key": "finale.H.Ritual.1.proceed.win",
   "en": "This is it, you think, ready to end this once and for all. As the dark power gathers all around you, you feel you've done everything exactly as you should. Soon, the curse will take its final hold."
  },
  {
-  "idx": 346,
+  "idx": 601,
   "key": "finale.H.Ritual.4.pray",
   "en": "The blackness beneath the trees calls out to you. Invisible hands tug at your soul and freezing cold runs through your veins. You dare not pray, not now, but you hope you haven't given away more than you know."
  },
  {
-  "idx": 347,
+  "idx": 600,
   "key": "MapTile.UnexploredDescription_1",
   "en": "The ruins of the old Abbey lie in this direction."
  },
  {
-  "idx": 348,
+  "idx": 602,
   "key": "MapTile.UnexploredDescription_2",
   "en": "The fields are frozen solid."
  },
  {
-  "idx": 349,
+  "idx": 603,
   "key": "MapTile.UnexploredDescription_3",
   "en": "A wolf howls somewhere in the meadow."
  },
  {
-  "idx": 350,
+  "idx": 604,
   "key": "MapTile.UnexploredDescription_4",
   "en": "The noble Manor lies that way."
  },
  {
-  "idx": 351,
+  "idx": 605,
   "key": "MapTile.UnexploredDescription_5",
   "en": "The hills by the village, where the Stone Circle stands."
  },
  {
-  "idx": 352,
+  "idx": 606,
   "key": "MapTile.UnexploredDescription_6",
   "en": "The eastern part of town, where the Smith and the Inn can be found."
  },
  {
-  "idx": 353,
+  "idx": 607,
   "key": "MapTile.UnexploredDescription_7",
   "en": "The Hanging Tree stands where two roads meet."
  },
  {
-  "idx": 354,
+  "idx": 608,
   "key": "MapTile.UnexploredDescription_8",
   "en": "Few venture this far into the woods, and fewer still with the Beast around."
  },
  {
-  "idx": 355,
+  "idx": 609,
   "key": "MapTile.UnexploredDescription_9",
   "en": "The road through the forest used to be much safer."
  },
  {
-  "idx": 356,
+  "idx": 611,
   "key": "finale.H.ritual.6.blood",
   "en": "Its fur is matted with blood, but there's still strength in its stride."
  },
  {
-  "idx": 357,
+  "idx": 610,
   "key": "Action.DisplaySkillTest.CancelButtonText_1",
   "en": "Not now."
  },
  {
-  "idx": 358,
+  "idx": 612,
   "key": "finale.W.Ritual.6.eventually",
   "en": "Eventually, you regain your senses."
  },
  {
-  "idx": 359,
+  "idx": 613,
   "key": "finale.N.Recruit.3.virtue.fail",
   "en": "You've been called cowardly by some, but despite your less than virtuous reputation, you are the first to march into the darkness outside. Reluctantly, the militia follows."
  },
  {
-  "idx": 360,
+  "idx": 614,
   "key": "finale.N.Recruit.4.bait",
   "en": "A collective gasp resounds as you place yourself at the center of the square, waiting. Let it come."
  },
  {
-  "idx": 362,
+  "idx": 616,
   "key": "finale.W.recruit.2.stableman",
   "en": "The Stableman enters the Circle, a son of this land."
  },
  {
-  "idx": 363,
+  "idx": 617,
   "key": "finale.W.recruit.4.calm.win",
   "en": "They listen. They know you. They, too, wish to see it done."
  },
  {
-  "idx": 364,
+  "idx": 618,
   "key": "event.smith.feedback",
   "en": "\"If you want a silver blade, I'll need some more material, of course, but this is enough for me to get started.\""
  },
  {
-  "idx": 365,
+  "idx": 619,
   "key": "poi.mausoleum.desc.inner.2",
   "en": "As you descend, you notice occult symbols marking the walls of the burial vault. At the bottom of the stairs, you find a door, heavy and banded with iron. Another set of occult sigils marks it, and the lock is well-made and sturdy."
  },
  {
-  "idx": 366,
+  "idx": 620,
   "key": "finale.N.Recruit.2.glory.fail",
   "en": "Your words of heroism don't go well with your dubious reputation. The men are willing to give you a chance to prove yourself, but you've overestimated their faith in you."
  },
  {
-  "idx": 367,
+  "idx": 621,
   "key": "finale.N.Recruit.3.virtue.win",
   "en": "Some may have deemed you a coward in the past, but now your reputation of virtue precedes you. You waste no time and quickly restore their morale by your inspiring example as the first to march into the darkness outside."
  },
  {
-  "idx": 369,
+  "idx": 623,
   "key": "finale.W.Ritual.5.scream.fail",
   "en": "The spell is like fire spilling from your throat. Not years of arcane practice, not the tribulations of the past days, nothing prepared you for the pain of casting this final spell. But even as your vision darkens, you welcome the sacrifice, screaming the name for the cursed soul to hear. To remember."
  },
  {
-  "idx": 370,
+  "idx": 624,
   "key": "finale.W.recruit.1.yell.fail",
   "en": "You scream your throat raw trying to lead the small crowd up to the Stone Circle. You anticipated obstacles of a more… arcane nature. This delay was unexpected. Finally, they reach you at the Circle. You see fear on their faces."
  },
  {
-  "idx": 371,
+  "idx": 625,
   "key": "poi.manor.desc.horse",
   "en": "The snow is covered in blood, and you can hear the distant neighing of a panicked horse that must have escaped from the Stable."
  }

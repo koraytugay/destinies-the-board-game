@@ -1,161 +1,161 @@
 [
  {
-  "idx": 503,
+  "idx": 758,
   "key": "Action.DisplayText.Text_138",
   "en": "You set up a simple trap, and after about an hour of waiting, you hear a fox wailing. You run to the trap and quickly dispatch the animal. The Poor Farmer rejoices.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 504,
+  "idx": 757,
   "key": "Action.DisplayText.Text_143",
   "en": "You wait patiently, hidden near the chicken coop. You don't have to wait long; the fox appears again, in search of easy prey. You aim, waiting for a good shot. The animal must hold still eventually."
  },
  {
-  "idx": 505,
+  "idx": 760,
   "key": "Action.DisplayText.Text_139",
   "en": "With no proper tools, you waste hours trying to corner the cunning animal. It will be another dangerous night for the Poor Farmer's chickens."
  },
  {
-  "idx": 506,
+  "idx": 759,
   "key": "Action.DisplayText.Text_144",
   "en": "Their son is missing, you learn. The boy has been causing trouble recently, sneaking around and picking pockets, causing his parents great worry, then suddenly, a few days ago, he simply disappeared. They swear they heard him crying not long ago, near the Spring, but they couldn't find him. Did the Beast take him?\n\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 507,
+  "idx": 763,
   "key": "Action.DisplayText.Text_200",
   "en": "\"We may not see eye to eye, but you've done me a kindness…\" He disappears into his hut and returns bearing a gift for you. \"You deserve a reward.\"\n\n[[s:gain.exp.2]]\n[[s:gain.coin.2]]\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 508,
+  "idx": 762,
   "key": "Action.DisplayText.Text_150",
   "en": "Although the monster's attack and the ensuing chaos left the Stable in a shambles, you still manage to find something useful amid the trampled debris.\n\n[[s:gain.rope]]"
  },
  {
-  "idx": 509,
+  "idx": 761,
   "key": "Action.DisplayText.Text_145",
   "en": "\"I could help you,\" he replies with hesitation, \"but I'm afraid I have to go search for the lost Stallion instead. The horses ran when the monster attacked, and my masters will have my head if I don't bring it back.\""
  },
  {
-  "idx": 510,
+  "idx": 766,
   "key": "Action.DisplayText.Text_146",
   "en": "He looks back at the Stable one more time.\n\"It's not true what they say about you. You're a good and courageous man, good sir. I'll help you prove it. I'll join your hunt.\"\n\n[[s:progress.Recruit]]"
  },
  {
-  "idx": 511,
+  "idx": 765,
   "key": "Action.DisplayText.Text_201",
   "en": "A little surprised, he welcomes your help. The hides are heavy, and the work is hard, but sometimes, it seems, it's good to take a break from your task: you are rewarded with a trophy from his recent hunt.\n\n[[s:gain.bloodytrophy]]"
  },
  {
-  "idx": 512,
+  "idx": 764,
   "key": "Action.DisplayText.Text_151",
   "en": "\"This might be one of our lost horses,\" he says uncertainly, \"but that's not our prized Stallion. I'm not sure if it really helps me.\""
  },
  {
-  "idx": 513,
+  "idx": 767,
   "key": "finale.H.Silver.6.duty",
   "en": "You will not judge the man who became the Beast. But as she commands, so you will do. You take his life with no sense of triumph, driven only by duty to the one you serve. This is what must be done."
  },
  {
-  "idx": 514,
+  "idx": 768,
   "key": "Action.DisplayText.Text_147",
   "en": "He looks back at the Stable one more time.\n\"Maybe kind hearts are what we need right now. I don't know much about sorcery and curses, but I will be with you when the time's right.\"\n\n[[s:progress.Recruit]]"
  },
  {
-  "idx": 515,
+  "idx": 769,
   "key": "Action.DisplayText.Text_152",
   "en": "\"Truly, you're my savior!\" rejoices the Stableman. \"It really is the lost Stallion!\" He pats the animal. \"You saved my skin!\"\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 516,
+  "idx": 770,
   "key": "Action.DisplayText.Text_202",
   "en": "You offer to help with the hides, but it seems you've overestimated your ability. You stumble and fall under the weight of the furs the Pathfinder piles on you."
  },
  {
-  "idx": 517,
+  "idx": 771,
   "key": "Action.DisplayText.Text_148",
   "en": "He looks back at the Stable one more time.\n\"I can't accompany you on your path, but I know you will do what you must. If you are to succeed, you'll need strength. I can teach you a thing or two.\"\n\n[[s:gain.power.2]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 518,
+  "idx": 772,
   "key": "finale.H.Silver.4.knees",
   "en": "It falls to its knees and lets out a mournful howl, unable to bear its cursed nature any longer."
  },
  {
-  "idx": 519,
+  "idx": 773,
   "key": "Action.DisplayText.Text_203",
   "en": "He seems to have gathered quite a collection in his hunts and patrols. He's willing to part with some of it.\n\n[tech]Use the Pathfinder's Trade Stack.[/tech]"
  },
  {
-  "idx": 520,
+  "idx": 774,
   "key": "Action.DisplayText.Text_153",
   "en": "\"No,\" he replies. \"When the good lords come back from the war and see I've lost the Stallion, this horse won't help me much,\" the Stableman sighs. \"But if you do find it, you'll have any help from me you might require.\"\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 521,
+  "idx": 775,
   "key": "Action.DisplayText.Text_204",
   "en": "\"If only I still had my hound or my horse, I'd be of use to you…\""
  },
  {
-  "idx": 522,
+  "idx": 776,
   "key": "Action.DisplayText.Text_154",
   "en": "The Stableman hesitates. \"Do you think my masters will understand? Maybe you're right. There's a terrible monster running around, and at least I kept some of the horses… All right.\"\n\n[tech]Discard the [[itm:Horse]].[/tech]"
  },
  {
-  "idx": 523,
+  "idx": 777,
   "key": "Action.DisplayText.Text_149",
   "en": "The Stable is in disarray. The monster's attack and the ensuing chaos left the place in a shambles. You find nothing.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 524,
+  "idx": 778,
   "key": "Action.DisplayText.Text_155",
   "en": "\"Not really what I need,\" he shrugs. \"Haven't you seen any lost horses around? Especially the Stallion?\""
  },
  {
-  "idx": 525,
+  "idx": 779,
   "key": "Action.DisplayText.Text_160",
   "en": "The Doctor is overjoyed. \"This will save lives! It's so hard to get any proper supplies in a town this insignificant… Sorry, no offense intended.\" He looks around, quickly assessing his patients. \"It's a good deed you've done today.\"\n\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 526,
+  "idx": 780,
   "key": "Action.DisplayText.Text_210",
   "en": "\"Sometimes, one's purpose is just to be a stranger in need!\" he answers cryptically, then smiles and reaches into his bag. \"Would you care for a bite?\" He offers some bread and smoked fish.\n\n[[s:gain.food]]\n[[s:gain.dice.1]]"
  },
  {
-  "idx": 527,
+  "idx": 781,
   "key": "Action.DisplayText.Text_205",
   "en": "As the dog leaps toward him, the Pathfinder rejoices. \"My faithful companion!\" As they're reunited, you can't help but share their joy."
  },
  {
-  "idx": 528,
+  "idx": 782,
   "key": "Action.DisplayText.Text_206",
   "en": "The Pathfinder quickly assesses the Stallion. \"A fine steed! Much better than the one I lost.\" He hesitates, unsure whether he should accept such an expensive gift."
  },
  {
-  "idx": 529,
+  "idx": 783,
   "key": "Action.DisplayText.Text_211",
   "en": "\"Is it important?\" the Monk winks. \"I can clearly see you're in need of some good deeds!\" You start to object, but realize he's right. Your deeds have left you with a heavy weight on your conscience.\n\n[[s:gain.dice.1]]"
  },
  {
-  "idx": 530,
+  "idx": 784,
   "key": "Action.DisplayText.Text_156",
   "en": "An old man wakes up suddenly with your hand in his pocket. \"N-no!\" he moans. \"Thief! Leave me be!\" You hastily leave the Town Hall before anyone notices.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 531,
+  "idx": 785,
   "key": "Action.DisplayText.Text_161",
   "en": "The Doctor shakes his head. \"Not only am I stuck in the middle of nowhere, but even as I'm needed, I have nothing to work with! What have I done to deserve this?\""
  },
  {
-  "idx": 532,
+  "idx": 786,
   "key": "Action.DisplayText.Text_207",
   "en": "\"It's a good horse,\" the Pathfinder says, brushing the animal's flank with his hand. Then he turns to you."
  },
  {
-  "idx": 533,
+  "idx": 787,
   "key": "Action.DisplayText.Text_212",
   "en": "The Monk laughs merrily. \"I have a little something for you, if you help me on my way!\""
  },
  {
-  "idx": 534,
+  "idx": 788,
   "key": "Action.DisplayText.Text_162",
   "en": "\"I'm a stranger here,\" says the Doctor, \"but I can see you're someone who helps people in need, much as I do. I will help you.\"\n\n[[s:progress.Recruit]]"
  }

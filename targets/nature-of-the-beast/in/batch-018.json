@@ -1,336 +1,336 @@
 [
  {
-  "idx": 1167,
+  "idx": 1421,
   "key": "ending.N.win",
   "en": "People rejoiced as their hero, bloodied but triumphant, stood over the fallen Beast. Finally, he gained the admiration he craved! As the bravest of the villagers marveled at the monster's carcass, gasps of disbelief resounded! The Beast's form, no longer held by the curse that shaped it, shifted and transformed, revealing the maimed but recognizable face of the Mayor himself! No one knew what curse befell him, but they were sure of two things: his wife, the Sorceress, was to blame, and surely, the Noble was a hero, worthy of presiding over the land.\nShe was soon found, hiding in the Dark Woods, and exiled in shame. He reigned for long years, a just and brave man, beloved by his subjects."
  },
  {
-  "idx": 1168,
+  "idx": 1422,
   "key": "finale.W.recruit.6.desc.nowounds",
   "en": "It's strangely calm; gone is its bloodlust from recent days."
  },
  {
-  "idx": 1169,
+  "idx": 1423,
   "key": "hint.vague.recruit.1",
   "en": "The Innkeeper knows many people around here. He can certainly tell you more!"
  },
  {
-  "idx": 1170,
+  "idx": 1424,
   "key": "hint.vague.recruit.2",
   "en": "The Priest will know more than I do."
  },
  {
-  "idx": 1171,
+  "idx": 1425,
   "key": "hint.vague.recruit.3",
   "en": "Ask the Fortuneteller. She knows many things."
  },
  {
-  "idx": 1172,
+  "idx": 1426,
   "key": "finale.N.Silver.desc.4.emerge",
   "en": "The Beast slowly emerges from between the huts."
  },
  {
-  "idx": 1173,
+  "idx": 1427,
   "key": "poi.tree.nest",
   "en": "What a bounty the nest contains! Trinkets and baubles, stolen from God knows where, some seemingly of considerable worth! \"Here,\" says the Girl after searching through them. She hands you a ring."
  },
  {
-  "idx": 1174,
+  "idx": 1428,
   "key": "finale.W.recruit.6.gaze",
   "en": "The Beast's gaze meets yours."
  },
  {
-  "idx": 1175,
+  "idx": 1429,
   "key": "finale.N.Recruit.2.weapon",
   "en": "The most experienced hunter is soon chosen from among the militia. The weapon changes hands, and morale rises."
  },
  {
-  "idx": 1176,
+  "idx": 1430,
   "key": "finale.W.Ritual.6.together",
   "en": "Together, you descend back to the town awaiting its Mayor. And what a tale he has to tell!"
  },
  {
-  "idx": 1177,
+  "idx": 1431,
   "key": "finale.W.recruit.2.win",
   "en": "He finds himself, much to his own surprise, speaking words of forgiveness. The Stones echo his words as he presents the Beast as a victim to be pitied, not an enemy. The townsfolk, despite being visibly unnerved by the strange happenings, nod in agreement."
  },
  {
-  "idx": 1178,
+  "idx": 1432,
   "key": "poi.fortuneteller.desc.inner",
   "en": "A quieter part of the camp. The Fortuneteller's wagon is treated with reverence. By the entrance, a few older women are performing a ceremony of some sort, blowing smoke over a talisman you don't recognize. One gives you a toothless smile as you enter the wagon. \"I feel I can help you,\" says the Fortuneteller, \"but you must tell me what you need.\""
  },
  {
-  "idx": 1179,
+  "idx": 1433,
   "key": "poi.mausoleum.desc.inner",
   "en": "You approach the Mausoleum, noticing old but still visible footprints in the snow. Someone must have been here recently. Time has not been kind to the structure, leaving the stones crumbling and the entrance wide open. The interior was robbed and desecrated long ago; the cover of the sarcophagus is broken and cast aside. But a few forgotten coins glitter among the bones. Yet, you have a strange feeling there must be more to this place."
  },
  {
-  "idx": 1180,
+  "idx": 1434,
   "key": "Dialog.Confirmation.NoButtonText_1",
   "en": "Pull hard."
  },
  {
-  "idx": 1181,
+  "idx": 1435,
   "key": "Dialog.Confirmation.NoButtonText_2",
   "en": "Break it down."
  },
  {
-  "idx": 1182,
+  "idx": 1436,
   "key": "Dialog.Confirmation.NoButtonText_3",
   "en": "With your bare hands!"
  },
  {
-  "idx": 1183,
+  "idx": 1437,
   "key": "Dialog.Confirmation.NoButtonText_4",
   "en": "Lead it away."
  },
  {
-  "idx": 1184,
+  "idx": 1438,
   "key": "Dialog.Confirmation.NoButtonText_5",
   "en": "With soft words and patience."
  },
  {
-  "idx": 1185,
+  "idx": 1439,
   "key": "Dialog.Confirmation.NoButtonText_6",
   "en": "No."
  },
  {
-  "idx": 1186,
+  "idx": 1440,
   "key": "Dialog.Confirmation.NoButtonText_7",
   "en": "Sneak up on it."
  },
  {
-  "idx": 1187,
+  "idx": 1441,
   "key": "Dialog.Confirmation.NoButtonText_8",
   "en": "Pray."
  },
  {
-  "idx": 1188,
+  "idx": 1442,
   "key": "Dialog.Confirmation.NoButtonText_9",
   "en": "Improvise."
  },
  {
-  "idx": 1189,
+  "idx": 1443,
   "key": "finale.H.Ritual.1.body",
   "en": "Its form is half bestial, to be further shaped into what it was meant to be. The Sorceress has taught you well. You speak the dark words of the spell without hesitation."
  },
  {
-  "idx": 1190,
+  "idx": 1444,
   "key": "finale.H.Silver.2.sigils",
   "en": "She marks bloody sigils on the snow around her, whispering her dark words."
  },
  {
-  "idx": 1191,
+  "idx": 1445,
   "key": "finale.N.Silver.desc.6.fromfail",
   "en": "There it is. The final pursuit is short, and you soon see your quarry again."
  },
  {
-  "idx": 1192,
+  "idx": 1446,
   "key": "finale.H.Ritual.5.Witch",
   "en": "\"You've done well, friend,\" you hear, as the one called the Sorceress emerges from the darkness. Hiding in the Woods for so many days has left its mark on her, but she's unharmed, and a proud smile adorns her face. \"You succeeded where I failed, and soon I will finally live free from that man's cruelty!\"\nYou smile as well. It's almost done now."
  },
  {
-  "idx": 1193,
+  "idx": 1447,
   "key": "finale.H.Ritual.2.bothdone",
   "en": "A curse cast on both the body and the soul. Your work is reaching its conclusion."
  },
  {
-  "idx": 1194,
+  "idx": 1448,
   "key": "gain.coin.1",
   "en": "[tech]Gain 1 [[i:coin]].[/tech]"
  },
  {
-  "idx": 1195,
+  "idx": 1449,
   "key": "gain.coin.2",
   "en": "[tech]Gain 2 [[i:coin]].[/tech]"
  },
  {
-  "idx": 1196,
+  "idx": 1450,
   "key": "gain.coin.3",
   "en": "[tech]Gain 3 [[i:coin]].[/tech]"
  },
  {
-  "idx": 1197,
+  "idx": 1451,
   "key": "gain.coin.4",
   "en": "[tech]Gain 4 [[i:coin]].[/tech]"
  },
  {
-  "idx": 1206,
+  "idx": 1460,
   "key": "finale.N.Recruit.4.howl",
   "en": "The accursed howl resounds, close by. Something moves in the darkness and disappears again. The air smells of blood."
  },
  {
-  "idx": 1209,
+  "idx": 1463,
   "key": "poi.king.desc.inner",
   "en": "Bonfires illuminate the meadow. Music and laughter is heard in the cold wind. Sitting on a heavy chair, surrounded by dancers and musicians, you notice a handsome man with long dark hair. He claps and laughs as you come closer. It must be the Romani King!"
  },
  {
-  "idx": 1210,
+  "idx": 1464,
   "key": "finale.H.Ritual.2.mask",
   "en": "The Mask, an inhuman visage."
  },
  {
-  "idx": 1211,
+  "idx": 1465,
   "key": "PoI.Name_10",
   "en": "Manor"
  },
  {
-  "idx": 1212,
+  "idx": 1466,
   "key": "PoI.Name_11",
   "en": "Hanging Tree"
  },
  {
-  "idx": 1213,
+  "idx": 1467,
   "key": "PoI.Name_12",
   "en": "Crossroads"
  },
  {
-  "idx": 1214,
+  "idx": 1468,
   "key": "PoI.Name_13",
   "en": "Mayor's House"
  },
  {
-  "idx": 1215,
+  "idx": 1469,
   "key": "PoI.Name_14",
   "en": "Smith"
  },
  {
-  "idx": 1216,
+  "idx": 1470,
   "key": "PoI.Name_20",
   "en": "Old Pathfinder"
  },
  {
-  "idx": 1217,
+  "idx": 1471,
   "key": "PoI.Name_15",
   "en": "Inn"
  },
  {
-  "idx": 1218,
+  "idx": 1472,
   "key": "PoI.Name_16",
   "en": "Church"
  },
  {
-  "idx": 1219,
+  "idx": 1473,
   "key": "PoI.Name_21",
   "en": "Dark Woods"
  },
  {
-  "idx": 1220,
+  "idx": 1474,
   "key": "PoI.Name_22",
   "en": "Romani Camp"
  },
  {
-  "idx": 1221,
+  "idx": 1475,
   "key": "PoI.Name_17",
   "en": "Town Hall"
  },
  {
-  "idx": 1222,
+  "idx": 1476,
   "key": "PoI.Name_23",
   "en": "King's Wagon"
  },
  {
-  "idx": 1223,
+  "idx": 1477,
   "key": "PoI.Name_24",
   "en": "Wolf Lair"
  },
  {
-  "idx": 1224,
+  "idx": 1478,
   "key": "PoI.Name_19",
   "en": "Standing Stones"
  },
  {
-  "idx": 1225,
+  "idx": 1479,
   "key": "PoI.Name_25",
   "en": "Broken Cart"
  },
  {
-  "idx": 1226,
+  "idx": 1480,
   "key": "PoI.Name_30",
   "en": "FINALE"
  },
  {
-  "idx": 1227,
+  "idx": 1481,
   "key": "PoI.Name_26",
   "en": "Lost Monk"
  },
  {
-  "idx": 1228,
+  "idx": 1482,
   "key": "PoI.Name_31",
   "en": "FINALE"
  },
  {
-  "idx": 1229,
+  "idx": 1483,
   "key": "PoI.Name_27",
   "en": "Beast"
  },
  {
-  "idx": 1230,
+  "idx": 1484,
   "key": "PoI.Name_32",
   "en": "FINALE"
  },
  {
-  "idx": 1231,
+  "idx": 1485,
   "key": "PoI.Name_28",
   "en": "FINALE"
  },
  {
-  "idx": 1232,
+  "idx": 1486,
   "key": "PoI.Name_33",
   "en": "FINALE"
  },
  {
-  "idx": 1233,
+  "idx": 1487,
   "key": "PoI.Name_34",
   "en": "FINALE THING"
  },
  {
-  "idx": 1234,
+  "idx": 1488,
   "key": "PoI.Name_29",
   "en": "FINALE"
  },
  {
-  "idx": 1235,
+  "idx": 1489,
   "key": "poi.king.donethis",
   "en": "But you've already done that!"
  },
  {
-  "idx": 1236,
+  "idx": 1490,
   "key": "finale.H.ritual.6.joy",
   "en": "It is done! By all gods and demons, it's finally done!\nLong have you watched your friend and mentor suffer by the side of this man, who no one else saw for the brute he was. The punishment is just. He got what he deserved."
  },
  {
-  "idx": 1237,
+  "idx": 1491,
   "key": "finale.W.recruit.2.howl",
   "en": "The wind carries a painful howl, as if in response."
  },
  {
-  "idx": 1238,
+  "idx": 1492,
   "key": "a.basic.setup",
   "en": "[tech]Standard setup:\nTake 1 [[i:coin]], exhaust all your [[i:effort_die]].\n\n\nCharacter bonus:[/tech]"
  },
  {
-  "idx": 1239,
+  "idx": 1493,
   "key": "ending.H.win",
   "en": "The Beast was no more. The townsfolk never learned its final fate, for the Huntsman was discreet and never spoke a word about those strange events. Some suspected his role in ridding the town of the monster, for how else would he deserve the praise he received from the Mayor's wife, miraculously returned?\nThe Mayor himself was never seen again, but he was soon forgotten. One more victim of the Beast. His widow governed in his stead and proved herself effective and just. Under the Huntsman's watchful eye, men's distrust for her faded, despite the rumors of the sorceries she practiced."
  },
  {
-  "idx": 1240,
+  "idx": 1494,
   "key": "poi.crossroads.priest",
   "en": "The Priest stands by the Crossroads, distraught. He approaches you as you come."
  },
  {
-  "idx": 1241,
+  "idx": 1495,
   "key": "finale.N.Recruit.1.pray.priest",
   "en": "The Priest leads you all in prayer."
  },
  {
-  "idx": 1245,
+  "idx": 1499,
   "key": "Action.SetPoIDialogDescription.Description_13",
   "en": "\"It must end soon, friend,\" you hear, just as you enter the forest's shadow. The Sorceress - the Mayor's wife and your mistress - sits on a fallen log, disheveled but otherwise unharmed. \"No more hiding. The Beast must die.\""
  },
  {
-  "idx": 1246,
+  "idx": 1500,
   "key": "Action.SetPoIDialogDescription.Description_14",
   "en": "\"There's a bond between us,\" she explains, \"between me and this… monster. We must find it soon, and I will need your help.\" She looks around. \"I need ingredients for a spell.\""
  }

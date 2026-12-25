@@ -1,401 +1,401 @@
 [
  {
-  "idx": 2035,
+  "idx": 803,
   "key": "Dialog.Confirmation.NoButtonText_43",
   "en": "Prove your strength."
  },
  {
-  "idx": 2038,
+  "idx": 804,
   "key": "Dialog.Confirmation.NoButtonText_44",
   "en": "With old words."
  },
  {
-  "idx": 2039,
+  "idx": 806,
   "key": "Dialog.Confirmation.NoButtonText_45",
   "en": "Summon the fire."
  },
  {
-  "idx": 2040,
+  "idx": 807,
   "key": "Dialog.Confirmation.NoButtonText_46",
   "en": "With old words."
  },
  {
-  "idx": 2041,
+  "idx": 808,
   "key": "Dialog.Confirmation.NoButtonText_47",
   "en": "With words of power."
  },
  {
-  "idx": 2044,
+  "idx": 810,
   "key": "Dialog.Confirmation.NoButtonText_54",
   "en": "Use fiery rhetoric!"
  },
  {
-  "idx": 2049,
+  "idx": 815,
   "key": "Dialog.Confirmation.NoButtonText_59",
   "en": "By hand!"
  },
  {
-  "idx": 2045,
+  "idx": 812,
   "key": "Dialog.Confirmation.NoButtonText_60",
   "en": "Strengthen their resolve!"
  },
  {
-  "idx": 2048,
+  "idx": 816,
   "key": "Dialog.Confirmation.NoButtonText_64",
   "en": "Darker sacrifice."
  },
  {
-  "idx": 2050,
+  "idx": 818,
   "key": "Dialog.Confirmation.NoButtonText_65",
   "en": "With ancient spells!"
  },
  {
-  "idx": 2055,
+  "idx": 819,
   "key": "Dialog.Confirmation.NoButtonText_66",
   "en": "Encourage them."
  },
  {
-  "idx": 2058,
+  "idx": 823,
   "key": "Dialog.Confirmation.NoButtonText_67",
   "en": "You have determination!"
  },
  {
-  "idx": 2060,
+  "idx": 826,
   "key": "Dialog.Confirmation.NoButtonText_68",
   "en": "And you are strong."
  },
  {
-  "idx": 2063,
+  "idx": 828,
   "key": "Dialog.Confirmation.NoButtonText_69",
   "en": "You are strong."
  },
  {
-  "idx": 2051,
+  "idx": 817,
   "key": "Dialog.Confirmation.NoButtonText_70",
   "en": "You are determined."
  },
  {
-  "idx": 2054,
+  "idx": 820,
   "key": "Dialog.Confirmation.NoButtonText_71",
   "en": "With all your might."
  },
  {
-  "idx": 2057,
+  "idx": 824,
   "key": "Dialog.Confirmation.NoButtonText_72",
   "en": "Decline."
  },
  {
-  "idx": 2062,
+  "idx": 829,
   "key": "Dialog.Confirmation.NoButtonText_74",
   "en": "Decline."
  },
  {
-  "idx": 2065,
+  "idx": 831,
   "key": "Dialog.Confirmation.NoButtonText_75",
   "en": "Decline."
  },
  {
-  "idx": 2067,
+  "idx": 833,
   "key": "Dialog.Confirmation.NoButtonText_76",
   "en": "Force them open."
  },
  {
-  "idx": 1565,
+  "idx": 332,
   "key": "Dialog.Confirmation.Text_1",
   "en": "Hand over 2[[i:coin]] to get [[itm:Food]]?"
  },
  {
-  "idx": 1566,
+  "idx": 333,
   "key": "Dialog.Confirmation.Text_2",
   "en": "Hand over 2 [[i:coin]]."
  },
  {
-  "idx": 1567,
+  "idx": 334,
   "key": "Dialog.Confirmation.Text_3",
   "en": "Do you want to pay 2 [[i:coin]] for [[itm:Food]]?"
  },
  {
-  "idx": 1568,
+  "idx": 335,
   "key": "Dialog.Confirmation.Text_4",
   "en": "Pay 4 [[i:coin]]?"
  },
  {
-  "idx": 1569,
+  "idx": 336,
   "key": "Dialog.Confirmation.Text_5",
   "en": "Hand over 4 [[i:coin]]."
  },
  {
-  "idx": 1570,
+  "idx": 337,
   "key": "Dialog.Confirmation.Text_6",
   "en": "Toss 1 [[i:coin]]?"
  },
  {
-  "idx": 1571,
+  "idx": 338,
   "key": "Dialog.Confirmation.Text_7",
   "en": "Give her 1 [[i:coin]]?"
  },
  {
-  "idx": 94,
+  "idx": 964,
   "key": "Dialog.Confirmation.Text_14",
   "en": "Do you want to pay [[s:price.pip]][[i:coin]] to gain [[i:pip_dex]] at 8?"
  },
  {
-  "idx": 96,
+  "idx": 966,
   "key": "Dialog.Confirmation.Text_16",
   "en": "Do you want to pay [[s:price.pip]][[i:coin]] to gain [[i:pip_int]] at 8?"
  },
  {
-  "idx": 97,
+  "idx": 967,
   "key": "Dialog.Confirmation.Text_17",
   "en": "Do you want to pay [[s:price.pip]][[i:coin]] to gain [[i:pip_pow]] at 8?"
  },
  {
-  "idx": 2056,
+  "idx": 825,
   "key": "Dialog.Confirmation.YesButtonText_1",
   "en": "Ok."
  },
  {
-  "idx": 2059,
+  "idx": 827,
   "key": "Dialog.Confirmation.YesButtonText_2",
   "en": "You came prepared."
  },
  {
-  "idx": 2061,
+  "idx": 830,
   "key": "Dialog.Confirmation.YesButtonText_3",
   "en": "Distract it!"
  },
  {
-  "idx": 2064,
+  "idx": 832,
   "key": "Dialog.Confirmation.YesButtonText_4",
   "en": "With something to soothe his soul."
  },
  {
-  "idx": 2068,
+  "idx": 836,
   "key": "Dialog.Confirmation.YesButtonText_6",
   "en": "You have equipment."
  },
  {
-  "idx": 2071,
+  "idx": 837,
   "key": "Dialog.Confirmation.YesButtonText_8",
   "en": "You've come equipped."
  },
  {
-  "idx": 703,
+  "idx": 1573,
   "key": "Dialog.Confirmation.YesButtonText_10",
   "en": "Open the lock with…"
  },
  {
-  "idx": 704,
+  "idx": 1574,
   "key": "Dialog.Confirmation.YesButtonText_11",
   "en": "Fight it!"
  },
  {
-  "idx": 705,
+  "idx": 1575,
   "key": "Dialog.Confirmation.YesButtonText_13",
   "en": "Ok."
  },
  {
-  "idx": 706,
+  "idx": 1576,
   "key": "Dialog.Confirmation.YesButtonText_14",
   "en": "Banish it!"
  },
  {
-  "idx": 708,
+  "idx": 1578,
   "key": "Dialog.Confirmation.YesButtonText_16",
   "en": "Offer him food…"
  },
  {
-  "idx": 711,
+  "idx": 1581,
   "key": "Dialog.Confirmation.YesButtonText_18",
   "en": "You came prepared."
  },
  {
-  "idx": 714,
+  "idx": 1584,
   "key": "Dialog.Confirmation.YesButtonText_19",
   "en": "Yes."
  },
  {
-  "idx": 707,
+  "idx": 1577,
   "key": "Dialog.Confirmation.YesButtonText_20",
   "en": "With a method…"
  },
  {
-  "idx": 709,
+  "idx": 1579,
   "key": "Dialog.Confirmation.YesButtonText_21",
   "en": "Use bait…"
  },
  {
-  "idx": 710,
+  "idx": 1580,
   "key": "Dialog.Confirmation.YesButtonText_22",
   "en": "Lure it in."
  },
  {
-  "idx": 712,
+  "idx": 1582,
   "key": "Dialog.Confirmation.YesButtonText_23",
   "en": "Yes."
  },
  {
-  "idx": 713,
+  "idx": 1583,
   "key": "Dialog.Confirmation.YesButtonText_24",
   "en": "Use item…"
  },
  {
-  "idx": 716,
+  "idx": 1586,
   "key": "Dialog.Confirmation.YesButtonText_26",
   "en": "You came prepared."
  },
  {
-  "idx": 718,
+  "idx": 1588,
   "key": "Dialog.Confirmation.YesButtonText_28",
   "en": "Yes."
  },
  {
-  "idx": 715,
+  "idx": 1585,
   "key": "Dialog.Confirmation.YesButtonText_31",
   "en": "Banish it!"
  },
  {
-  "idx": 717,
+  "idx": 1587,
   "key": "Dialog.Confirmation.YesButtonText_33",
   "en": "Restore his strength!"
  },
  {
-  "idx": 719,
+  "idx": 1589,
   "key": "Dialog.Confirmation.YesButtonText_34",
   "en": "With a drink of liquid courage!"
  },
  {
-  "idx": 720,
+  "idx": 1590,
   "key": "Dialog.Confirmation.YesButtonText_35",
   "en": "Open the door."
  },
  {
-  "idx": 723,
+  "idx": 1593,
   "key": "Dialog.Confirmation.YesButtonText_36",
   "en": "Trap it!"
  },
  {
-  "idx": 726,
+  "idx": 1596,
   "key": "Dialog.Confirmation.YesButtonText_37",
   "en": "Yes."
  },
  {
-  "idx": 728,
+  "idx": 1598,
   "key": "Dialog.Confirmation.YesButtonText_38",
   "en": "Using appropriate means."
  },
  {
-  "idx": 729,
+  "idx": 1599,
   "key": "Dialog.Confirmation.YesButtonText_39",
   "en": "Yes."
  },
  {
-  "idx": 721,
+  "idx": 1591,
   "key": "Dialog.Confirmation.YesButtonText_40",
   "en": "Make an offering."
  },
  {
-  "idx": 727,
+  "idx": 1597,
   "key": "Dialog.Confirmation.YesButtonText_43",
   "en": "Offer your weapon."
  },
  {
-  "idx": 730,
+  "idx": 1600,
   "key": "Dialog.Confirmation.YesButtonText_44",
   "en": "With a talisman."
  },
  {
-  "idx": 731,
+  "idx": 1601,
   "key": "Dialog.Confirmation.YesButtonText_45",
   "en": "Relight the fire!"
  },
  {
-  "idx": 732,
+  "idx": 1602,
   "key": "Dialog.Confirmation.YesButtonText_46",
   "en": "With a talisman of power!"
  },
  {
-  "idx": 733,
+  "idx": 1603,
   "key": "Dialog.Confirmation.YesButtonText_47",
   "en": "With fire of your own!"
  },
  {
-  "idx": 735,
+  "idx": 1605,
   "key": "Dialog.Confirmation.YesButtonText_54",
   "en": "Present something holy."
  },
  {
-  "idx": 742,
+  "idx": 1612,
   "key": "Dialog.Confirmation.YesButtonText_59",
   "en": "You've come prepared."
  },
  {
-  "idx": 738,
+  "idx": 1608,
   "key": "Dialog.Confirmation.YesButtonText_60",
   "en": "Strengthen their bodies."
  },
  {
-  "idx": 741,
+  "idx": 1611,
   "key": "Dialog.Confirmation.YesButtonText_64",
   "en": "Animal sacrifice."
  },
  {
-  "idx": 744,
+  "idx": 1614,
   "key": "Dialog.Confirmation.YesButtonText_65",
   "en": "With a talisman!"
  },
  {
-  "idx": 745,
+  "idx": 1615,
   "key": "Dialog.Confirmation.YesButtonText_66",
   "en": "Provide tools."
  },
  {
-  "idx": 747,
+  "idx": 1617,
   "key": "Dialog.Confirmation.YesButtonText_67",
   "en": "You have tools!"
  },
  {
-  "idx": 751,
+  "idx": 1621,
   "key": "Dialog.Confirmation.YesButtonText_68",
   "en": "And you are armed."
  },
  {
-  "idx": 753,
+  "idx": 1623,
   "key": "Dialog.Confirmation.YesButtonText_69",
   "en": "You are armed."
  },
  {
-  "idx": 743,
+  "idx": 1613,
   "key": "Dialog.Confirmation.YesButtonText_70",
   "en": "You are armed."
  },
  {
-  "idx": 746,
+  "idx": 1616,
   "key": "Dialog.Confirmation.YesButtonText_71",
   "en": "With a weapon."
  },
  {
-  "idx": 749,
+  "idx": 1619,
   "key": "Dialog.Confirmation.YesButtonText_72",
   "en": "Agree."
  },
  {
-  "idx": 752,
+  "idx": 1622,
   "key": "Dialog.Confirmation.YesButtonText_74",
   "en": "Agree."
  },
  {
-  "idx": 754,
+  "idx": 1624,
   "key": "Dialog.Confirmation.YesButtonText_75",
   "en": "Agree."
  },
  {
-  "idx": 755,
+  "idx": 1625,
   "key": "Dialog.Confirmation.YesButtonText_76",
   "en": "Open the locks."
  },
  {
-  "idx": 639,
+  "idx": 1509,
   "key": "Dialog.Text_1",
   "en": "Confront the wolf."
  }

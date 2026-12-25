@@ -7,9 +7,7 @@ The user is translating the Destinies board game app into Turkish, eventually al
 
 The game has no Turkish, so the Turkish overwrites each text's French value and the game is played set to French. **French is never a source.** The user's game and physical cards are English.
 
-**Done and in the game:** menus, core item names, Nature of the Beast, All Shall Burn, Feast of Famine, Such is Her Conquest.
-
-**Translated, not yet in the game:** The Brides of Blood and Iron. Its `in/` was built from the Mac App Store copy (file 7cf4ba10…), not the Steam file in `targets.json` (192d7f7d…). `apply` goes by idx and does not compare the English, so before the first `apply` check that every idx, key and English text is the same in the Steam file. Then move it to **Done** and delete this paragraph.
+**Done and in the game:** menus, core item names, Nature of the Beast, All Shall Burn, Feast of Famine, Such is Her Conquest, The Brides of Blood and Iron.
 
 **The user names each next scenario.**
 
@@ -75,7 +73,7 @@ Change a term by searching the **English**, never the Turkish (a Turkish search 
 
 ## Game facts
 - **Only tool.py touches game files** (protobuf without a schema; an ad-hoc encoder once broke the conditional entries). Entries are addressed by idx, because keys are not unique. Only downloaded data files are edited, never the app.
-- **A game update can replace a data file** (new hash, entries reordered; it happened to the menu). Sign: the game shows French while `apply --dry-run` says "same as game file", because the old file stays on disk unused. Find the new file in `cas/cache/data` (newest; its hash is in `versions/current/*.datamanifest`) and match its entries to `in/` by key + English. Renumber idx in `in/`, `out/` and `review/<target>-*`, put the new hash in `targets.json`, then `lint`, `apply`, commit. Texts whose English changed or is new need translating. Don't warn about updates beforehand.
+- **A game update can replace a data file** (new hash, entries reordered; it happened to every file in December 2026; hashes in `targets.json` of scenarios not yet downloaded are from before that, so take the new hash when `setup` says "not downloaded"). Sign: the game shows French while `apply --dry-run` says "same as game file", because the old file stays on disk unused. Find the new file in `cas/cache/data` (newest; its hash is in `versions/current/*.datamanifest`) and match its entries to `in/` by key + English. Renumber idx in `in/`, `out/` and `review/<target>-*`, put the new hash in `targets.json`, then `lint`, `apply`, commit. Texts whose English changed or is new need translating. Don't warn about updates beforehand.
 - **French-only screens** (errata popups for the French cards; their English is a label like "FRENCH ERRATA TEXT FOR…") must not appear: the translator writes `[[empty]]` and `apply` switches off the "language is French" condition. Watch for them in every scenario.
 - Headings and buttons use a small-caps font that drops the dot of `i`; `apply` fixes the keys in `SMALLCAPS`. If the user shows another heading without dots, add its key.
 - Text baked into the app's layout can't be translated.

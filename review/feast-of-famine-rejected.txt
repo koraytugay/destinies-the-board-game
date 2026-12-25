@@ -1,29 +1,29 @@
-#889: parçalanmış is the natural Turkish for a body broken by a fall
-#1267: parçalanmış for a body torn by a claw and tossed is fine
-#141: paramparça for "a bloody ruin" is fine
-#698: paramparça for "its ruined form" is defensible; harap is for buildings
-#880: göçertmek also means to dent (a lock, a car body)
-#710: Onu yemle çek already means lure it in
-#41: chanting figures; hep bir ağızdan is defensible
-#1964: Sen daha bir şey yapamadan is the idiomatic form
-#82: senin is needed: a bare planını reads as the chosen one's plan (change check)
-#1233: one -sun on the last verb covers the whole series; adding it to the first only breaks the series (change check)
-#1520: narrative past (sönük kalıyordu) fits the past-tense sentence before it
-#691: olanaksız bir kolaylıkla is literary but correct
-#1067: "taunt with what could help" = dangle hope; umutlandırıp vermemek is right, alay etmek is not
-#855: current line kept (user)
-#989: current line kept (user)
-#1007: current line kept (user)
-#1202: current line kept (user)
-#1978: current line kept (user)
-#2073: current line kept (user)
-#553: çaresizce son bir girişim is the Turkish idiom for a desperate attempt
-#1984: current line kept (user)
-#1747: herkese örnek olsun is the natural idiom for "may he serve as an example"
-#1470: herkese parlak bir örnek olayım, same idiom as #1747
-#1051: arıyordu in speech naturally implies he still is looking
-#937: 'yeri soymak' kept; the scene settles that it is the place just robbed, nobody reads it as the floor
-#139: current line kept (user)
-#911: current line kept (user)
-#1710: current line kept (user)
-#1821: current line kept (user)
+#1757: parçalanmış is the natural Turkish for a body broken by a fall
+#34: parçalanmış for a body torn by a claw and tossed is fine
+#1011: paramparça for "a bloody ruin" is fine
+#1568: paramparça for "its ruined form" is defensible; harap is for buildings
+#1747: göçertmek also means to dent (a lock, a car body)
+#1580: Onu yemle çek already means lure it in
+#911: chanting figures; hep bir ağızdan is defensible
+#731: Sen daha bir şey yapamadan is the idiomatic form
+#952: senin is needed: a bare planını reads as the chosen one's plan (change check)
+#0: one -sun on the last verb covers the whole series; adding it to the first only breaks the series (change check)
+#287: narrative past (sönük kalıyordu) fits the past-tense sentence before it
+#1561: olanaksız bir kolaylıkla is literary but correct
+#1935: "taunt with what could help" = dangle hope; umutlandırıp vermemek is right, alay etmek is not
+#1725: current line kept (user)
+#1860: current line kept (user)
+#1878: current line kept (user)
+#2072: current line kept (user)
+#745: current line kept (user)
+#841: current line kept (user)
+#1420: çaresizce son bir girişim is the Turkish idiom for a desperate attempt
+#751: current line kept (user)
+#514: herkese örnek olsun is the natural idiom for "may he serve as an example"
+#237: herkese parlak bir örnek olayım, same idiom as #514
+#1922: arıyordu in speech naturally implies he still is looking
+#1805: 'yeri soymak' kept; the scene settles that it is the place just robbed, nobody reads it as the floor
+#1009: current line kept (user)
+#1781: current line kept (user)
+#477: current line kept (user)
+#591: current line kept (user)

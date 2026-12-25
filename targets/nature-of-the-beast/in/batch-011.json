@@ -1,151 +1,151 @@
 [
  {
-  "idx": 623,
+  "idx": 874,
   "key": "Action.DisplayText.Text_249",
   "en": "You cut too deep, clouding your mind with pain and weakening your body. Will this be your doom?\n[[s:finale.N.Silver.3.blood]]\n[[s:finale.N.Silver.3.sighting]]\n\n[[s:lose.power.2]]"
  },
  {
-  "idx": 624,
+  "idx": 881,
   "key": "Action.DisplayText.Text_310",
   "en": "A twig snaps underfoot. The Beast sniffs the air, tracking the source of the disturbance. You turn and run, hoping to outrun it. In the desperate chase that follows, you swear you feel its warm breath on your back, before the monster finally lets you go. You collapse in a shivering heap as soon as you lose sight of it.\n\n[[s:lose.dice.all]]"
  },
  {
-  "idx": 628,
+  "idx": 886,
   "key": "finale.N.Silver.3.sighting",
   "en": "And there it is, a glimpse of movement behind the trees! A howl, disturbingly taunting!"
  },
  {
-  "idx": 630,
+  "idx": 884,
   "key": "Action.DisplayText.Text_311",
   "en": "A twig snaps underfoot, and the bloodshot eyes turn in your direction. The Beast sniffs the air, tracking the source of the disturbance. You turn and run, hoping to outrun it. In the desperate chase that follows, you swear you feel its warm breath on your back, before the monster finally lets you go. You collapse in a shivering heap as soon as you lose sight of it.\n\n[[s:lose.dice.all]]"
  },
  {
-  "idx": 633,
+  "idx": 891,
   "key": "Action.DisplayText.Text_257",
   "en": "The mere touch of silver inflicts a painful wound upon the monster's flesh, but your strike, poorly timed, only kindles its fury.\n[[s:finale.N.Silver.4.leap]]\n\n[[s:lose.power.2]]"
  },
  {
-  "idx": 635,
+  "idx": 889,
   "key": "Action.DisplayText.Text_312",
   "en": "You leave your sacrifice out in the open, and as you retreat, the Beast pounces. Bones break and blood flows.\nIt is but a morsel for the Beast. \n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 636,
+  "idx": 888,
   "key": "Action.DisplayText.Text_307",
   "en": "Wise enough not to linger for long, you run. The Beast doesn't pursue you, but the echo of its howls will haunt you.\n\n[[s:gain.dexterity.2]]\n[[s:lose.intelligence.1]]"
  },
  {
-  "idx": 637,
+  "idx": 887,
   "key": "solo.statupgrade",
   "en": "Your experience grows. [[i:pip_gain]][[i:pip]]."
  },
  {
-  "idx": 639,
+  "idx": 894,
   "key": "Action.DisplayText.Text_313",
   "en": "You leave your sacrifice out in the open, and as you retreat, the Beast pounces. Bones break and blood flows.\nThe Beast attacks the poor animal with savage ferocity.\n[[s:poi.beast.feast]]\n\n[[s:gain.innocentblood]]\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 640,
+  "idx": 893,
   "key": "Action.DisplayText.Text_308",
   "en": "It is said that only a living sacrifice will satiate the Beast. This is not it."
  },
  {
-  "idx": 642,
+  "idx": 899,
   "key": "Action.DisplayText.Text_314",
   "en": "The Romani King will gladly hear about this encounter."
  },
  {
-  "idx": 643,
+  "idx": 898,
   "key": "Action.DisplayText.Text_309",
   "en": "You're not sure what you were expecting. Bestial rage, maybe? The Beast is oddly calm, save for the occasional twitch and spasm coursing through its body. Its howls sound sad, and the gaze it turns toward the village's lights seems… wistful? The beast raises its head, its muzzle bloody, and your eyes meet. Human pain, bestial hunger, all in one.\n[[cs:poi.beast.who]]\n\n[[s:gain.dice.1]]"
  },
  {
-  "idx": 644,
+  "idx": 897,
   "key": "Action.DisplayText.Text_264",
   "en": "The spear flies true, hitting the Beast directly in the center of its furry back. It collapses to the ground, its blood drenching the street. You slowly approach it, followed by the growing crowd. Some cheering begins.\n\n[tech]Discard [[itm:SilverSpear]].[/tech]"
  },
  {
-  "idx": 646,
+  "idx": 903,
   "key": "Action.DisplayText.Text_265",
   "en": "It's wounded and slow, and you easily catch it. It turns toward you with a tormented roar, but too slowly. You thrust the spear directly into its chest. The Beast, with a strangely human expression of relief on its monstrous face, falls to its knees."
  },
  {
-  "idx": 647,
+  "idx": 902,
   "key": "Action.DisplayText.Text_270",
   "en": "[[s:finale.N.Silver.6.joy]]\nThe crowd is silent. Fearful. This is not the triumph you imagined. Your weapon falls from your hand, and you sit on the snow, utterly exhausted. Finally, someone cheers."
  },
  {
-  "idx": 648,
+  "idx": 901,
   "key": "Action.DisplayText.Text_315",
   "en": "Your convictions and your conscience are clear. The prayer fills you with new determination.\n\n[[s:gain.dice.all]]"
  },
  {
-  "idx": 649,
+  "idx": 900,
   "key": "Action.DisplayText.Text_320",
   "en": "\"No,\" he says, shaking his head and striking the floor with his staff. \"Bring me a more substantial trophy if you want a reward.\"\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 650,
+  "idx": 907,
   "key": "Action.DisplayText.Text_316",
   "en": "Your conscience weighs heavy. Is your quest truly worth the sins you've committed? Can they be forgiven?\n\n[[s:lose.dice.1]]"
  },
  {
-  "idx": 651,
+  "idx": 906,
   "key": "Action.DisplayText.Text_271",
   "en": "[[s:finale.N.Silver.6.pity]]\nCheers resound, breaking your moment of reflection. You try to object, but the growing enthusiastic crowd sweeps you away. A hero, they call you. Maybe you truly are."
  },
  {
-  "idx": 652,
+  "idx": 905,
   "key": "Action.DisplayText.Text_321",
   "en": "\"So be it, then!\" he nods. \"May it help you in your quest.\" His gift gleams as only pure silver can.\n\n[tech]Discard the [[itm:BloodyTrophy]].[/tech]\n[[s:gain.censer]]"
  },
  {
-  "idx": 653,
+  "idx": 904,
   "key": "Action.DisplayText.Text_266",
   "en": "Your spear flies, lodging itself in the Beast's leg. Still, it runs away, again disappearing from sight… but you know that in its wounded state, it will collapse sooner or later. You follow its bloody trail, a growing crowd close behind you.\n\n[tech]Discard [[itm:SilverSpear]].[/tech]"
  },
  {
-  "idx": 654,
+  "idx": 911,
   "key": "Action.DisplayText.Text_322",
   "en": "\"You've struck a serious blow against those monsters!\" rejoices the Bishop. He orders his attendant to bring your reward.\nSilver shines as they unveil it.\n\n[[s:lose.last-scanned]]\n[[s:gain.censer]]"
  },
  {
-  "idx": 656,
+  "idx": 909,
   "key": "Action.DisplayText.Text_267",
   "en": "Bruised and aching, you follow the monster, supporting yourself on the spear shaft. It's out of sight again, hidden somewhere in town, but, wounded as it is, you will catch it soon. The trail of blood is easy to follow."
  },
  {
-  "idx": 657,
+  "idx": 908,
   "key": "Action.DisplayText.Text_317",
   "en": "Is there not a single moment when no one is looking at you? You loiter around the offering box suspiciously long, but not a single opportunity arises."
  },
  {
-  "idx": 658,
+  "idx": 913,
   "key": "Action.DisplayText.Text_323",
   "en": "\"With no proof you've struck a blow against the wolves,\" the Bishop admonishes you, \"you can't possibly expect a reward.\""
  },
  {
-  "idx": 659,
+  "idx": 912,
   "key": "Action.DisplayText.Text_318",
   "en": "Who could need it more than you, you ask yourself. The coins are heavy. So is your guilt.\n\n[[s:gain.coin.1]]"
  },
  {
-  "idx": 660,
+  "idx": 914,
   "key": "Action.DisplayText.Text_268",
   "en": "[[s:finale.N.Silver.6.joy]]\nCheers resound, and the crowd sweeps you away. A hero, they call you. And certainly you deserve that."
  },
  {
-  "idx": 663,
+  "idx": 917,
   "key": "Action.DisplayText.Text_269",
   "en": "[[s:finale.N.Silver.6.pity]]\nThe crowd shares your silence, watching the bloody scene almost with sadness. You are their hero - you know that. But so much blood has been spilled… The time for celebrations will come after mourning."
  },
  {
-  "idx": 664,
+  "idx": 918,
   "key": "Action.DisplayText.Text_324",
   "en": "\"I'm not sure what I can do for you in return,\" he confesses, \"but at least accept this token of my gratitude.\"\n\n[[s:gain.exp.2]]\n[[s:gain.coin.2]]"
  },
  {
-  "idx": 665,
+  "idx": 919,
   "key": "Action.DisplayText.Text_319",
   "en": "The Bishop seems unconvinced. \"You've brought me proof that you killed one of them, but does that really make a difference? Wolves still howl at night, and men of God still live in fear.\""
  }

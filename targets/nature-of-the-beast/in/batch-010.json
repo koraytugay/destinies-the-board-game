@@ -1,181 +1,181 @@
 [
  {
-  "idx": 571,
+  "idx": 826,
   "key": "Action.DisplayText.Text_177",
   "en": "\"I need silver! You can certainly find some around!\""
  },
  {
-  "idx": 572,
+  "idx": 825,
   "key": "Action.DisplayText.Text_227",
   "en": "The crates are sturdy and well secured. Your efforts to pry them open fall short.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 573,
+  "idx": 824,
   "key": "Action.DisplayText.Text_232",
   "en": "You try to pray, but fear grips your throat under the cold gaze of the saints' statues – as if you are being judged and found wanting. [[s:finale.N.Silver.1.fear]]"
  },
  {
-  "idx": 574,
+  "idx": 831,
   "key": "Action.DisplayText.Text_183",
   "en": "North: to the Manor. West: back to town. Someone tied a colorful shawl to the sign, pointing South. Curious."
  },
  {
-  "idx": 576,
+  "idx": 829,
   "key": "Action.DisplayText.Text_228",
   "en": "Moving as quietly as you can, you back away from this place. As soon as you're far enough to not be heard, you run.\n\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 577,
+  "idx": 828,
   "key": "Action.DisplayText.Text_178",
   "en": "You get a chance to pilfer something from his wares. You silence your conscience as you do.\n\n[tech]Take any one item from the Smith's Trade Stack.[/tech]"
  },
  {
-  "idx": 578,
+  "idx": 835,
   "key": "Action.DisplayText.Text_179",
   "en": "The man is busy, but he keeps a close watch on his wares. You linger for a moment but fail to find an opening. Is that suspicion in his eyes?\n\n[[s:lose.dexterity.1]]\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 580,
+  "idx": 833,
   "key": "Action.DisplayText.Text_229",
   "en": "You take a step back, and the frozen snow creaks under your foot. A wolf howls. [[s:poi.lair.run]]\n\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 581,
+  "idx": 832,
   "key": "Action.DisplayText.Text_184",
   "en": "\"Oh, I could help you with this,\" she says, pointing at the tree, \"if only you could help me get my things from up there.\""
  },
  {
-  "idx": 583,
+  "idx": 838,
   "key": "Action.DisplayText.Text_190",
   "en": "You try, and you miss. \"See,\" says the Girl, as if to a child, \"I told you a bird would be more useful.\"\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 584,
+  "idx": 837,
   "key": "Action.DisplayText.Text_185",
   "en": "\"Oh, there it is!\" The girl claps her hands. \"I've been looking everywhere for you!\" she scolds the bird. \"Go!\" She points at the nest, and the crow takes flight. \"Make yourself useful!\"\n\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 586,
+  "idx": 843,
   "key": "Action.DisplayText.Text_236",
   "en": "As you pray, you could swear there's a glow at the tip of your spear. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]"
  },
  {
-  "idx": 587,
+  "idx": 842,
   "key": "Action.DisplayText.Text_186",
   "en": "\"No, no, you see,\" the Girl says in an oddly patronizing tone, \"it's my crow that I need. If you bring it back, I'll make it worth your while.\""
  },
  {
-  "idx": 588,
+  "idx": 841,
   "key": "Action.DisplayText.Text_191",
   "en": "\"Here it is!\" she laughs, \"and it seems to like you! But I would very much like to have it back.\""
  },
  {
-  "idx": 589,
+  "idx": 840,
   "key": "Action.DisplayText.Text_241",
   "en": "The trail is clear on the fresh snow. You follow, realizing it circles back to the town. Is it still there, or has it already found its way back to the woods? You hear a howl. Close. Is this your moment of glory?"
  },
  {
-  "idx": 591,
+  "idx": 847,
   "key": "Action.DisplayText.Text_187",
   "en": "Without a rope, you stand no chance to climb the icy trunk. The nest, and the silver glint inside, are way too high up."
  },
  {
-  "idx": 592,
+  "idx": 846,
   "key": "Action.DisplayText.Text_237",
   "en": "As you touch the holy item with the tip of your spear, it seems to gleam brighter. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]"
  },
  {
-  "idx": 593,
+  "idx": 845,
   "key": "Action.DisplayText.Text_242",
   "en": "The trail is fresh, but you hesitate to follow. [[s:finale.N.Silver.2.villagers]] [[s:finale.N.Silver.2.nochoice]]"
  },
  {
-  "idx": 594,
+  "idx": 844,
   "key": "Action.DisplayText.Text_192",
   "en": "\"Oh, you could probably climb that tree,\" she says dismissively, \"but my crow would be much more suited to the task.\""
  },
  {
-  "idx": 595,
+  "idx": 852,
   "key": "Action.DisplayText.Text_193",
   "en": "You carefully examine the dead trunk and something green catches your attention. Is it…? \"Look here!\" shouts the Girl, confirming your suspicion. You recognize a patch of herbs growing among the gnarly roots, despite the chill. \"They're good for both medicine and magic,\" explains the Girl.\n\n[[s:gain.herbs]]"
  },
  {
-  "idx": 597,
+  "idx": 850,
   "key": "Action.DisplayText.Text_188",
   "en": "You assess the length of your rope. If you could successfully throw it up to a lower branch, you might then be able to reach the hangman's noose, and then the nest…"
  },
  {
-  "idx": 600,
+  "idx": 856,
   "key": "Action.DisplayText.Text_189",
   "en": "The rope flies over the branch and holds steady! With some difficulty, all the worse under the girl's condescending gaze, you reach the noose and then the nest.\n\n[tech]Discard the [[itm:Rope]].[/tech]"
  },
  {
-  "idx": 601,
+  "idx": 855,
   "key": "Action.DisplayText.Text_194",
   "en": "You search around the Hanging Tree. Both the eerie atmosphere and the Girl's constant talking make it hard to concentrate. You find nothing.\n\n[[s:lose.intelligence.1]]\n[[s:lose.dice.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 602,
+  "idx": 854,
   "key": "hint.nothanks",
   "en": "Not now."
  },
  {
-  "idx": 604,
+  "idx": 861,
   "key": "Action.DisplayText.Text_245",
   "en": "There's not much you can do without tools or time, but placing some discarded planks over a hidden ditch, you arrange a nasty surprise. [[s:finale.N.Silver.2.villagers]] [[s:finale.N.Silver.2.treeline]]"
  },
  {
-  "idx": 606,
+  "idx": 859,
   "key": "Action.DisplayText.Text_250",
   "en": "You spill just enough of it. You can't afford to weaken yourself in this crucial moment.\n[[s:finale.N.Silver.3.blood]]\n[[s:finale.N.Silver.3.sighting]]"
  },
  {
-  "idx": 607,
+  "idx": 858,
   "key": "Action.DisplayText.Text_300",
   "en": "\"Our pride and joy!\" he says with a smile. The King and his entourage tell you about many predictions of the Fortuneteller that proved true. They speak of her magic and wisdom, and of various curses she cast or dispelled.\n\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 608,
+  "idx": 865,
   "key": "Action.DisplayText.Text_246",
   "en": "The Smith's assistant waits at the edge of the wood, unwilling to enter the darkness. Nervously, he gives you an object wrapped in cloth and then immediately runs away. You don't really blame him. As you unwrap it, the gift gleams with pure silver. The blade is sharp.\n\n[[s:gain.silverdagger]]"
  },
  {
-  "idx": 611,
+  "idx": 862,
   "key": "Action.DisplayText.Text_301",
   "en": "The King is engrossed in his celebrations. You can't get through to him with your pleas."
  },
  {
-  "idx": 613,
+  "idx": 868,
   "key": "Action.DisplayText.Text_247",
   "en": "[[s:finale.N.Silver.3.bait]]\n[[s:finale.N.Silver.3.known]]\nA long time passes, what feels like an eternity, and nothing happens. The whispers turn to mocking laughter. You swallow your shame and call out to the Beast again.\n[[s:finale.N.Silver.3.sighting]]"
  },
  {
-  "idx": 614,
+  "idx": 867,
   "key": "Action.DisplayText.Text_252",
   "en": "Your animal companion lies dead, sacrificed on your path to glory. [[s:finale.N.Silver.3.blood]]\n[[s:finale.N.Silver.3.sighting]]\n\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 615,
+  "idx": 866,
   "key": "Action.DisplayText.Text_302",
   "en": "[[cs:poi.king.quest]] \"But first you must prove yourself.\" He smiles again. \"If it is as you say, you must have both strength and courage to face the Beast. Find it. Look it in the eye. Tell me what you saw. Then you will have my help.\""
  },
  {
-  "idx": 618,
+  "idx": 871,
   "key": "Action.DisplayText.Text_253",
   "en": "With no other source of blood, you are forced to use your own. Nervous, you cut too deep, clouding your mind with pain and weakening your body. Will this be your doom?\n[[s:finale.N.Silver.3.blood]]\n[[s:finale.N.Silver.3.sighting]]\n\n[[s:lose.power.2]]"
  },
  {
-  "idx": 619,
+  "idx": 870,
   "key": "Action.DisplayText.Text_198",
   "en": "\"I'll tell you what,\" he says finally, \"I think this old man has one more hunt in him. I'll help you.\"\n\n[[s:progress.Recruit]]\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 620,
+  "idx": 877,
   "key": "Action.DisplayText.Text_254",
   "en": "The tales were true! Your mundane weapon barely pierces the Beast's hide, and you end up paying for blood with blood.\n[[s:finale.N.Silver.4.leap]]\n\n[[s:lose.power.3]]\n[[s:lose.dexterity.1]]"
  },
  {
-  "idx": 622,
+  "idx": 875,
   "key": "Action.DisplayText.Text_199",
   "en": "\"It seems that a good heart may be more useful here than spears and arrows. Maybe your way is the right one. I'll help you.\"\n\n[[s:progress.Recruit]]\n[[s:lose.last-scanned]]"
  }

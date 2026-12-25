@@ -1,51 +1,51 @@
-#456 lint: büyük olasılıkla keeps the hedge "likely"
-#407 lint: lowercase "a repentant thief", not the Repentant (Tövbekâr)
-#2250: "atanlar da…" is a clear ellipsis of "adım atanlar"
-#2196: "zar zor bir bakış atıyor" = barely spares a glance
-#591: "sessizce" carries "sneak"
-#628: "haklı bir davanın şevki" renders righteous zeal; defensible
-#657: same as #628
-#701: the employer is a man on this screen
-#1030: "deliler güruhun" is correct (your horde of madmen); proposal also truncated the line
-#1007: "Neredeyse yalnız kaldın" is the natural present state
-#1841: çatırdamak fits "loudly crunch"
-#1161: "onun" is defensible; don't swap
-#1395: "bazı şeyler duydum" is the natural "I've heard about you"
-#2380: "sen" contrasts with "they"; natural
-#62: "Güçsüzler, ama" reads fine
-#219: "elebaşları" = their leader; "diyor kadın" settles one woman
-#471: "Gerisini sen çözersin" is the idiom for "you'll figure it out"
-#998: "imkânsız görünen koşullar" is the natural Turkish for "impossible odds"
-#397: TDK: a full sentence after a colon starts with a capital
-#1097: "işime yarardı" = I could really use that
-#1338: "düzen görüntüsü" fits semblance of peace (civic order); defensible
-#20: "hiç pişmanlık duyduysa da" is natural
-#692: "ışığında yıkan" (bathe in its light) is an established image for bask
-#909: "bir zamanki" is valid Turkish
-#371: "umutsuzlaşıyor" is fine
-#964: current line kept (user)
-#1051: current line kept (user)
-#2128: current line kept (user)
-#605: 'savaştan kaçan bir davetli' is defensible for 'a guest running from the fight'
-#1242: 'küfür dolu ilahiler' is defensible for 'blasphemous hymns'
-#2327: the user decided this line
-#2218: current wording is defensible
-#1051: the user decided this line
-#347: 'yağmuru yağdırılmasını yönetiyor' is defensible
-#201: current line kept (user)
-#410: current line kept (user)
-#437: current line kept (user)
-#596: "önünden çek" reads fine as pulling him out of your path; "yolundan çek" is no clearer (whose path).
-#960: "önünde eğiliyor" after "yanında duruyor" reads as bowing before the player; defensible.
-#1580: current line kept (user)
-#842: "hayalî bir saygısızlık" is natural and keeps the English's open whose-imagination; proposal pins it on the Knight
-#1393: standalone "hem … da" ("üstelik") is correct spoken Turkish (TDK), not a broken pair
-#1918: "bir zamanların X'i" is standard Turkish ("bir zamanların ünlü şarkıcısı")
-#619: "yaptıkları" reads as her deeds next to the singular sibling buttons; idiomatic for "hasn't she done enough"
-#441: subject comma is standard; plural verb rules out reading Sığınmacılar and Kaçakçı as one
-#2151: on the screen (you gain power) "ustalığını" can only be yours; senin adds needless stress (rule 12)
-#2120: "kararlı bir sesle karşı çıkıyor" carries vehement's forcefulness; "öfkeli" adds anger the English doesn't state
-#36: "herhangi bir şeyi" is singular, already one item
-#1456: "geri dönüş yok" is the idiomatic equivalent and matches Feast of Famine
-#1299: GLOSSARY gives the Angel "it", so "she" is the Plague Maiden; current text is right
-#1055: "sayıca az kalan" is the idiomatic Turkish for outnumbered
+#1957 lint: büyük olasılıkla keeps the hedge "likely"
+#1908 lint: lowercase "a repentant thief", not the Repentant (Tövbekâr)
+#1351: "atanlar da…" is a clear ellipsis of "adım atanlar"
+#1293: "zar zor bir bakış atıyor" = barely spares a glance
+#2092: "sessizce" carries "sneak"
+#2129: "haklı bir davanın şevki" renders righteous zeal; defensible
+#2156: same as #2129
+#2202: the employer is a man on this screen
+#131: "deliler güruhun" is correct (your horde of madmen); proposal also truncated the line
+#108: "Neredeyse yalnız kaldın" is the natural present state
+#942: çatırdamak fits "loudly crunch"
+#263: "onun" is defensible; don't swap
+#496: "bazı şeyler duydum" is the natural "I've heard about you"
+#1481: "sen" contrasts with "they"; natural
+#1563: "Güçsüzler, ama" reads fine
+#1721: "elebaşları" = their leader; "diyor kadın" settles one woman
+#1972: "Gerisini sen çözersin" is the idiom for "you'll figure it out"
+#99: "imkânsız görünen koşullar" is the natural Turkish for "impossible odds"
+#1898: TDK: a full sentence after a colon starts with a capital
+#198: "işime yarardı" = I could really use that
+#439: "düzen görüntüsü" fits semblance of peace (civic order); defensible
+#1521: "hiç pişmanlık duyduysa da" is natural
+#2192: "ışığında yıkan" (bathe in its light) is an established image for bask
+#10: "bir zamanki" is valid Turkish
+#1872: "umutsuzlaşıyor" is fine
+#67: current line kept (user)
+#152: current line kept (user)
+#1226: current line kept (user)
+#2106: 'savaştan kaçan bir davetli' is defensible for 'a guest running from the fight'
+#343: 'küfür dolu ilahiler' is defensible for 'blasphemous hymns'
+#1428: the user decided this line
+#1319: current wording is defensible
+#152: the user decided this line
+#1848: 'yağmuru yağdırılmasını yönetiyor' is defensible
+#1702: current line kept (user)
+#1911: current line kept (user)
+#1938: current line kept (user)
+#2097: "önünden çek" reads fine as pulling him out of your path; "yolundan çek" is no clearer (whose path).
+#61: "önünde eğiliyor" after "yanında duruyor" reads as bowing before the player; defensible.
+#680: current line kept (user)
+#2343: "hayalî bir saygısızlık" is natural and keeps the English's open whose-imagination; proposal pins it on the Knight
+#494: standalone "hem … da" ("üstelik") is correct spoken Turkish (TDK), not a broken pair
+#1019: "bir zamanların X'i" is standard Turkish ("bir zamanların ünlü şarkıcısı")
+#2120: "yaptıkları" reads as her deeds next to the singular sibling buttons; idiomatic for "hasn't she done enough"
+#1942: subject comma is standard; plural verb rules out reading Sığınmacılar and Kaçakçı as one
+#1249: on the screen (you gain power) "ustalığını" can only be yours; senin adds needless stress (rule 12)
+#1225: "kararlı bir sesle karşı çıkıyor" carries vehement's forcefulness; "öfkeli" adds anger the English doesn't state
+#1537: "herhangi bir şeyi" is singular, already one item
+#557: "geri dönüş yok" is the idiomatic equivalent and matches Feast of Famine
+#400: GLOSSARY gives the Angel "it", so "she" is the Plague Maiden; current text is right
+#157: "sayıca az kalan" is the idiomatic Turkish for outnumbered

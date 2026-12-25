@@ -1,231 +1,231 @@
 [
  {
-  "idx": 1432,
+  "idx": 1686,
   "key": "finale.W.Ritual.3.pray.fail",
   "en": "You speak the old words, but they feel dishonest… this is not a time for reciting a prayer. Instead, you speak from your heart. You tell of the curse, of the Beast and its pain, of your pain. You beg the old powers for help."
  },
  {
-  "idx": 1433,
+  "idx": 1687,
   "key": "poi.spring.desc.body.yes",
   "en": "The boy's body lies nearby, cold and frozen."
  },
  {
-  "idx": 1434,
+  "idx": 1688,
   "key": "finale.W.Ritual.1.desc.1",
   "en": "Power flows through you. No longer dark, but not entirely pure. Blood rings in your ears as your sharpened senses notice every imperfection in the crumbling Stones. Ghostly whispers call out to you, urging you to release the magic you've brought. Guiding you through the ancient rites."
  },
  {
-  "idx": 1435,
+  "idx": 1689,
   "key": "finale.W.Ritual.1.desc.2",
   "en": "The first step is behind you. The old Stones whisper forgotten truths. Are you ready to end this, or are there more preparations to be made?"
  },
  {
-  "idx": 1436,
+  "idx": 1690,
   "key": "finale.W.Ritual.1.desc.3",
   "en": "No more preparations. It is time."
  },
  {
-  "idx": 1437,
+  "idx": 1691,
   "key": "finale.N.Silver.4.lose",
   "en": "Before you manage to gather what remains of your strength, it's gone behind a corner, but the trail of blood makes it easy to follow."
  },
  {
-  "idx": 1438,
+  "idx": 1692,
   "key": "solo.extra.H.Ritual",
   "en": "The Beast howls, held at bay by the dark magic."
  },
  {
-  "idx": 1439,
+  "idx": 1693,
   "key": "finale.H.Ritual.5.shakes",
   "en": "Your hand shakes as you carve the dark mark into the ground at your feet."
  },
  {
-  "idx": 1440,
+  "idx": 1694,
   "key": "finale.H.Silver.4.fail",
   "en": "You both recoil in pain, and you see disturbingly human fear in the monster's eyes.\nIt takes a few unsteady steps back and then runs, disappearing among the huts. Damnation.\n\"After him!\" cries your mistress \"Before anyone sees!\" You follow."
  },
  {
-  "idx": 1441,
+  "idx": 1695,
   "key": "finale.W.recruit.1.guide.path",
   "en": "It takes time, guiding them along the hidden, rocky path."
  },
  {
-  "idx": 1442,
+  "idx": 1696,
   "key": "finale.W.Ritual.1.prep",
   "en": "There are preparations to be made for the sacrifice to be accepted."
  },
  {
-  "idx": 1443,
+  "idx": 1697,
   "key": "finale.W.Ritual.3.craft.fail",
   "en": "You weave a talisman of twigs and yarn, like many times before… But your fingers grow numb in the cold while time mercilessly passes. No. This is not the way. What else…?"
  },
  {
-  "idx": 1444,
+  "idx": 1698,
   "key": "finale.N.Silver.3.blood",
   "en": "Fresh blood paints the snow, its smell sharp in the winter air. You wait, knowing that the Beast will certainly react to the irresistible scent."
  },
  {
-  "idx": 1445,
+  "idx": 1699,
   "key": "gain.exp.1",
   "en": "[tech]Gain 1 [[i:exp]].[/tech]"
  },
  {
-  "idx": 1446,
+  "idx": 1700,
   "key": "gain.exp.2",
   "en": "[tech]Gain 2 [[i:exp]].[/tech]"
  },
  {
-  "idx": 1447,
+  "idx": 1701,
   "key": "finale.H.Silver.3.desc.nomob",
   "en": "It's quiet now, but you fear you don't have much time left to end your bloody hunt."
  },
  {
-  "idx": 1448,
+  "idx": 1702,
   "key": "finale.N.Recruit.1.pray.win",
   "en": "In this fateful hour now before the battle, everyone, no matter their social class, is praying. Or, at the very least, holding a respectful silence."
  },
  {
-  "idx": 1449,
+  "idx": 1703,
   "key": "finale.H.Ritual.4.card",
   "en": "A card to divine fate, spent to fuel the curse."
  },
  {
-  "idx": 1450,
+  "idx": 1704,
   "key": "poi.fortuneteller.desc.priest",
   "en": "She pauses. \"Unlike the Priest. He wants to talk to me, but doesn't know how to ask. The fool.\""
  },
  {
-  "idx": 1451,
+  "idx": 1705,
   "key": "finale.N.Recruit.4.workfast",
   "en": "Under your command, the militia works quickly and efficiently."
  },
  {
-  "idx": 1452,
+  "idx": 1706,
   "key": "progress.W.Recruit.1",
   "en": "The first volunteer has agreed to join your ceremony. You will need more."
  },
  {
-  "idx": 1453,
+  "idx": 1707,
   "key": "progress.W.Recruit.2",
   "en": "Your second follower! One more, and the ceremony can commence!"
  },
  {
-  "idx": 1454,
+  "idx": 1708,
   "key": "poi.monk.desc.inner.2",
   "en": "The Monk smiles. \"Say, could you bring me a stick from that forest over there?\" The question comes out of nowhere, catching you by surprise. \"If I had a proper staff, I'd manage on my own from here.\""
  },
  {
-  "idx": 1455,
+  "idx": 1709,
   "key": "finale.W.recruit.5.confused.farmer",
   "en": "The Farmer looks around, confused."
  },
  {
-  "idx": 1456,
+  "idx": 1710,
   "key": "finale.H.Ritual.5.blood.own",
   "en": "With no other blood to use, you must spill your own."
  },
  {
-  "idx": 1457,
+  "idx": 1711,
   "key": "progress.W.Recruit.3",
   "en": "That's everyone you needed. Let the ceremony begin at the Standing Stones."
  },
  {
-  "idx": 1458,
+  "idx": 1712,
   "key": "progress.W.Recruit.4",
   "en": "People are waiting for you out at the Standing Stones. Don't disappoint them!"
  },
  {
-  "idx": 1459,
+  "idx": 1713,
   "key": "solo.extratime.nothard.more",
   "en": "[info]You gain 4 extra days.[/info]"
  },
  {
-  "idx": 1460,
+  "idx": 1714,
   "key": "poi.abandoned.search.win",
   "en": "At first, you find nothing out of the ordinary. But then… a rug, lying unevenly. A hollow sound as you knock on the floorboards beneath. The compartment hidden below is mostly empty, cleared out in a hurry, but the scraps of parchment and broken talismans of sticks and bone leave no room for doubt. This is where she used to hide the evidence of her sorceries. A silver key gleams in the dirt, evidently forgotten. What does it open?"
  },
  {
-  "idx": 1461,
+  "idx": 1715,
   "key": "finale.W.Ritual.6.surrender",
   "en": "Success or failure, you've done all you could. You scoured the land in search of power; you harnessed it with magic beyond your skill. Your strength is spent."
  },
  {
-  "idx": 1462,
+  "idx": 1716,
   "key": "finale.N.Recruit.1.pray.you",
   "en": "You lead them in prayer."
  },
  {
-  "idx": 1463,
+  "idx": 1717,
   "key": "poi.abandoned.search.fail",
   "en": "The chill inside the abandoned house makes you shiver. You rummage through the shelves and chests, but you find nothing of worth. You don't feel welcome here."
  },
  {
-  "idx": 1464,
+  "idx": 1718,
   "key": "finale.W.Ritual.2.blood",
   "en": "A reminder of blood, so unlike the peaceful offerings of food and herb that were once sacrificed here, but maybe more fitting to these violent times. You feel a stab of pain as you sacrifice a gift so cruel that is, nonetheless, accepted."
  },
  {
-  "idx": 1465,
+  "idx": 1719,
   "key": "finale.N.Recruit.2.encourage.fail",
   "en": "\"Best get to it, men!\" you encourage them, but your confidence sounds false. Still, they move out to prepare the town square for the inevitable fight."
  },
  {
-  "idx": 1466,
+  "idx": 1720,
   "key": "finale.N.Recruit.2.win",
   "en": "Encouraging battle cries resound as the militia leaves the Church and spills into the town square. Some openly taunt the monster they've set out to fight."
  },
  {
-  "idx": 1467,
+  "idx": 1721,
   "key": "finale.N.Silver.4.silver",
   "en": "You strike true, and the silver blade pierces the monster's chest. Blood flows as it falls to its knees with a cry of pain. Behind you, cheers begin to sound."
  },
  {
-  "idx": 1468,
+  "idx": 1722,
   "key": "poi.beast.desc.inner",
   "en": "A mournful howl chills your soul before you even see the monster. And there it is, some distance away, turned away from you. It howls at the moon, and you can't help but feel the pain in its voice. Seeing it with your own eyes, you feel more pity than fear. Still, it's a mountain of rippling muscle, and its claws are long and bloody. You wouldn't dare approach it."
  },
  {
-  "idx": 1471,
+  "idx": 1725,
   "key": "finale.W.recruit.2.Innkeeper",
   "en": "The Innkeeper enters the Circle, known to all, a linchpin of the community."
  },
  {
-  "idx": 1472,
+  "idx": 1726,
   "key": "lose.dice.1",
   "en": "[tech]Exhaust 1 of your [[i:effort_die]].[/tech]"
  },
  {
-  "idx": 1473,
+  "idx": 1727,
   "key": "finale.N.Silver.desc.1",
   "en": "You find it fitting that your hunt should begin in the Church, as all righteous quests should. You look at the spear once more, its tip gleaming with a cold light. Saints watch you from the stained-glass windows."
  },
  {
-  "idx": 1474,
+  "idx": 1728,
   "key": "finale.N.Silver.desc.2",
   "en": "You stare at the bloody tracks. You realize the Beast is growing bolder, wandering this close to the town again. Will it attack soon?"
  },
  {
-  "idx": 1475,
+  "idx": 1729,
   "key": "finale.N.Silver.desc.3",
   "en": "You stare into the forest from its edge. You are certain the Beast is nearby."
  },
  {
-  "idx": 1476,
+  "idx": 1730,
   "key": "finale.N.Silver.desc.4",
   "en": "It's so close you can feel the warmth of its breath washing over you. A mountain of muscle and sinew, covered in matted fur. You grasp your weapon tighter."
  },
  {
-  "idx": 1477,
+  "idx": 1731,
   "key": "finale.N.Silver.desc.5",
   "en": "The wounded monster staggers, then leans against a building with a disturbingly human grunt of pain.\nIt's trying to run away, you realize! Don't let it escape!"
  },
  {
-  "idx": 1478,
+  "idx": 1732,
   "key": "finale.N.Silver.desc.6",
   "en": "The Beast lies before you, breathing heavily. Its eyes are full of human pain. All around you, the bravest of the townsfolk gather to witness your victory."
  },
  {
-  "idx": 1479,
+  "idx": 1733,
   "key": "finale.W.recruit.4.blood",
   "en": "A gift of blood and strife, freely sacrificed. You wish no part in those."
  }

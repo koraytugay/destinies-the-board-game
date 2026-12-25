@@ -1,136 +1,136 @@
 [
  {
-  "idx": 1247,
+  "idx": 1501,
   "key": "Action.SetPoIDialogDescription.Description_20",
   "en": "Your ragtag crew spills out of the Church and into the town square. They shout reassuring cries, but you feel the underlying fear. What if, when the Beast comes, that fear takes over? How do you raise their spirits?"
  },
  {
-  "idx": 1248,
+  "idx": 1502,
   "key": "Action.SetPoIDialogDescription.Description_15",
   "en": "You're on the outskirts of town now.\n[[cs:finale.H.Silver.3.desc.mob]]\n\"You must lure the Beast out of town!\" whispers the Sorceress. A dog barks somewhere nearby."
  },
  {
-  "idx": 1249,
+  "idx": 1503,
   "key": "Action.SetPoIDialogDescription.Description_16",
   "en": "It comes, bounding through the snow on all fours. This is it. You grasp your weapon tighter as you march to meet it at last… and end this once and for all. [[cs:finale.H.silver.4.desc.mob]]"
  },
  {
-  "idx": 1250,
+  "idx": 1504,
   "key": "Action.SetPoIDialogDescription.Description_21",
   "en": "They're not the hardened warriors you'd like to have by your side in a moment like this. Yes, they volunteered to follow, but now some are hesitating. Some whisper of the death that awaits you all. You must do something to encourage them!"
  },
  {
-  "idx": 1251,
+  "idx": 1505,
   "key": "Action.SetPoIDialogDescription.Description_22",
   "en": "In the pale moonlight, the square is active in frantic preparation. Despite the freezing cold, men are working fast, wary not to be caught off guard when the Beast comes. \"I fear we don't have much time,\" someone says. \"What should we do?\""
  },
  {
-  "idx": 1252,
+  "idx": 1506,
   "key": "Action.SetPoIDialogDescription.Description_17",
   "en": "The Beast reappears suddenly, out of nowhere. Where did it come from?! How can a monster this large hide itself so well? It's behind you now, charging at your companion with a frenzied roar."
  },
  {
-  "idx": 1253,
+  "idx": 1507,
   "key": "Action.SetPoIDialogDescription.Description_18",
   "en": "The Beast lies broken at your feet. Somewhere close, you hear townsfolk approaching. \"Kill it! Kill it now!\" whispers your mistress. \"No one can see it like this!\""
  },
  {
-  "idx": 1254,
+  "idx": 1508,
   "key": "Action.SetPoIDialogDescription.Description_23",
   "en": "Crashing through the walls and fences, the Beast rampages back into view, leaving a trail of blood behind it. Men cry out in fear. Some try to run, and some hold their ground, only to be swept aside. Chaos reigns!"
  },
  {
-  "idx": 1255,
+  "idx": 1509,
   "key": "solo.daysremain.1",
   "en": "Only 1 day remains."
  },
  {
-  "idx": 1256,
+  "idx": 1510,
   "key": "Action.SetPoIDialogDescription.Description_19",
   "en": "The mood in the Church is solemn. You all know that probably not all of you will survive the night. Still, they await your orders."
  },
  {
-  "idx": 1257,
+  "idx": 1511,
   "key": "Action.SetPoIDialogDescription.Description_24",
   "en": "You find it soon, lying on blood-drenched snow in the town square. Your men surround the wounded monster, awaiting your final command."
  },
  {
-  "idx": 1258,
+  "idx": 1512,
   "key": "Action.SetPoIDialogDescription.Description_30",
   "en": "You can already feel the dark power receding from your body, its task already performed. The final sigil of binding, holding the last remnants of the human soul, is all that's left. When it's gone, your work will be complete. You hesitate. \"What are you waiting for?\" asks the Sorceress. A good question, you think, staring at the symbol. You've wanted this for a long time, driven by… what?"
  },
  {
-  "idx": 1259,
+  "idx": 1513,
   "key": "Action.SetPoIDialogDescription.Description_25",
   "en": "The darkness beneath the ancient trees feels deeper than usual. It calls to you, resonating with the unholy power you've consumed… Now this power must be unleashed to complete the wolf's curse, still resisted by its victim."
  },
  {
-  "idx": 1260,
+  "idx": 1514,
   "key": "Action.SetPoIDialogDescription.Description_26",
   "en": "A monstrous form, reflecting a monstrous mind. Time for the curse to finish its work. Time for the final transformation. What will be the focus of your spell?"
  },
  {
-  "idx": 1261,
+  "idx": 1515,
   "key": "Action.SetPoIDialogDescription.Description_31",
   "en": "You hear faint voices from the snowy valley below. The townsfolk have arrived! You see them gathered at the base of the frozen cliff, unsure what to do next. Does no one remember the path to the Stones anymore?"
  },
  {
-  "idx": 1262,
+  "idx": 1516,
   "key": "finale.W.Ritual.3.pray.win",
   "en": "Old words. Old prayers. You speak, and the Stones listen. You tell them of your plight. You talk of the curse, of the Beast and its pain, of your pain."
  },
  {
-  "idx": 1263,
+  "idx": 1517,
   "key": "Action.SetPoIDialogDescription.Description_27",
   "en": "There was always a bloodlust in his soul. Now, as the forbidden power creeps from the darkness all around you, it's time for it to consume what remains. What will be the conduit of your curse?"
  },
  {
-  "idx": 1264,
+  "idx": 1518,
   "key": "Action.SetPoIDialogDescription.Description_32",
   "en": "Among the Standing Stones, such ceremonies have been performed far longer than anyone remembers. It's almost as if the Stones themselves remind you what you must do. \"One must come forward,\" they whisper. \"One must forgive.\" Best if it's one bound to this land, this village. One familiar to all. \nWho will it be?"
  },
  {
-  "idx": 1265,
+  "idx": 1519,
   "key": "Action.SetPoIDialogDescription.Description_33",
   "en": "Another one must come forth, the Stones whisper. One seen as an outsider, to bring a new blessing to the gathered. The outsider, too, must forgive. Who will it be?"
  },
  {
-  "idx": 1266,
+  "idx": 1520,
   "key": "Action.SetPoIDialogDescription.Description_28",
   "en": "Something… something is wrong. You were so careful; where did you make a mistake? Body and soul both buckle under the weight of the curse, but the creature still resists! More power! You must summon more power!"
  },
  {
-  "idx": 1267,
+  "idx": 1521,
   "key": "Action.SetPoIDialogDescription.Description_34",
   "en": "The Stones crack and rumble, and their music is discordant. Something is amiss. Something else must be given to them to restore their harmony. The gathered townsfolk whisper fearfully among themselves. \nAn anguished howl resounds somewhere far away."
  },
  {
-  "idx": 1268,
+  "idx": 1522,
   "key": "Action.SetPoIDialogDescription.Description_29",
   "en": "Another howl in the distance. Animalistic, with no trace of human pain. The curse is taking its final hold. When you are done, it will change its victim forever… as he rightly deserves."
  },
  {
-  "idx": 1270,
+  "idx": 1524,
   "key": "Action.SetPoIDialogDescription.Description_35",
   "en": "It's peaceful, now. The air feels warmer than harsh winter should permit. The townsfolk, now at ease, await what comes next. Time for the third to step forward, you realize, as the dead gods whisper to you. [[cs:finale.W.recruit.5.who]]"
  },
  {
-  "idx": 1271,
+  "idx": 1525,
   "key": "Action.SetPoIDialogDescription.Description_36",
   "en": "Slowly, with great hesitation, the Beast enters the Stone Circle.[[cs:finale.W.recruit.6.wounds]] [[cs:finale.W.recruit.6.desc.magic]] In this strange, peaceful atmosphere at the Stones, just for this short moment, no one seems afraid. Not anymore.\nIts eyes meet yours, and they're full of grief."
  },
  {
-  "idx": 1274,
+  "idx": 1528,
   "key": "Action.SetPoIDialogDescription.Description_42",
   "en": "Huffing and panting, the Beast enters the Circle. [[cs:finale.W.Ritual.6.desc.blood]] Its eyes are full of anguish. Its moves are erratic and twitchy, as if two natures were fighting for control over its body.\n\nYou stand before it, utterly defenseless and at its mercy. Does it remember you? Have you succeeded? In this sacred Circle, sanctified by your magic, will its form and mind be restored?"
  },
  {
-  "idx": 1276,
+  "idx": 1530,
   "key": "Action.SetPoIDialogDescription.Description_38",
   "en": "Spasms run through your body as the arcane imbalance threatens to tear you apart… But, you notice through the pain, there's a link between the two forces. They demand to be guided. Let them find their way to the cursed Beast."
  },
  {
-  "idx": 1278,
+  "idx": 1532,
   "key": "Action.SetPoIDialogDescription.Description_39",
   "en": "The ritual has reached its finale. The power is harnessed under your control. You are ready. Time to remind the cursed man who he really is.\nWill you be subtle, risking that he won't hear, or reckless, risking losing control over the magic you possess?"
  }

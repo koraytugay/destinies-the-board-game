@@ -1,296 +1,296 @@
 [
  {
-  "idx": 1356,
+  "idx": 1609,
   "key": "finale.W.recruit.5.nudge",
   "en": "You nudge him further, pushing him to action before the magic is gone. He takes the lead and others, too, shake off the haze."
  },
  {
-  "idx": 1357,
+  "idx": 1611,
   "key": "solo.reminder.N",
   "en": "The townsfolk are no cowards. If you don't make a move against the Beast fast, you fear they will find a way without you. If you want to be a hero, act fast!"
  },
  {
-  "idx": 1358,
+  "idx": 1612,
   "key": "finale.W.recruit.3.win",
   "en": "Again, the Stones whisper the words that must be said, as if the dead gods themselves are present at your gathering. The air grows warmer despite the winter's chill, and the moon bathes the scene in silver light."
  },
  {
-  "idx": 1359,
+  "idx": 1613,
   "key": "poi.townhall.desc.inner",
   "en": "Screams of agony greet you in the dim Town Hall. Turned into a hospital overnight, it is now a place of blood and death. A dozen inhabitants wounded by the Beast are howling in pain, while those who were spared are doing what they can to help get them back on their feet or ease their pain. The Doctor, a new arrival from the city, sits by the entrance, regaining what strength he has."
  },
  {
-  "idx": 1360,
+  "idx": 1614,
   "key": "solo.reminder.W",
   "en": "As the beastly howl resounds, you fear you have but a few days before the poor soul is lost to the curse forever. You must hurry!"
  },
  {
-  "idx": 1361,
+  "idx": 1615,
   "key": "finale.N.Recruit.1.leave.bad",
   "en": "As you give the order, the Beast howls again, dangerously close. Men's courage falters as they, only now, fully realize what they're up against. The militia leaves the Church only with great reluctance."
  },
  {
-  "idx": 1362,
+  "idx": 1616,
   "key": "finale.N.Silver.4.leap",
   "en": "With speed too fast for you to follow, the monster leaps at you. You barely raise your weapon to defend yourself as you crumble under the Beast's weight. Blood flows."
  },
  {
-  "idx": 1363,
+  "idx": 1617,
   "key": "finale.W.recruit.5.confused.pathfinder",
   "en": "The Pathfinder looks around, confused."
  },
  {
-  "idx": 1364,
+  "idx": 1618,
   "key": "progress.W.Ritual.1",
   "en": "The first ritual item has been purified. One more, and you can begin your ceremony."
  },
  {
-  "idx": 1365,
+  "idx": 1619,
   "key": "progress.W.Ritual.2",
   "en": "The second ritual item is free from its dark magic. Your ceremony at the Standing Stones can commence."
  },
  {
-  "idx": 1366,
+  "idx": 1620,
   "key": "progress.W.Ritual.3",
   "en": "It's enough! Quickly, to the Standing Stones, before it's too late!"
  },
  {
-  "idx": 1373,
+  "idx": 1628,
   "key": "finale.H.Silver.6.win",
   "en": "As the Beast lies dead, you search your feelings and realize you are at peace with your conscience. There was, you tell yourself, no other possible ending to this story."
  },
  {
-  "idx": 1377,
+  "idx": 1631,
   "key": "poi.spring.body.farmer",
   "en": "Is that the Farmer's lost son?"
  },
  {
-  "idx": 1378,
+  "idx": 1632,
   "key": "Player.AlternativeName_1",
   "en": "Henchman"
  },
  {
-  "idx": 1379,
+  "idx": 1633,
   "key": "Player.AlternativeName_2",
   "en": "Herbalist"
  },
  {
-  "idx": 1380,
+  "idx": 1634,
   "key": "Player.AlternativeName_3",
   "en": "Servant"
  },
  {
-  "idx": 1382,
+  "idx": 1636,
   "key": "finale.W.Ritual.6.speak",
   "en": "You speak to him as if he was not a half-wolf monster, but the man you remember. A town Mayor, liked and respected. Your son. Does he listen? Does he understand?"
  },
  {
-  "idx": 1383,
+  "idx": 1637,
   "key": "finale.N.Silver.desc.5.fromfail",
   "en": "You pass the corner and see it again, limping at the town's edge!"
  },
  {
-  "idx": 1384,
+  "idx": 1638,
   "key": "poi.fortuneteller.ritual.next",
   "en": "Again, the strange rites you perform with the Romani purify the dark artifact. You can feel their magic strengthening you again. You are ready now."
  },
  {
-  "idx": 1385,
+  "idx": 1639,
   "key": "finale.W.recruit.6.name",
   "en": "The name, known to all, and so dear to you, spoken aloud."
  },
  {
-  "idx": 1386,
+  "idx": 1640,
   "key": "solo.extratime.nothard.less",
   "en": "[info]You gain 3 extra days.[/info]"
  },
  {
-  "idx": 1387,
+  "idx": 1641,
   "key": "Action.DisplayText.CustomButton3Text_1",
   "en": "Hard"
  },
  {
-  "idx": 1388,
+  "idx": 1643,
   "key": "finale.N.Recruit.2.charge",
   "en": "Screaming, your men charge. The Beast howls, but the howl is cut short by a well-placed arrow. Shocked and injured, the monster retreats, skulking back into darkness."
  },
  {
-  "idx": 1389,
+  "idx": 1642,
   "key": "poi.abandoned.money.yes",
   "en": "You need it more than they do. The feeling of guilt is almost imperceptible."
  },
  {
-  "idx": 1390,
+  "idx": 1644,
   "key": "finale.W.recruit.5.confused.priest",
   "en": "The Priest looks around, confused."
  },
  {
-  "idx": 1391,
+  "idx": 1645,
   "key": "MapTile.UnexploredDescription_10",
   "en": "Wolves howl. The forest does not welcome you."
  },
  {
-  "idx": 1392,
+  "idx": 1646,
   "key": "MapTile.UnexploredDescription_11",
   "en": "There's music in the distance. The Romani have made their camp there."
  },
  {
-  "idx": 1393,
+  "idx": 1648,
   "key": "finale.N.Recruit.6.farmer",
   "en": "The Poor Farmer approaches the Beast, raising the spear."
  },
  {
-  "idx": 1395,
+  "idx": 1649,
   "key": "finale.H.Ritual.4.build",
   "en": "It's not the first time you've had to quickly build a fire in the woods, but never before was it to feed hungry magic."
  },
  {
-  "idx": 1397,
+  "idx": 1651,
   "key": "finale.W.recruit.4.understand",
   "en": "The old powers understand your intention."
  },
  {
-  "idx": 1398,
+  "idx": 1652,
   "key": "hint.vague.silver.1",
   "en": "The Smith should know about such matters."
  },
  {
-  "idx": 1399,
+  "idx": 1653,
   "key": "hint.vague.silver.2",
   "en": "The Fortuneteller holds a great deal of knowledge. Maybe she can help?"
  },
  {
-  "idx": 1400,
+  "idx": 1654,
   "key": "hint.vague.silver.3",
   "en": "The Innkeeper should have heard something about this!"
  },
  {
-  "idx": 1401,
+  "idx": 1655,
   "key": "ending.H.fail",
   "en": "The Huntsman joined his mistress in exile, who was no longer protected by her status and her husband's good name. Who knows what fate befell them."
  },
  {
-  "idx": 1402,
+  "idx": 1656,
   "key": "finale.H.Ritual.4.ritual",
   "en": "More dark magic stolen for the insatiable curse!"
  },
  {
-  "idx": 1403,
+  "idx": 1657,
   "key": "finale.N.Recruit.1.pray.fail",
   "en": "Somewhere outside, the Beast's howl resounds. Fearful prayers ring hollow. Few are willing to leave the relative safety of the Church."
  },
  {
-  "idx": 1404,
+  "idx": 1660,
   "key": "finale.N.Silver.desc.4.wound",
   "en": "Blood is dripping onto the snow. Is it wounded?"
  },
  {
-  "idx": 1405,
+  "idx": 1659,
   "key": "finale.H.Ritual.4.craft",
   "en": "Sticks and twigs and twine. You work fast, crafting a talisman of protection for the darkness to consume."
  },
  {
-  "idx": 1406,
+  "idx": 1658,
   "key": "finale.N.Silver.2.treeline",
   "en": "You wait, your eyes fixed on the tree line."
  },
  {
-  "idx": 1407,
+  "idx": 1661,
   "key": "finale.H.ritual.6.curse",
   "en": "With a swipe, you erase the sigil from the ground. The final mark of the deeds performed here is gone. The curse is finally complete."
  },
  {
-  "idx": 1408,
+  "idx": 1662,
   "key": "poi.woods.othersdontknow",
   "en": "You feel unwelcome."
  },
  {
-  "idx": 1409,
+  "idx": 1663,
   "key": "poi.fortuneteller.ritual.1",
   "en": "What knowledge of witchcraft you may have is dwarfed by that of the Fortuneteller and her companions. They guide you in their rites of song and smoke, and you learn much. The darkness that lingers in the unholy thing recedes, and only an empty husk remains. You, however, feel a newfound power inside you."
  },
  {
-  "idx": 1410,
+  "idx": 1664,
   "key": "finale.W.recruit.5.confused.nothing",
   "en": "Nothing happens at first; all is still, caught in the strange trance. You feel the ancient whispers slowly fading as the ceremony slows to a halt."
  },
  {
-  "idx": 1411,
+  "idx": 1665,
   "key": "poi.woods.light",
   "en": "The light and warmth of the flame accompany you as you explore the forest's dark paths. In the firelight, you notice that someone has adorned the trees with sigils that you don't recognize, marking the way."
  },
  {
-  "idx": 1412,
+  "idx": 1666,
   "key": "poi.lair.trap",
   "en": "You set a trap on the wolf path, hoping they choose this way."
  },
  {
-  "idx": 1413,
+  "idx": 1667,
   "key": "poi.woods.desc.inner.out",
   "en": "The Woods are ominous, unwelcoming and, most of all, dark. No one comes here without a dire need, except for the Sorceress, if you believe the rumors. Is this where she disappeared? How will you ever find anything in this labyrinth of pitch black paths?"
  },
  {
-  "idx": 1414,
+  "idx": 1668,
   "key": "solo.extra.N.Silver",
   "en": "Is the Beast afraid? You feel like you have delayed its attack."
  },
  {
-  "idx": 1415,
+  "idx": 1669,
   "key": "finale.N.Silver.4.careful",
   "en": "Keeping your distance, you jab the Beast with your spear, assessing its strength. It bellows in rage."
  },
  {
-  "idx": 1416,
+  "idx": 1670,
   "key": "poi.church.desc.inner.box",
   "en": "With so many eager to repent for their sins, the offering box is always full."
  },
  {
-  "idx": 1417,
+  "idx": 1671,
   "key": "finale.W.Ritual.6.aftermath",
   "en": "Strong arms lift you off the ground as your son, crying, sees the aftermath of the last bloody act of the curse that controlled him."
  },
  {
-  "idx": 1418,
+  "idx": 1672,
   "key": "finale.W.recruit.2.priest",
   "en": "The Priest enters the Circle, familiar to the community, but still apart."
  },
  {
-  "idx": 1419,
+  "idx": 1673,
   "key": "Action.SetPoIDescription.Description_1",
   "en": "The Beast is gone. Where is it hiding?"
  },
  {
-  "idx": 1421,
+  "idx": 1675,
   "key": "finale.H.Ritual.5.drips",
   "en": "Blood drips onto the frozen earth and flows, forming the lines of the final sigil."
  },
  {
-  "idx": 1422,
+  "idx": 1676,
   "key": "poi.woods.H",
   "en": "Maybe the Sorceress didn't leave anything here that you could use?"
  },
  {
-  "idx": 1423,
+  "idx": 1677,
   "key": "poi.woods.N",
   "en": "Utterly alien to you."
  },
  {
-  "idx": 1424,
+  "idx": 1678,
   "key": "Dialog.Confirmation.Text_2",
   "en": "Do you wish to spend 1 [[i:coin]]?"
  },
  {
-  "idx": 1425,
+  "idx": 1679,
   "key": "Dialog.Confirmation.Text_3",
   "en": "Do you wish to spend 4 [[i:coin]]?"
  },
  {
-  "idx": 1426,
+  "idx": 1680,
   "key": "Dialog.Confirmation.Text_4",
   "en": "Do you wish to spend 1 [[i:coin]]?"
  },
  {
-  "idx": 1429,
+  "idx": 1683,
   "key": "poi.woods.W",
   "en": "Beyond what you've ever learned. Darker."
  }

@@ -1,336 +1,336 @@
 [
  {
-  "idx": 167,
+  "idx": 421,
   "key": "poi.abandoned.outside.win",
   "en": "You walk around the house but find no other way in. Strange amulets hung outside and symbols carved into the beams attract your attention."
  },
  {
-  "idx": 168,
+  "idx": 422,
   "key": "ending.W.fail",
   "en": "The Witch, stricken with grief, retreated into the woods, no longer interfering in the affairs of men. She likely died there, alone and forgotten."
  },
  {
-  "idx": 169,
+  "idx": 423,
   "key": "finale.N.Silver.1notime",
   "en": "There is no time to lose."
  },
  {
-  "idx": 170,
+  "idx": 424,
   "key": "Trait.setup",
   "en": "[tech] Choose your Trait card, as detailed in the Character Trait Module rules. [/tech]"
  },
  {
-  "idx": 171,
+  "idx": 425,
   "key": "finale.W.recruit.3.fail",
   "en": "Whispered words echo in the Stone Circle, urging the chosen one to voice his forgiveness. The townsfolk shudder, unused to witchcraft and old rites. The man stumbles on his words, but you reassure him, and his resolve returns."
  },
  {
-  "idx": 172,
+  "idx": 426,
   "key": "finale.H.Silver.3.howl",
   "en": "A howl responds, ringing with accusation. The Beast, a mass of fur and muscle, appears between the buildings."
  },
  {
-  "idx": 173,
+  "idx": 427,
   "key": "finale.W.Ritual.4.toll",
   "en": "The mental toll it takes is greater than anticipated. Perhaps greater than you've ever experienced. Fragmented visions of rituals, demons and rats assault your mind as you slowly guide the power toward its target. After a long arduous time, it finds the Beast."
  },
  {
-  "idx": 175,
+  "idx": 429,
   "key": "poi.beast.feast",
   "en": "You watch its gruesome feast, wide-eyed and unable to avert your gaze. It is over in mere moments. With a growl, the monster turns and runs, taking long, bounding leaps through the snow. You are free to collect your due."
  },
  {
-  "idx": 176,
+  "idx": 431,
   "key": "finale.W.recruit.5.confused.king",
   "en": "The Romani King looks around, confused."
  },
  {
-  "idx": 182,
+  "idx": 436,
   "key": "PoI.Description_7",
   "en": "The ruins, ominous as they might look, radiate calm."
  },
  {
-  "idx": 183,
+  "idx": 437,
   "key": "PoI.Description_8",
   "en": "Time has not been kind to the Mausoleum."
  },
  {
-  "idx": 184,
+  "idx": 438,
   "key": "PoI.Description_9",
   "en": "Despite the freezing cold, water still flows."
  },
  {
-  "idx": 186,
+  "idx": 440,
   "key": "gain.item",
   "en": "Gain"
  },
  {
-  "idx": 188,
+  "idx": 442,
   "key": "poi.cart.coins",
   "en": "These must be the coins the Innkeeper is after!"
  },
  {
-  "idx": 189,
+  "idx": 443,
   "key": "finale.W.recruit.5.confused.innkeeper",
   "en": "The Innkeeper looks around, confused."
  },
  {
-  "idx": 190,
+  "idx": 444,
   "key": "finale.W.Ritual.1.mind.fail",
   "en": "You mastered the art of clearing your mind years ago. It should come easy to you, as it always has. But not now. Not when the stolen power burns in your veins and makes your heart race. As it threatens to break free, you breathe, concentrating on the breath alone. Slowly, very slowly, the inner calm comes. Much time has been lost."
  },
  {
-  "idx": 191,
+  "idx": 445,
   "key": "poi.fortuneteller.reading.open",
   "en": "Her eyes lock onto yours, gazing deep, as if into your heart."
  },
  {
-  "idx": 192,
+  "idx": 446,
   "key": "Action.DisplayText.Text_11",
   "en": "\"Good for hunting, but no mundane weapon can harm the Beast.\""
  },
  {
-  "idx": 193,
+  "idx": 447,
   "key": "Action.DisplayText.Text_12",
   "en": "\"Keep it for protection!\""
  },
  {
-  "idx": 194,
+  "idx": 448,
   "key": "Action.DisplayText.Text_13",
   "en": "\"A perfect tool for hunting!\""
  },
  {
-  "idx": 195,
+  "idx": 449,
   "key": "Action.DisplayText.Text_14",
   "en": "\"The Romani Girl trains those. Quite a clever one, she is. Maybe she'll want it?\""
  },
  {
-  "idx": 196,
+  "idx": 450,
   "key": "Action.DisplayText.Text_15",
   "en": "\"Is that the Old Hunter's hound?\""
  },
  {
-  "idx": 197,
+  "idx": 451,
   "key": "Action.DisplayText.Text_20",
   "en": "\"The Manor's Stable used to hold many horses. The Beast killed some and scattered the rest.\""
  },
  {
-  "idx": 198,
+  "idx": 452,
   "key": "Action.DisplayText.Text_16",
   "en": "\"Those who share food with those in need may find themselves unexpectedly rewarded!\""
  },
  {
-  "idx": 199,
+  "idx": 453,
   "key": "Action.DisplayText.Text_21",
   "en": "\"Wherever there's darkness, be it cavern or the woods, you will need light.\""
  },
  {
-  "idx": 200,
+  "idx": 454,
   "key": "Action.DisplayText.Text_17",
   "en": "\"Whether for chopping wood, breaking doors, or cracking skulls, it will serve you well.\""
  },
  {
-  "idx": 201,
+  "idx": 455,
   "key": "Action.DisplayText.Text_22",
   "en": "\"Why would you want to open doors that don't belong to you?\""
  },
  {
-  "idx": 202,
+  "idx": 456,
   "key": "Action.DisplayText.Text_18",
   "en": "\"A rare find in winter! Those herbs heal many ailments.\""
  },
  {
-  "idx": 203,
+  "idx": 457,
   "key": "Action.DisplayText.Text_23",
   "en": "\"The Doctor is in desperate need of supplies. So many wounded!\""
  },
  {
-  "idx": 204,
+  "idx": 458,
   "key": "Action.DisplayText.Text_24",
   "en": "\"If you want to catch an animal, it will prove invaluable.\""
  },
  {
-  "idx": 205,
+  "idx": 459,
   "key": "Action.DisplayText.Text_19",
   "en": "\"May it protect you from the dark spirits.\""
  },
  {
-  "idx": 206,
+  "idx": 460,
   "key": "Action.DisplayText.Text_30",
   "en": "\"How did you even get this?\""
  },
  {
-  "idx": 207,
+  "idx": 461,
   "key": "Action.DisplayText.Text_26",
   "en": "\"Whether for climbing or binding, it's good to have some rope.\""
  },
  {
-  "idx": 208,
+  "idx": 462,
   "key": "Action.DisplayText.Text_31",
   "en": "\"This is no ordinary horse! The Stableman will be very grateful if you bring it back to him!\""
  },
  {
-  "idx": 209,
+  "idx": 463,
   "key": "Action.DisplayText.Text_32",
   "en": "\"Beware: it is said that no mundane weapon can harm the Beast!\""
  },
  {
-  "idx": 210,
+  "idx": 464,
   "key": "Action.DisplayText.Text_27",
   "en": "\"Salt is said to ward off evil spirits!\""
  },
  {
-  "idx": 211,
+  "idx": 465,
   "key": "Action.DisplayText.Text_28",
   "en": "\"Such an innocent creature…\""
  },
  {
-  "idx": 212,
+  "idx": 466,
   "key": "Action.DisplayText.Text_33",
   "en": "\"Many still believe those to ward off evil.\""
  },
  {
-  "idx": 213,
+  "idx": 467,
   "key": "Action.DisplayText.Text_34",
   "en": "\"The Fortuneteller says the cards are the key to one's destiny.\""
  },
  {
-  "idx": 214,
+  "idx": 468,
   "key": "Action.DisplayText.Text_29",
   "en": "\"How did you even get this?\""
  },
  {
-  "idx": 215,
+  "idx": 469,
   "key": "Action.DisplayText.Text_35",
   "en": "\"A good thing to have in the wilds. It will light your way and scare away the wolves.\""
  },
  {
-  "idx": 216,
+  "idx": 470,
   "key": "Action.DisplayText.Text_40",
   "en": "\"I've heard of a Monk who lost his way in the wilderness. He'd certainly reward his savior.\""
  },
  {
-  "idx": 217,
+  "idx": 471,
   "key": "poi.field.desc.inner",
   "en": "A defenseless creature is in peril! A Stallion of great beauty is being harassed by a hungry wolf. For now, the Horse is able to keep its attacker at bay, but it's clearly exhausted, and the frozen field offers no shelter. Your arrival buys it some time as the wolf's attention turns momentarily to you."
  },
  {
-  "idx": 218,
+  "idx": 472,
   "key": "Action.DisplayText.Text_41",
   "en": "\"No one has seen the Mayor since the Beast showed up. He's a rich man; maybe check his house? It's across from the Smith.\""
  },
  {
-  "idx": 219,
+  "idx": 473,
   "key": "Action.DisplayText.Text_42",
   "en": "\"The Manor would surely be the best place to find something so precious.\""
  },
  {
-  "idx": 220,
+  "idx": 475,
   "key": "Action.DisplayText.Text_43",
   "en": "\"The Bishop promises his treasures as a reward for brave hunters!\""
  },
  {
-  "idx": 221,
+  "idx": 474,
   "key": "Action.DisplayText.Text_38",
   "en": "\"That Romani Girl who loiters by the Hanging Tree often has shiny baubles. Where does she get them?\""
  },
  {
-  "idx": 222,
+  "idx": 477,
   "key": "Action.DisplayText.Text_44",
   "en": "\"There are rumors about some dark dealings in the Mausoleum by the ruins!\""
  },
  {
-  "idx": 223,
+  "idx": 476,
   "key": "Action.DisplayText.Text_39",
   "en": "\"The Abbey used to hold many treasures, but now it lies in ruins. Maybe something remains?\""
  },
  {
-  "idx": 224,
+  "idx": 479,
   "key": "Action.DisplayText.Text_50",
   "en": "\"The Innkeeper fears something has happened to his supplier.\""
  },
  {
-  "idx": 225,
+  "idx": 478,
   "key": "Action.DisplayText.Text_45",
   "en": "\"There are rumors of witchcraft in the Dark Woods to the southwest. You don't intend to go there, do you?\""
  },
  {
-  "idx": 226,
+  "idx": 481,
   "key": "Action.DisplayText.Text_51",
   "en": "\"The Priest speaks of his problems with the Romani.\""
  },
  {
-  "idx": 227,
+  "idx": 480,
   "key": "Action.DisplayText.Text_46",
   "en": "\"It is said that the fresh blood of a creature sacrificed to the Beast holds much power!\""
  },
  {
-  "idx": 228,
+  "idx": 483,
   "key": "Action.DisplayText.Text_52",
   "en": "\"The Old Pathfinder barely escaped the Beast; he had to leave behind all he had with him!\""
  },
  {
-  "idx": 229,
+  "idx": 482,
   "key": "Action.DisplayText.Text_47",
   "en": "\"Something dark has taken up residence in the northern fields. Be careful.\""
  },
  {
-  "idx": 230,
+  "idx": 485,
   "key": "Action.DisplayText.Text_53",
   "en": "\"The Beast scattered the horses. The Stableman will be grateful if you help.\""
  },
  {
-  "idx": 231,
+  "idx": 484,
   "key": "Action.DisplayText.Text_48",
   "en": "\"Folk claim something dark has defiled the Sacred Spring. What happened there?\""
  },
  {
-  "idx": 232,
+  "idx": 487,
   "key": "Action.DisplayText.Text_49",
   "en": "\"The Doctor helping the wounded is desperate for supplies.\""
  },
  {
-  "idx": 233,
+  "idx": 486,
   "key": "Action.DisplayText.Text_54",
   "en": "\"The Romani King promises to help those who go after the Beast.\""
  },
  {
-  "idx": 234,
+  "idx": 489,
   "key": "Action.DisplayText.Text_55",
   "en": "\"The Farmer up North could use your help with some pests.\""
  },
  {
-  "idx": 235,
+  "idx": 488,
   "key": "Action.DisplayText.Text_60",
   "en": "\"This is a thing of dark magic! Bring it to the Romani Camp; they deal with such things.\""
  },
  {
-  "idx": 236,
+  "idx": 491,
   "key": "Action.DisplayText.Text_61",
   "en": "\"A vile thing. The Romani will likely buy that from you.\""
  },
  {
-  "idx": 237,
+  "idx": 490,
   "key": "Action.DisplayText.Text_56",
   "en": "\"The Smith can do wonders with silver! It is said a silver blade can kill the unholy Beast!\""
  },
  {
-  "idx": 238,
+  "idx": 493,
   "key": "Action.DisplayText.Text_57",
   "en": "\"The Smith can do wonders with silver! It is said a silver blade can kill the unholy Beast!\""
  },
  {
-  "idx": 239,
+  "idx": 492,
   "key": "Action.DisplayText.Text_62",
   "en": "\"There are no more items of this kind. You must find some other way!\""
  },
  {
-  "idx": 240,
+  "idx": 495,
   "key": "Action.DisplayText.Text_63",
   "en": "\"There are no more items of this kind. I fear you must follow another path.\""
  },
  {
-  "idx": 241,
+  "idx": 494,
   "key": "Action.DisplayText.Text_58",
   "en": "\"The Smith will pay you handsomely for this.\""
  }

@@ -1,401 +1,401 @@
 [
  {
-  "idx": 735,
+  "idx": 2236,
   "key": "Dialog.Text_32",
   "en": "Feed the poor."
  },
  {
-  "idx": 738,
+  "idx": 2239,
   "key": "Dialog.Text_33",
   "en": "Convince the Thief to help you."
  },
  {
-  "idx": 740,
+  "idx": 2241,
   "key": "Dialog.Text_35",
   "en": "Search for valuables on the fire's edge."
  },
  {
-  "idx": 745,
+  "idx": 2246,
   "key": "Dialog.Text_38",
   "en": "Give the Grave Robber some equipment."
  },
  {
-  "idx": 747,
+  "idx": 2248,
   "key": "Dialog.Text_39",
   "en": "Ask the Grave Robber about an item."
  },
  {
-  "idx": 741,
+  "idx": 2242,
   "key": "Dialog.Text_40",
   "en": "Give a card to the Alchemist."
  },
  {
-  "idx": 742,
+  "idx": 2243,
   "key": "Dialog.Text_41",
   "en": "See his wares."
  },
  {
-  "idx": 743,
+  "idx": 2244,
   "key": "Dialog.Text_42",
   "en": "Ask the Alchemist about your quest."
  },
  {
-  "idx": 744,
+  "idx": 2245,
   "key": "Dialog.Text_43",
   "en": "Ask the Alchemist about an item."
  },
  {
-  "idx": 746,
+  "idx": 2247,
   "key": "Dialog.Text_44",
   "en": "Give back what was stolen."
  },
  {
-  "idx": 748,
+  "idx": 2249,
   "key": "Dialog.Text_45",
   "en": "Appeal to his conscience."
  },
  {
-  "idx": 750,
+  "idx": 2251,
   "key": "Dialog.Text_46",
   "en": "Ask the Bishop about your quest."
  },
  {
-  "idx": 752,
+  "idx": 2253,
   "key": "Dialog.Text_47",
   "en": "Pray for guidance."
  },
  {
-  "idx": 754,
+  "idx": 2255,
   "key": "Dialog.Text_48",
   "en": "Unlock the door."
  },
  {
-  "idx": 755,
+  "idx": 2256,
   "key": "Dialog.Text_49",
   "en": "Search for valuables."
  },
  {
-  "idx": 749,
+  "idx": 2250,
   "key": "Dialog.Text_51",
   "en": "Present a weapon for the duel."
  },
  {
-  "idx": 751,
+  "idx": 2252,
   "key": "Dialog.Text_52",
   "en": "Duel the Knight."
  },
  {
-  "idx": 753,
+  "idx": 2254,
   "key": "Dialog.Text_53",
   "en": "Give her 1 [[i:coin]]."
  },
  {
-  "idx": 756,
+  "idx": 2257,
   "key": "Dialog.Text_54",
   "en": "Give her a kind word."
  },
  {
-  "idx": 757,
+  "idx": 2258,
   "key": "Dialog.Text_55",
   "en": "Proclaim your quest to the Angel."
  },
  {
-  "idx": 760,
+  "idx": 2261,
   "key": "Dialog.Text_56",
   "en": "Rise!"
  },
  {
-  "idx": 764,
+  "idx": 2265,
   "key": "Dialog.Text_59",
   "en": "Take some holy water."
  },
  {
-  "idx": 758,
+  "idx": 2259,
   "key": "Dialog.Text_60",
   "en": "Ask for her blessing."
  },
  {
-  "idx": 759,
+  "idx": 2260,
   "key": "Dialog.Text_61",
   "en": "Force your way in."
  },
  {
-  "idx": 761,
+  "idx": 2262,
   "key": "Dialog.Text_62",
   "en": "Tell them the Abbess sent you."
  },
  {
-  "idx": 763,
+  "idx": 2264,
   "key": "Dialog.Text_63",
   "en": "Ask the Guard about an item."
  },
  {
-  "idx": 765,
+  "idx": 2266,
   "key": "Dialog.Text_64",
   "en": "Give him something to eat."
  },
  {
-  "idx": 766,
+  "idx": 2267,
   "key": "Dialog.Text_65",
   "en": "Offer to play dice with him for 1 [[i:coin]]."
  },
  {
-  "idx": 767,
+  "idx": 2269,
   "key": "Dialog.Text_66",
   "en": "Gain entry to the hospital."
  },
  {
-  "idx": 769,
+  "idx": 2270,
   "key": "Dialog.Text_67",
   "en": "Sneak into the forbidden wing."
  },
  {
-  "idx": 770,
+  "idx": 2271,
   "key": "Dialog.Text_68",
   "en": "Listen to the whispers."
  },
  {
-  "idx": 768,
+  "idx": 2268,
   "key": "Dialog.Text_71",
   "en": "Find your way inside."
  },
  {
-  "idx": 774,
+  "idx": 2276,
   "key": "Dialog.Text_76",
   "en": "Bribe the Clerk to pardon the Thief with 3 [[i:coin]]."
  },
  {
-  "idx": 777,
+  "idx": 2277,
   "key": "Dialog.Text_77",
   "en": "Convince the Clerk to pardon the Thief."
  },
  {
-  "idx": 779,
+  "idx": 2280,
   "key": "Dialog.Text_78",
   "en": "Steal some legal documents."
  },
  {
-  "idx": 782,
+  "idx": 2282,
   "key": "Dialog.Text_79",
   "en": "Give silver to the Smith."
  },
  {
-  "idx": 773,
+  "idx": 2274,
   "key": "Dialog.Text_80",
   "en": "Look at his wares."
  },
  {
-  "idx": 775,
+  "idx": 2275,
   "key": "Dialog.Text_81",
   "en": "Ask him about an item."
  },
  {
-  "idx": 776,
+  "idx": 2278,
   "key": "Dialog.Text_82",
   "en": "Take a torch from the flames."
  },
  {
-  "idx": 780,
+  "idx": 2279,
   "key": "Dialog.Text_83",
   "en": "Show proof that you are a man of God."
  },
  {
-  "idx": 781,
+  "idx": 2283,
   "key": "Dialog.Text_84",
   "en": "Ask him about your quest."
  },
  {
-  "idx": 783,
+  "idx": 2285,
   "key": "Dialog.Text_85",
   "en": "Question the Courier."
  },
  {
-  "idx": 785,
+  "idx": 2287,
   "key": "Dialog.Text_86",
   "en": "Climb down the well."
  },
  {
-  "idx": 787,
+  "idx": 2290,
   "key": "Dialog.Text_87",
   "en": "Give him a card."
  },
  {
-  "idx": 790,
+  "idx": 2292,
   "key": "Dialog.Text_88",
   "en": "Look at the pyre."
  },
  {
-  "idx": 792,
+  "idx": 2293,
   "key": "Dialog.Text_89",
   "en": "Look at his wares."
  },
  {
-  "idx": 784,
+  "idx": 2284,
   "key": "Dialog.Text_90",
   "en": "Ask him about an item."
  },
  {
-  "idx": 788,
+  "idx": 2289,
   "key": "Dialog.Text_92",
   "en": "Solve his legal trouble."
  },
  {
-  "idx": 791,
+  "idx": 2291,
   "key": "Dialog.Text_93",
   "en": "Coerce him to help."
  },
  {
-  "idx": 793,
+  "idx": 2294,
   "key": "Dialog.Text_95",
   "en": "Give the Sergeant a weapon."
  },
  {
-  "idx": 794,
+  "idx": 2295,
   "key": "Dialog.Text_96",
   "en": "Ask him about an item."
  },
  {
-  "idx": 796,
+  "idx": 2296,
   "key": "Dialog.Text_97",
   "en": "Protect yourself against the plague."
  },
  {
-  "idx": 797,
+  "idx": 2298,
   "key": "Dialog.Text_98",
   "en": "Endure her gaze."
  },
  {
-  "idx": 798,
+  "idx": 2299,
   "key": "Dialog.Text_99",
   "en": "Speak on the Smuggler's behalf."
  },
  {
-  "idx": 538,
+  "idx": 2040,
   "key": "Dialog.Text_100",
   "en": "Search for valuables to steal."
  },
  {
-  "idx": 540,
+  "idx": 2041,
   "key": "Dialog.Text_102",
   "en": "Dig!"
  },
  {
-  "idx": 541,
+  "idx": 2042,
   "key": "Dialog.Text_103",
   "en": "Comfort the dying."
  },
  {
-  "idx": 543,
+  "idx": 2044,
   "key": "Dialog.Text_104",
   "en": "Steal a crucifix."
  },
  {
-  "idx": 544,
+  "idx": 2045,
   "key": "Dialog.Text_105",
   "en": "Tell her about the dead."
  },
  {
-  "idx": 547,
+  "idx": 2048,
   "key": "Dialog.Text_106",
   "en": "Examine the coin."
  },
  {
-  "idx": 548,
+  "idx": 2049,
   "key": "Dialog.Text_107",
   "en": "Search the house."
  },
  {
-  "idx": 551,
+  "idx": 2052,
   "key": "Dialog.Text_108",
   "en": "Gaze into the darkness."
  },
  {
-  "idx": 553,
+  "idx": 2054,
   "key": "Dialog.Text_109",
   "en": "There's something more in there!"
  },
  {
-  "idx": 545,
+  "idx": 2046,
   "key": "Dialog.Text_110",
   "en": "Pray for guidance."
  },
  {
-  "idx": 546,
+  "idx": 2047,
   "key": "Dialog.Text_111",
   "en": "Examine the entrance."
  },
  {
-  "idx": 549,
+  "idx": 2050,
   "key": "Dialog.Text_112",
   "en": "And what favor is this, exactly?"
  },
  {
-  "idx": 550,
+  "idx": 2051,
   "key": "Dialog.Text_113",
   "en": "Bring her the message."
  },
  {
-  "idx": 552,
+  "idx": 2053,
   "key": "Dialog.Text_114",
   "en": "Tell stories about your past crimes."
  },
  {
-  "idx": 555,
+  "idx": 2056,
   "key": "Dialog.Text_115",
   "en": "Play dice with them."
  },
  {
-  "idx": 556,
+  "idx": 2057,
   "key": "Dialog.Text_116",
   "en": "Listen to the Angel."
  },
  {
-  "idx": 559,
+  "idx": 2060,
   "key": "Dialog.Text_117",
   "en": "Quietly search the house."
  },
  {
-  "idx": 561,
+  "idx": 2062,
   "key": "Dialog.Text_118",
   "en": "Look at their wares."
  },
  {
-  "idx": 563,
+  "idx": 2064,
   "key": "Dialog.Text_119",
   "en": "Play dice with them for 1 [[i:coin]]."
  },
  {
-  "idx": 554,
+  "idx": 2055,
   "key": "Dialog.Text_120",
   "en": "Ask his advice about an item."
  },
  {
-  "idx": 557,
+  "idx": 2058,
   "key": "Dialog.Text_121",
   "en": "With their masters gone, the servants are willing to talk."
  },
  {
-  "idx": 560,
+  "idx": 2061,
   "key": "Dialog.Text_122",
   "en": "Ask the Bishop about the plague."
  },
  {
-  "idx": 562,
+  "idx": 2063,
   "key": "Dialog.Text_124",
   "en": "Help remove the bodies."
  },
  {
-  "idx": 565,
+  "idx": 2066,
   "key": "Dialog.Text_125",
   "en": "Ask her about your quest."
  },
  {
-  "idx": 571,
+  "idx": 2072,
   "key": "Dialog.Text_129",
   "en": "Your allies have gathered."
  },
  {
-  "idx": 566,
+  "idx": 2067,
   "key": "Dialog.Text_130",
   "en": "The ritual is waiting."
  }

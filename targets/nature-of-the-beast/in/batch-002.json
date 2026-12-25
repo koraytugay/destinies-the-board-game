@@ -1,316 +1,316 @@
 [
  {
-  "idx": 89,
+  "idx": 343,
   "key": "poi.lair.bladewin",
   "en": "Fangs against iron. An uneven match, but they have the advantage of numbers. There's no running away now - they're furious, and they can run faster than you. The fight is long and bloody. You emerge aching and exhausted… but victorious."
  },
  {
-  "idx": 90,
+  "idx": 344,
   "key": "finale.W.recruit.2.doctor",
   "en": "The Doctor enters the Circle, a stranger in town."
  },
  {
-  "idx": 91,
+  "idx": 345,
   "key": "poi.spring.body.unknown",
   "en": "What fate has befallen him?"
  },
  {
-  "idx": 92,
+  "idx": 346,
   "key": "finale.W.Ritual.6.return",
   "en": "Your son has returned to you."
  },
  {
-  "idx": 93,
+  "idx": 347,
   "key": "finale.W.recruit.5.farmer",
   "en": "The Farmer steps forth."
  },
  {
-  "idx": 95,
+  "idx": 349,
   "key": "finale.N.Recruit.6.cheers",
   "en": "Cheers resound. It is done."
  },
  {
-  "idx": 96,
+  "idx": 350,
   "key": "finale.N.Recruit.6.discontent",
   "en": "You hear murmurs of discontent among some, eager to slay the Beast themselves, but they are soon silenced. Was this the right choice? No matter."
  },
  {
-  "idx": 98,
+  "idx": 352,
   "key": "finale.N.Recruit.1.leave.good",
   "en": "There's no time to waste! Without further delay, your militia sets out and gathers in the town square. A Beastly howl resounds in the distance. The men's faces are pale in the moonlight as they await your command."
  },
  {
-  "idx": 100,
+  "idx": 354,
   "key": "finale.H.Ritual.1.soul",
   "en": "A tormented spirit, ever fighting the bestial curse. You gather the power you now hold. You speak the dark words you've learned in your service to the one they call the Sorceress."
  },
  {
-  "idx": 101,
+  "idx": 355,
   "key": "finale.W.Ritual.1.mind.win",
   "en": "You close your eyes and take a deep breath. Everything you've done has led you to this place. With power flowing through your veins, your purpose is clear. You are ready to commune with the old gods."
  },
  {
-  "idx": 102,
+  "idx": 356,
   "key": "finale.H.Ritual.5.inhuman",
   "en": "You feel something inhuman guiding your hand, ensuring the execution is flawless. Somewhere far away, the man within the Beast cries out in pain."
  },
  {
-  "idx": 103,
+  "idx": 358,
   "key": "poi.lair.unprepared",
   "en": "You underestimated your enemy! The pack falls upon you, growling and biting, and you realize you're no match for the wolves."
  },
  {
-  "idx": 104,
+  "idx": 357,
   "key": "Action.DisplayText.CustomButton1Text_1",
   "en": "Take the chalice."
  },
  {
-  "idx": 105,
+  "idx": 359,
   "key": "Action.DisplayText.CustomButton1Text_2",
   "en": "Take the chalice."
  },
  {
-  "idx": 106,
+  "idx": 360,
   "key": "finale.W.Ritual.5.nohunt",
   "en": "Elsewhere, the Beast turns toward the Stones and starts running as fast as its cursed form allows."
  },
  {
-  "idx": 107,
+  "idx": 361,
   "key": "Action.DisplayText.CustomButton1Text_3",
   "en": "Yes."
  },
  {
-  "idx": 108,
+  "idx": 362,
   "key": "Action.DisplayText.CustomButton1Text_4",
   "en": "Steal the coins."
  },
  {
-  "idx": 109,
+  "idx": 363,
   "key": "Action.DisplayText.CustomButton1Text_5",
   "en": "Approach."
  },
  {
-  "idx": 110,
+  "idx": 364,
   "key": "Action.DisplayText.CustomButton1Text_7",
   "en": "Yes."
  },
  {
-  "idx": 111,
+  "idx": 365,
   "key": "Action.DisplayText.CustomButton1Text_8",
   "en": "Easy"
  },
  {
-  "idx": 112,
+  "idx": 366,
   "key": "event.road.feedback",
   "en": "You bury it at the Crossroads, as the old lore commands. You feel its power draining, flowing into you."
  },
  {
-  "idx": 113,
+  "idx": 367,
   "key": "solo.intro.H",
   "en": "You fear for your Mistress's safety. If you don't hurry, the Beast will claim her."
  },
  {
-  "idx": 114,
+  "idx": 368,
   "key": "solo.intro.N",
   "en": "The Beast draws ever closer. Soon it will be too late to stop it."
  },
  {
-  "idx": 115,
+  "idx": 369,
   "key": "solo.intro.W",
   "en": "You fear that if you don't hurry, the Beast's soul will be lost forever."
  },
  {
-  "idx": 116,
+  "idx": 370,
   "key": "Scenario.Name_1",
   "en": "Nature of the Beast"
  },
  {
-  "idx": 117,
+  "idx": 371,
   "key": "finale.N.Recruit.2.glory.win",
   "en": "You speak of heroic deeds with such fervor that many wonder how anyone could have thought you a coward. Men cheer, ready to face what comes."
  },
  {
-  "idx": 118,
+  "idx": 372,
   "key": "finale.H.ritual.6.duty",
   "en": "It is over. No triumph or joy, only relief. You've done what she, your friend and mentor, told you to, and you believe it was what had to be done. It's truly over."
  },
  {
-  "idx": 119,
+  "idx": 373,
   "key": "finale.H.Ritual.3.fail",
   "en": "You assault the Beast's essence with the cursed power, but it resists with desperate strength. It takes all your will to subdue the unruly spirit, and even so, you're uncertain whether you truly succeed."
  },
  {
-  "idx": 121,
+  "idx": 375,
   "key": "MapTile.Description_1",
   "en": "An Abbey stood here once. Now, nothing but a wind-blasted ruin remains."
  },
  {
-  "idx": 122,
+  "idx": 376,
   "key": "MapTile.Description_2",
   "en": "The briars and rocks are covered in snow. Not much else to be seen here."
  },
  {
-  "idx": 123,
+  "idx": 377,
   "key": "MapTile.Description_3",
   "en": "A patchwork of frozen mud, snow and dried grass. A bleak sight."
  },
  {
-  "idx": 124,
+  "idx": 378,
   "key": "MapTile.Description_4",
   "en": "A noble abode. The grounds include a Stable, gardens, and servants' hovels. The smell of blood is in the air."
  },
  {
-  "idx": 125,
+  "idx": 379,
   "key": "MapTile.Description_5",
   "en": "The wind sings through the ancient Stones, chilling you to the bone."
  },
  {
-  "idx": 126,
+  "idx": 380,
   "key": "MapTile.Description_6",
   "en": "The western part of the town. The Church welcomes all. The Town Hall is locked and barred."
  },
  {
-  "idx": 127,
+  "idx": 381,
   "key": "MapTile.Description_7",
   "en": "This part of town houses the Inn and the craftsmen's dwellings. Usually it's teeming with life. Now the street is empty."
  },
  {
-  "idx": 128,
+  "idx": 382,
   "key": "MapTile.Description_8",
   "en": "The Crossroads, where the Hanging Tree grows. An ominous place."
  },
  {
-  "idx": 129,
+  "idx": 383,
   "key": "MapTile.Description_9",
   "en": "The forest is dark and dense. It doesn't want you here."
  },
  {
-  "idx": 130,
+  "idx": 384,
   "key": "progress.N.Recruit.1",
   "en": "You've gained the trust of your first follower. You'll need to convince more."
  },
  {
-  "idx": 131,
+  "idx": 385,
   "key": "progress.N.Recruit.2",
   "en": "Your party grows! One more follower, and your hunt can begin!"
  },
  {
-  "idx": 132,
+  "idx": 386,
   "key": "progress.N.Recruit.3",
   "en": "Your hunting party is ready! Meet them in the Church."
  },
  {
-  "idx": 133,
+  "idx": 387,
   "key": "progress.N.Recruit.4",
   "en": "Your followers are waiting in the Church. Hurry!"
  },
  {
-  "idx": 134,
+  "idx": 388,
   "key": "finale.N.Silver.2.howl",
   "en": "A monstrous howl echoes through the woods."
  },
  {
-  "idx": 135,
+  "idx": 389,
   "key": "finale.W.recruit.1.guide.win",
   "en": "With nimbleness surprising for your age, you descend the rocky path and meet the small crowd down below. You lead them through the longer path around, finally reaching the Circle."
  },
  {
-  "idx": 136,
+  "idx": 390,
   "key": "poi.fortuneteller.priest.fail",
   "en": "The Fortuneteller laughs. \"Don't talk to me on the poor man's behalf. Or at least, be more persuasive if you do. Can't he do his business himself?\""
  },
  {
-  "idx": 137,
+  "idx": 391,
   "key": "finale.N.Recruit.6.kill",
   "en": "You look the monster straight in the eye one final time, and your blade pierces its heart."
  },
  {
-  "idx": 138,
+  "idx": 392,
   "key": "finale.N.Recruit.6.king",
   "en": "The Romani King approaches the Beast, raising the spear."
  },
  {
-  "idx": 148,
+  "idx": 402,
   "key": "progress.H.Ritual.1",
   "en": "The dark magic grows stronger. One more ritual item must be buried here."
  },
  {
-  "idx": 149,
+  "idx": 403,
   "key": "progress.H.Ritual.2",
   "en": "The earth claims another ritual object. Now you must cast the spell in the Dark Woods!"
  },
  {
-  "idx": 150,
+  "idx": 404,
   "key": "progress.H.Ritual.3",
   "en": "Hurry, to the Dark Woods, before it's too late! You don't need any more ritual items!"
  },
  {
-  "idx": 151,
+  "idx": 405,
   "key": "solo.extra.W.Recruit",
   "en": "The Beast's howls are full of sorrow. Something human still lives within."
  },
  {
-  "idx": 152,
+  "idx": 406,
   "key": "finale.W.recruit.5.innkeeper",
   "en": "The Innkeeper steps forth."
  },
  {
-  "idx": 153,
+  "idx": 407,
   "key": "solo.extratime.hard.less",
   "en": "[info]You gain 2 extra days.[/info]"
  },
  {
-  "idx": 154,
+  "idx": 408,
   "key": "finale.H.Ritual.5.carve",
   "en": "You carve the dark mark into the ground at your feet, each stroke placed with the utmost precision."
  },
  {
-  "idx": 155,
+  "idx": 409,
   "key": "finale.H.Silver.2.accepts",
   "en": "The Sorceress accepts the bundle of dried herbs and sets them alight."
  },
  {
-  "idx": 156,
+  "idx": 410,
   "key": "finale.W.Ritual.5.whisper.fail",
   "en": "But it is so faint, compared to the bloodied memories of recent days. You whisper again, to imbue it with strength, and again, and many times more, until your breath is all but gone."
  },
  {
-  "idx": 157,
+  "idx": 411,
   "key": "poi.king.beastmemory",
   "en": "You recall the Beast's dreadful gaze, the pain you've seen in its eyes, and you tell the King of it. He listens. He nods. \"When you need my help,\" he says, now serious,"
  },
  {
-  "idx": 158,
+  "idx": 412,
   "key": "poi.spring.body.vision",
   "en": "What fate has befallen him?"
  },
  {
-  "idx": 159,
+  "idx": 413,
   "key": "finale.H.Ritual.1.proceed.fail",
   "en": "This is it, you think, ready to end this once and for all. But something… something is wrong. Fear grips you as you realize you must have made a mistake somewhere!"
  },
  {
-  "idx": 160,
+  "idx": 414,
   "key": "finale.W.Ritual.6.claws",
   "en": "The Beast's claws flash before your eyes. An unexpected blow knocks you against a stone. Blood flows over your eyes, and your vision blurs. The world dims, and all that remains is a howl, full of pain. As you slip into blackness, something changes. The bestial howl shifts in tone, becoming a human cry…"
  },
  {
-  "idx": 161,
+  "idx": 415,
   "key": "finale.N.Recruit.6.innkeeper",
   "en": "The Innkeeper approaches the Beast, raising the spear."
  },
  {
-  "idx": 164,
+  "idx": 418,
   "key": "Dialog.Confirmation.Text_12",
   "en": "Do you wish to spend 5 [[i:coin]]?"
  },
  {
-  "idx": 165,
+  "idx": 419,
   "key": "finale.W.Ritual.6.bow",
   "en": "As you bow your head, you hear footsteps approaching you. You dare not look. Not until the gentle touch of a human hand assures you that the nightmare is finally over."
  },
  {
-  "idx": 166,
+  "idx": 420,
   "key": "gain.dice.1",
   "en": "[tech]Refresh 1 of your [[i:effort_die]].[/tech]"
  }

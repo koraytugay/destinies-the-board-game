@@ -1,201 +1,201 @@
 [
  {
-  "idx": 460,
+  "idx": 714,
   "key": "Action.DisplayText.Text_101",
   "en": "The old wood is strong, but you prove stronger.\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]"
  },
  {
-  "idx": 461,
+  "idx": 715,
   "key": "Action.DisplayText.Text_102",
   "en": "The lock clicks open!\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 462,
+  "idx": 716,
   "key": "Action.DisplayText.Text_103",
   "en": "The key fits! The door opens smoothly; it's clearly been used recently.\n[[s:poi.mausoleum.folio]]\n\n[[s:gain.occultfolio]]"
  },
  {
-  "idx": 464,
+  "idx": 717,
   "key": "finale.W.recruit.5.confused.pray",
   "en": "One voice leads the prayer, but everyone joins in. Some pray to God in Heaven, some to the powers ruling this place. Others still you can't hear, but it doesn't matter."
  },
  {
-  "idx": 465,
+  "idx": 720,
   "key": "Action.DisplayText.Text_110",
   "en": "The devilish mask lies in the snow, left here by the Farmer who wouldn't dare take it with him. It's warm to the touch, like fresh blood. Dark power hangs over it.\n\n[[s:gain.hornedmask]]"
  },
  {
-  "idx": 467,
+  "idx": 723,
   "key": "poi.abandoned.door.axe",
   "en": "You put all your strength behind the steel you hold. One strike, then another, and the door splinters and breaks."
  },
  {
-  "idx": 468,
+  "idx": 722,
   "key": "Action.DisplayText.Text_111",
   "en": "Carefully and delicately, you pry open his dead fingers. The mask is warm to the touch, like fresh blood. Dark power hangs over it.\n\n[[s:gain.hornedmask]]"
  },
  {
-  "idx": 470,
+  "idx": 725,
   "key": "Action.DisplayText.Text_107",
   "en": "They say the water from Saint Simon's Spring holds miraculous properties. Feeling its strange warmth, you're inclined to agree.\n\n[[s:gain.holywater]]\n[[s:gain.dice.1]]"
  },
  {
-  "idx": 471,
+  "idx": 724,
   "key": "Action.DisplayText.Text_112",
   "en": "You feel uneasy touching it, even more so taking it from the dead. His fingers are like stone. You must relent.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 472,
+  "idx": 727,
   "key": "Action.DisplayText.Text_108",
   "en": "The tracks are half-covered by fresh snow. You quickly lose the trail between the rocks and briars. As you turn back, you feel a strange sense of unease.\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 473,
+  "idx": 726,
   "key": "Action.DisplayText.Text_113",
   "en": "A boy in peasant's garb lies dead in the snow. Cold and almost blue, there is no question that he froze to death. In his hand, he clutches a devilish, horned mask. His other hand is bloody and mutilated, missing its fingers.\n[[cs:poi.spring.body]]\n\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 474,
+  "idx": 728,
   "key": "Action.DisplayText.Text_114",
   "en": "The animal, forced to feed on frozen grass for who knows how long, eagerly approaches you. Not long after, it trusts you enough for you to get on its back.\n\n[[s:gain.stallion]]\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 475,
+  "idx": 729,
   "key": "Action.DisplayText.Text_109",
   "en": "The tracks are a few days old and covered by fresh snow, but you never lose sight of them. As you follow the trail into a thorny thicket, you stumble upon a grim sight."
  },
  {
-  "idx": 476,
+  "idx": 732,
   "key": "Action.DisplayText.Text_115",
   "en": "Seems like you have a good hand for horses… Spending time to approach slowly and speak softly, you manage to climb onto the Stallion's back. It doesn't object.\n\n[[s:gain.stallion]]"
  },
  {
-  "idx": 477,
+  "idx": 730,
   "key": "Action.DisplayText.Text_120",
   "en": "You get its attention and keep a safe distance. It follows you, cautiously, seeing you as perhaps easier prey. By guile and patience, you lead it astray while you yourself return to the field. The horse is safe for now."
  },
  {
-  "idx": 478,
+  "idx": 731,
   "key": "finale.W.recruit.4.exhaustion",
   "en": "Exhaustion grips you, but whatever powers preside here accept your gift of determination."
  },
  {
-  "idx": 479,
+  "idx": 734,
   "key": "Action.DisplayText.Text_121",
   "en": "Did you take it by surprise? By your strength and determination alone, you drive the wolf away, with nothing but some grazes in return.\n\n[[s:gain.bloodytrophy]]"
  },
  {
-  "idx": 480,
+  "idx": 733,
   "key": "Action.DisplayText.Text_116",
   "en": "This horse seems both friendly and cautious… It won't approach you, but it doesn't run far. Maybe you could try a different approach?\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 481,
+  "idx": 735,
   "key": "Action.DisplayText.Text_117",
   "en": "It's of no use when it comes to horse catching."
  },
  {
-  "idx": 482,
+  "idx": 737,
   "key": "Action.DisplayText.Text_123",
   "en": "It's large and hungry, but it's no match against steel. Soon, the wolf lies dead.\n\n[[s:gain.bloodytrophy]]"
  },
  {
-  "idx": 483,
+  "idx": 736,
   "key": "Action.DisplayText.Text_118",
   "en": "There's nothing one can't do with a bit of rope and a lot of patience… Soon, you're able to get on the Stallion's back.\n\n[[s:gain.stallion]]\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 484,
+  "idx": 740,
   "key": "Action.DisplayText.Text_124",
   "en": "You charge, but the wolf pounces upon you, knocking you off your feet with ease. It bites ferociously, and before you shake it off, you receive several painful wounds.\n\n[[s:lose.dice.1]]\n[[s:lose.power.2]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 485,
+  "idx": 739,
   "key": "poi.church.witch",
   "en": "\"I can't believe I'm asking you about this, Witch, but I have a dilemma,\""
  },
  {
-  "idx": 486,
+  "idx": 738,
   "key": "Action.DisplayText.Text_119",
   "en": "Hungry and powerful, it's still just an animal, and fire drives it away in fear.\nThe horse is safe for now."
  },
  {
-  "idx": 487,
+  "idx": 742,
   "key": "Action.DisplayText.Text_130",
   "en": "\"You speak of noble things,\" says the Poor Farmer, as you explain your cause, \"and your deeds are also noble. I will help you.\"\n\n[[s:progress.Recruit]]"
  },
  {
-  "idx": 488,
+  "idx": 741,
   "key": "Action.DisplayText.Text_125",
   "en": "The wolf doesn't chase you for long, eager to return to more worthwhile prey, but still, you end up dead tired before you finally get away.\n\n[[s:lose.dice.all]]"
  },
  {
-  "idx": 489,
+  "idx": 744,
   "key": "Action.DisplayText.Text_131",
   "en": "\"Good sir,\" he says, \"you've helped a poor man, it seems purely by the goodness of your heart. I shall stand with you when the time comes.\"\n\n[[s:progress.Recruit]]"
  },
  {
-  "idx": 490,
+  "idx": 743,
   "key": "Action.DisplayText.Text_126",
   "en": "The Stallion will have to fend for itself for now. You run before the wolf gives chase and, in hiding, rethink your plan."
  },
  {
-  "idx": 491,
+  "idx": 746,
   "key": "Action.DisplayText.Text_127",
   "en": "The wolf gives chase and, worse yet, quickly catches up! After a short desperate struggle, you manage to get away, with several bite marks.\n\n[[s:lose.dice.1]]\n[[s:lose.power.2]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 492,
+  "idx": 745,
   "key": "Action.DisplayText.Text_132",
   "en": "\"That might help against the fox! Will you be willing to help?\""
  },
  {
-  "idx": 493,
+  "idx": 748,
   "key": "Action.DisplayText.Text_128",
   "en": "Nothing else worthwhile happens on the frozen field."
  },
  {
-  "idx": 494,
+  "idx": 747,
   "key": "Action.DisplayText.Text_133",
   "en": "\"By God, the fingers might be his!\" they exclaim. \"What terrible fate must have befallen him? He didn't deserve such a punishment!\""
  },
  {
-  "idx": 495,
+  "idx": 750,
   "key": "Action.DisplayText.Text_129",
   "en": "The Poor Farmer sighs. \"Listen, I have no love for the one you serve, but even in times like these, you helped a man in need. I won't let you go unrewarded.\"\n\n[[s:gain.coin.1]]\n[[s:gain.exp.2]]"
  },
  {
-  "idx": 496,
+  "idx": 749,
   "key": "Action.DisplayText.Text_134",
   "en": "You tell them of the dead boy you've found. You lead them to the place, and their fears are confirmed. Their grief is deep, but so is their gratitude. Somehow, the morbid discovery was better than the horror of not knowing."
  },
  {
-  "idx": 497,
+  "idx": 752,
   "key": "Action.DisplayText.Text_135",
   "en": "\"You might as well have this,\" says the Farmer, handing you some coins. \"Found it under the boy's bed. What trouble must he have gotten himself into…\"\n\n[[s:gain.coin.2]]"
  },
  {
-  "idx": 498,
+  "idx": 751,
   "key": "Action.DisplayText.Text_140",
   "en": "You poison a piece of meat provided by the Poor Farmer and leave it near the chicken coop. In the morning, you check the result and find the fox's frozen carcass.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 499,
+  "idx": 754,
   "key": "Action.DisplayText.Text_141",
   "en": "Was your question too forward? They refuse to tell you anything. The woman sobs quietly, while the man keeps his eyes fixed on the fireplace.\n\n[[s:gain.exp.1]]\n[[s:lose.intelligence.1]]"
  },
  {
-  "idx": 500,
+  "idx": 753,
   "key": "Action.DisplayText.Text_136",
   "en": "…and you miss, scaring it off! You'll have to wait until it comes again.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 501,
+  "idx": 756,
   "key": "Action.DisplayText.Text_142",
   "en": "This will not help you to trap or hunt the fox."
  },
  {
-  "idx": 502,
+  "idx": 755,
   "key": "Action.DisplayText.Text_137",
   "en": "…and the pesky animal falls dead. The Poor Farmer rejoices.\n\n[[s:gain.bloodytrophy]]"
  }

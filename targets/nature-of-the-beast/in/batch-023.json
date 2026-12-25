@@ -1,201 +1,201 @@
 [
  {
-  "idx": 1480,
+  "idx": 1734,
   "key": "finale.W.recruit.2.farmer",
   "en": "The Farmer enters the Circle, familiar to all."
  },
  {
-  "idx": 1481,
+  "idx": 1735,
   "key": "solo.extra.N.Recruit",
   "en": "The village becomes a little safer. You may yet have some time."
  },
  {
-  "idx": 1482,
+  "idx": 1736,
   "key": "finale.N.Silver.1.edgebad",
   "en": "You reach the edge of town, hesitant and full of doubt. It's time for you to seek out the Beast – unless it finds you first."
  },
  {
-  "idx": 1483,
+  "idx": 1737,
   "key": "finale.N.Recruit.5.graze",
   "en": "Your blade barely grazes the Beast's iron-hard flesh, and you're sent reeling backward as it slashes at you with its claws."
  },
  {
-  "idx": 1484,
+  "idx": 1738,
   "key": "finale.N.Silver.1.trackgood",
   "en": "You barely reach the edge of the town before finding the Beast's tracks in the snow. The bloody prints are impossibly large. The blood is still fresh. Will yours be spilled as well?"
  },
  {
-  "idx": 1485,
+  "idx": 1739,
   "key": "finale.W.Ritual.2.desc.1",
   "en": "Traces of the curse cast to transform a man into a Beast still linger here. Stains of dark power spilled by the faulty spell. The powers guarding the Standing Stones look ill upon such desecration."
  },
  {
-  "idx": 1486,
+  "idx": 1740,
   "key": "lose.intelligence.1",
   "en": "[tech]Lose [[i:pip_int]] [[i:pip_lose]].[/tech]"
  },
  {
-  "idx": 1487,
+  "idx": 1741,
   "key": "finale.W.Ritual.2.desc.2",
   "en": "When the curse of the Beast was cast, dark powers touched the Stones. That much you have learned. No lone mortal can contend with such sorcery. But here, in the place of old worship, you are not alone… It's just a matter of rousing the ancient sleepers from their slumber, if only for a short while."
  },
  {
-  "idx": 1488,
+  "idx": 1742,
   "key": "finale.W.Ritual.2.nothing.win",
   "en": "You come empty-handed now, in a time of desperation, but it has not always been so. The Stones know you. You've never brought anything but peace and reverence here. It is not forgotten."
  },
  {
-  "idx": 1489,
+  "idx": 1743,
   "key": "finale.W.recruit.5.stableman",
   "en": "The Stableman steps forth."
  },
  {
-  "idx": 1490,
+  "idx": 1744,
   "key": "finale.W.Ritual.4.memory",
   "en": "You visualize a wolf with your mind's eye, letting the power within you learn."
  },
  {
-  "idx": 1491,
+  "idx": 1745,
   "key": "poi.fortuneteller.ritual.sell",
   "en": "They ask no questions. They pay with gold. Your mind is no longer burdened by the darkness you've been carrying."
  },
  {
-  "idx": 1492,
+  "idx": 1746,
   "key": "finale.yes",
   "en": "It is time."
  },
  {
-  "idx": 1493,
+  "idx": 1747,
   "key": "finale.N.Recruit.1.pray.bishop",
   "en": "The Bishop himself leads you all in prayer."
  },
  {
-  "idx": 1494,
+  "idx": 1748,
   "key": "finale.N.Recruit.6.stableman",
   "en": "The Stableman approaches the Beast, raising the spear."
  },
  {
-  "idx": 1495,
+  "idx": 1749,
   "key": "finale.W.recruit.4.calm",
   "en": "Despite the rising fear and rumbling earth, you implore the townsfolk to trust you. Just this one final part, and the ritual will be complete."
  },
  {
-  "idx": 1496,
+  "idx": 1750,
   "key": "finale.N.Silver.2.nochoice",
   "en": "There's no choice now. You follow the tracks, a winding path all through the town, to the outskirts… It leads back to the woods. Do you glimpse a movement among the trees?"
  },
  {
-  "idx": 1504,
+  "idx": 1758,
   "key": "finale.H.Ritual.2.blood",
   "en": "The Blood spilled by the Beast."
  },
  {
-  "idx": 1514,
+  "idx": 1768,
   "key": "PoI.DialogDescription_24",
   "en": "Bones litter the ground around the den. There are several wolves in there; a direct attack may be foolish."
  },
  {
-  "idx": 1516,
+  "idx": 1770,
   "key": "PoI.DialogDescription_25",
   "en": "Ancient symbols carved into the Stones are faded, but there's still power here. The townsfolk fear and avoid this place."
  },
  {
-  "idx": 1517,
+  "idx": 1771,
   "key": "PoI.DialogDescription_30",
   "en": "Some say Crossroads are places of arcane power, where dark deals are made. In times like these, in the shadow of the Hanging Tree, you're inclined to agree.\n[[cs:poi.crossroads.dog]]\n[[cs:poi.crossroads.priest]]\n\n[[cs:event.priest.dilemma.crossroads]]"
  },
  {
-  "idx": 1518,
+  "idx": 1772,
   "key": "PoI.DialogDescription_26",
   "en": "Not much is left of the Abbey… Just a crumbling ruin lost on a snowy hill. By some miracle, some cracked stained glass in a remaining window is partially preserved. The rare winter sun gives life to its vibrant colors. Masterfully crafted, it must have been magnificent in the Abbey's glory days."
  },
  {
-  "idx": 1519,
+  "idx": 1773,
   "key": "PoI.DialogDescription_31",
   "en": "The Smith is extremely busy. Apart from his regular work, the appearance of the Beast has caused many frightened townsfolk to seek out protective amulets and charms. Fortunately for you, he is well-versed in working with silver."
  },
  {
-  "idx": 1520,
+  "idx": 1774,
   "key": "PoI.DialogDescription_27",
   "en": "You approach the hut where the Old Pathfinder lives. He sits in front of the house, examining a large pile of wolf hides awaiting preparation. \"You want my help with the Beast?\" he guesses. \"Alas, it got to me first. Ambushed me in the woods, took my horse, chased away my hound. I'd be of little help to you without either of them.\""
  },
  {
-  "idx": 1521,
+  "idx": 1775,
   "key": "PoI.DialogDescription_32",
   "en": "As you approach the Manor, it quickly becomes clear that you won't be getting in any time soon. The walls are tall and the gate is securely locked, despite the deep claw marks it now bears. [[cs:poi.manor.desc.horse]] \n[[cs:poi.manor.desc.merc]]"
  },
  {
-  "idx": 1522,
+  "idx": 1776,
   "key": "PoI.DialogDescription_28",
   "en": "He pushes his plow, yet no oxen pull it. Rats sit on his shoulders and skitter through his clothes. What is this strange scene? The Plowman greets you with a smile and a wink. \"You are not like the others,\" he notes. \"The others are unaware of fate.\""
  },
  {
-  "idx": 1525,
+  "idx": 1779,
   "key": "poi.church.desc.inner.postattack",
   "en": "Despite the attack, the Church still attracts the faithful. What else can they do?"
  },
  {
-  "idx": 1526,
+  "idx": 0,
   "key": "finale.H.ritual.6.smile",
   "en": "You smile. The Sorceress smiles back."
  },
  {
-  "idx": 1527,
+  "idx": 1,
   "key": "poi.woods.Knife",
   "en": "Among them, one object draws your attention with the sheer malevolence it radiates. If anything here holds real power, it's this obsidian knife, still streaked with dried blood."
  },
  {
-  "idx": 1528,
+  "idx": 2,
   "key": "finale.W.Ritual.4.item",
   "en": "A link to his home, back before the curse. Some connection lingers."
  },
  {
-  "idx": 1529,
+  "idx": 3,
   "key": "poi.woods.desc.inner.in",
   "en": "So the rumors were true! This is where the Mayor's strange wife has made her hideout! The place is deserted now, left in a hurry. The hollow tree, lit by candle flame, has a hollow that has been transformed into an austere room. A simple bed of straw and blankets and a table with scattered scrolls and amulets are all you can see inside.\n[[cs:poi.woods.who2]]"
  },
  {
-  "idx": 1530,
+  "idx": 4,
   "key": "poi.monk.desc.inner",
   "en": "Humming a happy tune, a fat Monk trudges through the snow. Red-faced, with his tonsure glistening in the winter sun, he waves at you and smiles as you approach. It seems as though he's drinking wine from his waterskin. \"Care to help a fellow traveler?\""
  },
  {
-  "idx": 1531,
+  "idx": 5,
   "key": "finale.H.ritual.6.doubts",
   "en": "You hold your breath, reaching for a weapon, expecting, despite everything, that he… it… will attack, but it turns and disappears into the deep forest. \n\nYou will never see it again."
  },
  {
-  "idx": 1532,
+  "idx": 6,
   "key": "poi.lair.run",
   "en": "You run. Much, much later, exhausted and covered in scratches, you collapse to the ground, finally safe."
  },
  {
-  "idx": 1533,
+  "idx": 7,
   "key": "finale.W.recruit.4.animal",
   "en": "The gift of life, set free. Innocent."
  },
  {
-  "idx": 1534,
+  "idx": 8,
   "key": "finale.W.Ritual.4.fever",
   "en": "Your body burns with fever. You're covered in cold sweat. You rise back to your feet, leaning against the stone."
  },
  {
-  "idx": 1535,
+  "idx": 9,
   "key": "finale.W.Ritual.5.whisper.win",
   "en": "The spell, woven with such finesse, reaches the broken mind. Brings back memories. Restores purpose."
  },
  {
-  "idx": 1536,
+  "idx": 10,
   "key": "finale.H.Ritual.4.fail",
   "en": "It is too late! With nothing more you can offer, your own body and soul feed the ravenous curse."
  },
  {
-  "idx": 1537,
+  "idx": 11,
   "key": "finale.W.Ritual.5.whisper",
   "en": "You release all the arcane power contained within you, not long ago raging and wild, as a faint whisper carried by the wind. A calming spell, to bring peace to a cursed soul. A name, so dear to you, to be remembered."
  },
  {
-  "idx": 1538,
+  "idx": 12,
   "key": "poi.manor.desc.merc",
   "en": "A wounded mercenary sits by the gate, shocked and wide-eyed. He doesn't respond to your greeting."
  }

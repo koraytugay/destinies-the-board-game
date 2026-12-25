@@ -1,401 +1,401 @@
 [
  {
-  "idx": 1870,
+  "idx": 637,
   "key": "Dialog.Text_12",
   "en": "Buy some [[itm:Food]] for 2 [[i:coin]]."
  },
  {
-  "idx": 1878,
+  "idx": 645,
   "key": "Dialog.Text_14",
   "en": "Steal some bread."
  },
  {
-  "idx": 1887,
+  "idx": 654,
   "key": "Dialog.Text_15",
   "en": "Offer to help him with his work."
  },
  {
-  "idx": 1891,
+  "idx": 658,
   "key": "Dialog.Text_17",
   "en": "Trade."
  },
  {
-  "idx": 1898,
+  "idx": 665,
   "key": "Dialog.Text_19",
   "en": "Open the door."
  },
  {
-  "idx": 1886,
+  "idx": 653,
   "key": "Dialog.Text_20",
   "en": "Confront the devil."
  },
  {
-  "idx": 1899,
+  "idx": 666,
   "key": "Dialog.Text_24",
   "en": "Cheer him up!"
  },
  {
-  "idx": 1904,
+  "idx": 671,
   "key": "Dialog.Text_25",
   "en": "The wind is howling. Listen."
  },
  {
-  "idx": 1907,
+  "idx": 674,
   "key": "Dialog.Text_26",
   "en": "Find a way to the nest."
  },
  {
-  "idx": 1910,
+  "idx": 677,
   "key": "Dialog.Text_27",
   "en": "Destroy the nest with the devil inside!"
  },
  {
-  "idx": 1911,
+  "idx": 678,
   "key": "Dialog.Text_28",
   "en": "Rest for a while, looking at the water."
  },
  {
-  "idx": 1913,
+  "idx": 680,
   "key": "Dialog.Text_29",
   "en": "Fight the swarm!"
  },
  {
-  "idx": 1902,
+  "idx": 669,
   "key": "Dialog.Text_30",
   "en": "You've thinned the swarm - now it's the devil's turn!"
  },
  {
-  "idx": 1916,
+  "idx": 683,
   "key": "Dialog.Text_40",
   "en": "Sneak to the far side of the pond."
  },
  {
-  "idx": 1919,
+  "idx": 686,
   "key": "Dialog.Text_42",
   "en": "Ask the Baker about an item."
  },
  {
-  "idx": 1922,
+  "idx": 689,
   "key": "Dialog.Text_44",
   "en": "Ask the Blacksmith about an item."
  },
  {
-  "idx": 1925,
+  "idx": 692,
   "key": "Dialog.Text_46",
   "en": "Give him something that can heal his son…"
  },
  {
-  "idx": 1926,
+  "idx": 693,
   "key": "Dialog.Text_47",
   "en": "Get through the swarm."
  },
  {
-  "idx": 1927,
+  "idx": 694,
   "key": "Dialog.Text_48",
   "en": "Run away."
  },
  {
-  "idx": 1928,
+  "idx": 695,
   "key": "Dialog.Text_53",
   "en": "Go into the grove."
  },
  {
-  "idx": 1929,
+  "idx": 696,
   "key": "Dialog.Text_54",
   "en": "Search around the opening of the path."
  },
  {
-  "idx": 1932,
+  "idx": 699,
   "key": "Dialog.Text_56",
   "en": "Speak on the Healer's behalf."
  },
  {
-  "idx": 1933,
+  "idx": 700,
   "key": "Dialog.Text_59",
   "en": "Speak on behalf of the Witch."
  },
  {
-  "idx": 1930,
+  "idx": 697,
   "key": "Dialog.Text_60",
   "en": "Ask the Healer about an item."
  },
  {
-  "idx": 1931,
+  "idx": 698,
   "key": "Dialog.Text_61",
   "en": "Trade."
  },
  {
-  "idx": 1934,
+  "idx": 701,
   "key": "Dialog.Text_65",
   "en": "Give her means to protect the garden from rats."
  },
  {
-  "idx": 1937,
+  "idx": 704,
   "key": "Dialog.Text_67",
   "en": "Ask the Bishop about your destiny."
  },
  {
-  "idx": 1939,
+  "idx": 706,
   "key": "Dialog.Text_69",
   "en": "Pay 2 [[i:coin]] for the sheep."
  },
  {
-  "idx": 1935,
+  "idx": 702,
   "key": "Dialog.Text_70",
   "en": "Give him an animal."
  },
  {
-  "idx": 1936,
+  "idx": 703,
   "key": "Dialog.Text_71",
   "en": "Confront the devil!"
  },
  {
-  "idx": 1938,
+  "idx": 705,
   "key": "Dialog.Text_72",
   "en": "Steal something from the boxes."
  },
  {
-  "idx": 1940,
+  "idx": 707,
   "key": "Dialog.Text_74",
   "en": "Select rotten fruit for a toxic brew."
  },
  {
-  "idx": 1942,
+  "idx": 709,
   "key": "Dialog.Text_75",
   "en": "Restore a shrine with…"
  },
  {
-  "idx": 1941,
+  "idx": 708,
   "key": "Dialog.Text_80",
   "en": "Convert herbs to poison."
  },
  {
-  "idx": 1943,
+  "idx": 710,
   "key": "Dialog.Text_81",
   "en": "Restore a shrine with a Ritual artifact…"
  },
  {
-  "idx": 1945,
+  "idx": 712,
   "key": "Dialog.Text_82",
   "en": "Take some water from the pond."
  },
  {
-  "idx": 1946,
+  "idx": 713,
   "key": "Dialog.Text_84",
   "en": "Ask the Storyteller for a story."
  },
  {
-  "idx": 1947,
+  "idx": 714,
   "key": "Dialog.Text_85",
   "en": "Ask the Storyteller about an item."
  },
  {
-  "idx": 1950,
+  "idx": 717,
   "key": "Dialog.Text_86",
   "en": "Buy a meal for 2 [[i:coin]]."
  },
  {
-  "idx": 1951,
+  "idx": 718,
   "key": "Dialog.Text_87",
   "en": "Ask the Innkeeper about an item."
  },
  {
-  "idx": 1948,
+  "idx": 715,
   "key": "Dialog.Text_90",
   "en": "Examine the unguarded supplies."
  },
  {
-  "idx": 1949,
+  "idx": 716,
   "key": "Dialog.Text_91",
   "en": "Destroy the nest!"
  },
  {
-  "idx": 1952,
+  "idx": 719,
   "key": "Dialog.Text_92",
   "en": "Get out!"
  },
  {
-  "idx": 1953,
+  "idx": 720,
   "key": "Dialog.Text_93",
   "en": "Choose the path flanked with mossy stones."
  },
  {
-  "idx": 1954,
+  "idx": 721,
   "key": "Dialog.Text_94",
   "en": "Choose the path overgrown with roots."
  },
  {
-  "idx": 1955,
+  "idx": 722,
   "key": "Dialog.Text_96",
   "en": "Catch the dog."
  },
  {
-  "idx": 1956,
+  "idx": 723,
   "key": "Dialog.Text_98",
   "en": "Kill the devil!"
  },
  {
-  "idx": 1957,
+  "idx": 724,
   "key": "Dialog.Text_99",
   "en": "Dance all night!"
  },
  {
-  "idx": 1695,
+  "idx": 462,
   "key": "Dialog.Text_100",
   "en": "Drink all night!"
  },
  {
-  "idx": 1696,
+  "idx": 463,
   "key": "Dialog.Text_101",
   "en": "Publicly destroy a ritual artifact."
  },
  {
-  "idx": 1697,
+  "idx": 464,
   "key": "Dialog.Text_103",
   "en": "Take a nap in a haystack."
  },
  {
-  "idx": 1698,
+  "idx": 465,
   "key": "Dialog.Text_104",
   "en": "Follow the ghost."
  },
  {
-  "idx": 1699,
+  "idx": 466,
   "key": "Dialog.Text_105",
   "en": "Try to understand what the ghost is saying."
  },
  {
-  "idx": 1702,
+  "idx": 469,
   "key": "Dialog.Text_106",
   "en": "Attack the ghost!"
  },
  {
-  "idx": 1704,
+  "idx": 471,
   "key": "Dialog.Text_107",
   "en": "Pay the Carpenter's debt of 4 [[i:coin]]."
  },
  {
-  "idx": 1700,
+  "idx": 467,
   "key": "Dialog.Text_110",
   "en": "Clear the chapel of rats!"
  },
  {
-  "idx": 1701,
+  "idx": 468,
   "key": "Dialog.Text_111",
   "en": "Purify a Ritual artifact in the chapel!"
  },
  {
-  "idx": 1703,
+  "idx": 470,
   "key": "Dialog.Text_112",
   "en": "Take a moment to meditate."
  },
  {
-  "idx": 1705,
+  "idx": 472,
   "key": "Dialog.Text_113",
   "en": "Ask the Farmer about an item."
  },
  {
-  "idx": 1706,
+  "idx": 473,
   "key": "Dialog.Text_114",
   "en": "Remove the rat nest."
  },
  {
-  "idx": 1709,
+  "idx": 476,
   "key": "Dialog.Text_115",
   "en": "Climb the tree!"
  },
  {
-  "idx": 1712,
+  "idx": 479,
   "key": "Dialog.Text_116",
   "en": "Examine the offerings."
  },
  {
-  "idx": 1713,
+  "idx": 480,
   "key": "Dialog.Text_117",
   "en": "Take a ritual item to the old chapel."
  },
  {
-  "idx": 1715,
+  "idx": 482,
   "key": "Dialog.Text_118",
   "en": "Visit the old chapel."
  },
  {
-  "idx": 1717,
+  "idx": 484,
   "key": "Dialog.Text_119",
   "en": "Search the Mansion."
  },
  {
-  "idx": 1707,
+  "idx": 474,
   "key": "Dialog.Text_120",
   "en": "Search further!"
  },
  {
-  "idx": 1710,
+  "idx": 477,
   "key": "Dialog.Text_121",
   "en": "Risk going deeper. Go to the armory."
  },
  {
-  "idx": 1714,
+  "idx": 481,
   "key": "Dialog.Text_122",
   "en": "Risk going deeper. Go to the treasury."
  },
  {
-  "idx": 1716,
+  "idx": 483,
   "key": "Dialog.Text_123",
   "en": "Leave with what you got."
  },
  {
-  "idx": 1718,
+  "idx": 485,
   "key": "Dialog.Text_124",
   "en": "Fight your way through the garden."
  },
  {
-  "idx": 1719,
+  "idx": 486,
   "key": "Dialog.Text_125",
   "en": "Ask about God's Test."
  },
  {
-  "idx": 1721,
+  "idx": 488,
   "key": "Dialog.Text_126",
   "en": "Ask the Demon about itself."
  },
  {
-  "idx": 1724,
+  "idx": 491,
   "key": "Dialog.Text_128",
   "en": "Give her the herbs."
  },
  {
-  "idx": 1726,
+  "idx": 493,
   "key": "Dialog.Text_129",
   "en": "You can't bear her presence for long. Run!"
  },
  {
-  "idx": 1720,
+  "idx": 487,
   "key": "Dialog.Text_130",
   "en": "Inspect the offerings lying around."
  },
  {
-  "idx": 1722,
+  "idx": 489,
   "key": "Dialog.Text_131",
   "en": "Trade."
  },
  {
-  "idx": 1723,
+  "idx": 490,
   "key": "Dialog.Text_132",
   "en": "Tell him his debt is paid."
  },
  {
-  "idx": 1725,
+  "idx": 492,
   "key": "Dialog.Text_133",
   "en": "Ask the Carpenter about an item."
  },
  {
-  "idx": 1727,
+  "idx": 494,
   "key": "Dialog.Text_134",
   "en": "Offer to pay his debt."
  },
  {
-  "idx": 1729,
+  "idx": 496,
   "key": "Dialog.Text_135",
   "en": "Give him 4 [[i:coin]] to pay his debt."
  }

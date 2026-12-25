@@ -1,381 +1,381 @@
 [
  {
-  "idx": 0,
+  "idx": 55,
   "key": "DB.Item.InGameName_60",
   "en": "Spade"
  },
  {
-  "idx": 1,
+  "idx": 54,
   "key": "DB.Item.InGameName_55",
   "en": "Shield"
  },
  {
-  "idx": 2,
+  "idx": 56,
   "key": "DB.Item.InGameName_61",
   "en": "Stallion"
  },
  {
-  "idx": 3,
+  "idx": 57,
   "key": "DB.Item.InGameName_56",
   "en": "Signet Ring"
  },
  {
-  "idx": 4,
+  "idx": 59,
   "key": "DB.Item.InGameName_57",
   "en": "Silver Dagger"
  },
  {
-  "idx": 5,
+  "idx": 58,
   "key": "DB.Item.InGameName_62",
   "en": "Stone Idol"
  },
  {
-  "idx": 6,
+  "idx": 61,
   "key": "DB.Item.InGameName_58",
   "en": "Silver Spear"
  },
  {
-  "idx": 7,
+  "idx": 60,
   "key": "DB.Item.InGameName_63",
   "en": "Sword"
  },
  {
-  "idx": 8,
+  "idx": 63,
   "key": "DB.Item.InGameName_59",
   "en": "Skull of Saint"
  },
  {
-  "idx": 9,
+  "idx": 62,
   "key": "DB.Item.InGameName_64",
   "en": "Talisman"
  },
  {
-  "idx": 10,
+  "idx": 64,
   "key": "DB.Item.InGameName_70",
   "en": "Tarot Card: World"
  },
  {
-  "idx": 11,
+  "idx": 65,
   "key": "DB.Item.InGameName_65",
   "en": "Tarot Card: Death"
  },
  {
-  "idx": 12,
+  "idx": 66,
   "key": "DB.Item.InGameName_71",
   "en": "Toolbox"
  },
  {
-  "idx": 13,
+  "idx": 67,
   "key": "DB.Item.InGameName_66",
   "en": "Tarot Card: Fool"
  },
  {
-  "idx": 14,
+  "idx": 68,
   "key": "DB.Item.InGameName_72",
   "en": "Torch"
  },
  {
-  "idx": 15,
+  "idx": 69,
   "key": "DB.Item.InGameName_67",
   "en": "Tarot Card: Judgement"
  },
  {
-  "idx": 16,
+  "idx": 70,
   "key": "DB.Item.InGameName_73",
   "en": "Trap"
  },
  {
-  "idx": 17,
+  "idx": 71,
   "key": "DB.Item.InGameName_68",
   "en": "Tarot Card: Moon"
  },
  {
-  "idx": 18,
+  "idx": 72,
   "key": "DB.Item.InGameName_74",
   "en": "Votive Candle"
  },
  {
-  "idx": 19,
+  "idx": 73,
   "key": "DB.Item.InGameName_69",
   "en": "Tarot Card: Popess"
  },
  {
-  "idx": 20,
+  "idx": 74,
   "key": "DB.Item.InGameName_75",
   "en": "Will-o'-Wisp"
  },
  {
-  "idx": 21,
+  "idx": 75,
   "key": "DB.Item.InGameName_76",
   "en": "Wolf Den Trophy"
  },
  {
-  "idx": 22,
+  "idx": 0,
   "key": "DB.Item.InGameName_1",
   "en": "Alcohol"
  },
  {
-  "idx": 23,
+  "idx": 1,
   "key": "DB.Item.InGameName_2",
   "en": "Ashes of Saint"
  },
  {
-  "idx": 24,
+  "idx": 2,
   "key": "DB.Item.InGameName_3",
   "en": "Bell"
  },
  {
-  "idx": 25,
+  "idx": 3,
   "key": "DB.Item.InGameName_4",
   "en": "Blessed Soul"
  },
  {
-  "idx": 26,
+  "idx": 4,
   "key": "DB.Item.InGameName_5",
   "en": "Bloody Trophy"
  },
  {
-  "idx": 27,
+  "idx": 5,
   "key": "DB.Item.InGameName_6",
   "en": "Bow"
  },
  {
-  "idx": 28,
+  "idx": 6,
   "key": "DB.Item.InGameName_7",
   "en": "Censer"
  },
  {
-  "idx": 29,
+  "idx": 7,
   "key": "DB.Item.InGameName_8",
   "en": "Chainmail"
  },
  {
-  "idx": 30,
+  "idx": 8,
   "key": "DB.Item.InGameName_9",
   "en": "Chalice"
  },
  {
-  "idx": 31,
+  "idx": 9,
   "key": "DB.Item.InGameName_10",
   "en": "Copper Sickle"
  },
  {
-  "idx": 32,
+  "idx": 10,
   "key": "DB.Item.InGameName_11",
   "en": "Corrupted Paw"
  },
  {
-  "idx": 33,
+  "idx": 11,
   "key": "DB.Item.InGameName_12",
   "en": "Crosier"
  },
  {
-  "idx": 34,
+  "idx": 12,
   "key": "DB.Item.InGameName_13",
   "en": "Crossbow"
  },
  {
-  "idx": 35,
+  "idx": 13,
   "key": "DB.Item.InGameName_14",
   "en": "Crow"
  },
  {
-  "idx": 36,
+  "idx": 14,
   "key": "DB.Item.InGameName_15",
   "en": "Crucifix"
  },
  {
-  "idx": 37,
+  "idx": 15,
   "key": "DB.Item.InGameName_20",
   "en": "Doctor's Mask"
  },
  {
-  "idx": 38,
+  "idx": 16,
   "key": "DB.Item.InGameName_16",
   "en": "Cursed Soul"
  },
  {
-  "idx": 39,
+  "idx": 17,
   "key": "DB.Item.InGameName_21",
   "en": "Dog"
  },
  {
-  "idx": 40,
+  "idx": 18,
   "key": "DB.Item.InGameName_17",
   "en": "Devil's Horn"
  },
  {
-  "idx": 41,
+  "idx": 19,
   "key": "DB.Item.InGameName_22",
   "en": "Flail"
  },
  {
-  "idx": 42,
+  "idx": 21,
   "key": "DB.Item.InGameName_18",
   "en": "Dice"
  },
  {
-  "idx": 43,
+  "idx": 20,
   "key": "DB.Item.InGameName_23",
   "en": "Flute"
  },
  {
-  "idx": 44,
+  "idx": 23,
   "key": "DB.Item.InGameName_19",
   "en": "Divine Sword"
  },
  {
-  "idx": 45,
+  "idx": 22,
   "key": "DB.Item.InGameName_24",
   "en": "Food"
  },
  {
-  "idx": 46,
+  "idx": 24,
   "key": "DB.Item.InGameName_30",
   "en": "Heart of the Swarm"
  },
  {
-  "idx": 47,
+  "idx": 25,
   "key": "DB.Item.InGameName_25",
   "en": "Garotte"
  },
  {
-  "idx": 48,
+  "idx": 26,
   "key": "DB.Item.InGameName_31",
   "en": "Herbs"
  },
  {
-  "idx": 49,
+  "idx": 27,
   "key": "DB.Item.InGameName_26",
   "en": "Hand Mirror"
  },
  {
-  "idx": 50,
+  "idx": 28,
   "key": "DB.Item.InGameName_32",
   "en": "Holy Water"
  },
  {
-  "idx": 51,
+  "idx": 29,
   "key": "DB.Item.InGameName_27",
   "en": "Harvest Wreath"
  },
  {
-  "idx": 52,
+  "idx": 30,
   "key": "DB.Item.InGameName_33",
   "en": "Horned Mask"
  },
  {
-  "idx": 53,
+  "idx": 31,
   "key": "DB.Item.InGameName_28",
   "en": "Hatchet"
  },
  {
-  "idx": 54,
+  "idx": 33,
   "key": "DB.Item.InGameName_34",
   "en": "Horse"
  },
  {
-  "idx": 55,
+  "idx": 32,
   "key": "DB.Item.InGameName_29",
   "en": "Heart of Saint"
  },
  {
-  "idx": 56,
+  "idx": 35,
   "key": "DB.Item.InGameName_40",
   "en": "Lyre"
  },
  {
-  "idx": 57,
+  "idx": 34,
   "key": "DB.Item.InGameName_35",
   "en": "Innocent Blood"
  },
  {
-  "idx": 58,
+  "idx": 37,
   "key": "DB.Item.InGameName_41",
   "en": "Magic Flower"
  },
  {
-  "idx": 59,
+  "idx": 36,
   "key": "DB.Item.InGameName_36",
   "en": "Ladder"
  },
  {
-  "idx": 60,
+  "idx": 39,
   "key": "DB.Item.InGameName_42",
   "en": "Medicine"
  },
  {
-  "idx": 61,
+  "idx": 38,
   "key": "DB.Item.InGameName_37",
   "en": "Lantern"
  },
  {
-  "idx": 62,
+  "idx": 41,
   "key": "DB.Item.InGameName_43",
   "en": "Net"
  },
  {
-  "idx": 63,
+  "idx": 40,
   "key": "DB.Item.InGameName_38",
   "en": "Legal Document"
  },
  {
-  "idx": 64,
+  "idx": 43,
   "key": "DB.Item.InGameName_44",
   "en": "Obsidian Knife"
  },
  {
-  "idx": 65,
+  "idx": 42,
   "key": "DB.Item.InGameName_39",
   "en": "Lockpick"
  },
  {
-  "idx": 66,
+  "idx": 45,
   "key": "DB.Item.InGameName_45",
   "en": "Occult Folio"
  },
  {
-  "idx": 67,
+  "idx": 44,
   "key": "DB.Item.InGameName_50",
   "en": "Rope"
  },
  {
-  "idx": 68,
+  "idx": 47,
   "key": "DB.Item.InGameName_51",
   "en": "Rosary"
  },
  {
-  "idx": 69,
+  "idx": 46,
   "key": "DB.Item.InGameName_46",
   "en": "Ornamented Key"
  },
  {
-  "idx": 70,
+  "idx": 49,
   "key": "DB.Item.InGameName_52",
   "en": "Sacred Banner"
  },
  {
-  "idx": 71,
+  "idx": 48,
   "key": "DB.Item.InGameName_47",
   "en": "Parchments"
  },
  {
-  "idx": 72,
+  "idx": 51,
   "key": "DB.Item.InGameName_53",
   "en": "Salt"
  },
  {
-  "idx": 73,
+  "idx": 50,
   "key": "DB.Item.InGameName_48",
   "en": "Poison"
  },
  {
-  "idx": 74,
+  "idx": 53,
   "key": "DB.Item.InGameName_54",
   "en": "Sheep"
  },
  {
-  "idx": 75,
+  "idx": 52,
   "key": "DB.Item.InGameName_49",
   "en": "Reaper's Blade"
  }

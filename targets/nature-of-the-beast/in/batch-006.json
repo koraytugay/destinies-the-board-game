@@ -1,356 +1,356 @@
 [
  {
-  "idx": 372,
+  "idx": 626,
   "key": "finale.H.Silver.6.fail",
   "en": "Why do you feel regret?\n\nWhat should be the story of a monster slayer feels like a common murder. You silence these thoughts. There's no room for doubts now. For better or for worse, the Beast has met its end."
  },
  {
-  "idx": 373,
+  "idx": 627,
   "key": "ending.N.fail",
   "en": "The Noble, having lost his one chance of earning glory, left in shame, mocked by the villagers. It's said that he soon perished in some other misguided heroic endeavor."
  },
  {
-  "idx": 374,
+  "idx": 628,
   "key": "finale.N.Recruit.4.barricade",
   "en": "Everything from sharpened stakes to overturned carts is used as material to quickly form barricades that will funnel the Beast right here, to your defensive position in the square. Then comes the wait… dreadfully short."
  },
  {
-  "idx": 375,
+  "idx": 629,
   "key": "solo.extra.H.Silver",
   "en": "Is the Beast avoiding you? Your preparations have made it hesitant."
  },
  {
-  "idx": 376,
+  "idx": 630,
   "key": "poi.mausoleum.folio",
   "en": "Inside, drowned in an eerie light, stands a pedestal, upon which an occult Folio lies. Its cover is adorned with sigils that make your vision blur. You can feel an aura of unholy power around the book…"
  },
  {
-  "idx": 377,
+  "idx": 631,
   "key": "Dialog.Text_1",
   "en": "Open the tabernacle."
  },
  {
-  "idx": 378,
+  "idx": 632,
   "key": "poi.king.hunt",
   "en": "\"I can lend you my strength,\" the King says, suddenly serious."
  },
  {
-  "idx": 379,
+  "idx": 633,
   "key": "Dialog.Text_2",
   "en": "Look at the stained glass."
  },
  {
-  "idx": 380,
+  "idx": 634,
   "key": "Dialog.Text_3",
   "en": "Steal the coins."
  },
  {
-  "idx": 381,
+  "idx": 635,
   "key": "Dialog.Text_4",
   "en": "Search the Mausoleum."
  },
  {
-  "idx": 382,
+  "idx": 636,
   "key": "finale.W.Ritual.6.desc.blood",
   "en": "Its fur is matted with blood."
  },
  {
-  "idx": 383,
+  "idx": 638,
   "key": "Dialog.Text_5",
   "en": "Get through the door."
  },
  {
-  "idx": 384,
+  "idx": 637,
   "key": "finale.H.Ritual.2.incorrect",
   "en": "The body resists it, no matter how wicked the curse."
  },
  {
-  "idx": 385,
+  "idx": 640,
   "key": "Dialog.Text_6",
   "en": "Pry the mask from his fingers."
  },
  {
-  "idx": 386,
+  "idx": 639,
   "key": "finale.N.Recruit.3.fire.win",
   "en": "Flames burn bright, basking the town square in red light. There's determination on the men's faces as they watchfully peer into the darkness beyond."
  },
  {
-  "idx": 387,
+  "idx": 642,
   "key": "finale.N.Recruit.5.bygod",
   "en": "By God, how strong it is! You scramble back to your feet as the monster rushes toward you. You dodge its attack by mere inches and strike again. It howls in pain and retaliates with a blow that knocks you off your feet."
  },
  {
-  "idx": 388,
+  "idx": 641,
   "key": "Dialog.Text_7",
   "en": "Pick up the mask."
  },
  {
-  "idx": 389,
+  "idx": 643,
   "key": "Dialog.Text_8",
   "en": "Analyze the footprints."
  },
  {
-  "idx": 390,
+  "idx": 644,
   "key": "Dialog.Text_9",
   "en": "Drink the water."
  },
  {
-  "idx": 391,
+  "idx": 645,
   "key": "poi.field.desc.inner.2",
   "en": "The Stallion trots around the frozen field, keeping a safe distance. It's safe for now, but the wolves may yet return."
  },
  {
-  "idx": 392,
+  "idx": 647,
   "key": "finale.H.Ritual.2.book",
   "en": "The Folio - what dark secrets have been bound within?"
  },
  {
-  "idx": 393,
+  "idx": 646,
   "key": "lose.power.1",
   "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]].[/tech]"
  },
  {
-  "idx": 394,
+  "idx": 648,
   "key": "lose.power.2",
   "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]].[/tech]"
  },
  {
-  "idx": 395,
+  "idx": 649,
   "key": "lose.power.3",
   "en": "[tech]Lose [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]], [[i:pip_pow]] [[i:pip_lose]].[/tech]"
  },
  {
-  "idx": 396,
+  "idx": 650,
   "key": "finale.H.Silver.5.provoke.fail",
   "en": "It utterly ignores you, towering over its cornered victim. You curse and stumble through the snow, unsure whether you'll reach it in time. The Beast itself gives you a chance! Instead of killing the woman instantly, it howls once again, in cruel triumph. How… human of it, you think."
  },
  {
-  "idx": 398,
+  "idx": 652,
   "key": "finale.W.recruit.3.words",
   "en": "The words of forgiveness are spoken again."
  },
  {
-  "idx": 401,
+  "idx": 655,
   "key": "finale.W.recruit.6.wounds",
   "en": "The wounds remain, you notice with pity, but they're not beyond your skill."
  },
  {
-  "idx": 402,
+  "idx": 656,
   "key": "poi.farm.desc.inner",
   "en": "You enter the hut and come upon a quarrel between the Poor Farmer and his wife. \"Not only did our boy disappear,\" you hear, \"but we'll soon have no chickens, if nothing is done about that fox!\" The farmer looks to you for help, with nothing in return but his future assistance."
  },
  {
-  "idx": 407,
+  "idx": 661,
   "key": "finale.W.recruit.6.changes",
   "en": "And a human, compassionate glint returns to its eyes. Among cries of panic, its shape shifts and changes."
  },
  {
-  "idx": 408,
+  "idx": 662,
   "key": "poi.ruins.chalice",
   "en": "There's a chalice inside, its surface shining as only silver can. How long has it been here, forgotten by all?"
  },
  {
-  "idx": 409,
+  "idx": 663,
   "key": "finale.H.Ritual.2.fail",
   "en": "Somewhere, barely audible, a defiant howl rings. The Beast resists, clinging to its shape. You strain your will, you spend your power, you overwhelm the resistance. Even then, you're not sure whether you've succeeded."
  },
  {
-  "idx": 410,
+  "idx": 664,
   "key": "poi.beast.H",
   "en": "No matter. What was started must be finished, and you'll be the one to do it."
  },
  {
-  "idx": 411,
+  "idx": 665,
   "key": "finale.N.Silver.2.villagers",
   "en": "Curious villagers gather behind you, watching. Do they expect a spectacle?"
  },
  {
-  "idx": 412,
+  "idx": 666,
   "key": "poi.beast.N",
   "en": "No matter. It's a monster, it must be slain, and when the time comes, you won't hesitate."
  },
  {
-  "idx": 413,
+  "idx": 667,
   "key": "Dialog.Confirmation.YesButtonText_10",
   "en": "Sacrifice an animal."
  },
  {
-  "idx": 414,
+  "idx": 668,
   "key": "Dialog.Confirmation.YesButtonText_11",
   "en": "You have an animal with you."
  },
  {
-  "idx": 415,
+  "idx": 669,
   "key": "Dialog.Confirmation.YesButtonText_12",
   "en": "Burn it."
  },
  {
-  "idx": 416,
+  "idx": 670,
   "key": "Dialog.Confirmation.YesButtonText_13",
   "en": "You are prepared."
  },
  {
-  "idx": 417,
+  "idx": 671,
   "key": "Dialog.Confirmation.YesButtonText_14",
   "en": "You have herbs."
  },
  {
-  "idx": 418,
+  "idx": 673,
   "key": "Dialog.Confirmation.YesButtonText_20",
   "en": "Hand them something to trap the Beast."
  },
  {
-  "idx": 419,
+  "idx": 672,
   "key": "Dialog.Confirmation.YesButtonText_15",
   "en": "Use a holy item."
  },
  {
-  "idx": 420,
+  "idx": 675,
   "key": "Dialog.Confirmation.YesButtonText_16",
   "en": "You have fire."
  },
  {
-  "idx": 421,
+  "idx": 674,
   "key": "Dialog.Confirmation.YesButtonText_21",
   "en": "You've prepared some."
  },
  {
-  "idx": 422,
+  "idx": 678,
   "key": "Dialog.Confirmation.YesButtonText_17",
   "en": "You are well armed."
  },
  {
-  "idx": 423,
+  "idx": 677,
   "key": "poi.beast.W",
   "en": "Painful as it is to watch, your hope is renewed. You still have a chance."
  },
  {
-  "idx": 424,
+  "idx": 676,
   "key": "Dialog.Confirmation.YesButtonText_22",
   "en": "You've brought a charm."
  },
  {
-  "idx": 425,
+  "idx": 680,
   "key": "Dialog.Confirmation.YesButtonText_18",
   "en": "Yes."
  },
  {
-  "idx": 426,
+  "idx": 679,
   "key": "Dialog.Confirmation.YesButtonText_23",
   "en": "You have fire with you."
  },
  {
-  "idx": 427,
+  "idx": 682,
   "key": "Dialog.Confirmation.YesButtonText_19",
   "en": "Distribute some tools."
  },
  {
-  "idx": 428,
+  "idx": 681,
   "key": "Dialog.Confirmation.YesButtonText_24",
   "en": "With a sacrifice."
  },
  {
-  "idx": 429,
+  "idx": 684,
   "key": "Dialog.Confirmation.YesButtonText_30",
   "en": "Yes."
  },
  {
-  "idx": 430,
+  "idx": 683,
   "key": "Dialog.Confirmation.YesButtonText_25",
   "en": "You brought offerings."
  },
  {
-  "idx": 431,
+  "idx": 686,
   "key": "Dialog.Confirmation.YesButtonText_31",
   "en": "Light the way."
  },
  {
-  "idx": 432,
+  "idx": 685,
   "key": "Dialog.Confirmation.YesButtonText_26",
   "en": "You have a proper charm."
  },
  {
-  "idx": 434,
+  "idx": 687,
   "key": "Dialog.Confirmation.YesButtonText_27",
   "en": "With wolf flesh."
  },
  {
-  "idx": 435,
+  "idx": 690,
   "key": "Dialog.Confirmation.YesButtonText_28",
   "en": "With something from his home."
  },
  {
-  "idx": 437,
+  "idx": 691,
   "key": "Dialog.Confirmation.YesButtonText_29",
   "en": "Get through the lock."
  },
  {
-  "idx": 439,
+  "idx": 692,
   "key": "Dialog.Confirmation.YesButtonText_40",
   "en": "Tend to his wounds."
  },
  {
-  "idx": 441,
+  "idx": 694,
   "key": "Dialog.Confirmation.YesButtonText_41",
   "en": "Yes."
  },
  {
-  "idx": 443,
+  "idx": 696,
   "key": "ScenarioDetails.Description_1",
   "en": "It was a dark night in the dead of winter when the terrible howl resounded for the first time. No strangers to wolves, the men quickly assembled a hunting party. \nThe few who returned, bloodied and terrified, spoke of a monster. A werewolf, hungry for human flesh.\nThe townsfolk turned to the Mayor, once a famed warrior, but they found his house dark and abandoned! Did he abandon his kin to the mercy of the monster? Or had some other darker fate befallen him? As the Beast prowled the woods, many wondered: What does it want? Where did it come from? And, most of all, how to put an end to this nightmare? \nBut there were a few who knew their fates were, for various reasons, tied to the monster. And so, the threads of Destiny became interwoven for the first time."
  },
  {
-  "idx": 446,
+  "idx": 701,
   "key": "finale.N.Recruit.3.fire.fail",
   "en": "Firewood is scarce in the winter months, and despite your best efforts, darkness still reigns. The militia follows you only with great reluctance."
  },
  {
-  "idx": 447,
+  "idx": 700,
   "key": "Dialog.Confirmation.YesButtonText_39",
   "en": "Lure it with food."
  },
  {
-  "idx": 449,
+  "idx": 703,
   "key": "finale.confirm",
   "en": "There is no stopping now."
  },
  {
-  "idx": 450,
+  "idx": 704,
   "key": "lose.dexterity.1",
   "en": "[tech]Lose [[i:pip_dex]] [[i:pip_lose]].[/tech]"
  },
  {
-  "idx": 451,
+  "idx": 705,
   "key": "finale.W.Ritual.2.restore.win",
   "en": "The wind and rain have weathered it through the ages. Maybe if the old symbols of power were in better shape, the Circle would banish the defilement on its own?\nThe shapes are familiar; you've seen them many times through the years. Meticulously scraping the Stones, you remove layers of lichen and deepen the marks… The moonlight grows brighter."
  },
  {
-  "idx": 452,
+  "idx": 706,
   "key": "finale.N.Recruit.5.youlie",
   "en": "You lie on the rapidly reddening snow, unable to stand up, with the monstrous shape of the Beast towering over you… and the monster howls in pain, struck from the side by a spear! And again, from behind, an axe falls!"
  },
  {
-  "idx": 453,
+  "idx": 707,
   "key": "gain.intelligence.1",
   "en": "[tech]Gain [[i:pip_gain]] [[i:pip_int]].[/tech]"
  },
  {
-  "idx": 454,
+  "idx": 708,
   "key": "Action.DisplayText.Text_1",
   "en": "\"You will find no more folks willing to help you with your spells, Witch.\""
  },
  {
-  "idx": 455,
+  "idx": 709,
   "key": "Action.DisplayText.Text_2",
   "en": "\"There are no more people willing to trust you. You must find another way.\""
  },
  {
-  "idx": 458,
+  "idx": 711,
   "key": "finale.N.Silver.desc.3.tooclose",
   "en": "Too close, in fact, for you to make any further preparations."
  },
  {
-  "idx": 459,
+  "idx": 713,
   "key": "Action.DisplayText.Text_100",
   "en": "The door guards its treasures well. Your attempts bring no progress and leave no mark.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
  }

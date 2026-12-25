@@ -1,191 +1,191 @@
 [
  {
-  "idx": 966,
+  "idx": 1220,
   "key": "Action.DisplayText.Text_575",
   "en": "\"This does not concern you,\" says the Fortuneteller, \"but I can take this off your hands. You won't find a better price.\""
  },
  {
-  "idx": 967,
+  "idx": 1221,
   "key": "finale.W.Ritual.4.unleash",
   "en": "Now to unleash it. To break the curse."
  },
  {
-  "idx": 968,
+  "idx": 1222,
   "key": "Action.DisplayText.Text_626",
   "en": "The Spring finally freezes, surrendering to winter. Did those gruesome events weaken its power?"
  },
  {
-  "idx": 969,
+  "idx": 1223,
   "key": "Action.DisplayText.Text_631",
   "en": "The Beast attacks! The grounds around the noble Manor to the northeast become a scene of slaughter. Men and animals alike lie dead. The Manor's gates are shut."
  },
  {
-  "idx": 970,
+  "idx": 1224,
   "key": "Action.DisplayText.Text_576",
   "en": "\"Why would you bring that to me, Huntsman? This is not what you want.\""
  },
  {
-  "idx": 971,
+  "idx": 1225,
   "key": "Action.DisplayText.Text_632",
   "en": "The Bishop's efforts prove misguided in a most cruel way. The Beast, unimpeded by the sacred ground, enters the Church and chooses the Bishop as its next victim. There's not much left of the poor man after it is done. Is this vengeance for its lesser brethren, or just a horrible coincidence? A wave of terror floods the town, as even the Church proves to offer no sanctuary."
  },
  {
-  "idx": 972,
+  "idx": 1226,
   "key": "Action.DisplayText.Text_577",
   "en": "\"As it was foretold,\" says the Fortuneteller. \"Will you allow us to purify this cursed thing?\""
  },
  {
-  "idx": 974,
+  "idx": 1228,
   "key": "Action.DisplayText.Text_627",
   "en": "In the far corner of the meadow, a dramatic scene is unfolding! A horse of rare beauty is assailed by a ravenous wolf! For now, it manages to evade the predator, but how long can it last?\n\n[[s:gain.dice.1]]"
  },
  {
-  "idx": 975,
+  "idx": 1229,
   "key": "Action.DisplayText.Text_633",
   "en": "The missing Mayor is the main topic of town gossip. Some blame his disappearance on his wife, who is widely distrusted. She's a strange woman who is rumored to dabble in the arcane arts. The Sorceress, some called her behind her back. When he disappeared, so did she."
  },
  {
-  "idx": 977,
+  "idx": 1231,
   "key": "Action.DisplayText.Text_628",
   "en": "The grounds look like a battlefield. The Beast's recent attack wreaked havoc on the Stable and the servants' quarters, leaving the place ruined and stained with blood.\n\n[[s:gain.dice.1]]"
  },
  {
-  "idx": 981,
+  "idx": 1235,
   "key": "Action.DisplayText.Text_634",
   "en": "\"Husband of a witch, son of a witch, nothing good could have come from this,\" some say about the missing Mayor. Others claim the Sorceress summoned the Beast to kill him as she hid in the Dark Woods."
  },
  {
-  "idx": 982,
+  "idx": 1236,
   "key": "Action.DisplayText.Text_629",
   "en": "Drawn by rumors of the monster, the Bishop himself arrives in town. He takes up residence in the Church, and it's said that he offers a reward to anyone who slays the wolves threatening the faithful. He believes them to be in league with the Beast."
  },
  {
-  "idx": 984,
+  "idx": 1238,
   "key": "Action.DisplayText.Text_640",
   "en": "Set up the Old Pathfinder's Trade Stack with:\n\n[[itm:Bow]]\n[[itm:Torch]]\n[[itm:Trap]] × 2\n[[itm:Rope]]\n[[itm:Net]]"
  },
  {
-  "idx": 986,
+  "idx": 1240,
   "key": "Action.DisplayText.Text_641",
   "en": "Set up the Smith's Trade Stack with:\n\n[[itm:Hatchet]] × 2\n[[itm:Lockpick]] × 2\n[[itm:Sword]] × 2\n[[itm:Trap]]\n[[itm:Crossbow]]"
  },
  {
-  "idx": 989,
+  "idx": 1243,
   "key": "Action.DisplayText.Text_642",
   "en": "Set up the Romani's Trade Stack with:\n\n[[itm:Horse]]\n[[itm:Medicine]] x2\n[[itm:Torch]]\n[[itm:Lantern]]"
  },
  {
-  "idx": 992,
+  "idx": 1246,
   "key": "Action.DisplayText.Text_643",
   "en": "The townsfolk inside are busy discussing current events. In the days of the Beast, there's much to talk about, but they fall silent as you join them, and they quickly make their excuses. Rumors of your interest in the monster are spreading.\nSomeone pushes a talisman into your hand. \"It protects you from evil,\" they say, almost apologetically.\n\n[[s:gain.talisman]]"
  },
  {
-  "idx": 993,
+  "idx": 1247,
   "key": "Action.DisplayText.Text_593",
   "en": "It's of no use when it comes to opening this door. You only waste time."
  },
  {
-  "idx": 994,
+  "idx": 1248,
   "key": "Action.DisplayText.Text_588",
   "en": "Perhaps foolishly, you shout out, demanding that whoever can hear you show themselves. Only wolves respond. The Woods feel even more hostile than before.\nYou gather all your determination.\n\n[[s:gain.dice.1]]\n[[s:gain.power.1]]"
  },
  {
-  "idx": 998,
+  "idx": 1252,
   "key": "Action.DisplayText.Text_639",
   "en": "The Beast slinks back into the shadows, leaving behind only the bloody remains of its latest victim."
  },
  {
-  "idx": 1000,
+  "idx": 1254,
   "key": "Action.DisplayText.Text_700",
   "en": "The Doctor is overjoyed. \"This will save lives! It's so hard to get any proper supplies in a town this insignificant… Sorry, no offense intended.\" He looks around, quickly assessing his patients. \"It's a good deed you've done today.\"\n\n[tech]Discard the [[itm:Herbs]].[/tech]"
  },
  {
-  "idx": 1001,
+  "idx": 1255,
   "key": "Action.DisplayText.Text_650",
   "en": "It is said there are powers older and stronger than mere devils.\n[[s:poi.devil.charm]]\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]"
  },
  {
-  "idx": 1003,
+  "idx": 1257,
   "key": "Action.DisplayText.Text_701",
   "en": "\"The Priest would gladly help you,\" she laughs, \"if you solve his problem with… me!\""
  },
  {
-  "idx": 1005,
+  "idx": 1259,
   "key": "Action.DisplayText.Text_646",
   "en": "This is not a ritual item. There is no point in leaving it here."
  },
  {
-  "idx": 1006,
+  "idx": 1260,
   "key": "Action.DisplayText.Text_651",
   "en": "What sort of madman plows the fields in winter? What sort of strange riddles leave his mouth? Where do the rats come from? The details of the… wrongness… of the scene come to you gradually. The smell of sulfur. The fact that neither the plow nor the Plowman himself seem to leave any tracks in the snow. \nAs the dreadful realization dawns upon you, the Plowman gives you a mischievous smile and winks."
  },
  {
-  "idx": 1009,
+  "idx": 1263,
   "key": "Action.DisplayText.Text_652",
   "en": "It is said no dark creature can bear the sight of a holy symbol.\n[[s:poi.devil.charm]]\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]"
  },
  {
-  "idx": 1010,
+  "idx": 1264,
   "key": "Action.DisplayText.Text_647",
   "en": "You gather some of the blood of the Beast's victim. It is said that it can hold magical properties.\n\n[[s:gain.innocentblood]]"
  },
  {
-  "idx": 1012,
+  "idx": 1266,
   "key": "Action.DisplayText.Text_648",
   "en": "Sometimes discretion is the better part of valor. You decide to avoid the monster for now.\n\n[[s:gain.dice.1]]"
  },
  {
-  "idx": 1013,
+  "idx": 1267,
   "key": "Action.DisplayText.Text_653",
   "en": "It is said that salt wards off evil.\n[[s:poi.devil.charm]]\n\n[[s:lose.last-scanned]]\n[[s:gain.corruptedpaw]]"
  },
  {
-  "idx": 1014,
+  "idx": 1268,
   "key": "Action.DisplayText.Text_703",
   "en": "…and the pesky animal falls dead. The Poor Farmer rejoices.\n\n[[s:gain.bloodytrophy]]"
  },
  {
-  "idx": 1016,
+  "idx": 1270,
   "key": "Action.DisplayText.Text_704",
   "en": "You wait, patiently, hidden near the chicken coop. You don't have to wait long; the fox appears again, in search of easy prey. You line up a shot…"
  },
  {
-  "idx": 1017,
+  "idx": 1271,
   "key": "Action.DisplayText.Text_649",
   "en": "A bloodcurdling howl rings in the air. It may be unwise to approach the Beast without a good reason."
  },
  {
-  "idx": 1018,
+  "idx": 1272,
   "key": "Action.DisplayText.Text_660",
   "en": "\"Do you really think so?\" The Priest is still torn, but your arguments seem to work. \"So be it, then. As soon as the Fortuneteller agrees to see me, I'll go pay her a visit.\""
  },
  {
-  "idx": 1019,
+  "idx": 1273,
   "key": "Action.DisplayText.Text_710",
   "en": "\"Blood still covers it. Maybe you'll be in need of blood.\""
  },
  {
-  "idx": 1020,
+  "idx": 1274,
   "key": "Action.DisplayText.Text_705",
   "en": "The Beast slinks back to the shadows. Where is it hiding?"
  },
  {
-  "idx": 1021,
+  "idx": 1275,
   "key": "finale.W.Ritual.1.workfast",
   "en": "You work fast, preparing the altar, the fires, the protective circle. Your experience serves you well as you restore the Standing Stones to their former glory. The sacrifice can commence."
  },
  {
-  "idx": 1022,
+  "idx": 1276,
   "key": "Action.DisplayText.Text_711",
   "en": "\"The Bishop promised to reward anyone who rids us of wolves, and this looks like convincing proof!\""
  },
  {
-  "idx": 1023,
+  "idx": 1277,
   "key": "Action.DisplayText.Text_706",
   "en": "The Bishop offers a reward for slain wolves, but what can one like him know of wolves? Quite possibly, he'd accept this as well."
  },
  {
-  "idx": 1024,
+  "idx": 1278,
   "key": "Action.DisplayText.Text_661",
   "en": "[[s:poi.fortuneteller.priest.followup]] \"Believe it or not, you were of much help to me.\""
  }

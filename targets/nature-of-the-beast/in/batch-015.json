@@ -1,191 +1,191 @@
 [
  {
-  "idx": 1026,
+  "idx": 1280,
   "key": "Action.DisplayText.Text_657",
   "en": "The Plowman laughs. \"There's fight in you! I like that, so I'll leave you be. But if you want to be rid of me, mind this: it's not yet my time! You cannot kill me in any way that matters!\"\n\n[[s:lose.dice.1]]"
  },
  {
-  "idx": 1027,
+  "idx": 1281,
   "key": "Action.DisplayText.Text_712",
   "en": "Amidst the blood and trampled snow, you recognize the tracks of the wolf pack. Judging by the tracks, the wolves are still nearby. You resolve to leave this place by a different path than the one they took.\n\n[[s:gain.intelligence.1]]"
  },
  {
-  "idx": 1028,
+  "idx": 1282,
   "key": "Action.DisplayText.Text_707",
   "en": "The Town Hall is hastily transformed into a field hospital. The victims are lucky a Doctor was passing through town!"
  },
  {
-  "idx": 1029,
+  "idx": 1283,
   "key": "Action.DisplayText.Text_713",
   "en": "Amidst the blood and trampled snow, you recognize the tracks of the wolf pack. This would be a dangerous place if the pack were still around.\n\n[[s:gain.intelligence.1]]"
  },
  {
-  "idx": 1030,
+  "idx": 1284,
   "key": "Action.DisplayText.Text_658",
   "en": "\"I would help you,\" he says, \"but not before my dilemma is resolved.\""
  },
  {
-  "idx": 1031,
+  "idx": 1285,
   "key": "Action.DisplayText.Text_708",
   "en": "\"The Bishop promised to reward anyone that rids us of wolves.\""
  },
  {
-  "idx": 1032,
+  "idx": 1286,
   "key": "Action.DisplayText.Text_663",
   "en": "No one will get inside until the matter of the Beast is resolved."
  },
  {
-  "idx": 1033,
+  "idx": 1287,
   "key": "Action.DisplayText.Text_714",
   "en": "The King is rightfully praised for his strength. You come close to besting him, but he proves victorious. The celebratory cheers make you feel better about your loss.\n\n[[s:gain.exp.1]]\n[[s:gain.dice.1]]"
  },
  {
-  "idx": 1034,
+  "idx": 1288,
   "key": "Action.DisplayText.Text_664",
   "en": "With many tracks crisscrossing the trampled snow, you waste time and find nothing.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 1035,
+  "idx": 1289,
   "key": "Action.DisplayText.Text_659",
   "en": "\"I see your point.\" The Priest is visibly uncomfortable. \"But I still don't think I could convince them of anything in the face of such tragedies… Oh, what should I do…\"\n\n[[s:lose.intelligence.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 1036,
+  "idx": 1290,
   "key": "Action.DisplayText.Text_709",
   "en": "\"Blood still covers it. Maybe you'll be in need of blood.\""
  },
  {
-  "idx": 1037,
+  "idx": 1291,
   "key": "Action.DisplayText.Text_670",
   "en": "Despite your best efforts, you are unable to elicit a response. The man is terrified beyond measure."
  },
  {
-  "idx": 1038,
+  "idx": 1292,
   "key": "Action.DisplayText.Text_715",
   "en": "You climb up to stand on the saddle, but keeping balance proves beyond your capabilities. Luckily, the snow below cushions your impact. The Girl laughs.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 1039,
+  "idx": 1293,
   "key": "Action.DisplayText.Text_665",
   "en": "It's a grisly sight you see after following the other mercenary's tracks to the nearby thicket. The Beast got him and didn't leave much… A small chest lies smashed in the bloody snow. Silver and gold gleam inside.\n\n[[s:gain.handmirror]]\n[[s:gain.coin.2]]"
  },
  {
-  "idx": 1040,
+  "idx": 1294,
   "key": "Action.DisplayText.Text_720",
   "en": "Carefully balancing, you stand up on the horse's back. The noose is right above you, and you reach up and grab it. With some difficulty, all the worse under the Girl's condescending gaze, you manage to pull yourself up and finally reach the nest."
  },
  {
-  "idx": 1041,
+  "idx": 1295,
   "key": "Action.DisplayText.Text_721",
   "en": "The Smith's assistant approaches, afraid. He carries what must be your weapon.\n\n[[s:gain.dice.1]]"
  },
  {
-  "idx": 1042,
+  "idx": 1296,
   "key": "Action.DisplayText.Text_716",
   "en": "If you stand on the saddle, you might be able to reach the noose…"
  },
  {
-  "idx": 1043,
+  "idx": 1297,
   "key": "Action.DisplayText.Text_671",
   "en": "The offer of a free meal is remarkably effective in bringing him back to his senses.\n\n[[s:poi.manor.story.1]]"
  },
  {
-  "idx": 1044,
+  "idx": 1298,
   "key": "Action.DisplayText.Text_666",
   "en": "The old animal is evasive and fearful. It won't let you close.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 1045,
+  "idx": 1299,
   "key": "Action.DisplayText.Text_667",
   "en": "With some skill and patience, you manage to approach the horse.\n[[s:poi.manor.horse]]\n\n[[s:gain.horse]]"
  },
  {
-  "idx": 1046,
+  "idx": 1300,
   "key": "Action.DisplayText.Text_717",
   "en": "If you stand on the saddle, you might be able to reach the noose…"
  },
  {
-  "idx": 1047,
+  "idx": 1301,
   "key": "Action.DisplayText.Text_672",
   "en": "In time, your kind words bring him back to his senses.\n\n[[s:poi.manor.story.1]]"
  },
  {
-  "idx": 1048,
+  "idx": 1302,
   "key": "Action.DisplayText.Text_722",
   "en": "The Bishop himself performs the blessing, and as he prays, you could swear the tip of your spear glows. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]"
  },
  {
-  "idx": 1049,
+  "idx": 1303,
   "key": "Action.DisplayText.Text_668",
   "en": "With a good rope and some precision, you manage to catch the horse. [[s:poi.manor.horse]]\n\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]"
  },
  {
-  "idx": 1051,
+  "idx": 1305,
   "key": "Action.DisplayText.Text_673",
   "en": "You treat his wounds to the best of your ability. Moved by your help, he returns to his senses.\n\n[[s:poi.manor.story.1]]"
  },
  {
-  "idx": 1052,
+  "idx": 1306,
   "key": "Action.DisplayText.Text_718",
   "en": "You climb up to stand on the saddle, but keeping balance proves beyond your capabilities. Luckily, the snow below cushions your impact. The Girl laughs.\n\n[[s:lose.power.1]]\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 1053,
+  "idx": 1307,
   "key": "Action.DisplayText.Text_719",
   "en": "Carefully balancing, you stand up on the horse's back. The noose is right above you, and you reach up and grab it. The horse runs off as soon as you pull yourself up, and the Girl laughs. \"See? Crows. Much more reliable.\" It takes some work, but finally, you reach the nest.\n\n[tech]Discard the [[itm:Horse]].[/tech]"
  },
  {
-  "idx": 1054,
+  "idx": 1308,
   "key": "Action.DisplayText.Text_669",
   "en": "Lured by herbs and grain, the horse approaches willingly.\n[[s:poi.manor.horse]]\n\n[[s:lose.last-scanned]]\n[[s:gain.horse]]"
  },
  {
-  "idx": 1055,
+  "idx": 1309,
   "key": "finale.W.recruit.2.fail",
   "en": "The Stones themselves whisper the words that should be said, but when he should repeat them, he stumbles, unnerved by the sorcery swirling around him. You place your hand on his shoulder, and he becomes calm, speaking the words of forgiveness at last. The townsfolk are visibly shaken by these strange things, but nod in agreement."
  },
  {
-  "idx": 1059,
+  "idx": 1313,
   "key": "Action.DisplayText.Text_680",
   "en": "The Beast has been seen in the woods again. Its bloodcurdling howl echoes in the wilderness."
  },
  {
-  "idx": 1060,
+  "idx": 1314,
   "key": "Action.DisplayText.Text_725",
   "en": "The Bishop himself performs the blessing. As you touch the holy item with the tip of your spear, it seems to gleam brighter. [[s:finale.N.Silver.1.silver]] [[s:finale.N.Silver.1.march]]"
  },
  {
-  "idx": 1062,
+  "idx": 1316,
   "key": "Action.DisplayText.Text_731",
   "en": "\"Might not be enough to stop a monster, but against wolves it will serve you well.\""
  },
  {
-  "idx": 1064,
+  "idx": 1318,
   "key": "Action.DisplayText.Text_726",
   "en": "You strike the ancient tree, but all you achieve is embedding the hatchet deep in the wood… You could possibly use it as a foothold to help climb up…"
  },
  {
-  "idx": 1065,
+  "idx": 1319,
   "key": "Action.DisplayText.Text_681",
   "en": "The Smith's assistant left a gift for you. As you unwrap it from its cloth cover, its silver tip shines bright in the candlelight. Truly, a monster slayer's weapon.\n\n[[s:gain.silverspear]]"
  },
  {
-  "idx": 1066,
+  "idx": 1320,
   "key": "Action.DisplayText.Text_732",
   "en": "The dog needs no encouragement: it rushes towards its quarry and quickly disposes of it, leaving nothing but bloody scraps. Then, ignoring your calls, it runs off into darkness, eager to hunt again.  But the fox is gone, and the Poor Farmer rejoices.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]"
  },
  {
-  "idx": 1067,
+  "idx": 1321,
   "key": "Action.DisplayText.Text_682",
   "en": "Strange words, strange sigils. You understand nothing, and still, you feel fear. You leave the house in a hurry.\n\n[[s:lose.intelligence.1]]\n[[s:lose.dice.1]]"
  },
  {
-  "idx": 1068,
+  "idx": 1322,
   "key": "Action.DisplayText.Text_677",
   "en": "\"Clever!\" laughs the Plowman. \"Very clever! There might be an interesting future before you! But that is not what I meant!\"\n\n[[s:gain.exp.1]]"
  },
  {
-  "idx": 1069,
+  "idx": 1323,
   "key": "Action.DisplayText.Text_727",
   "en": "Climbing using a hatchet, innovative as it may be, turns out to be harder than expected. The Girl laughs at your misguided idea."
  }
