@@ -78,5 +78,8 @@ Change a term by searching the **English**, never the Turkish (a Turkish search 
 - Headings and buttons use a small-caps font that drops the dot of `i`; `apply` fixes the keys in `SMALLCAPS`. If the user shows another heading without dots, add its key.
 - Text baked into the app's layout can't be translated.
 
+## Card list page
+`index.html` (GitHub Pages, https://koraytugay.github.io/destinies-the-board-game) lists the physical cards each scenario needs; one entry per scenario in `SCENARIOS`. To add one, read from its game file: tiles = field 3 of each top-level field 300; found items = every `[[s:gain.<item>]]` in the English; trade stacks = the "Set up the … Trade Stack" texts; starting items = `Player.SetupText_N` (not the alternative ones). Printed item numbers are field 6 of each entry in the game's item table (the small file in `cas/cache/data` with `joa_i01`…), never the number in `DB.Item.InGameName_N`.
+
 ## Keep the repo lean
 Translations, what rebuilds them, and what guides future work. No history in files; git has it. A lesson belongs here only as a rule or a step.
