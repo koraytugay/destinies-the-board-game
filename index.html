@@ -53,7 +53,7 @@ const SCENARIOS = [
   {
     id: 'nature-of-the-beast', name: 'Nature of the Beast',
     tiles: [2,4,10,11,16,23,24,25,34,42,52,54],
-    stacks: {'Old Pathfinder': [4,15,16,16,17,72], 'Smith': [5,5,10,10,14,14,16,27], 'Romani': [1,12,12,15,34]},
+    stacks: [[4,15,16,16,17,72], [5,5,10,10,14,14,16,27], [1,12,12,15,34]],
     start: {'Noble': [14], 'Witch': [6], 'Hunter': [4]},
     found: [1,2,4,6,7,9,11,14,17,25,26,29,30,32,33,35,36,37,38,39,40,41,42,43,44,57,59,61,66,68],
   },
@@ -86,7 +86,7 @@ const panel = (title, note, body) => el('section', {className: 'panel'}, el('h3'
 
 function render() {
   const s = current(), out = $('out');
-  const items = [...new Set([...Object.values(s.stacks).flat(), ...Object.values(s.start).flat(), ...s.found])];
+  const items = [...new Set([...s.stacks.flat(), ...Object.values(s.start).flat(), ...s.found])];
   document.title = 'Destinies: cards for ' + s.name;
   $('title').textContent = s.name;
   $('names').setAttribute('aria-pressed', names);
@@ -100,9 +100,9 @@ function render() {
     panel('Location tiles', `(${s.tiles.length})`, cards(s, 'tiles', s.tiles)),
     panel('Item cards', `(${items.length} numbers)`, cards(s, 'items', items, true)),
     el('h2', {}, '2. Sort the items into piles'),
-    el('p', {}, 'The app tells you when to use each trade stack.'),
+    el('p', {}, 'When the app asks for a trade stack, it lists the cards: take the stack that matches.'),
     el('div', {className: 'row'}, ...Object.entries(s.start).map(([n, l]) => panel(n, 'starting item', cards(s, 'start-' + n, l, true)))),
-    ...Object.entries(s.stacks).map(([n, l]) => panel(n, `trade stack (${l.length} cards)`, cards(s, 'stack-' + n, l, true))),
+    ...s.stacks.map((l, i) => panel(`Stack ${i + 1}`, `(${l.length} cards)`, cards(s, 'stack-' + (i + 1), l, true))),
     panel('Found during play', 'all copies left over, sorted by number', cards(s, 'found', s.found, true)),
   );
 }
