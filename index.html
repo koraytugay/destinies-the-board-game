@@ -5,111 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Destinies: cards per scenario</title>
 <style>
-:root { color-scheme: light dark; --bg: #f4f1ea; --panel: #fffdf8; --ink: #26221b; --dim: #6b6354; --line: #d8d0c0; --mark: #7a2e1d; --on: #fff; }
-@media (prefers-color-scheme: dark) { :root { --bg: #171512; --panel: #211e19; --ink: #ece5d8; --dim: #a59b89; --line: #3b362d; --mark: #d98a66; --on: #171512; } }
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.5 system-ui, sans-serif; }
-main { max-width: 820px; margin: 0 auto; padding: 24px 16px 64px; }
+:root { color-scheme: light dark; --bg: #f4f1ea; --panel: #fffdf8; --ink: #26221b; --line: #d8d0c0; }
+@media (prefers-color-scheme: dark) { :root { --bg: #171512; --panel: #211e19; --ink: #ece5d8; --line: #3b362d; } }
+body { margin: 0 auto; max-width: 760px; padding: 24px 16px 48px; background: var(--bg); color: var(--ink); font: 17px/1.5 system-ui, sans-serif; }
 h1, h2 { font-family: Georgia, serif; line-height: 1.2; }
-h1 { margin: 0 0 4px; font-size: 2rem; }
-h2 { margin: 36px 0 4px; font-size: 1.35rem; }
-h3 { margin: 0 0 10px; font-size: 1rem; }
-h3 span, p { color: var(--dim); font-weight: normal; }
-p { margin: 0 0 14px; }
-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
-nav[hidden] { display: none; }
-.row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-.row h3 span { display: block; }
-button { font: inherit; color: inherit; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
-button:focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
-nav button, .tools button { padding: 8px 14px; min-height: 44px; }
-nav button[aria-pressed=true], .tools button[aria-pressed=true] { background: var(--mark); border-color: var(--mark); color: var(--on); }
-.tools { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-bottom: 12px; }
-.cards { display: flex; flex-wrap: wrap; gap: 8px; }
-.card { min-width: 50px; min-height: 48px; padding: 4px 8px; background: var(--bg); font-size: 1.25rem; font-weight: 600; font-variant-numeric: tabular-nums; }
-.card small { display: block; font-size: .75rem; font-weight: normal; color: var(--dim); }
-.card i { font-style: normal; font-size: .9rem; color: var(--mark); }
-.card[aria-pressed=true] { opacity: .4; text-decoration: line-through; }
+h1 { margin: 0; font-size: 1.9rem; }
+h2 { margin: 28px 0 12px; font-size: 1.5rem; }
+h3 { margin: 20px 0 8px; font-size: 1rem; }
+ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+li { min-width: 32px; padding: 6px 8px; text-align: center; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; font-size: 1.2rem; font-weight: 600; font-variant-numeric: tabular-nums; }
 </style>
 </head>
 <body>
-<main>
-<nav id="nav" aria-label="Scenario"></nav>
-<h1 id="title"></h1>
-<p>Tap a card to tick it off. Your ticks are saved on this device.</p>
-<div class="tools">
-  <button id="names" aria-pressed="false">Show item names</button>
-  <button id="reset">Clear ticks</button>
-</div>
-<div id="out"></div>
-</main>
-<script>
-// Printed item card numbers, from the game's own item table.
-const ITEMS = {1:'Horse',2:'Bloody Trophy',4:'Bow',5:'Hatchet',6:'Talisman',7:'Food',9:'Holy Water',10:'Lockpick',11:'Herbs',12:'Medicine',14:'Sword',15:'Torch',16:'Trap',17:'Rope',25:'Silver Dagger',26:'Dog',27:'Crossbow',29:'Wolf Den Trophy',30:'Crucifix',32:'Ornamented Key',33:'Chalice',34:'Lantern',35:'Innocent Blood',36:'Corrupted Paw',37:'Obsidian Knife',38:'Occult Folio',39:'Horned Mask',40:'Hand Mirror',41:'Silver Spear',42:'Censer',43:'Stallion',44:'Signet Ring',57:'Tarot Card: Popess',59:'Tarot Card: Death',61:'Tarot Card: Judgement',66:'Crow',68:'Salt',72:'Net'};
+<h1>Destinies: cards per scenario</h1>
 
-// One entry per scenario. A number listed twice means two copies.
-const SCENARIOS = [
-  {
-    id: 'nature-of-the-beast', name: 'Nature of the Beast',
-    tiles: [2,4,10,11,16,23,24,25,34,42,52,54],
-    stacks: [[4,15,16,16,17,72], [5,5,10,10,14,14,16,27], [1,12,12,15,34]],
-    start: {'Noble': [14], 'Witch': [6], 'Hunter': [4]},
-    found: [1,2,4,6,7,9,11,14,17,25,26,29,30,32,33,35,36,37,38,39,40,41,42,43,44,57,59,61,66,68],
-  },
-];
-
-const $ = id => document.getElementById(id);
-const store = {get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
-               set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }};
-let names = store.get('destinies-names', false);
-const current = () => SCENARIOS.find(s => s.id === location.hash.slice(1)) || SCENARIOS[0];
-const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
-
-function cards(s, group, list, isItem) {
-  const key = 'destinies-ticks-' + s.id, box = el('div', {className: 'cards'});
-  for (const n of [...new Set(list)].sort((a, b) => a - b)) {
-    const id = group + ':' + n, copies = list.filter(x => x === n).length;
-    const b = el('button', {className: 'card'}, String(n).padStart(2, '0'));
-    if (copies > 1) b.append(' ', el('i', {}, '×' + copies));
-    if (isItem && names) b.append(el('small', {}, ITEMS[n]));
-    b.setAttribute('aria-pressed', store.get(key, []).includes(id));
-    b.onclick = () => {
-      const t = new Set(store.get(key, [])); t.has(id) ? t.delete(id) : t.add(id);
-      store.set(key, [...t]); b.setAttribute('aria-pressed', t.has(id));
-    };
-    box.append(b);
-  }
-  return box;
-}
-const panel = (title, note, body) => el('section', {className: 'panel'}, el('h3', {}, title + ' ', el('span', {}, note)), body);
-
-function render() {
-  const s = current(), out = $('out');
-  const items = [...new Set([...s.stacks.flat(), ...Object.values(s.start).flat(), ...s.found])];
-  document.title = 'Destinies: cards for ' + s.name;
-  $('title').textContent = s.name;
-  $('names').setAttribute('aria-pressed', names);
-  $('nav').hidden = SCENARIOS.length < 2;
-  $('nav').replaceChildren(...SCENARIOS.map(x => {
-    const b = el('button', {onclick() { location.hash = x.id; }}, x.name); b.setAttribute('aria-pressed', x === s); return b;
-  }));
-  out.replaceChildren(
-    el('h2', {}, '1. Take out of the box'),
-    el('p', {}, 'Take every copy you have of each item. All other tiles and items can stay in the box.'),
-    panel('Location tiles', `(${s.tiles.length})`, cards(s, 'tiles', s.tiles)),
-    panel('Item cards', `(${items.length} numbers)`, cards(s, 'items', items, true)),
-    el('h2', {}, '2. Sort the items into piles'),
-    el('p', {}, 'When the app asks for a trade stack, it lists the cards: take the stack that matches.'),
-    el('div', {className: 'row'}, ...Object.entries(s.start).map(([n, l]) => panel(n, 'starting item', cards(s, 'start-' + n, l, true)))),
-    ...s.stacks.map((l, i) => panel(`Stack ${i + 1}`, `(${l.length} cards)`, cards(s, 'stack-' + (i + 1), l, true))),
-    panel('Found during play', 'all copies left over, sorted by number', cards(s, 'found', s.found, true)),
-  );
-}
-$('names').onclick = () => { names = !names; store.set('destinies-names', names); render(); };
-$('reset').onclick = () => { store.set('destinies-ticks-' + current().id, []); render(); };
-addEventListener('hashchange', render);
-render();
-</script>
+<h2>Nature of the Beast</h2>
+<h3>Location tiles</h3>
+<ul><li>02<li>04<li>10<li>11<li>16<li>23<li>24<li>25<li>34<li>42<li>52<li>54</ul>
+<h3>Items</h3>
+<ul><li>01<li>02<li>04<li>05<li>06<li>07<li>09<li>10<li>11<li>12<li>14<li>15<li>16<li>17<li>25<li>26<li>27<li>29<li>30<li>32<li>33<li>34<li>35<li>36<li>37<li>38<li>39<li>40<li>41<li>42<li>43<li>44<li>57<li>59<li>61<li>66<li>68<li>72</ul>
+<h3>Stack 1</h3>
+<ul><li>04<li>15<li>16 ×2<li>17<li>72</ul>
+<h3>Stack 2</h3>
+<ul><li>05 ×2<li>10 ×2<li>14 ×2<li>16<li>27</ul>
+<h3>Stack 3</h3>
+<ul><li>01<li>12 ×2<li>15<li>34</ul>
 </body>
 </html>
