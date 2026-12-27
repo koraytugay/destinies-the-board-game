@@ -50,6 +50,15 @@ After setup, write the steps below as a checklist into `targets/<target>/PROGRES
 
 **"Review <scenario>"** (finished scenarios, whenever the user has usage to spare): loop rounds with fresh reviewers, as many as the user says (one if they don't). **Change no text:** the user decides every line. Judge strictly (`review/PROMPTS.md` → What counts as a mistake), record rejections, and put every finding that passes on the review page (`ask`), its note naming what a player would get wrong. Then delete the review files, commit, push. Name the kind in the commit message, so the next round picks a different one (`git log`). Report only the counts.
 
+## Read-aloud style ("Fix the style of <scenario>")
+The user and their wife read the texts aloud. The style was settled with the user, line by line, on Such is Her Conquest (the model: `targets/such-is-her-conquest/out/`); the rules are TRANSLATOR.md 21a–21e and the paragraph exception in part D. Scenarios translated before the rules get one pass each, when the user names one.
+**Still to do:** Nature of the Beast, Feast of Famine, The Brides of Blood and Iron, All Shall Burn. Their long sentences are already split, but often with the verb too early and something hanging after it. Quotes are still broken up as in English.
+
+1. Read every text of the scenario beside its English and change only what breaks 21a–21e: leftovers after the verb, broken quotes, speaker after the quote, tongue twisters, a *she* that is a clue, payment questions, very long openings and endings. Leave good lines alone, and don't change a wording the user chose (`review/<target>-locks.json`, GLOSSARY.md, `git log`) without asking.
+2. `lint`, then one fresh agent with prompt 5 on the changed texts. Take its valid findings, delete its file, commit, push.
+3. **Before `apply`:** show the user the lines you are least sure about, about eight, one at a time: English, A before, B now, your pick and its weak point. No `Finale.*` or ending lines.
+4. If an ending line changed, update "Oyundaki metin" on the scenario's page. `apply` (game closed), take the scenario off the list above, commit, push. When the list is empty, delete this section.
+
 ## Review page
 The user settles doubtful findings, and all findings on finished scenarios, there without Claude (`review.command` in the root, saved to `review/<target>-pending.json`).
 - **Add:** `python3 -I tool.py ask <target> review/<files> "idx=why it is in doubt" …`, before the review files are deleted. Skip these idx in `fix` (`--skip`). The note is one plain sentence the user can decide from, without plot beyond the line.
