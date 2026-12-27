@@ -16,6 +16,9 @@ article ul { padding-left: 1.2em; }
 article + section, section + article { margin-top: 16px; }
 details { margin-top: 12px; padding: 0 16px; border: 1px solid var(--line); border-radius: 8px; }
 summary { padding: 14px 0; font-weight: 600; cursor: pointer; }
+.metin { margin: 0 0 16px; }
+.metin summary { padding: 10px 0; font-size: 0.95rem; }
+.metin h4 { margin: 12px 0 4px; }
 section ul { display: grid; grid-template-columns: repeat(15, 1fr); gap: 7px; margin: 0; padding: 0; list-style: none; }
 section li { padding: 3px 0; text-align: center; border: 1px solid var(--line); border-radius: 6px; font-size: 1.15rem; font-weight: 600; font-variant-numeric: tabular-nums; }
 .tiles li { background: var(--red); border-color: var(--red); color: var(--on); }
