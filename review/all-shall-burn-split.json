@@ -1,0 +1,362 @@
+[
+ {
+  "idx": 892,
+  "label": "polish",
+  "category": "order",
+  "en": "[[s:poi.trader.kill]] As it dies, its human face drops, only an accursed mask to lead innocents astray.\n\n[[s:gain.hornedmask]]",
+  "old": "[[s:poi.trader.kill]] Yaratık can verirken insan yüzü düşüyor; masumları yoldan çıkarmaya yarayan lanetli bir maskeden başka bir şey değilmiş.\n\n[[s:gain.hornedmask]]",
+  "new": "[[s:poi.trader.kill]] Yaratık can verirken insan yüzü düşüyor. Lanetli bir maskeden başka bir şey değilmiş; masumları yoldan çıkarmaya yarıyormuş.\n\n[[s:gain.hornedmask]]",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 896,
+  "label": "polish",
+  "category": "order",
+  "en": "[[s:poi.trader.overcome.win]]\n[[s:poi.trader.kill]]As it dies, its human face drops, only an accursed mask to lead innocents astray.\n\n[[s:gain.hornedmask]]",
+  "old": "[[s:poi.trader.overcome.win]]\n[[s:poi.trader.kill]] Yaratık can verirken insan yüzü düşüyor; masumları yoldan çıkarmaya yarayan lanetli bir maskeden başka bir şey değilmiş.\n\n[[s:gain.hornedmask]]",
+  "new": "[[s:poi.trader.overcome.win]]\n[[s:poi.trader.kill]] Yaratık can verirken insan yüzü düşüyor. Lanetli bir maskeden başka bir şey değilmiş; masumları yoldan çıkarmaya yarıyormuş.\n\n[[s:gain.hornedmask]]",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1237,
+  "label": "polish",
+  "category": "order",
+  "en": "It opens its eyes right before you deliver the blow. [[s:poi.trader.kill]] As it dies, its human face drops, only an accursed mask to lead innocents astray.\n\n[[s:gain.hornedmask]]",
+  "old": "Yaratık, sen darbeyi indirmeden hemen önce gözlerini açıyor. [[s:poi.trader.kill]] Yaratık can verirken insan yüzü düşüyor; masumları yoldan çıkarmaya yarayan lanetli bir maskeden başka bir şey değilmiş.\n\n[[s:gain.hornedmask]]",
+  "new": "Yaratık, sen darbeyi indirmeden hemen önce gözlerini açıyor. [[s:poi.trader.kill]] Yaratık can verirken insan yüzü düşüyor. Lanetli bir maskeden başka bir şey değilmiş; masumları yoldan çıkarmaya yarıyormuş.\n\n[[s:gain.hornedmask]]",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 903,
+  "label": "polish",
+  "category": "order",
+  "en": "Many lost souls wander this wasteland. Voices. Heralds. Hearts. Their names are many, now, but they're all ghosts of the Destined. As you look upon this spirit, images flood your mind by a power you don't understand, leaving you with insight and understanding of the poor soul's nature.",
+  "old": "Bu çorak toprakta pek çok kayıp ruh dolaşıyor. Sesler. Haberciler. Yürekler. Artık pek çok adları var, ama hepsi Kaderi Yazılanlar'ın hayaletleri. Bu ruha bakarken, anlamadığın bir güç zihnine görüntüler yağdırıyor; bu görüntüler, zavallı ruhun doğasını sezip anlamanı sağlıyor.",
+  "new": "Bu çorak toprakta pek çok kayıp ruh dolaşıyor. Sesler. Haberciler. Yürekler. Artık pek çok adları var, ama hepsi Kaderi Yazılanlar'ın hayaletleri. Bu ruha bakarken anlamadığın bir güç zihnine görüntüler yağdırıyor. Bu görüntüler sayesinde zavallı ruhun doğasını sezip anlıyorsun.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1000,
+  "label": "polish",
+  "category": "order",
+  "en": "[info]he comes[/info]\nWith a shriek of tormented realities, he descends upon the burning earth. As it was foretold, he stands ready to pass judgement. \n[info]he comes[/info]\nAnd as he spreads his wings over the land of wrath and ruin, no words are spoken, apart from the voices screaming in the mortal minds.\n[tech]HE COMES[/tech]",
+  "old": "[info]geliyor[/info]\nİşkence gören gerçekliklerin çığlığı eşliğinde O, yanan yeryüzüne iniyor. Kehanet edildiği gibi, yargısını vermeye hazır duruyor.\n[info]geliyor[/info]\nVe kanatlarını gazap ve yıkım diyarının üzerine gererken, ölümlülerin zihinlerinde çığlık atan seslerden başka tek söz söylenmiyor.\n[tech]GELİYOR[/tech]",
+  "new": "[info]geliyor[/info]\nİşkence gören gerçekliklerin çığlığı eşliğinde O, yanan yeryüzüne iniyor. Kehanet edildiği gibi, yargısını vermeye hazır duruyor.\n[info]geliyor[/info]\nVe kanatlarını gazap ve yıkım diyarının üzerine geriyor. Tek söz söylenmiyor. Yalnızca ölümlülerin zihinlerinde sesler çığlık atıyor.\n[tech]GELİYOR[/tech]",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1028,
+  "label": "polish",
+  "category": "order",
+  "en": "Soulfire washes over the blade and over your body, taking more than you gave before. Finally, as you hold the promised blade like no other, you have lost much of yourself.\n\n[[s:gain.divinesword]]",
+  "old": "Ruh ateşi kılıcın üzerinden ve senin bedeninin üzerinden dalga dalga geçiyor; daha önce verdiğinden fazlasını alıyor. Sonunda, vaat edilen eşi benzeri olmayan kılıç elindeyken, kendinden çok şey kaybetmiş durumdasın.\n\n[[s:gain.divinesword]]",
+  "new": "Ruh ateşi kılıcın üzerinden ve senin bedeninin üzerinden dalga dalga geçiyor. Daha önce verdiğinden fazlasını alıyor. Sonunda vaat edilen kılıç elinde, eşi benzeri yok. Ama kendinden çok şey kaybetmiş durumdasın.\n\n[[s:gain.divinesword]]",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1335,
+  "label": "polish",
+  "category": "order",
+  "en": "And as her identity is revealed, you feel others being called. New places materialize as her sisters, once chosen for greatness, now merely monsters to be slain, arrive. The Brides of Blood and Iron have returned.",
+  "old": "Ve onun kimliği açığa çıkarken, başkalarının da çağrıldığını hissediyorsun. Bir zamanlar büyük işler için seçilmiş, şimdiyse yalnızca öldürülmesi gereken canavarlar olan kız kardeşleri gelirken yeni yerler beliriyor. Kan ve Demirin Gelinleri geri döndü.",
+  "new": "Ve onun kimliği açığa çıkarken, başkalarının da çağrıldığını hissediyorsun. Kız kardeşleri geliyor, yeni yerler beliriyor. Bir zamanlar büyük işler için seçilmişlerdi. Şimdiyse yalnızca öldürülmesi gereken canavarlar. Kan ve Demirin Gelinleri geri döndü.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1358,
+  "label": "polish",
+  "category": "order",
+  "en": "They listen. They obey. What strange magic has been given to you in this moment, you wonder as the channeled power blackens and burns your talisman. [[s:poi.rats.charm.win]]\n\n[[s:lose.last-scanned]]",
+  "old": "Dinliyorlar. İtaat ediyorlar. Aktardığın güç, tılsımını karartıp yakarken, bu anda sana bahşedilen bu tuhaf büyü de ne, diye merak ediyorsun. [[s:poi.rats.charm.win]]\n\n[[s:lose.last-scanned]]",
+  "new": "Dinliyorlar. İtaat ediyorlar. Aktardığın güç tılsımını karartıp yakıyor. Merak ediyorsun: Bu anda sana bahşedilen bu tuhaf büyü de ne? [[s:poi.rats.charm.win]]\n\n[[s:lose.last-scanned]]",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 515,
+  "label": "polish",
+  "category": "order",
+  "en": "Fallen trees litter the ground, devastated by the same gale that has thrown the shipwreck this far aground.",
+  "old": "Devrilmiş ağaçlar her yanı kaplıyor; gemi enkazını karanın bu kadar içlerine savuran fırtına onları da yerle bir etmiş.",
+  "new": "Devrilmiş ağaçlar her yanı kaplıyor. Onları da aynı fırtına yerle bir etmiş; gemi enkazını karanın bu kadar içlerine savuran fırtına.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 855,
+  "label": "polish",
+  "category": "order",
+  "en": "And as was foretold, the skies rained fire. The symphony of plagues, cruelty and malice is rising to a dreadful crescendo as the days of Judgement have finally come.\nUnder the cover of storm clouds and ash, day and night are no more, only the red glow of all consuming flames. The souls of those whose fates were once written on Destiny's cards wander the land, and vile monsters hunt down the innocents.\nBut amid the doom and despair, another prophecy rings. A sinner touched by a saint, carrying a relic most sacred, might yet find atonement… And as the damned one strives for salvation, the world may yet be redeemed.",
+  "old": "Ve kehanet edildiği gibi, gökten ateş yağdı. Yargı Günleri sonunda geldi; salgınların, zulmün ve kötülüğün senfonisi korkunç bir doruğa doğru yükseliyor.\nFırtına bulutlarının ve külün örtüsü altında artık ne gündüz var ne gece; yalnızca her şeyi yiyip bitiren alevlerin kızıl parıltısı. Bir zamanlar yazgıları kader kartlarına yazılmış olanların ruhları diyarda dolaşıyor, iğrenç canavarlar masumların peşine düşüyor.\nAma kıyametin ve umutsuzluğun ortasında bir kehanet daha yankılanıyor. Bir azizin dokunduğu ve son derece kutsal bir emanet taşıyan bir günahkâr belki hâlâ kefaretini ödeyebilir… Ve lanetli günahkâr kurtuluş için çabalarken, dünya da belki hâlâ kurtarılabilir.",
+  "new": "Ve kehanet edildiği gibi, gökten ateş yağdı. Yargı Günleri sonunda geldi; salgınların, zulmün ve kötülüğün senfonisi korkunç bir doruğa doğru yükseliyor.\nFırtına bulutlarının ve külün örtüsü altında artık ne gündüz var ne gece; yalnızca her şeyi yiyip bitiren alevlerin kızıl parıltısı. Bir zamanlar yazgıları kader kartlarına yazılmış olanların ruhları diyarda dolaşıyor. İğrenç canavarlar masumların peşine düşüyor.\nAma kıyametin ve umutsuzluğun ortasında bir kehanet daha yankılanıyor. Bir azizin dokunduğu ve son derece kutsal bir emanet taşıyan bir günahkâr belki hâlâ kefaretini ödeyebilir… Ve lanetli günahkâr kurtuluş için çabalarken, dünya da belki hâlâ kurtarılabilir.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1523,
+  "label": "polish",
+  "category": "order",
+  "en": "And through this transformation, hope was reborn. Somehow, the acts of one mortal proved that even the damned are not beyond redemption and stirred something in the blackness that was Abaddon's heart. Through this final trial, he has given the world another chance, and thus the sacrifices of the Destined were not in vain. As ages passed, those days of flame and darkness faded from memory, giving way to other stories. Other destinies. But maybe, just maybe, something was learned.",
+  "old": "Ve bu dönüşüm sayesinde umut yeniden doğdu. Bir ölümlünün yaptıkları, her nasılsa lanetlilerin bile kurtuluşa erebileceğini kanıtladı ve Abaddon'un yüreği olan o karanlıkta bir şeyleri kıpırdattı. Bu son sınavla O, dünyaya bir şans daha verdi; böylece Kaderi Yazılanlar'ın fedakârlıkları boşa gitmemiş oldu. Çağlar geçtikçe o ateş ve karanlık günleri hafızalardan silindi, yerini başka hikâyelere bıraktı. Başka kaderlere. Ama belki, yalnızca belki, bir şeyler öğrenilmişti.",
+  "new": "Ve bu dönüşüm sayesinde umut yeniden doğdu. Bir ölümlünün yaptıkları, her nasılsa lanetlilerin bile kurtuluşa erebileceğini kanıtladı. Abaddon'un yüreği olan o karanlıkta bir şeyleri kıpırdattı. Bu son sınavla O, dünyaya bir şans daha verdi. Böylece Kaderi Yazılanlar'ın fedakârlıkları boşa gitmemiş oldu. Çağlar geçtikçe o ateş ve karanlık günleri hafızalardan silindi. Yerini başka hikâyelere bıraktı. Başka kaderlere. Ama belki, yalnızca belki, bir şeyler öğrenilmişti.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 529,
+  "label": "polish",
+  "category": "order",
+  "en": "At first, the rats only half-notice you, too busy devouring the supplies and the remains of the inn's owners. But they soon claw and bite with unmatched ferocity. You are bleeding from many wounds after your bloody work is done. There's not much left to be saved now, and you feel your strength leaving you.",
+  "old": "Fareler ilk başta seni ancak yarım yamalak fark ediyor; erzakı ve hanın sahiplerinden geriye kalanları yiyip bitirmekle meşguller. Ama çok geçmeden eşsiz bir vahşetle tırmalayıp ısırmaya başlıyorlar. Kanlı işin bittiğinde pek çok yarandan kan akıyor. Artık kurtarılacak pek bir şey kalmamış ve gücünün seni terk ettiğini hissediyorsun.",
+  "new": "Fareler ilk başta seni ancak yarım yamalak fark ediyor. Erzakı ve hanın sahiplerinden geriye kalanları yiyip bitirmekle meşguller. Ama çok geçmeden eşsiz bir vahşetle tırmalayıp ısırmaya başlıyorlar. Kanlı işin bittiğinde pek çok yarandan kan akıyor. Artık kurtarılacak pek bir şey kalmamış. Gücünün seni terk ettiğini hissediyorsun.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 807,
+  "label": "polish",
+  "category": "order",
+  "en": "The vermin may go unpunished, but lives are still at stake. You ignore the rats crawling all over you as you return over and over, carrying the heavy sacks of grain until you are too weak to go on. People cheer, but you feel your strength leaving you as you bleed from many bite wounds. Still, you are at peace.",
+  "old": "Haşarat cezasız kalabilir, ama hâlâ tehlikede olan canlar var. Üstünde dolaşan farelere aldırmadan, devam edemeyecek kadar güçsüz düşene dek ağır tahıl çuvallarını taşıyıp tekrar tekrar geri dönüyorsun. İnsanlar tezahürat yapıyor, ama sayısız ısırık yarasından kan akarken gücünün seni terk ettiğini hissediyorsun. Yine de huzur içindesin.",
+  "new": "Haşarat cezasız kalabilir, ama hâlâ tehlikede olan canlar var. Üstünde dolaşan farelere aldırmıyorsun. Ağır tahıl çuvallarını taşıyıp tekrar tekrar geri dönüyorsun, devam edemeyecek kadar güçsüz düşene dek. İnsanlar tezahürat yapıyor. Ama sayısız ısırık yarandan kan akıyor. Gücünün seni terk ettiğini hissediyorsun. Yine de huzur içindesin.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1653,
+  "label": "polish",
+  "category": "order",
+  "en": "You are… yourself? You stand atop the wall of the City of Lilies. A poor man, ragged and beaten, kneels before you, and the memories of your old life cut you like knives. Truly, you deserve your name, Cruel One. Can you ever be forgiven?",
+  "old": "Sen… kendin misin? Zambaklar Şehri'nin surlarının tepesinde duruyorsun. Üstü başı yırtık pırtık, dövülmüş yoksul bir adam önünde diz çökmüş ve eski hayatının anıları seni bıçak gibi kesiyor. Gerçekten de adını hak ediyorsun, Zalim. Hiç affedilebilecek misin?",
+  "new": "Sen… kendin misin? Zambaklar Şehri'nin surlarının tepesinde duruyorsun. Üstü başı yırtık pırtık, dövülmüş yoksul bir adam önünde diz çökmüş. Eski hayatının anıları seni bıçak gibi kesiyor. Gerçekten de adını hak ediyorsun, Zalim. Hiç affedilebilecek misin?",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1662,
+  "label": "polish",
+  "category": "order",
+  "en": "It wants to test you? You will show it a test! It lies before you, broken and squealing, as you stand over it, triumphant, relishing its pain… No. No, what has gotten into you? Panic floods you, as you realize you're slipping back into your old ways. You look at it again, not as an enemy, but as what it really is. A suffering creature, deserving only pity. It reaches toward you.",
+  "old": "Seni sınamak mı istiyor? Sen de ona sınav neymiş gösterirsin! Yaratık karşında hırpalanmış hâlde yatıyor, ciyaklıyor; sen ise zafer kazanmış hâlde tepesinde dikiliyor, onun acısından zevk alıyorsun… Hayır. Hayır, sana ne oluyor? Eski alışkanlıklarına geri döndüğünü fark ettikçe içini panik kaplıyor. Ona yeniden bakıyorsun; bu kez bir düşman olarak değil, gerçekte ne ise öyle. Yalnızca merhameti hak eden, acı çeken bir yaratık. Sana doğru uzanıyor.",
+  "new": "Seni sınamak mı istiyor? Sen de ona sınav neymiş gösterirsin! Yaratık karşında hırpalanmış hâlde yatıyor, ciyaklıyor. Sen ise zafer kazanmış hâlde tepesinde dikiliyor, onun acısından zevk alıyorsun… Hayır. Hayır, sana ne oluyor? Eski alışkanlıklarına geri döndüğünü fark ettikçe içini panik kaplıyor. Ona yeniden bakıyorsun; bu kez bir düşman olarak değil, gerçekte ne ise öyle. Yalnızca merhameti hak eden, acı çeken bir yaratık. Sana doğru uzanıyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 769,
+  "label": "polish",
+  "category": "order",
+  "en": "She struggles to reconcile her old joys and later trials, but as you speak of your own path, she slowly accepts hers.",
+  "old": "Eski mutluluklarıyla sonradan gelen sınavları bağdaştırmakta zorlanıyor, ama sen kendi yolundan söz ettikçe o da yavaş yavaş kendi yolunu kabulleniyor.",
+  "new": "Eski mutluluklarıyla sonradan gelen sınavları bağdaştırmakta zorlanıyor. Ama sen kendi yolundan söz ettikçe o da yavaş yavaş kendi yolunu kabulleniyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 14,
+  "label": "polish",
+  "category": "order",
+  "en": "Before you, the candle burns bright, a small flame rising tall, growing until the darkness is gone, and only flames remain. Flames, and you in the middle.",
+  "old": "Önünde mum parıl parıl yanıyor; küçük alev boy atıp yükseliyor, karanlık yok olana ve geriye yalnızca alevler kalana dek büyüyor. Alevler, bir de ortalarında sen.",
+  "new": "Önünde mum parıl parıl yanıyor. Küçük alev boy atıp yükseliyor, büyüyor. Sonunda karanlık yok oluyor, geriye yalnızca alevler kalıyor. Alevler, bir de ortalarında sen.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 594,
+  "label": "polish",
+  "category": "order",
+  "en": "A great hall, a feast most grand. The knights drink to her health, and she smiles. Oh, what a life she's had, free from worry and sorrow, even in this dreadful time of war. But there she sees this strange woman, her visage somber and disapproving of the merriment, her eyes impossibly bright. Visions rewrite destiny's cards in burning letters. A life lost, exchanged for hardships and trials.",
+  "old": "Büyük bir salon, görkemli mi görkemli bir ziyafet. Şövalyeler onun sağlığına kadeh kaldırıyor, o da gülümsüyor. Ah, ne hayattı ama; bu korkunç savaş zamanında bile kaygıdan, kederden uzak. Ama orada o tuhaf kadını görüyor: yüzü asık, eğlenceyi hoş karşılamıyor, gözleri akıl almaz derecede parlak. Görüler, kader kartlarını yanan harflerle yeniden yazıyor. Yerini zorluklara ve sınavlara bırakan, yitip giden bir hayat.",
+  "new": "Büyük bir salon, görkemli mi görkemli bir ziyafet. Şövalyeler onun sağlığına kadeh kaldırıyor, o da gülümsüyor. Ah, ne hayattı ama! Bu korkunç savaş zamanında bile kaygıdan, kederden uzak. Ama orada o tuhaf kadını görüyor. Yüzü asık, eğlenceyi hoş karşılamıyor. Gözleri akıl almaz derecede parlak. Görüler, kader kartlarını yanan harflerle yeniden yazıyor. Yerini zorluklara ve sınavlara bırakan, yitip giden bir hayat.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 881,
+  "label": "polish",
+  "category": "order",
+  "en": "The mirror is heavy. Your reflection, captivating. Beautiful. Your mind screams and thrashes against the silver cage of the mirror's frame; you know it traps you, but your will struggles to take control. You stand there, frozen in time. What of the Judge? What of the burning world? These dark thoughts give you a moment of clarity.",
+  "old": "Ayna ağır. Yansıman büyüleyici. Güzel. Zihnin, aynanın çerçevesi olan gümüş kafese karşı çığlıklar atarak çırpınıyor; seni hapsettiğini biliyorsun, ama iraden kontrolü ele almakta zorlanıyor. Orada, zamanın içinde donup kalmış gibi duruyorsun. Ya Yargıç? Ya yanan dünya? Bu karanlık düşünceler zihnini bir anlığına berraklaştırıyor.",
+  "new": "Ayna ağır. Yansıman büyüleyici. Güzel. Aynanın çerçevesi gümüş bir kafes. Zihnin ona karşı çığlıklar atarak çırpınıyor. Seni hapsettiğini biliyorsun, ama iraden kontrolü ele almakta zorlanıyor. Orada, zamanın içinde donup kalmış gibi duruyorsun. Ya Yargıç? Ya yanan dünya? Bu karanlık düşünceler zihnini bir anlığına berraklaştırıyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 887,
+  "label": "polish",
+  "category": "order",
+  "en": "Heat. The first thing that you feel as you regain your senses. You realize you're in your tower, like back when you first met her, but everything is filled with golden light. Outside, a lake of fire… no. Of molten gold. You're surrounded by the relics and holy items you once stole.",
+  "old": "Sıcak. Kendine geldiğinde hissettiğin ilk şey bu. Onunla ilk tanıştığın zamanki gibi kulende olduğunu fark ediyorsun, ama her yer altın rengi bir ışıkla dolu. Dışarıda ateşten bir göl… hayır. Erimiş altından. Bir zamanlar çaldığın kutsal emanetlerle ve kutsal eşyalarla çevrilisin.",
+  "new": "Sıcak. Kendine geldiğinde hissettiğin ilk şey bu. Kulende olduğunu fark ediyorsun, onunla ilk tanıştığın zamanki gibi. Ama her yer altın rengi bir ışıkla dolu. Dışarıda ateşten bir göl… hayır. Erimiş altından. Bir zamanlar çaldığın kutsal emanetlerle ve kutsal eşyalarla çevrilisin.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1561,
+  "label": "polish",
+  "category": "order",
+  "en": "Flames dance around you, and the gold and silver you still hold starts to melt, flowing from your hands in glittering rivers.",
+  "old": "Alevler etrafında dans ediyor; hâlâ taşıdığın altın ve gümüş erimeye başlıyor, ışıltılı nehirler hâlinde ellerinden akıyor.",
+  "new": "Alevler etrafında dans ediyor. Hâlâ taşıdığın altın ve gümüş erimeye başlıyor, ışıltılı nehirler hâlinde ellerinden akıyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1425,
+  "label": "polish",
+  "category": "order",
+  "en": "She has no love lost for her past life, but after all she's been through, its simplicity has its allure.",
+  "old": "Geçmiş hayatına pek bir yakınlık duymuyor, ama başından geçen onca şeyden sonra o hayatın sadeliği ona çekici geliyor.",
+  "new": "Geçmiş hayatına pek bir yakınlık duymuyor. Ama başından geçen onca şeyden sonra o hayatın sadeliği ona çekici geliyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 107,
+  "label": "polish",
+  "category": "order",
+  "en": "\"I risk much by helping you,\" confesses the Angel, \"and I'm not yet truly certain whether you're the one I was awaiting.\" You feel it staring deep into your soul. \"Sin is still strong within you.\"",
+  "old": "« Sana yardım ederek çok şeyi tehlikeye atıyorum, » diye itiraf ediyor Melek, « ve beklediğim kişinin sen olup olmadığından henüz gerçekten emin değilim. » Ruhunun derinliklerine baktığını hissediyorsun. « Günah hâlâ içinde güçlü. »",
+  "new": "« Sana yardım ederek çok şeyi tehlikeye atıyorum, » diye itiraf ediyor Melek. « Beklediğim kişi sen misin? Henüz gerçekten emin değilim. » Ruhunun derinliklerine baktığını hissediyorsun. « Günah hâlâ içinde güçlü. »",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 455,
+  "label": "polish",
+  "category": "order",
+  "en": "\"Feel our pain,\" says the Martyr, and a white hot flash of suffering pierces you, stronger than you can bear. You stumble back. \"Maybe you are not yet ready,\" the Martyr suggests. \"Come back soon.\"",
+  "old": "« Acımızı hisset, » diyor Şehit ve akkor hâlinde bir acı, şimşek gibi seni delip geçiyor; dayanabileceğinden de güçlü. Sendeleyerek geri çekiliyorsun. « Belki de henüz hazır değilsin, » diye ekliyor Şehit. « Yakında yine gel. »",
+  "new": "« Acımızı hisset, » diyor Şehit. Akkor hâlinde bir acı şimşek gibi seni delip geçiyor, dayanabileceğinden de güçlü. Sendeleyerek geri çekiliyorsun. « Belki de henüz hazır değilsin, » diye ekliyor Şehit. « Yakında yine gel. »",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1,
+  "label": "polish",
+  "category": "order",
+  "en": "She has become something else. Something fast and dangerous. Her claws cut into your body and soul as you run in terror, leaving her poor thralls to their fates.",
+  "old": "Kanın Gelini artık başka bir şeye dönüşmüş. Hızlı ve tehlikeli bir şeye. Sen dehşet içinde kaçarken pençeleri bedenine ve ruhuna saplanıyor; kadının zavallı tutsaklarını yazgılarıyla baş başa bırakıyorsun.",
+  "new": "Kanın Gelini artık başka bir şeye dönüşmüş. Hızlı ve tehlikeli bir şeye. Sen dehşet içinde kaçarken pençeleri bedenine ve ruhuna saplanıyor. Kadının zavallı tutsaklarını yazgılarıyla baş başa bırakıyorsun.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 433,
+  "label": "polish",
+  "category": "order",
+  "en": "\"I thought myself his herald,\" she sighs. \"Oh, how wrong I was, cursed to bring torment, as everything burns. If you challenge me as the monster I've become,\" she says, over the wails of her followers, \"I will be free, and they will no longer suffer. But be warned! No ordinary sword can harm me anymore!\"",
+  "old": "« Kendimi O'nun habercisi sanmıştım, » diye iç çekiyor. « Ah, ne kadar da yanılmışım; her şey yanarken azap getirmekle lanetlendim. Dönüştüğüm canavara meydan okursan, » diyor müritlerinin feryatlarını bastırarak, « özgür kalacağım, onlar da artık acı çekmeyecek. Ama dikkat et! Artık hiçbir sıradan kılıç bana zarar veremez! »",
+  "new": "« Kendimi O'nun habercisi sanmıştım, » diye iç çekiyor. « Ah, ne kadar da yanılmışım; her şey yanarken azap getirmekle lanetlendim. Ben artık bir canavarım, » diyor müritlerinin feryatlarını bastırarak. « Bana meydan okursan özgür kalacağım, onlar da artık acı çekmeyecek. Ama dikkat et! Artık hiçbir sıradan kılıç bana zarar veremez! »",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 767,
+  "label": "polish",
+  "category": "order",
+  "en": "You quickly realize why it accepted your challenge. Your strength and speed are no match for the Demon, and, barely avoiding death in its maw, you must retreat.",
+  "old": "Meydan okumanı neden kabul ettiğini çabucak anlıyorsun. Gücün ve hızın İblis'e denk değil; onun çenelerinin arasında ölmekten zar zor kurtulup geri çekilmek zorunda kalıyorsun.",
+  "new": "Meydan okumanı neden kabul ettiğini çabucak anlıyorsun. Gücün ve hızın İblis'e denk değil. Onun çenelerinin arasında ölmekten zar zor kurtulup geri çekilmek zorunda kalıyorsun.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 729,
+  "label": "polish",
+  "category": "order",
+  "en": "In life, he must have been quite a warrior! You retreat, bleeding, as he resumes his hunt, showing no sign of remembering your encounter.",
+  "old": "Hayattayken müthiş bir savaşçı olmalıydı! Kanlar içinde geri çekiliyorsun; o ise karşılaştığınızı hatırladığına dair hiçbir belirti göstermeden avına kaldığı yerden devam ediyor.",
+  "new": "Hayattayken müthiş bir savaşçı olmalıydı! Kanlar içinde geri çekiliyorsun. O ise avına kaldığı yerden devam ediyor. Karşılaştığınızı hatırladığına dair hiçbir belirti göstermiyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 123,
+  "label": "polish",
+  "category": "order",
+  "en": "\"Oh, my old comrade,\" she smiles, \"I burned for all this to happen, and my pain shall be yours, too. But I'm uncertain whether you're ready yet.\"",
+  "old": "« Ah, eski silah arkadaşım, » diye gülümsüyor, « bütün bunlar olsun diye yandım ve benim acım senin de acın olacak. Ama henüz hazır olup olmadığından emin değilim. »",
+  "new": "« Ah, eski silah arkadaşım, » diye gülümsüyor. « Bütün bunlar olsun diye yandım. Benim acım senin de acın olacak. Ama henüz hazır olup olmadığından emin değilim. »",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1739,
+  "label": "polish",
+  "category": "order",
+  "en": "\"No mere sword will suffice,\" she shakes her head as firelight dances in her eyes. \"A more unique offering is required.\"",
+  "old": "« Sıradan bir kılıç yetmez, » diyor başını iki yana sallayarak; gözlerinde ateşin ışığı dans ediyor. « Daha özel bir sunu gerekiyor. »",
+  "new": "« Sıradan bir kılıç yetmez, » diyor başını iki yana sallayarak. Gözlerinde ateşin ışığı dans ediyor. « Daha özel bir sunu gerekiyor. »",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1678,
+  "label": "polish",
+  "category": "order",
+  "en": "\"Thank you, kind knight,\" he says, still despondent. \"There's no hope for me until I finish my hunt, but a sympathetic soul always helps! Here, take this. May it help you on your quest!\"",
+  "old": "« Teşekkür ederim, nazik şövalye, » diyor, hâlâ umutsuz. « Avımı bitirene dek benim için umut yok, ama halden anlayan bir ruh her zaman iyi gelir! Al, bunu al. Arayışında sana yardımı dokunsun! »",
+  "new": "« Teşekkür ederim, nazik şövalye, » diyor, hâlâ umutsuz. « Avımı bitirene dek benim için umut yok. Ama halden anlayan bir ruh her zaman iyi gelir! Al, bunu al. Arayışında sana yardımı dokunsun! »",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1511,
+  "label": "polish",
+  "category": "order",
+  "en": "She spent her life bringing others to God's light, and now, in the ruined temple, she's surrounded by darkness. She gathers whatever shreds of holiness she can find, but none of the common trinkets prove powerful enough to overcome the evil that defiled the church.",
+  "old": "Hayatını başkalarını Tanrı'nın ışığına kavuşturmakla geçirdi; şimdi ise yıkık tapınakta karanlıkla çevrili. Bulabildiği her kutsallık kırıntısını topluyor, ama sıradan ıvır zıvırların hiçbiri kiliseyi kirleten kötülüğü yenecek kadar güçlü değil.",
+  "new": "Hayatını başkalarını Tanrı'nın ışığına kavuşturmakla geçirdi. Şimdi ise yıkık tapınakta karanlıkla çevrili. Bulabildiği her kutsallık kırıntısını topluyor. Ama kötülük kiliseyi kirletmiş. Sıradan ıvır zıvırların hiçbiri onu yenecek kadar güçlü değil.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1742,
+  "label": "polish",
+  "category": "order",
+  "en": "\"Here,\" she extends her hand, \"the first thing you must do is approach me, and then, in sacrifice, pass on to me great earthly riches so the Void can claim them.\" The swirling vortex of debris surrounding her and the ghostly figures wandering the plaza will likely make the first part easier said than done.",
+  "old": "« İşte, » diyor elini uzatarak, « yapman gereken ilk şey bana yaklaşmak; sonra da, bir fedakârlık olarak, Hiçlik alabilsin diye bana büyük dünyevi zenginlikler vermek. » Etrafında dönen moloz girdabı ve meydanda dolaşan hayalet figürler yüzünden, ilk kısım muhtemelen söylemesi kolay, yapması zor bir iş olacak.",
+  "new": "« İşte, » diyor elini uzatarak. « Yapman gereken ilk şey bana yaklaşmak. Sonra da, bir fedakârlık olarak, bana büyük dünyevi zenginlikler vereceksin; Hiçlik onları alabilsin diye. » Etrafında bir moloz girdabı dönüyor, meydanda hayalet figürler dolaşıyor. İlk kısım muhtemelen söylemesi kolay, yapması zor bir iş olacak.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 585,
+  "label": "polish",
+  "category": "order",
+  "en": "\"Your thirst for knowledge is admirable,\" she says, \"but I will answer no more of your questions today.\"",
+  "old": "« Bilgiye olan susuzluğun takdire değer, » diyor, « ama bugün sorularına daha fazla cevap vermeyeceğim. »",
+  "new": "« Bilgiye olan susuzluğun takdire değer, » diyor. « Ama bugün sorularına daha fazla cevap vermeyeceğim. »",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 34,
+  "label": "polish",
+  "category": "order",
+  "en": "\"Many were chosen,\" she says, \"but only three were given the honor of competing in the shadow of the Lily-walls…\" She seems distant as she reminisces about events long past. \"One ascended. Two were cursed to harrow and to cull. If you seek monsters, seek no further, for it is their damned fate to be cut down in the time of judgement.\"",
+  "old": "« Pek çok kişi seçildi, » diyor, « ama Zambak Surları'nın gölgesinde yarışma onuru yalnızca üç kişiye verildi… » Çok eskide kalmış olayları anarken dalgın görünüyor. « Biri yükseldi. İkisi kasıp kavurmak ve can biçmekle lanetlendi. Canavar arıyorsan daha öteye bakma; çünkü yargı zamanında kılıçtan geçirilmek onların lanetli yazgısı. »",
+  "new": "« Pek çok kişi seçildi, » diyor. « Ama Zambak Surları'nın gölgesinde yarışma onuru yalnızca üç kişiye verildi… » Çok eskide kalmış olayları anarken dalgın görünüyor. « Biri yükseldi. İkisi kasıp kavurmak ve can biçmekle lanetlendi. Canavar arıyorsan daha öteye bakma. Çünkü yargı zamanında kılıçtan geçirilmek onların lanetli yazgısı. »",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 208,
+  "label": "polish",
+  "category": "order",
+  "en": "Rats burn. Some die, some scatter, and soon whatever dark power drove them is gone, leaving only panicked animals. Without fear, you clean out the stragglers.",
+  "old": "Fareler yanıyor. Bazıları ölüyor, bazıları dağılıyor; onları süren karanlık güç her neyse, çok geçmeden yok oluyor ve geriye yalnızca panik içindeki hayvanlar kalıyor. Korkusuzca geride kalanları temizliyorsun.",
+  "new": "Fareler yanıyor. Bazıları ölüyor, bazıları dağılıyor. Onları süren karanlık güç her neyse, çok geçmeden yok oluyor. Geriye yalnızca panik içindeki hayvanlar kalıyor. Korkusuzca geride kalanları temizliyorsun.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 839,
+  "label": "polish",
+  "category": "order",
+  "en": "Seeing the monstrous rats up close, you realize you'll need either fire or holy power to destroy them for good.",
+  "old": "Canavarca fareleri yakından görünce, onları temelli yok etmek için ya ateşe ya da kutsal bir güce ihtiyacın olacağını anlıyorsun.",
+  "new": "Canavarca fareleri yakından görünce anlıyorsun: Onları temelli yok etmek için ya ateşe ya da kutsal bir güce ihtiyacın olacak.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 327,
+  "label": "polish",
+  "category": "order",
+  "en": "Death surrounds him, as it did many times before. He swore to leave his battles behind, and yet death always followed. Now, surrounded by his dead comrades once again, he's powerless to help them as carrion birds devour their remains. Even now, he won't pray for salvation.",
+  "old": "Daha önce pek çok kez olduğu gibi, ölüm onu dört bir yandan kuşatıyor. Savaşlarını geride bırakmaya yemin etmişti, ama ölüm hep peşinden geldi. Şimdi yine ölü silah arkadaşlarının arasında; leş kuşları onların cesetlerini yiyip bitirirken onlar için elinden hiçbir şey gelmiyor. Şimdi bile kurtuluş için dua etmeye yanaşmıyor.",
+  "new": "Daha önce pek çok kez olduğu gibi, ölüm onu dört bir yandan kuşatıyor. Savaşlarını geride bırakmaya yemin etmişti, ama ölüm hep peşinden geldi. Şimdi yine ölü silah arkadaşlarının arasında. Leş kuşları onların cesetlerini yiyip bitiriyor. Elinden hiçbir şey gelmiyor. Şimdi bile kurtuluş için dua etmeye yanaşmıyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1726,
+  "label": "polish",
+  "category": "order",
+  "en": "Another contract signed, another innocent condemned to hell. The Merchant looks at you with burning, inhuman eyes, waiting, as the desperate exchange their souls for a promise of peace.",
+  "old": "Bir sözleşme daha imzalandı, bir masum daha cehenneme mahkûm edildi. Çaresizler bir huzur vaadi karşılığında ruhlarını takas ederken, Tüccar alev alev yanan, insana hiç benzemeyen gözleriyle sana bakıp bekliyor.",
+  "new": "Bir sözleşme daha imzalandı, bir masum daha cehenneme mahkûm edildi. Çaresizler bir huzur vaadi karşılığında ruhlarını takas ediyor. Tüccar ise sana bakıp bekliyor. Gözleri alev alev yanıyor, insana hiç benzemiyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 712,
+  "label": "polish",
+  "category": "order",
+  "en": "It holds sway over your mortal soul, but in this time of ending you are no mere mortal, and your soul is destined for greater things.",
+  "old": "Tüccar'ın, senin ölümlü ruhunun üzerinde bir gücü var; ama her şeyin sona erdiği bu zamanda sen sıradan bir ölümlü değilsin ve ruhunun kaderinde daha büyük şeyler var.",
+  "new": "Tüccar'ın, senin ölümlü ruhunun üzerinde bir gücü var. Ama bu zamanda her şey sona eriyor. Artık sen sıradan bir ölümlü değilsin. Ruhunun kaderinde daha büyük şeyler var.",
+  "why": "User: long sentence split for reading aloud"
+ }
+]

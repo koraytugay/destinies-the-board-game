@@ -1,0 +1,632 @@
+[
+ {
+  "idx": 1194,
+  "label": "polish",
+  "category": "order",
+  "en": "An angry mob is slowly gathering around the castle. Some look touched by the plague, and their eyes shine with madness. They're keeping their distance for now, but it still costs you some time and effort to push your way through them.\n\n[[s:lose.dice.1]]",
+  "old": "Kalenin çevresinde öfkeli bir kalabalık yavaş yavaş toplanıyor. Bazılarına veba dokunmuş gibi görünüyor; gözleri delilikle parlıyor. Şimdilik uzak duruyorlar, ama aralarından itişip kakışarak geçmek yine de sana biraz zamana ve emeğe mal oluyor.\n\n[[s:lose.dice.1]]",
+  "new": "Kalenin çevresinde öfkeli bir kalabalık yavaş yavaş toplanıyor. Bazılarına veba dokunmuş gibi görünüyor; gözleri delilikle parlıyor. Şimdilik uzak duruyorlar. Yine de aralarından itişip kakışarak geçmek sana biraz zamana ve emeğe mal oluyor.\n\n[[s:lose.dice.1]]",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1226,
+  "label": "polish",
+  "category": "order",
+  "en": "You pass an angry squire, who was just leaving. \n\"They want a tarot card!\" he vents angrily. \"What does that even mean? Be wary! Whatever you want from these charlatans, make sure you have a tarot card to give them first; that's how they mark favors to be repaid.\" He leaves, muttering \"Arcane brotherhood… Swindlers, all of them!\"\nWhatever he wanted, he clearly didn't get it.",
+  "old": "Tam o sırada çıkmakta olan öfkeli bir yaverin yanından geçiyorsun.\n« Tarot kartı istiyorlar! » diye öfkeyle söyleniyor. « Bu da ne demek oluyor? Dikkatli ol! Bu şarlatanlardan ne istersen iste, önce onlara verecek bir tarot kartın olduğundan emin ol; karşılığı ödenecek iyilikleri böyle işaretliyorlar. » « Gizli İlimler Kardeşliği… Hepsi dolandırıcı! » diye homurdanarak uzaklaşıyor.\nNe istediyse, belli ki alamamış.",
+  "new": "Tam o sırada çıkmakta olan öfkeli bir yaverin yanından geçiyorsun.\n« Tarot kartı istiyorlar! » diye öfkeyle söyleniyor. « Bu da ne demek oluyor? Dikkatli ol! Bu şarlatanlardan ne istersen iste, önce onlara verecek bir tarot kartın olsun. Karşılığı ödenecek iyilikleri böyle işaretliyorlar. » « Gizli İlimler Kardeşliği… Hepsi dolandırıcı! » diye homurdanarak uzaklaşıyor.\nNe istediyse, belli ki alamamış.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1222,
+  "label": "polish",
+  "category": "order",
+  "en": "\"Halt!\" says the guard as you approach. \"You may not enter. Due to the plague, the Councilman has ordered to let no one enter without some sort of authorization.\" He lowers his voice to a whisper: \"I'm not one to gossip, but that must hurt his usual business.\"",
+  "old": "« Dur! » diyor muhafız, sen yaklaşırken. « İçeri giremezsin. Veba yüzünden Meclis Üyesi, bir izni olmayan hiç kimsenin içeri alınmamasını emretti. » Sesini alçaltıp fısıldıyor: « Dedikodu yapacak biri değilimdir, ama bu onun her zamanki işlerine epey zarar veriyordur. »",
+  "new": "« Dur! » diyor muhafız, sen yaklaşırken. « İçeri giremezsin. Veba yüzünden Meclis Üyesi emretti: İzni olmayan hiç kimse içeri alınmayacak. » Sesini alçaltıp fısıldıyor: « Dedikodu yapacak biri değilimdir. Ama bu onun her zamanki işlerine epey zarar veriyordur. »",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1259,
+  "label": "polish",
+  "category": "order",
+  "en": "In exchange for a small fortune and a vow of silence, the bandits teach you many tricks of the trade you'd never heard of before.\n\n[[s:gain.pip.dexterity.8]]",
+  "old": "Küçük bir servet ve susma yemini karşılığında haydutlar sana daha önce hiç duymadığın pek çok püf noktası öğretiyor.\n\n[[s:gain.pip.dexterity.8]]",
+  "new": "Haydutlar sana pek çok püf noktası öğretiyor; bunları daha önce hiç duymamıştın. Karşılığı, küçük bir servet ve susma yemini.\n\n[[s:gain.pip.dexterity.8]]",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 509,
+  "label": "polish",
+  "category": "order",
+  "en": "No longer the caring soul you first met, the Abbess is now driven by holy rage, pushing her crowd of plague victims forward with fiery words of retribution.",
+  "old": "Artık ilk tanıştığın o şefkatli insan değil; Rahibe Ana şimdi kutsal bir öfkeyle hareket ediyor ve veba kurbanlarından oluşan kalabalığını ateşli intikam sözleriyle ileri sürüyor.",
+  "new": "Rahibe Ana artık ilk tanıştığın o şefkatli insan değil. Şimdi kutsal bir öfkeyle hareket ediyor. Veba kurbanlarından oluşan kalabalığını ateşli intikam sözleriyle ileri sürüyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1019,
+  "label": "polish",
+  "category": "order",
+  "en": "Their swords bloodied and colors defiled, what was once the city guard is now a mob of well-armed fanatics, ready to strike at the enemy's heart!",
+  "old": "Kılıçları kanlı, sancakları kirletilmiş; bir zamanların şehir muhafızları artık iyi silahlanmış fanatiklerden oluşan bir kalabalık ve düşmanın kalbine saldırmaya hazır!",
+  "new": "Kılıçları kanlı, sancakları kirletilmiş. Bir zamanların şehir muhafızları artık iyi silahlanmış fanatiklerden oluşan bir kalabalık. Düşmanın kalbine saldırmaya hazırlar!",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1362,
+  "label": "polish",
+  "category": "order",
+  "en": "Their once rich robes now tattered and soiled, the Councilman's followers are far gone from their once dignified look. The crowd of sickly fanatics is ready to throw themselves at the enemy.",
+  "old": "Eskiden gösterişli olan cüppeleri artık yırtık pırtık ve kirli; Meclis Üyesi'nin yandaşları o eski ağırbaşlı görünüşlerinden çok uzak. Bu hastalıklı fanatik kalabalık, kendini düşmanın üstüne atmaya hazır.",
+  "new": "Meclis Üyesi'nin yandaşları o eski ağırbaşlı görünüşlerinden çok uzak. Eskiden gösterişli olan cüppeleri artık yırtık pırtık ve kirli. Bu hastalıklı fanatik kalabalık, kendini düşmanın üstüne atmaya hazır.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 131,
+  "label": "polish",
+  "category": "order",
+  "en": "Where you fail, your horde of madmen succeeds. It's longer than you'd like, and gruesome beyond reason, but soon, no defenders are left.",
+  "old": "Senin başaramadığını deliler güruhun başarıyor. İstediğinden uzun sürüyor ve akıl almayacak kadar dehşet verici, ama çok geçmeden tek bir savunucu bile kalmıyor.",
+  "new": "Senin başaramadığını deliler güruhun başarıyor. İstediğinden uzun sürüyor ve akıl almayacak kadar dehşet verici. Ama çok geçmeden tek bir savunucu bile kalmıyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 2355,
+  "label": "polish",
+  "category": "order",
+  "en": "You speak the words of despair and decay with so much force it almost breaks their spirits. They still try to fight, and they resist uncomfortably long, but they are no match for the sheer number of your followers.",
+  "old": "Umutsuzluğun ve çürümenin sözlerini öyle bir güçle söylüyorsun ki neredeyse cesaretleri kırılıyor. Yine de savaşmaya çalışıyorlar ve insanı tedirgin edecek kadar uzun süre direniyorlar, ama yandaşlarının kalabalığı karşısında hiç şansları yok.",
+  "new": "Umutsuzluğun ve çürümenin sözlerini öyle bir güçle söylüyorsun ki neredeyse cesaretleri kırılıyor. Yine de savaşmaya çalışıyor, insanı tedirgin edecek kadar uzun süre direniyorlar. Ama yandaşlarının kalabalığı karşısında hiç şansları yok.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1553,
+  "label": "polish",
+  "category": "order",
+  "en": "With unnatural force flowing through your veins, you swat him away like a pest. He gets up and attempts to fight, but soon, together with his men, he falls to your mad horde's onslaught.",
+  "old": "Damarlarında akan doğaüstü bir güçle Lord'u bir sinek gibi kenara savuruyorsun. Lord ayağa kalkıp savaşmaya çalışıyor, ama çok geçmeden adamlarıyla birlikte senin çılgın güruhunun saldırısı altında düşüyor.",
+  "new": "Damarlarında akan doğaüstü bir güçle Lord'u bir sinek gibi kenara savuruyorsun. Lord ayağa kalkıp savaşmaya çalışıyor. Ama çok geçmeden adamlarıyla birlikte senin çılgın güruhunun saldırısı altında düşüyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1413,
+  "label": "polish",
+  "category": "order",
+  "en": "The gate lies broken and with it, the ancient Ward that guarded the castle. There is a sudden unnatural silence… and then she arrives, in her tattered robes, with her rusty scythe, surrounded by a virulent miasma and a cloud of flies. Your horde parts before her, and she approaches the ruined gate.",
+  "old": "Kapı kırılmış yatıyor; onunla birlikte kaleyi koruyan kadim Koruma Mührü de. Birden doğaya aykırı bir sessizlik çöküyor… ve ardından o geliyor: yırtık pırtık giysileri ve paslı tırpanıyla, öldürücü bir zehirli buğu ve bir sinek bulutu içinde. Güruhun onun önünde ikiye ayrılıyor ve o, yıkık kapıya yaklaşıyor.",
+  "new": "Kapı kırılmış yatıyor; onunla birlikte kaleyi koruyan kadim Koruma Mührü de. Birden doğaya aykırı bir sessizlik çöküyor… ve ardından o geliyor. Giysileri yırtık pırtık, tırpanı paslı. Etrafını öldürücü bir zehirli buğu ve bir sinek bulutu sarmış. Güruhun onun önünde ikiye ayrılıyor ve o, yıkık kapıya yaklaşıyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1943,
+  "label": "polish",
+  "category": "order",
+  "en": "It seems you've accidentally put all the city guard on high alert, and what was meant to be a stealth mission will soon turn dirty!",
+  "old": "Görünüşe bakılırsa yanlışlıkla bütün şehir muhafızlarını alarma geçirdin; gizli bir görev olması gereken bu iş çok geçmeden çığırından çıkacak!",
+  "new": "Görünüşe bakılırsa yanlışlıkla bütün şehir muhafızlarını alarma geçirdin. Bu, gizli bir görev olmalıydı. Çok geçmeden çığırından çıkacak!",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1597,
+  "label": "polish",
+  "category": "order",
+  "en": "The chapel is so close! You run! But just as you break into a sprint, a tolling bell and the sound of many footsteps make it clear it will not be that easy. The guards surround you!",
+  "old": "Şapel çok yakın! Koşuyorsun! Ama tam hızlandığın anda, çalan bir çan ve pek çok ayak sesi işin o kadar kolay olmayacağını açıkça gösteriyor. Muhafızlar etrafını sarıyor!",
+  "new": "Şapel çok yakın! Koşuyorsun! Ama tam hızlandığın anda bir çan çalıyor, pek çok ayak sesi duyuluyor. Belli ki iş o kadar kolay olmayacak. Muhafızlar etrafını sarıyor!",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1782,
+  "label": "polish",
+  "category": "order",
+  "en": "You've been spotted! The guards, already on alert from the growing unrest of the populace, notice your group and quickly surround you. This will get bloody.",
+  "old": "Fark edildin! Halkın giderek artan huzursuzluğu yüzünden zaten tetikte olan muhafızlar senin grubunu fark ediyor ve çabucak etrafınızı sarıyor. İş kanlı bir hâl alacak.",
+  "new": "Fark edildin! Halkın giderek artan huzursuzluğu yüzünden muhafızlar zaten tetikte. Senin grubunu fark ediyor, çabucak etrafınızı sarıyorlar. İş kanlı bir hâl alacak.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 565,
+  "label": "polish",
+  "category": "order",
+  "en": "You scream in panic and run, whimpering. The guard takes you for one of the many panicked bystanders and ignores you for a while, just long enough for you to hide. You're forced to stay in your hiding spot longer than you'd like… but finally, the path to the chapel is open again!",
+  "old": "Panik içinde çığlık atıp sızlanarak kaçıyorsun. Muhafız seni paniğe kapılmış onca insandan biri sanıyor ve bir süre görmezden geliyor; saklanmana yetecek kadar. Saklandığın yerde istediğinden uzun kalmak zorunda kalıyorsun… ama sonunda şapelin yolu yeniden açılıyor!",
+  "new": "Panik içinde çığlık atıp sızlanarak kaçıyorsun. Muhafız seni paniğe kapılmış onca insandan biri sanıyor. Bir süre görmezden geliyor; saklanmana yetecek kadar. Saklandığın yerde istediğinden uzun kalmak zorunda kalıyorsun… ama sonunda şapelin yolu yeniden açılıyor!",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 508,
+  "label": "polish",
+  "category": "order",
+  "en": "Around you, an angry mob gathers, intent on storming the castle, further diminishing your chances of a silent approach. Many of them bear marks of the plague, you notice. Well, at least that makes them your allies.",
+  "old": "Çevrende, kaleye saldırmaya kararlı öfkeli bir kalabalık toplanıyor; bu da sessizce yaklaşma şansını daha da azaltıyor. Birçoğunun vebanın izlerini taşıdığını fark ediyorsun. Eh, hiç değilse bu, onları müttefikin yapıyor.",
+  "new": "Çevrende öfkeli bir kalabalık toplanıyor, kaleye saldırmaya kararlılar. Bu da sessizce yaklaşma şansını daha da azaltıyor. Birçoğunun vebanın izlerini taşıdığını fark ediyorsun. Eh, hiç değilse bu, onları müttefikin yapıyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 215,
+  "label": "polish",
+  "category": "order",
+  "en": "All the criminals you've brought on your quest are dead or captured. All around you, guards are screaming, servants and castle guests are running around in chaos, and the chapel seems very far away. One guard notices you! You have seconds before he recognizes you as an intruder!",
+  "old": "Arayışına kattığın bütün suçlular ya öldü ya da yakalandı. Çevrende muhafızlar bağırıyor, hizmetkârlar ve kale davetlileri kargaşa içinde oraya buraya koşuşturuyor; şapel ise çok uzakta görünüyor. Muhafızlardan biri seni fark ediyor! Senin içeri sızmış biri olduğunu anlamasına yalnızca saniyeler var!",
+  "new": "Arayışına kattığın bütün suçlular ya öldü ya da yakalandı. Çevrende muhafızlar bağırıyor. Hizmetkârlar ve kale davetlileri kargaşa içinde oraya buraya koşuşturuyor. Şapel ise çok uzakta görünüyor. Muhafızlardan biri seni fark ediyor! Senin içeri sızmış biri olduğunu anlamasına yalnızca saniyeler var!",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1903,
+  "label": "polish",
+  "category": "order",
+  "en": "As you survey the battlefield, you see many of the Bishop's faithful lying dead, martyred as he was.",
+  "old": "Savaş alanına göz gezdirirken, Piskopos'un inananlarından pek çoğunun tıpkı onun gibi şehit düşüp ölü yattığını görüyorsun.",
+  "new": "Savaş alanına göz gezdiriyorsun. Piskopos'un inananlarından pek çoğu ölü yatıyor. Tıpkı onun gibi şehit düşmüşler.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1686,
+  "label": "polish",
+  "category": "order",
+  "en": "Have you chosen poorly, or is it just a stroke of bad luck? A tide of madmen washes over your lines, and the defense quickly devolves into a chaotic, desperate melee. It's a long bloody fight before they're repelled. For now.",
+  "old": "Kötü bir seçim mi yaptın, yoksa bu yalnızca bir talihsizlik mi? Bir deliler seli saflarının üzerinden geçiyor ve savunma çabucak kaotik, çaresiz bir göğüs göğüse çarpışmaya dönüşüyor. Ancak uzun ve kanlı bir dövüşün ardından geri püskürtülüyorlar. Şimdilik.",
+  "new": "Kötü bir seçim mi yaptın, yoksa bu yalnızca bir talihsizlik mi? Bir deliler seli saflarının üzerinden geçiyor. Savunma çabucak kaotik, çaresiz bir göğüs göğüse çarpışmaya dönüşüyor. Ancak uzun ve kanlı bir dövüşün ardından geri püskürtülüyorlar. Şimdilik.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 470,
+  "label": "polish",
+  "category": "order",
+  "en": "Your defenders work well. They locate the hidden entrance, and while you stem the tide of fanatics crawling from beneath, they bury it in rubble. No one will come through here any time soon!",
+  "old": "Savunucuların iyi iş çıkarıyor. Gizli girişi buluyorlar ve sen aşağıdan sürünerek çıkan fanatiklerin akınını durdururken onlar da girişi molozla kapatıyor. Kimse yakın zamanda buradan geçemeyecek!",
+  "new": "Savunucuların iyi iş çıkarıyor. Gizli girişi buluyorlar. Aşağıdan fanatikler akın akın sürünerek çıkıyor. Sen onları durdururken savunucuların da girişi molozla kapatıyor. Kimse yakın zamanda buradan geçemeyecek!",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1906,
+  "label": "polish",
+  "category": "order",
+  "en": "And like a rock, you are unyielding. You fight, you kill, and you bleed, but after what feels like eternity, you're still standing while they run.",
+  "old": "Ve bir kaya gibi sarsılmıyorsun. Savaşıyorsun, öldürüyorsun, kanın akıyor, ama sonsuzluk gibi gelen bir sürenin ardından onlar kaçarken sen hâlâ ayaktasın.",
+  "new": "Ve bir kaya gibi sarsılmıyorsun. Savaşıyorsun, öldürüyorsun, kanın akıyor. Sonsuzluk gibi gelen bir sürenin ardından onlar kaçıyor. Sen ise hâlâ ayaktasın.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 108,
+  "label": "polish",
+  "category": "order",
+  "en": "They try to attack him, but the Flagellant fights with fanatical strength, swatting them aside, throwing them off the bridge, and trampling them. Your men manage to slow him down, but not much more. You are nearly alone.",
+  "old": "Adamların ona saldırmaya çalışıyor, ama Kendini Kırbaçlayan fanatik bir güçle savaşıyor; onları bir kenara savuruyor, köprüden aşağı fırlatıyor ve ayakları altında eziyor. Onu biraz yavaşlatabiliyorlar, ama o kadar. Neredeyse yalnız kaldın.",
+  "new": "Adamların ona saldırmaya çalışıyor, ama Kendini Kırbaçlayan fanatik bir güçle savaşıyor. Onları bir kenara savuruyor, köprüden aşağı fırlatıyor, ayakları altında eziyor. Onu biraz yavaşlatabiliyorlar, ama o kadar. Neredeyse yalnız kaldın.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 340,
+  "label": "polish",
+  "category": "order",
+  "en": "There's chaos in your rear lines! Some of the crazed attackers have found a passage through the caves, and now they're pouring out from underground! Someone needs to block the passage before too many of them get in!",
+  "old": "Arka saflarda kargaşa var! Gözü dönmüş saldırganların bazıları mağaralardan geçen bir yol bulmuş ve şimdi yerin altından akın akın çıkıyorlar! Çok fazlası içeri girmeden biri bu geçidi kapatmalı!",
+  "new": "Arka saflarda kargaşa var! Gözü dönmüş saldırganların bazıları mağaralardan geçen bir yol bulmuş. Şimdi yerin altından akın akın çıkıyorlar! Çok fazlası içeri girmeden biri bu geçidi kapatmalı!",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 343,
+  "label": "polish",
+  "category": "order",
+  "en": "The respite was short, if any. The mob… no, the horde would be a better word, is regrouping. Blasphemous hymns of death and disease resound over the crazed crowd, and behind them, amid the townhouses, you see her.",
+  "old": "Soluklanma, olduysa bile, kısa sürdü. Kalabalık… hayır, güruh demek daha doğru olur, yeniden toplanıyor. Gözü dönmüş kalabalığın üzerinde ölümün ve hastalığın küfür dolu ilahileri yankılanıyor ve onların arkasında, şehir evlerinin arasında onu görüyorsun.",
+  "new": "Soluklanma, olduysa bile, kısa sürdü. Kalabalık… hayır, güruh demek daha doğru olur, yeniden toplanıyor. Gözü dönmüş kalabalığın üzerinde ölümün ve hastalığın küfür dolu ilahileri yankılanıyor. Ve onların arkasında, şehir evlerinin arasında onu görüyorsun.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1477,
+  "label": "polish",
+  "category": "order",
+  "en": "The Plague Maiden stands there, waiting. She does not step forward, as if she's held back by an invisible force, but she raises her hand and points her bony finger toward the gate. The horde roars and rushes forward again.",
+  "old": "Veba Kadını orada durmuş, bekliyor. Görünmez bir güç onu tutuyormuş gibi ileri adım atmıyor, ama elini kaldırıp kemikli parmağıyla kapıyı gösteriyor. Güruh kükreyerek yeniden ileri atılıyor.",
+  "new": "Veba Kadını orada durmuş, bekliyor. İleri adım atmıyor; sanki görünmez bir güç onu tutuyor. Ama elini kaldırıp kemikli parmağıyla kapıyı gösteriyor. Güruh kükreyerek yeniden ileri atılıyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 90,
+  "label": "polish",
+  "category": "order",
+  "en": "She rolls high. But you roll higher. Could this be it? \"There's no winning against the plague,\" she says, her voice almost sad. You look at your dice and, pushed by some invisible force, they turn over once more, to lower numbers. Did you really expect her to play fair?",
+  "old": "O yüksek atıyor. Ama sen daha yüksek atıyorsun. Yoksa kazandın mı? « Vebaya karşı kazanmak yoktur, » diyor, sesi neredeyse hüzünlü. Zarlarına bakıyorsun ve görünmez bir gücün itmesiyle zarlar bir kez daha dönüp daha küçük sayılara geliyor. Onun adil oynamasını gerçekten bekliyor muydun?",
+  "new": "O yüksek atıyor. Ama sen daha yüksek atıyorsun. Yoksa kazandın mı? « Vebaya karşı kazanmak yoktur, » diyor, sesi neredeyse hüzünlü. Zarlarına bakıyorsun. Görünmez bir güç onları itiyor. Zarlar bir kez daha dönüp daha küçük sayılara geliyor. Onun adil oynamasını gerçekten bekliyor muydun?",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1924,
+  "label": "polish",
+  "category": "order",
+  "en": "You beg. You grovel. You speak of your hopes unfulfilled, plans unfulfilled… It buys you some time, at least, for she patiently listens, until she finally raises her bony finger to her grinning mouth, silencing you. \"There's no point.\"",
+  "old": "Yalvarıyorsun. Yerlere kapanıyorsun. Gerçekleşmemiş umutlarından, tamamlanmamış planlarından söz ediyorsun… Hiç değilse bu sana biraz zaman kazandırıyor, çünkü o sabırla dinliyor; ta ki sonunda kemikli parmağını sırıtan ağzına götürüp seni susturana kadar. « Anlamı yok. »",
+  "new": "Yalvarıyorsun. Yerlere kapanıyorsun. Gerçekleşmemiş umutlarından, tamamlanmamış planlarından söz ediyorsun… Hiç değilse bu sana biraz zaman kazandırıyor, çünkü o sabırla dinliyor. Sonunda kemikli parmağını sırıtan ağzına götürüp seni susturuyor. « Anlamı yok. »",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1519,
+  "label": "polish",
+  "category": "order",
+  "en": "There's crawling, climbing, and even a perilous jump over a bottomless abyss, but your companions are true to their word. Following the secret markings on the walls, they lead you through.",
+  "old": "Sürünmen, tırmanman, hatta dipsiz bir uçurumun üstünden tehlikeli bir atlayış yapman gerekiyor, ama yoldaşların sözlerini tutuyor. Duvarlardaki gizli işaretleri izleyerek seni öbür tarafa geçiriyorlar.",
+  "new": "Sürünmen, tırmanman, hatta dipsiz bir uçurumun üstünden tehlikeli bir atlayış yapman gerekiyor. Ama yoldaşların sözlerini tutuyor. Duvarlardaki gizli işaretleri izleyerek seni öbür tarafa geçiriyorlar.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 39,
+  "label": "polish",
+  "category": "order",
+  "en": "You soon arrive in an open space. A dark underground pond mostly fills it and reflects moonlight shining through a hole in the ceiling. A rope hangs down.",
+  "old": "Çok geçmeden açık bir alana varıyorsun. Burayı büyük ölçüde karanlık bir yeraltı göleti dolduruyor; gölet, tavandaki bir delikten süzülen ay ışığını yansıtıyor. Yukarıdan bir ip sarkıyor.",
+  "new": "Çok geçmeden açık bir alana varıyorsun. Burayı büyük ölçüde karanlık bir yeraltı göleti dolduruyor. Tavandaki bir delikten ay ışığı süzülüyor, gölet onu yansıtıyor. Yukarıdan bir ip sarkıyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1835,
+  "label": "polish",
+  "category": "order",
+  "en": "You jump into the water yourself, but underestimate the current. Your other companions barely drag you back to safety as the poor soul loses his hold on the slippery rocks.",
+  "old": "Suya kendin atlıyorsun, ama akıntıyı hafife alıyorsun. Diğer yoldaşların seni güç bela güvenli yere geri çekiyor; bu sırada zavallı adam kaygan kayalara artık tutunamıyor.",
+  "new": "Suya kendin atlıyorsun, ama akıntıyı hafife alıyorsun. Diğer yoldaşların seni güç bela güvenli yere geri çekiyor. Bu sırada zavallı adam kaygan kayalara artık tutunamıyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 2323,
+  "label": "polish",
+  "category": "order",
+  "en": "You leave your companions and run straight to the chapel. They curse you as you run, and at the chapel's door, you truly wonder if you've sacrificed your soul in this quest.",
+  "old": "Yoldaşlarını bırakıp doğruca şapele koşuyorsun. Sen koşarken arkandan lanetler yağdırıyorlar ve şapelin kapısında, bu arayışta ruhunu feda edip etmediğini gerçekten merak ediyorsun.",
+  "new": "Yoldaşlarını bırakıp doğruca şapele koşuyorsun. Sen koşarken arkandan lanetler yağdırıyorlar. Şapelin kapısında gerçekten merak ediyorsun: Bu arayışta ruhunu feda mı ettin?",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1710,
+  "label": "polish",
+  "category": "order",
+  "en": "Your companions lead you into the darkness. No one has used this path for ages, but among the thieves and smugglers, tales are still told. You manage, with the help of your new friends, to piece together the story of two paths through the caves, both leading to your destination.",
+  "old": "Yoldaşların seni karanlığa götürüyor. Bu yolu çağlardır kimse kullanmamış, ama hırsızlarla kaçakçılar arasında ona dair hikâyeler hâlâ anlatılıyor. Yeni dostlarının yardımıyla, mağaralardan geçen ve ikisi de hedefine çıkan iki yolun hikâyesini bir araya getirmeyi başarıyorsun.",
+  "new": "Yoldaşların seni karanlığa götürüyor. Bu yolu çağlardır kimse kullanmamış, ama hırsızlarla kaçakçılar arasında ona dair hikâyeler hâlâ anlatılıyor. Yeni dostlarının yardımıyla bu hikâyeleri bir araya getirmeyi başarıyorsun. Mağaralardan iki yol geçiyormuş, ikisi de hedefine çıkıyormuş.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 2341,
+  "label": "polish",
+  "category": "order",
+  "en": "You look into her burning eyes and take a step forward. She doesn't react, but keeps blocking your way, observing your resistance to her virulent aura with something akin to interest.",
+  "old": "Veba Kadını'nın alev alev yanan gözlerine bakıp bir adım ileri atıyorsun. O hiçbir tepki vermiyor, ama yolunu kesmeye devam ediyor; öldürücü aurasına gösterdiğin direnci ilgiye benzer bir şeyle izliyor.",
+  "new": "Veba Kadını'nın alev alev yanan gözlerine bakıp bir adım ileri atıyorsun. O hiçbir tepki vermiyor, ama yolunu kesmeye devam ediyor. Öldürücü aurasına gösterdiğin direnci ilgiye benzer bir şeyle izliyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 16,
+  "label": "polish",
+  "category": "order",
+  "en": "You lie, like in the old days. You surrender to her will, but ask for one last request: to touch the gate of the castle so dear to you. She seems… suspicious? It takes a long time to convince her, but at last, you succeed! You quickly run toward the gate.",
+  "old": "Eski günlerdeki gibi yalan söylüyorsun. Veba Kadını'nın iradesine teslim oluyorsun, ama son bir dilekte bulunuyorsun: senin için çok değerli olan kalenin kapısına dokunmak. O… kuşkulu mu görünüyor? Onu ikna etmek uzun sürüyor, ama sonunda başarıyorsun! Hızla kapıya doğru koşuyorsun.",
+  "new": "Eski günlerdeki gibi yalan söylüyorsun. Veba Kadını'nın iradesine teslim oluyorsun. Ama son bir dilekte bulunuyorsun: senin için çok değerli olan kalenin kapısına dokunmak. O… kuşkulu mu görünüyor? Onu ikna etmek uzun sürüyor, ama sonunda başarıyorsun! Hızla kapıya doğru koşuyorsun.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1392,
+  "label": "polish",
+  "category": "order",
+  "en": "You lie like in the old days, and it comes to you as naturally as breathing. You surrender to her will, but ask for one last request: to touch the gate of the castle so dear to you. Miraculously, she agrees, moved by your words. You run toward the gate, suppressing a smirk.",
+  "old": "Eski günlerdeki gibi yalan söylüyorsun ve bu sana nefes almak kadar doğal geliyor. Veba Kadını'nın iradesine teslim oluyorsun, ama son bir dilekte bulunuyorsun: senin için çok değerli olan kalenin kapısına dokunmak. Bir mucize eseri, senin sözlerinden etkilenen Veba Kadını razı oluyor. Bir sırıtışı bastırarak kapıya doğru koşuyorsun.",
+  "new": "Eski günlerdeki gibi yalan söylüyorsun ve bu sana nefes almak kadar doğal geliyor. Veba Kadını'nın iradesine teslim oluyorsun. Ama son bir dilekte bulunuyorsun: senin için çok değerli olan kalenin kapısına dokunmak. Bir mucize eseri, senin sözlerinden etkilenen Veba Kadını razı oluyor. Bir sırıtışı bastırarak kapıya doğru koşuyorsun.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1947,
+  "label": "polish",
+  "category": "order",
+  "en": "Distant cries of the Lord demanding the heads of all who failed to secure the castle hardly reach you as you stride toward the city's last altar not yet touched by plague. You barely notice the guards running toward you as you spill the sacred oil onto the stone slab. And then there's light.",
+  "old": "Şehirde vebanın henüz dokunmadığı son sunağa doğru kararlı adımlarla yürüyorsun; kaleyi korumayı beceremeyen herkesin kellesini isteyen Lord'un uzaktan gelen bağırışları kulağına güç bela ulaşıyor. Kutsal yağı taş levhanın üstüne dökerken sana doğru koşan muhafızları neredeyse fark etmiyorsun. Ve sonra ışık beliriyor.",
+  "new": "Şehirde vebanın henüz dokunmadığı son sunağa doğru kararlı adımlarla yürüyorsun. Uzakta Lord bağırıyor; kaleyi korumayı beceremeyen herkesin kellesini istiyor. Sesi kulağına güç bela ulaşıyor. Muhafızlar sana doğru koşuyor, ama onları neredeyse fark etmiyorsun. Kutsal yağı taş levhanın üstüne döküyorsun. Ve sonra ışık beliriyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 113,
+  "label": "polish",
+  "category": "order",
+  "en": "The Old Quarter. Isolated from the ravages of the plague, only a chosen few may enter and mingle with the City's elite.",
+  "old": "Eski Mahalle. Vebanın yıkımından uzak tutulan bu yere yalnızca bir avuç seçilmiş kişi girip Şehir'in ileri gelenleriyle bir arada olabilir.",
+  "new": "Eski Mahalle. Burası vebanın yıkımından uzak tutuluyor. Yalnızca bir avuç seçilmiş kişi buraya girip Şehir'in ileri gelenleriyle bir arada olabilir.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 539,
+  "label": "polish",
+  "category": "order",
+  "en": "The city is under siege. Not by an army, but by a force much more insidious. A plague. The death toll is terrible, and with no one to bury the dead, every day they burn on funeral pyres. Some sought a cure. Some turned to prayer. But whatever hope there was died when the plague herself started walking the streets, her form cadaverous and her scythe sharp. The plague, it was clear now, was not of this world. The noble lord ruling over the city, a man of great pride and great cruelty, has issued an order: No one shall enter his castle. The castle shall remain a safe haven for those few whom he deemed worthy of his company. By the same order, the city gates have been closed. From now on, until the plague ends, no one enters the city, and no one leaves. The city walls have become a cage, trapping the suffering populace inside. You are among them.",
+  "old": "Şehir kuşatma altında. Bir ordunun değil, çok daha sinsi bir gücün kuşatması altında. Bir vebanın. Ölü sayısı korkunç; ölüleri gömecek kimse kalmadığından her gün cenaze ateşlerinde yakılıyorlar. Kimileri bir çare aradı. Kimileri duaya sarıldı. Ama vebanın kendisi, ceset gibi bedeni ve keskin tırpanıyla sokaklarda dolaşmaya başlayınca, ne umut kaldıysa o da öldü. Artık belliydi ki bu veba bu dünyadan değildi. Şehri yöneten soylu Lord, gururu da zalimliği de büyük bir adam, bir emir verdi: Kalesine kimse girmeyecek. Kale, yalnızca yanında bulunmaya layık gördüğü bir avuç kişi için güvenli bir sığınak olarak kalacak. Aynı emirle şehir kapıları da kapatıldı. Bundan böyle, veba sona erene dek şehre kimse girmeyecek, şehirden kimse çıkmayacak. Şehrin surları, acı çeken halkı içeride hapseden bir kafese döndü. Sen de onların arasındasın.",
+  "new": "Şehir kuşatma altında. Bir ordunun değil, çok daha sinsi bir gücün kuşatması altında. Bir vebanın. Ölü sayısı korkunç; ölüleri gömecek kimse kalmadığından her gün cenaze ateşlerinde yakılıyorlar. Kimileri bir çare aradı. Kimileri duaya sarıldı. Sonra vebanın kendisi sokaklarda dolaşmaya başladı; ceset gibi bedeni ve keskin tırpanıyla. Ne umut kaldıysa o da öldü. Artık belliydi ki bu veba bu dünyadan değildi. Şehri yöneten soylu Lord'un gururu da büyüktü, zalimliği de. Bir emir verdi: Kalesine kimse girmeyecek. Kale, yalnızca yanında bulunmaya layık gördüğü bir avuç kişi için güvenli bir sığınak olarak kalacak. Aynı emirle şehir kapıları da kapatıldı. Bundan böyle, veba sona erene dek şehre kimse girmeyecek, şehirden kimse çıkmayacak. Şehrin surları, acı çeken halkı içeride hapseden bir kafese döndü. Sen de onların arasındasın.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1957,
+  "label": "polish",
+  "category": "order",
+  "en": "The Plague Maiden tried many more times to assault the castle, but now that the defenses were bolstered and all paths were blocked and guarded better than ever, her conquest was denied. One known as the Corruptor was seen groveling by her side, until his disease ridden form crumbled away. In time, she likely found a new champion.",
+  "old": "Veba Kadını kaleye defalarca daha saldırmayı denedi; ama savunmalar artık güçlendirildiğinden ve bütün yollar kapatılıp her zamankinden daha iyi korunduğundan, fethi engellendi. Yozlaştırıcı diye bilinen biri, hastalıktan çürümüş bedeni ufalanıp dağılana dek onun yanında yerlerde sürünürken görüldü. Zamanla Veba Kadını büyük olasılıkla kendine yeni bir kahraman buldu.",
+  "new": "Veba Kadını kaleye defalarca daha saldırmayı denedi. Ama savunmalar artık güçlendirilmişti. Bütün yollar kapatılmıştı ve her zamankinden daha iyi korunuyordu. Fethi engellendi. Yozlaştırıcı diye bilinen biri onun yanında yerlerde sürünürken görüldü. Sonunda hastalıktan çürümüş bedeni ufalanıp dağıldı. Zamanla Veba Kadını büyük olasılıkla kendine yeni bir kahraman buldu.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 67,
+  "label": "polish",
+  "category": "order",
+  "en": "Her conquest was complete. None could escape the plague, and neither walls nor wards could protect against her justice. The city devolved into chaos, ruled by riot, fire and murder. The Lord was no more, claimed by the disease, together with all his corrupt companions who tried to hide from God's wrath while leaving the rest to die. Soon after, the plague subsided. Many claimed that no man pure and just was touched by it, but who can know for sure, if such a man could hardly be found in the city of thieves and criminals?\nThe one known as the Corruptor? He was seen leaving the city, praising the Plague Maiden, her champion forever. There were more injustices to punish. More sinners to humble.",
+  "old": "Onun fethi tamamlanmıştı. Vebadan kimse kaçamadı; ne surlar ne de koruma mühürleri onun adaletine siper olabildi. Şehir kargaşaya sürüklendi; isyan, yangın ve cinayet hüküm sürdü. Lord artık yoktu; geri kalanları ölüme terk edip Tanrı'nın gazabından saklanmaya çalışan bütün yoz dostlarıyla birlikte hastalığa kurban gitmişti. Çok geçmeden veba dindi. Pek çok kişi, lekesiz ve adil hiçbir insana vebanın dokunmadığını iddia etti; ama hırsızların ve suçluların şehrinde böyle bir insan bulmak neredeyse imkânsızken, bunu kim kesin olarak bilebilirdi ki?\nYozlaştırıcı diye bilinen kişi mi? Şehirden ayrılırken Veba Kadını'na övgüler yağdırdığı görüldü. Sonsuza dek onun kahramanıydı. Cezalandırılacak başka adaletsizlikler vardı. Boyun eğdirilecek başka günahkârlar.",
+  "new": "Onun fethi tamamlanmıştı. Vebadan kimse kaçamadı; ne surlar ne de koruma mühürleri onun adaletine siper olabildi. Şehir kargaşaya sürüklendi; isyan, yangın ve cinayet hüküm sürdü. Lord artık yoktu, bütün yoz dostlarıyla birlikte hastalığa kurban gitmişti. Onlar geri kalanları ölüme terk etmiş, Tanrı'nın gazabından saklanmaya çalışmışlardı. Çok geçmeden veba dindi. Pek çok kişi, lekesiz ve adil hiçbir insana vebanın dokunmadığını iddia etti. Ama bunu kim kesin olarak bilebilirdi ki? Hırsızların ve suçluların şehrinde böyle bir insan bulmak neredeyse imkânsızdı.\nYozlaştırıcı diye bilinen kişi mi? Şehirden ayrılırken Veba Kadını'na övgüler yağdırdığı görüldü. Sonsuza dek onun kahramanıydı. Cezalandırılacak başka adaletsizlikler vardı. Boyun eğdirilecek başka günahkârlar.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1521,
+  "label": "polish",
+  "category": "order",
+  "en": "As the city died, the castle stood proud. A beacon of purity among the filth. Protected by its walls, wards and warriors, it waited out the terrible plague raging at its feet. Inside, feasts and balls and tournaments took place, its inhabitants indulging in drink and music to forget their sins. Among them was the one known as the Guardian, now the commander of the Lord's men-at-arms. If he ever regretted abandoning the city, he never spoke of it. When the plague subsided, he lived a glorious life. Many praised his bravery and skill in the wars that followed.",
+  "old": "Şehir ölürken kale gururla ayakta duruyordu. Pisliğin ortasında bir saflık feneri. Surları, koruma mühürleri ve savaşçılarıyla korunan kale, ayaklarının dibinde kol gezen korkunç vebanın geçmesini bekledi. İçeride şölenler, balolar ve turnuvalar düzenleniyor; kalenin sakinleri günahlarını unutmak için kendilerini içkiye ve müziğe veriyordu. Aralarında, artık Lord'un silahlı adamlarının komutanı olan, Koruyucu diye bilinen kişi de vardı. Şehri yüzüstü bıraktığı için hiç pişmanlık duyduysa da bundan hiç söz etmedi. Veba dindiğinde şanlı bir hayat sürdü. Ardından gelen savaşlarda pek çok kişi onun cesaretini ve becerisini övdü.",
+  "new": "Şehir ölürken kale gururla ayakta duruyordu. Pisliğin ortasında bir saflık feneri. Kaleyi surları, koruma mühürleri ve savaşçıları koruyordu. Korkunç veba ayaklarının dibinde kol geziyordu. Kale onun geçmesini bekledi. İçeride şölenler, balolar ve turnuvalar düzenleniyordu. Kalenin sakinleri günahlarını unutmak için kendilerini içkiye ve müziğe veriyordu. Aralarında Koruyucu diye bilinen kişi de vardı. Artık Lord'un silahlı adamlarının komutanıydı. Şehri yüzüstü bıraktığı için hiç pişmanlık duyduysa da bundan hiç söz etmedi. Veba dindiğinde şanlı bir hayat sürdü. Ardından gelen savaşlarda pek çok kişi onun cesaretini ve becerisini övdü.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1761,
+  "label": "polish",
+  "category": "order",
+  "en": "With his last hope gone, the Savior was consumed by despair. He wandered the defiled streets, his mind unraveling and his body cursed to remain free of disease amidst the dying city.",
+  "old": "Son umudu da yok olunca Kurtarıcı umutsuzluğa yenik düştü. Kirletilmiş sokaklarda dolaşıp durdu; aklı yavaş yavaş dağılırken bedeni, ölmekte olan şehrin ortasında hastalıktan uzak kalmaya lanetlenmişti.",
+  "new": "Son umudu da yok olunca Kurtarıcı umutsuzluğa yenik düştü. Kirletilmiş sokaklarda dolaşıp durdu. Aklı yavaş yavaş dağılıyordu. Bedeni ise lanetlenmişti: Ölmekte olan şehrin ortasında hastalıktan uzak kalacaktı.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1702,
+  "label": "polish",
+  "category": "order",
+  "en": "No one shall enter this castle uninvited, said the Saint once, and so it was. With all paths to the castle guarded and blocked, the Savior tried pleading and begging, but no one believed a strange man promising miraculous cures before the gate. It is said that in the end, the Plague Maiden herself claimed the one who sought to undo her work.",
+  "old": "« Bu kaleye davetsiz kimse girmeyecek, » demişti bir zamanlar Aziz; ve öyle de oldu. Kaleye giden bütün yollar korunup kapatılınca Kurtarıcı yalvarıp yakarmayı denedi; ama kapının önünde mucizevi tedaviler vaat eden tuhaf bir adama kimse inanmadı. Söylenene göre sonunda Veba Kadını'nın ta kendisi, onun eserini bozmaya kalkışan adamı alıp götürdü.",
+  "new": "« Bu kaleye davetsiz kimse girmeyecek, » demişti bir zamanlar Aziz; ve öyle de oldu. Kaleye giden bütün yollar korunuyordu, kapatılmıştı. Kurtarıcı yalvarıp yakarmayı denedi. Ama kapının önünde mucizevi tedaviler vaat eden tuhaf bir adama kimse inanmadı. Adam, Veba Kadını'nın eserini bozmaya kalkışmıştı. Söylenene göre sonunda Veba Kadını'nın ta kendisi onu alıp götürdü.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 2272,
+  "label": "polish",
+  "category": "order",
+  "en": "As was promised, so it happened. As God promised once to save Sodom if a just man was found, one noble soul delivered the city from His wrath. Since the sacred oil touched the last untainted altar, none fell ill anymore. The Maiden was gone, and no more died of her plague. Soon, the sick regained their strength, but life didn't return to how it was. The anger that was brewing in the betrayed populace was still simmering, and with a path to the castle now open, one way or another, uprisings began. The Lord was forced, under the arbitrage of the Savior, a simple priest who once called this city his own, to relent under pressure and reduce the taxes and punishments with which he had long tormented his subjects.",
+  "old": "Vaat edildiği gibi de oldu. Tanrı'nın bir zamanlar adil bir insan bulunursa Sodom'u bağışlayacağına söz verdiği gibi, soylu bir ruh da şehri O'nun gazabından kurtardı. Kutsal yağ lekelenmemiş son sunağa değdiğinden beri kimse hastalanmadı. Veba Kadını gitmişti ve artık kimse onun vebasından ölmüyordu. Çok geçmeden hastalar güçlerini geri kazandı, ama hayat eski hâline dönmedi. İhanete uğramış halkın içinde biriken öfke hâlâ kaynıyordu; kaleye giden yol artık açık olduğundan, şu ya da bu şekilde ayaklanmalar başladı. Bir zamanlar bu şehri kendi şehri sayan sıradan bir rahip olan Kurtarıcı'nın arabuluculuğuyla, Lord baskı karşısında geri adım atmak ve halkını uzun zamandır inim inim inlettiği vergileri ve cezaları hafifletmek zorunda kaldı.",
+  "new": "Vaat edildiği gibi de oldu. Tanrı bir zamanlar, adil bir insan bulunursa Sodom'u bağışlayacağına söz vermişti. Soylu bir ruh da bu şehri O'nun gazabından kurtardı. Kutsal yağ lekelenmemiş son sunağa değdiğinden beri kimse hastalanmadı. Veba Kadını gitmişti ve artık kimse onun vebasından ölmüyordu. Çok geçmeden hastalar güçlerini geri kazandı, ama hayat eski hâline dönmedi. İhanete uğramış halkın içinde biriken öfke hâlâ kaynıyordu. Kaleye giden yol artık açıktı. Şu ya da bu şekilde ayaklanmalar başladı. Araya Kurtarıcı girdi; bir zamanlar bu şehri kendi şehri sayan sıradan bir rahip. Lord baskı karşısında geri adım atmak zorunda kaldı. Halkını uzun zamandır inim inim inleten vergileri ve cezaları hafifletti.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1607,
+  "label": "polish",
+  "category": "order",
+  "en": "No mortal might will stop her conquest. Where the noble Knight once lived, now chants of despair resound as the Plague Maiden gazes unto the castle itself. The only bulwark left unconquered.",
+  "old": "Hiçbir ölümlü gücü onun fethini durduramayacak. Soylu Şövalye'nin bir zamanlar yaşadığı yerde şimdi umutsuzluk ezgileri yankılanıyor; Veba Kadını ise gözünü kalenin ta kendisine dikmiş. Fethedilmeden kalan son siper.",
+  "new": "Hiçbir ölümlü gücü onun fethini durduramayacak. Soylu Şövalye'nin bir zamanlar yaşadığı yerde şimdi umutsuzluk ezgileri yankılanıyor. Veba Kadını ise gözünü kalenin ta kendisine dikmiş. Fethedilmeden kalan son siper.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 176,
+  "label": "polish",
+  "category": "order",
+  "en": "The Repentant leads a group of desperate faithful to fight the hellish attackers. Few will dare to speak about his fate, and none will try to defy her again. Will the castle fall as well? What is she waiting for?",
+  "old": "Tövbekâr, cehennemden gelen saldırganlarla savaşmak üzere bir grup çaresiz inananın başına geçiyor. Onun başına gelenlerden söz etmeye pek az kişi cesaret edecek ve kimse bir daha Veba Kadını'na karşı gelmeye kalkışmayacak. Kale de düşecek mi? Veba Kadını neyi bekliyor?",
+  "new": "Tövbekâr, cehennemden gelen saldırganlarla savaşmak üzere bir grup çaresiz inananın başına geçiyor. Onun başına gelenlerden söz etmeye pek az kişi cesaret edecek. Kimse bir daha Veba Kadını'na karşı gelmeye kalkışmayacak. Kale de düşecek mi? Veba Kadını neyi bekliyor?",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 2014,
+  "label": "polish",
+  "category": "order",
+  "en": "The Abbess lacks assistance to comfort all the sick; there's a house by the Gallows Square she couldn't help.",
+  "old": "Rahibe Ana'nın bütün hastalara teselli verecek kadar yardımcısı yok; İdam Meydanı'nın yanında yardım edemediği bir ev var.",
+  "new": "Rahibe Ana'nın bütün hastalara teselli verecek kadar yardımcısı yok. İdam Meydanı'nın yanında yardım edemediği bir ev var.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 185,
+  "label": "polish",
+  "category": "order",
+  "en": "Some say it keeps the plague at bay, but the crazy Repentant said only a servant of God is able to touch it.",
+  "old": "Kimilerine göre vebayı uzak tutuyor, ama deli Tövbekâr ona yalnızca Tanrı'ya hizmet eden birinin dokunabileceğini söyledi.",
+  "new": "Kimilerine göre vebayı uzak tutuyor. Ama deli Tövbekâr'a göre ona yalnızca Tanrı'ya hizmet eden biri dokunabilir.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1871,
+  "label": "polish",
+  "category": "order",
+  "en": "Hours pass, and you leave burdened with a wealth of knowledge about arcane symbols and wards.",
+  "old": "Saatler geçiyor; oradan ayrılırken zihnin, gizemli simgeler ve koruma mühürleri hakkında edindiğin bir yığın bilgiyle ağırlaşmış.",
+  "new": "Saatler geçiyor. Oradan ayrılırken gizemli simgeler ve koruma mühürleri hakkında bir yığın şey öğrenmişsin. Zihnin ağırlaşmış.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 205,
+  "label": "polish",
+  "category": "order",
+  "en": "Always an important man, the Captain's job has become even more crucial in these dark times. He frowns. \"Don't stir up any trouble! I have enough already. First a plague, and now a full-blown riot is brewing…\" The Captain sighs.",
+  "old": "Her zaman önemli bir adam olan Kaptan'ın görevi, bu karanlık günlerde daha da hayati bir hâl almış. Kaşlarını çatıyor. « Sakın bir sorun çıkarma! Zaten yeterince derdim var. Önce veba, şimdi de düpedüz bir ayaklanma kaynıyor… » Kaptan iç çekiyor.",
+  "new": "Kaptan her zaman önemli bir adamdı. Bu karanlık günlerde görevi daha da hayati bir hâl almış. Kaşlarını çatıyor. « Sakın bir sorun çıkarma! Zaten yeterince derdim var. Önce veba, şimdi de düpedüz bir ayaklanma kaynıyor… » Kaptan iç çekiyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 466,
+  "label": "polish",
+  "category": "order",
+  "en": "You show a sign of authority, giving them one last chance to disperse before the guards are forced to intervene. It does enough to weaken their spirits. The crowd disperses, defeated.",
+  "old": "Bir yetki işareti gösteriyor ve muhafızlar müdahale etmek zorunda kalmadan önce onlara dağılmaları için son bir şans veriyorsun. Bu, cesaretlerini kırmaya yetiyor. Kalabalık yenilgiyi kabullenip dağılıyor.",
+  "new": "Bir yetki işareti gösteriyorsun. Muhafızlar müdahale etmek zorunda kalmadan önce onlara dağılmaları için son bir şans veriyorsun. Bu, cesaretlerini kırmaya yetiyor. Kalabalık yenilgiyi kabullenip dağılıyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 184,
+  "label": "polish",
+  "category": "order",
+  "en": "\"Like Lot in Sodom, you might be the last just man in the city, but that won't be enough to convince me,\" wheezes the Bishop before returning to his prayers.",
+  "old": "« Sodom'daki Lut gibi, şehirdeki son adil adam sen olabilirsin, ama bu beni ikna etmeye yetmez, » diye hırıldıyor Piskopos, sonra dualarına dönüyor.",
+  "new": "« Sodom'daki Lut gibi, şehirdeki son adil adam sen olabilirsin. Ama bu beni ikna etmeye yetmez, » diye hırıldıyor Piskopos. Sonra dualarına dönüyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1430,
+  "label": "polish",
+  "category": "order",
+  "en": "The Bishop's mind is hazy in sickness, and he is lost in his complaints; you hardly learn anything new about the plague.",
+  "old": "Piskopos'un zihni hastalıktan bulanık ve yakınmalarının içinde kaybolup gidiyor; veba hakkında yeni bir şey pek öğrenemiyorsun.",
+  "new": "Piskopos'un zihni hastalıktan bulanık. Yakınmalarının içinde kaybolup gidiyor. Veba hakkında yeni bir şey pek öğrenemiyorsun.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 477,
+  "label": "polish",
+  "category": "order",
+  "en": "\"Your mission is important to all of us.\" He thinks for a moment. \"Sadly, I can't do much for you with my connections, but I can at least provide you with strength to persevere!\" He regales you with the best meal you've had in ages, and you leave his house reinvigorated.",
+  "old": "« Görevin hepimiz için önemli. » Bir an düşünüyor. « Ne yazık ki bağlantılarımla senin için pek bir şey yapamam, ama hiç değilse dayanman için sana güç verebilirim! » Seni uzun zamandır yediğin en güzel yemekle ağırlıyor ve evinden yeniden canlanmış olarak ayrılıyorsun.",
+  "new": "« Görevin hepimiz için önemli. » Bir an düşünüyor. « Ne yazık ki bağlantılarımla senin için pek bir şey yapamam. Ama hiç değilse dayanman için sana güç verebilirim! » Seni uzun zamandır yediğin en güzel yemekle ağırlıyor. Evinden yeniden canlanmış olarak ayrılıyorsun.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1846,
+  "label": "polish",
+  "category": "order",
+  "en": "Where all else fails, thinly veiled threats of murder often succeed. The guard decides he's not paid enough to risk his life; he leaves before you decide to put your deadly tools to use.",
+  "old": "Her şeyin başarısız olduğu yerde, üstü pek de örtülmemiş ölüm tehditleri çoğu zaman işe yarar. Muhafız canını tehlikeye atacak kadar para almadığına karar veriyor; sen ölümcül aletlerini kullanmaya kalkışmadan çekip gidiyor.",
+  "new": "Her şeyin başarısız olduğu yerde, üstü pek de örtülmemiş ölüm tehditleri çoğu zaman işe yarar. Muhafız canını tehlikeye atacak kadar para almadığına karar veriyor. Sen ölümcül aletlerini kullanmaya kalkışmadan çekip gidiyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 2297,
+  "label": "polish",
+  "category": "order",
+  "en": "The Chief Gatekeeper, known to be a superstitious man, is wearing a makeshift mask and urges you to leave him in peace. The castle guards he commands laugh behind his back, despite his respectable rank.",
+  "old": "Batıl inançlı olduğu bilinen Baş Kapı Bekçisi derme çatma bir maske takmış ve ısrarla kendisini rahat bırakmanı istiyor. Saygın rütbesine rağmen, emrindeki kale muhafızları arkasından gülüyor.",
+  "new": "Baş Kapı Bekçisi'nin batıl inançlı olduğu bilinir. Derme çatma bir maske takmış, ısrarla kendisini rahat bırakmanı istiyor. Saygın rütbesine rağmen, emrindeki kale muhafızları arkasından gülüyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 104,
+  "label": "polish",
+  "category": "order",
+  "en": "One of the doctors notices you as you try to sneak deeper inside and, assuming you belong here, quickly coerces you to help him with the sick. For a few hours, there's no way to escape him.",
+  "old": "Daha içeriye gizlice girmeye çalışırken doktorlardan biri seni fark ediyor ve buraya ait olduğunu sanarak seni hemen hastalarla ilgilenmesine yardım etmeye zorluyor. Birkaç saat boyunca ondan kurtulmanın hiçbir yolu yok.",
+  "new": "Daha içeriye gizlice girmeye çalışırken doktorlardan biri seni fark ediyor. Senin buraya ait olduğunu sanıyor. Hemen seni zorluyor: Hastalarla ilgilenmesine yardım edeceksin. Birkaç saat boyunca ondan kurtulmanın hiçbir yolu yok.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 762,
+  "label": "polish",
+  "category": "order",
+  "en": "\"I'll be honest with you: you can't get anywhere without proper permits, but the right token will get you places. I've struck some good deals with certain people making, well, copies. Takes a lot of silver, though. Bring me some silver, and I'll put in a good word for you.\"",
+  "old": "« Sana dürüst olacağım: Gerekli izin belgeleri olmadan hiçbir yere gidemezsin, ama doğru bir belge kapıları açar. Bazı kişilerle, şey… kopya yapan kişilerle iyi anlaşmalar yaptım. Gerçi bu iş çok gümüş ister. Bana biraz gümüş getir, ben de seni onlara tavsiye edeyim. »",
+  "new": "« Sana dürüst olacağım: Gerekli izin belgeleri olmadan hiçbir yere gidemezsin. Ama doğru bir belge kapıları açar. Bazı kişilerle, şey… kopya yapan kişilerle iyi anlaşmalar yaptım. Gerçi bu iş çok gümüş ister. Bana biraz gümüş getir, ben de seni onlara tavsiye edeyim. »",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 506,
+  "label": "polish",
+  "category": "order",
+  "en": "The refugees are in no position to aid you directly, but they do chip in some resources to reward you, wishing you success.",
+  "old": "Sığınmacılar sana doğrudan yardım edecek durumda değil, ama seni ödüllendirmek için aralarında biraz malzeme toplayıp sana başarı diliyorlar.",
+  "new": "Sığınmacılar sana doğrudan yardım edecek durumda değil. Ama seni ödüllendirmek için aralarında biraz malzeme topluyorlar. Sana başarı diliyorlar.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 2340,
+  "label": "polish",
+  "category": "order",
+  "en": "Among many items of no worth to you, you find a beautiful tarot card, strangely out of place among the more mundane objects.",
+  "old": "Senin için değersiz bir sürü eşyanın içinde güzel bir tarot kartı buluyorsun; o sıradan nesnelerin yanında tuhaf biçimde yersiz duruyor.",
+  "new": "Senin için değersiz bir sürü eşyanın içinde güzel bir tarot kartı buluyorsun. O sıradan nesnelerin yanında tuhaf biçimde yersiz duruyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1481,
+  "label": "polish",
+  "category": "order",
+  "en": "\"It's not like they'll need these anymore,\" you think as you pocket some coins you find in the house. At least you can put them to good use.",
+  "old": "« Artık bunlara ihtiyaçları olacak değil ya, » diye düşünüyorsun, evde bulduğun birkaç sikkeyi cebine atarken. Hiç değilse sen onları iyi bir işte kullanabilirsin.",
+  "new": "Evde birkaç sikke bulup cebine atıyorsun. « Artık bunlara ihtiyaçları olacak değil ya, » diye düşünüyorsun. Hiç değilse sen onları iyi bir işte kullanabilirsin.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1751,
+  "label": "polish",
+  "category": "order",
+  "en": "Among the poor inhabitants, you meet a self-proclaimed Master Thief, oddly happy to see you. She has a favor to ask of you. \"I have a contact in the Town Hall, and he was going to pardon me, but then the plague hit. I'd help you, you know? But now I'm forced to hide.\"",
+  "old": "Yoksul sakinlerin arasında, kendini Usta Hırsız ilan eden ve seni gördüğüne tuhaf biçimde sevinen bir kadınla karşılaşıyorsun. Senden isteyeceği bir iyilik var. « Belediye Binası'nda bir tanıdığım var; beni affedecekti, ama sonra veba bastırdı. Sana yardım ederdim, bilirsin. Ama şimdi saklanmak zorundayım. »",
+  "new": "Yoksul sakinlerin arasında bir kadınla karşılaşıyorsun. Kendini Usta Hırsız ilan etmiş. Seni gördüğüne tuhaf biçimde seviniyor. Senden isteyeceği bir iyilik var. « Belediye Binası'nda bir tanıdığım var; beni affedecekti, ama sonra veba bastırdı. Sana yardım ederdim, bilirsin. Ama şimdi saklanmak zorundayım. »",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 518,
+  "label": "polish",
+  "category": "order",
+  "en": "\"You give with no hope of reward,\" she says. \"You remain pure of heart when others fall into darkness.\" Suddenly, there's a burst of blinding light, and where the beggar stood there's now a creature of white light. \"See me as I am.\"",
+  "old": "« Karşılığında bir ödül ummadan veriyorsun, » diyor kadın. « Başkaları karanlığa düşerken senin kalbin temiz kalıyor. » Birden göz kamaştırıcı bir ışık patlıyor ve dilencinin durduğu yerde artık beyaz ışıktan bir varlık duruyor. « Beni olduğum gibi gör. »",
+  "new": "« Karşılığında bir ödül ummadan veriyorsun, » diyor kadın. « Başkaları karanlığa düşerken senin kalbin temiz kalıyor. » Birden göz kamaştırıcı bir ışık patlıyor. Dilencinin durduğu yerde artık beyaz ışıktan bir varlık duruyor. « Beni olduğum gibi gör. »",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1916,
+  "label": "polish",
+  "category": "order",
+  "en": "You can be persuasive when you need to be. You manage to convince them that, legal or not, the Smuggler is their only reliable source of food, especially with the famine that has struck the villages.",
+  "old": "Gerektiğinde ikna edici olabiliyorsun. Yasal olsun olmasın, özellikle köyleri vuran kıtlık varken Kaçakçı'nın güvenebilecekleri tek yiyecek kaynağı olduğuna onları ikna etmeyi başarıyorsun.",
+  "new": "Gerektiğinde ikna edici olabiliyorsun. Yasal olsun olmasın, güvenebilecekleri tek yiyecek kaynağı Kaçakçı. Hele kıtlık köyleri vurmuşken! Onları buna ikna etmeyi başarıyorsun.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1536,
+  "label": "polish",
+  "category": "order",
+  "en": "As they send a delegation to work out the details of the deal, many skilled craftsmen of the group declare their support for your cause.",
+  "old": "Anlaşmanın ayrıntılarını konuşmak için bir heyet gönderirlerken, topluluğun pek çok becerikli zanaatkârı davana destek verdiğini ilan ediyor.",
+  "new": "Anlaşmanın ayrıntılarını konuşmak için bir heyet gönderiyorlar. Topluluğun pek çok becerikli zanaatkârı da davana destek verdiğini ilan ediyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1944,
+  "label": "polish",
+  "category": "order",
+  "en": "The Abbess has transformed this church into a makeshift infirmary, where nuns help the sick in any way they can.",
+  "old": "Rahibe Ana bu kiliseyi derme çatma bir revire çevirmiş; rahibeler burada hastalara ellerinden gelen her şekilde yardım ediyor.",
+  "new": "Rahibe Ana bu kiliseyi derme çatma bir revire çevirmiş. Rahibeler burada hastalara ellerinden gelen her şekilde yardım ediyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 2286,
+  "label": "polish",
+  "category": "order",
+  "en": "Soon after, the Master Thief meets you, clearly enjoying her newfound freedom to parade in front of the guards.",
+  "old": "Çok geçmeden Usta Hırsız seninle buluşuyor; yeni kavuştuğu özgürlüğün tadını muhafızların önünde salına salına dolaşarak çıkardığı belli.",
+  "new": "Çok geçmeden Usta Hırsız seninle buluşuyor. Yeni kavuştuğu özgürlüğün tadını çıkardığı belli: Muhafızların önünde salına salına dolaşıyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1967,
+  "label": "polish",
+  "category": "order",
+  "en": "You win effortlessly. He looks at your dice with suspicion, but, drunk as he is, fails to notice anything wrong with them.",
+  "old": "Hiç zorlanmadan kazanıyorsun. Muhafız senin zarlarına şüpheyle bakıyor, ama o kadar sarhoş ki onlarda bir terslik olduğunu fark etmiyor.",
+  "new": "Hiç zorlanmadan kazanıyorsun. Muhafız senin zarlarına şüpheyle bakıyor. Ama o kadar sarhoş ki onlarda bir terslik olduğunu fark etmiyor.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 1741,
+  "label": "polish",
+  "category": "order",
+  "en": "You dare not venture deeper, but in the firelight, you notice a glint of silver hidden between some rocks.",
+  "old": "Daha derine ilerlemeye cesaret edemiyorsun, ama ateşin ışığında kayaların arasına gizlenmiş gümüş bir parıltı fark ediyorsun.",
+  "new": "Daha derine ilerlemeye cesaret edemiyorsun. Ama ateşin ışığında gümüş bir parıltı fark ediyorsun; kayaların arasına gizlenmiş.",
+  "why": "User: long sentence split for reading aloud"
+ },
+ {
+  "idx": 350,
+  "label": "polish",
+  "category": "order",
+  "en": "Despite her mortal agent's best efforts, the Plague has failed to find her way into the castle. Safe in their isolation, the cruel nobles waited out her ravages, and as her power faded, they quickly restored order in the city. [[s:end.D.lose]]",
+  "old": "Ölümlü aracısının bütün çabalarına rağmen Veba, kaleye girmenin bir yolunu bulamadı. Kendilerini dış dünyadan yalıtarak güvende kalan zalim soylular, Veba'nın kasıp kavurması bitene dek beklediler; onun gücü azalınca da şehirde düzeni hızla yeniden sağladılar. [[s:end.D.lose]]",
+  "new": "Ölümlü aracısının bütün çabalarına rağmen Veba, kaleye girmenin bir yolunu bulamadı. Zalim soylular kendilerini dış dünyadan yalıttılar ve güvende kaldılar. Veba'nın kasıp kavurması bitene dek beklediler. Onun gücü azalınca da şehirde düzeni hızla yeniden sağladılar. [[s:end.D.lose]]",
+  "why": "User: long sentence split for reading aloud"
+ }
+]
