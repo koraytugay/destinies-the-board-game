@@ -80,9 +80,9 @@ Change a term by searching the **English**, never the Turkish (a Turkish search 
 
 ## Website
 GitHub Pages, https://koraytugay.github.io/destinies-the-board-game. Plain static HTML, one `style.css`, public: no long game texts. The only game images are the mini pictures (user's decision).
-- `index.html`: the scenarios in story order, and the Turkish story pages.
-- `<target>.html`: the physical pieces a scenario needs, no names (spoilers): location tiles and items as numbers, minis as pictures with their number (`minis/NN.jpg`; the physical minis have none). `minis.html` shows all of them, for sorting the box. To add one, copy an existing page and link it in `index.html`. The lists must be complete (what matters most to the user).
-- Story pages (Turkish, for the user to reread): `kitlik-soleni.html` (summary of a played scenario; an ending only of the path that won, inside `<details>`), `siradakiler.html` (what comes next, no spoilers). Add a summary only when the user asks for it.
+- `index.html`: the scenarios in story order, and the page with all minis.
+- `<target>.html`: the story in Turkish (below), and the physical pieces a scenario needs, no names (spoilers): location tiles and items as numbers, minis as pictures with their number (`minis/NN.jpg`; the physical minis have none). `minis.html` shows all of them, for sorting the box. To add one, copy an existing page and link it in `index.html`. The lists must be complete (what matters most to the user).
+- Story on each scenario page, in Turkish and in our own words: "Başlamadan önce" at the top (setting and character names; no spoilers, and no destinies, which players keep secret), and at the bottom "Oynadıktan sonra": summary and every ending (each character winning and losing, solo defeat, link to the next scenario), each in its own closed `<details>` whose title gives nothing away. Check every claim against `out/`; names as in GLOSSARY.md.
 
 Read the lists from the scenario's game file:
 - Tiles = field 3 of each top-level field 300.
