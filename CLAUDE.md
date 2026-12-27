@@ -79,15 +79,15 @@ Change a term by searching the **English**, never the Turkish (a Turkish search 
 - Text baked into the app's layout can't be translated.
 
 ## Website
-GitHub Pages, https://koraytugay.github.io/destinies-the-board-game. Plain static HTML, one `style.css`, public: no game images or models, no long game texts.
+GitHub Pages, https://koraytugay.github.io/destinies-the-board-game. Plain static HTML, one `style.css`, public: no long game texts. The only game images are the mini pictures (user's decision).
 - `index.html`: the scenarios in story order, and the Turkish story pages.
-- `<target>.html`: the physical pieces a scenario needs, **numbers only** (no names: spoilers): location tiles, items, minis. To add one, copy an existing page and link it in `index.html`. The lists must be complete (what matters most to the user).
+- `<target>.html`: the physical pieces a scenario needs, no names (spoilers): location tiles and items as numbers, minis as pictures (`minis/NN.jpg`; the physical minis have no numbers). To add one, copy an existing page and link it in `index.html`. The lists must be complete (what matters most to the user).
 - Story pages (Turkish, for the user to reread): `kitlik-soleni.html` (summary of a played scenario; an ending only of the path that won, inside `<details>`), `siradakiler.html` (what comes next, no spoilers). Add a summary only when the user asks for it.
 
 Read the lists from the scenario's game file:
 - Tiles = field 3 of each top-level field 300.
 - Items = found items + trade stack items + starting items. Found items = every `[[s:gain.<item>]]` in the English, also when reached through a conditional entry (`[[cs:…]]`); trade stacks = the "Set up the … Trade Stack" texts (stacks are not shown on the page); starting items = `Player.SetupText_N` and `Player.AlternativeSetupText_N` (second character of the role; not labelled on the page). Printed item numbers are field 6 of each entry in the game's item table (the small file in `cas/cache/data` with `joa_i01`…), never the number in `DB.Item.InGameName_N`.
-- Minis = every mini id anywhere in the fields 200 (players: `Player.Name`), 250 and 301 (map points), except in the points whose field 8 is "Ask about" or "Solo Manager". The mini table (a small file in `cas/cache/data`, listed in `CoreBox_Minis.lldb.datamanifest`) gives each id its name (field 2) and number (field 5). The physical minis have no numbers: the user writes them on from a picture sheet kept outside the repo.
+- Minis = every mini id anywhere in the fields 200 (players: `Player.Name`), 250 and 301 (map points), except in the points whose field 8 is "Ask about" or "Solo Manager". The mini table (a small file in `cas/cache/data`, listed in `CoreBox_Minis.lldb.datamanifest`) gives each id its name (field 2) and number (field 5). The number is the picture's file name. All 31 core box minis have a picture; for another box, render the models (glTF) with their normal and AO textures (KTX2, V flipped) from `cas/cache/data`. The files in the manifest's `LDG_NMAP` list are in the order of their ids, which links them to the names.
 
 ## Keep the repo lean
 Translations, what rebuilds them, and what guides future work. No history in files; git has it. A lesson belongs here only as a rule or a step.
