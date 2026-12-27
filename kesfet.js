@@ -5,8 +5,7 @@
   const key = 'kesfet:' + location.pathname.split('/').pop().replace('.html', '');
   const fold = s => s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').replace(/[’']/g, "'").trim();
   const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
-  const title = c => c.who ? `${c.tr} · ${c.who}` : c.tr;
-  const titleEn = c => c.whoEn ? `${c.en} · ${c.whoEn}` : c.en;
+  const title = c => c.who ? `${c.tr} (${c.who})` : c.tr;
   let list = [];
   try { list = JSON.parse(localStorage.getItem(key)) || []; } catch {}
   // A card is saved by its title; a name that is now the second name of a card still finds it.
@@ -31,13 +30,13 @@
   const search = () => {
     const m = matches();
     found.replaceChildren(...(!m ? [] : m.length ? m.map(c => el('button', { type: 'button', onclick: () => add(c) },
-      el('b', { textContent: title(c) }), ' ', el('i', { lang: 'en', textContent: titleEn(c) }), list.includes(c.tr) ? ' ✓' : ''))
+      el('b', { textContent: title(c) }), list.includes(c.tr) ? ' ✓' : ''))
       : [el('p', { textContent: 'Bulunamadı. Adını oyundaki gibi yazmayı deneyin.' })]));
   };
   const draw = () => {
     shown.replaceChildren(...list.map(n => {
       const c = cards.find(x => x.tr === n);
-      const text = el('div', {}, el('h3', {}, title(c), ' ', el('i', { lang: 'en', textContent: titleEn(c) })));
+      const text = el('div', {}, el('h3', { textContent: title(c) }));
       if (c.at) text.append(el('p', { className: 'at', textContent: c.at }));
       text.append(el('p', { textContent: c.text }));
       if (c.wants) text.append(el('p', {}, el('b', { textContent: 'İstediği: ' }), c.wants));
