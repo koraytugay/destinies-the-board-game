@@ -10,7 +10,7 @@
  "1775": "Hayvan, yem olarak getirdiğine aldırmıyor; senden temkinle uzak duruyor.",
  "1778": "Çan kulesi yeniden sessiz.",
  "1726": "Elinden kayıp gidiyor!\n[[s:poi.Feast.catchdevil]]\n\n[[s:gain.exp.1]]\n[[s:lose.intelligence.1]]",
- "1734": "Gün doğumu seni karşılıyor. Dün geceden neredeyse hiçbir şey hatırlamıyorsun. Çılgınca kutlamalar etrafında hâlâ bütün hızıyla sürüyor, ama dün seni ele geçiren şey her neyse artık gitmiş gibi. Açlık dışında. Açlık hâlâ orada.\n\n[[s:gain.exp.1]]\n[[s:lose.dice.all]]",
+ "1734": "Gün doğumu seni karşılıyor. Dün geceden neredeyse hiçbir şey hatırlamıyorsun. Çılgınca kutlamalar etrafında hâlâ bütün hızıyla sürüyor. Ama dün seni ele geçiren şey her neyse artık gitmiş gibi. Açlık dışında. Açlık hâlâ orada.\n\n[[s:gain.exp.1]]\n[[s:lose.dice.all]]",
  "1737": "Eğlenenlerin geri kalanını saran aynı sersemlik seni de ele geçiriyor. Ateşlerle aydınlanan çılgın eğlencede çembere girip herkesin gözü önünde dans ediyorsun. Bazıları, deliler gibi gülerek, emeğin için sana para atıyor. Uyandığında hâlâ biraz paran var. Seni ne ele geçirmişti?\n\n[[s:gain.coin.2]]\n[[s:gain.dexterity.1]]",
  "1739": "Hâlâ yarı sarhoş uyanıyorsun; dün geceki karanlık kutlamalardan aklında yalnızca belli belirsiz bir anı kalmış. Dün seni ne ele geçirmişti? Neden bu kadar açsın?\n\n[[s:lose.dice.all]]\n[[s:gain.exp.1]]",
  "1724": "Bir kız sana bir içki uzatıyor. Gözleri bomboş; doğal olmayan bir biçimde gülüyor. İçiyorsun. Sonra bir daha. Bir şekilde, aynı delilik seni de ele geçirmeden kutlamalardan ayrılacak kadar aklını korumayı başarıyorsun.\n\n[[cs:poi.Feast.reward.drink]]\n[[s:gain.intelligence.1]]",
