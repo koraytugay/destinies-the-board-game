@@ -78,8 +78,16 @@ Change a term by searching the **English**, never the Turkish (a Turkish search 
 - Headings and buttons use a small-caps font that drops the dot of `i`; `apply` fixes the keys in `SMALLCAPS`. If the user shows another heading without dots, add its key.
 - Text baked into the app's layout can't be translated.
 
-## Card list page
-`index.html` (GitHub Pages, https://koraytugay.github.io/destinies-the-board-game) lists the physical cards each scenario needs: location tiles and items, numbers only. Plain static HTML, nothing else on it (user). To add a scenario, copy the block of an existing one; items = found items + trade stack items + starting items, and the list must be complete (what matters most to the user). Read from its game file: tiles = field 3 of each top-level field 300; found items = every `[[s:gain.<item>]]` in the English, also when reached through a conditional entry (`[[cs:…]]`); trade stacks = the "Set up the … Trade Stack" texts (stacks are not shown on the page); starting items = `Player.SetupText_N` and `Player.AlternativeSetupText_N` (second character of the role; not labelled on the page). Printed item numbers are field 6 of each entry in the game's item table (the small file in `cas/cache/data` with `joa_i01`…), never the number in `DB.Item.InGameName_N`.
+## Website
+GitHub Pages, https://koraytugay.github.io/destinies-the-board-game. Plain static HTML, one `style.css`, public: no game images or models, no long game texts.
+- `index.html`: the scenarios in story order, and the Turkish story pages.
+- `<target>.html`: the physical pieces a scenario needs, **numbers only** (no names: spoilers): location tiles, items, minis. To add one, copy an existing page and link it in `index.html`. The lists must be complete (what matters most to the user).
+- Story pages (Turkish, for the user to reread): `kitlik-soleni.html` (summary of a played scenario; an ending only of the path that won, inside `<details>`), `siradakiler.html` (what comes next, no spoilers). Add a summary only when the user asks for it.
+
+Read the lists from the scenario's game file:
+- Tiles = field 3 of each top-level field 300.
+- Items = found items + trade stack items + starting items. Found items = every `[[s:gain.<item>]]` in the English, also when reached through a conditional entry (`[[cs:…]]`); trade stacks = the "Set up the … Trade Stack" texts (stacks are not shown on the page); starting items = `Player.SetupText_N` and `Player.AlternativeSetupText_N` (second character of the role; not labelled on the page). Printed item numbers are field 6 of each entry in the game's item table (the small file in `cas/cache/data` with `joa_i01`…), never the number in `DB.Item.InGameName_N`.
+- Minis = every mini id anywhere in the fields 200 (players: `Player.Name`), 250 and 301 (map points), except in the points whose field 8 is "Ask about" or "Solo Manager". The mini table (a small file in `cas/cache/data`, listed in `CoreBox_Minis.lldb.datamanifest`) gives each id its name (field 2) and number (field 5). The physical minis have no numbers: the user writes them on from a picture sheet kept outside the repo.
 
 ## Keep the repo lean
 Translations, what rebuilds them, and what guides future work. No history in files; git has it. A lesson belongs here only as a rule or a step.
