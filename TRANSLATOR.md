@@ -69,6 +69,7 @@ Change a line only if it is **wrong** (meaning, who/whose, grammar, punctuation,
     - Persuading or explaining without a quote: first what you do, then what you say: `Onları ikna etmeyi başarıyorsun. Yasal olsun olmasın, güvenebilecekleri tek yiyecek kaynağı Kaçakçı.`
 21c. **Keep a "she" that is a clue.** `o` hides who is meant. Where the English *she / her* tells the player something the scene doesn't, write `kadın`: *She sent you?* → `Seni o kadın mı gönderdi?`
 21d. **No tongue twisters.** A short sentence is still hard to say when verb forms pile up (`-mesine … -meye …`, `-dığını … -erek`). Give each action its own verb: `Hemen seni hastalarla ilgilenmesine yardım etmeye zorluyor.` → `Seni hemen yardıma zorluyor. Hastalara birlikte bakıyorsunuz.`
+21e. **A payment question says the price first, then what the player gets:** `3 [[i:coin]] ödeyip 8'e yeni bir [[i:pip_pow]] yerleştirmek istiyor musun?` (not `8'e yeni bir … almak için 3 [[i:coin]] ödemek istiyor musun?`).
 22. **Commas help the reader.** After a long subject or adverbial clause: `Büyücü Kadın, cesur sözlerine rağmen korkuyor.`; `Doğru dürüst aletin olmadığından, kurnaz hayvanı…`. A thought is quoted like speech: `« Kim kimi avlıyor? » diye düşünüyorsun`.
 23. **The word order a Turkish writer would choose.** *It's my crow that I need* → `bana kargam lazım` (not `bana lazım olan kargam`). Don't leave a long modifier chain that has to be read twice (`senin bile senden beklemeyeceğin` → `senin bile kendinden beklemeyeceğin`).
 
