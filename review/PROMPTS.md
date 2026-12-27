@@ -22,6 +22,7 @@ Not mistakes (the user's verdicts):
 | A second reading that the scene rules out | « bir karga leşi gagalıyor » |
 | A small word missing or added | *Oh*; « en saf » for *pure* |
 | A smoother or more idiomatic phrase | « İşte an geldi » → « İşte o an » |
+| Several short sentences for one long English one (TRANSLATOR.md 21a) | never merge them back |
 
 Mistakes (also the user's verdicts):
 - « canavar seni serbest bırakmadan » where the monster only stops chasing
