@@ -81,7 +81,7 @@ Change a term by searching the **English**, never the Turkish (a Turkish search 
 ## Website
 GitHub Pages, https://koraytugay.github.io/destinies-the-board-game. Plain static HTML, one `style.css`, public: no long game texts. The only game images are the mini pictures (user's decision).
 - `index.html`: the scenarios in story order, and the Turkish story pages.
-- `<target>.html`: the physical pieces a scenario needs, no names (spoilers): location tiles and items as numbers, minis as pictures (`minis/NN.jpg`; the physical minis have no numbers). To add one, copy an existing page and link it in `index.html`. The lists must be complete (what matters most to the user).
+- `<target>.html`: the physical pieces a scenario needs, no names (spoilers): location tiles and items as numbers, minis as pictures with their number (`minis/NN.jpg`; the physical minis have none). `minis.html` shows all of them, for sorting the box. To add one, copy an existing page and link it in `index.html`. The lists must be complete (what matters most to the user).
 - Story pages (Turkish, for the user to reread): `kitlik-soleni.html` (summary of a played scenario; an ending only of the path that won, inside `<details>`), `siradakiler.html` (what comes next, no spoilers). Add a summary only when the user asks for it.
 
 Read the lists from the scenario's game file:
