@@ -11,6 +11,8 @@ The game has no Turkish, so the Turkish overwrites each text's French value and 
 
 **The user names each next scenario.**
 
+The user and their wife read the texts aloud: every new text follows TRANSLATOR.md 21a–21e from the draft on (model: `targets/such-is-her-conquest/out/`).
+
 ## Working with the user
 - **Don't push to translate.** While the user is working on the process, answer that; don't end replies by offering to start or continue.
 - **One command, one run.** "Translate <scenario>" runs all the steps below to the end. The user is needed only for the names (step 1, about 5 minutes) and the questions (step 5); the run waits for those and for nothing else: otherwise Claude decides. Report briefly, without plot.
@@ -49,15 +51,6 @@ After setup, write the steps below as a checklist into `targets/<target>/PROGRES
 - **Safety stops:** two rounds in a row without fewer mistakes than the round before them, or 6 loop rounds. Then stop, tell the user the last count, and let them decide whether to go on.
 
 **"Review <scenario>"** (finished scenarios, whenever the user has usage to spare): loop rounds with fresh reviewers, as many as the user says (one if they don't). **Change no text:** the user decides every line. Judge strictly (`review/PROMPTS.md` → What counts as a mistake), record rejections, and put every finding that passes on the review page (`ask`), its note naming what a player would get wrong. Then delete the review files, commit, push. Name the kind in the commit message, so the next round picks a different one (`git log`). Report only the counts.
-
-## Read-aloud style ("Fix the style of <scenario>")
-The user and their wife read the texts aloud. The style was settled with the user, line by line, on Such is Her Conquest (the model: `targets/such-is-her-conquest/out/`); the rules are TRANSLATOR.md 21a–21e and the paragraph exception in part D. Scenarios translated before the rules get one pass each, when the user names one.
-**Still to do:** All Shall Burn. Their long sentences are already split, but often with the verb too early and something hanging after it. Quotes are still broken up as in English.
-
-1. Read every text of the scenario beside its English and change only what breaks 21a–21e: leftovers after the verb, broken quotes, speaker after the quote, tongue twisters, a *she* that is a clue, payment questions, very long openings and endings. Leave good lines alone, and don't change a wording the user chose (`review/<target>-locks.json`, GLOSSARY.md, `git log`) without asking.
-2. `lint`, then one fresh agent with prompt 5 on the changed texts. Take its valid findings, delete its file, commit, push.
-3. Decide the doubtful lines yourself: don't show them to the user one by one (user: too many questions, and they nearly always took Claude's pick). Compare two or three wordings and take the most natural one; two short sentences beat one long one.
-4. If an ending line changed, update "Oyundaki metin" on the scenario's page. `apply` (game closed), take the scenario off the list above, commit, push. When the list is empty, delete this section.
 
 ## Review page
 The user settles doubtful findings, and all findings on finished scenarios, there without Claude (`review.command` in the root, saved to `review/<target>-pending.json`).
