@@ -3,7 +3,7 @@
  "1281": "Kanlı, çiğnenmiş karda kurt sürüsünün izlerini seçiyorsun. İzlere bakılırsa kurtlar hâlâ yakınlarda. Buradan, onların tuttuğu yoldan başka bir patikayla ayrılmaya karar veriyorsun.\n\n[[s:gain.intelligence.1]]",
  "1282": "Belediye Binası alelacele bir sahra hastanesine çevriliyor. Bir Doktor'un kasabadan geçiyor olması yaralılar için büyük şans!",
  "1283": "Kanlı, çiğnenmiş karda kurt sürüsünün izlerini seçiyorsun. Sürü hâlâ buralarda olsaydı burası çok tehlikeli bir yer olurdu.\n\n[[s:gain.intelligence.1]]",
- "1284": "« Sana yardım ederim, » diyor, « ama önce şu ikilemimi çözmem gerek. »",
+ "1284": "« Sana yardım ederim, ama önce şu ikilemimi çözmem gerek, » diyor.",
  "1285": "« Piskopos, bizi kurtlardan kurtaran herkese ödül sözü verdi. »",
  "1286": "Canavar meselesi çözülmeden kimse içeri giremeyecek.",
  "1287": "Kral gücüyle boşuna ün salmamış. Onu yenmene ramak kalıyor, ama sonunda üstün gelen o oluyor. Yenilginin ardından yükselen tezahüratlar yine de senin moralini düzeltiyor.\n\n[[s:gain.exp.1]]\n[[s:gain.dice.1]]",
@@ -35,6 +35,6 @@
  "1319": "Demirci'nin çırağı sana bir armağan bırakmış. Kumaş örtüsünü açtığında gümüş ucu mum ışığında parıl parıl parlıyor. İşte gerçek bir canavar avcısının silahı.\n\n[[s:gain.silverspear]]",
  "1320": "Köpeğin cesaretlendirilmeye ihtiyacı yok: Avının üstüne atılıp işini çabucak bitiriyor. Geriye kanlı birkaç parçadan başka bir şey bırakmıyor. Sonra yeni avların hevesiyle karanlığa dalıp kayboluyor; senin seslenişlerine aldırmıyor bile... Ama tilki artık yok, Yoksul Çiftçi de sevinçten havalara uçuyor.\n\n[[s:gain.bloodytrophy]]\n[[s:lose.last-scanned]]",
  "1321": "Tuhaf sözler, tuhaf mühürler. Hiçbir şey anlamıyorsun, ama korku yine de içine işliyor. Evden aceleyle çıkıyorsun.\n\n[[s:lose.intelligence.1]]\n[[s:lose.dice.1]]",
- "1322": "« Akıllıca! » diye gülüyor Sabancı. « Çok akıllıca! Önünde ilginç bir gelecek olabilir! Ama benim demek istediğim bu değildi! »\n\n[[s:gain.exp.1]]",
+ "1322": "Sabancı gülüyor: « Akıllıca! Çok akıllıca! Önünde ilginç bir gelecek olabilir! Ama benim demek istediğim bu değildi! »\n\n[[s:gain.exp.1]]",
  "1323": "Baltayla tırmanmak, fikir olarak ne kadar yenilikçi görünse de sanıldığından çok daha zor çıkıyor. Kız senin bu saçma fikrine gülüyor."
 }

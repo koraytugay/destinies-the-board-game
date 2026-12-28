@@ -20,7 +20,7 @@
  "534": "Güneş ışınlarıyla canlanan figürler sanki yaşıyormuş gibi kıpırdıyor. Ağır zincirler taşıyan üç şövalye uzun, dolambaçlı bir yolda yürüyor; yolun sonunda bir melek bekliyor. Gözlerini ona dikmeye çalıştığın anda yıkıntının üzerine kısa bir gölge düşüyor. Meleğin yüzünün olması gereken yerde bir cam parçası eksik. Ürperip dizlerinin üstüne çöküyorsun; henüz kavrayamadığın bir bilginin ağırlığı altındasın.\n\n[[s:gain.exp.1]]",
  "535": "İçerideki hava soğuk, duyularını uyuşturuyor. Tuhaf bir hava akımı burada gizli bir geçit olduğunu düşündürüyor, ama şimdilik onu bulamıyorsun.\n\n[[s:lose.dexterity.1]]\n[[s:gain.exp.1]]",
  "536": "Senden önce gelen hırsızların gözünden kaçmış birkaç eski değerli eşya, molozların arasında hâlâ parıldıyor. Peki ya bu ne? Lahdin arkasında, dikenli çalılarla örtülmüş gizli bir geçit buluyorsun. Dar basamaklar aşağıya iniyor.\n\n[[s:gain.dice.1]]",
- "537": "Ölüleri soymakta rahatsız edici bir şey var. « Zor zamanlardayız, » diyorsun kendi kendine, içini rahatlatmaya çalışıyorsun ama boşuna.\n\n[[s:gain.coin.2]]",
+ "537": "Ölüleri soymakta rahatsız edici bir şey var. Kendi kendine, « Zor zamanlardayız, » diyorsun. İçini rahatlatmaya çalışıyorsun, ama boşuna.\n\n[[s:gain.coin.2]]",
  "538": "Yaşlı Kâşif mızrağı kaldırarak Canavar'a yaklaşıyor.",
  "539": "[tech]Kaybet: 1 [[i:coin]].[/tech]\n[info]Hiç paran yoksa bir şey olmaz.[/info]",
  "540": "[tech]Kaybet: 2 [[i:coin]].[/tech]\n[info]Yeterince yoksa elindeki bütün [[i:coin]] paralarını kaybet.[/info]",
@@ -35,6 +35,6 @@
  "551": "Canavar yeniden saldırdığında Asil silahsız ve hazırlıksız yakalandı. Yine de kasabalıların alaylarıyla kışkırtılıp şansını denedi. Canavar'ın uğursuz gücüne karşı dikildi ve kanlar içinde lime lime edildi. Bu fedakârlık sonuç vermedi, ama ona hiç değilse bir parça saygı kazandırdı. Kral'ın avcıları canavarı nihayet alt etti. Kasabada kimileri, bundan yıllar sonra bile hâlâ kadeh kaldırıp zavallı Asil'in şerefine içti.",
  "552": "Başka, düşmanca bir büyünün kara zincirlerinin onun üstünden çözülüp düştüğünü hissedebiliyorsun.",
  "553": "Asil",
- "555": "Lanet sonunda kurbanını yiyip bitirdiğinde ay gökte parlıyordu. Kendisini dizginleyecek bir zerre insanlık bile kalmayan Canavar kasabanın üstüne çullandı ve sokakları kana buladı. Cadı, lanetli oğlunu durdurmak için son bir çaresiz çabayla canavarın karşısına dikildi. Ama onun hayvani öfkesi karşısında güçsüz kaldı. Sonra kasabalılar geldi, silahlı ve kararlı. Pek çok can pahasına canavarı yendiler. Ama Cadı'yı kurtarmak için artık çok geçti.",
+ "555": "Lanet sonunda kurbanını yiyip bitirdiğinde ay gökte parlıyordu. Kendisini dizginleyecek bir zerre insanlık bile kalmayan Canavar kasabanın üstüne çullandı ve sokakları kana buladı. Cadı, lanetli oğlunu durdurmak için son bir çaresiz çabayla canavarın karşısına dikildi. Ama onun hayvani öfkesi karşısında güçsüz kaldı. Sonra silahlı ve kararlı kasabalılar geldi. Pek çok can pahasına canavarı yendiler. Ama Cadı'yı kurtarmak için artık çok geçti.",
  "554": "Cadı"
 }
