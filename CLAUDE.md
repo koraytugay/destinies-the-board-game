@@ -52,7 +52,7 @@ After setup, write the steps below as a checklist into `targets/<target>/PROGRES
 
 ## Read-aloud style ("Fix the style of <scenario>")
 The user and their wife read the texts aloud. The style was settled with the user, line by line, on Such is Her Conquest (the model: `targets/such-is-her-conquest/out/`); the rules are TRANSLATOR.md 21a–21e and the paragraph exception in part D. Scenarios translated before the rules get one pass each, when the user names one.
-**Still to do:** Nature of the Beast, Feast of Famine, All Shall Burn. Their long sentences are already split, but often with the verb too early and something hanging after it. Quotes are still broken up as in English.
+**Still to do:** Feast of Famine, All Shall Burn. Their long sentences are already split, but often with the verb too early and something hanging after it. Quotes are still broken up as in English.
 
 1. Read every text of the scenario beside its English and change only what breaks 21a–21e: leftovers after the verb, broken quotes, speaker after the quote, tongue twisters, a *she* that is a clue, payment questions, very long openings and endings. Leave good lines alone, and don't change a wording the user chose (`review/<target>-locks.json`, GLOSSARY.md, `git log`) without asking.
 2. `lint`, then one fresh agent with prompt 5 on the changed texts. Take its valid findings, delete its file, commit, push.
